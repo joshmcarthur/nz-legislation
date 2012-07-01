@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 4 December 1964
 
@@ -22,13 +22,6 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Social Development.
-
-<details><summary>Amendment history</summary>
-
-- Pursuant to [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106), every reference in this Act to “the Commission” should be read as a reference to the “Director-General”, and every reference to “in its discretion” should be read as a reference to “in the Director-General's discretion”.
-- Pursuant to [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149), references in this Act to “guaranteed retirement income”, “national superannuation”, “guaranteed retirement income earner”, or “national superannuitant” were replaced, respectively, for references to “New Zealand superannuation” or to a “New Zealand superannuitant”. Section 2(2) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1991 (1991 No 77) previously provided that every reference to “guaranteed retirement income” or “guaranteed retirement income earner” shall be read, respectively, as references to “national superannuation” or “national superannuitant”.
-
-</details>
 
 An Act to consolidate and amend the Social Security Act 1938 and its amendments
 
@@ -276,7 +269,7 @@ and used for paying or reimbursing those costs
   - (vi) any money paid in respect of any military decoration and received by the recipient of such decoration:
   - (vii) any money received by the Commissioner of Inland Revenue by way of child support which is not required to be paid to the person under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
   - (viii) any money received by the Commissioner of Inland Revenue by way of child support which is paid to the person under [section 142](../1991/142-child-support-act-1991.md#DLM256508) of the Child Support Act 1991:
-  - (ix) any money received by way of an independence allowance under section 54 of the Accident Rehabilitation and Compensation Insurance Act 1992 or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, or any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+  - (ix) any money received by way of an independence allowance under section 54 of the Accident Rehabilitation and Compensation Insurance Act 1992 or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, or any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001:
   - (x) any amount of output tax charged in respect of a supply of goods and services made by that person:
   - (xi) any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person:
   - (xii) any debt insurance payment or any health or disability insurance payment.
@@ -290,7 +283,7 @@ and used for paying or reimbursing those costs
     - (B) to pay any essential costs arising as a consequence of the applicant's health or disability (being costs arising from the contingency in respect of which the payment was made) to the extent that assistance towards those costs is not available under this Act or any other Act:
   - (xvi) any income-related rent within the meaning of [section 42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660) of the Housing Restructuring and Tenancy Matters Act 1992 :
   - (xvii) any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under [section 132](#DLM365893)
-  - (xviii) any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
+  - (xviii) any tax credit or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
 **income-related insurance payment**, in relation to a person, means a payment, or the value of any credit or service, that, in the opinion of the chief executive, having regard to the matters specified in subsection (4), is—
 
@@ -305,7 +298,7 @@ and used for paying or reimbursing those costs
 - (c) purchasing goods or services for the person or a member of his or her family, being goods or services of a kind that are commonly paid for from income; or
 - (d) enabling the person to make payments that he or she is liable to make and that are commonly made from income
 
-**income tax** means income tax under the Income Tax Act 2007
+**income tax** means income tax under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
 **Income Test 1** means that the applicable rate of benefit shall be reduced—
 
@@ -533,8 +526,8 @@ and used for paying or reimbursing those costs
 - (a) meets the residential qualification for New Zealand superannuation set out in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and
 - (b) is aged 60 years or more and whose spouse or partner (if any), being a spouse or partner whose age is less than that of the person whose income is being determined, is aged 60 years or more; and
 - (c) is in receipt of a pension under a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or of payments under an annuity paid in respect of a policy of life insurance—
-  - (i) offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of life insurer in section YA 1 of the Income Tax Act 2007); or
-  - (ii) offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; and
+  - (i) offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of life insurer in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); or
+  - (ii) offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of [section YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) or [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007; and
 - (d) commenced to receive payments of that pension or under that annuity—
   - (i) before 1 April 1992; and
   - (ii) when that person was aged not less than 55 years nor more than 59 years and when that person's spouse or partner (if any), being a spouse or partner whose age is less than that of the person whose income is being determined, was aged 55 years or more,—
@@ -636,17 +629,20 @@ and used for paying or reimbursing those costs
 - Section 3(1) **income** paragraph (c): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) **income** paragraph (c): amended, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
 - Section 3(1) **income** paragraph (d)(iva): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 3(1) **income** paragraph (f)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 3(1) **income** paragraph (f)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(1) **income** paragraph (f)(i): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) **income** paragraph (f)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) **income** paragraph (f)(iii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **income** paragraph (f)(iva): inserted, on 1 September 1998, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) **income** paragraph (f)(va): inserted, on 1 October 1998, by [section 18(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 3(1) **income** paragraph (f)(ix): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 3(1) **income** paragraph (f)(ix): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 3(1) **income** paragraph (f)(ix): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 3(1) **income** paragraph (f)(ix): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 3(1) **income** paragraph (f)(xiii) to (xv): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) **income** paragraph (f)(xiii): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) **income** paragraph (f)(xiv): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) **income** paragraph (f)(xiv)(A): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **income** paragraph (f)(xiv)(A): replaced, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) **income** paragraph (f)(xv): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) **income** paragraph (f)(xvi): inserted, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) **income** paragraph (f)(xvi): amended, on 1 July 2006, by [section 5(2)(h)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) **income** paragraph (f)(xvii): inserted, on 26 September 2002, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
@@ -685,7 +681,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **Minister**: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **national superannuation**: repealed, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 3(1) **net average wage**: repealed, on 1 April 1997, by section 2(3) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 3(1) **New Zealand superannuation**: replaced, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 3(1) **New Zealand superannuation**: replaced, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(1) **New Zealand superannuation**: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) **non-entitlement period**: replaced, on 1 October 1998, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) **non-entitlement period** paragraph (c): repealed, on 24 September 2007, by [section 32(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -791,12 +787,12 @@ and used for paying or reimbursing those costs
 - Section 3(3): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(3): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(3): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(3): amended, on 12 October 2001, by[section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 3(3)(a): replaced, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 3(3): amended, on 12 October 2001, by[section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 3(3)(a): replaced, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(3)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(3)(c)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(3)(c)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(3)(c)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(3)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3)(d)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(4): inserted, on 2 October 1994, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -814,7 +810,7 @@ and used for paying or reimbursing those costs
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Section 3A: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -847,7 +843,7 @@ and used for paying or reimbursing those costs
 - Section 5: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 5(1): amended, on 21 April 2005, pursuant to [section 5(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346469) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 5(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 5(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 5(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 
 </details>
 
@@ -929,13 +925,13 @@ and used for paying or reimbursing those costs
 
 (1C) For the purposes of subsection (1), a person in respect of whom a decision or determination is made under [Part 4](#DLM366044) or under regulations made under [section 155](#DLM366354) is to be treated as a beneficiary.
 
-(2) The Minister shall establish at least 1 benefits review committee for every office of the Department where decisions or recommendations in relation to the matters to which this Act applies are made or were made.
+(2) The Minister shall establish at least 1 benefits review committee for every office of the department where decisions or recommendations in relation to the matters to which this Act applies are made or were made.
 
 (3) Every benefits review committee shall consist of—
 
-- (a) a person resident in or closely connected with the office of the Department where decisions or recommendations in relation to the matters to which this Act applies are made or were made appointed by the Minister to represent the interests of the community on the committee:
+- (a) a person resident in or closely connected with the office of the department where decisions or recommendations in relation to the matters to which this Act applies are made or were made appointed by the Minister to represent the interests of the community on the committee:
 - (b) *\[Repealed\]*
-- (c) 2 officers of the Department appointed by the chief executive—
+- (c) 2 officers of the department appointed by the chief executive—
   - (i) from time to time; or
   - (ii) in respect of the particular review.
 
@@ -945,11 +941,11 @@ and used for paying or reimbursing those costs
 - (b) may be paid out of the Department's Bank Account, from money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and that Act shall apply accordingly:
 - (c) shall not be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of his or her membership of the benefits review committee.
 
-(5) All secretarial and administrative services required for the purposes of the review committee shall be supplied by the Department.
+(5) All secretarial and administrative services required for the purposes of the review committee shall be supplied by the department.
 
 (6) At any meeting of the review committee the quorum shall be the total membership, and the decision of any 2 members of the review committee shall be the decision of the committee.
 
-(7) No officer of the Department shall act as a member of the review committee if that officer was involved in the decision being reviewed.
+(7) No officer of the department shall act as a member of the review committee if that officer was involved in the decision being reviewed.
 
 (8) As soon as practicable after receiving an application for review the review committee shall review the decision and may, in accordance with this Act, confirm, vary, or revoke the decision.
 
@@ -989,9 +985,9 @@ and used for paying or reimbursing those costs
 
 (1) Subject to this section and to the code of conduct established under [section 11B](#DLM360917), the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity,)—
 
-- (a) to provide the Department or a specified employee of the Department with such information as the chief executive requires; or
-- (b) to produce to the Department or to a specified employee of the Department any document in the custody of or under the control of that person, and to allow copies of or extracts from any such document to be made or taken; or
-- (c) to furnish to the Department or to a specified employee of the Department any copies or extracts from any document or record in the custody or under the control of that person—
+- (a) to provide the department or a specified employee of the department with such information as the chief executive requires; or
+- (b) to produce to the department or to a specified employee of the department any document in the custody of or under the control of that person, and to allow copies of or extracts from any such document to be made or taken; or
+- (c) to furnish to the department or to a specified employee of the department any copies or extracts from any document or record in the custody or under the control of that person—
 
 within a period (being not less than 5 working days after the notice is given) and in the manner specified in the notice, and without charge.
 
@@ -1044,14 +1040,14 @@ and is contained in, or comprises the whole or part of, any book, account, state
 - Section 11(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(2)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 11(2)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 11(2)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 11(2)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 11(2)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(d): replaced, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 11(2)(da): inserted, on 17 September 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(2)(e)(i): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 11(2)(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 11(2)(f): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 11(2)(f): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 11(2)(f): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(3): amended, on 17 September 1997, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(4): replaced, on 17 September 1997, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
@@ -1102,11 +1098,11 @@ that should not have been, the chief executive may, subject to this section, iss
 
 (7) Where the chief executive fails to comply, in relation to any individual, with subsection (4) or with any of the provisions of the sections or rules applied by subsection (6), the failure shall, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, be deemed to constitute a failure to comply with the provisions of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
 
-(8) In this section, **information matching programme** means the comparison of information obtained pursuant to subsection (1) with other personal information held by the Department for the purpose of producing or verifying information about an identifiable individual; and expressions otherwise defined in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 shall have the meanings so defined, with any necessary modifications.
+(8) In this section, **information matching programme** means the comparison of information obtained pursuant to subsection (1) with other personal information held by the department for the purpose of producing or verifying information about an identifiable individual; and expressions otherwise defined in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 shall have the meanings so defined, with any necessary modifications.
 
 (9) Nothing in this section shall limit or affect the provisions of [section 103(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
-(10) In this section, **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
+(10) In this section, **tax file number** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -1133,7 +1129,7 @@ that should not have been, the chief executive may, subject to this section, iss
 
 #### 11B Code of conduct applying to obtaining information under section 11
 
-(1) The chief executive, in consultation with the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of requirements to supply information or documents under [section 11(1)](#DLM360781), and the chief executive, and every officer of the Department acting under the delegation of the chief executive must comply with that code of conduct in relation to making any such requirement.
+(1) The chief executive, in consultation with the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of requirements to supply information or documents under [section 11(1)](#DLM360781), and the chief executive, and every officer of the department acting under the delegation of the chief executive must comply with that code of conduct in relation to making any such requirement.
 
 (2) The code of conduct—
 
@@ -1255,16 +1251,16 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 #### 12 Investigation of claims and grant of benefits
 
-(1) Every claim for a benefit shall be investigated by the chief executive or by an officer of the Department acting with the authority of the chief executive, and all benefits shall (subject to any delegation of the chief executive's powers under this Act) be granted by the chief executive.
+(1) Every claim for a benefit shall be investigated by the chief executive or by an officer of the department acting with the authority of the chief executive, and all benefits shall (subject to any delegation of the chief executive's powers under this Act) be granted by the chief executive.
 
 (1AA) If he or she thinks an investigation into an application for a benefit of kind A is unlikely to be completed quickly (for example, because of the need to obtain further medical evidence), the chief executive may grant the applicant a benefit of kind B to which the applicant is entitled, on the basis that a benefit of kind A will be granted retroactively if it becomes apparent that the applicant is entitled to a benefit of kind A; and in that case, if (when the investigation has been completed) it becomes apparent that the applicant is in fact entitled to a benefit of kind A, the chief executive may—
 
 - (a) grant the applicant a benefit of kind A commencing on the date on which it would have commenced if the investigation had been completed before the benefit of kind B was granted; and
 - (b) terminate the benefit of kind B on that date.
 
-(1A) The chief executive or any officer of the Department acting with the authority of the chief executive may investigate the circumstances of any person who has been in receipt of a benefit as those circumstances existed immediately before the benefit was granted or during the period that the benefit was paid.
+(1A) The chief executive or any officer of the department acting with the authority of the chief executive may investigate the circumstances of any person who has been in receipt of a benefit as those circumstances existed immediately before the benefit was granted or during the period that the benefit was paid.
 
-(2) It shall be the duty of every person (including the applicant) to answer all questions put to him by the chief executive or by any officer of the Department concerning any applicant for a benefit or any person who is or has been in receipt of a benefit or concerning any statements contained in any application for a benefit, or concerning the means, earning capacity, and economic circumstances of any person, for the purposes of [section 46](../1980/94-family-proceedings-act-1980.md#DLM40436) or [section 91](../1980/94-family-proceedings-act-1980.md#DLM41209) of the Family Proceedings Act 1980, or of any person who is or may be liable to maintain any applicant for a benefit or any beneficiary, or any dependant of such an applicant or of a beneficiary.
+(2) It shall be the duty of every person (including the applicant) to answer all questions put to him by the chief executive or by any officer of the department concerning any applicant for a benefit or any person who is or has been in receipt of a benefit or concerning any statements contained in any application for a benefit, or concerning the means, earning capacity, and economic circumstances of any person, for the purposes of [section 46](../1980/94-family-proceedings-act-1980.md#DLM40436) or [section 91](../1980/94-family-proceedings-act-1980.md#DLM41209) of the Family Proceedings Act 1980, or of any person who is or may be liable to maintain any applicant for a benefit or any beneficiary, or any dependant of such an applicant or of a beneficiary.
 
 (3) Every person commits an offence who demands or accepts from any applicant or from any other person any fee or other consideration for procuring or endeavouring to procure the grant of a benefit.
 
@@ -1397,7 +1393,7 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 #### 12G Services for Appeal Authority
 
-The chief executive of the Department for Courts shall designate an officer of the Department for Courts to be secretary to the Appeal Authority, and shall provide such secretarial, recording, and clerical services as may be necessary to enable the Appeal Authority to discharge its functions.
+The chief executive of the Ministry of Justice shall designate an officer of the Ministry of Justice to be secretary to the Appeal Authority, and shall provide such secretarial, recording, and clerical services as may be necessary to enable the Appeal Authority to discharge its functions.
 
 <details><summary>Amendment history</summary>
 
@@ -1476,7 +1472,7 @@ that has been confirmed or varied by a benefits review committee under [section 
 - Section 12J(1)(a): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(1)(a): amended, on 1 October 1998, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(c): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 12J(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 12J(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 12J(1)(ca): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 12J(1)(e): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(1A): replaced, on 23 November 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
@@ -1521,7 +1517,7 @@ that has been confirmed or varied by a benefits review committee under [section 
 
 (3) Either before or immediately after the lodging of the notice of appeal, a copy of it shall be left with or sent to the chief executive.
 
-(4) As soon as possible after the receipt of the copy of the notice of appeal by the chief executive, he or she shall send to the Secretary of the Appeal Authority—
+(4) As soon as possible after the receipt of the copy of the notice of appeal by the chief executive, the chief executive shall send to the Secretary of the Appeal Authority—
 
 - (a) any application, documents, written submissions, statements, reports, and other papers lodged with, received by, or prepared for, the chief executive and relating to the decision or determination appealed against;
 - (b) a copy of any notes made by or by direction of the chief executive of the evidence given at the hearing (if any) before the chief executive;
@@ -1535,7 +1531,7 @@ that has been confirmed or varied by a benefits review committee under [section 
 
 (7) As soon as conveniently may be after the receipt of any appeal, the Appeal Authority shall, unless it considers that the appeal can be properly determined without a hearing, fix a time and place for the hearing of the appeal, and shall give not less than 10 clear days' notice thereof to the appellant and to the chief executive.
 
-(8) At the hearing of any appeal the chief executive may be represented by counsel or by an officer of the Department and any other party may appear and act personally or by counsel or any duly authorised representative.
+(8) At the hearing of any appeal the chief executive may be represented by counsel or by an officer of the department and any other party may appear and act personally or by counsel or any duly authorised representative.
 
 (9) Proceedings before the Authority shall not be held bad for want of form.
 
@@ -1555,6 +1551,12 @@ that has been confirmed or varied by a benefits review committee under [section 
 - Section 12K(1C)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(8): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(11): amended, on 17 September 1997, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 
 </details>
@@ -1567,9 +1569,8 @@ If the Appeal Authority requests an appellant to appear before it and the appell
 
 <details><summary>Amendment history</summary>
 
-- Section 12L: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12L: words replaced, on 23 June 1987, pursuant to [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 12L: words replaced, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12L: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12L: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -1590,20 +1591,21 @@ If the Appeal Authority requests an appellant to appear before it and the appell
 
 (5) In the exercise of its powers under this section the Authority may receive as evidence any statement, document, information, or matter which in the opinion of the Authority may assist it to deal with the matters before it, whether or not the same would be admissible in a court of law.
 
-(6) The Authority shall, within the scope of its jurisdiction, be deemed to be a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and subject to the provisions of this Act, all the provisions of the Act, except [sections 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140), [10](../1908/25-commissions-of-inquiry-act-1908.md#DLM139170), [11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172), and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174), shall apply accordingly.
+(6) The Authority shall, within the scope of its jurisdiction, be deemed to be a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and subject to the provisions of this Act, all the provisions of the Act, except [sections 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140), [10](../1908/25-commissions-of-inquiry-act-1908.md#DLM139170), [11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172), and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174), shall apply accordingly.
 
 (7) Subject to subsection (2) of [section 12I](#DLM360960), in the determination of any appeal the Authority may confirm, modify, or reverse the decision or determination appealed against.
 
-(8) Notwithstanding the provisions of subsection (7) , the Authority may refer to the chief executive for further consideration, the whole or any part of the matter to which an appeal relates, and where any matter is so referred the Authority shall advise the chief executive of its reasons for so doing and shall give such directions as it thinks just as to the rehearing or reconsideration or otherwise of the whole or any part of the matter that is so referred.
+(8) Notwithstanding the provisions of subsection (7), the Authority may refer to the chief executive for further consideration, the whole or any part of the matter to which an appeal relates, and where any matter is so referred the Authority shall advise the chief executive of its reasons for so doing and shall give such directions as it thinks just as to the rehearing or reconsideration or otherwise of the whole or any part of the matter that is so referred.
 
 <details><summary>Amendment history</summary>
 
-- Section 12M: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12M(1)(a): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(1)(b): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(2): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(4): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(8): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12M(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(8): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -1611,9 +1613,9 @@ If the Appeal Authority requests an appellant to appear before it and the appell
 
 #### 12N Sittings of Appeal Authority
 
-(1) The presence of the Chairman and one other member shall be necessary to constitute a sitting of the Authority.
+(1) The presence of the chairman and 1 other member shall be necessary to constitute a sitting of the Authority.
 
-(2) The decision of a majority of the members present at a sitting of the Authority shall be the decision of the Authority. If the said members are equally divided in opinion, the decision of the Chairman shall be the decision of the Authority.
+(2) The decision of a majority of the members present at a sitting of the Authority shall be the decision of the Authority. If the said members are equally divided in opinion, the decision of the chairman shall be the decision of the Authority.
 
 (3) Every sitting of the Authority shall be held in private and in such place as it considers convenient having regard to the nature of the matters to be decided:
 
@@ -1625,7 +1627,7 @@ provided that the Authority may, in any case if it considers that the interests 
 
 <details><summary>Amendment history</summary>
 
-- Section 12N: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12N: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 
 </details>
 
@@ -1639,13 +1641,13 @@ provided that the Authority may, in any case if it considers that the interests 
 
 (3) The amount of costs awarded shall be stated in the order.
 
-(4) Where under this section an award of costs is made and any sum remains unpaid, the person in whose favour the award or order was made may obtain from the Secretary of the Authority a certificate under seal of the sum awarded. When any such certificate is filed in a District Court it may be enforced as to the amount specified therein that is still owing as if it were a judgment of that Court.
+(4) Where under this section an award of costs is made and any sum remains unpaid, the person in whose favour the award or order was made may obtain from the Secretary of the Authority a certificate under seal of the sum awarded. When any such certificate is filed in a District Court it may be enforced as to the amount specified therein that is still owing as if it were a judgment of that court.
 
 <details><summary>Amendment history</summary>
 
-- Section 12O: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12O(1): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12O: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12O(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12O(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1653,11 +1655,11 @@ provided that the Authority may, in any case if it considers that the interests 
 
 #### 12OA Costs incurred by Authority
 
-Where an appeal is allowed in whole or in part the Authority, if it considers it appropriate, may require the Department to pay a sum fixed by the Authority to cover all or part of the costs incurred by the Authority in hearing and determining the appeal.
+Where an appeal is allowed in whole or in part the Authority, if it considers it appropriate, may require the department to pay a sum fixed by the Authority to cover all or part of the costs incurred by the Authority in hearing and determining the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 12OA: inserted, on 23 March 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 12OA: inserted, on 23 March 1989, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
 
 </details>
 
@@ -1669,8 +1671,8 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 <details><summary>Amendment history</summary>
 
-- Section 12P: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12P: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12P: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12P: amended, on 1 October 1998, b [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -1678,7 +1680,7 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 #### 12Q Appeals to High Court on questions of law only
 
-(1) Where any party to any proceedings before the Authority is dissatisfied with any determination of the Authority as being erroneous in point of law, he may appeal to the High Court by way of case stated for the opinion of the Court on a question of law only.
+(1) Where any party to any proceedings before the Authority is dissatisfied with any determination of the Authority as being erroneous in point of law, he may appeal to the High Court by way of case stated for the opinion of the court on a question of law only.
 
 (2) *\[Repealed\]*
 
@@ -1694,17 +1696,17 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 (8) If within 14 days after the lodging of the notice of appeal, or within such time as may be allowed, the appellant does not lodge a case pursuant to subsection (4), the Chairman of the Authority may certify that the appeal has not been prosecuted.
 
-(9) The Court or a Judge thereof may in its or his discretion, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal or the stating of any case.
+(9) The court or a Judge thereof may in its or his discretion, on the application of the appellant or intending appellant extend any time prescribed or allowed under this section for the lodging of a notice of appeal or the stating of any case.
 
-(10) Subject to the provisions of this section, the case shall be dealt with in accordance with rules of Court.
+(10) Subject to the provisions of this section, the case shall be dealt with in accordance with rules of court.
 
 <details><summary>Amendment history</summary>
 
-- Section 12Q: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12Q heading: amended, on 1 April 1980, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12Q(1): amended, on 1 April 1980, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12Q(2): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60)
-- Section 12Q(6): amended, on 1 April 1980, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12Q heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(2): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 12Q(6): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1716,7 +1718,8 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 <details><summary>Amendment history</summary>
 
-- Section 12R: inserted, on 1 May 1974, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12R: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12R: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -1736,13 +1739,19 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 ### National superannuation
 
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 9 February 1977, by section 4(1) of the Social Security Amendment Act 1976 (1976 No 40).
+
+</details>
+
 <a id="DLM361037"></a>
 
-#### 13 National Superannuation
+#### 13 National superannuation
 
 <details><summary>Amendment history</summary>
 
-- Sections 13: repealed, on 1 April 1990, by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 13: repealed, on 1 April 1990, by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
 </details>
 
@@ -1750,11 +1759,11 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 <a id="DLM361040"></a>
 
-#### 14 Residential qualifications for national superannuation
+#### 14 Residential qualification for national superannuation
 
 <details><summary>Amendment history</summary>
 
-- Sections 14: repealed, on 1 April 1990, by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 14: repealed, on 1 April 1990, by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
 </details>
 
@@ -1766,7 +1775,7 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 <details><summary>Amendment history</summary>
 
-- Sections 15: repealed, on 1 April 1990, by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 15: repealed, on 1 April 1990, by [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
 </details>
 
@@ -1778,7 +1787,7 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 <details><summary>Amendment history</summary>
 
-- Section 16: repealed, on 1 April 1989, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 16: repealed, on 1 April 1989, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
 
 </details>
 
@@ -1802,7 +1811,7 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 <details><summary>Amendment history</summary>
 
-- Section 18: repealed, on 28 September 1982 by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
+- Section 18: repealed, on 28 September 1982, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
 
 </details>
 
@@ -1843,7 +1852,7 @@ The provisions of [section 144](../1957/87-summary-proceedings-act-1957.md#DLM31
 - (a) every widow who is the mother of 1 or more dependent children; and
 - (b) every widow (not being a widow to whom paragraph (a) applies) who satisfies the following conditions, namely:
   - (i) that she has had 1 or more children; and
-  - (ii) that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 15 years, or, in the alternative, that the aggregate of the periods of the duration of her marriage or marriages and any subsequent period during which she had the care and control of at least one of her children under 16 years of age was not less than 15 years; and
+  - (ii) that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 15 years, or, in the alternative, that the aggregate of the periods of the duration of her marriage or marriages and any subsequent period during which she had the care and control of at least 1 of her children under 16 years of age was not less than 15 years; and
 - (c) every widow who, on the expiration of not less than 5 years after the date of her marriage, became a widow after she had attained the age of 50 years; and
 - (d) every widow (not being a widow to whom paragraph (c) applies) who satisfies all of the following conditions, namely:
   - (i) that she is not less than 50 years of age;
@@ -1895,17 +1904,16 @@ shall be entitled to receive a widow's benefit under this Act.
 - Section 21(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 21(1)(a): amended, on 1 January 1984, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) of the Social Security Amendment Act 1983 (1983 No 138).
 - Section 21(2): replaced, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(2A): replaced, on 10 March 2003, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2A): replaced, on 10 March 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2B): repealed, on 10 March 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2C): repealed, on 10 March 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2D): repealed, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 21(3): repealed, on 2 July 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 21(4): repealed, on 2 July 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(5): repealed, on 1 April 1990, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) 1990 (1990 No 26).
-- Section 21(6): amended by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 21(5): repealed, on 1 April 1990, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 21(6): replaced, on 2 July 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(7): repealed, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 21(8): repealed, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 21(7): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 21(8): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -1915,7 +1923,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 22: repealed, on 14 November 1973, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 22: repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 
 </details>
 
@@ -1927,7 +1935,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 23: repealed, on 14 November 1973, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 23: repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 
 </details>
 
@@ -1945,10 +1953,10 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1): amended, on 1 February 1999, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 24: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 24(2): repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 24(3): repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 24: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 24: amended, on 1 February 1999, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -1958,7 +1966,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 25:repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 25: repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 
 </details>
 
@@ -1970,7 +1978,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 26: repealed, on 14 November 1973, by[section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) Social Security Amendment Act 1973 (1973 No 34).
+- Section 26: repealed, on 14 November 1973, by[section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 
 </details>
 
@@ -1978,7 +1986,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <a id="DLM361205"></a>
 
-#### 27 Continuation of benefit when benefit ceases to be payable in respect of children
+#### 27 Continuation of widow's benefit when benefit ceases to be payable in respect of children
 
 <details><summary>Amendment history</summary>
 
@@ -2027,7 +2035,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 (1) In this section the term **applicant** means—
 
-- (a) a woman who is the mother of one or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, her spouse or partner:
+- (a) a woman who is the mother of 1 or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, her spouse or partner:
 - (b) a single woman who is the mother of 1 or more dependent children:
 - (c) a woman whose marriage or civil union has been dissolved, and who is the mother of 1 or more dependent children:
 - (d) *\[Repealed\]*
@@ -2069,7 +2077,6 @@ shall be entitled to receive a widow's benefit under this Act.
 <details><summary>Amendment history</summary>
 
 - Section 27B: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27B(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(1)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(1)(b): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(1)(c): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -2080,9 +2087,11 @@ shall be entitled to receive a widow's benefit under this Act.
 - Section 27B(1)(e)(iii): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 27B(1)(ea): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 27B(1)(f): replaced, on 23 June 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27B(2): replaced, on 23 June 1987 by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27B(2): replaced, on 23 June 1987, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27B(2): amended, on 1 October 1998, b [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Subsection Section 27B(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 27B(2)(aa): inserted, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27B(2)(a): replaced, on 1 August 1991, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 27B(2)(a)(i): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(2)(c): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(2A): replaced, on 27 September 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -2115,7 +2124,7 @@ only 1 parent shall be entitled to a domestic purposes benefit in respect of the
 
 (3) This section shall not apply where each parent has become the principal caregiver in respect of at least 1 child under 1 or more orders made by a court of competent jurisdiction, and about the role of providing day-to-day care for children.
 
-(4) This section shall apply only to a person who applies for a domestic purposes benefit on or after 1 October 1991, or where the Department was not notified before 1 October 1991 that each parent was the principal caregiver in respect of 1 or more of the children.
+(4) This section shall apply only to a person who applies for a domestic purposes benefit on or after 1 October 1991, or where the department was not notified before 1 October 1991 that each parent was the principal caregiver in respect of 1 or more of the children.
 
 (5) In this section, **child** means a dependent child of the parents—
 
@@ -2124,7 +2133,9 @@ only 1 parent shall be entitled to a domestic purposes benefit in respect of the
 
 <details><summary>Amendment history</summary>
 
-- Section 27BA: inserted, on 1 October 1991 by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 27BA: inserted, on 1 October 1991, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 27BA(2)(b): amended, on 1 October 1998, b [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27BA(2)(c): amended, on 1 October 1998, b [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 27BA(3): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 27BA(5): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27BA(5)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -2139,7 +2150,7 @@ only 1 parent shall be entitled to a domestic purposes benefit in respect of the
 
 **marriage** includes a relationship in the nature of marriage although the 2 parties to the relationship are not legally married
 
-**relative** in relation to any person (**person A**) means any of the following
+**relative** in relation to any person (**person A**) means any of the following:
 
 - (a) a parent or step-parent of person A:
 - (b) a child of person A or a stepchild of person A who is over the age of 16 years:
@@ -2151,7 +2162,7 @@ only 1 parent shall be entitled to a domestic purposes benefit in respect of the
 
 **woman alone** means a woman who has never been married, in a civil union, or in a de facto relationship, or who has lost the support of her spouse or partner.
 
-(2) The Minister may from time to time, by notice in the *Gazette*, amend the definition of the term **relative** in subsection (1) by—
+(2) The Minister may from time to time, by notice in the *Gazette*, amend the definition of the term relative in subsection (1) by—
 
 - (a) inserting any other class of relative:
 - (b) omitting any class of relative—
@@ -2160,8 +2171,8 @@ and every such notice shall have effect according to its tenor.
 
 (3) Subject to the provisions of this Act, a woman alone with no dependent children shall be entitled to receive a domestic purposes benefit if—
 
-- (a) she has had the care and control of one or more dependent children for not less than 15 years and ceased to have the care and control of such child or children after she had attained the age of 50 years; or
-- (b) she has had one or more children and the aggregate of the periods during which she was married or in a civil union or in a de facto relationship and any subsequent period during which she had the care and control of at least one of her dependent children was not less than 15 years, and she ceased to have the care and control of such a child after she had attained the age of 50 years; or
+- (a) she has had the care and control of 1 or more dependent children for not less than 15 years and ceased to have the care and control of such child or children after she had attained the age of 50 years; or
+- (b) she has had 1 or more children and the aggregate of the periods during which she was married or in a civil union or in a de facto relationship and any subsequent period during which she had the care and control of at least one of her dependent children was not less than 15 years, and she ceased to have the care and control of such a child after she had attained the age of 50 years; or
 - (c) she was married or in a civil union or in a de facto relationship for not less than 5 years and lost the support of her spouse or partner after she had attained the age of 50 years; or
 - (d) she had the responsibility for the full-time care and attention of an incapacitated relative for not less than 5 years and ceased to have responsibility for the said relative after she had attained the age of 50 years.
 
@@ -2181,14 +2192,12 @@ and every such notice shall have effect according to its tenor.
 - Section 27C(1) **relative** paragraph (g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(1) **relative** paragraph (h): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(1) **woman alone**: replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3): replaced, on 23 December 1977, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
+- Section 27C(3): replaced, on 1 April 1978, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 27C(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27C(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27C(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(c): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3)(c): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27C(3)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(4): replaced, on 10 March 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 27C(5): repealed, on 10 March 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 27C(6): repealed, on 10 March 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
@@ -2203,7 +2212,6 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27D: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 27D: replaced, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
@@ -2234,11 +2242,11 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <a id="DLM361308"></a>
 
-#### 27G Domestic purposes benefits for care at home of sick or infirm
+#### 27G Domestic purposes benefits for care at home of the sick or infirm
 
-(1) In this section, **patient** means any sick or infirm person receiving the full time care and attention of an applicant for a domestic purposes benefit.
+(1) In this section, **patient** means any sick or infirm person receiving the full-time care and attention of an applicant for a domestic purposes benefit.
 
-(2) Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in [section 74AA](#DLM363796) is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
+(2) Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in [section 74AA](#DLM363796) is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full-time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
 
 - (a) hospital care, rest home care, or residential disability care, within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
 - (b) care of the kind referred to in [section 141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029) of the Children, Young Persons, and Their Families Act 1989; or
@@ -2259,9 +2267,10 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 - Section 27G: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 27G(2): replaced, on 2 July 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 27G(2A): inserted, on 2 July 2007, by[section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27G(3): amended, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27G(3): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27G(3): amended, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 27G(3): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 27G(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27G(3): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27G(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 27G(4A): inserted, on 1 April 1997, by section 8 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 27G(5): repealed, on 1 April 1990, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
@@ -2282,15 +2291,17 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 <details><summary>Amendment history</summary>
 
 - Section 27H: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27H(1): replaced,, on 23 June 1987, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27H(1): amended, on 25 July 1990, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
-- Section 27H(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 27H(1): replaced, on 23 June 1987, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 27H(1): amended, on 1 February 1999, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 27H(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 27H(1): amended, on 25 July 1990, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 27H(1A): repealed, on 25 July 1990, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 27H(1B): inserted, on 23 June 1987, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 27H(1B): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27H(2): amendedon, 1 November 1976, by section 6(1)(a) and (b) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 27H(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27H(2): amended, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27H(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27H(2): amended, on 9 February 1977, by section 6(1)(a) of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 27H(2): amended, on 1 November 1976, by section 6(1)(b) of the Social Security Amendment Act 1976 (1976 No 40).
 
 </details>
 
@@ -2298,8 +2309,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Heading : inserted, on 1 April 1981, by section 7 of the Social Security Amendment Act 1980 (1980 No 157).
-- Heading : repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2309,7 +2319,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27I: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27I: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2321,7 +2331,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27J: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27J: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2329,11 +2339,11 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <a id="DLM361373"></a>
 
-#### 27K Liable Parent to contribute towards cost of benefit and child supplement
+#### 27K Liable parent to contribute towards cost of benefit and child supplement
 
 <details><summary>Amendment history</summary>
 
-- Section 27K: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27K: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2345,7 +2355,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27L: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27L: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2357,7 +2367,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27M: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27M: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2369,7 +2379,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27N: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27N: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2381,7 +2391,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27O: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27O: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2393,7 +2403,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27P: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27P: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2405,7 +2415,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27Q: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27Q: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2413,11 +2423,11 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <a id="DLM361527"></a>
 
-#### 27R Hearing of objection by Court
+#### 27R Hearing of objection by court
 
 <details><summary>Amendment history</summary>
 
-- Section 27R: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27R: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2425,11 +2435,11 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <a id="DLM361532"></a>
 
-#### 27S Findings of Court
+#### 27S Findings of court
 
 <details><summary>Amendment history</summary>
 
-- Section 27S: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27S: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2437,11 +2447,11 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <a id="DLM361540"></a>
 
-#### 27T Appeal from decisions of Courts
+#### 27T Appeal from decisions of courts
 
 <details><summary>Amendment history</summary>
 
-- Section 27T: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27T: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2453,7 +2463,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27U: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27U: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2465,7 +2475,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27V: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27V: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2477,7 +2487,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27W: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27W: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2489,7 +2499,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27X: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27X: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2501,7 +2511,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27Y: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27Y: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2513,7 +2523,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27Z: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27Z: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2525,7 +2535,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZA: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZA: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2537,7 +2547,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZB: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZB: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2549,7 +2559,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZC: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZC: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2561,7 +2571,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZD: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZD: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2573,7 +2583,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZE: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZE: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2585,7 +2595,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZF: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZF: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2597,7 +2607,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZG: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZG: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2609,7 +2619,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZH: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZH: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2621,7 +2631,7 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 <details><summary>Amendment history</summary>
 
-- Section 27ZI: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 27ZI: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 </details>
 
@@ -2677,6 +2687,7 @@ The rate of the orphan's benefit and the rate of the unsupported child's benefit
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 1 October 1990, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 29A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -2698,14 +2709,23 @@ The rate of the orphan's benefit and the rate of the unsupported child's benefit
 
 Every orphan's benefit and every unsupported child's benefit shall, as the chief executive determines, be paid to the person having the care and control of the child, or to some other reputable person, and shall be applied towards the maintenance or education of the child or otherwise for his benefit.
 
+1938 No 7 s 26(5)
+
 <details><summary>Amendment history</summary>
 
-- Section 31: amended, on 23 June 1987, by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 31: amended, on 1 October 1990, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment (No 2) Act 1990 (1990 No 74).
+- Section 31 heading: amended, on 1 October 1990, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 31: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 31: amended, on 1 October 1990, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 
 </details>
 
 ### Family benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 1991, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+
+</details>
 
 <a id="DLM361628"></a>
 
@@ -2725,7 +2745,7 @@ Every orphan's benefit and every unsupported child's benefit shall, as the chief
 
 <details><summary>Amendment history</summary>
 
-- Section 33 : repealed, on 1 April 1991, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 33: repealed, on 1 April 1991, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 
 </details>
 
@@ -2815,13 +2835,13 @@ Every orphan's benefit and every unsupported child's benefit shall, as the chief
 
 #### 39A Child disability allowance
 
-(1) For the purposes of this section and of sections [39B to 39F](#DLM361667), **child with a serious disability** means a dependent child who—
+(1) For the purposes of this section and of [sections 39B to 39F](#DLM361667), **child with a serious disability** means a dependent child who—
 
 - (a) has a physical or mental disability;
 - (b) because of that disability needs constant care and attention; and
 - (c) is likely to need such care and attention permanently or for a period exceeding 12 months.
 
-(2) in determining for the purposes of subsection (1)(b) whether a child with a serious disability needs constant care and attention the chief executive shall consider whether the child requires—
+(2) In determining for the purposes of subsection (1)(b) whether a child with a serious disability needs constant care and attention the chief executive shall consider whether the child requires—
 
 - (a) from another person, frequent attention in connection with his bodily functions; or
 - (b) attention and supervision substantially in excess of that normally required by a child of the same age and sex; or
@@ -2835,11 +2855,14 @@ Every orphan's benefit and every unsupported child's benefit shall, as the chief
 <details><summary>Amendment history</summary>
 
 - Section 39A: inserted, on 18 October 1978, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 39A(1): amended, on 1 April 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39A heading: amended, on 1 September 1998, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39A(1): amended, on 1 September 1998, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(1): amended, on 1 April 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 39A(2): amended, on 1 September 1998, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 39A(3): amended, on 1 September 1998, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Subsection Section 39A(3): amended, on 1 September 1998, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(3): amended, on 1 September 1998, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -2852,6 +2875,7 @@ The rate of a child disability allowance granted under [section 39A](#DLM361659)
 <details><summary>Amendment history</summary>
 
 - Section 39B: inserted, on 18 October 1978, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 39B heading: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39B: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
@@ -2867,7 +2891,11 @@ The rate of a child disability allowance granted under [section 39A](#DLM361659)
 <details><summary>Amendment history</summary>
 
 - Section 39C: inserted, on 18 October 1978, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 39C: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39C(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 39C(1): amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39C(1): amended, on 1 September 1998, by [section 12(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39C(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 39C(2): amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -2879,15 +2907,18 @@ A child disability allowance shall not be payable under this Act in addition to�
 
 - (a) any benefit which is granted to the child under this Act, apart from an unsupported child's benefit or an orphan's benefit or a disability allowance:
 - (b) any pension or allowance which is granted to the child under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), apart from a child's war pension or a war orphan's pension:
-- (c) weekly compensation within the meaning of [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 that is payable to the child.
+- (c) weekly compensation within the meaning of [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001 that is payable to the child.
 
 <details><summary>Amendment history</summary>
 
 - Section 39D: inserted, on 18 October 1978, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 39D(a): amended, on 1 April 1991, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 39D: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39D heading: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39D: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 39D(c): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 39D: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39D(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39D(a): amended, on 1 April 1991, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39D(c): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 39D(c): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -2899,8 +2930,9 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 <details><summary>Amendment history</summary>
 
-- Section 39E: inserted, on 18 October 1978, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 39E: replaced, on 1 April 1991, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39E heading: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39E: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 39E: amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
@@ -2926,8 +2958,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 <details><summary>Amendment history</summary>
 
-- First section 39F: repealed, on 1 October 1986, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-- Second section 39F: inserted, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39F: replaced, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -2962,7 +2993,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 40(1AA): inserted, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 40(1)(aa): inserted, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 40(3A): inserted, on 1 July 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 40(6): inserted, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
@@ -2988,7 +3019,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 (2) Despite [Schedule 6](#DLM366525), where a person who is married or in a civil union or in a de facto relationship (other than a person who has been means assessed under [Part 4](#DLM366044)) is receiving long-term residential care in a hospital or rest home because he or she has a psychiatric, intellectual, physical, or sensory disability,—
 
-- (a) the rate of invalid's benefit payable to the person receiving those services is one-half of the appropriate rate specified in that Schedule; and
+- (a) the rate of invalid's benefit payable to the person receiving those services is one-half of the appropriate rate specified in that schedule; and
 - (b) the rate of invalid's benefit payable to that person's spouse or partner (being a spouse or partner who is not receiving long-term residential care in a hospital or rest home) is the appropriate rate of an invalid's benefit that would be payable under this Act if he or she was entitled to that benefit in his or her own right and was single,—
 
 and [section 83](#DLM364464) does not apply to either rate of benefit.
@@ -2999,10 +3030,9 @@ and [section 83](#DLM364464) does not apply to either rate of benefit.
 
 - Section 42(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 42(2): inserted, on 1 July 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 42(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42(2): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 42(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42(2): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42(2)(b): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 
@@ -3024,7 +3054,6 @@ and [section 83](#DLM364464) does not apply to either rate of benefit.
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 1 February 1999, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 42A: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42A(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42A(2): replaced, on 24 September 2007, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
@@ -3057,8 +3086,6 @@ provided that an allowance shall not be granted under this section of such an am
 (3) A certificate given under this section must state the grounds upon which the opinion is founded.
 
 (4) A certificate given under this section must, in the case of doubt referred to in subsection (2), and may, in any other case, indicate a date for review of the permanency, severity, or both, of the applicant's or beneficiary's sickness, injury, or disability.
-
-1938 No 7 s 38
 
 <details><summary>Amendment history</summary>
 
@@ -3217,15 +3244,15 @@ provided that an allowance shall not be granted under this section of such an am
 
 (1) If—
 
-- (a) any claim for a child disability allowance is declined on the grounds that the child is not a child with a **serious disability** within the meaning of subsections (1) and (2) of [section 39A](#DLM361659), or if any such allowance is cancelled on those grounds; or
+- (a) any claim for a child disability allowance is declined on the grounds that the child is not a child with a serious disability within the meaning of subsections (1) and (2) of [section 39A](#DLM361659), or if any such allowance is cancelled on those grounds; or
 - (b) any claim for an invalid's benefit is declined on medical grounds or any such benefit is cancelled on medical grounds; or
 - (ba) any claim for a sickness benefit is declined on medical grounds or on grounds relating to a person's capacity for work, or a person's sickness benefit is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
 - (bab) under [section 54DA(1)](#DLM3775306), the chief executive requires a sickness beneficiary to comply with the work test; or
-- (bac) under [section 54DA(3)](#DLM3775306), the chief executive confirms a requirement under [section 54DA(1)](#DLM3775306) (that a sickness beneficiary complies with the work test); or
+- (bac) under [section 54DA(3)](#DLM3775306), the chief executive confirms a requirement under section 54DA(1) (that a sickness beneficiary complies with the work test); or
 - (bb) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (da) under [section 60Q(7)](#DLM362513), the chief executive refuses to exempt a person receiving an invalid's benefit from the application of [section 60Q](#DLM362513); or
+- (da) under [section 60Q(7)](#DLM362513), the chief executive refuses to exempt a person receiving an invalid's benefit from the application of section 60Q; or
 - (e) any claim for a veteran's pension under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, on the grounds of the applicant's mental or physical infirmity, is declined, or any such pension is cancelled on those grounds—
 
 the applicant or beneficiary shall, at any time within 3 months after the decision of the chief executive has been communicated to that person or (if the Board considers there is good reason for the delay) within such further period as the Board may allow on application made either before or after the expiration of that period of 3 months, have a right of appeal to a Board.
@@ -3245,14 +3272,16 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 1 October 1986, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-- Section 53A: amended, on 23 June 1987, by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 53A(1): amended, on 17 September 1997, by [section 10(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 53A(1): amended, on 17 September 1997, by [section 10(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 53A heading: amended, on 1 July 1993, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 53A(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 53A(1): amended, on 1 September 1998, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 53A(1): amended, on 17 September 1997, by [section 10(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 53A: amended, on 23 June 1987, by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 53A(1)(a): amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1)(a): amended, on 1 September 1998, by [section 12(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A (1)(ba): replaced, on 1 October 1998, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A(1)(ba): amended, on 1 July 2001, by [section 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 53A (1)(ba): replaced, on 1 October 1998, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 53A(1)(ba): amended, on 1 July 2001, by [section 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 53A(1)(ba): amended, on 1 July 2001, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(bab): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 53A(1)(bac): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 53A(1)(bb): repealed, on 8 March 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -3262,6 +3291,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - Section 53A(1)(e): inserted, on 17 September 1997, by[section 10(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 53A(1)(e): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 53A(1A): inserted, on 1 September 1998, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 53A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 53A(3): replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -3300,8 +3330,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 
 <details><summary>Amendment history</summary>
 
-- Section 54: repealed, on 1 October 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- A New section 54: inserted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- A Section 54: substituted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 54(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54(2)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54(3): replaced, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -3320,15 +3349,14 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - (b) the person is not qualified to receive any other benefit; and
 - (c) the person is unable to earn sufficient income to support the person and his or her spouse or partner and any dependent children.
 
-(2) The chief executive may grant a sickness benefit under [section 54](#DLM361900) to a person who, if the person met the criteria in [section 54(2)](#DLM361900), would be eligible under subsection (1) to be granted a sickness benefit, but only if the person—
+(2) The chief executive may grant a sickness benefit under [section 54](#DLM361900) to a person who, if the person met the criteria in [section 54(2)](#DLM361900), would be eligible under subsection (1) of this section to be granted a sickness benefit, but only if the person—
 
 - (a) is single and aged 16 or 17; and
 - (b) is either pregnant or undergoing treatment in a rehabilitation programme recognised by the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Section 54A: repealed, on 1 January 1984, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) of the Social Security Amendment Act 1983 (1983 No 138).
-- New section 54A: inserted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54A: substituted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 54A(1)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54A(2)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
@@ -3379,7 +3407,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 
 <a id="DLM361925"></a>
 
-#### 54D Rates of sickness benefit
+#### 54D Rates of sickness benefits
 
 (1) A sickness benefit must be paid to a sickness beneficiary at the appropriate rate in [Schedule 9](#DLM366597).
 
@@ -3509,6 +3537,12 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 ### Unemployment benefits
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1998, pursuant to [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+
+</details>
+
 <a id="DLM361955"></a>
 
 #### 58 Unemployment benefits
@@ -3549,7 +3583,7 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Heading: repealed, on 1 October 1998, pursuant to [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -3601,8 +3635,6 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 *\[Repealed\]*
 
-### Young job seeker's allowances
-
 <a id="DLM361999"></a>
 
 #### 60 Commencement of unemployment benefit, etc
@@ -3616,6 +3648,12 @@ From the time that payment of the sickness benefit commences, the spouse or part
 *\[Repealed\]*
 
 ### Training benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 1989, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+
+</details>
 
 <a id="DLM362107"></a>
 
@@ -3728,6 +3766,7 @@ From the time that payment of the sickness benefit commences, the spouse or part
 - Section 60F(3)(a): amended, on 1 July 2001, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 60F(3)(c): repealed, on 24 September 2007, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60F(5): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60F(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60F(6): replaced, on 1 October 1998, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
@@ -3762,10 +3801,12 @@ From the time that payment of the sickness benefit commences, the spouse or part
 <details><summary>Amendment history</summary>
 
 - Section 60FA: inserted, on 1 January 1998, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Heading to section 60FA: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60FA heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60FA(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60FA(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60FA(2)(ba): inserted, on 2 July 2007, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60FA(3)(b): amended, on 1 July 2001, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60FA(3)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -3806,6 +3847,7 @@ continues to be entitled to receive the benefit until 31 December of the year in
 
 - Section 60FC: inserted, on 1 January 1998, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 60FC(3)(b): amended, on 1 July 2001, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60FC(3)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -3831,7 +3873,7 @@ The rate of independent youth benefit payable to any beneficiary shall be the ap
 
 <details><summary>Amendment history</summary>
 
-- Sections 60D: inserted, on 1 October 1989, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 60G: inserted, on 1 December 1990, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 
 </details>
 
@@ -3839,18 +3881,13 @@ The rate of independent youth benefit payable to any beneficiary shall be the ap
 
 #### 60GAA Period for which independent youth benefit payable
 
-(1) An independent youth benefit is paid in respect of a 5-day working week.
-
-(2) The days of the week to be included in the working week of a person granted an independent youth benefit are determined by the chief executive after consultation with the beneficiary, but must not include—
-
-- (a) a Saturday except with the agreement of the beneficiary; or
-- (b) a Sunday.
-
 <details><summary>Amendment history</summary>
 
-- Section 60GAA: inserted, on 26 September 2002, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60GAA: repealed, on 2 July 2007, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM362173"></a>
 
@@ -3863,7 +3900,7 @@ The rate of independent youth benefit payable to any beneficiary shall be the ap
 - (a) when required by the chief executive, to participate, for at least 30 hours a week and not more than 40 hours a week, in any approved activities; or
 - (b) when required by the chief executive, to be available for, and take reasonable steps to obtain, full-time employment, to the satisfaction of the chief executive.
 
-(3) The obligations of a person granted an independent youth benefit on the grounds stated in [section 60F(6)](#DLM362133) are to participate when required by the chief executive in at least one approved activity (being an educational, training, or developmental activity) for at least 3 hours a week.
+(3) The obligations of a person granted an independent youth benefit on the grounds stated in [section 60F(6)](#DLM362133) are to participate when required by the chief executive in at least 1 approved activity (being an educational, training, or developmental activity) for at least 3 hours a week.
 
 (4) A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in [section 115A](#DLM365390).
 
@@ -3877,7 +3914,7 @@ The rate of independent youth benefit payable to any beneficiary shall be the ap
 - (d) attending and participating in skills training; or
 - (e) a combination of any of the activities described in paragraphs (a) to (d)
 
-**work-focused activity** means any of the following
+**work-focused activity** means any of the following:
 
 - (a) attending and participating in an employment-related seminar provided by the department, or by any other person approved by the chief executive for the purpose:
 - (b) attending and participating in an interview for an opportunity of suitable employment to which the person concerned is referred by the chief executive:
@@ -3922,7 +3959,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60GA: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60GA: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -3971,7 +4008,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 (6) If this section applies because of misconduct—
 
-- (a) the chief executive may, in his or her discretion, decide not to apply subsection (4) of this section to the person; or
+- (a) the chief executive may, in his or her discretion, decide not to apply subsection (4) to the person; or
 - (b) the chief executive may pay the benefit, or the benefit without the reduction, on the condition that the person will repay the amount to which he or she would not be entitled but for this paragraph, if—
   - (i) a court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
   - (ii) the chief executive, in his or her discretion, so directs.
@@ -3985,12 +4022,19 @@ The chief executive must take reasonable and appropriate steps to make every per
 - Section 60H(1) **employment** paragraph (c): replaced, on 1 July 2001, by [section 15(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 60H(1) **rate of the benefit**: repealed, on 1 October 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(1) **regular**: repealed, on 1 October 1998, by [section 29(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(1) **scheme**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(2): replaced, on 1 October 1998, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(2)(ab): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60H(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 60H(4) and (5): replaced, on 1 October 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60H(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H(4): replaced, on 1 October 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60H(5): replaced, on 1 October 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60H(6)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H(6)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H(6)(b)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(7): amended, on 26 September 2002, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60H(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -4000,10 +4044,10 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 (1) The chief executive may request a person to whom this section applies—
 
-- (a) to participate in one mandatory interview each year until the person is required to comply with the work test; and
-- (b) to participate in one activity under subsection (2)(b), but only in the year before the date that the person's youngest dependent child attains the particular age giving rise to an obligation on that person to comply with the work test.
+- (a) to participate in 1 mandatory interview each year until the person is required to comply with the work test; and
+- (b) to participate in 1 activity under subsection (2)(b), but only in the year before the date that the person's youngest dependent child attains the particular age giving rise to an obligation on that person to comply with the work test.
 
-(2) A work preparation exercise is either or both of the following:
+(2) A **work preparation exercise** is either or both of the following:
 
 - (a) a mandatory interview by or on behalf of the chief executive:
 - (b) an activity, set by the chief executive, for the purpose of preparing a person for employment.
@@ -4026,7 +4070,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60HB: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60HB: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4038,7 +4082,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60HC: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60HC: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4062,7 +4106,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60HD: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60HD: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4074,7 +4118,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60HE: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60HE: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4086,7 +4130,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60HF: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60HF: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4098,7 +4142,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60I: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60I: repealed, on 1 April 1997, by section 19 of the Social Security Amendment Act 1996 (1996 No 20).
 
 </details>
 
@@ -4110,7 +4154,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60J: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60J: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4122,7 +4166,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60JA: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60JA: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4134,7 +4178,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60JB: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60JB: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4146,7 +4190,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60JC: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60JC: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4158,7 +4202,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60K: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60K: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4170,7 +4214,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 60KA: repealed, on 1 October 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60KA: repealed, on 1 October 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 </details>
 
@@ -4223,21 +4267,21 @@ In [sections 60P to 60Z](#DLM362511), unless the context otherwise requires,—
 - (a) an officer of the department acting under a delegation from the chief executive; and
 - (b) a person authorised by the chief executive to act on behalf of the chief executive (except in [sections 60U to 60Y](#DLM362521))
 
-**employment plan** means a plan that—
+  **employment plan** means a plan that—
 
-- (a) has goals to assist the beneficiary to move towards employment:
-- (b) sets out a plan of action designed to meet the goals referred to in paragraph (a), including the activities that will be undertaken by the beneficiary to facilitate the achievement of those goals:
-- (c) includes a statement of the information the department will provide to assist the beneficiary to do 1 or more of the following:
-  - (i) achieve the goals referred to in paragraph (a):
-  - (ii) improve his or her employment capabilities:
-  - (iii) obtain employment:
-- (d) includes, if agreed to by the chief executive, a statement of the assistance that the department will provide to assist the beneficiary to do 1 or more of the things described in paragraph (c)(i) to (iii)
+  - (a) has goals to assist the beneficiary to move towards employment:
+  - (b) sets out a plan of action designed to meet the goals referred to in paragraph (a), including the activities that will be undertaken by the beneficiary to facilitate the achievement of those goals:
+  - (c) includes a statement of the information the department will provide to assist the beneficiary to do 1 or more of the following:
+    - (i) achieve the goals referred to in paragraph (a):
+    - (ii) improve his or her employment capabilities:
+    - (iii) obtain employment:
+  - (d) includes, if agreed to by the chief executive, a statement of the assistance that the department will provide to assist the beneficiary to do 1 or more of the things described in paragraph (c)(i) to (iii).
 
 <details><summary>Amendment history</summary>
 
 - Section 60O: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 60O **employment plan**: inserted, on 27 September 2010, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 60O **personal development and employment plan**: repealed, on 27 September 2010, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60O **personal development and employment plan** or **plan**: repealed, on 27 September 2010, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -4254,7 +4298,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 
 <details><summary>Amendment history</summary>
 
-- Section 60P: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60P: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60P(a): amended, on 27 September 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60P(a): amended, on 24 September 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60P(ab): inserted, on 24 September 2007, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -4268,7 +4312,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 
 (1) The chief executive may, from time to time, require a person to whom this section applies—
 
-- (a) to attend and participate in one or more interviews with the chief executive for any or all of the following purposes:
+- (a) to attend and participate in 1 or more interviews with the chief executive for any or all of the following purposes:
   - (i) identifying the matters referred to in subsection (2):
   - (ii) carrying out any of the activities referred to in any of paragraphs (ab) to (d):
   - (iii) any other purpose related to either of those purposes:
@@ -4319,7 +4363,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 
 <details><summary>Amendment history</summary>
 
-- Section 60Q: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Q: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60Q heading: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(a): replaced, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(ab): inserted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -4333,6 +4377,8 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 - Section 60Q(1)(cb): inserted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(d): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3)(a): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(3)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(3)(c): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3A): inserted, on 24 September 2007, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(3A)(a): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3A)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4368,7 +4414,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 
 <details><summary>Amendment history</summary>
 
-- Section 60R: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60R: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60R heading: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60R(1): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60R(2): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4407,7 +4453,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 
 <details><summary>Amendment history</summary>
 
-- Section 60S: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60S: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60S heading: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60S heading: amended, on 24 September 2007, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60S(1): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4440,7 +4486,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60T: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60T: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60T heading: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60T: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60T(a): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4466,7 +4512,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 - (a) review the beneficiary's employment plan (if the beneficiary has one) to determine whether it is appropriate; and
 - (b) apply the procedure in [section 60V](#DLM362523).
 
-(3) For the purposes of this section and [sections 60V](#DLM362523) and [60W](#DLM362525), a beneficiary has a good and sufficient reason for failing to demonstrate commitment to achieving the goals set out in an employment plan if—
+(3) For the purposes of this section and [sections 60V](#DLM362523) and [60W](#DLM362525), a beneficiary has a **good and sufficient reason** for failing to demonstrate commitment to achieving the goals set out in an employment plan if—
 
 - (a) the undertaking by the beneficiary of any activities set out in the employment plan was dependent on the department taking any action or providing any assistance specified in the employment plan; and
 - (b) the department did not take that action or supply that assistance, or did not do so to the extent or in the manner specified in the employment plan.
@@ -4475,7 +4521,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60U: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60U: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60U heading: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60U(1)(ab): inserted, on 24 September 2007, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60U(1)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4503,7 +4549,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60V: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60V: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60V(3)(c): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
@@ -4521,7 +4567,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 (3) If the beneficiary does not comply with a requirement under subsection (1)(b) within the required period, the chief executive may consider the beneficiary has failed to demonstrate commitment to the goals in the beneficiary's employment plan unless, within the period, the beneficiary develops a new employment plan.
 
-(4) In this section, **specified activity** —
+(4) In this section, **specified activity**—
 
 - (a) means—
   - (i) an activity in the beneficiary's current employment plan; or
@@ -4530,7 +4576,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60W: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60W: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60W(1)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60W(3): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60W(4)(a)(i): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4557,7 +4603,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60X: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60X: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -4572,7 +4618,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 (1A) A reduction under subsection (1),—
 
-- (a) in the case of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit, that is payable at the rate for a person who is married or in a civil union or de facto relationship, applies to only half the benefit (but the beneficiary's spouse or partner is, subject to the appropriate Income Test applied at half its abatement rate, entitled to receive the other half of the benefit); and
+- (a) in the case of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit, that is payable at the rate for a person who is married or in a civil union or de facto relationship, applies to only half the benefit (but the beneficiary's spouse or partner is, subject to the appropriate income test applied at half its abatement rate, entitled to receive the other half of the benefit); and
 - (b) in any other case, applies to the whole of the benefit payable to the beneficiary.
 
 (2) A reduction under subsection (1) applies to the rate of benefit payable to the beneficiary after any abatement on account of income.
@@ -4588,10 +4634,9 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60Y: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Y: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60Y heading: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Y(1A): inserted, on 24 September 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Y(4)(b): inserted, on 24 September 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Y(4)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
@@ -4618,7 +4663,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 <details><summary>Amendment history</summary>
 
-- Section 60Z: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Z: inserted, on 10 March 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -4628,14 +4673,14 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 #### 61 Chief executive may grant emergency benefit in cases of hardship
 
-(1) The chief executive may, in the chief executive's discretion and subject to such conditions as it thinks fit to impose, grant an emergency benefit under this Act on account of hardship to any person who satisfies the following conditions, namely:
+(1) The chief executive may, in the chief executive's discretion and subject to such conditions as the chief executive thinks fit to impose, grant an emergency benefit under this Act on account of hardship to any person who satisfies the following conditions, namely:
 
 - (a) that by reason of age, or of physical or mental disability, or of domestic circumstances, or for any other reason, he is unable to earn a sufficient livelihood for himself and his dependants (if any); and
 - (b) that he is not qualified to be granted any benefit:
 
-provided that the chief executive may at any time, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or a an unemployment benefit or a sickness benefit:
+provided that the chief executive may at any time, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or an unemployment benefit or a sickness benefit:
 
-provided also that, where the chief executive is of the opinion that a person applying for or in receipt of an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or a an unemployment benefit or a sickness benefit should undergo a course of training in any occupation, or should submit himself for examination at any medical or psychological clinic, or should receive any medical or other treatment, or should undergo any course of training for the improvement of his physical or mental capacities, or should do any work required of him, or should take more adequate steps to secure suitable employment, the chief executive may, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or a an unemployment benefit or a sickness benefit; and in any such case the grant or continuance of the emergency benefit may be made subject to the condition that he shall comply with the requirements of the chief executive in respect of any such matters.
+provided also that, where the chief executive is of the opinion that a person applying for or in receipt of an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or an unemployment benefit or a sickness benefit should undergo a course of training in any occupation, or should submit himself for examination at any medical or psychological clinic, or should receive any medical or other treatment, or should undergo any course of training for the improvement of his physical or mental capacities, or should do any work required of him, or should take more adequate steps to secure suitable employment, the chief executive may, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or an unemployment benefit or a sickness benefit; and in any such case the grant or continuance of the emergency benefit may be made subject to the condition that he shall comply with the requirements of the chief executive in respect of any such matters.
 
 (1A) Where the chief executive is considering granting an emergency benefit on the grounds of hardship under subsection (1), the chief executive must first consider whether to grant a sickness benefit under [section 54A](#DLM361911) or an unemployment benefit under [section 90](#DLM365149) .
 
@@ -4652,13 +4697,18 @@ provided also that, where the chief executive is of the opinion that a person ap
 - Section 61(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1): amended, on 6 September 1971, by section 2(1) of the Social Security Amendment Act 1971 (1971 No 8).
-- Section 61(1)(b): amended, on 1 April 1991, by [section 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 61(1) first proviso : amended, on 1 April 1991, by [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 61(1) second proviso: further amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 61(1) first proviso: further amended, on 1 October 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61(1) second proviso: further amended, on 1 October 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1)(b): amended, on 1 March 1991, by [section 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 61(1) first proviso: amended, on 1 July 2001, by [section 15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(1) first proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61(1) first proviso: amended, on 1 April 1991, by [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 61(1) second proviso: amended, on 1 July 2001, by [section 15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(1) second proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61(1) second proviso: amended, on 1 October 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1) second proviso: amended, on 1 October 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1A): inserted, on 1 October 1998, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1A): amended, on 1 July 2001, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(3): amended, on 6 September 1971, by section 2(2) of the Social Security Amendment Act 1971 (1971 No 8).
 
 </details>
@@ -4686,8 +4736,7 @@ provided also that, where the chief executive is of the opinion that a person ap
 
 <details><summary>Amendment history</summary>
 
-- First section 61A and the preceding heading: repealed, on 1 October 1986, by [section 14(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-- New section 61A: inserted, on 1 February 1999, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61A: inserted, on 1 February 1999, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61A heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61A(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61A(1)(b): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
@@ -4698,7 +4747,7 @@ provided also that, where the chief executive is of the opinion that a person ap
 
 <a id="DLM362558"></a>
 
-#### 61B Special provisions in respect of additional benefits for dependent children
+#### 61B Special provisions in respect of child supplements
 
 <details><summary>Amendment history</summary>
 
@@ -4710,7 +4759,7 @@ provided also that, where the chief executive is of the opinion that a person ap
 
 <a id="DLM362561"></a>
 
-#### 61C Special powers of Director-General in respect of maintenance
+#### 61C Special provisions in respect of inadequate maintenance
 
 In respect of any period in which a benefit is payable, any officer of the department, without special appointment, may, as if he or she were the beneficiary, institute or appear personally or by agent in any proceedings under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) for or relating to—
 
@@ -4734,7 +4783,7 @@ In respect of any period in which a benefit is payable, any officer of the depar
 
 **maintenance** has the same meaning as in [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728) of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722)
 
-**maintenance debt** means any money payable under a maintenance order that was payable to the Consolidated Revenue Account or Crown Bank Account under [section 27F](#DLM361302) of this Act (as it existed immediately before its repeal by section 6(1) of the Social Security Amendment Act (No 5) 1991), and unpaid as at the close of 30 June 1992, declared to continue to be payable to the Crown Bank Account as a debt due to the Crown by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993
+**maintenance debt** means any money payable under a maintenance order that was payable to the Consolidated Revenue Account or Crown Bank Account under [section 27F](#DLM361302) (as it existed immediately before its repeal by section 6(1) of the Social Security Amendment Act (No 5) 1991), and unpaid as at the close of 30 June 1992, declared to continue to be payable to the Crown Bank Account as a debt due to the Crown by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993
 
 **maintenance order** has the same meaning as it had in [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728) of the Family Proceedings Act 1980 immediately before the amendment of that definition by the Family Proceedings Amendment Act 1991.
 
@@ -4742,13 +4791,16 @@ In respect of any period in which a benefit is payable, any officer of the depar
 
 - (a) the chief executive shall, for the purposes of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or any other enactment, be deemed to be the person to whom and for whose benefit the money is payable pursuant to the maintenance order, and may take any proceedings accordingly:
 - (b) all money received under the maintenance order shall, without any further authority, be paid into the Crown Bank Account:
-- (c) either the beneficiary or the chief executive or any officer of the Department, acting for and on behalf of the beneficiary, may institute and prosecute proceedings under [Part 7](../1980/94-family-proceedings-act-1980.md#DLM41233) of the Family Proceedings Act 1980 (as preserved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991) for the enforcement of the maintenance order.
+- (c) either the beneficiary or the chief executive or any officer of the department, acting for and on behalf of the beneficiary, may institute and prosecute proceedings under [Part 7](../1980/94-family-proceedings-act-1980.md#DLM41233) of the Family Proceedings Act 1980 (as preserved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991) for the enforcement of the maintenance order.
 
-(3) While any maintenance debt remains payable, the chief executive shall be served with all proceedings instituted under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) in relation to the maintenance order, by the delivery of a true copy of all documents filed in the proceedings to the relevant office of the Department nearest to the court in which the proceedings are filed. The chief executive or any officer of the Department shall, without special appointment, be entitled to appear and be heard in those proceedings.
+(3) While any maintenance debt remains payable, the chief executive shall be served with all proceedings instituted under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) in relation to the maintenance order, by the delivery of a true copy of all documents filed in the proceedings to the relevant office of the department nearest to the court in which the proceedings are filed. The chief executive or any officer of the department shall, without special appointment, be entitled to appear and be heard in those proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 61CA: inserted, on 30 June 1993, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61CA(2)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61CA(2)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61CA(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -4781,7 +4833,7 @@ In respect of any period in which a benefit is payable, any officer of the depar
   - (i) were subject to a non-entitlement period on the commencement of the domestic epidemic management notice concerned; or
   - (ii) become subject to a non-entitlement period while the notice is in force:
 - (d) cause payments under benefits to be made to people at a rate—
-  - (i) higher than a lower rate to which they would otherwise be entitled (being a lower rate resulting from one or more of the following:
+  - (i) higher than a lower rate to which they would otherwise be entitled (being a lower rate resulting from 1 or more of the following:
     - (A) a reduction or variation of a rate of benefit:
     - (B) a suspension of a benefit or payments under a benefit:
     - (C) a direct deduction from payments under a benefit:
@@ -4792,7 +4844,7 @@ In respect of any period in which a benefit is payable, any officer of the depar
 
 (3) A benefit granted or reinstated under paragraph (b) or paragraph (c) of subsection (2) must be treated as having ended when the period concerned expires, unless its holder has or has again become entitled to be granted it.
 
-(4) Subsection (2) overrides every provision of this Act to contrary.
+(4) Subsection (2) overrides every provision of this Act to the contrary.
 
 <details><summary>Amendment history</summary>
 
@@ -4877,6 +4929,14 @@ While a domestic epidemic management notice is in force, and for any period afte
 
 </details>
 
+### Lump sum payments after death
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 28 September 1982, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
+
+</details>
+
 <a id="DLM362589"></a>
 
 #### 61D Interpretation
@@ -4904,8 +4964,9 @@ While a domestic epidemic management notice is in force, and for any period afte
 <details><summary>Amendment history</summary>
 
 - Section 61D: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78)
-- Section 61D(1) **non-assessable assets**: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61D(1) **assessable estate** paragraph (a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61D(1) **child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 61D(1) **non-assessable assets**: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -4913,9 +4974,9 @@ While a domestic epidemic management notice is in force, and for any period afte
 
 #### 61DA Restrictions on payment of funeral grants
 
-Funeral grants shall not be payable under [section 61DB](#DLM362709) or [section 61DC](#DLM362736) or [section 61DD](#DLM362759) of this Act if—
+Funeral grants shall not be payable under [section 61DB](#DLM362709) or [section 61DC](#DLM362736) or [section 61DD](#DLM362759) if—
 
-- (a) [clause 64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105427) of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies in respect of the deceased; or
+- (a) [clause 64](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105427) of Schedule 1 of the Accident Compensation Act 2001 applies in respect of the deceased; or
 - (b) a payment under [section 74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 is payable in respect of the deceased; or
 - (c) a payment under regulation 45 of the War Pensions Regulations 1956, or an analogous payment, is payable in respect of the deceased; or
 - (d) the deceased person, including a deceased child, was not ordinarily resident in New Zealand on the date of death.
@@ -4923,8 +4984,8 @@ Funeral grants shall not be payable under [section 61DB](#DLM362709) or [section
 <details><summary>Amendment history</summary>
 
 - Section 61DA: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78)
-- Section 61DA: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 61DA(a): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 61DA(a): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 61DA(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 61DA(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 
 </details>
@@ -4951,13 +5012,12 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 - Section 61DB: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DB heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61DB: amended, on 1 April 2012 (applying, in accordance with section 61H(2) of this Act, only in respect of persons who die on or after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Section 61DB: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
+- Section 61DB: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DB(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DB(c): amended, on 1 April 2008, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Section 61DB(d)(ii): amended, on 1 April 2005, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DB(d)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DB(e): amended, on 1 April 2005, by [section 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61DB(d)(ii): amended, on 1 April 2005, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DB(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61DB(e): amended, on 1 April 2005, by [section 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 </details>
 
@@ -4972,6 +5032,7 @@ If a person, other than a child, dies and [section 61DB](#DLM362709) does not ap
 - Section 61DC: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DC heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61DC: amended, on 1 April 2012 (applying, in accordance with section 61H(2) of this Act, only in respect of persons who die on or after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Section 61DC: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -4990,8 +5051,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 
 - Section 61DD: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DD: amended, on 1 April 2012 (applying, in accordance with section 61H(2) of this Act, only in respect of persons who die on or after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Section 61DD: amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Section 61DD: amended, on 1 April 2008, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Section 61DD: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DD(a)(ii): amended, on 1 April 2005, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DD(b): amended, on 1 April 2005, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -5014,7 +5074,9 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 <details><summary>Amendment history</summary>
 
 - Section 61DE: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 61DE(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DE(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61DE(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -5046,7 +5108,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 July 1975, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
+- Heading: inserted, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -5066,7 +5128,7 @@ The purpose of [sections 61E to 61EC](#DLM362802) and [Schedule 18](#DLM366918) 
 
 #### 61E Interpretation
 
-(1) In this section and [sections 61EA](#DLM362856), [61EB](#DLM362878) and [61EC](#DLM362884), of, and in [Schedule 18](#DLM366918) to, this Act, unless the context otherwise requires,—
+(1) In this section and [sections 61EA](#DLM362856), [61EB](#DLM362878), and [61EC](#DLM362884), and in [Schedule 18](#DLM366918), unless the context otherwise requires,—
 
 **accommodation costs**, in relation to any person for any given period, means,—
 
@@ -5098,7 +5160,7 @@ The purpose of [sections 61E to 61EC](#DLM362802) and [Schedule 18](#DLM366918) 
 
 **mortgage security** includes—
 
-- (a) a deferred payment disposition; and, in any such case, the balance of the purchase price required to be paid to the vendor of the premises under any such disposition shall, for the purposes of paragraph (b) of the definition of the term **accommodation costs**, be treated as money advanced under a mortgage security:
+- (a) a deferred payment disposition; and, in any such case, the balance of the purchase price required to be paid to the vendor of the premises under any such disposition shall, for the purposes of paragraph (b) of the definition of the term accommodation costs, be treated as money advanced under a mortgage security:
 - (b) money secured over the person's share or shares in any flat owning company within the meaning of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
 - (c) money payable under and secured by a deferred payment licence under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
@@ -5141,25 +5203,31 @@ and **owned** has a corresponding meaning
 - Section 61E: replaced, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61E(1): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61E(1) **accommodation costs** paragraph (a): replaced, on 24 August 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61E(1) **accommodation costs** paragraph (aa): repealed, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61E(1) **accommodation costs** paragraph (b): amended, on 24 August 2010, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61E(1) **accommodation costs** paragraph (b)(i): amended, on 2 October 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 61E(1) **accommodation costs** paragraph (b)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61E(1) **accommodation costs** paragraph (c): amended, on 1 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Section 61E **beneficiary** paragraph (a): replaced, on 1 October 1998, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61E **beneficiary** paragraph (a): amended, on 1 July 2001, by [section 15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 61E **beneficiary** paragraph (b): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 61E **beneficiary** paragraph (b): amended, on 15 April 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 61E(1) **cash assets**: replaced, on 26 September 2002, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 61E(1) **accommodation costs** paragraph (c) proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61E(1) **beneficiary** paragraph (a): replaced, on 1 October 1998, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61E(1) **beneficiary** paragraph (a): amended, on 1 July 2001, by [section 15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61E(1) **beneficiary** paragraph (b): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 61E(1) **beneficiary** paragraph (b): amended, on 15 April 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 61E(1) **cash assets**: replaced, on 26 September 2002, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 61E(1) **cash assets** paragraph (a)(i): replaced, on 15 April 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61E(1) **cash assets** paragraph (a)(iia): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 61E(1) **cash assets** paragraph (ab): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 61E(1) **deferred payment disposition**: replaced, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 61E(1) **owner**paragraph (ba): inserted, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- **deferred payment disposition**: replaced, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 61E(1) **mortgage security** paragraph (b): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 61E(1) **owner** paragraph (ba): inserted, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 61E(1) **owner** paragraph (c): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) **service costs**: inserted, on 24 August 2010, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61E(1) **weekly accommodation costs** paragraph (b): amended, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 61E(2): inserted, on 1 October 1995, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61E(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61E(3): inserted, on 1 October 1995, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61E(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61E(3): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61E(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -5180,31 +5248,32 @@ and **owned** has a corresponding meaning
 
 (4) No person shall be granted an accommodation supplement if that person—
 
-- (a) is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1991; or
+- (a) is receiving a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350); or
 - (b) would be eligible to receive a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350), but for the level of that person's income or the level of the income of that person's parent or parents; or
 - (c) is a resident assessed as requiring care (as defined in [section 136](#DLM366050)) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](#DLM366308) or [section 142](#DLM366311); or
-- (d) is the spouse or partner of a person who is already receiving an accommodation supplement under this section, except as provided in [section 61EB](#DLM362878) of this Act; or
+- (d) is the spouse or partner of a person who is already receiving an accommodation supplement under this section, except as provided in [section 61EB](#DLM362878); or
 - (e) has a psychiatric, intellectual, physical, or sensory disability, and—
   - (i) his or her accommodation costs are wholly or partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
   - (ii) his or her care (other than care in his or her own home) is funded wholly or partly under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 61EA: replaced, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61EA: amended, on 15 November 2000, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
-- Section 61EA: amended, on 15 November 2000, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
+- Section 61EA: inserted, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61EA(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61EA(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61EA(2): replaced, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61EA(2A): inserted, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61EA(2A): amended, on 1 July 2006, by [section 5(2)(h)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 61EA(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EA(3): amended, on 15 April 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 1 April 2005, by [section 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 1 April 2005, by [section 9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 61EA(3): amended, on 15 April 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 61EA(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EA(4)(b): amended, on 1 October 1998, by [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 61EA(3): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 61EA(4)(a): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 61EA(4)(b): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(c): replaced, on 1 July 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 61EA(4)(d): amended, on 1 July 1995, by [section 14(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EA(4)(d): amended, on 1 July 1995, by [section 14(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(e): inserted, on 1 July 1995, by [section 14(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(e)(i): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 61EA(4)(e)(ii): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -5256,7 +5325,7 @@ shall be deemed to be $1 a week of income.
   - (ii) a single person who has a dependent child or children:
 - (b) $8,100 in any other case.
 
-(3A) If, on or after the date this subsection comes into force, a person receives an impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then, for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subsection (3) is considered to be increased by the amount of that payment.
+(3A) If, on or after the date this subsection comes into force, a person receives an impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then, for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subsection (3) is considered to be increased by the amount of that payment.
 
 (4) Notwithstanding the provisions of this section or of [section 61EA](#DLM362856), the chief executive may, if he or she is satisfied that the applicant or the applicant's spouse or partner has not realised any assets available for the applicant's personal use,—
 
@@ -5270,19 +5339,20 @@ shall be deemed to be $1 a week of income.
 
 <details><summary>Amendment history</summary>
 
-- Section 61EC: replaced, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61EC(2)(a)(i): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(2)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(3)(a)(i): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(3)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(3A): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 61EC: inserted, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61EC(2)(a): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(2)(a)(i): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(3)(a): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(3)(a)(i): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(3A): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 61EC(3A): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 61EC(4): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(4A): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 61EC(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61EC(4A): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 61EC(4A): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(5): replaced, on 3 June 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 61EC(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(5): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -5403,12 +5473,12 @@ shall be deemed to be $1 a week of income.
 
 **standard costs** has the same meaning as in [section 132AB(1)(b)](#DLM365896)
 
-**tax credit** means a credit of tax or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
+**tax credit** means a credit of tax or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
 
 <details><summary>Amendment history</summary>
 
 - Section 61G: replaced, on 1 April 2006, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 61G(7) **tax credit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 61G(7) **tax credit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -5441,6 +5511,12 @@ shall be deemed to be $1 a week of income.
 
 ### Alteration of rates of benefits
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 December 1983, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) of the Social Security Amendment Act 1983 (1983 No 138).
+
+</details>
+
 <a id="DLM362960"></a>
 
 #### 61H Rates of benefits, etc, may be increased by Order in Council
@@ -5449,12 +5525,12 @@ shall be deemed to be $1 a week of income.
 
 - (a) amend [sections 61DB](#DLM362709), [61DC](#DLM362736), [61DD](#DLM362759), [61EC](#DLM362884), and [125](#DLM365805); and
 - (aa) amend [section 69C(1)(c)](#DLM363196); and
-- (b) amend the definitions, in [section 3(1)](#DLM359124) of this Act, of the terms **Income Test 1**, **Income Test 2**, **Income Test 3**, and **Income Test 4**; and
-- (c) amend [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; and.
+- (b) amend the definitions, in [section 3(1)](#DLM359124), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
+- (c) amend [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; and
 - (ca) amend [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (d) amend [Schedules 3](#DLM366364), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [17 to 19](#DLM366684), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM367436), and [28](#DLM367486)—
 
-by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those Schedules, and by decreasing the amount of any average regional rental.
+by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
 (1A) An Order in Council made under subsection (1) may not increase the period of a benefit stand down for a given income.
 
@@ -5478,23 +5554,23 @@ This order deemed expired on close of 2 March 2013 unless validated and confirme
 
 <details><summary>Amendment history</summary>
 
-- Section 61H: replaced, on 19 March 1990, by section 5 of the Social Security Amendment Act 1990 (1990 No 5).
+- Section 61H: replaced, on 19 March 1990, by section 3(1) of the Social Security Amendment Act 1990 (1990 No 5).
 - Section 61H(1): replaced, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(1): amended, on 1 July 1997, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Section 61H(1): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61H(1): amended, on 4 June 2004, by [section 12(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61H(1): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61H(1): amended, on 1 July 1997, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(1)(aa): inserted, on 1 April 2001, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 61H(1)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61H(1)(c): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 61H(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 61H(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 61H(1)(ca): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 61H(1)(d): replaced, on 1 February 1999, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61H(1)(d): amended, on 4 June 2004, by [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1A): inserted, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(2): amended, on 1 July 1993, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(2): amended, on 1 July 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(2): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61H(2): amended, on 1 July 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 61H(2): amended, on 1 July 1993, by [section 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61H(7): inserted, on 1 July 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
 
 </details>
@@ -5528,11 +5604,11 @@ This order deemed expired on close of 2 March 2013 unless validated and confirme
 
 #### 61I Areas for accommodation supplement purposes may be altered by Order in Council
 
-(1) The Governor-General may by Order in Council, amend the definitions of the terms **Area 1**, **Area 2**, and **Area 3** —
+(1) The Governor-General may by Order in Council, amend the definitions of the terms Area 1, Area 2, and Area 3—
 
-- (a) by adding to any 1 of those definitions any urban area, urban zone, or area unit of New Zealand (as those terms are from time to time defined by the Government Statistician) that is in **Area 4** ; or
-- (b) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of **Area 2** or **Area 3** and adding it to the definition of Area 1; or
-- (c) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of **Area 3** and adding it to the definition of **Area 2** ; or
+- (a) by adding to any one of those definitions any urban area, urban zone, or area unit of New Zealand (as those terms are from time to time defined by the Government Statistician) that is in Area 4; or
+- (b) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 2 or Area 3 and adding it to the definition of Area 1; or
+- (c) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 3 and adding it to the definition of Area 2; or
 - (d) by making any adjustments that are required to maintain a part of New Zealand within the same accommodation supplement area as a result of any new or altered definition of any urban area, urban zone, or area unit of New Zealand adopted by the Government Statistician.
 
 (2) The provisions of [section 61H(2) to (6)](#DLM362960) shall apply, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
@@ -5560,8 +5636,8 @@ Where any applicant for a benefit dies before the completion of the investigatio
 - Section 62 heading: amended, on 7 July 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 62: amended, on 7 July 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 62: amended, on 7 July 2010, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 62: amended, on 23 June 1987, by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 62: amended, on 12 December 1985, by section 14 of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
+- Section 62: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 62: amended, on 12 December 1985, by section 14 of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 
 </details>
 
@@ -5579,14 +5655,13 @@ and may determine a date on which they shall be regarded as having commenced to 
 <details><summary>Amendment history</summary>
 
 - Section 63: replaced, on 11 October 1978, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 63: amended, on 23 June 1987, by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 63: amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 63: amended, on 1 August 1991, by s[ection 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).
-- Section 63: amended, on 17 September 1997, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 63: amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) .
 - Section 63: amended, on 1 July 2005, by[section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 63A(a): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 63A(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 63: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 63: amended, on 17 September 1997, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 63: amended, on 23 June 1987, by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 63: amended, on 1 August 1991, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 63(a): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 63(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -5599,6 +5674,7 @@ Where a child aged 18 years or over is not financially independent and is attend
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 1 April 1991, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 63A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -5606,11 +5682,11 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 #### 64 Mode of ascertaining income for benefit purposes
 
-(1) Where in relation to the rate of any benefit reference is made in this Act or in any Schedule to this Act or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the annual income of the beneficiary or of any other person, that reference shall, unless the context otherwise requires, be deemed to be a reference to the estimated income of the person concerned for the period of 52 weeks commencing on the date on which the benefit, if granted or renewed, as the case may be, will commence.
+(1) Where in relation to the rate of any benefit reference is made in this Act or in any schedule of this Act or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the annual income of the beneficiary or of any other person, that reference shall, unless the context otherwise requires, be deemed to be a reference to the estimated income of the person concerned for the period of 52 weeks commencing on the date on which the benefit, if granted or renewed, as the case may be, will commence.
 
 (2) Except as provided in subsection (3), the estimated annual income for the period of 52 weeks specified in subsection (1) shall be deemed to be an amount equal to the income received by the person concerned for a period of 52 weeks ending on such day preceding the date on which the benefit, if granted or renewed, will commence as the chief executive determines.
 
-(2A) Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any Schedule to this Act or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
+(2A) Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any schedule of this Act or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or in the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
 
 (2B) For the purposes of determining a person's weekly income under subsection (2A), the chief executive may determine the period or periods to which any income relates, having regard to—
 
@@ -5618,30 +5694,31 @@ Where a child aged 18 years or over is not financially independent and is attend
 - (b) the extent to which any other entitlement to it arose in, or in respect of, that period or those periods; or
 - (c) the period or periods for which it was otherwise received, acquired, paid, provided, or supplied.
 
-(3) From the income computed in accordance with subsection (2) or subsection (2A) of this section there may be deducted any items by which the chief executive is satisfied the income is likely to be reduced, and there may be added to the income so computed any items by which the chief executive is satisfied the income is likely to be increased, and the amount so ascertained shall be deemed to be the estimated income for the period in respect of which the computation is made.
+(3) From the income computed in accordance with subsection (2) or subsection (2A) there may be deducted any items by which the chief executive is satisfied the income is likely to be reduced, and there may be added to the income so computed any items by which the chief executive is satisfied the income is likely to be increased, and the amount so ascertained shall be deemed to be the estimated income for the period in respect of which the computation is made.
 
 1938 No 7 s 61; 1958 No 46 s 26(1); 1960 No 13 s 16(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 64 heading: amended, on 26 September 2002, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(1): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 64(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 64(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 64(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 64 heading: amended, on 26 September 2002, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 64(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 64(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 64(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 64(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 64(1): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 64(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 64(2): amended, on 11 October 1978, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 64(2A): inserted, on 11 October 1978, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 64(2A): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 64(2A): amended, on 1 July 1996, by section 31 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 64(2A): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 64(2A): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 64(2A): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 64(2A): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 64(2A): amended, on 26 September 2002, by [section 13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 64(2A): amended, on 26 September 2002, by [section 13(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(2A): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 64(2A): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 64(2A): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 64(2A): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 64(2A): amended, on 1 July 1996, by section 31(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 64(2A): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 64(2B): inserted, on 26 October 2002, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(3): amended, on 11 October 1978, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 64(3): amended, on 11 October 1978, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 
 </details>
@@ -5662,7 +5739,7 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 #### 66 Exemption of income from friendly or like society
 
-(1) Notwithstanding anything to the contrary in this Act, where an applicant for New Zealand superannuation, a widow's benefit, a domestic purposes benefit, an invalid's benefit, or sickness benefit, or the husband or the wife or the partner of any such applicant, is in receipt of a sick benefit from a friendly society or a like benefit from any other source, the chief executive, in computing pursuant to this Act the rate of any such benefit, shall take no account of any income up to, in the aggregate, the amount specified in [Schedule 10](#DLM366655) received by way of sick benefit from a friendly society or by way of like benefit from any other source.
+(1) Notwithstanding anything to the contrary in this Act, where an applicant for New Zealand superannuation, a widow's benefit, a domestic purposes benefit, an invalid's benefit, or a sickness benefit, or the husband or the wife or the partner of any such applicant, is in receipt of a sick benefit from a friendly society or a like benefit from any other source, the chief executive, in computing pursuant to this Act the rate of any such benefit, shall take no account of any income up to, in the aggregate, the amount specified in [Schedule 10](#DLM366655) received by way of sick benefit from a friendly society or by way of like benefit from any other source.
 
 (2) If any question arises as to whether any income received or receivable is of a like nature to a sick benefit payable by a friendly society, it shall be determined by the chief executive.
 
@@ -5670,13 +5747,14 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 14 November 1973, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 66(1): amended, on 9 February 1977, by section 16 of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 66(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 66(1): amended, on 1 October 1998, by[section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 66(1): amended, on 1 July 2001, by [section 15(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 66(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Section 66(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 66(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 66(1): amended, on 1 July 2001, by [section 15(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 66(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 66(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 66(1): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 66(1): amended, on 14 November 1973, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 66(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -5689,6 +5767,7 @@ For the purposes of computing any benefit payable, the chief executive may in th
 <details><summary>Amendment history</summary>
 
 - Section 66A: inserted, on 20 October 1972, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 66A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 66A: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
 </details>
@@ -5701,7 +5780,7 @@ In computing the income of any person for the purpose of determining the rate of
 
 <details><summary>Amendment history</summary>
 
-- Section 66B: replaced, on 1 January 1994, by section 3 of the Social Security Amendment Act 1993 (1993 No 14).
+- Section 66B: replaced, on 1 January 1994, by section 3(1) of the Social Security Amendment Act 1993 (1993 No 14).
 - Section 66B: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
 </details>
@@ -5712,11 +5791,13 @@ In computing the income of any person for the purpose of determining the rate of
 
 <details><summary>Amendment history</summary>
 
-- Section 67: repealed, on 29 September 1969, by section 5(1) of the Social Security Amendment Act 1969 (1969 No 46).
+- Section 67: repealed (with effect on 14 May 1969), on 29 September 1969, by section 5(1) of the Social Security Amendment Act 1969 (1969 No 46).
 
 </details>
 
 *\[Repealed\]*
+
+###
 
 <a id="DLM363162"></a>
 
@@ -5733,10 +5814,9 @@ Notwithstanding anything to the contrary in this Act, where any person has let h
 
 <details><summary>Amendment history</summary>
 
-- Section 68: words replaced, on 23 June 1987, pursuant to [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 68: words replaced, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 68: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 68: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 68: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
 </details>
 
@@ -5762,7 +5842,7 @@ the chief executive may grant a benefit or a rate of benefit subject to the cond
 (6) Where a person has been granted—
 
 - (a) a benefit, or granted a benefit at a rate, that does not take into account any income-related insurance payment; or
-- (b) a benefit of a kind referred to in any of [sections 61EA](#DLM362856), [61G](#DLM362924), [69C](#DLM363196), and [124(1)(d)](#DLM365476) or a special benefit that continues under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004, or granted such a benefit at a rate, that does not take into account any debt insurance payment or health or disability insurance payment—
+- (b) a benefit of a kind referred to in any of [sections 61EA](#DLM362856), [61G](#DLM362924), [69C](#DLM363196), and [124(1)(d)](#DLM365476) or a special benefit that continues under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004, or granted such a benefit at a rate, that does not take into account any debt insurance payment or health or disability insurance payment,—
 
 being a payment made to the person or to some other person on behalf of or for the benefit of the person or a member of his or her family and that relates to a contingency that occurred before or during the period in which the benefit is payable, the chief executive may suspend, terminate, or vary the rate of the benefit from such date as the chief executive determines.
 
@@ -5779,12 +5859,17 @@ being a payment made to the person or to some other person on behalf of or for t
 
 <details><summary>Amendment history</summary>
 
-- Section 68A: inserted by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 68A: inserted, on 2 October 1994, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 68A(2): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 68A(3): amended, on 17 September 1997, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 68A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 68A(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(3): amended, on 17 September 1997, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 68A(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(6)(b): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 68A(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(8): replaced, on 17 September 1997, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 
 </details>
@@ -5806,16 +5891,16 @@ being a payment made to the person or to some other person on behalf of or for t
 
 <details><summary>Amendment history</summary>
 
-- Section 69(1): words replaced, on 23 June 1987, pursuant to [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 69(1): words replaced, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 69(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
 <a id="DLM363187"></a>
 
-#### 69A Telephone-rental concessions
+#### 69A Telephone-service-rental allowance
 
 <details><summary>Amendment history</summary>
 
@@ -5843,7 +5928,7 @@ being a payment made to the person or to some other person on behalf of or for t
 
 (1) Subject to subsections (2) to (4), the chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in [Schedule 19](#DLM367136), to or on account of—
 
-- (a) any person who is in receipt of a an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, or an independent youth benefit , or a related emergency benefit payable under [section 61](#DLM362536); or
+- (a) any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, or an independent youth benefit, or a related emergency benefit payable under [section 61](#DLM362536); or
 - (b) *\[Repealed\]*
 - (c) any person whose income, including the income of the person's spouse or partner and any New Zealand superannuation or veteran's pension payable to the person or the person's spouse or partner, is less than the appropriate amount in [Part 3](#DLM367720) of Schedule 31; or
 - (d) the dependent spouse or partner or dependent child of any person referred to in paragraphs (a) to (c).
@@ -5871,7 +5956,7 @@ being a payment made to the person or to some other person on behalf of or for t
 
 (3) Before a disability allowance is granted under this section, the chief executive may require the applicant, or the spouse or partner or child of the applicant, as the case may require, to be examined by a medical practitioner nominated by the chief executive for the purpose.
 
-(4) Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a war disablement pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or an entitlement under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
+(4) Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a war disablement pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or an entitlement under the [Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
 
 (5) Notwithstanding anything in this section but subject to [section 68A](#DLM363168), if—
 
@@ -5909,48 +5994,44 @@ and that the person would otherwise have been entitled to receive a disability a
 <details><summary>Amendment history</summary>
 
 - Section 69C: inserted, on 10 October 1975, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
-- Section 69C: amended, on 15 November 2000, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
-- Section 69C: amended, on 15 November 2000, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
-- Section 69C(1): replaced, on 12 December 1985, by section 15(1) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
-- Section 69C(1)(a): amended, on 1 April 1989, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
-- Section 69C(1)(a): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 69C(1)(a): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 69C(1)(a): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 69C(1)(a): amended, on 1 October 1998, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 69C(1)(a): amended, on 1 July 2001, by [section 15(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1)(a): amended, on 15 April 2005, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 69C(1)(a): amended, on 1 July 2001, by [section 15(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 69C(1)(a): amended, on 1 October 1998, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69C(1)(b): repealed, on 1 April 1990, by [section 14(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 69C(1)(c): amended, on 1 July 1995, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 69C(1)(c): amended, on 1 April 2001, by [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 69C(1)(c): amended, on 1 April 2001, by [section 12(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 69C(1)(c): amended, on 1 April 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 69C(1)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(1)(c): amended, on 1 April 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 69C(1)(c): amended, on 1 July 1995, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(1)(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(2): replaced, on 1 July 1995, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(2)(b)(ii): replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(2A): inserted, on 1 July 1995, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2B): replaced, on 22 November 2006, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(2C): inserted, on 22 November 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(4): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 69C(4): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 69C(4): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 69C(4): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 69C(5): inserted, on 28 September 1982, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
-- Section 69C(5): amended, on 12 December 1985, by section 15(2) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
-- Section 69C(5): amended by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
-- Section 69C(5): amended, on 6 November 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(5): amended, on 26 April 2005, by[section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 69C(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 69C(5)(a): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Subsection (5)(a): amended, on 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 69C(5)(a): amended, on 1 October 1998, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 69C(5)(a): amended, on 1 July 2001, by [section 15(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 69C(5)(a): amended, on 15 April 2005, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 69C(5)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69C(5): amended, on 2 October 1994, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(5)(a): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 69C(5)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(5)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(5)(a): amended, on 15 April 2005, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 69C(5)(a): amended, on 1 July 2001, by [section 15(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 69C(5)(a): amended, on 1 October 1998, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69C(5)(b): replaced, on 7 July 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 69C(5)(c): repealed, on 7 July 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 69C(6): inserted, on 1 July 1995, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(7): inserted, on 1 July 1995, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(8): inserted, on 1 July 1995, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(8) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(8) **registered health professional**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -6058,25 +6139,32 @@ and the chief executive must supply a copy of that assessment to that person, an
 
 or that person's spouse or partner has directly or indirectly deprived himself or herself of any income or assets, the chief executive, in the chief executive's discretion, may assess or, as the case may be, revise the assessment of the person's ability to pay for that person's home-based disability support services as if that deprivation had not occurred.
 
-(9) Every person whose ability to pay for home-based disability support services has been assessed under this section must forthwith advise the Department of any change in the circumstances of that person or his or her spouse or partner that affects that person's ability to pay for his or her home-based disability support services.
+(9) Every person whose ability to pay for home-based disability support services has been assessed under this section must forthwith advise the department of any change in the circumstances of that person or his or her spouse or partner that affects that person's ability to pay for his or her home-based disability support services.
 
 <details><summary>Amendment history</summary>
 
 - Section 69FA: inserted, on 17 September 1997, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 69FA: amended, on 15 November 2000, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 69FA(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69FA(1) **home-based disability support services**: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 69FA(1)(a)(i) **income**: amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 69FA(1) **income**: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 69FA(1) **income** paragraph (a)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 69FA(1) **income** paragraph (a)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69FA(1) **medical services**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69FA(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 69FA(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69FA(4): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 69FA(4): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69FA(4)(a)(i): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69FA(4)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69FA(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69FA(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69FA(6): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 69FA(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69FA(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69FA(7)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69FA(7)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69FA(7)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69FA(7)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69FA(8): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69FA(8): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69FA(9): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
@@ -6128,24 +6216,45 @@ a written notice requiring that person to take all reasonable steps, within a pe
 <details><summary>Amendment history</summary>
 
 - Section 69G: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Section 69G(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 69G(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 69G(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 69G(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 69G(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69G(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69G(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69G(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 69G(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 69G(2)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 69G(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69G(2)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 69G(2)(ab): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 69G(2)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69G(2)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(2)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(2)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 69G(2)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69G(2)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(2)(b): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(2)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69G(2)(c): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 69G(2)(c) and (d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69G(2)(c): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69G(2)(c): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(2)(c): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(2)(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69G(2)(d): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 69G(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 69G(3)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 69G(2)(d): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69G(2)(d): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(2)(d): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69G(3)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69G(3)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 69G(3)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 69G(3)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(3)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69G(3)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 69G(3)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69G(3)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69G(3)(b): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 69G(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69G(4)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69G(4)(b)(i): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69G(4)(b)(i): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69G(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -6181,15 +6290,23 @@ whichever occurs first.
 <details><summary>Amendment history</summary>
 
 - Sections 69H: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Sections 69H(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Sections 69H(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Sections 69H(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Sections 69H(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69H(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69H(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 69H(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Sections 69H(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Sections 69H(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Sections 69H(3): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69H(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Sections 69H(3): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Sections 69H(3): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 69H(3): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69H(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections 69H(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69H(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69H(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69H(4)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69H(4)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69H(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -6202,6 +6319,8 @@ It is the duty of the chief executive to take all reasonable steps to assist any
 <details><summary>Amendment history</summary>
 
 - Section 69I: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 69I heading: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69I: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -6211,15 +6330,15 @@ It is the duty of the chief executive to take all reasonable steps to assist any
 
 (1) For the purposes of this Act, if—
 
-- (a) any person qualified to receive a benefit under this Part of this Act or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is entitled to receive or receives, in respect of that person or of that person's spouse or partner or of that person's dependants, or if that person's spouse or partner or any of that person's dependants is entitled to receive or receives, a benefit, pension, or periodical allowance granted elsewhere than in New Zealand; and
+- (a) any person qualified to receive a benefit under this Act or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is entitled to receive or receives, in respect of that person or of that person's spouse or partner or of that person's dependants, or if that person's spouse or partner or any of that person's dependants is entitled to receive or receives, a benefit, pension, or periodical allowance granted elsewhere than in New Zealand; and
 - (b) the benefit, pension, or periodical allowance, or any part of it, is in the nature of a payment which, in the opinion of the chief executive, forms part of a programme providing benefits, pensions, or periodical allowances for any of the contingencies for which benefits, pensions, or allowances may be paid under this Act or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) which is administered by or on behalf of the Government of the country from which the benefit, pension, or periodical allowance is received—
 
-the rate of the benefit or benefits that would otherwise be payable under this Act or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall, subject to subsection (3) of this section, be reduced by the amount of such overseas benefit, pension, or periodical allowance, or part thereof, as the case may be, being an amount determined by the chief executive in accordance with regulations made under this Act:
+the rate of the benefit or benefits that would otherwise be payable under this Act or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) shall, subject to subsection (3), be reduced by the amount of such overseas benefit, pension, or periodical allowance, or part thereof, as the case may be, being an amount determined by the chief executive in accordance with regulations made under this Act:
 
 provided that if the chief executive determines that the overseas benefit, pension, or periodical allowance, or any part of it, is in the nature of, and is paid for similar purposes as,—
 
-- (a) compensation for injury or death for which payment could be made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) if the injury or death had occurred in New Zealand after the commencement of that Act; or
-- (b) a war pension or allowance granted under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of a type which would not affect any recipients entitlement to a benefit in accordance with [section 72](#DLM363741) of this Act unless the pension or allowance is a pension or payment granted under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
+- (a) compensation for injury or death for which payment could be made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) if the injury or death had occurred in New Zealand after the commencement of that Act; or
+- (b) a war pension or allowance granted under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of a type which would not affect any recipient's entitlement to a benefit in accordance with [section 72](#DLM363741) unless the pension or allowance is a pension or payment granted under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
 - (c) a disability allowance granted under this Act—
 
 such overseas benefit, pension, or periodical allowance, or part of it, as the case may be, shall be treated as if it were in fact such compensation, war pension or allowance, or disability allowance.
@@ -6228,7 +6347,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 
 (1B) Subsection (1) does not apply to a veteran's pension payable overseas under [section 74J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
 
-(2) Nothing in subsection (1) shall preclude the chief executive from deciding the date on which its determination under paragraph (b) of, or the proviso to, the said subsection (1) shall take effect, which date may be a date before, on, or after the date of such determination.
+(2) Nothing in subsection (1) shall preclude the chief executive from deciding the date on which the chief executive's determination under paragraph (b) of, or the proviso to, the said subsection (1) shall take effect, which date may be a date before, on, or after the date of such determination.
 
 (3) In any case where paragraph (a) and paragraph (b) of subsection (1) apply and the proviso to subsection (1) does not apply, the chief executive may—
 
@@ -6236,7 +6355,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
   - (i) the overseas pensioner agrees to make such an arrangement; and
   - (ii) the overseas pensioner has not previously made such an arrangement and voluntarily terminated it; and
   - (iii) the chief executive has not previously ceased to make payments under paragraph (b) because of the overseas pensioner's failure to comply with such an arrangement; and
-- (b) pay to the overseas pensioner, in accordance with an arrangement made under paragraph (a) , the rate of the benefit or benefits that is payable under this Act or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), if the chief executive receives from the overseas pensioner, in accordance with the arrangement, an amount equivalent to the amount of the overseas pension that the overseas pensioner receives.
+- (b) pay to the overseas pensioner, in accordance with an arrangement made under paragraph (a), the rate of the benefit or benefits that is payable under this Act or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), if the chief executive receives from the overseas pensioner, in accordance with the arrangement, an amount equivalent to the amount of the overseas pension that the overseas pensioner receives.
 
 (3A) The chief executive may from time to time, on behalf of the Crown, enter into contracts with 1 or more registered banks for the purpose of implementing arrangements under subsection (3)(a).
 
@@ -6248,51 +6367,70 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 
 (3C) If the benefit referred to in an arrangement made under subsection (3)(a) is New Zealand superannuation, the chief executive must pay any amount received from the overseas pensioner under the arrangement into the New Zealand Superannuation Fund established under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), in accordance with arrangements made from time to time by the chief executive with the Guardians of New Zealand Superannuation.
 
-(4) For the purposes of this Act and section CW 28 of the Income Tax Act 2007, a payment under subsection (3)(b) shall, in respect of the period to which the payment relates, be deemed to be payment of—
+(4) For the purposes of this Act and [section CW 28](../2007/97-income-tax-act-2007.md#DLM1513229) of the Income Tax Act 2007, a payment under subsection (3)(b) shall, in respect of the period to which the payment relates, be deemed to be payment of—
 
-- (a) the benefit or benefits that are payable to that overseas pensioner in that period under this Act or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), at the rate at which that benefit or those benefits are so payable but reduced in accordance with subsection (1) of this section; and
+- (a) the benefit or benefits that are payable to that overseas pensioner in that period under this Act or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), at the rate at which that benefit or those benefits are so payable but reduced in accordance with subsection (1); and
 - (b) the amount of the overseas pension that that overseas pensioner is entitled to receive or has received in that period.
 
 (5) Subsections (3) and (4) shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
 <details><summary>Amendment history</summary>
 
-- Section 70: replaced by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133) and [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
-- Section 70(1)(a): replaced, on 12 December 1985, by section 16(1) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
-- Section 70(1): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 70(1): amended, on 2 October 1996, by section 4(1) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Section 70(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 70(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 70(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70: replaced, on 10 October 1975, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
 - Section 70(1): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 70(1)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 70(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 70(1): amended, on 2 October 1996, by section 4(1) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 70(1): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 70(1)(a): replaced, on 12 December 1985, by section 16(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 70(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 70(1) proviso: replaced, on 12 December 1985, by section 16(2) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
-- Section 70(1) proviso: amended by [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 70(1)(a): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 70(1)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(1)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 70(1)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 70(1)(a): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 70(1)(b): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 70(1)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 70(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70(1)(b): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 70(1)(b): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 70(1) proviso: replaced, on 12 December 1985, by section 16(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 70(1) proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70(1) proviso paragraph (a): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 70(1) proviso paragraph (a): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 70(1) proviso paragraph (a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 70(1) proviso paragraph (a): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 70(1) proviso paragraph (b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(1) proviso paragraph (c): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70(1A): inserted, on 5 January 2010, by [section 9](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609418) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 - Section 70(1B): inserted, on 5 January 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
-- Section 70(3): inserted, on 7 November 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Section 70(3)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 70(3)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 70(3)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70(3): brought into force, on 7 November 1996, by the [Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) (SR 1996/316).
+- Section 70(3): inserted, on 2 October 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 70(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70(3)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 70(3)(b): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 70(3)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 70(3)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(3)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(3)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 70(3)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 70(3)(a)(iii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70(3)(b): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 70(3)(b): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(3)(b): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 70(3)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70(3)(b): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70(3A): inserted, on 7 November 1996, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 70(3A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70(3B): inserted, on 28 March 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 70(3C): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 70(3C): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 70(3C): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 70(4): inserted, on 7 November 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Section 70(4): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 70(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 70(4)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 70(4)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 70(4)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(4): brought into force, on 7 November 1996, by the [Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) (SR 1996/316).
+- Section 70(4): inserted, on 2 October 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 70(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 70(4)(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 70(4)(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70(4)(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 70(4)(a): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70(5): inserted, on 2 October 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 
 </details>
@@ -6353,16 +6491,14 @@ by an amount equal to $22.
 
 <details><summary>Amendment history</summary>
 
-- Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(1)(b)(iv): replaced, on 1 July 2001, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 70A(1)(b)(v): repealed, on 1 October 1998, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- New section 70A(1)(b)(v): inserted, on 1 July 2001, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- New section 70A(1)(b)(v): replaced, on 1 July 2001, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 70A(1)(b)(va): repealed, on 1 October 1998, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70A(1)(c): replaced, on 15 April 2005, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment (No 3) Act 1993 (1993 No 130).
-- Section 70A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 70A(2): amended, on 10 April 1995, by section 55(a) of the Income Tax Act 1994 Amendment (No 2) Act 1995 (1995 No 21).
+- Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).
+- Section 70A(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70A(3)(ba): inserted, on 1 July 2005, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(3)(bb): inserted, on 1 July 2005, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(4): replaced, on 15 April 2005, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -6400,7 +6536,11 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 <details><summary>Amendment history</summary>
 
-- Section 70B: inserted, on 1 October 1991, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).
+- Section 70B: inserted, on 1 October 1991, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 70B(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -6413,21 +6553,24 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 - (a) where any compensation or damages have been recovered, the chief executive may refuse to grant a benefit or may grant a reduced benefit for the period of disability or loss of expectation of employment in respect of which the compensation or damages have been paid or are deemed by the chief executive to have been paid; and
 - (b) where any applicant for a benefit has a claim against any person to recover any compensation or damages, the chief executive may grant a benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive out of any compensation or damages that may thereafter be recovered, and in any such case the amount of the benefit or that part thereof, as the case may be, shall constitute a charge on the compensation or damages and may be recovered as a debt due to the Crown from the beneficiary or from any person liable for the payment of the compensation or damages.
 
-(2) For the purposes of this section the expression **compensation or damages** includes any *ex gratia* payment made in settlement of or on account of a claim for compensation or damages; but does not include any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+(2) For the purposes of this section the expression **compensation or damages** includes any *ex gratia* payment made in settlement of or on account of a claim for compensation or damages; but does not include any impairment lump sum received under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001.
 
 1938 No 7 s 74; 1949 No 38 s 19
 
 <details><summary>Amendment history</summary>
 
-- Section 71(1): amended, on 1 March 1991, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 71(1): amended, on 30 June 1993, by [section 16(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act (No 3) 1991 (1991 No 1).
-- Section 71(1): amended, on 30 June 1993, by [section 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act (No 3) 1991 (1991 No 1).
-- Section 71(1): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 71(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 71(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 71(1): amended, on 15 April 2003, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 71(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 71(1): amended, on 15 April 2003, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 71(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 71(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 71(1): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 71(1): amended, on 30 June 1993, by [section 16(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 71(1): amended, on 1 March 1991, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 71(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 71(1)(a): amended, on 30 June 1993, by [section 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 71(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 71(2): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 71(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 
 </details>
 
@@ -6442,21 +6585,22 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 (2) Where this section applies, the rate of the benefit payable to the person must be reduced by the amount of weekly compensation payable to the person.
 
-(3) In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person by the Corporation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(3) In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person by the Corporation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (4) Subsection (2) does not apply where the person—
 
 - (a) was receiving the income-tested benefit immediately before 1 July 1999 and continues to receive that benefit; and
 - (b) was receiving compensation for loss of earnings or loss of potential earning capacity under the Accident Rehabilitation Compensation and Insurance Act 1992 immediately before that date; and
-- (c) [section 71A(2)](#DLM363720) of this Act (as it was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of the person's benefit.
+- (c) [section 71A(2)](#DLM363720) (as it was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of the person's benefit.
 
 <details><summary>Amendment history</summary>
 
-- Section 71A: replaced, on 1 July 1999, section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 71A: replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 71A(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71A(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 71A(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 71A(3): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 71A(3): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 71A(3): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -6469,7 +6613,7 @@ Notwithstanding anything to the contrary in this Act,—
 - (a) no person is entitled to receive more than 1 benefit in his or her own right, except as provided in [sections 39D](#DLM361675), [61EA](#DLM362856),, [61G](#DLM362924), [61GA](#DLM362956), and [69C](#DLM363196), and [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004:
 - (b) no person who is granted a pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or in respect of whom such a pension or allowance is payable, other than—
   - (i) a pension or allowance granted to that person by reason of his own disablement; or
-  - (ia) a pension or payment granted under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or.
+  - (ia) a pension or payment granted under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or
   - (ii) a pension or a mother's allowance granted to that person as the widow of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine; or
   - (iii) an allowance in respect of services rendered as an attendant on a disabled member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine,—
 
@@ -6477,7 +6621,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   provided also that, if a mother's allowance is payable to a widow under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), the rate of benefit shall not exceed the benefit that could be paid to that widow if she had no dependent child or children:
 
-  provided further that any person may receive an invalid's benefit or a sickness benefit, or an independent youth benefit on the ground specified in [section 60F(1)(c)(i)](#DLM362133), or a child disability allowance, in addition to a child's pension under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+  provided further that any person may receive an invalid's benefit or a sickness benefit, or an independent youth benefit on the ground specified in [section 60F(6)](#DLM362133), or a child disability allowance, in addition to a child's pension under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
 
 - (c) where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -6493,12 +6637,13 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72(b)(ia): inserted, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 72(b)(ii): amended, on 20 October 1972, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 72(b)(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
-- Section 72(b) first proviso: repealed, on 1 April 1990, by [section 14(11)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 72(b) first proviso: repealed, on 1 April 1990, by [section 14(11)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(b) second proviso: inserted, on 20 October 1972, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
-- Section 72(b) second proviso: amended, on 1 September 1998, by [section 12(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 72(b) second proviso: amended, on 1 October 1998, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 72(b) second proviso: amended, on 1 July 2001, by [section 15(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 72(b) third proviso: inserted, on 20 October 1972, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 72(b) third proviso: amended, on 1 July 2001, by [section 15(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 72(b) third proviso: amended, on 1 October 1998, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 72(b) third proviso: amended, on 1 September 1998, by [section 12(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 72(b) third proviso: amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Section 72(b) third proviso: amended, on 11 October 1978, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 72(c): replaced, on 1 April 1990, by [section 14(11)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(c): amended, on 26 April 2005, by[section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -6521,10 +6666,14 @@ Notwithstanding anything to the contrary in this Act,—
 
 - Section 73 heading: amended, on 7 July 2010, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 73(1): amended, on 7 July 2010, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 73(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 73(1): amended, on 1 July 1998, by[section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 73(1): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 73(1): amended, on 30 June 1993, by [section 5(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 73(1): amended, on 1 April 1990, by [section 14(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 73(1): amended, on 1 April 1991, by[section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 73(1): amended, on 30 June 1993, by [section 5(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 73(1): amended, on 1 July 1998, by[section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 73(1): amended, on 9 February 1977, by section 23 of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 73(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 73(3): amended, on 7 July 2010, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 
 </details>
@@ -6545,7 +6694,7 @@ Notwithstanding anything to the contrary in this Act,—
 
 (2) In this section,—
 
-**income** does not include any amount that a person might be considered to derive from any impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or from any lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, received by the person on or after the date on which this subsection comes into force for the period of 12 months following the receipt of that payment
+**income** does not include any amount that a person might be considered to derive from any impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001, or from any lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, received by the person on or after the date on which this subsection comes into force for the period of 12 months following the receipt of that payment
 
 **property** does not include any such impairment lump sum or lump sum payment of an independence allowance received by a person for the period of 12 months following the receipt of that payment.
 
@@ -6553,21 +6702,23 @@ Notwithstanding anything to the contrary in this Act,—
 
 <details><summary>Amendment history</summary>
 
-- Section 74(1): amended, on 23 December 1977, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment (No 2) Act 1977 (1977 No 133).
-- Section 74(1): amended, on 1 April 1994, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 74(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 74(1): amended, on 12 October 2001, by[section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 74(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 74(1)(a): amended, on 1 April 1991, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 74(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 74(1): amended, on 12 October 2001, by[section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 74(1)): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 74(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 74(1): amended, on 1 April 1994, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 74(1): amended, on 23 December 1977, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 74(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 74(1)(a): amended, on 1 April 1991, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 74(1)(b): repealed, on 20 October 1972, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 74(1)(c): repealed, on 20 October 1972, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 74(1)(e): inserted, on 14 November 1973, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 74(1)(e): amended, on 31 August 1974, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/46-social-security-amendment-act-1974.md) of the Social Security Amendment Act 1974 (1974 No 46).
 - Section 74(1)(e): amended, on 1 July 1992, by section 10 of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 74(1)(e): amended, on 31 August 1974, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/46-social-security-amendment-act-1974.md) of the Social Security Amendment Act 1974 (1974 No 46).
 - Section 74(1A): inserted, on 2 July 2007, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 74(2): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 74(2): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 74(2) **income**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -6644,17 +6795,17 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 74A(2)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3): inserted, on 8 August 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
-- Section 74A(3)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 74A(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 74A(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 74A(3)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 74A(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 74A(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(b)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(4): inserted, on 8 August 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
 - Section 74A(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(5): inserted, on 8 August 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
-- Section 74A(5): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74A(5): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 74A(5): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 
 </details>
 
@@ -6666,7 +6817,7 @@ Notwithstanding anything to the contrary in this Act,—
 
 (2) Notwithstanding anything to the contrary in this Act or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, if a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who is in receipt of a benefit (other than an unsupported child's benefit or an orphan's benefit), or who becomes entitled to receive such a benefit, is a patient in a hospital for a period of 13 weeks or less, the rate of the benefit shall not be affected.
 
-(3) If a person to whom subsection (2) applies (other than a person in receipt of, or entitled to receive, a veteran's pension or a person who is a resident assessed as requiring care (as defined in [section 136](#DLM366050)) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](#DLM366308) or [section 142](#DLM366311)) is a patient in a hospital for more than 13 weeks, the rate of benefit payable on and after the commencement of the 14th week of hospitalisation, subject to subsection (4) , shall be the rate specified in [Schedule 22](#DLM367163).
+(3) If a person to whom subsection (2) applies (other than a person in receipt of, or entitled to receive, a veteran's pension or a person who is a resident assessed as requiring care (as defined in [section 136](#DLM366050)) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](#DLM366308) or [section 142](#DLM366311)) is a patient in a hospital for more than 13 weeks, the rate of benefit payable on and after the commencement of the 14th week of hospitalisation, subject to subsection (4), shall be the rate specified in [Schedule 22](#DLM367163).
 
 (4) Notwithstanding the provisions of subsection (3), the chief executive may in the chief executive's discretion—
 
@@ -6687,30 +6838,30 @@ Notwithstanding anything to the contrary in this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 75: replaced, on 28 September 1982, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
-- Section 75: amended, on 15 November 2000, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
-- Section 75: amended, on 15 November 2000, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 75(1): replaced, on 1 October 2002 by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 75(1): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 75(2): amended, on 1 April 1991, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 75(2): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 75(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 75(2): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 75(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(2): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(2): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 75(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 75(2): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 75(2): amended, on 1 April 1991, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 75: amended, on 15 November 2000, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
+- Section 75: amended, on 15 November 2000, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 75(3): replaced, on 6 November 1985, by section 17(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 75(3): amended, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 75(3): amended, on 1 April 1990, by [section 14(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 75(3): amended, on 30 June 1993, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 75(3): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91) .
-- Section 75(3): amended, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 75(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 75(4)(a): amended, on 10 September 2008, by [section 18(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 75(4)(a): amended, on 6 November 1985, by section 17(2)(a) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 75(4)(b): repealed, on 10 September 2008, by [section 18(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 75(5): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(5): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(7): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(5)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(8): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 75(7): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(8): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 75(8): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
@@ -6724,6 +6875,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 <details><summary>Amendment history</summary>
 
 - Section 75A: inserted, on 14 October 1981, by section 12 of the Social Security Amendment Act 1981 (1981 No 46).
+- Section 75A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 75A: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
@@ -6738,7 +6890,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 (3) The chief executive may, in the chief executive's discretion, pay all or any part of the benefit to the spouse or partner of a beneficiary who has been so imprisoned or detained, or who has escaped from such imprisonment or detention, or to any responsible person for the benefit of the spouse or partner or of any dependent child or children of such a beneficiary.
 
-(4) If a beneficiary is remanded in custody by a Court pending a further appearance before a Court, his benefit shall not be payable in respect of any period during which he is so in custody, but the chief executive may in the chief executive's discretion pay all or any part of the benefit in respect of that period after having regard to the beneficiary's financial circumstances and commitments.
+(4) If a beneficiary is remanded in custody by a court pending a further appearance before a court, his benefit shall not be payable in respect of any period during which he is so in custody, but the chief executive may in the chief executive's discretion pay all or any part of the benefit in respect of that period after having regard to the beneficiary's financial circumstances and commitments.
 
 (5) For the purposes of this section, the chief executive may in the chief executive's discretion regard as a period of imprisonment or detention in a prison, or a period of remand in custody, any period during which a person is a patient in a hospital within the meaning of [section 75(1)](#DLM363920) while serving a sentence of imprisonment, preventive detention, or corrective training, or while remanded in custody.
 
@@ -6748,16 +6900,21 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 - Section 76: replaced, on 28 September 1982, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 76 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 76(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 76(2): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 76(2): amended, on 1 April 1990, by [section 14(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 76(3): amended, on 30 June 1993, by section 19(2) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 76(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 76(3): amended, on 30 June 1993, by section 19(2) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 76(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 76(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 76(6): repealed, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
-- New Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(6): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 76(6): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Second section 76(6): repealed, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
 
 </details>
 
@@ -6787,29 +6944,27 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 <details><summary>Amendment history</summary>
 
-- Section 77: replaced, on 1 August 1991, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).
+- Section 77: replaced, on 1 August 1991, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 77(1): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 77(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 77(2): replaced, on 1 July 1993, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
 - Section 77(2): amended, on 24 September 2007, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(2): amended, on 1 April 1997, by section 33(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 77(2): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 77(2): amended, on 1 October 1998, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(2): amended, on 1 February 1999, by [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(2): amended, on 1 July 2001, by [section 15(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 77(2): amended, on 10 March 2003, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 77(2): amended, on 1 July 2001, by [section 15(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 77(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(3): replaced, on 1 April 1997, by section 33(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 77(3): amended, on 24 September 2007, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(3): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 77(3): amended, on 1 October 1998, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(3): amended, on 1 February 1999, by [section 75(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 77(3): amended, on 10 March 2003, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 77(3): amended, on 1 July 2001, by [section 15(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 77(3): amended, on 10 March 2003, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 77(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(3)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 77(3A): inserted, on 1 July 1996, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
-- Section 77(3A): amended, on 1 February 1999, by [section 75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 77(3A): inserted, on 1 July 1996, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
 - Section 77(3A): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 77(3A): amended, on 1 February 1999, by [section 75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 77(3A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 77(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(4)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 77(4)(a): amended, on 1 July 1993, pursuant to [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
 - Section 77(4)(b): replaced, on 24 September 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 77(4)(b)(i): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
@@ -6828,6 +6983,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 <details><summary>Amendment history</summary>
 
 - Section 78(2): replaced, on 9 February 1977, by section 26 of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 78(2): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
 </details>
 
@@ -6850,6 +7006,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 79(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 79(1)(a): amended, on 7 July 2010, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 79(1)(b): amended, on 7 July 2010, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 79(1)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -6929,11 +7086,12 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 <details><summary>Amendment history</summary>
 
 - Section 80: replaced, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 80(1): amended, on 15 April 2003, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 80(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 80(1): amended, on 15 April 2003, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 80(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 80(2): replaced, on 2 July 2007, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(2)(a): amended, on 24 September 2007, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)(a): amended, on 24 September 2007, by [section 36(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)(a): amended, on 24 September 2007, by [section 36(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(3): amended, on 2 July 2007, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(4): replaced, on 26 September 2002, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 80(5): amended, on 3 June 1998, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
@@ -6941,12 +7099,10 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 80(5)(a): amended, on 1 July 2001, by [section 43(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(5)(b): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80(5)(b): amended, on 2 July 2007, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(5)(c): amended, on 1 October 1998, by [section 49(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(5)(c): amended, on 1 July 2001, by[section 15(10)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(5)(c)(ii): amended, on 1 October 1998, by [section 49(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(5)(ca): inserted, on 1 July 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 80(5)(d)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50) .
-- Section 80(5)(d)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 80(5)(d)(ii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 80(6): repealed, on 1 July 2001, by [section 43(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(7): repealed, on 1 July 2001, by [section 43(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -6954,10 +7110,11 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 80(8)(b): amended, on 1 July 2001, by [section 43(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(8)(c): replaced, on 7 July 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 80(9): repealed, on 2 July 2007, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(10): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80(11): repealed, on 2 July 2007, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(12): repealed, on 2 July 2007, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(14)(a): amended, on 1 October 1998, by [section 49(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(14)(a): amended, on 1 July 2001, by [section 15(10)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80(14)(a): amended, on 1 October 1998, by [section 49(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(14)(b): amended, on 15 April 2005, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 
 </details>
@@ -6998,7 +7155,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 #### 80A Duty to advise change of circumstances affecting entitlement to benefit
 
-(1) Every beneficiary shall forthwith advise an officer of the Department of any change in circumstances which affects the right of the beneficiary to receive the benefit received by him or which affects the rate of any such benefit.
+(1) Every beneficiary shall forthwith advise an officer of the department of any change in circumstances which affects the right of the beneficiary to receive the benefit received by him or which affects the rate of any such benefit.
 
 (2) *\[Repealed\]*
 
@@ -7024,7 +7181,7 @@ In this section and in [sections 80BA to 80BC](#DLM364384) and in [Schedule 28](
   - (ii) if the person's employment terminated or the person is given notice of termination of employment before he or she applied for the benefit, the date the person's employment ceased; or
 - (b) in any other case, the period of 26 weeks immediately before the later of the dates referred to in subparagraphs (i) and (ii) of paragraph (a)
 
-**average wage** means the **average wage** (as defined in [section 3(1)](#DLM359124)) at the later of—
+**average wage** means the average wage (as defined in [section 3(1)](#DLM359124)) at the later of—
 
 - (a) the date the person became entitled to receive the benefit; or
 - (b) if the person's employment terminated or the person is given notice of termination of employment before he or she applied for the benefit, the date the person's employment ceased
@@ -7045,7 +7202,7 @@ In this section and in [sections 80BA to 80BC](#DLM364384) and in [Schedule 28](
   - (xi) an accommodation supplement under [section 61EA](#DLM362856);
   - (xii) *\[Repealed\]*
   - (xiii) *\[Repealed\]*
-- (b) the amount of any tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007:
+- (b) the amount of any tax withheld or deducted for any of those benefits under [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007
 
 **redundancy payment** means a payment (before the deduction of income tax) made in relation to the termination of a person's employment if—
 
@@ -7062,10 +7219,10 @@ but does not include—
 - (f) any payment (including holiday pay) if the chief executive considers that, but for the termination of the employment, it would have been paid as monetary remuneration of the person; or
 - (g) any payment made by a company to a director of the company under—
   - (i) its articles of association, for a company registered under the Companies Act 1955; or
-  - (ii) [Section 161](../1993/105-companies-act-1993.md#DLM320805) of the Companies Act 1993, for a company registered under that Act; or
+  - (ii) [section 161](../1993/105-companies-act-1993.md#DLM320805) of the Companies Act 1993, for a company registered under that Act; or
 - (h) any retirement payment
 
-**retirement payment** means a payment (before the deduction of income tax) made because of the termination of a person's employment on his or her retirement paid in one or more lump sums or on a periodical basis; but does not include—
+**retirement payment** means a payment (before the deduction of income tax) made because of the termination of a person's employment on his or her retirement paid in 1 or more lump sums or on a periodical basis; but does not include—
 
 - (a) a payment solely because of a seasonal lay-off; or
 - (b) a payment that depends on the completion of—
@@ -7075,7 +7232,7 @@ but does not include—
 - (d) any payment (including holiday pay) if the chief executive considers that, but for the termination of the employment, it would have been paid as monetary remuneration of the person; or
 - (e) any payment made by a company to a director of the company under—
   - (i) its articles of association, for a company registered under the Companies Act 1955; or
-  - (ii) [Section 161](../1993/105-companies-act-1993.md#DLM320805) of the Companies Act 1993, for a company registered under that Act; or
+  - (ii) [section 161](../1993/105-companies-act-1993.md#DLM320805) of the Companies Act 1993, for a company registered under that Act; or
 - (f) any payment from a superannuation fund or other similar payment
 
 **specified income**, in relation to a person, means—
@@ -7089,19 +7246,17 @@ but does not include—
 
 - Section 80B: replaced, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80B **average income**: replaced, on 1 May 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B **average income calculation period**:replaced, on 1 May 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B **income** paragraph (a)(iv): replaced, on 1 October 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B **income** paragraph (a)(v): repealed, on 1 October 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B **income** paragraph (a)(vi): repealed, on 1 October 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B **income** paragraph (a)(vii): repealed, on 1 October 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80B **average income calculation period**: replaced, on 1 May 2005, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80B **income** paragraph (a)(iv): replaced, on 1 July 2001, by [section 15(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80B **income** new paragraph (a)(v): inserted, on 1 July 2001, by [section 15(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80B **income** new paragraph (a)(vI): inserted, on 1 July 2001, by [section 15(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B **income** paragraph (a)(v): replaced, on 1 July 2001, by [section 15(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B **income** paragraph (a)(vi): replaced, on 1 July 2001, by [section 15(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B **income** paragraph (a)(vii): repealed, on 1 October 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80B **income** paragraph (a)(x): repealed, on 15 April 2005, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B **income**paragraph (a)(xii): repealed, on 17 May 2001, by [section 7(3)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 80B **income** paragraph (a)(xiIi): repealed, on 17 May 2001, by [section 7(3)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 80B **income** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 80B **income** paragraph (b): amended, on 1 April 2005, by[section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 80B **income** paragraph (a)(xii): repealed, on 17 May 2001, by [section 7(3)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 80B **income** paragraph (a)(xiii): repealed, on 17 May 2001, by [section 7(3)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 80B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80B **redundancy payment** paragraph (f): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80B **retirement payment** paragraph (d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80B **specified income**: inserted, on 1 May 2005, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 
 </details>
@@ -7143,9 +7298,9 @@ but does not include—
 - Section 80BA(4)(a)(i): amended, on 3 June 1998, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(a)(ii): amended, on 3 June 1998, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(b): amended, on 3 June 1998, by [section 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4)(b)(i): amended, on 1 October 1998, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80BA(4)(b)(i): amended, on 1 July 2001, by [section 15(10)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80BA(4)(b)(i): amended, on 15 April 2005, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 80BA(4)(b)(i): amended, on 1 July 2001, by [section 15(10)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80BA(4)(b)(i): amended, on 1 October 1998, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -7170,8 +7325,8 @@ but does not include—
 <details><summary>Amendment history</summary>
 
 - Section 80BB: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80BB(4): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 80BB(4): amended, on 26 September 2002, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 80BB(4): amended, on 26 September 2002, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 80BB(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -7193,8 +7348,8 @@ but does not include—
 <details><summary>Amendment history</summary>
 
 - Section 80BC: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80BC(2): amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 80BC(2): amended, on 26 September 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 80BC(2): amended, on 26 September 2002, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 80BC(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -7214,7 +7369,7 @@ but does not include—
 (4) If a person referred to in subsection (3) dies, the benefit ends 4 weeks following the death if—
 
 - (a) the person leaves a spouse or partner or a child; and
-- (b) the spouse or partner or child are not entitled to a lump sum payment under section 56 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 444 of the Accident Insurance Act 1998 or [section 382](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104500) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+- (b) the spouse or partner or child are not entitled to a lump sum payment under section 56 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 444 of the Accident Insurance Act 1998 or [section 382](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104500) of the Accident Compensation Act 2001.
 
 (5) In all other cases—
 
@@ -7235,17 +7390,20 @@ but does not include—
 <details><summary>Amendment history</summary>
 
 - Section 80BD: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80BD(3): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 80BD(3): amended, on 1 October 1998, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80BD(3): amended, on 1 July 2001, by [section 15(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80BD(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80BD(3): amended, on 15 April 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 80BD(3): amended, on 1 July 2001, by [section 15(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80BD(3): amended, on 1 October 1998, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80BD(4)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 80BD(4)(b): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 80BD(4)(b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 80BD(4)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 80BD(4)(b): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 80BD(5)(a): repealed, on 26 September 2002, by [section 18(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 80BD(5)(b): amended, on 26 September 2002, by [section 18(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 80BD(5)(b)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80BD(6): replaced, on 24 September 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80BD(6A): inserted, on 24 September 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80BD(7)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -7253,7 +7411,7 @@ but does not include—
 
 #### 80C Effect of sections 60H to 60M and section 80BA on entitlement to supplementary benefits and on spouses or partners
 
-(1) A person is not entitled to receive an emergency benefit under [section 61](#DLM362536) of this Act, or an accommodation supplement under [section 61EA](#DLM362856) of this Act, or temporary additional support under [section 61G](#DLM362924) or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the [Social Security (Working for Families) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md), while—
+(1) A person is not entitled to receive an emergency benefit under [section 61](#DLM362536), or an accommodation supplement under [section 61EA](#DLM362856), or temporary additional support under [section 61G](#DLM362924) or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the [Social Security (Working for Families) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md), while—
 
 - (a) the person is subject to a non-entitlement period; or
 - (b) the person is subject to a stand down under [section 80BA](#DLM364384); or
@@ -7267,23 +7425,23 @@ but does not include—
 
 - Section 80C: inserted, on 1 August 1991, by[section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 80C heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 80C(1): replaced, on 1 July 1997, by section 36(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80C(1): replaced, on 1 April 1997, by section 36(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80C(1): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 80C(1)(c): replaced, on 1 July 2001, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80C(1A): inserted, on 1 July 1993, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 3) 1993 (1993 No 57).
-- Section 80C(2): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 80C(2): amended, on 1 July 1997, by section 36(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80C(1A): inserted, on 1 July 1993, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 80C(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 80C(2): amended, on 1 April 1997, by section 36(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80C(2): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
 </details>
 
 <a id="DLM364426"></a>
 
-#### 80D Benefit applications by claimants under Injury Prevention, Rehabilitation, and Compensation Act 2001
+#### 80D Benefit applications by claimants under Accident Compensation Act 2001
 
 If—
 
-- (a) the Accident Compensation Corporation pays weekly compensation in respect of a claim made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
+- (a) the Accident Compensation Corporation pays weekly compensation in respect of a claim made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
 - (b) the claimant subsequently fails to establish his or her claim; and
 - (c) the claimant would otherwise have been entitled to a benefit during all or any part of the period in respect of which the compensation would have been paid if the claim had been accepted—
 
@@ -7297,7 +7455,10 @@ whichever is the later date.
 <details><summary>Amendment history</summary>
 
 - Section 80D: inserted, on 1 July 1992, by section 172(2) of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
-- Section 80D(a): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 80D heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 80D: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80D(a): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 80D(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -7321,8 +7482,11 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 - Section 81: replaced, on 1 April 1990, by [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 81(1): replaced, on 30 June 1993, by[section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 81(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 81(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(2): replaced, on 30 June 1993, by[section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 81(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(3): inserted, on 1 March 1991, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 81(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -7349,7 +7513,7 @@ provided that for good cause the chief executive may, in the chief executive's d
 
 (5) If any instalment of any benefit, or any part of any instalment, is not collected within such time as the chief executive may specify, the authority to collect such instalment, or part, shall lapse and the amount of benefit so unpaid shall be forfeited unless the chief executive is satisfied in any particular case that there was good cause for not collecting that instalment or that part of the instalment.
 
-(6) If it is satisfied that an advance payment of a benefit would best meet the immediate needs of a beneficiary, the chief executive may in the chief executive's discretion, on application by the beneficiary, make payment in advance of any number of instalments of the benefit, or part of it, not yet due, and the amount so paid in advance may be recovered under [section 86(1)](#DLM364809).
+(6) If the chief executive is satisfied that an advance payment of a benefit would best meet the immediate needs of a beneficiary, the chief executive may, in the chief executive's discretion, on application by the beneficiary, make payment in advance of any number of instalments of the benefit, or part of it, not yet due, and the amount so paid in advance may be recovered under [section 86(1)](#DLM364809).
 
 (6A) Despite subsection (3), if the immediate needs of the beneficiary relate to the supply of any goods or services to the beneficiary or a member of the beneficiary's family, the chief executive may pay the whole or any part of an advance payment of a benefit under subsection (6) to the supplier of the goods or services.
 
@@ -7365,31 +7529,38 @@ provided that for good cause the chief executive may, in the chief executive's d
 
 (7) Unless the chief executive in any particular case otherwise determines, it shall be a condition of every benefit that the applicant or beneficiary shall—
 
-- (a) supply the Department with particulars of an existing account held by the applicant or beneficiary with—
+- (a) supply the department with particulars of an existing account held by the applicant or beneficiary with—
   - (i) the Post Office Bank Limited, a private savings bank, a trustee savings bank, or the Public Service Investment Society Limited; or
   - (ii) a registered bank which, on 31 March 1987, was a trading bank; or
   - (iii) any other registered bank or a building society (being a registered bank or a building society approved for the purposes of this subsection by the Minister after consultation with the Minister of Finance); or
-- (b) open such an account, if one is not held, and supply the Department with particulars of the account; or
-- (c) supply the Department with particulars of a current membership held by the applicant or beneficiary with a credit union registered under [Part 3](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60280) of the Friendly Societies and Credit Unions Act 1982 (being a credit union approved for the purposes of this subsection by the Minister after consultation with the Minister of Finance)—
+- (b) open such an account, if one is not held, and supply the department with particulars of the account; or
+- (c) supply the department with particulars of a current membership held by the applicant or beneficiary with a credit union registered under [Part 3](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60280) of the Friendly Societies and Credit Unions Act 1982 (being a credit union approved for the purposes of this subsection by the Minister after consultation with the Minister of Finance)—
 
 and every instalment of the benefit may be paid by the chief executive into such account or in respect of such membership, as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 82: replaced, on 11 October 1978, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 82(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(1): amended, on 17 September 1997, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(2A): inserted, on 2 July 2007, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 82(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 82(3)(b)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 82(3) proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82(3) proviso paragraph (a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82(3) proviso paragraph (b)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 82(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(4): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 82(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(6): inserted, on 24 August 1979, by section 11 of the Social Security Amendment Act 1979 (1979 No 14).
+- Section 82(6): amended, on 26 September 2002, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 82(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(6): amended, on 17 September 1997, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 82(6): amended, on 26 September 2002, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 82(6A): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6B): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6C): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6D): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(7): replaced, on 26 October 1988, by section 21(1) of the Social Security Amendment Act (No 2) 1988 (1988 No 147).
+- Section 82(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(7): amended, on 1 April 1990, by [section 14(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 82(7)(a)(iii): amended, on 1 October 1998, by[section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(7)(c): amended, on 1 October 1998, by[section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -7408,13 +7579,12 @@ and every instalment of the benefit may be paid by the chief executive into such
 
 (4) This section does not apply to a beneficiary who is unable to provide satisfactory evidence of the beneficiary's tax file number within the time specified because of sickness, injury, or disability.
 
-(5) In this section, **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
+(5) In this section, **tax file number** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 82A: replaced, on 7 October 1998, by[section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/104-social-security-amendment-act-no-3-1998.md) of the Social Security Amendment Act (No 3) 1998 (1998 No 104).
-- Section 82A(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 82A(5): amended, on 1 April 2005, by[section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 82A(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7426,24 +7596,20 @@ and every instalment of the benefit may be paid by the chief executive into such
 
 (2) Subject to [section 12(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113994) of the New Zealand Superannuation and Retirement Income Act 2001, in any case where the chief executive determines that it would not be appropriate for any benefit to be paid as provided in subsection (1), the whole of the benefit may be paid to the person entitled to the benefit or the benefit may be allocated in such proportions as the chief executive determines between the beneficiary and the spouse or partner or other person who qualifies the beneficiary to be paid at the rate referred to in subsection (1).
 
-(3) In any case where a benefit is apportioned under subsection (1) or subsection (2), the proportion of the benefit paid to each person shall be deemed for the purposes of the Income Tax Act 2007 to be the income of the person to whom it is paid.
+(3) In any case where a benefit is apportioned under subsection (1) or subsection (2), the proportion of the benefit paid to each person shall be deemed for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to be the income of the person to whom it is paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 83: replaced, on 1 October 1986, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 83 heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 83(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 83(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 83(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 83(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 83(1): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 83(2): amended, on 26 September 2002, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 83(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 83(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 83(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 83(2): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 83(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 83(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 83(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83(3): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 83(3): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 83(2): amended, on 26 September 2002, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 83(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 83(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7464,7 +7630,7 @@ and every instalment of the benefit may be paid by the chief executive into such
   - (i) the Income Tax Act 1976, be considered to be assessable income of the person; or
   - (ii) the Income Tax Act 1994, be considered to be gross income of the person; or
   - (iii) the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), be considered to be income of the person; or
-  - (iv) the Income Tax Act 2007, be considered to be income of the person.
+  - (iv) the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), be considered to be income of the person.
 
 (5) If, as a result of the review, suspension, cancellation, or termination of an income-tested benefit, the chief executive determines that an amount for tax on the benefit has been paid in accordance with this section to the Commissioner in excess of the amount that is properly payable under this section, the chief executive may not recover the excess amount as a debt due to the Crown within the meaning of [section 85A](#DLM364804), but may recover that amount by—
 
@@ -7473,9 +7639,9 @@ and every instalment of the benefit may be paid by the chief executive into such
 
 (6) In this section,—
 
-**income-tested benefit** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or section YA 1 of the Income Tax Act 2007 (whichever is applicable) and not the meaning in [section 3(1)](#DLM359124) of this Act
+**income-tested benefit** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 (whichever is applicable) and not the meaning in [section 3(1)](#DLM359124) of this Act
 
-**source deduction payment** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (whichever is applicable) and includes a PAYE income payment, as that term is defined in section RD 3 of the Income Tax Act 2007 (if applicable)
+**source deduction payment** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (whichever is applicable) and includes a PAYE income payment, as that term is defined in [section RD 3](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 (if applicable)
 
 **specified provision**, in relation to a source deduction payment, means (as the case requires)—
 
@@ -7483,17 +7649,17 @@ and every instalment of the benefit may be paid by the chief executive into such
 - (b) the fourth proviso to section NC 6(1) of the Income Tax Act 1994; or
 - (c) section NC 6(1D) of the Income Tax Act 1994; or
 - (d) [section NC 6(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
-- (e) section RD 11(3) of the Income Tax Act 2007.
+- (e) [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 83A: inserted, on 15 April 2005, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 83A(4)(b)(iii): replaced, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(4)(b)(iv): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(6) **income-tested benefit**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(6) **source deduction payment**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(6) **specified provision** paragraph (d): replaced, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(6) **specified provision** paragraph (e): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(4)(b)(iii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(4)(b)(iv): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) **income-tested benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) **source deduction payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) **specified provision** paragraph (d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) **specified provision** paragraph (e): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7507,16 +7673,16 @@ and every instalment of the benefit may be paid by the chief executive into such
 
 (3) *\[Repealed\]*
 
-1938 No 7 s 69, 1945 No 11 s 30; 1958 No 46 s 27
+1938 No 7 s 69;1945 No 11 s 30; 1958 No 46 s 27
 
 <details><summary>Amendment history</summary>
 
 - Section 84(1): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 84(1): amended, on 11 October 1978, by [section 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 84(1): amended, on 11 October 1978, by [section 24(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58) by repealing the proviso.
+- Section 84(1): amended, on 1 July 1992, by section 11 of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 84(1): amended, on 1 April 1992, by[section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 (1992 No 141).
-- Section 84(1): amended, on 1 July 1992, by section 11 of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
-- Section 84(2): amended, on 7 June 1967, by section 3 Social Security Amendment Act 1967 (1967 No 4).
+- Section 84(1): amended, on 11 October 1978, by [section 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 84(1) proviso: repealed, on 11 October 1978, by [section 24(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 84(2): amended, on 7 June 1967, by section 3 of the Social Security Amendment Act 1967 (1967 No 4).
 - Section 84(3): repealed, on 1 April 1991, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 
 </details>
@@ -7528,9 +7694,9 @@ and every instalment of the benefit may be paid by the chief executive into such
 The payment of a benefit under this Act shall not operate—
 
 - (a) to take away or restrict any liability imposed by the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), or any other Act on any person for the maintenance or support of any other person; or
-- (b) to affect the power of a Court to make any maintenance order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or any other Act; or
+- (b) to affect the power of a court to make any maintenance order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or any other Act; or
 - (c) to affect the power of the Commissioner of Inland Revenue to make an assessment of child support or domestic maintenance, or accept a voluntary agreement, under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
-- (d) to affect the power of a Court to make an order under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150).
+- (d) to affect the power of a court to make an order under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150).
 
 <details><summary>Amendment history</summary>
 
@@ -7571,9 +7737,9 @@ The following payments or other sums are debts due to the Crown:
 
 <details><summary>Amendment history</summary>
 
-- Section 85A: inserted, on 26 September 2002, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 85A(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 85A: inserted, on 26 September 2002, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 85A(f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 85A(f): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 
 </details>
 
@@ -7599,7 +7765,7 @@ The following payments or other sums are debts due to the Crown:
 
 (1F) *\[Repealed\]*
 
-(2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding three times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [section 124(1)(d)](#DLM365476) of this Act or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
+(2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [section 124(1)(d)](#DLM365476) or under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
 (2A) The chief executive shall not impose any penalty on any person under subsection (2)—
 
@@ -7614,24 +7780,24 @@ The following payments or other sums are debts due to the Crown:
 
 (2C) In subsection (2), a person shall be considered to have obtained a payment or credit or advance by fraud if that person has made any statement knowing it to be false in any material particular, or has knowingly said or done anything or omitted to do or say anything for the purpose of misleading any officer concerned in the administration of this Act, for the purpose of obtaining a payment or credit or advance under this Act, as a result of which that person received that payment or credit or advance.
 
-(3) If, in the opinion of the chief executive, the spouse or partner of any beneficiary makes any false statement to or otherwise misleads any officer engaged in the administration of this Act, in relation to his or her income or other personal circumstances, as a result of which the benefit or an instalment of benefit is paid in excess of the amount to which the beneficiary is by law entitled, the amount so paid in excess may be recovered from that spouse or partner as a debt due to the Crown at the suit of any member of the chief executive, or the excess payment may be recovered by way of deduction from any instalments of any benefit or student allowance thereafter becoming payable to that spouse or partner.
+(3) If, in the opinion of the chief executive, the spouse or partner of any beneficiary makes any false statement to or otherwise misleads any officer engaged in the administration of this Act, in relation to his or her income or other personal circumstances, as a result of which the benefit or an instalment of benefit is paid in excess of the amount to which the beneficiary is by law entitled, the amount so paid in excess may be recovered from that spouse or partner as a debt due to the Crown at the suit of the chief executive, or the excess payment may be recovered by way of deduction from any instalments of any benefit or student allowance thereafter becoming payable to that spouse or partner.
 
-(4) If on the death of any beneficiary he is found to have been disqualified for any reason, including the receipt of any income or the possession of any property, from obtaining the benefit granted to him or from obtaining a benefit of the amount granted to him, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he was by law entitled shall constitute a debt owing to the Crown by the estate of the beneficiary, and may be recovered accordingly at the suit of any member of the chief executive.
+(4) If on the death of any beneficiary he is found to have been disqualified for any reason, including the receipt of any income or the possession of any property, from obtaining the benefit granted to him or from obtaining a benefit of the amount granted to him, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he was by law entitled shall constitute a debt owing to the Crown by the estate of the beneficiary, and may be recovered accordingly at the suit of the chief executive.
 
-(5) If on the death of the spouse or partner of any beneficiary it is found that for any reason, including the receipt of any income or the possession of any property by the deceased during her or his lifetime, the beneficiary has been granted a benefit to which he or she was not by law entitled or has been granted a benefit of an amount to which he or she was not by law entitled, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he or she was by law entitled shall constitute a debt owing to the Crown by the estate of the spouse or partner, and may be recovered accordingly at the suit of any member of the chief executive.
+(5) If on the death of the spouse or partner of any beneficiary it is found that for any reason, including the receipt of any income or the possession of any property by the deceased during her or his lifetime, the beneficiary has been granted a benefit to which he or she was not by law entitled or has been granted a benefit of an amount to which he or she was not by law entitled, an amount, to be assessed by the chief executive, equal to the total amount paid to the beneficiary in excess of the amount (if any) to which he or she was by law entitled shall constitute a debt owing to the Crown by the estate of the spouse or partner, and may be recovered accordingly at the suit of the chief executive.
 
 (6) For the purpose of determining for the purposes of subsection (4) or subsection (5) the total amount paid to a beneficiary by way of benefit in excess of the amount (if any) to which he or she was by law entitled, any property that was in the possession of the beneficiary or of the spouse or partner of the beneficiary at his or her death shall, unless in proceedings for the recovery of that excess (but subject to any decision by a District Court in any application under subsection (7)) the contrary is proved, be deemed to have been in his or her possession on such date as the chief executive determines, being not earlier than the date on which the benefit was first granted.
 
-(7) Notice in writing of every assessment by the chief executive under subsection (4) or subsection (5) shall be served on the executor or administrator of the estate of the deceased beneficiary or, as the case may be, of the deceased spouse or partner of the beneficiary, and the executor or administrator may, within one month after the service of the notice, apply to a District Court to review the assessment and any decision of the chief executive under subsection (6) in relation to that assessment.
+(7) Notice in writing of every assessment by the chief executive under subsection (4) or subsection (5) shall be served on the executor or administrator of the estate of the deceased beneficiary or, as the case may be, of the deceased spouse or partner of the beneficiary, and the executor or administrator may, within 1 month after the service of the notice, apply to a District Court to review the assessment and any decision of the chief executive under subsection (6) in relation to that assessment.
 
 (8) The following provisions shall apply with respect to every such application:
 
-- (a) the Court shall have jurisdiction with respect to the application irrespective of the amount of the assessment:
-- (b) the application shall not be heard in open Court:
-- (c) the Court may receive as evidence any statement, document, information, or matter that may in its opinion assist the Court to deal effectively with the application, whether or not the same would be otherwise admissible in a Court of law:
-- (d) in determining the application, the Court shall accept any date determined by the chief executive for the purposes of subsection (6) as the date on which any property was in the possession of the deceased, unless the Court is satisfied from the evidence produced that some other date should be fixed.
+- (a) the court shall have jurisdiction with respect to the application irrespective of the amount of the assessment:
+- (b) the application shall not be heard in open court:
+- (c) the court may receive as evidence any statement, document, information, or matter that may in its opinion assist the court to deal effectively with the application, whether or not the same would be otherwise admissible in a court of law:
+- (d) in determining the application, the court shall accept any date determined by the chief executive for the purposes of subsection (6) as the date on which any property was in the possession of the deceased, unless the court is satisfied from the evidence produced that some other date should be fixed.
 
-(9) In determining any such application, the Court may either confirm or cancel the assessment or increase or reduce the amount thereof or make such order as it considers just and equitable in the circumstances.
+(9) In determining any such application, the court may either confirm or cancel the assessment or increase or reduce the amount thereof or make such order as it considers just and equitable in the circumstances.
 
 (9A) The chief executive may not recover any sum comprising that part of a debt that was caused wholly or partly by an error to which the debtor did not intentionally contribute if—
 
@@ -7654,31 +7820,39 @@ The following payments or other sums are debts due to the Crown:
 
 <details><summary>Amendment history</summary>
 
-- Section 86(1): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1A): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1B): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1C): repealed, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1D): repealed, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1A): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1B): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1C): repealed, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1D): repealed, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1E): repealed, on 30 April 2007, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1F): repealed, on 30 April 2007, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2): replaced, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 86(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(2): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 86(2): amended, on 26 September 2002, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(2): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 86(2): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 86(2): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 86(2): amended, on 26 September 2002, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(2): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 86(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 86(2A): inserted, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(2A)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2B): inserted, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2B): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2C): inserted, on 30 June 1993, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 86(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 86(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 86(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 86(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 86(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 86(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(6): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 86(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 86(7): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 86(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 86(8)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(9A): replaced, on 26 September 2002, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(9B): inserted, on 26 September 2002, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(10): repealed, on 1 April 1991, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
@@ -7689,30 +7863,30 @@ The following payments or other sums are debts due to the Crown:
 
 #### 86A Deduction of benefit debts
 
-(1) Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to [section 86(2B)](#DLM364809), any penalty under [section 86(2)](#DLM364809) ) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
+(1) Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to [section 86(2B)](#DLM364809), any penalty under [section 86(2)](#DLM364809)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
 
 - (a) on his or her or its own account; or
 - (b) as an agent; or
 - (c) as a trustee; or
 - (d) for any other reason—
 
-to the person from whom that money may be recovered as a debt due to the Crown (in this section and in [sections 86C to 86I](#DLM364866) referred to as the debtor).
+to the person from whom that money may be recovered as a debt due to the Crown (in this section and in [sections 86C to 86I](#DLM364866) referred to as the **debtor**).
 
 (1A) For the avoidance of doubt, it is declared that a deduction notice may be issued under subsection (1), despite the fact that the debt to the Crown under this Act may not be recovered by civil action in a court of law because of the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100).
 
-(1B) A deduction notice may be issued under subsection (1) to the Accident Compensation Corporation requiring the Corporation to deduct the amount due from any weekly compensation in respect of loss of earnings or loss of potential earning capacity that is payable, or becomes payable, to the debtor by the Corporation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(1B) A deduction notice may be issued under subsection (1) to the Accident Compensation Corporation requiring the Corporation to deduct the amount due from any weekly compensation in respect of loss of earnings or loss of potential earning capacity that is payable, or becomes payable, to the debtor by the Corporation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (1C) A deduction notice under subsection (1) may be issued to recover—
 
 - (a) any amount that may be recovered as a debt due to the Crown under [section 27X](#DLM361553) (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991):
 - (b) any amount of maintenance debt (within the meaning of section [61CA](#DLM362565)).
 
-(2) The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken all reasonable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any Court to recover the debt before issuing a deduction notice.
+(2) The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken all reasonable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any court to recover the debt before issuing a deduction notice.
 
 (3) The chief executive shall specify in the deduction notice—
 
 - (a) whether the deduction is to be made as a lump sum or by instalments; and
-- (b) the time or times by which the person to whom the deduction notice is issued must pay the amounts deducted to the Department; and
+- (b) the time or times by which the person to whom the deduction notice is issued must pay the amounts deducted to the department; and
 - (c) the date on which the deduction notice shall take effect, being a date not earlier than the date on which it was issued.
 
 (4) The chief executive may revoke a deduction notice at any time by giving notice in writing to the person to whom the deduction notice was issued, or by issuing a new deduction notice, and, at the request of the debtor, the chief executive shall revoke the deduction notice if he or she is satisfied that the amount due has been paid.
@@ -7725,12 +7899,18 @@ to the person from whom that money may be recovered as a debt due to the Crown (
 
 <details><summary>Amendment history</summary>
 
-- Section 86A: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86A(1): amended, on 17 September 1997, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): inserted, on 17 September 1997, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
-- Section 86A(1B): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86A(1C): inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A(1B): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 86A(1B): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 86A(1C): inserted, on 17 September 1997, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 86A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86A(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86A(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86A(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -7742,7 +7922,7 @@ Where a debtor is employed within a department (within the meaning of the [State
 
 <details><summary>Amendment history</summary>
 
-- Section 86B: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86B: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -7754,7 +7934,7 @@ Where a person to whom a deduction notice has been issued deducts, pursuant to t
 
 <details><summary>Amendment history</summary>
 
-- Section 86C: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86C: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -7762,7 +7942,7 @@ Where a person to whom a deduction notice has been issued deducts, pursuant to t
 
 #### 86D Deduction notices issued on banks
 
-(1) Where the person to whom the deduction notice is issued is a bank, any money held by the bank to the credit of the debtor shall be subject to the provisions of [section 86A (1)](#DLM364857); and, during the subsistence of the deduction notice, the amount recoverable from the debtor shall be deemed to be held in trust for the Crown and, without prejudice to any other remedies against the debtor or any other person, any such amount shall be held in trust for the Crown and shall be recoverable from the bank under [section 86](#DLM364809) as if it were money payable under a benefit to which the debtor was not entitled.
+(1) Where the person to whom the deduction notice is issued is a bank, any money held by the bank to the credit of the debtor shall be subject to the provisions of [section 86A(1)](#DLM364857); and, during the subsistence of the deduction notice, the amount recoverable from the debtor shall be deemed to be held in trust for the Crown and, without prejudice to any other remedies against the debtor or any other person, any such amount shall be held in trust for the Crown and shall be recoverable from the bank under [section 86](#DLM364809) as if it were money payable under a benefit to which the debtor was not entitled.
 
 (2) For the purposes of this section, **bank** means a bank within the meaning of the Banking Act 1982, a credit union within the meaning of the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); but does not include the Reserve Bank of New Zealand established under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (except in relation to an account maintained by that bank for an employee of the bank).
 
@@ -7774,14 +7954,14 @@ Where a person to whom a deduction notice has been issued deducts, pursuant to t
 
 (4) For the purposes of this section, money—
 
-- (a) that is held in a joint bank account in the name of the debtor and one or more other persons; and
+- (a) that is held in a joint bank account in the name of the debtor and 1 or more other persons; and
 - (b) that can be withdrawn from the account by or on behalf of the debtor without a signature being required at the time of that withdrawal from, or on behalf of, the other person or persons—
 
 is deemed to be money that is on deposit with a bank to the credit of the debtor.
 
 <details><summary>Amendment history</summary>
 
-- Section 86D: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86D: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -7796,7 +7976,7 @@ Any person who makes a deduction pursuant to a deduction notice shall be deemed 
 
 <details><summary>Amendment history</summary>
 
-- Section 86E: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86E: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -7807,12 +7987,12 @@ Any person who makes a deduction pursuant to a deduction notice shall be deemed 
 Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $2,000 who—
 
 - (a) fails to make any deduction required by a deduction notice; or
-- (b) fails, after making a deduction, to pay the amount deducted to the Department within the time specified in the notice; or
-- (c) permits payment to or on behalf of any person, other than the Department, of any amount held in trust for the Crown under [section 86D](#DLM364868) or [section 86E](#DLM364872).
+- (b) fails, after making a deduction, to pay the amount deducted to the department within the time specified in the notice; or
+- (c) permits payment to or on behalf of any person, other than the department, of any amount held in trust for the Crown under [section 86D](#DLM364868) or [section 86E](#DLM364872).
 
 <details><summary>Amendment history</summary>
 
-- Section 86F: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86F: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -7822,15 +8002,14 @@ Every person commits an offence and shall be liable on summary conviction to a f
 
 (1) Notwithstanding anything in [sections 86A to 86F](#DLM364857) and [86H](#DLM364882) and [86I](#DLM364884), where a deduction notice is issued to an employer of a debtor, the employer shall not, in making deductions under the deduction notice, reduce the amount paid to the debtor by way of salary or wages in respect of any week to an amount that is less than 60% of the amount calculated as being the debtor's net ordinary weekly pay for a week.
 
-(2) For the purposes of this section, the debtor's ordinary weekly pay for a week is the balance left after deducting from the debtor's **ordinary weekly pay** (as defined in [section 8](../2003/129-holidays-act-2003.md#DLM236852) of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007 if that ordinary weekly pay were the only salary or wages paid to the debtor by the employer in respect of a week.
+(2) For the purposes of this section, the debtor's **ordinary weekly pay for a week** is the balance left after deducting from the debtor's ordinary weekly pay (as defined in [section 8](../2003/129-holidays-act-2003.md#DLM236852) of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) if that ordinary weekly pay were the only salary or wages paid to the debtor by the employer in respect of a week.
 
 <details><summary>Amendment history</summary>
 
-- Section 86G: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86G: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86G(1): amended, on 1 April 2004, by section [91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 86G(2): replaced, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
-- Section 86G(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 86G(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 86G(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -7838,19 +8017,19 @@ Every person commits an offence and shall be liable on summary conviction to a f
 
 #### 86H Variation or discharge of deduction notice
 
-(1) If a person to whom a deduction notice is issued or a debtor considers that a deduction notice has been issued in error, or contains an error, that person or the debtor may bring the matter to the notice of the office of the Department from which the notice was issued.
+(1) If a person to whom a deduction notice is issued or a debtor considers that a deduction notice has been issued in error, or contains an error, that person or the debtor may bring the matter to the notice of the office of the department from which the notice was issued.
 
-(2) If the matter is not rectified to the satisfaction of that person or the debtor, as the case may require, within 5 working days after the day on which that person or the debtor brings the matter to the notice of that office of the Department, that person or the debtor may apply *ex parte* to the Registrar of a District Court for the variation or discharge of the notice.
+(2) If the matter is not rectified to the satisfaction of that person or the debtor, as the case may require, within 5 working days after the day on which that person or the debtor brings the matter to the notice of that office of the department, that person or the debtor may apply *ex parte* to the Registrar of a District Court for the variation or discharge of the notice.
 
 (3) Where the Registrar is satisfied that an error has been made and the notice ought to be varied or discharged, the Registrar may vary or discharge the notice.
 
 (4) The variation or discharge shall take effect when notice of it is served on the person in accordance with [section 86J](#DLM364887).
 
-(5) The Registrar shall forthwith send a copy of the variation or discharge of the notice by registered letter to the office of the Department from which the notice was issued.
+(5) The Registrar shall forthwith send a copy of the variation or discharge of the notice by registered letter to the office of the department from which the notice was issued.
 
 <details><summary>Amendment history</summary>
 
-- Section 86H: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86H: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 </details>
 
@@ -7861,20 +8040,21 @@ Every person commits an offence and shall be liable on summary conviction to a f
 (1) Where any person to whom a deduction notice has been issued fails wholly or in part to—
 
 - (a) make any deduction required to be made by the notice; or
-- (b) pay any amount deducted pursuant to the notice to the Department by the time specified in the notice,—
+- (b) pay any amount deducted pursuant to the notice to the department by the time specified in the notice,—
 
-that person shall be liable to pay to the Department a penalty calculated as follows:
+that person shall be liable to pay to the department a penalty calculated as follows:
 
 - (c) on the amount in default, the greater of 10% of that amount or $5:
-- (d) for each additional month or part of a month the amount in default or any part thereof that has not been deducted or, as the case may be, has not been paid to the Department, a further penalty of the greater of 2% of that amount or part thereof or $1.
+- (d) for each additional month or part of a month the amount in default or any part thereof that has not been deducted or, as the case may be, has not been paid to the department, a further penalty of the greater of 2% of that amount or part thereof or $1.
 
 (2) Where any penalty is payable by any person under subsection (1), the chief executive, in his or her discretion, may remit the whole or part of that penalty where he or she is satisfied that the failure to make the deduction or make the payment was due to circumstances reasonably beyond the person's control, or that in all circumstances, the imposition of that penalty would be inequitable; and, where the debtor has already paid any penalty under this section, the chief executive may refund any excess.
 
-(3) An amount payable to the Department under subsection (1) may be recovered under [section 86](#DLM364809) as if it were money payable under a benefit to which the person was not entitled.
+(3) An amount payable to the department under subsection (1) may be recovered under [section 86](#DLM364809) as if it were money payable under a benefit to which the person was not entitled.
 
 <details><summary>Amendment history</summary>
 
-- Section 86I: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86I: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86I(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -7897,8 +8077,8 @@ that person shall be liable to pay to the Department a penalty calculated as fol
 
 <details><summary>Amendment history</summary>
 
-- Section 86J: inserted, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86J: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 86J: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86J(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
@@ -7912,7 +8092,7 @@ that person shall be liable to pay to the Department a penalty calculated as fol
 
 <details><summary>Amendment history</summary>
 
-- Section 86K: inserted, on 24 August 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 86K: replaced, on 24 August 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -7925,138 +8105,6 @@ that person shall be liable to pay to the Department a penalty calculated as fol
 - Part 1A: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 
 </details>
-
-<a id="DLM3264808"></a>
-
-#### 86A Interpretation
-
-<details><summary>Amendment history</summary>
-
-- Section 86A: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264809"></a>
-
-#### 86B Family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86B: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264810"></a>
-
-#### 86C Entitlement to family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86C: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264811"></a>
-
-#### 86D Rates of family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86D: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264812"></a>
-
-#### 86E Special family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86E: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264813"></a>
-
-#### 86F Rates of grants may be altered by Order in Council
-
-<details><summary>Amendment history</summary>
-
-- Section 86F: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264814"></a>
-
-#### 86G Person to whom family care grant payable
-
-<details><summary>Amendment history</summary>
-
-- Section 86G: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264815"></a>
-
-#### 86H Commencement of family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86H: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264816"></a>
-
-#### 86I Duration of family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86I: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264817"></a>
-
-#### 86J Review of grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86J: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264818"></a>
-
-#### 86K Cessation of family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86K: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
 
 <a id="DLM3264819"></a>
 
@@ -8179,7 +8227,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Heading : inserted, on 1 July 2001, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Heading: inserted, on 1 July 2001, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 
 </details>
 
@@ -8200,7 +8248,7 @@ In this Part, unless the context otherwise requires,—
 (2) An applicant for an unemployment benefit must be—
 
 - (a) aged 18 years or over; or
-- (b) aged 16 years or over, be married or in a civil union or in a de facto relationship, and have one or more dependent children.
+- (b) aged 16 years or over, be married or in a civil union or in a de facto relationship, and have 1 or more dependent children.
 
 (3) An applicant for an unemployment benefit must meet the residential requirements in [section 74AA](#DLM363796).
 
@@ -8216,16 +8264,20 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 89 heading : amended, on 1 July 2001, by [section 20(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89: amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89 heading: amended, on 1 July 2001, by [section 20(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(1): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(1)(b): repealed, on 1 July 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(1)(c): repealed, on 1 July 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(2): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 89(2)(b): amended, on 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 89(2)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 89(3): amended, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 89(4): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(3): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(4)(b): amended, on 1 July 2001, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(5): amended, on 1 July 2001, by [section 20(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(5): amended, on 1 July 2001, by [section 20(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(5): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(6): repealed, on 1 July 2001, by [section 20(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 
 </details>
@@ -8234,7 +8286,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 90 Unemployment benefit: grounds of hardship
 
-(1) The chief executive may grant an unemployment benefit under [section 89](#DLM365136) to a person who meets the criteria in section 89(1) and 89(2), but who does not meet the other criteria in that section, if—
+(1) The chief executive may grant an unemployment benefit under [section 89](#DLM365136) to a person who meets the criteria in section 89(1) and (2), but who does not meet the other criteria in that section, if—
 
 - (a) the person is suffering hardship; and
 - (b) the person is not qualified to receive any other benefit; and
@@ -8242,7 +8294,7 @@ In this Part, unless the context otherwise requires,—
 
 (2) Despite [section 91](#DLM365159), the chief executive may, during the period between the end of one academic year and the start of the next, grant an unemployment benefit under [section 89](#DLM365136) to a full-time student.
 
-(3) Despite [section 91](#DLM365159), the chief executive may, during the period between the end of 1 academic year and the start of the next, grant an unemployment benefit under [section 89](#DLM365136) to a full-time student who is aged 16 or 17 if the chief executive is satisfied that—
+(3) Despite [section 91](#DLM365159), the chief executive may, during the period between the end of one academic year and the start of the next, grant an unemployment benefit under [section 89](#DLM365136) to a full-time student who is aged 16 or 17 if the chief executive is satisfied that—
 
 - (a) [section 60FA(1)(b)](#DLM362146) applies to the student; or
 - (b) the student is married or in a civil union or in a de facto relationship.
@@ -8251,12 +8303,13 @@ In this Part, unless the context otherwise requires,—
 
 - Section 90: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 90 heading: amended, on 1 July 2001, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90: amended, on 1 July 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 90(1): amended, on 1 July 2001, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 90(1): amended, on 1 July 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 90(1)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 90(2): amended, on 1 July 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 90(3): inserted, on 1 July 2001, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 90(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 90(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -8313,7 +8366,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 93A: repealed, on 1 July 1993, by [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 93A: repealed, on 1 October 1986, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 
 </details>
 
@@ -8337,7 +8390,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 94A: repealed, on 1 July 1993, by [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 94A: repealed, on 1 October 1986, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 
 </details>
 
@@ -8375,7 +8428,7 @@ In this Part, unless the context otherwise requires,—
 
 (2) If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in [section 1A(a)(ii)](#DLM1001030)) require him or her to do any or all of the following:
 
-- (a) undertake one or more stated pre-benefit activities:
+- (a) undertake 1 or more stated pre-benefit activities:
 - (b) at any time before an unemployment benefit commences, attend and participate in any interview for an opportunity of suitable employment to which the person is referred by the chief executive:
 - (c) at any time before an unemployment benefit commences, accept any offer of suitable employment (whether or not the offer results from an interview of the kind described in paragraph (b)).
 
@@ -8454,7 +8507,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 <details><summary>Amendment history</summary>
 
 - Section 97: replaced, on 1 July 2001, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 97(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 97(2): replaced, on 24 September 2007, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -8464,7 +8517,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 <details><summary>Amendment history</summary>
 
-- Section 97A: repealed, on 1 July 1993, by [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 97A: repealed, on 1 October 1986, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 
 </details>
 
@@ -8506,22 +8559,24 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 - (a) the application of [section 60H](#DLM362182) (which relates to voluntary unemployment or loss of employment through misconduct etc); or
 - (ab) the application of [section 117](#DLM365398) (which relates to sanctions that may be imposed for failures to comply with work test or other obligations and work preparation interviews and exercises); or
-- (b) a strike, either by himself or herself, or by fellow members of the same union (as defined in [section 91(2)](#DLM365159)) at the same place of employment,—
+- (b) a strike, either by himself or herself, or by fellow members of the same union at the same place of employment,—
 
 then the rate of unemployment benefit that the applicant is entitled to receive during the period of non-entitlement of the spouse or partner is the appropriate rate in clause 5 of Schedule 9.
 
 <details><summary>Amendment history</summary>
 
 - Section 99: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 99 heading : amended, on 1 July 2001, by [section 26(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(1): amended, on 1 July 2001, by section [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 99 heading: amended, on 1 July 2001, by [section 26(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 99(1): amended, on 1 July 2001, by section [26(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 99(1): amended, on 1 July 2001, by section [26(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(2): repealed, on 1 July 2001, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 99(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 99(3): amended, on 1 July 2001, by [section 26(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(3): amended, on 1 July 2001, by [section 26(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(3): amended, on 1 July 2001, by [section 26(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 99(4): amended, on 1 July 2001, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(4): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 99(4): amended, on 1 July 2001, by [section 26(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 99(4): amended, on 1 July 2001, by [section 26(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(4)(ab): inserted, on 15 April 2005, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 99(4)(ab): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 99(4)(b): amended, on 1 July 2001, by [section 26(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -8635,7 +8690,7 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 - (d) any exemption from the work test under [section 105](#DLM365312); and
 - (e) a sanction applying under any of former [sections 115 to 118](#DLM365386).
 
-(4) In this section, former section means a section of this Act as it was before 1 July 2001.
+(4) In this section, **former section** means a section of this Act as it was before 1 July 2001.
 
 <details><summary>Amendment history</summary>
 
@@ -8661,13 +8716,19 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 
 <details><summary>Amendment history</summary>
 
-- Section 100A: repealed, on 1 July 1993, by [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 100A: repealed, on 1 July 1993, by [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
 </details>
 
 *\[Repealed\]*
 
 ### Work test
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+
+</details>
 
 <a id="DLM365285"></a>
 
@@ -8764,7 +8825,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 
 <details><summary>Amendment history</summary>
 
-- Section 104: repealed, on 10 March 2003, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 104: repealed, on 10 March 2003, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -8860,17 +8921,21 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 
 #### 105C Department to explain to beneficiaries their rights and obligations
 
-The chief executive must take reasonable and appropriate steps to make every work-tested beneficiary aware, before he or she signs a job seeker agreement, of—
+The chief executive must take reasonable and appropriate steps to make every work-tested beneficiary aware of—
 
 - (a) his or her obligations arising from payment of a work-tested benefit; and
-- (b) the import and consequences of signing a job seeker agreement; and
+- (b) *\[Repealed\]*
 - (c) the consequences of failure to comply with the work test and, in particular, the sanctions that may be imposed under [section 117](#DLM365398); and
-- (d) the beneficiary's right under [section 105B(3)](#DLM365324) to ask for a review of his or her job seeker agreement; and
-- (e) the beneficiary's rights under [sections 10A](#DLM360761) and [12J](#DLM360964) to review and appeal decisions relating to the job seeker agreement.
+- (d) *\[Repealed\]*
+- (e) the beneficiary's rights under [sections 10A](#DLM360761) and [12J](#DLM360964) to review and appeal decisions relating to his or her work test obligatiions.
 
 <details><summary>Amendment history</summary>
 
 - Section 105C: inserted, on 1 July 2001, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 105C: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 105C(b): repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 105C(d): repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 105C(e): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -8978,7 +9043,7 @@ The chief executive must take reasonable and appropriate steps to make every wor
 - (a) the chief executive considers the recognised community activity is suitable for the beneficiary to undertake; and
 - (b) there are no job seeker development activities or other activities specified in the agreement that would be more suitable for the beneficiary to undertake.
 
-(4) If a beneficiary's job seeker agreement specifies other assistance that the Department will give the beneficiary, then the chief executive must provide that specified assistance, subject to any conditions set out in the job seeker agreement.
+(4) If a beneficiary's job seeker agreement specifies other assistance that the department will give the beneficiary, then the chief executive must provide that specified assistance, subject to any conditions set out in the job seeker agreement.
 
 (5) This section applies only in respect of a beneficiary to whom [section 102A(1)(h)](#DLM365297) for the time being applies.
 
@@ -9004,6 +9069,12 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 ### Sanctions regime
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+
+</details>
+
 <a id="DLM365374"></a>
 
 #### 113 Procedure for imposing sanctions
@@ -9025,14 +9096,19 @@ The chief executive must take reasonable and appropriate steps to make every wor
 <details><summary>Amendment history</summary>
 
 - Section 113: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 113: amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(1): amended, on 1 July 2001, by [section 43(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 113(1): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(2): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(2)(c): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 113(2)(c): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(2)(d): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 113(2)(d): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(2)(e): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 113(2)(e): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(2)(f): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 113(2)(f): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(3): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 113(3): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 
 </details>
 
@@ -9176,7 +9252,7 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person wh
 
 (3A) For the purpose of subsection (1)(a), the chief executive must treat an unemployment benefit that expires under [section 99AA](#DLM3272600), and an unemployment benefit re-granted to the beneficiary under [section 99AB](#DLM3272605), as the same benefit.
 
-(4) Nothing in subsection (1)(b)(ii) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the the appropriate work test obligation or other obligation imposed by this Act.
+(4) Nothing in subsection (1)(b)(ii) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the appropriate work test obligation or other obligation imposed by this Act.
 
 (5) In this section, **working day** means a day on which a person was required to work in the employment referred to in subsection (3).
 
@@ -9187,9 +9263,9 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person wh
 - Section 119(1)(a): replaced, on 1 July 2001, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): amended, on 27 September 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(1)(ab): inserted, on 27 September 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 119(2): amended, on 1 July 2001, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(2): amended, on 24 September 2007, by [section 42(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(2): amended, on 24 September 2007, by [section 42(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(2): amended, on 1 July 2001, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(3A): inserted, on 27 September 2010, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(4): amended, on 24 September 2007, by [section 42(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(5): amended, on 27 September 2010, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -9203,17 +9279,17 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person wh
 (1) If the reduction, suspension, or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test married rate results from the failure of one of the spouses or partners in respect of whom the benefit is paid to comply with a work-test obligation—
 
 - (a) it applies to only half the applicable rate of the benefit before any abatement on account of income; and
-- (b) the other spouse or partner is entitled to receive half of that rate (and the appropriate Income Test applies to that rate, but at half the abatement rate in that test).
+- (b) the other spouse or partner is entitled to receive half of that rate (and the appropriate income test applies to that rate, but at half the abatement rate in that test).
 
 (1A) If the reduction, suspension, or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test married rate results from failures of both spouses or partners to comply with work test obligations, and they have no dependent children,—
 
 - (a) the reduction, suspension, or cancellation in respect of each spouse or partner applies only to 50% of the applicable rate of the benefit before abatement on account of income payable in respect of that spouse or partner; and
 - (b) any amount of the benefit payable to the spouses or partners after that reduction, suspension, or cancellation is applied is subject to the appropriate income test but at half the abatement rate under that test.
 
-(2) If the suspension or cancellation under [section 60H](#DLM362182) or [117](#DLM365398) of a benefit payable at a work-test married rate results from section 60H(3) applying to both work-tested spouses or partners or the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have one or more dependent children,—
+(2) If the suspension or cancellation under [section 60H](#DLM362182) or [117](#DLM365398) of a benefit payable at a work-test married rate results from section 60H(3) applying to both work-tested spouses or partners or the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have 1 or more dependent children,—
 
 - (a) the suspension or cancellation applies to only half the applicable rate of the benefit before any abatement on account of income; and
-- (b) the spouses or partners are entitled to receive half that rate (and the appropriate Income Test applies to that rate).
+- (b) the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
 
 (3) Section (2)(b) is subject to [section 83](#DLM364464).
 
@@ -9227,6 +9303,18 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person wh
 
 </details>
 
+<a id="DLM4501460"></a>
+
+#### 120A Costs incurred by Authority
+
+<details><summary>Amendment history</summary>
+
+- Section 120A: repealed, on 1 July 1993, by [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM365427"></a>
 
 #### 121 Effect of sanctions on benefit of sole parent
@@ -9234,7 +9322,7 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person wh
 Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment of a benefit of a person who is a sole parent is to be suspended or cancelled,—
 
 - (a) the suspension or cancellation applies only to 50% of the applicable rate of the benefit before any abatement on account of income; and
-- (b) the person is entitled during the period of suspension or cancellation to receive 50% of that rate of benefit, and the appropriate Income Test applies to that rate but at half the abatement rate in that Income Test.
+- (b) the person is entitled during the period of suspension or cancellation to receive 50% of that rate of benefit, and the appropriate income test applies to that rate but at half the abatement rate in that income test.
 
 <details><summary>Amendment history</summary>
 
@@ -9245,11 +9333,17 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 
 ### General provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+
+</details>
+
 <a id="DLM365432"></a>
 
 #### 122 Meaning of recompliance
 
-In relation to a failure under [section 115](#DLM365386) or [section 115A](#DLM365390), a person recomplies (for the purpose of [section 117](#DLM365398)) if the person remedies the relevant failure or, if it is not possible to remedy the failure, the person undertakes to the satisfaction of the chief executive,—
+In relation to a failure under [section 115](#DLM365386) or [section 115A](#DLM365390), a person **recomplies** (for the purpose of [section 117](#DLM365398)) if the person remedies the relevant failure or, if it is not possible to remedy the failure, the person undertakes to the satisfaction of the chief executive,—
 
 - (a) in the case of a work-tested beneficiary, an activity that is the same as, or substantially similar to, the activity that the person failed to comply with under the applicable work test obligation; or
 - (b) in any other case, some other activity of the kind specified in [section 60GAB(5)](#DLM362173) and approved by the chief executive.
@@ -9348,9 +9442,9 @@ In relation to a failure under [section 115](#DLM365386) or [section 115A](#DLM3
 <details><summary>Amendment history</summary>
 
 - Section 123B: replaced, on 1 July 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 123B(1)(b)(i): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123B(1)(b)(i): replaced, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 123B(5)(a): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 123B(7): amended, on 26 September 2002, by[section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 123B(7): amended, on 26 September 2002, by[section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -9385,7 +9479,7 @@ In relation to a failure under [section 115](#DLM365386) or [section 115A](#DLM3
 
 Without limiting the general power to make regulations conferred by [section 132](#DLM365893), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) specifying the categories of persons who may be exempted under [section 105](#DLM365312) from some or all of their work test obligations or the obligation to comply with [section 60HA](#DLM362309) and specifying the grounds on which exemptions may be granted for each of those categories:
+- (a) specifying the categories of persons who may be exempted under [section 105](#DLM365312) from some or all of their work test obligations or the obligation to comply with [section 60HA](#DLM362309) and specifying the grounds on which exemptions may be granted for each of those categories.
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
@@ -9407,7 +9501,7 @@ Without limiting the general power to make regulations conferred by [section 132
 
 #### 124 Money payable out of Crown Bank Account
 
-(1) There shall from time to time be paid out of the Crown Bank Account, from money appropriated by Parliament for the purpose,—
+(1) There shall from time to time be paid out of a Crown Bank Account, from money appropriated by Parliament for the purpose,—
 
 - (a) all money required to be expended in providing benefits and making other payments under this Act:
 - (aa) *\[Repealed\]*
@@ -9430,9 +9524,9 @@ Without limiting the general power to make regulations conferred by [section 132
 
 (1B) As soon as practicable after approving a welfare programme pursuant to subsection (1)(d), the Minister must publish in the *Gazette* and lay before the House of Representatives a copy of the programme.
 
-(1C) There must from time to time be paid out of the Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under [section 61CF](#DLM362587).
+(1C) There must from time to time be paid out of a Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under [section 61CF](#DLM362587).
 
-(2) This subsection applies to a payment made to a person out of the Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if—
+(2) This subsection applies to a payment made to a person out of a Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if—
 
 - (a) either—
   - (i) it was obtained by fraud; or
@@ -9455,16 +9549,20 @@ Without limiting the general power to make regulations conferred by [section 132
 
 <details><summary>Amendment history</summary>
 
-- Section 124: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 124 heading: amended (with effect on 1 July 1989), on 26 July 1989, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 124(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 124(1)(a): amended, on 1 April 2005, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 124(1)(aa): repealed, on 1 October 1986, by[section 17(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 124(1)(b): replaced, on 1 April 1972, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 124(1)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 124(1)(d): replaced, on 17 September 1997, by Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 124(1)(d): replaced, on 17 September 1997, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 124(1)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1)(da): repealed, on 15 April 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 124(1)(dd): repealed on 5 November 1976, by [section 28(3)(a)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437145) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).
-- (1A): insertedSubsection , on 30 June 1993, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) Social Security Amendment Act (No 3) (1993 No 57).
-- Section 124(1A): amended, on 1 April 2005, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 124(1A): inserted, on 30 June 1993, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 124(1A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 124(1A)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 124(1A)(b): amended, on 1 April 2005, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 124(1B): inserted, on 17 September 1997, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 124(1C): inserted, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2): replaced, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
@@ -9502,18 +9600,17 @@ Without limiting the general power to make regulations conferred by [section 132
 
 #### 126 Cost of repair and replacement of artificial limbs
 
-There shall from time to time be paid out of the Crown Bank Account out of money appropriated by Parliament for the purpose such sums as may be necessary to defray the reasonable cost of the repair or renewal by the New Zealand Artificial Limb Board, or by any other body or person specified from time to time by the Minister, by notice in the *Gazette*, of any artificial arm, hand, leg, or foot belonging to any person who is entitled to have that artificial limb repaired or renewed free of charge pursuant to the provisions of [Part 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104542) of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+There shall from time to time be paid out of Crown Bank Account out of money appropriated by Parliament for the purpose such sums as may be necessary to defray the reasonable cost of the repair or renewal by the New Zealand Artificial Limb Board, or by any other body or person specified from time to time by the Minister, by notice in the *Gazette*, of any artificial arm, hand, leg, or foot belonging to any person who is entitled to have that artificial limb repaired or renewed free of charge pursuant to the provisions of [Part 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104542) of Schedule 1 of the Accident Compensation Act 2001.
 
 1938 No 7 s 106B; 1963 No 47 s 56
 
 <details><summary>Amendment history</summary>
 
-- Section 126: amended, on 1 November 1976, by section 35(1) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 126: amended, on 1 November 1976, by section 35(2) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 126: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 126: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 126: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 126: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 126: amended, on 15 April 2005, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 126: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 126: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 126: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -9532,7 +9629,7 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 **benefit** has the meaning given to it in [section 3(1)](#DLM359124); except that the term also includes—
 
 - (a) a lump sum payable under [section 61DB](#DLM362709) or [section 61DC](#DLM362736) or [section 61DD](#DLM362759):
-- (b) any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](#DLM365476):
+- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](#DLM365476)
 
 **fine** means—
 
@@ -9556,14 +9653,13 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 
 - Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Section 126A heading: amended, on 23 July 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
-- Section 126A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(1) **benefit** paragraph (b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 126A(1) **chief executive**: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(1) **fine**: replaced, on 13 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(2): amended, on 23 July 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(3): amended, on 23 July 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 126A(3): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(3A): inserted, on 23 July 2011, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(4): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(4): amended, on 23 July 2011, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) of the Social Security Amendment Act 2011 (2011 No 48).
@@ -9611,8 +9707,8 @@ to anything done, before 31 December 2001, which—
 <details><summary>Amendment history</summary>
 
 - Section 126B: inserted, on 17 September 1997, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 126B: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126B: amended, on 1 October 1999, by [section 7(a)](../1999/100-human-rights-amendment-act-1999.md#DLM39245) of the Human Rights Amendment Act 1999 (1999 No 100).
+- Section 126B(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126B(c)(i): amended, on 1 October 1999, by [section 7(b)](../1999/100-human-rights-amendment-act-1999.md#DLM39245) of the Human Rights Amendment Act 1999 (1999 No 100).
 - Section 126B(c)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
@@ -9636,13 +9732,14 @@ commits an offence and shall be liable on summary conviction to imprisonment for
 <details><summary>Amendment history</summary>
 
 - Section 127: replaced, on 20 October 1972, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 127: amended, on 30 June 1993, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127: amended, on 23 December 1977, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
-- Section 127(a): replaced, on 1 April 1990, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 127(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 127(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 127(a): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 127(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 127(c): amended, on 25 January 2005 pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 127(a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 127(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 127(c): replaced, on 30 June 1993, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 127(c): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 127(d): inserted, on 30 June 1993, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127(e): replaced, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 127(f): inserted, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
@@ -9804,7 +9901,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 132AA: inserted, on 26 September 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 132AA: inserted, on 26 September 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -9815,7 +9912,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 (1) Without limiting the general power to make regulations under [section 132](#DLM365893), the Governor-General may, by Order in Council, make regulations for the purposes of [section 61G](#DLM362924) (which relates to temporary additional support) including, without limitation, provisions that—
 
 - (a) prescribe or provide for the setting of eligibility criteria for receiving temporary additional support:
-- (b) prescribe amounts allowed for standard living costs that ought to be met from chargeable income (**standard costs**), or 1 or more means of calculating amounts of standard. costs, which may differ depending on—
+- (b) prescribe amounts allowed for standard living costs that ought to be met from chargeable income (**standard costs**), or 1 or more means of calculating amounts of standard costs, which may differ depending on—
   - (i) whether the applicant or the applicant's spouse or partner, or both of them, is or are receiving a benefit or tax credit:
   - (ii) the kind and amount of benefit or benefits or tax credit or credits received by the applicant or his or her spouse or partner:
   - (iii) whether the applicant has a spouse or partner or dependent children:
@@ -9839,9 +9936,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 132AB: inserted, on 4 June 2004, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 132AB(1)(b): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132AB(1)(e): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132AB(1)(f): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(i): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(ii): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(iii): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(iv): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(e)(i): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(f)(i): amended, on 26 April 2005, by[section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 132AB(2): amended, on 26 April 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
@@ -9860,14 +9960,14 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (ii) their use as evidence that the holder or a dependent spouse or partner or child of the holder is exempt from any obligation under this Act or any regulations made under this Act:
   - (iii) their use to obtain any payment or exemption from payment in consideration of services supplied to the holder of the entitlement card, or his or her dependent spouse or partner or child, whether those services are supplied under this Act, any other Act, or otherwise:
   - (iv) placing time limits on the validity of entitlement cards:
-  - (v) placing obligations on holders to return entitlement cards to the Department:
-  - (vi) Any other conditions relating to their use.
+  - (v) placing obligations on holders to return entitlement cards to the department:
+  - (vi) any other conditions relating to their use.
 - (d) prescribing offences relating to the improper use of entitlement cards (other than a use which constitutes an offence under [section 127](#DLM365851)), or for their non-return after their expiry, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000 and, where the offence is a continuing one, a further amount not exceeding $50 for every day or part of a day during which the offence has continued.
 
 (2) For the avoidance of doubt it is hereby declared that regulations made under this section may provide for entitlement cards to have all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them, which may contain all or any of the following information:
 
 - (a) the cardholder's name:
-- (b) an identifying number assigned by the Department to the cardholder:
+- (b) an identifying number assigned by the department to the cardholder:
 - (c) a number or code indicating the cardholder's class of eligibility for the card:
 - (d) an identifying number assigned to the card:
 - (e) the commencement and expiry dates of the card:
@@ -9885,8 +9985,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - Section 132A: inserted, on 1 August 1991, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 132A(1)(ba): inserted, on 22 May 2007, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
-- Section 132A(1)(c)(ii) : amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132A(1)(c)(iii) : amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132A(1)(c)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132A(1)(c)(iii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 132A(2): inserted, on 30 June 1993, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 132A(2): amended, on 22 May 2007, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
 - Section 132A(3): inserted, on 22 May 2007, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
@@ -9985,10 +10085,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 132C: inserted, on 2 September 1996, by section 5 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 132C(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 132C(1)(g): replaced, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 132C(h): repealed, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 132C(i): repealed, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 132C(j): repealed, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(g)(i): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(g)(iv): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(g)(vi): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(h): repealed, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(i): repealed, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(j): repealed, on 28 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
 - Section 132C(2): inserted, on 28 March 1998, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
 
 </details>
@@ -10066,7 +10171,7 @@ Without limiting the general power to make regulations conferred by [section 132
 
 <details><summary>Amendment history</summary>
 
-- Section 132G: inserted, on 26 September 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 132G: inserted, on 26 September 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -10119,7 +10224,7 @@ Without limiting the general power to make regulations conferred by [section 132
 <details><summary>Amendment history</summary>
 
 - Section 132H: inserted, on 2 July 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 132H(2)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 132H(2)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -10347,6 +10452,12 @@ In this Part, unless the context otherwise requires,—
 
 ### Needs assessment
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+</details>
+
 <a id="DLM366096"></a>
 
 #### 137 Needs assessment
@@ -10404,6 +10515,12 @@ In this Part, unless the context otherwise requires,—
 </details>
 
 ### Liability to pay
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+</details>
 
 <a id="DLM366303"></a>
 
@@ -10479,7 +10596,7 @@ In this Part, unless the context otherwise requires,—
 
 p = c − (b − a)
 
-*where*
+*where* —
 
 *p* is the amount the funder must pay
 
@@ -10528,6 +10645,12 @@ p = c − (b − a)
 
 ### Means assessment
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+</details>
+
 <a id="DLM366320"></a>
 
 #### 144 Application for means assessment
@@ -10554,10 +10677,10 @@ In this Part, **date of means assessment** means,—
 - (b) in the case of a review of a means assessment for which the person has applied under [section 150(1)(a)](#DLM366338), the date on which the application for the review is received:
 - (c) in the case of a review under [section 150(1)(b)](#DLM366338), the date of means assessment that applied to the earlier, apparently mistaken, means assessment:
 - (d) in the case of a review under [section 150(1)(c)](#DLM366338), the date, determined by the chief executive, on which the person's circumstances changed:
-- (e) in the case of a review under [section 150(2)](#DLM366338), the date on which the chief executive initiated the review.
+- (e) in the case of a review under [section 150(2)](#DLM366338), the date on which the chief executive initiated the review:
 - (f) in the case of a review under [section 150(2A)](#DLM366338)—
   - (i) conducted by the chief executive in the event of a general adjustment of rates of benefits or allowances, the date of that general adjustment; or
-  - (ii) conducted as a result of advice received by the Department under [section 149(1)](#DLM366335), the date on which that advice was received; or
+  - (ii) conducted as a result of advice received by the department under [section 149(1)](#DLM366335), the date on which that advice was received; or
   - (iii) conducted by the chief executive in any other case, the date on which the chief executive initiated the review.
 
 <details><summary>Amendment history</summary>
@@ -10603,7 +10726,8 @@ In this Part, **date of means assessment** means,—
 <details><summary>Amendment history</summary>
 
 - Section 147: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 147(4): amended, on 22 November 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 147(4)(a): amended, on 22 November 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 147(4)(b): amended, on 22 November 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
 
@@ -10639,7 +10763,7 @@ In this Part, **date of means assessment** means,—
 
 #### 149 Obligation to advise change of circumstances and right to apply for review
 
-(1) Every person listed in subsection (2) is obliged to advise the Department of any change in the financial or other circumstances of a person who has been means assessed, or of that person's spouse or partner, if the person—
+(1) Every person listed in subsection (2) is obliged to advise the department of any change in the financial or other circumstances of a person who has been means assessed, or of that person's spouse or partner, if the person—
 
 - (a) knows or ought to know of the change of circumstances; and
 - (b) knows or ought to know that the change might mean that the means assessment is no longer accurate.
@@ -10664,7 +10788,10 @@ In this Part, **date of means assessment** means,—
 <details><summary>Amendment history</summary>
 
 - Section 149: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 149(1): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 149(1A): inserted, on 22 November 2006, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 149(2)(b): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 149(2)(c): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -10704,10 +10831,15 @@ In this Part, **date of means assessment** means,—
 <details><summary>Amendment history</summary>
 
 - Section 150: inserted , on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 150(1)(c): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 150(1)(c)(i): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 150(1)(c)(ii): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 150(1)(c)(iii): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 150(2A): inserted, on 22 November 2006, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(3): amended, on 22 November 2006, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(4): replaced, on 22 November 2006, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(4A): inserted, on 22 November 2006, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 150(4B): inserted, on 22 November 2006, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
 
@@ -10725,10 +10857,19 @@ In this Part, **date of means assessment** means,—
 <details><summary>Amendment history</summary>
 
 - Section 151: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 151(1): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 151(2): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 151(2)(b): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
 ### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+</details>
 
 <a id="DLM366347"></a>
 
@@ -10791,24 +10932,24 @@ A person who has been means assessed as to assets may apply for a loan under the
 - (d) providing, in accordance with [section 154](#DLM366352), for payment of a clothing allowance, and setting the amount of any clothing allowance payable:
 - (e) prescribing, for the purpose of [section 147A](#DLM366331), rules relating to deprivation of property, income, or both, and the circumstances in which those rules apply:
 - (f) prescribing the gifting period and the allowable gifts, or the value of any allowable gifts, for the purpose of [Part 2](#DLM367454) of Schedule 27:
-- (g) amending the maximum value of pre-paid funerals for the purposes of paragraph (d) of the definition of **exempt assets** in [Part 2](#DLM367454) of Schedule 27:
-- (h) prescribing assets, or an amount of assets, that are exempt assets for the purpose of paragraph (f) of the definition of **exempt assets** in [Part 2](#DLM367454) of Schedule 27:
-- (i) increasing the income-from-assets exemption in accordance with subsection (2):
-- (j) prescribing an amount or type of income, or an amount of a certain type of income, that is not to be included in a means assessment as to income, as provided for in paragraph (k) of the definition of **income** in [Part 3](#DLM367463) of Schedule 27:
+- (g) amending the maximum value of pre-paid funerals for the purposes of paragraph (d) of the definition of exempt assets in [Part 2](#DLM367454) of Schedule 27:
+- (h) prescribing assets, or an amount of assets, that are exempt assets for the purpose of paragraph (f) of the definition of exempt assets in [Part 2](#DLM367454) of Schedule 27:
+- (i) increasing the applicable asset thresholds and the income-from-assets exemption in accordance with subsection (2):
+- (j) prescribing an amount or type of income, or an amount of a certain type of income, that is not to be included in a means assessment as to income, as provided for in paragraph (k) of the definition of income in [Part 3](#DLM367463) of Schedule 27:
 - (k) prescribing the amount of personal allowance:
 - (l) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-(2) The income-from-assets exemption (as defined in [Part 3](#DLM367463) of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the All Groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
+(2) The applicable asset thresholds set out in [Part 1](#DLM3313170) of Schedule 27 must be increased on 1 July 2013, and on every following 1 July, and the income-from-assets exemption (as defined in [Part 3](#DLM367463) of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the All Groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
 
-(2A) The adjustments (by any percentage movement in the All Groups index number of the New Zealand Consumers Price Index) required under subsection (2) as at 1 July 2011, 1 July 2012, and 1 July 2013 must, despite that subsection, be calculated,—
+(2A) The adjustments (by any percentage movement in the All Groups index number of the New Zealand Consumers Price Index) required under subsection (2) as at 1 July 2011, 1 July 2012, and 1 July 2013 insofar as they are required for the income-from-assets exemption (but not insofar as they are required for the applicable asset thresholds) must, despite that subsection, be calculated,—
 
 - (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using, for those quarters, the All Groups index numbers of the New Zealand Consumers Price Index published by Statistics New Zealand; and
 - (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using, for those quarters, the All Groups excluding cigarettes and other tobacco products index numbers of the New Zealand Consumers Price Index published by Statistics New Zealand.
 
-(3) If the adjusted amount of income-from-assets exemption is not a whole number of dollars—
+(3) If the adjusted amount of an applicable asset threshold or, as the case requires, of income-from-assets exemption is not a whole number of dollars—
 
 - (a) it must be rounded up to the nearest whole number of dollars; but
-- (b) the adjustment made in the following year must be based on the income-from-assets exemption as it was before it was rounded up.
+- (b) the adjustment made in the following year must be based on the applicable asset threshold or the income-from-assets exemption as it was before it was rounded up.
 
 (4) The Director-General of Health must, as soon as practicable after 1 July in each year, give notice in the *Gazette* of the current amount of the income-from-assets exemption.
 
@@ -10819,16 +10960,21 @@ A person who has been means assessed as to assets may apply for a loan under the
 - Section 155: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 155(1)(a): repealed, on 1 July 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) of the War Pensions Amendment Act 2006 (2006 No 32).
 - Section 155(1)(e): amended, on 22 November 2006, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 155(1)(i): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 - Section 155(1)(k): amended, on 22 November 2006, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 155(2): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 - Section 155(2): amended, on 7 July 2010, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 155(2): amended, on 22 November 2006, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 155(2A): inserted, on 27 September 2010, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 155(2A): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Section 155(3): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Section 155(3)(b): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 
 </details>
 
 <a id="DLM366360"></a>
 
-## Schedule 1
+## Schedule 1 Rates of superannuation benefits
 
 [s 15](#DLM361047)
 
@@ -10840,9 +10986,9 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 <a id="DLM366362"></a>
 
-## Schedule 2
+## Schedule 2 Rates of age benefits
 
-[ss 18](#DLM361057), [20](#DLM361064)
+[ss 18](#DLM361057), [19](#DLM361060), [20](#DLM361064)
 
 <details><summary>Amendment history</summary>
 
@@ -10858,7 +11004,7 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: replaced, on 10 March 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Schedule 3: replaced, on 10 March 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
 </details>
 
@@ -10870,23 +11016,15 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 item 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 3 item 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 3 item 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 3 item 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 3 item 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 3 item 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 - Schedule 3 item 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 3 item 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 3 item 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 3 item 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
 </details>
 
 <a id="DLM366390"></a>
 
 ## Schedule 4 Maximum rates of orphans' benefits and unsupported childs' benefits
-
-[s 29A](#DLM361617)
 
 <details><summary>Amendment history</summary>
 
@@ -10904,26 +11042,9 @@ A person who has been means assessed as to assets may apply for a loan under the
 <details><summary>Amendment history</summary>
 
 - Schedule 4 item 1(a): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 4 item 1(a): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 4 item 1(a): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 4 item 1(a): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 4 item 1(b): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 4 item 1(b): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 4 item 1(b): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 4 item 1(b): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 4 item 1(c): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 4 item 1(c): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 4 item 1(c): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 4 item 1(c): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 4 item 1(d): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 4 item 1(d): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 4 item 1(d): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 4 item 1(d): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 4: amended, on 1 April 1992, by regulation 2 of the Social Security (Rates of Benefits Order 1992 (SR 1992/57).
-- Schedule 4: amended, on 1 April 1993, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1993 (SR 1993/67).
-- Schedule 4: amended, on 1 April 1994, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1994 (SR 1994/38).
-- Schedule 4: amended, on 1 April 1995, by section 3 of the Social Security (Rates of Benefits and Allowances) Order 1995 (SR 1995/51).
-- Schedule 4: amended, on 1 April 1996, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1996 (SR 1996/49).
 
 </details>
 
@@ -10947,7 +11068,7 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 6: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
 
 </details>
 
@@ -10955,66 +11076,38 @@ A person who has been means assessed as to assets may apply for a loan under the
 | --- | --- | --- | --- |
 | 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $207.32 a week, subject to Income Test 1. |
 |  | (b) | To any other single beneficiary without dependent children | $256.19 a week, subject to Income Test 1. |
-|  | (c) | To a single beneficiary with 1 or more dependent children | $336.55 a week subject to Income Test 1 |
+|  | (c) | To a single beneficiary with 1 or more dependent children | $336.55 a week, subject to Income Test 1 |
 |  | (d) |  |  |
-|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $213.49 a week, subject to Income Test 2. |
-|  | (f) | To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right | $213.49 a week, increased by $213.49 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
-|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a veteran's pension | $213.49 a week, subject to Income Test 1. |
-| Provided that, in computing the income of any beneficiary for the purpose of this Schedule, the chief executive shall— |  |  |  |
-| (a) |  | Disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |
-| (b) |  | Disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
+|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $213.49 a week, subject to Income Test 2. |
+|  | (f) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $213.49 a week, increased by $213.49 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
+|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension | $213.49 a week, subject to Income Test 1. |
+| provided that, in computing the income of any beneficiary for the purpose of this schedule, the chief executive shall— |  |  |  |
+| (a) |  | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |
+| (b) |  | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
 | 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $343.49 a week, increased by $42.70 a week if the beneficiary is a single person. |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 item 1(a): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 1(a): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 1(a): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 1(a): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 item 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 item 1(b): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 1(b): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 1(b): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 1(b): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 item 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 item 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
 - Schedule 6 item 1(c): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 1(c): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 1(c): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 1(c): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 item 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 item 1(d): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
 - Schedule 6 item 1(e): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 1(e): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 1(e): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 1(e): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 item 1(e): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 item 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 item 1(f): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 1(f): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 1(f): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 1(f): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 item 1(f): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 item 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 item 1(g): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 1(g): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 1(g): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 1(g): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 item 1(g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 item 1(g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 item 1 proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Schedule 6 item 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 6 item 2: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Schedule 6 item 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 6 item 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 6 item 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 6: amended, on 1 April 1997, by regulation 3 Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
-- Schedule 6: amended, on 1 April 1998, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34).
-- Schedule 6: amended, on 1 April 1999, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58).
-- Schedule 6: clauses 1(a)-(g) and (2): amended, on 1 April 2000, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41).
-- Schedule 6: amended, on 1 April 2001, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24).
-- Schedule 6: clauses 1(a) to 1(g) and 2 were amended, on 1 April 2002, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 6: clauses 1(a) to 1(g): amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 6: clauses 1(a) to 1(g): amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 6: clause 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 6: clause 1(d): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 6: clauses 1(a), 1(b), 1(c), 1(e), 1(f), 1(g), and 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 6: clause 1(a) and (c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6: clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6: clause 1(e), (f), and (g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6: clause (1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6: clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6: clauses (1)(a), (b), (c), (e), (f), (g), and 2: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 6: clause 1(e) to (g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6: clauses (1)(a), (b), (c), (e), (f), (g), and 2: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 6 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -11048,11 +11141,19 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 [ss 60JA](#DLM362362), [99](#DLM365254)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 9: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 9 heading: substituted, on 1 July 2001, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Schedule 9 heading: amended, on 1 October 1998, by section 56(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+
+</details>
+
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 1 | (aa) | To a single beneficiary under the age of 20 who is— |  | $136.64 a week, subject to Income Test 3. |
-|  |  | (i) | Living with a parent (as that term is defined in [section 3(1)](#DLM359124)); and |  |
-|  |  | (ii) | Whose benefit commenced on or after 1 July 1998. |  |
+| 1 | (aa) | To a single beneficiary under the age of 20 years who is— |  | $136.64 a week, subject to Income Test 3. |
+|  |  | (i) | living with a parent (as that term is defined in [section 3(1)](#DLM359124)); and |  |
+|  |  | (ii) | Whose benefit commenced on or after 1 July 1998 |  |
 |  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $170.80 a week, subject to Income Test 3. |
 |  | (b) | To any other single beneficiary without dependent children |  | $204.96 a week, subject to Income Test 3. |
 |  | (c) | To a single beneficiary with 1 or more dependent children |  | $293.58 a week, subject to Income Test 3 |
@@ -11067,107 +11168,52 @@ A person who has been means assessed as to assets may apply for a loan under the
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
 | 5 |  | Special rate of benefit for persons to whom section [99(4)](#DLM365254) applies |  | $170.80 a week, subject to Income Test 4 |
+| 6 |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 1(aa): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(aa): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(aa): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(aa): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 item (1)(aa): inserted, on 1 July 1998, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 9 item 1(aa): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 1(aa): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(aa): amended, on 1 July 2001, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Schedule 9 clause 1(a): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(a): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(a): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(a): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 item 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(a): amended, on 1 July 2001, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Schedule 9 item (1)(a): inserted, on 1 July 1998, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Schedule 9 clause 1(b): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(b): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(b): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(b): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9 clause 1(c): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(c): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(c): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(c): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9 clause 1(d): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(d): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(d): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(d): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9 clause 1(e): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(e): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(e): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(e): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9 clause 1(f): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 1(f): amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 1(f): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 1(f): amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9 clause 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9 clause 5: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 9 clause 5: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 9 clause 5: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 9 clause 5: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 9: replaced, on 1 April 1989, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
-- Schedule 9 clause 1(e) and (f): amended, on 1 April 1990, by [section 14(17)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Schedule 9 clause 1(g) and (h): amended, on 1 April 1990, by [section 14(17)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Schedule 9 clause 1(i) and (j): amended, on 1 April 1990, by [section 14(17)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Schedule 9: amended, on 1 April 1990, by regulation 2 of the Social Security (Rates of Benefits) Order (SR 1990/64).
-- Schedule 9 heading: replaced, on 1 December 1990, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
-- Schedule 9: amended, on 1 March 1991, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Schedule 9 clause 1(a)(i) and (ii): repealed, on 2 March 1991, by [section 40(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Schedule 9 clause (1) proviso: repealed, on 2 March 1991, by [section 40(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Schedule 9: amended, on 1 April 1991, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-- Schedule 9: amended, on 1 April 1992, by regulation 2 of the Social Security (Rates of Benefits) Order 1992 (SR 1992/57).
-- Schedule 9 clause 1(e), (f), (i), and (j): amended, on 1 April 1992, by [section 23(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Schedule 9: amended, on 1 April 1993, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1993 (SR 1993/67).
-- Schedule 9: amended, on 1 April 1994, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1994 (SR 1994/38).
-- Schedule 9: amended, on 1 April 1995, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1995 (SR 1995/51).
-- Schedule 9: amended, on 1 April 1996, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1996 (SR 1996/49).
-- Schedule 9 clause 6: inserted, on 1 July 1995, by section 38 of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 9: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 9: amended, on 1 April 1997, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
-- Schedule 9 heading: amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Schedule 9: amended, on 1 April 1998, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34).
-- Schedule 9: amended, on 1 July 1998, by [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9: amended, on 1 October 1998, by [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause (1)(aa): inserted, on 1 July 1998, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause (1)(a): amended, on 1 July 1998, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause 3: repealed, on 1 July 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/49-social-security-amendment-act-no-3-1996.md) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
-- Schedule 9 clause 4: repealed, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Schedule 9 clause 5: amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of theSocial Security Amendment Act (No 3) 1997 (1997 No 23).
-- Schedule 9 clause 5: replaced, on 1 October 1998, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause 6: repealed, on 1 October 1998, by [section 40(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9: amended, on 1 April 1999, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58).
-- Schedule 9: amended, on 1 April 2000, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41).
-- Schedule 9 clauses 1(aa), (1)(a)-(j), (2) and (5): amended, on 1 April 2001, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24).
-- Schedule 9 heading: amended, on 1 July 2001, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 heading: replaced, on 1 July 2001, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 clause 1(aa): amended, on 1 July 2001, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 clause 1(a): amended, on 1 July 2001, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 clause 5: amended, on 1 July 2001, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9: clauses 1(a), 1(aa) to 1(j), 2 and 5 were amended, on 1 April 2002, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 9: clauses 1(aa) to 1(j), 2 and 5: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 9 clauses 1(aa) to 1(j), 2 and 5: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 9 clause 1(c) to (f): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 1(g) to (j): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clauses 1(aa), 1(a), 1(b), 1(c), 1(d), 1(e), 1(f), 2, and 5: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 9 clause 1(aa): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(a) and (b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(c): amended, on 26 April 2005, by s[ection 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clause 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clauses 1(aa),, (a), (b), (c), (d), (e), (f), 2, and 5: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 9 clause 1(d) to (f): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md)of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 9 clauses 1(aa), (a), (b), (c), (d), (e), (f), 2, and 5: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 9 item 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+- Schedule 9 item 1(c): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(d): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+- Schedule 9 item 1(d): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 1(d): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(e): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+- Schedule 9 item 1(e): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 1(e): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(f): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 1(f): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 item 1(g): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 9 item 1(h): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 9 item 1(i): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 9 item 1(j): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 9 item 1(g): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 9 item 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 3: repealed, on 1 July 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/49-social-security-amendment-act-no-3-1996.md) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
+- Schedule 9 item 4: repealed, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Schedule 9 item 5: substituted, on 1 October 1998, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 9 item 5: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 9 item 5: amended, on 1 July 2001, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Schedule 9 item 6: repealed, on 1 October 1998, by [section 40(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
 <a id="DLM366655"></a>
 
-## Schedule 10 Special income exemption in respect of sick benefits from friendly or like society (New Zealand Superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)
+## Schedule 10 Special income exemption in respect of sick benefits from friendly or like society (New Zealand superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)
 
 [s 66](#DLM363139)
 
@@ -11201,15 +11247,15 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 [s 69](#DLM363181)
 
-|  |  |
-| --- | --- |
-| Maximum rate | $1 a week. |
-
 <details><summary>Amendment history</summary>
 
 - Schedule 12: replaced, on 20 July 1983, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) of the Social Security Amendment Act 1983 (1983 No 138).
 
 </details>
+
+|  |  |
+| --- | --- |
+| Maximum rate | $1 a week. |
 
 <a id="DLM3296907"></a>
 
@@ -11219,141 +11265,101 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 <a id="DLM3296908"></a>
 
-#### Finance Act (No 4) 1940 (1940 No 30)
+#### Finance Act (No 4) 1940 (1940 No 30) (1957 Reprint, Vol 14, p 580)
 
-(1957 Reprint, Vol 14, p 580)
-
-Part 2.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM3296909"></a>
 
-#### [Finance Act 1941](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/4-finance-act-1941.md) (1941 No 4)
+#### Finance Act 1941 (1941 No 4) (1957 Reprint, Vol 14, p 581)
 
-(1957 Reprint, Vol 14, p 581)
-
-[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/4-finance-act-1941.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/4-finance-act-1941.md)*.
 
 <a id="DLM3296910"></a>
 
-#### Finance Act (No 3) 1944 (1944 No 31)
+#### Finance Act (No 3) 1944 (1944 No 31) (1957 Reprint, Vol 14, p 586)
 
-(1957 Reprint, Vol 14, p 586)
-
-Section 5.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM3296911"></a>
 
-#### [Finance Act (No 2) 1945](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md) (1945 No 45)
+#### Finance Act (No 2) 1945 (1945 No 45) (1957 Reprint, Vol 14, p 590)
 
-(1957 Reprint, Vol 14, p 590)
-
-[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md)*.
 
 <a id="DLM3296912"></a>
 
-#### [Finance Act (No 2) 1948](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md) (1948 No 78)
+#### Finance Act (No 2) 1948 (1948 No 78) (1957 Reprint, Vol 14, p 593)
 
-(1957 Reprint, Vol 14, p 593)
-
-[Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md)*.
 
 <a id="DLM3296913"></a>
 
-#### [Finance Act (No 2) 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md) (1952 No 81)
+#### Finance Act (No 2) 1952 (1952 No 81) (1957 Reprint, Vol 14, p 602)
 
-(1957 Reprint, Vol 14, p 602)
-
-[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md)*.
 
 <a id="DLM3296914"></a>
 
 #### Public Revenues Amendment Act 1963 (1963 No 46)
 
-Section 24.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM3296915"></a>
 
-#### Social Security Act 1938 (1938 No 7)
-
-(1957 Reprint, Vol 14, p 475)
+#### Social Security Act 1938 (1938 No 7) (1957 Reprint, Vol 14, p 475)
 
 <a id="DLM3296916"></a>
 
-#### Social Security Amendment Act 1939 (1939 No 31)
-
-(1957 Reprint, Vol 14, p 578)
+#### Social Security Amendment Act 1939 (1939 No 31) (1957 Reprint, Vol 14, p 578)
 
 <a id="DLM3296917"></a>
 
-#### Social Security Amendment Act 1940 (1940 No 5)
-
-(1957 Reprint, Vol 14, p 579)
+#### Social Security Amendment Act 1940 (1940 No 5) (1957 Reprint, Vol 14, p 579)
 
 <a id="DLM3296918"></a>
 
-#### Social Security Amendment Act 1943 (1943 No 19)
-
-(1957 Reprint, Vol 14, p 583)
+#### Social Security Amendment Act 1943 (1943 No 19) (1957 Reprint, Vol 14, p 583)
 
 <a id="DLM3296919"></a>
 
-#### Social Security Amendment Act 1945 (1945 No 11)
-
-(1957 Reprint, Vol 14, p 586)
+#### Social Security Amendment Act 1945 (1945 No 11) (1957 Reprint, Vol 14, p 586)
 
 <a id="DLM3296920"></a>
 
-#### Social Security Amendment Act 1946 (1946 No 22)
-
-(1957 Reprint, Vol 14, p 590)
+#### Social Security Amendment Act 1946 (1946 No 22) (1957 Reprint, Vol 14, p 590)
 
 <a id="DLM3296921"></a>
 
-#### Social Security Amendment Act 1947 (1947 No 28)
-
-(1957 Reprint, Vol 14, p 593)
+#### Social Security Amendment Act 1947 (1947 No 28) (1957 Reprint, Vol 14, p 593)
 
 <a id="DLM3296922"></a>
 
-#### Social Security Amendment Act 1949 (1949 No 38)
-
-(1957 Reprint, Vol 14, p 594)
+#### Social Security Amendment Act 1949 (1949 No 38) (1957 Reprint, Vol 14, p 594)
 
 <a id="DLM3296923"></a>
 
-#### Social Security Amendment Act 1950 (1950 No 49)
-
-(1957 Reprint, Vol 14, p 597)
+#### Social Security Amendment Act 1950 (1950 No 49) (1957 Reprint, Vol 14, p 597)
 
 <a id="DLM3296924"></a>
 
-#### Social Security Amendment Act 1951 (1951 No 54)
-
-(1957 Reprint, Vol 14, p 600)
+#### Social Security Amendment Act 1951 (1951 No 54) (1957 Reprint, Vol 14, p 600)
 
 <a id="DLM3296925"></a>
 
-#### Social Security Amendment Act 1954 (1954 No 69)
-
-(1957 Reprint, Vol 14, p 604)
+#### Social Security Amendment Act 1954 (1954 No 69) (1957 Reprint, Vol 14, p 604)
 
 <a id="DLM3296926"></a>
 
-#### Social Security Amendment Act 1955 (1955 No 9)
-
-(1957 Reprint, Vol 14, p 606)
+#### Social Security Amendment Act 1955 (1955 No 9) (1957 Reprint, Vol 14, p 606)
 
 <a id="DLM3296927"></a>
 
-#### Social Security Amendment Act (No 2) 1955 (1955 No 34)
-
-(1957 Reprint, Vol 14, p 608)
+#### Social Security Amendment Act (No 2) 1955 (1955 No 34) (1957 Reprint, Vol 14, p 608)
 
 <a id="DLM3296928"></a>
 
-#### Social Security Amendment Act 1957 (1957 No 92)
-
-(1957 Reprint, Vol 14, p 609)
+#### Social Security Amendment Act 1957 (1957 No 92) (1957 Reprint, Vol 14, p 609)
 
 <a id="DLM3296929"></a>
 
@@ -11395,19 +11401,19 @@ Section 24.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14: repealed, on 6 August 1986, by [section 14(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
+- Schedule 14: repealed, on 1 October 1986, by [section 14(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
 
 </details>
 
 <a id="DLM366669"></a>
 
-## Schedule 15 Maximum rate of rehabilitation allowances
+## Schedule 15 Maximum rate of rehabilitation allowance
 
 [s 124(4)](#DLM365476)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 15: repealed, on 24 August 1979, by section 13(1) of the Social Security Amendment Act 1979 (1979 No 14).
+- Schedule 15: repealed, on 5 November 1976, by [section 28(3)(a)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437145) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).
 
 </details>
 
@@ -11417,6 +11423,12 @@ Section 24.
 
 [ss 27B](#DLM361221), [27C](#DLM361260), [27H](#DLM361324)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 16: replaced, on 10 March 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+
+</details>
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | To a beneficiary with 1 or more dependent children | $293.58 a week, subject to Income Test 1 |
@@ -11425,21 +11437,9 @@ Section 24.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 16 clause 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 16 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 16 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 16 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 16 item 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 16 item 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 - Schedule 16 clause 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 16 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 16 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 16 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 16: replaced, on 10 March 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Schedule 16 clauses 1(a), 1(b), and 2: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 16 clauses 1(a), 1(b), and 2: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 16 clause 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 16 clauses 1 and 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 16 clauses 1 and 2: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 16 clauses 1 and 2: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
 
 </details>
 
@@ -11449,67 +11449,44 @@ Section 24.
 
 [ss 27G](#DLM361308), [27H](#DLM361324)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 17: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
+
+</details>
+
 |  |  |  |
 | --- | --- | --- |
-| 1. | To a single beneficiary under the age of 18 years without dependent children | $207.32 a week, subject to Income Test 1. |
-| 2. | To any other single beneficiary without dependent children | $256.19 a week, subject to Income Test 1. |
-| 3. | To a single beneficiary with 1 or more dependent children | $336.55 a week, subject to Income Test 1 |
-| 4. |  |  |
-| 5. | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than New Zealand superannuation or a veteran's pension) | $213.49 a week, subject to Income Test 2. |
-| 6. | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $213.49 a week, subject to Income Test 1. |
-| 7. | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, New Zealand superannuation or a veteran's pension) | $213.49 a week, subject to Income Test 1. |
-| 8. | Notwithstanding anything in clauses 5 to 7 of this Schedule, the rate of the domestic purposes benefit paid to a beneficiary under any provision of those clauses shall not be less than the aggregate of the rates of domestic purposes benefits that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive a domestic purposes benefit; but the rate of benefit payable by virtue of this clause shall not exceed $213.49 a week. |  |
+| 1 | To a single beneficiary under the age of 18 years without dependent children | $207.32 a week, subject to Income Test 1 |
+| 2 | To any other single beneficiary without dependent children | $256.19 a week, subject to Income Test 1 |
+| 3 | To a single beneficiary with 1 or more dependent children | $336.55 a week, subject to Income Test 1 |
+| 4 |  |  |
+| 5 | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than New Zealand superannuation or a veteran's pension) | $213.49 a week, subject to Income Test 2 |
+| 6 | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $213.49 a week, subject to Income Test 1 |
+| 7 | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, New Zealand superannuation or a veteran's pension) | $213.49 a week, subject to Income Test 1 |
+| 8 | Notwithstanding anything in clauses 5 to 7, the rate of the domestic purposes benefit paid to a beneficiary under any provision of those clauses shall not be less than the aggregate of the rates of domestic purposes benefits that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive a domestic purposes benefit; but the rate of benefit payable by virtue of this clause shall not exceed $213.49 a week. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 17 clause 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17 clause 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17 clause 3: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17 clause 5: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 5: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 5: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 5: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17 clause 6: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 6: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 6: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 6: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17 clause 7: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 7: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 7: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 7: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17 clause 8: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 17 clause 8: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 17 clause 8: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 17 clause 8: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 17: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 17: amended, on 1 April 1997, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
-- Schedule 17: amended, on 1 April 1998, by clause 4 Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34).
-- Schedule 17: amended, on 1 April 1999, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58).
-- Schedule 17: amended, on 1 April 2000, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41).
-- Schedule 17: amended, on 1 April 2001, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24).
-- Schedule 17 clauses 1 to 8: amended, on 1 April 2002by, clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 17 clauses 1 to 8: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 17 clauses 1 to 8: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 17 clause 3: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 17 clauses 1 to 3 and 5 to 7: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 17 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 3: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 4: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 17 clauses 5 to 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clauses 5 to 8: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clauses 1 to 3 and 5 to 8: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 17 clauses 5 to 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clauses 1 to 3 and 5 to 8: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 17 item 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 3: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 17 item 3: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 3: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 4: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 17 item 5: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 5: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 5: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 6: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 6: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 6: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 7: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17 item 8: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 17 item 8: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -11531,14 +11508,14 @@ Section 24.
 
 - 1 For the purposes of this schedule—
 
-  **Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
+  **Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
 
   |  |
   | --- |
   | Central Auckland urban zone |
   | Northern Auckland urban zone |
 
-  **Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
+  **Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
 
   |  |
   | --- |
@@ -11590,7 +11567,7 @@ Section 24.
   | Wellsford urban area |
   | Western Auckland urban zone |
 
-  **Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
+  **Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
 
   |  |
   | --- |
@@ -11617,11 +11594,12 @@ Section 24.
   | Makara-Ohariu area unit |
   | Mana Island area unit |
   | Mangaroa area unit |
-  | New Plymouth urban areaMatamata urban area |
+  | Matamata urban area |
   | Maungakotukutuku area unit |
   | Motueka urban area |
   | Nabhra area unit |
   | Napier urban zone |
+  | New Plymouth urban area |
   | Opiki area unit |
   | Otaki urban area |
   | Paekakariki Hill area unit |
@@ -11634,7 +11612,7 @@ Section 24.
   | Rolleston urban area |
   | Rotorua urban area |
   | Russell urban area |
-  | Taipa Bay-Mangonui urban area |
+  | Taipa Bay–Mangonui urban area |
   | Tairua urban area |
   | Takaka urban area |
   | Taupo urban area |
@@ -11650,89 +11628,69 @@ Section 24.
   | Whitianga urban area |
   | Woodend urban area |
 
-  **Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3.
+  **Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3
 
   **base rate** means, subject to [clause 4A](#DLM3013503),—
 
   - (a) in relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
-  - (b) in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subparts MA to MF and MZ of the Income Tax Act 2007:
+  - (b) in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
   - (c) in relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
-  - (d) in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
+  - (d) in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
   - (da) in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under [section 80C](#DLM364414), the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
   - (e) in relation to a single non-beneficiary with 1 or more dependent children,—
     - (i) the appropriate maximum weekly rate of unemployment benefit; plus
-    - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
+    - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
   - (f) in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause 1(b) of Schedule 9 before any abatement or deduction:
   - (g) in relation to a non-beneficiary who is married or in a civil union or in a de facto relationship,—
     - (i) the appropriate maximum weekly rate of unemployment benefit; plus
-    - (ii) (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
-    - (iii) the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse or partner
-
-<details><summary>Amendment history</summary>
-
-- Schedule 18 Part 1 clause 1 **Area 1**: inserted, on 1 October 1996, by section 3(1) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 1 clause 1 **Area 1**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 1 clause 1 **Area 2**: inserted, on 1 October 1996, by section 3(1) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 1 clause 1 **Area 2**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 1 clause 1 **Area 3**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 1 clause 1**Area 4**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 1 clause 1 **base rate**: amended (with effect on 20 May 2010), on 28 May 2010, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
-- Schedule 18 Part 1 clause 1 **base rate**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (b):amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (da): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (da): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (da): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (e): amended, on 1 January 1998, by [section10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (e): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (f): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (e)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (e)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (g): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (g)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (g)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 18 part 1 clause 1 **base rate** paragraph (g)(iii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 1 clause 1 **Wellington**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-
-</details>
-
+    - (ii) (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
+    - (iii) the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her spouse or partner
 - 2 The amount of accommodation supplement assessed under this schedule shall be reduced—
   - (a) *\[Repealed\]*
   - (b) in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of an unemployment benefit—
-    - (i) in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of [Schedule 9](#DLM366597); or
-    - (ii) in the case of any other applicant, at the appropriate maximum rate in [Schedule 9](#DLM366597).
+  - (i) in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of [Schedule 9](#DLM366597); or
+  - (ii) in the case of any other applicant, at the appropriate maximum rate in [Schedule 9](#DLM366597).
+  - 3 In assessing the income of a person in receipt of a widow's benefit or a domestic purposes benefit for the purposes of [section 61EC](#DLM362884) and of this schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
+  - 4 Every accommodation supplement assessed under this schedule shall be rounded up to the complete dollar.
+  - 4A In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in clause 1, use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if [sections 61 to 63](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 had not been enacted.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 18 part 1 clause 2(a): repealed, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Clause 2(b): replaced, on 1 July 1996, by section 41(1) Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 18 part 1 clause 2(b): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 part 1 clause 2(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 part 1 clause 2(d): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Schedule 18 part 1 clause 2(e): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Schedule 18 part 1 clause 2(g): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-
-</details>
-
-- 3 In assessing the income of a person in receipt of a widow's benefit or a domestic purposes benefit for the purposes of [section 61EC](#DLM362884) of this Act and of this Schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
-- 4 Every accommodation supplement assessed under this schedule shall be rounded up to the complete dollar.
-- 4A In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in clause 1, use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if [sections 61 to 63](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 had not been enacted.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 18 Part 1 clause 4A: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
+- Schedule 18 Part 1 clause 1 **Area 1**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 2**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 3**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1**Area 4**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Auckland**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **base rate**: amended, on 20 May 2010, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 October 1995, by section 40(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (e): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 part 1 clause 1 **base rate** paragraph (e)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 18 part 1 clause 1 **base rate** paragraph (e)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (f): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(iii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **Wellington**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 2(a): repealed, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 2(b): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 2(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 3: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 18 Part 1 clause 4A: inserted, on 20 May 2010, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
 
 </details>
 
@@ -11742,57 +11700,68 @@ Section 24.
 
 |  |  |  |
 | --- | --- | --- |
-| 1. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than-<br>- (a) $225 a week, if the applicant resides in Area 1:<br>- (b) $165 a week, if the applicant resides in Area 2:<br>- (c) $120 a week, if the applicant resides in Area 3:<br>- (d) $75 a week, if the applicant resides in Area 4. |
-| 2. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $160 a week, if the applicant resides in Area 1:<br>- (b) $125 a week, if the applicant resides in Area 2:<br>- (c) $75 a week, if the applicant resides in Area 3:<br>- (d) $55 a week, if the applicant resides in Area 4. |
-| 3. | To any other person whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $145 a week, if the applicant resides in Area 1:<br>- (b) $100 a week, if the applicant resides in Area 2:<br>- (c) $65 a week, if the applicant resides in Area 3:<br>- (d) $45 a week, if the applicant resides in Area 4. |
-| 4. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $225 a week, if the applicant resides in Area 1:<br>- (b) $165 a week, if the applicant resides in Area 2:<br>- (c) $120 a week, if the applicant resides in Area 3:<br>- (d) $75 a week, if the applicant resides in Area 4. |
-| 5. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $160 a week, if the applicant resides in Area 1:<br>- (b) $125 a week, if the applicant resides in Area 2:<br>- (c) $75 a week, if the applicant resides in Area 3:<br>- (d) $55 a week, if the applicant resides in Area 4. |
-| 6. | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $145 a week, if the applicant resides in Area 1:<br>- (b) $100 a week, if the applicant resides in Area 2:<br>- (c) $65 a week, if the applicant resides in Area 3:<br>- (d) $45 a week, if the applicant resides in Area 4. |
+| 1 | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $225 a week, if the applicant resides in Area 1:<br>- (b) $165 a week, if the applicant resides in Area 2:<br>- (c) $120 a week, if the applicant resides in Area 3:<br>- (d) $75 a week, if the applicant resides in Area 4. |
+| 2 | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $160 a week, if the applicant resides in Area 1:<br>- (b) $125 a week, if the applicant resides in Area 2:<br>- (c) $75 a week, if the applicant resides in Area 3:<br>- (d) $55 a week, if the applicant resides in Area 4. |
+| 3 | To any other person whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $145 a week, if the applicant resides in Area 1:<br>- (b) $100 a week, if the applicant resides in Area 2:<br>- (c) $65 a week, if the applicant resides in Area 3:<br>- (d) $45 a week, if the applicant resides in Area 4. |
+| 4 | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $225 a week, if the applicant resides in Area 1:<br>- (b) $165 a week, if the applicant resides in Area 2:<br>- (c) $120 a week, if the applicant resides in Area 3:<br>- (d) $75 a week, if the applicant resides in Area 4. |
+| 5 | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $160 a week, if the applicant resides in Area 1:<br>- (b) $125 a week, if the applicant resides in Area 2:<br>- (c) $75 a week, if the applicant resides in Area 3:<br>- (d) $55 a week, if the applicant resides in Area 4. |
+| 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $145 a week, if the applicant resides in Area 1:<br>- (b) $100 a week, if the applicant resides in Area 2:<br>- (c) $65 a week, if the applicant resides in Area 3:<br>- (d) $45 a week, if the applicant resides in Area 4. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 18 Part 2: amended, on 1 July 1995, by regulation 2 of the Social Security (Rates of Accommodation Supplement) Order 1995 (SR 1995/116).
-- Schedule 18 Part 2: amended, on 1 July 1996, by[clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/129-social-security-rates-of-accommodation-supplement-order-1996.md) of the Social Security (Rates of Accommodation Supplement) Order 1996 (SR 1996/129).
-- Schedule 18 Part 2: amended, on 1 October 1996, by section 3 of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 1: amended, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 1(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 1: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Schedule 18 Part 2 item 1(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 1(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 1(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 1(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 1(c): replaced, on 1 April 2005, by[section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 2 clause 1(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 2: amended, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 2(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 2(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 2(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 2(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 3: amended, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 3(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 3(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 3(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 4: amended, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 4: amended, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 4(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 4(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 4(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 4(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 4: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 5: amended, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 5(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 5: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 5(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 5(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 5(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 5: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 2 clause 6: amended, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 6(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 6(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 6(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 18 Part 2 clause 6(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 2: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Schedule 18 Part 2 item 2(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 2(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 2(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 2(b): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 2(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 2(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 3: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Schedule 18 Part 2 item 3(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 3(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 3(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 3(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 3(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 3(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 4: amended, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 4: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 4: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 18 Part 2 item 4: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Schedule 18 Part 2 item 4(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 4(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 4(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 4(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 4(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 4(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 5: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 5: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 2 item 5: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 18 Part 2 item 5: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Schedule 18 Part 2 item 5(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 5(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 5(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 5(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 5(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 5(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 6: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 18 Part 2 item 6: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
+- Schedule 18 Part 2 item 6(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 6(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 6(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 6(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+- Schedule 18 Part 2 item 6(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 item 6(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 </details>
 
@@ -11814,7 +11783,7 @@ Section 24.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 18 Part 4: repealed, on 1 July 1995, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4).
+- Schedule 18 Part 4: repealed, on 1 July 1995, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 
 </details>
 
@@ -11826,62 +11795,31 @@ Section 24.
 
 [ss 39B](#DLM361667), [69C](#DLM363196)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 19: replaced, on 6 November 1985, by section 25(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Schedule 19 heading: amended, on 1 September 1998, by [section 12(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+
+</details>
+
 |  |  |  |
 | --- | --- | --- |
-| 1. | Rate of child disability allowance | $45.34 a week. |
-| 2. | Maximum rate of disability allowance under [section 69C(1)](#DLM363196) | $60.17 a week. |
-| 3. | Rate of special disability allowance under [section 69C(5)](#DLM363196) | $37.53 a week. |
+| 1 | Rate of child disability allowance | $45.34 a week |
+| 2 | Maximum rate of disability allowance under [section 69C(1)](#DLM363196) | $60.17 a week |
+| 3 | Rate of special disability allowance under [section 69C(5)](#DLM363196) | $37.53 a week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 19 clause 1: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 19 clause 1: amended, on 1 October 2010 (with effect from, and in accordance with section 61H(2) of the Social Security Act 1964 applying to allowances payable in respect of the period commencing on, 1 October 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) of the Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289).
-- Schedule 19 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 19 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 19 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 19 clause 2: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 19 clause 2: amended, on 1 October 2010 (with effect from, and in accordance with section 61H(2) of the Social Security Act 1964 applying to allowances payable in respect of the period commencing on, 1 October 2010), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) of the Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289).
-- Schedule 19 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 19 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 19 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 19 clause 3: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 19 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 19 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 19 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 19: replaced, on 6 November 1985, by section 25(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
-- Schedule 19: amended, on 1 April 1992, by clause 2 of the Social Security (Rates of Benefits and Allowances) Order 1992 (1992 No 57).
-- Schedule 19: amended, on 1 April 1993, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1993 (1993 No 67).
-- Schedule 19: amended, on 1 April 1994, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1994 (SR 1994/38).
-- Schedule 19: amended, on 1 April 1995, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1995 (SR 1995/51).
-- Schedule 19: amended, on 1 April 1996, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1996 (SR 1996/49).
-- Schedule 19: amended, on 1 April 1997, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
-- Schedule 19: amended, on 1 April 1998, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34).
-- Schedule 19: amended, on 1 September 1998, by [section 12(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 19: amended, on 1 April 1999, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58).
-- Schedule 19: amended, on 1 April 2000, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41).
-- Schedule 19: amended, on 1 April 2001, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24)
-- Schedule 19: amended, on 1 April 2002, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 19 clause 1: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 19 clause 1: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 19 clause 1: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 19 clause 1: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 19 clause 1: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 19 clause 2: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 19 clause 2: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 19 clause 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 19 clause 2: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 19 clause 2: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 19 clause 3: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 19 clause 3: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 19 clause 3: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 19 clause 3: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 19 clause 3: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 19 item 1: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 19 item 1: amended, on 1 September 1998, by [section 12(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 19 item 2: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 19 item 3: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 </details>
 
 <a id="DLM367157"></a>
 
-## Schedule 20 Rates of contribution by liable parents to cost of domestic purposes benefit
+## Schedule 20 Rates of contributions by liable parents to cost of domestic purposes benefit
 
 [s 27N(1)](#DLM361399)
 
@@ -11909,56 +11847,27 @@ Section 24.
 
 [s 75(3)](#DLM363920), [(4)](#DLM363920)
 
-| 1. | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a benefit (other than New Zealand superannuation, a veteran's pension, an orphan's benefit, or an unsupported child's benefit) | $42.38 a week. |
+<details><summary>Amendment history</summary>
+
+- Schedule 22: inserted, on 6 November 1985, by section 27(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+
+</details>
+
+| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a benefit (other than New Zealand superannuation, a veteran's pension, an orphan's benefit, or an unsupported child's benefit) | $42.38 a week. |
 | --- | --- | --- |
-| 2. | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | An amount which, after income tax is withheld pursuant to tax code “M” (as specified in [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to the amount specified in clause 1. |
+| 2 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | An amount which, after income tax is withheld pursuant to tax code “M” (as specified in [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to the amount specified in clause 1. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 22 clause 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 22 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 22 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 22 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 22 clause 2: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Schedule 22 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 22 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 22 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 22 clause 2: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 22: inserted, on 6 November 1985, by section 27(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
-- Schedule 22: amended, on 1 April 1986, by clause 2 of the Social Security (Rates of Benefits) Order 1990 (SR 1986/140).
-- Schedule 22: amended, on 1 April 1987, by clause 3 of the Social Security (Rates of Benefits) Order (No 2) 1987 (SR 1987/130).
-- Schedule 22: amended, on 1 April 1988, by clause 2 of the Social Security (Rates of Benefits) Order 1988 (SR 1988/159).
-- Schedule 22: amended, on 1 April 1989, by regulation 2 of the Social Security (Rates of Benefits and Rate of Allowance) Order 1989 (SR 1989/107).
-- Schedule 22: amended, on 1 April 1990, by clause 2 of the Social Security (Rates of Benefits) Order 1990 (SR 1990/64).
-- Schedule 22: amended, on 1 April 1992, by clause 2 of the Social Security (Rates of Benefits) Order 1992 (SR 1992/57).
-- Schedule 22: amended, on 1 April 1993, by clause 2 of the Social Security (Rates of Benefits) Order 1993 (SR 1993/67).
-- Schedule 22 clause 1 column 1: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993.
-- Schedule 22 clause 2: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993..
-- Schedule 22 clause 2 column 2: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993.
-- Schedule 22: amended, on 1 April 1995, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1995 (SR 1995/51).
-- Schedule 22 clause 2: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Schedule 22: amended, on 1 April 1996, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1996 (SR 1996/49).
-- Schedule 22: amended, on 1 April 1997, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
-- Schedule 22: amended, on 1 April 1998, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34).
-- Schedule 22: amended, on 1 April 1999, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58).
-- Schedule 22: amended, on 1 April 2000, by clause 4 of theSocial Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41).
-- Schedule 22: amended, on 1 April 2001, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24).
-- Schedule 22: amended, on 1 April 2002, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 22 clause 1: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 22 clause 1: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 22 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 1: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 22 clause 1: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 22 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 1: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 22 clause 2: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 22 clause 2: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 22 clause 2: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2005 No 35).
-- Schedule 22 clause 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 22 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 2: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 22 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 2: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 22 item 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 22 item 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 22 item 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 22 item 1: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Schedule 22 item 2: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Schedule 22 item 2: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 22 item 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 22 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 22 item 2: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
 </details>
 
@@ -12004,55 +11913,28 @@ Section 24.
 
 Section [60G](#DLM362169)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 26: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
+
+</details>
+
 |  |  |  |
 | --- | --- | --- |
-| 1. | To a single beneficiary | $170.80 a week, subject to Income Test 3. |
-| 2. | To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit | $170.80 a week, subject to Income Test 4. |
-| 3. | To any other beneficiary who is married or in a civil union or in a de facto relationship and | $170.80 a week, subject to Income Test 3. |
+| 1 | To a single beneficiary | $170.80 a week, subject to Income Test 3 |
+| 2 | To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit | $170.80 a week, subject to Income Test 4 |
+| 3 | To any other beneficiary who is married or in a civil union or in a de facto relationship | $170.80 a week, subject to Income Test 3 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 26 clause 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 26 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 26 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 26 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 26 clause 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 26 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 26 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 26 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 26 clause 3: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 26 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 26 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 26: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 26: amended, on 1 April 1997, by regulation 3 Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
-- Schedule 26: amended, on 1 April 1998, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34).
-- Schedule 26: amended, on 1 April 1999, by clause 3 of the Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58).
-- Schedule 26: amended, on 1 April 2000, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41).
-- Schedule 26: amended, on 1 April 2001, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24).
-- Schedule 26 clause 1: amended, on 1 April 2002by, clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 26 clause 1: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 26 clause 1: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 26 clause 1: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 26 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 26 clause 1: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 26 clause 1: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 26 clause 2: amended, on 1 April 2002by, clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 26 clause 2: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 26 clause 2: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 26 clause 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 26 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 26 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 26 clause 2: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 26 clause 2: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 26 clause 3: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 26 clause 3: amended, on 1 April 2002, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53).
-- Schedule 26 clause 3: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
-- Schedule 26 clause 3: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
-- Schedule 26 clause 3: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 26 clause 3: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 26 clause 3: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 26 clause 3: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 26 clause 3: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 26 item 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 26 item 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 26 item 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 26 item 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 26 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 26 item 3: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 26 item 3: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 26 item 3: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -12076,54 +11958,50 @@ Section [60G](#DLM362169)
 
 #### 1 Applicable asset thresholds
 
-(1) The table set out in subclause (2) lists the applicable asset thresholds that apply annually from 1 July 2005.
+(1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) In the table—
+(2) Threshold A is $213,297 and applies to every resident assessed as requiring care—
 
-- (a) Column A applies to every resident assessed as requiring care—
-  - (i) who has no spouse or partner; or
-  - (ii) whose spouse or partner is also a resident assessed as requiring care; or
-  - (iii) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Column A apply to him or her rather than Column B ; and
-- (b) Column B applies to every resident assessed as requiring care—
-  - (i) whose spouse or partner is not a resident assessed as requiring care; and
-  - (ii) who has not elected, under [clause 2](#DLM367452), to have Column A apply to him or her.
+- (a) who has no spouse or partner; or
+- (b) whose spouse or partner is also a resident assessed as requiring care; or
+- (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-| **Year** | **Column A** | **Column B** |
-| --- | --- | --- |
-|  | **$** | **$** |
-| 1 July 2005 to 30 June 2006 | 150,000 | 55,000 |
-| 1 July 2006 to 30 June 2007 | 160,000 | 65,000 |
-| 1 July 2007 to 30 June 2008 | 170,000 | 75,000 |
-| 1 July 2008 to 30 June 2009 | 180,000 | 85,000 |
-| 1 July 2009 to 30 June 2010 | 190,000 | 95,000 |
-| 1 July 2010 to 30 June 2011 | 200,000 | 105,000 |
-| 1 July 2011 to 30 June 2012 | 210,000 | 115,000 |
-| 1 July 2012 to 30 June 2013 | 220,000 | 125,000 |
-| 1 July 2013 to 30 June 2014 | 230,000 | 135,000 |
-| 1 July 2014 to 30 June 2015 | 240,000 | 145,000 |
-| 1 July 2015 to 30 June 2016 | 250,000 | 155,000 |
-| 1 July 2016 to 30 June 2017 | 260,000 | 165,000 |
-| 1 July 2017 to 30 June 2018 | 270,000 | 175,000 |
-| 1 July 2018 to 30 June 2019 | 280,000 | 185,000 |
-| 1 July 2019 to 30 June 2020 | 290,000 | 195,000 |
-| 1 July 2020 to 30 June 2021 | 300,000 | 205,000 |
-| 1 July 2021 to 30 June 2022 | 310,000 | 215,000 |
-| 1 July 2022 to 30 June 2023 | 320,000 | 225,000 |
-| 1 July 2023 to 30 June 2024 | 330,000 | 235,000 |
-| 1 July 2024 to 30 June 2025 | 340,000 | 245,000 |
-| 1 July 2025 to 30 June 2026 | 350,000 | 255,000 |
+(3) Threshold B is $116,806 and applies to every resident assessed as requiring care—
+
+- (a) whose spouse or partner is not a resident assessed as requiring care; and
+- (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 27 Part 1 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+
+</details>
 
 <a id="DLM367452"></a>
 
 #### 2 Certain residents may elect which threshold to apply
 
-A resident assessed as requiring care whose spouse or partner is not a resident assessed as requiring care may elect to have Column A of the table in [clause 1](#DLM367450) apply to him or her instead of having Column B of the table in [clause 1](#DLM367450) apply.
+(1) A resident assessed as requiring care whose spouse or partner is not a resident assessed as requiring care may elect to have Threshold A in [clause 1](#DLM367450) apply to him or her instead of having Threshold B in clause 1 apply.
+
+(2) A resident's election before 1 July 2012 and under this clause (as in force before 1 July 2012) to have Column A of the table in [clause 1](#DLM367450) (as in force before 1 July 2012) apply to him or her is, after 30 June 2012, treated as an election to have Threshold A in clause 1 apply to him or her.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 27 Part 1 clause 2: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+
+</details>
 
 <a id="DLM367453"></a>
 
 #### 3 Explanation of election
 
-The effect of making an election under [clause 2](#DLM367452) is that the person's applicable asset threshold will increase, but the value of any interest in the residential dwelling and the car of the person's spouse or partner will be included in the calculation of the person's assets (see paragraphs (a) and (b) of the definition of **exempt assets** in [Part 2](#DLM367454)).
+The effect of making an election under [clause 2](#DLM367452) is that the person's applicable asset threshold will increase, but the value of any interest in the residential dwelling and the car of the person's spouse or partner will be included in the calculation of the person's assets (see paragraphs (a) and (b) of the definition of exempt assets in [Part 2](#DLM367454)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 27 Part 1 clause 3: amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+
+</details>
 
 <a id="DLM3313172"></a>
 
@@ -12144,10 +12022,10 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 **exempt assets**, in relation to the person being means tested, means—
 
 - (a) any interest in a residential dwelling that is the principal residence of the person's spouse or partner or a dependent child of the person; but this exemption does not apply to a person who has made an election under [clause 2](#DLM367452):
-- (b) any interest in one car or similar vehicle that is for the personal use of the person's spouse or partner; but this exemption does not apply to a person who has made an election under [clause 2](#DLM367452):
-- (c) the value of any ex gratia payment by the Government of New Zealand or the Government of any other country to the person because the person or his or her spouse or partner was a prisoner of war or civilian internee of Japan during the Second World War:
+- (b) any interest in 1 car or similar vehicle that is for the personal use of the person's spouse or partner; but this exemption does not apply to a person who has made an election under [clause 2](#DLM367452):
+- (c) the value of any *ex gratia* payment by the Government of New Zealand or the Government of any other country to the person because the person or his or her spouse or partner was a prisoner of war or civilian internee of Japan during the Second World War:
 - (d) the value of any pre-paid funeral of the person or of the person's spouse or partner, up to a value of $10,000 (or such other amount as may be prescribed by regulations made under [section 155](#DLM366354)) for each:
-- (e) a lump sum paid to the person under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 , or a lump sum payment of an independence allowance under Part 13 of the Accident Insurance Act 1998 or Part 4 of Schedule 1 of that Act; but this exemption applies only in the first 12 months after the payment is made:
+- (e) a lump sum paid to the person under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001, or a lump sum payment of an independence allowance under Part 13 of the Accident Insurance Act 1998 or Part 4 of Schedule 1 of that Act; but this exemption applies only in the first 12 months after the payment is made:
 - (ea) any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), except the following:
   - (i) money withdrawn from such a scheme:
   - (ii) money that the member is entitled to withdraw from the scheme under [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver scheme rules under that Act:
@@ -12156,9 +12034,10 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 2 **assets**: amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 **assets** paragraph (c): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 **exempt assets** paragraph (ea):inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 27 Part 2 clause 4 **assets**: amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 2 clause 4 **assets** paragraph (c): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (e): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 
 </details>
 
@@ -12172,7 +12051,7 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 
 For the purpose of a person's means assessment as to income under [section 147](#DLM366328),—
 
-**income** means the following, and in every case is the income after deduction of income tax
+**income** means the following, and in every case is the income after deduction of income tax:
 
 - (a) the income of the person or his or her spouse or partner that is within the meaning given in [section 3(1)](#DLM359124):
 - (b) any benefit received by the person:
@@ -12183,7 +12062,7 @@ For the purpose of a person's means assessment as to income under [section 147](
 - (d) 50% of any amount received by the person or by his or her spouse or partner under an annuity paid in respect of a policy of life insurance (whether or not issued in New Zealand):
 - (e) *\[Repealed\]*
 
-but does not include the following
+but does not include the following:
 
 - (f) the income of the person's spouse or partner that is earned by the personal effort of the spouse or partner:
 - (g) any amount of income received by the spouse or partner that is within paragraph (d) of the definition of income in [section 3](#DLM359124):
@@ -12192,24 +12071,24 @@ but does not include the following
 - (j) any amount paid by a funder in respect of the cost of contracted care services provided to the person or his or her spouse or partner:
 - (k) any amount or type of income, or amount of a certain type of income, specified in regulations made under [section 155](#DLM366354)
 
-**income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354))
+**income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354)):
 
-- (a) $933, if the person is single; or
-- (b) $1,866, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,798 if the person's spouse or partner is not a resident assessed as requiring care
+- (a) $945, if the person is single; or
+- (b) $1,890, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,835 if the person's spouse or partner is not a resident assessed as requiring care
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 3 **income** paragraph (a):amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 **income** paragraph (c): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 **income** paragraph (d): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5**income** paragraph (a): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5**income** paragraph (c): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5**income** paragraph (d): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5**income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5**income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2011, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2011, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2011, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
-- Schedule 27 Part 3 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2012, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2012, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2012, by [regulation 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5**personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
 
@@ -12245,7 +12124,7 @@ The weekly contribution payable by a person whose income is assessed is the pers
 
 <details><summary>Amendment history</summary>
 
-- Schedule 28: inserted, on 1 July 1997, by section 42 of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 28: inserted, on 1 April 1997, by section 42 of the Social Security Amendment Act 1996 (1996 No 20).
 
 </details>
 
@@ -12253,7 +12132,7 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1. | For a person who is married or in a civil union or in a de facto relationship— |  |  |
+| 1 | For a person who is married or in a civil union or in a de facto relationship— |  |  |
 |  | (a) | with average income less than the average wage plus $80 for each dependent child | 1 week |
 |  | (b) |  |  |
 |  | (c) |  |  |
@@ -12263,9 +12142,9 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 |  | (g) |  |  |
 |  | (h) |  |  |
 |  | (i) |  |  |
-|  | (j) | In any other case— | 2 weeks |
-| 2. | For a single person— |  |  |
-|  | (a) | With average income of less than the average wage minus $80 plus $80 for each dependent child | 1 week |
+|  | (j) | in any other case— | 2 weeks |
+| 2 | For a single person— |  |  |
+|  | (a) | with average income of less than the average wage minus $80 plus $80 for each dependent child | 1 week |
 |  | (b) |  |  |
 |  | (c) |  |  |
 |  | (d) |  |  |
@@ -12274,18 +12153,32 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 |  | (g) |  |  |
 |  | (h) |  |  |
 |  | (i) |  |  |
-|  | (j) | In any other case— | 2 weeks |
-| 3. | In clauses 1 and 2, **dependent child** means a person who was a dependent child of the applicant for the benefit at any time during the average income calculation period. |  |  |
+|  | (j) | in any other case— | 2 weeks |
+| 3 | In clauses 1 and 2, **dependent child** means a person who was a dependent child of the applicant for the benefit at any time during the average income calculation period. |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 28: amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 28 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 28 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 28 clause 1(b) to (i): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 28 item 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 28 item 1(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 28 item 1(b): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(c): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(d): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(e): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(f): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(g): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(h): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 item 1(i): repealed, on 2 July 2007, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Schedule 28 clause 1(j): amended, on 2 July 2007, by [section 16(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Schedule 28 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 28 clause 2(b) to (i): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(b): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(c): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(d): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(e): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(f): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(g): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(h): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Schedule 28 clause 2(i): repealed, on 2 July 2007, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Schedule 28 clause 2(j): amended, on 2 July 2007, by [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
@@ -12298,7 +12191,7 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 29: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Schedule 29: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -12310,12 +12203,11 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 30: inserted, on 17 September 1997, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997.
-- Schedule 30: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 30: inserted, on 17 September 1997, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 
 </details>
 
-- 1 In this schedule, **specified outgoings**, in relation to any person, means the annual total of—
+- (1) In this schedule, **specified outgoings**, in relation to any person, means the annual total of—
   - (a) the maximum rate for the time being of an invalid's benefit that would be payable to the person if he or she was qualified to receive such a benefit:
   - (b) an amount of $10 per week (for the purpose of paying costs incidental to the provision of home help):
   - (c) the following employment-related expenses of the person and his or her spouse or partner, calculated on an annual basis:
@@ -12327,16 +12219,51 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
   - (e) the person's accommodation costs (within the meaning of [section 61E](#DLM362802)):
   - (f) the cost of the person's ongoing and regular medical and pharmaceutical expenses, calculated on an annual basis:
   - (g) the cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
-- 2 The chief executive must calculate the amount of the person's annual income and specified outgoings, and must deduct the amount of the specified outgoings from the annual income.
-- 3 If the result of the calculation specified in clause 2 is $0 or less than $0, the chief executive must assess the amount the person is required to contribute towards the cost of the home-based disability support services supplied to that person as $0.
-- 4 If the result of the calculation specified in clause 2 is greater than $0 but less than the total cost of the home-based disability support services supplied to the person, the chief executive must assess that result as the amount the person is required to contribute towards the cost of those services.
-- 5 If the result of the calculation specified in clause 2 is equal to or greater than the total cost of the home-based disability support services supplied to the person, the chief executive must assess the amount the person is required to contribute towards the cost of those services as the total cost of those services.
-- 6 The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 30 clause 1(c)(i): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Schedule 30 clause 1(c): amended, on 26 April 2005, by[section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 30 clause 1(c)(i): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+- (2) The chief executive must calculate the amount of the person's annual income and specified outgoings, and must deduct the amount of the specified outgoings from the annual income.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 2: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+- (3) If the result of the calculation specified in clause 2 is $0 or less than $0, the chief executive must assess the amount the person is required to contribute towards the cost of the home-based disability support services supplied to that person as $0.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 3: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+- (4) If the result of the calculation specified in clause 2 is greater than $0 but less than the total cost of the home-based disability support services supplied to the person, the chief executive must assess that result as the amount the person is required to contribute towards the cost of those services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 4: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+- (5) If the result of the calculation specified in clause 2 is equal to or greater than the total cost of the home-based disability support services supplied to the person, the chief executive must assess the amount the person is required to contribute towards the cost of those services as the total cost of those services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 5: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+- (6) The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 30 clause 6: amended, on 1 October 1998, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -12363,9 +12290,20 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 | 3 | For a sole parent with 1 dependent child | $1,346.00 |
 | 4 | For any other sole parent | $1,445.89 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 31 Part 1 item 1: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 1 item 2: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 1 item 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 31 Part 1 item 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 31 Part 1 item 3: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 1 item 4: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+
+</details>
+
 <a id="DLM367718"></a>
 
-### Part 2 Per week Income limits
+### Part 2 Income limits
 
 |  |  |  |
 | --- | --- | --- |
@@ -12376,9 +12314,21 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 | 8 | For a sole parent with 1 dependent child | $653.01 |
 | 9 | For any other sole parent | $687.98 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 31 Part 2 item 5: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 2 item 6: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 2 item 7: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 2 item 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 31 Part 2 item 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 31 Part 2 item 8: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 2 item 8: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+
+</details>
+
 <a id="DLM367720"></a>
 
-### Part 3 Per week Disability allowance income limits
+### Part 3 Disability allowance income limits
 
 |  |  |  |
 | --- | --- | --- |
@@ -12391,199 +12341,64 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 clause 1: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 1: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 1: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 1: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 1: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 1: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 1: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 2: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 2: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 2: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 2: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 2: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 2: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 3: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 3: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 3: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 3: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 3: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 3: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 3: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 4: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 4: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 4: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 4: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 4: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 4: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 4: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 5: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 5: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 5: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 5: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 5: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 5: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 5: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 6: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 6: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 6: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 6: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 6: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 6: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 6: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 7: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 7: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 7: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 7: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 7: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 7: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 7: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 8: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 8: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 8: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 8: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 8: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 8: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 8: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 9: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 9: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 9: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 9: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 9: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 9: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 9: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 10: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 10: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 10: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 10: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 10: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 10: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 10: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 11: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 11: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 11: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 11: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 11: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 11: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 11: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 11: amended, on 1 April 2007, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 12: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 12: amended, on 27 September 2010, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Schedule 31 clause 12: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 12: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 12: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 12: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 12: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 12: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 12: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 12: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 12: amended, on 1 April 2007, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 13: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 13: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 13: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 13: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 13: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 13: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 13: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
-- Schedule 31 clause 14: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
-- Schedule 31 clause 14: amended, on 1 April 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
-- Schedule 31 clause 14: amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
-- Schedule 31 clause 14: amended, on 1 April 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
-- Schedule 31 clause 14: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
-- Schedule 31 clause 14: amended, on 1 April 2006, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44).
-- Schedule 31 clause 14: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) of the Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60).
+- Schedule 31 Part 3 item 10: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 3 item 11: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 3 item 12: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 3 item 12: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 31 Part 3 item 12: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 31 Part 3 item 13: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
+- Schedule 31 Part 3 item 14: amended, on 1 April 2012 (applying in accordance with section 61H(2) of this Act), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/21-social-security-rates-of-benefits-and-allowances-order-2012.md) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 </details>
-
-**Social Security (Rates of Benefits and Allowances) Order 2008**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 3rd day of March 2008
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 61H of the Social Security Act 1964 and section 15 of the New Zealand Superannuation and Retirement Income Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-#### 1 Title
-
-This order is the [Social Security (Rates of Benefits and Allowances) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md).
-
-#### 2 Commencement
-
-This order comes into force on 1 April 2008.
-
-#### 3 Increasing amount of funeral grants
-
-(1) *Amendment incorporated in principal Act*
-
-(2) The amendments made by subclause (1) apply only in respect of persons who die on or after 1 April 2008.
-
-Rebecca Kitteridge,<br>for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 6 March 2008.
-
-**Social Security (Rates of Benefits and Allowances) Order 2009**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 23rd day of February 2009
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to [section 61H](#DLM362960) of the Social Security Act 1964 and [section 15](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-<a id="DLM1944576"></a>
-
-#### 1 Title
-
-This order is the Social Security (Rates of Benefits and Allowances) Order 2009.
-
-<a id="DLM1944577"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 April 2009.
-
-<a id="DLM1944579"></a>
-
-#### 3 Increasing amounts of funeral grants
-
-(1) *Amendment incorporated in the principal Act*
-
-(2) The amendments made by subclause (1) apply only in respect of persons who die on or after 1 April 2009.
-
-Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 26 February 2009.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 1 April 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) (SR 2012/88)
+
+[Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) (2012 No 40)
 
 [Social Security Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/18-social-security-amendment-act-2012.md) (2012 No 18)
 
@@ -12592,8 +12407,6 @@ Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21): [cla
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Social Security Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/48-social-security-amendment-act-2011.md) (2011 No 48)
-
-[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/179-social-security-long-term-residential-care-amendment-regulations-no-2-2011.md) (SR 2011/179)
 
 Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): [clauses 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md), [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md)
 
@@ -12607,6 +12420,8 @@ Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/28
 
 [Social Security Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) (2010 No 30)
 
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
+
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/21-social-security-rates-of-benefits-and-allowances-order-2010.md)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
@@ -12617,13 +12432,9 @@ War Pensions Amendment Act 2009 (2009 No 41): [section 8](https://github.com/jos
 
 New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40): [section 9](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609418)
 
-Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/27-social-security-rates-of-benefits-and-allowances-order-2009.md)
-
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 18](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062)
 
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2008 (SR 2008/121): [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/121-social-security-long-term-residential-care-amendment-regulations-no-3-2008.md)
-
-Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
@@ -12635,4 +12446,222 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 
 [Social Security Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) (2007 No 20)
 
+[Social Security (Entitlement Cards) Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/17-social-security-entitlement-cards-amendment-act-2007.md) (2007 No 17)
+
+Social Security Amendment Act 2006 (2006 No 90)
+
+[Social Security (Long-term Residential Care) Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) (2006 No 67)
+
+KiwiSaver Act 2006 (2006 No 40): [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482)
+
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)(h)
+
+War Pensions Amendment Act 2006 (2006 No 32): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md)
+
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
+
+Social Security (Social Assistance) Amendment Act 2005 (2005 No 30)
+
+Social Security Amendment Act 2005 (2005 No 21)
+
+Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101)
+
+Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
+
+Social Security (Working for Families) Amendment Act 2004 (2004 No 51)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+Holidays Act 2003 (2003 No 129): [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502)
+
+Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
+
+Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28): section 4(1), (4), (5), (6)
+
+Parole Act 2002 (2002 No 10): [section 125](../2002/10-parole-act-2002.md#DLM140118)
+
+Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8)
+
+Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7): section 6
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Health and Disability Services (Safety) Act 2001 (2001 No 93): sections 58(1), 59(1)
+
+New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 77
+
+Accident Compensation Act 2001 (2001 No 49): section 337(1)
+
+[Social Security Amendment Act (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) (2001 No 44)
+
+Social Security Amendment Act 2001 (2001 No 1)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
+
+[Social Welfare (Transitional Provisions) Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) (2000 No 88)
+
+Social Security Amendment Act 2000 (2000 No 81)
+
+Employment Relations Act 2000 (2000 No 24): section 240
+
+Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22): [section 7(2)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867)
+
+Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
+
+Social Security Amendment Act 2001 (2001 No 1)
+
+Human Rights Amendment Act 1999 (1999 No 100)
+
+Accident Insurance Act 1998 (1998 No 114): section 415(1)
+
+[Social Security Amendment Act (No 3) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/104-social-security-amendment-act-no-3-1998.md) (1998 No 104)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
+
+Social Security (Work Test) Amendment Act 1998 (1998 No 94)
+
+Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872)
+
+Student Allowance Regulations 1998 (SR 1998/277): regulation 49
+
+[Social Security Amendment Act (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) (1998 No 60)
+
+Social Security Amendment Act 1998 (1998 No 19)
+
+[Social Security (Overseas Pensions) Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/10-social-security-overseas-pensions-amendment-act-1998.md) (1998 No 10)
+
+Social Security Amendment Act (No 4) 1997 (1997 No 63)
+
+[Social Security Amendment Act (No 3) 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) (1997 No 23)
+
+[Social Security Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) (1997 No 21)
+
+Social Security Amendment Act (No 6) 1996 (1996 No 157)
+
+[Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/316-social-security-alternative-arrangement-for-overseas-pensions-commencement.md) (SR 1996/316)
+
+Social Security Amendment Act (No 5) 1996 (1996 No 155)
+
+Social Security Amendment Act (No 4) 1996 (1996 No 145)
+
+[Social Security Amendment Act (No 3) 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/49-social-security-amendment-act-no-3-1996.md) (1996 No 49)
+
+[Social Security Amendment Act (No 2) 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) (1996 No 42)
+
+Social Security Amendment Act 1996 (1996 No 20)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Social Security Amendment Act (No 2) 1994 (1994 No 142)
+
+Social Security Amendment Act 1994 (1994 No 86)
+
+Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149)
+
+Income Tax Amendment Act (No 3) 1993 (1993 No 130): section 92(5)
+
+Land Transfer Amendment Act 1993 (1993 No 124): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md)
+
+Social Security Amendment Act (No 3) 1993 (1993 No 57)
+
+Health Amendment Act 1993 (1993 No 24): [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637)
+
+Health Sector (Transfers) Act 1993 (1993 No 23): [section 24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159)
+
+Social Security Amendment Act 1993 (1993 No 14)
+
+Student Loan Scheme Act 1992 (1992 No 141): [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+Social Security Amendment Act (No 4) 1992 (1992 No 99)
+
+[Social Security Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) (1992 No 15)
+
+Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13): section 172(2)
+
+Social Security Amendment Act (No 5) 1991 (1991 No 143)
+
+Social Security Amendment Act (No 4) 1991 (1991 No 124)
+
+[Social Security Amendment Act (No 2) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) (1991 No 78)
+
+Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
+
+[Social Welfare (Transitional Provisions) Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/4-social-welfare-transitional-provisions-amendment-act-1991.md) (1991 No 4)
+
+Social Security Amendment Act 1991 (1991 No 1)
+
+Social Security Amendment Act (No 2) 1990 (1990 No 74)
+
+Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
+
+Social Security Amendment Act 1990 (1990 No 5)
+
+Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
+
+Finance Act 1989 (1989 No 13): [sections 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md), [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md), [33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md)
+
+Social Security Amendment Act (No 2) 1988 (1988 No 147)
+
+Social Security Amendment Act 1987 (1987 No 106)
+
+Social Security (Reciprocity with Australia) Act 1987 (1987 No 71)
+
+Social Security Amendment Act 1986 (1986 No 39)
+
+Social Security Amendment Act (No 2) 1985 (1985 No 159)
+
+Social Security Amendment Act 1984 (1984 No 8)
+
+[Social Security Amendment Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) (1983 No 138)
+
+Friendly Societies and Credit Unions Act 1982 (1982 No 118)
+
+[Social Security Amendment Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) (1982 No 16)
+
+Social Security Amendment Act 1981 (1981 No 46)
+
+Social Security Amendment Act (No 2) 1980 (1980 No 158)
+
+Family Proceedings Act 1980 (1980 No 94): [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Social Security Amendment Act 1979 (1979 No 14)
+
+Social Security Amendment Act 1978 (1978 No 58)
+
+Social Security Amendment Act (No 2) 1977 (1977 No 133)
+
+Social Security Amendment Act 1976 (1976 No 40)
+
+Social Security Amendment Act 1975 (1975 No 123)
+
+Disabled Persons Community Welfare Act 1975 (1975 No 122): [section 28(3)(a)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437145)
+
+Social Security Amendment Act 1974 (1974 No 46)
+
+Social Security Amendment Act 1973 (1973 No 34)
+
+Social Security Amendment Act 1972 (1972 No 133)
+
+Department of Social Welfare Act 1971 (1971 No 60): [sections 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md), [18(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md)
+
+Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
+
+Social Security Amendment Act 1971 (1971 No 8)
+
+Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49): section 3(2), (3)
+
+Social Security Amendment Act 1969 (1969 No 46)
+
+Social Security Amendment Act 1967 (1967 No 4)
