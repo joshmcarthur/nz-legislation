@@ -9,9 +9,9 @@ assent: "2001-10-08"
 
 # Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/1/en/2002-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/1/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 December 2002
+**Version as at:** 1 July 2012
 
 **Assent:** 8 October 2001
 
@@ -214,17 +214,29 @@ In determining the number of constituencies and boundaries of Māori constituenc
 
 <a id="DLM85706"></a>
 
-#### 13 Supply of information by Chief Registrar of Electors to Council
+#### 13 Supply of information by Electoral Commission to Council
 
-(1) A person nominated by the Council or the principal administrative officer of any constituent territorial authority within the region may request the Chief Registrar of Electors to inform the requester if any person who is qualified as a ratepayer elector of the region is registered as an elector of a Māori electoral district.
+(1) A person nominated by the Council or the principal administrative officer of any constituent territorial authority within the region may request the Electoral Commission to inform the requester if any person who is qualified as a ratepayer elector of the region is registered as an elector of a Māori electoral district.
 
-(2) If the Chief Registrar of Electors receives a request under subsection (1), the Chief Registrar must provide the information requested, if the requester has supplied adequate identifying information.
+(2) If the Electoral Commission receives a request under subsection (1), the Electoral Commission must provide the information requested, if the requester has supplied adequate identifying information.
+
+(3) **Electoral Commission**, in this section, means the Electoral Commission established by [section 4B](../../public/1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 13 heading: amended, on 1 July 2012, by [section 61(2)](../../public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367706) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 13(1): amended, on 1 July 2012, by [section 61(3)](../../public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367706) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 13(2): amended, on 1 July 2012, by [section 61(3)](../../public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367706) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 13(2): amended, on 1 July 2012, by [section 61(4)](../../public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367706) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 13(3): inserted, on 1 July 2012, by [section 61(5)](../../public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367706) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001. The reprint incorporates all the amendments to the Act as at 25 December 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -266,3 +278,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Local Electoral Amendment Act 2002 (2002 No 85): [section 52](../../public/2002/85-local-electoral-amendment-act-2002.md#DLM181939)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 61](../../public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367706)
