@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 July 2012
 
 **Assent:** 29 May 2001
 
@@ -107,8 +107,6 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **census** means the census of population and dwellings carried out by Statistics New Zealand under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
-**Chief Registrar of Electors** means the person who is the Chief Registrar as defined in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
-
 **close of nominations**, in relation to any election, means 12 noon on nomination day
 
 **close of voting**, in relation to any election or poll, means,—
@@ -132,6 +130,8 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 **election** means election to any office in, under, or in connection with any local authority, community board, or other body required by law to be filled by the election of the electors of any local government area
 
 **elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
+
+**Electoral Commission** means the Electoral Commission established by [section 4B](../1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993
 
 **electoral officer** means a person appointed under [section 12(1)](#DLM93444); and includes any person for the time being exercising all or any of the duties and powers of that person
 
@@ -234,12 +234,14 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 - Section 5(1) **anonymous**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **census**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 58(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) **Commission**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **community**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **community board**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **constituency**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **counting program**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **Electoral Commission**: inserted, on 1 July 2012, by [section 58(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) **electoral system** paragraph (b): amended, on 25 December 2002, by [section 4(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **First Past the Post**: inserted, on 7 July 2004, by [section 3(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) **general constituency**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -1257,7 +1259,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 - (a) in the case of a territorial authority, the name of the elector appears on the electoral roll of the territorial authority; or
 - (b) in the case of a regional council, the name of the elector appears on the electoral roll of a territorial authority and the elector's address as shown on that roll is within the region; or
 - (c) in a case where the name of an elector does not appear on a roll in accordance with paragraph (a) or paragraph (b),—
-  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
+  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
   - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the territorial authority or regional council; or
 - (d) the address given by the elector who signed the demand—
   - (i) is confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
@@ -1282,6 +1284,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 <details><summary>Amendment history</summary>
 
 - Section 19ZC: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZC(2)(c)(i): amended, on 1 July 2012, by [section 58(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -1789,7 +1792,7 @@ Two or more electors of a local government area or, in the case of an election i
   - (i) in the case of a territorial authority, on the electoral roll of the territorial authority; and
   - (ii) in the case of any other local authority, on the electoral roll of any territorial authority or other local authority as the name of a person eligible to vote in an election of that local authority; or
 - (b) in a case where the name of an elector does not appear on a roll in accordance with paragraph (a),—
-  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
+  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
   - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the local authority; or
 - (c) the address given by the elector who signed the demand is—
   - (i) confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
@@ -1813,6 +1816,7 @@ Two or more electors of a local government area or, in the case of an election i
 <details><summary>Amendment history</summary>
 
 - Section 30(1)(b): substituted, on 25 December 2002, by [section 12(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(2)(b)(i): amended, on 1 July 2012, by [section 58(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 30(3A): inserted, on 25 December 2002, by [section 12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(4): amended, on 25 December 2002, by [section 12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
@@ -1984,7 +1988,13 @@ is to be held within a district at any time other than in conjunction with a tri
 - (b) include any other prescribed details; and
 - (c) comply with any other prescribed requirements.
 
-(4) For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Chief Registrar of Electors under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
+(4) For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Electoral Commission under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(4): amended, on 1 July 2012, by [section 58(6)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM94309"></a>
 
@@ -2014,20 +2024,25 @@ The name of any person must not appear more than once in the same electoral roll
 
 <a id="DLM94312"></a>
 
-#### 41 Supply of information by Chief Registrar of Electors
+#### 41 Supply of information by Electoral Commission
 
-(1) If the electoral officer wishes to find out whether any person is qualified as a ratepayer elector under [section 24](#DLM93949) and is registered as a parliamentary elector in respect of an address outside the region, district, or community, the Chief Registrar of Electors, on the request of the electoral officer, must inform the electoral officer whether that person is registered as a parliamentary elector in respect of that address.
+(1) If the electoral officer wishes to find out whether any person is qualified as a ratepayer elector under [section 24](#DLM93949) and is registered as a parliamentary elector in respect of an address outside the region, district, or community, the Electoral Commission, on the request of the electoral officer, must inform the electoral officer whether that person is registered as a parliamentary elector in respect of that address.
 
-(2) The electoral officer may request the Chief Registrar of Electors to inform the electoral officer if any person who is qualified as a ratepayer of a region, district, or community is registered as a parliamentary elector of a Māori electoral district.
+(2) The electoral officer may request the Electoral Commission to inform the electoral officer if any person who is qualified as a ratepayer of a region, district, or community is registered as a parliamentary elector of a Māori electoral district.
 
-(3) If the Chief Registrar of Electors receives a request under subsection (2), the Chief Registrar must provide the information requested by the electoral officer, if the electoral officer has provided adequate identifying information.
+(3) If the Electoral Commission receives a request under subsection (2), the Electoral Commission must provide the information requested by the electoral officer, if the electoral officer has provided adequate identifying information.
 
 1976 No 144 s 7BF
 
 <details><summary>Amendment history</summary>
 
+- Section 41 heading: amended, on 1 July 2012, by [section 58(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 41(1): amended, on 1 July 2012, by [section 58(8)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 41(2): added, on 25 December 2002, by [section 17](../2002/85-local-electoral-amendment-act-2002.md#DLM181483) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 41(2): amended, on 1 July 2012, by [section 58(8)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 41(3): added, on 25 December 2002, by [section 17](../2002/85-local-electoral-amendment-act-2002.md#DLM181483) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 41(3): amended, on 1 July 2012, by [section 58(8)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 41(3): amended, on 1 July 2012, by [section 58(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -2078,12 +2093,18 @@ The name of any person must not appear more than once in the same electoral roll
 
 #### 45 Completion of electoral roll
 
-The electoral officer must, as soon as practicable after the closing of the electoral roll, obtain from the Chief Registrar of Electors under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 a further computer-compiled list, and must complete the compilation of the electoral roll,—
+The electoral officer must, as soon as practicable after the closing of the electoral roll, obtain from the Electoral Commission under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 a further computer-compiled list, and must complete the compilation of the electoral roll,—
 
 - (a) in the case of residential electors, by using that list; or
 - (b) in the case of ratepayer electors, from the applications received until the closing of the electoral roll.
 
 1976 No 144 s 7F
+
+<details><summary>Amendment history</summary>
+
+- Section 45: amended, on 1 July 2012, by [section 58(10)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM94318"></a>
 
@@ -2103,9 +2124,15 @@ The electoral officer must, as soon as practicable after the closing of the elec
 
 (2) Despite subsection (1), the electoral officer must not amend any information received under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 unless the electoral officer is satisfied that the elector is dead, in which case the electoral officer must remove the name of the elector from the electoral roll.
 
-(3) If the electoral officer receives advice from the Chief Registrar of Electors that a person whose name is included on the electoral roll as a ratepayer elector is eligible to be included on the roll as a residential elector, the electoral officer must amend the roll accordingly.
+(3) If the electoral officer receives advice from the Electoral Commission that a person whose name is included on the electoral roll as a ratepayer elector is eligible to be included on the roll as a residential elector, the electoral officer must amend the roll accordingly.
 
 1976 No 144 s 7G
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3): amended, on 1 July 2012, by [section 58(11)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM94320"></a>
 
@@ -4056,10 +4083,16 @@ Regulations made under [section 139(1)(f)](#DLM95311) may include (without limit
 
 - (a) provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more communities:
 - (b) requirements for residential electors or ratepayer electors, or any class of residential elector or ratepayer elector, to complete and deliver specified information (whether as a condition of enrolment or otherwise):
-- (c) requirements for the Chief Registrar of Electors or a Registrar of Electors to supply specified information in the prescribed manner to an electoral officer, or other electoral official, or any other class of person (with or without fee or on payment of a reasonable charge):
+- (c) requirements for the Electoral Commission or a Registrar of Electors to supply specified information in the prescribed manner to an electoral officer, or other electoral official, or any other class of person (with or without fee or on payment of a reasonable charge):
 - (d) requirements concerning the procedures for enrolment of ratepayer electors:
 - (e) provisions regulating the method and form of nomination of ratepayer electors for enrolment by organisations, bodies, societies or associations, or other persons (whether corporate or unincorporate):
 - (f) provisions regulating the inspection, copying by and use of electoral rolls by local authorities, electoral officials, members of the public or any class of persons, either generally or for any specified purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 142(c): amended, on 1 July 2012, by [section 58(12)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM95319"></a>
 
@@ -4694,7 +4727,7 @@ A determination that, immediately before the commencement of this section, was i
 
 ### 1 General
 
-This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4734,6 +4767,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 58](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
