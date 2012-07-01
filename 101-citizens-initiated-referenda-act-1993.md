@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Citizens Initiated Referenda Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 28 September 1993
 
@@ -346,15 +346,17 @@ The Clerk of the House of Representatives, before making a determination under [
 - (a) calculate the number of signatures that must be checked for the purpose of providing a sample that can, with confidence, be regarded as providing an accurate estimate of the result that would be obtained if all of the signatures were checked; and
 - (b) take, from the signatures to the indicative referendum petition, the number of signatures calculated under paragraph (a).
 
-(2) The Clerk of the House of Representatives shall give to the Chief Registrar of Electors the signatures taken under subsection (1)(b).
+(2) The Clerk of the House of Representatives must give to the Electoral Commission established by [section 4B](87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993 the signatures taken under subsection (1)(b).
 
-(3) The Chief Registrar of Electors shall check whether or not the signatories are eligible electors and shall give the result to the Clerk of the House of Representatives.
+(3) The Electoral Commission must check whether or not the signatories are eligible electors and shall give the result to the Clerk of the House of Representatives.
 
 (4) The Clerk of the House of Representatives shall, on receiving the result, determine, with the assistance of the Government Statistician, whether or not the indicative referendum petition has, after the date on which the promoter received the written notice required by [section 13(1)(a)](#DLM318470), been signed by not less than 10% of the eligible electors.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 6 December 1995, by section 6 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
+- Section 19(2): replaced, on 1 July 2012, by [section 54(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367686) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 19(3): amended, on 1 July 2012, by [section 54(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367686) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -650,7 +652,7 @@ The Speaker, on receiving from the Clerk of the House of Representatives an indi
 (1) Immediately after receiving a writ for an indicative referendum, the Electoral Commission must notify the following persons of the issue and the contents of the writ:
 
 - (a) the Clerk of the House of Representatives:
-- (b) the Chief Registrar of Electors:
+- (b) *\[Repealed\]*
 - (c) the promoter of the indicative referendum petition seeking the holding of that indicative referendum.
 
 (2) If the indicative referendum is not to be conducted by postal voting, the Electoral Commission must also notify the Returning Officer for each electoral district.
@@ -659,6 +661,7 @@ The Speaker, on receiving from the Clerk of the House of Representatives an indi
 
 - Section 26B: substituted, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 26B(1): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 26B(1)(b): repealed, on 1 July 2012, by [section 54(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367686) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 26B(2): amended, on 1 October 2010, by [section 32(1)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -1825,7 +1828,7 @@ In the matter of an indicative referendum held on \[*date*\] on \[*describe ques
 
 ### 1 General
 
-This is a reprint of the Citizens Initiated Referenda Act 1993. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizens Initiated Referenda Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1867,6 +1870,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Citizens Initiated Referenda Amendment Act 2012](../2012/5-citizens-initiated-referenda-amendment-act-2012.md#DLM4013800) (2012 No 5)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 54](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367686)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [sections 38](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926456), [39](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926457)
 
