@@ -9,11 +9,19 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2012-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2012
 
 **Assent:** 20 February 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,17 +55,17 @@ OIC SR 2012/113 2012-07-01
 
 Sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, come into force on 1 July 2012.
 
-2012-07-01
-
-[National Animal Identification and Tracing Act 2012](#DLM3430202)
-
-Section 30(1)(a)
-
 2013-03-01
 
 [National Animal Identification and Tracing Act 2012](#DLM3430202)
 
 Schedule 1, in relation to deer (cattle was brought into force by OIC on 1 July 2012) in that schedule, comes into force on the earlier of the following: the date to be fixed by the Governor-General by Order in Council made under section 67(1) in relation to the species: or 1 March 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the [National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113).
+
+</details>
 
 <a id="DLM3732600"></a>
 
@@ -1454,12 +1462,6 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 (4) If an exemption is provided under subsection (2)(g), the reasons for it must be set out in the regulations' explanatory note.
 
-2013-07-01
-
-[National Animal Identification and Tracing (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md#DLM4500107)
-
-Regulation deemed revoked on close of 30 June 2013 unless confirmed prior to that date.
-
 <a id="DLM3430557"></a>
 
 #### 63 NAIT organisation to account for levy
@@ -1496,12 +1498,6 @@ Regulation deemed revoked on close of 30 June 2013 unless confirmed prior to tha
 - (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989.
 
 (4) The regulations are deemed to have been revoked at the close of 31 December in the year after the year in which they were made unless they have been confirmed by an Act of Parliament passed before or on that day.
-
-2013-07-01
-
-[National Animal Identification and Tracing (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md#DLM4500107)
-
-This Order deemed revoked on close of 30 June 2013 unless confirmed before or on that date.
 
 <a id="DLM3430559"></a>
 
@@ -3463,20 +3459,49 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 [Section 12B(4)](../1977/111-wild-animal-control-act-1977.md#DLM17235): omit “registered under section 3 of the Animal Identification Act 1993” and substitute “approved under the National Animal Identification and Tracing Act 2012”.
 
-**Legislative history**
+**Notes**
 
-2010-12-09 Introduction (Bill 268–1)
+### 1 General
 
-2010-12-14 First reading and referral to Primary Production Committee
+This is a reprint of the National Animal Identification and Tracing Act 2012. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
-2011-07-13 Reported from Primary Production Committee (Bill 268–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2011-09-06 Second reading
+### 2 Status of reprints
 
-2012-02-07 Committee of the whole House (Bill 268–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2012-02-15 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2012-02-20 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113)
