@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 27 May 1989
 
@@ -1810,7 +1810,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 - (d) opposes a candidate or a political party; or
 - (e) notifies meetings held or to be held in connection with an election
 
-**Electoral Commission** means the Electoral Commission established under [section 4](../1993/87-electoral-act-1993.md#DLM308102) of the Electoral Act 1993
+**Electoral Commission** means the Electoral Commission established by [section 4B](../1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993
 
 **free-to-air television broadcasting** means broadcasting of television programmes by means of radio waves propagated in space without artificial guide, where persons wishing to view programmes are not required to pay to do so
 
@@ -1831,6 +1831,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 - Section 69: substituted, on 1 July 1996, by [section 17](../1996/53-broadcasting-amendment-act-1996.md#DLM392924) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 69(1) **by-election**: inserted, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 69(1) **election**: substituted, on 7 December 2004, by [section 4(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) **Electoral Commission**: amended, on 1 July 2012, by [section 53(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 69(1) **RNZ**: added, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 69(1) **TVNZ**: added, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
@@ -1867,7 +1868,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
   - (ii) relating solely to 1 named constituency candidate at an election; and
   - (iii) used or appearing to be used to promote or procure the election of the candidate; and
   - (iv) broadcast by the candidate or with the candidate's authority within the election period; or
-- (d) any advertisement placed by the Electoral Commission or by the Chief Registrar of Electors, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
+- (d) any advertisement placed by the Electoral Commission, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
 - (e) any non-partisan advertisement broadcast, as a community service, by the broadcaster.
 
 (2A) Nothing in subsection (1) restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
@@ -1886,6 +1887,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 - Section 70(2)(c)(ii): substituted, on 7 December 2004, by [section 6(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 70(2)(c)(iv): amended, on 20 December 2007, by [section 8](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093335) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 70(2)(d): substituted, on 1 July 1996, by [section 18(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2)(d): amended, on 1 July 2012, by [section 53(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 70(2)(d): amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 70(2A): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 70(2B): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
@@ -3107,7 +3109,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 ### 1 General
 
-This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3147,6 +3149,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 53](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
