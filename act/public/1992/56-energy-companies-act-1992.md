@@ -9,9 +9,9 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 July 2012
 
 **Assent:** 25 June 1992
 
@@ -1614,7 +1614,7 @@ The Minister may, from time to time, for the purposes of this Act, require any e
 - (a) any election or poll to be conducted by or on behalf of that Board or company or trust; or
 - (b) any distribution of shares—
 
-the Chief Registrar of Electors may give that member, officer, or employee, a computer compiled list or computer tape, disk, or diskette containing that information.
+the Electoral Commission may give that member, officer, or employee, a computer compiled list or computer tape, disk, or diskette containing that information.
 
 (2) For the purposes of subsection (1), the following information may be recorded on a computer compiled list or computer tape, disk, or diskette for any electoral district:
 
@@ -1623,17 +1623,27 @@ the Chief Registrar of Electors may give that member, officer, or employee, a co
 - (c) the occupation (if any) of each elector:
 - (d) statistical meshblock details of each elector.
 
-(3) The provisions of sections 64BB and 64BC of the Electoral Act 1956 and any regulations made under the Electoral Act 1956 prescribing requirements in respect of computer tapes, disks, or diskettes, or prescribing fees, shall apply, with any necessary modifications, as if—
+(3) The provisions of [sections 116](../1993/87-electoral-act-1993.md#DLM309408) and [117](../1993/87-electoral-act-1993.md#DLM309410) of the Electoral Act 1993 and any regulations made under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) prescribing requirements in respect of computer tapes, disks, or diskettes, or prescribing fees, shall apply, with any necessary modifications, as if—
 
-- (a) the information sought or supplied under this section had been sought or supplied pursuant to section 64A(8A) of the Electoral Act 1956; and
-- (b) the persons to whom information may be supplied under this section were persons to whom section 64A(8A) of the Electoral Act 1956 applied; and
-- (c) the purposes described in paragraphs (a) and (b) of subsection (1) were purposes for which the supply of information was authorised under section 64A(8A) of the Electoral Act 1956.
+- (a) the information sought or supplied under this section had been sought or supplied pursuant to [section 113(9)](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993; and
+- (b) the persons to whom information may be supplied under this section were persons to whom [section 113(9)](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 applied; and
+- (c) the purposes described in paragraphs (a) and (b) of subsection (1) were purposes for which the supply of information was authorised under [section 113(9)](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993.
 
-(4) In this section, expressions defined in the Electoral Act 1956 have the meanings so defined.
+(3A) **Electoral Commission**, in this section, means the Electoral Commission established by[section 4B](../1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993.
+
+(4) In this section, expressions (other than Electoral Commission) defined in the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 28 September 1993, by section 4 of the Energy Companies Amendment Act 1993 (1993 No 142).
+- Section 86A(1): amended, on 1 July 2012, by [section 56(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3): amended, on 1 July 2012, by [section 56(3)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3): amended, on 1 July 2012, by [section 56(3)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3)(a): amended, on 1 July 2012, by [section 56(3)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3)(b): amended, on 1 July 2012, by [section 56(3)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3)(c): amended, on 1 July 2012, by [section 56(3)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3A): inserted, on 1 July 2012, by [section 56(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(4): amended, on 1 July 2012, by [section 56(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -2043,7 +2053,7 @@ the local authority may deal with that proposal only in accordance with the spec
 
 ### 1 General
 
-This is a reprint of the Energy Companies Act 1992. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Companies Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2083,6 +2093,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 56](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367687)
 
 Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
 
