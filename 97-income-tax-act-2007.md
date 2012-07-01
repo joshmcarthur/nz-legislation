@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 1 November 2007
 
@@ -44614,7 +44614,7 @@ amount , assessment , Commissioner , company , consolidated group , income tax ,
 - (a) the imputation rules:
 - (b) *\[Repealed\]*
 - (c) [sections FM 8(3)(c)](#DLM1516642), [FM 27 to FM 30](#DLM1516701), [GB 38](#DLM1517010), [GB 40](#DLM1517015), and [OP 3 to OP 50](#DLM1519416) (which relate to dividends and consolidated groups):
-- (d) [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)):
+- (d) *\[Repealed\]*
 - (e) [section 74](../1994/166-tax-administration-act-1994.md#DLM351893) of the Tax Administration Act 1994.
 
 **International tax rules**
@@ -44633,6 +44633,7 @@ amount , assessable income , assessment , attributed CFC net loss , company , co
 
 - Section FM 6(3)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 230(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 230(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 66(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324081) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FM 6(3)(e): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 230(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 230(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(5): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 230(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -48068,21 +48069,13 @@ company , consolidated group , dividend
 
 #### GB 40 BETA arrangements for carrying amounts forward
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section GB 40: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 70(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324085) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-- (a) a share in a branch equivalent tax account (BETA) company or another company has been subject to an arrangement, including an arrangement directly or indirectly altering rights attached to the shares; and
-- (b) the arrangement allows the BETA company to meet the requirements of [section OE 10](#DLM1519215) or [OE 15](#DLM1519226) (which relate to credits and debits arising to branch equivalent tax accounts); and
-- (c) a purpose of the arrangement is to defeat the intent and application of [section OE 10](#DLM1519215) or [OE 15](#DLM1519226).
+</details>
 
-**Company treated as not meeting requirements**
-
-(2) The BETA company is treated as not meeting the requirements of the relevant provision in relation to the share.
-
-arrangement , BETA company , company , share
-
-2004 No 35 s [GC 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1517017"></a>
 
@@ -51446,12 +51439,18 @@ beneficiary income , cash basis person , deduction , income tax liability , mino
 
 - (a) [sections EW 9](#DLM1515252) and [EW 11](#DLM1515256) (which relate to financial arrangements):
 - (b) [section LJ 2](#DLM1518102) (Tax credits for foreign income tax):
-- (c) [section OE 1](#DLM1519179) (General rules for companies and other persons with branch equivalent tax accounts):
+- (c) [section OE 1](#DLM1519179) (General rules for persons with branch equivalent tax accounts):
 - (d) the international tax rules.
 
 amount , assessable income , complying trust , foreign-sourced amount , income , income tax liability , income year , international tax rules , New Zealand , New Zealand resident , non-resident , resident in New Zealand , settlement , settlor , superannuation fund , taxable income , transitional resident , trust rules , trustee
 
 2004 No 35 s [HH 4(3), (3A), (6) provisos](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HC 25(6)(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 75(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708512) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
 
 <a id="DLM1517324"></a>
 
@@ -67369,7 +67368,7 @@ memorandum account
 - (a) an imputation credit account, *see* [subparts OB](#DLM1518694) and [OP](#DLM1519408):
 - (b) a foreign dividend payment (FDP) account, *see* [subparts OC](#DLM1518962) and [OP](#DLM1519408):
 - (c) *\[Repealed\]*
-- (d) a branch equivalent tax account, *see* [subparts OE](#DLM1519177) and [OP](#DLM1519408):
+- (d) a branch equivalent tax account, *see* [subpart OE](#DLM1519177):
 - (e) an available subscribed capital (ASC) account, *see* [subpart OF](#DLM1519260):
 - (f) *\[Repealed\]*
 - (g) a Maori authority credit account, *see* [subpart OK](#DLM1519338).
@@ -67401,6 +67400,7 @@ ASC account , branch equivalent tax account , Commissioner CTR account, FDP acco
 <details><summary>Amendment history</summary>
 
 - Section OA 2(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 81(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 2(1)(d): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 81(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 2(1)(f): repealed, on 1 July 2010, by [section 372(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400921) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -67473,17 +67473,10 @@ company , consolidated group , memorandum account
 
 **Branch equivalent tax credits**
 
-(5) A credit is a **branch equivalent tax credit** if it is an amount,—
+(5) A credit is a **branch equivalent tax credit** if it is an amount, for a BETA person,—
 
-- (a) for a branch equivalent tax account (BETA) company,—
-  - (i) set out in any of [sections OA 7](#DLM1518661) and [OE 6 to OE 11](#DLM1519192):
-  - (ii) described in a row of table O7: branch equivalent tax credits:
-- (b) for a BETA person,—
-  - (i) set out in [section OA 7](#DLM1518661) or [OE 19](#DLM1519237):
-  - (ii) described in a row of table O9: person’s branch equivalent tax credits:
-- (c) for a consolidated BETA group,—
-  - (i) set out in any of [sections OA 7](#DLM1518661) and [OP 100 to OP 104](#DLM1519653):
-  - (ii) described in a row of table O25: branch equivalent tax credits of consolidated BETA groups.
+- (a) set out in [section OA 7](#DLM1518661) or [OE 19](#DLM1519237):
+- (b) described in a row of table O9: person's branch equivalent tax credits.
 
 **ASC credits**
 
@@ -67503,7 +67496,7 @@ company , consolidated group , memorandum account
 - (a) set out in any of [sections OA 7](#DLM1518661) and [OK 2 to OK 9](#DLM1519343):
 - (b) described in a row of table O17: Maori authority credits.
 
-amount , ASC credit , BETA company , BETA person , branch equivalent tax credit , consolidated BETA group , consolidated FDP group , consolidated group , consolidated imputation group , FDP credit , imputation credit , Maori authority credit , memorandum account , PCA company , PCA person
+amount , ASC credit , BETA person , branch equivalent tax credit , consolidated FDP group , consolidated group , consolidated imputation group , FDP credit , imputation credit , Maori authority credit , memorandum account , PCA company , PCA person
 
 <details><summary>Amendment history</summary>
 
@@ -67511,8 +67504,11 @@ amount , ASC credit , BETA company , BETA person , branch equivalent tax credit 
 - Section OA 5(2)(c): added, on 1 July 2010, by [section 373(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 5(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 82(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 82(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 82(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(7) heading: repealed, on 1 July 2010, pursuant to [section 373(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 5(7): repealed, on 1 July 2010, by [section 373(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 82(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5 list of defined terms **consolidated BETA group**: repealed, on 1 July 2012, by [section 82(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms **CTR credit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 82(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms **policyholder credit**: repealed, on 1 July 2010, by [section 373(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -67546,17 +67542,10 @@ amount , ASC credit , BETA company , BETA person , branch equivalent tax credit 
 
 **Branch equivalent tax debits**
 
-(5) A debit is a **branch equivalent tax debit** if it is an amount,—
+(5) A debit is a **branch equivalent tax debit** if it is an amount, for a BETA person,—
 
-- (a) for a BETA company,—
-  - (i) set out in any of [sections OA 7](#DLM1518661) and [OE 12 to OE 16](#DLM1519220):
-  - (ii) described in a row of table O8: branch equivalent tax debits:
-- (b) for a BETA person,—
-  - (i) set out in any of [sections OA 7](#DLM1518661) and [OE 20 to OE 22](#DLM1519246):
-  - (ii) described in a row of table O10: person’s branch equivalent tax debits:
-- (c) for a consolidated BETA group,—
-  - (i) set out in any of [sections OA 7](#DLM1518661) and [OP 105 to OP 108](#DLM1519676):
-  - (ii) described in a row of table O26: branch equivalent tax debits of consolidated BETA groups.
+- (a) set out in any of [sections OA 7](#DLM1518661) and [OE 20 to OE 22](#DLM1519246):
+- (b) described in a row of table O10: person's branch equivalent tax debits.
 
 **ASC debits**
 
@@ -67576,14 +67565,17 @@ amount , ASC credit , BETA company , BETA person , branch equivalent tax credit 
 - (a) set out in any of [sections OA 7](#DLM1518661) and [OK 10 to OK 18](#DLM1519360):
 - (b) described in a row of table O18: Maori authority debits.
 
-amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , consolidated BETA group , consolidated FDP group , consolidated group , consolidated imputation group , FDP debit , imputation debit , Maori authority debit , memorandum account , PCA company , PCA person
+amount , ASC debit , BETA person , branch equivalent tax debit , consolidated FDP group , consolidated group , consolidated imputation group , FDP debit , imputation debit , Maori authority debit , memorandum account , PCA company , PCA person
 
 <details><summary>Amendment history</summary>
 
 - Section OA 6(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 83(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 83(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 83(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to [section 374(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 6(7): repealed, on 1 July 2010, by [section 374(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 83(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6 list of defined terms **consolidated BETA group**: repealed, on 1 July 2012, by [section 83(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms **CTR debit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 83(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms **policyholder debit**: repealed, on 1 July 2010, by [section 374(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -67606,10 +67598,7 @@ amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , 
 - (a) for an imputation credit account, the first day of the tax year:
 - (b) for an FDP account, the first day of the tax year:
 - (c) *\[Repealed\]*
-- (d) for a branch equivalent tax account—
-  - (i) of a BETA company, the first day of the tax year; or
-  - (ii) of a BETA person, the first day of the income year; or
-  - (iii) of a consolidated BETA group, the first day of the tax year:
+- (d) for a branch equivalent tax account of a BETA person, the first day of the income year:
 - (e) for an ASC account, the first day of the tax year:
 - (f) *\[Repealed\]*
 - (g) for a Maori authority credit account, the first day of the tax year.
@@ -67622,15 +67611,17 @@ amount , ASC debit , BETA company , BETA person , branch equivalent tax debit , 
 - (b) when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, for which *see* [section OP 3(3)](#DLM1519416):
 - (c) to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see* [section OP 4](#DLM1519418) (Resident imputation subgroups).
 
-ASC account , BETA company , BETA person , branch equivalent tax account , company , consolidated BETA account , consolidated group , consolidated imputation group , FDP account , imputation credit account , imputation group , income year , Maori authority credit account , memorandum account , PCA company , PCA person , resident imputation subgroup , tax year , trans-Tasman imputation group
+ASC account , BETA person , branch equivalent tax account , company , consolidated group , consolidated imputation group , FDP account , imputation credit account , imputation group , income year , Maori authority credit account , memorandum account , PCA company , PCA person , resident imputation subgroup , tax year , trans-Tasman imputation group
 
 2004 No 35 ss [ME 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 10(1A)–(1C), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section OA 7(2)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 84(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7(2)(d): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OA 7(2)(d): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 84(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7(2)(f): repealed, on 1 July 2010, by [section 375(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 7 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 84(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7 list of defined terms **consolidated BETA account**: repealed, on 1 July 2012, by [section 84(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 84(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms **policyholder credit account**: repealed, on 1 July 2010, by [section 375(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -67675,11 +67666,11 @@ ASC account , BETA company , BETA person , branch equivalent tax account , compa
 
 - (a) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity):
 - (b) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity):
-- (c) [section OE 15](#DLM1519226) (BETA debit for loss of shareholder continuity):
+- (c) *\[Repealed\]*
 - (d) [section OK 15](#DLM1519374) (MACA debit for loss of shareholder continuity):
 - (e) [section OP 42](#DLM1519499) (Consolidated ICA debit for loss of shareholder continuity):
 - (f) [section OP 73](#DLM1519578) (Consolidated FDPA debit for loss of shareholder continuity):
-- (g) [section OP 108](#DLM1519682) (Consolidated BETA debit for loss of shareholder continuity).
+- (g) *\[Repealed\]*
 
 **Shareholder continuity requirement**
 
@@ -67712,6 +67703,8 @@ amount , ASC account , branch equivalent tax account , company , consolidated gr
 - Section OA 8(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 376(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 85(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 85(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 85(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)(g): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 85(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 85(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms **policyholder credit account**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 376(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -67745,11 +67738,17 @@ amount , ASC account , branch equivalent tax account , company , consolidated gr
 
 **Avoidance provisions**
 
-(4) For the purposes of determining the credits and debits in the memorandum account of an amalgamating company, [sections GB 34](#DLM1516995), [GB 40](#DLM1517015), and [GB 41](#DLM1517017) (which relate to arrangements to defeat the application of certain provisions) apply, modified as necessary.
+(4) For the purposes of determining the credits and debits in the memorandum account of an amalgamating company, [sections GB 34](#DLM1516995) and [GB 41](#DLM1517017) (which relate to arrangements to defeat the application of certain provisions) apply, modified as necessary.
 
 amalgamated company , amalgamating company , consolidated group , memorandum account , resident’s restricted amalgamation , shareholder
 
 2004 No 35 ss [ME 29(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OA 9(4): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 86(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324105) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
 
 ### When companies amalgamate
 
@@ -67764,7 +67763,7 @@ amalgamated company , amalgamating company , consolidated group , memorandum acc
 - (a) an imputation credit account:
 - (b) an FDP account:
 - (c) *\[Repealed\]*
-- (d) a branch equivalent tax account:
+- (d) *\[Repealed\]*
 - (e) a policyholder credit account.
 
 **Credits and debits due**
@@ -67773,27 +67772,23 @@ amalgamated company , amalgamating company , consolidated group , memorandum acc
 
 **Exclusion: shareholder continuity rules**
 
-(3) Subsection (2) does not apply to—
-
-- (a) a debit for loss of shareholder continuity in an imputation credit account arising under [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity) and described in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
-- (b) *\[Repealed\]*
-- (c) a credit or debit in a branch equivalent tax account arising—
-  - (i) under [section OE 10](#DLM1519215) (BETA credit for loss of shareholder continuity) and described in table O7: branch equivalent tax credits, row 5 (credit for loss of shareholder continuity); and
-  - (ii) under [section OE 15](#DLM1519226) (BETA debit for loss of shareholder continuity) and described in table O8: branch equivalent tax debits, row 5 (debit for loss of shareholder continuity).
+(3) Subsection (2) does not apply to a debit for loss of shareholder continuity in an imputation credit account arising under [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity) and described in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
 
 **Recording in imputation credit account**
 
 (4) If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b) and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* [sections OA 11 to OA 13](#DLM1518673).
 
-amalgamated company , amalgamating company , branch equivalent tax account , FDP account , imputation credit , imputation credit account , imputation debit , memorandum account , policyholder credit account , resident’s restricted amalgamation
+amalgamated company , amalgamating company , FDP account , imputation credit , imputation credit account , imputation debit , memorandum account , policyholder credit account , resident’s restricted amalgamation
 
 2004 No 35 ss [ME 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section OA 10(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 87(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 10(3)(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 87(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10(1)(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 87(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10(3): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 87(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10(4): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 87(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 87(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 87(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
@@ -67890,11 +67885,17 @@ amalgamated company , amalgamating company , imputation credit account , policyh
 
 **Avoidance provisions**
 
-(6) For the purposes of determining the credits and debits in the memorandum account of a consolidated group, [sections GB 34](#DLM1516995), [GB 40](#DLM1517015), and [GB 41](#DLM1517017) (which relate to arrangements to defeat the application of certain provisions) apply, modified as necessary.
+(6) For the purposes of determining the credits and debits in the memorandum account of a consolidated group, [sections GB 34](#DLM1516995) and [GB 41](#DLM1517017) (which relate to arrangements to defeat the application of certain provisions) apply, modified as necessary.
 
 amalgamated company , company , consolidated group , consolidated imputation group , memorandum account , resident’s restricted amalgamation , shareholder , voting interest
 
 2004 No 35 ss [ME 29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OA 14(6): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 88(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324107) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
 
 <a id="DLM1518682"></a>
 
@@ -67906,7 +67907,7 @@ amalgamated company , company , consolidated group , consolidated imputation gro
 
 - (a) an imputation credit account:
 - (b) an FDP account:
-- (c) a branch equivalent tax account:
+- (c) *\[Repealed\]*
 - (d) a policyholder credit account.
 
 **Credits and debits due**
@@ -67915,25 +67916,22 @@ amalgamated company , company , consolidated group , consolidated imputation gro
 
 **Exclusion: shareholder continuity rules**
 
-(3) Subsection (2) does not apply to—
-
-- (a) a debit for loss of shareholder continuity in an imputation credit account arising under [section OP 42](#DLM1519499) (Consolidated ICA debit for loss of shareholder continuity) and described in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity):
-- (b) *\[Repealed\]*
-- (c) a credit or debit in a branch equivalent tax account arising—
-  - (i) under [section OP 104](#DLM1519673) (Consolidated BETA credit for loss of shareholder continuity) and described in table O25: branch equivalent tax credits of consolidated BETA groups, row 5 (credit for loss of shareholder continuity); and
-  - (ii) under [section OP 108](#DLM1519682) (Consolidated BETA debit for loss of shareholder continuity) and described in table O26: branch equivalent tax debits of consolidated BETA groups, row 5 (debit for loss of shareholder continuity).
+(3) Subsection (2) does not apply to a debit for loss of shareholder continuity in an imputation credit account arising under [section OP 42](#DLM1519499) (Consolidated ICA debit for loss of shareholder continuity) and described in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
 
 **Recording in imputation credit account**
 
 (4) If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b) or (d), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* [sections OA 16](#DLM1518684) and [OA 17](#DLM1518686).
 
-amalgamated company , branch equivalent tax account , consolidated group , FDP account , imputation credit account , policyholder credit account , resident’s restricted amalgamation , shareholder , voting interest
+amalgamated company , consolidated group , FDP account , imputation credit account , policyholder credit account , resident’s restricted amalgamation , shareholder , voting interest
 
 2004 No 35 ss [ME 29(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OA 15(1)(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 89(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 15(3): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 89(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 15(3)(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 89(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 15 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 89(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 15 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 89(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
@@ -68222,7 +68220,7 @@ imputation credit , imputation debit , life insurer , policyholder base
 - (eb) income tax paid by a tax credit under [subpart LA](#DLM1517892) and [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (which relate to tax credits for research development and their use); or
 - (f) income tax paid by a tax credit under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
 - (g) further income tax applied under [section OB 69](#DLM1518881) to pay income tax or provisional tax; or
-- (h) income tax paid under [section OE 7](#DLM1519200) (BETA payment of income tax) by crediting a branch equivalent tax credit; or
+- (h) *\[Repealed\]*
 - (i) income tax paid as a trustee, unless paid on category A income of the type described in paragraph (c) of the definition of **company** in [section YA 1](#DLM1520575) (Definitions).
 
 **Credit date**
@@ -68236,7 +68234,7 @@ imputation credit , imputation debit , life insurer , policyholder base
 
 (5) No amount may give rise to more than 1 imputation credit.
 
-amount , branch equivalent tax account , category A income , Commissioner , company , FDP credit , further income tax , ICA company , imputation credit , imputation credit account , income , income tax , life insurer , pay , provisional tax , schedular income tax liability , schedular policyholder base income , tax account with the Commissioner , tax credit , tax pooling account , tax year , trustee
+amount , category A income , Commissioner , company , FDP credit , further income tax , ICA company , imputation credit , imputation credit account , income , income tax , life insurer , pay , provisional tax , schedular income tax liability , schedular policyholder base income , tax account with the Commissioner , tax credit , tax pooling account , tax year , trustee
 
 2004 No 35 s [ME 4(1)(a), (1C), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68246,7 +68244,9 @@ amount , branch equivalent tax account , category A income , Commissioner , comp
 - Section OB 4(3)(c): substituted, on 1 July 2010, by [section 381(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 381(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 381(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4(3)(h): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 92(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 112(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388851) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OB 4 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 92(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 381(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -72508,11 +72508,11 @@ company , consolidated FDP group , FDPA company , further income tax , income ta
 
 <a id="DLM1519179"></a>
 
-#### OE 1 General rules for companies and other persons with branch equivalent tax accounts
+#### OE 1 General rules for persons with branch equivalent tax accounts
 
 **BETA company**
 
-(1) A company resident in New Zealand may choose to be a branch equivalent tax account (BETA) company with a branch equivalent tax account.
+(1) *\[Repealed\]*
 
 **BETA person**
 
@@ -72520,265 +72520,129 @@ company , consolidated FDP group , FDPA company , further income tax , income ta
 
 **General rules: BETA company**
 
-(3) The general rules on memorandum accounts set out in [sections OA 2](#DLM1518635) and [OA 3](#DLM1518637) (which relate to the treatment of memorandum accounts) apply to the branch equivalent tax account of a BETA company.
+(3) *\[Repealed\]*
 
 **General rules: BETA person**
 
-(4) [Sections OA 2](#DLM1518635) and [OA 3](#DLM1518637) apply to a BETA person and their branch equivalent tax account as if references in those sections to a tax year were references to an income year.
+(4) [Sections OA 2](#DLM1518635) and [OA 3](#DLM1518637) (which relate to the treatment of memorandum accounts) apply to a BETA person and their branch equivalent tax account as if references in those sections to a tax year were references to an income year.
 
-BETA company , BETA person , branch equivalent tax account , company , income year , memorandum account , resident in New Zealand , tax year
+BETA person , branch equivalent tax account , company , income year , memorandum account , resident in New Zealand , tax year
 
 2004 No 35 ss [MF 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section OE 1 heading: amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 100(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324119) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 1(1): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 100(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324119) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 1(3): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 100(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324119) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 1(4): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 100(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324119) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 1 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 100(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324119) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
 ### Companies with branch equivalent tax accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 101(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324120) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
 ### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 101(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324120) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
 
 <a id="DLM1519183"></a>
 
 #### OE 2 Branch equivalent tax accounts of companies
 
-**Accounts**
-
-(1) A BETA company must maintain a branch equivalent tax account for a tax year. The account is a record of branch equivalent tax credits and branch equivalent tax debits that arise in the account during the tax year.
-
-**Credits**
-
-(2) *\[Repealed\]*
-
-**Debits**
-
-(3) *\[Repealed\]*
-
-**Consolidated groups**
-
-(4) A consolidated group has a branch equivalent tax account if a group company is a BETA company, or if the group chooses to have the account.
-
-**Group credits and debits**
-
-(5) Certain credits and debits arise in the branch equivalent tax account of a consolidated group and not in the account of a group company.
-
-**Shareholder continuity requirement**
-
-(6) The carrying forward of a credit or a debit in the company’s branch equivalent tax account is subject to the shareholder continuity requirement of [section OA 8](#DLM1518664) (Shareholder continuity requirements for memorandum accounts).
-
-**Relationship with section OZ 16**
-
-(7) [Section OZ 16](#DLM1632291) (BETA reductions) may apply to modify the application of [sections OE 6 to OE 16](#DLM1519192).
-
-amount , BETA company , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , CFC , consolidated group , dividend , FDP , foreign attributed income , income tax , pay , shareholder , tax year
-
-2004 No 35 ss [MF 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 4(1)(a), (3)(a), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OE 2(2) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 432(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400998) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OE 2(2): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 432(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400998) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OE 2(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 432(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400998) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OE 2(3): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 432(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400998) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OE 2(7) heading: added, on 1 April 2008, by [section 507](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172849) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OE 2(7): added, on 1 April 2008, by [section 507](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172849) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 2: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 101(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324120) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519185"></a>
 
 #### OE 3 Choosing to become BETA company
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A company may choose to become a BETA company for a tax year—
+- Section OE 3: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 101(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324120) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-- (a) at any time during the tax year; or
-- (b) no later than the day on which the company is required to file a return of income for the tax year; or
-- (c) by a later date if the Commissioner allows.
+</details>
 
-**Notifying Commissioner**
-
-(2) The company must notify the Commissioner of an election under subsection (1)—
-
-- (a) no later than 21 days after the date of the election; or
-- (b) by a later date if the Commissioner allows.
-
-**Effect of election**
-
-(3) A BETA company must maintain a branch equivalent tax account referred to in [section OE 2(1)](#DLM1519183) from the first day of the tax year in which the company makes the election.
-
-BETA company , branch equivalent tax account , Commissioner , company , income year , notify , return of income , tax year
-
-2004 No 35 s [MF 1(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519187"></a>
 
 #### OE 4 When company stops being BETA company
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A BETA company may choose to stop being a BETA company only in a tax year that is later than the tax year in which the company chooses under [section OE 3](#DLM1519185) to become a BETA company.
+- Section OE 4: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 101(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324120) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-**When company’s status ends**
+</details>
 
-(2) The company ends its status as a BETA company from the first day of the tax year after the tax year in which it makes the election but only if it files an annual imputation credit account (ICA) return for the year of election in the time allowed by [section 69](../1994/166-tax-administration-act-1994.md#DLM351858) of the Tax Administration Act 1994.
-
-annual ICA return , BETA company , tax year
-
-2004 No 35 s [MF 1(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519189"></a>
 
 #### OE 5 Treatment of attributed CFC income and FIF income in this subpart
 
-This subpart applies to a person with an attributing interest in a foreign investment fund (FIF) by treating—
+For the purposes of applying this subpart to a person, other than a company, with an attributing interest in a foreign investment fund (FIF),—
 
-- (a) FIF income derived from the person’s interest as attributed CFC income, if the FIF income is calculated—
-  - (i) under the attributable FIF income method; or
+- (a) FIF income derived from the person's interest is treated as attributed CFC income if the FIF income is calculated—
+  - (i) under the attributable FIF income method:
   - (ii) under a method to which [section EX 50(6)](#DLM1515572) or [EX 58](#DLM1515684) (which relate to the calculation of FIF income) applies; and
-- (b) the fund as a CFC; and
-- (c) the interest as an income interest.
+- (b) the FIF is treated as a CFC; and
+- (c) the interest in the FIF is treated as an income interest.
 
-attributable FIF income method , attributed CFC income , attributing interest , CFC , FIF , FIF income , income interest
-
-2004 No 35 s [MF 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+attributable FIF income method , attributing interest , CFC,  company , FIF , FIF income , foreign investment fund , income interest
 
 <details><summary>Amendment history</summary>
 
-- Section OE 5(a)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 102(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324121) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 5 list of defined terms **accounting profits method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 102(2)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324121) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 5 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 102(2)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324121) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 5 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 102(2)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324121) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 5: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 103(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324122) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
 ### Branch equivalent tax credits
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 105(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324126) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
 <a id="DLM1519192"></a>
 
 #### OE 6 BETA payment of income tax on foreign income
 
-**Credit**
-
-(1) A BETA company has a branch equivalent tax credit for the lesser of the amount by which the branch equivalent tax account is in debit and the amount calculated using the formula—
-
-((CFC income for year – deductions for year) × tax rate) <br>– foreign tax credits – debit balances.
-
-**Definition of items in formula**
-
-(2) In the formula,—
-
-- (a) **CFC income for year** is the amount of attributed CFC income derived during the income year corresponding to the tax year referred to in subsection (3):
-- (b) **deductions for year** is the total amount in the income year corresponding to the tax year referred to in subsection (3) of—
-  - (i) attributed CFC loss; and
-  - (ii) attributed CFC net loss; and
-  - (iii) FIF loss; and
-  - (iv) FIF net loss:
-- (c) **tax rate** is the basic rate of income tax set out in—
-  - (i) [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
-  - (ii) [schedule 1](#DLM1523192), part A, clause 7 if the company is a Maori authority:
-- (d) **foreign tax credits** is the amount of foreign tax credits allowed for the income year corresponding to the tax year referred to in subsection (3) under [sections LK 1 to LK 7](#DLM1518135) (which relate to foreign tax credits of CFCs), as applicable:
-- (e) **debit balances** is the total amount of all debit balances in a branch equivalent tax account applied to satisfy the company’s income tax liability for the income year corresponding to the tax year referred to in subsection (3).
-
-**Table reference**
-
-(3) The branch equivalent tax credit in subsection (1) is referred to in table O7: branch equivalent tax credits, row 2 (income tax on foreign income).
-
-**Credit date**
-
-(4) The credit date is the day the company files the return of income for the tax year.
-
-amount , attributed CFC income , attributed CFC loss , attributed CFC net loss , basic rate , BETA company , branch equivalent tax account , branch equivalent tax credit , FIF loss , FIF net loss , foreign tax , income tax , income tax liability , income year , Maori authority , tax year
-
-2004 No 35 s [MF 4(1)(a), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OE 6(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 104(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324125) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 6(2)(c)(i): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 6: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 105(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324126) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519200"></a>
 
 #### OE 7 BETA payment of income tax
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a BETA company has a debit balance in its branch equivalent tax account; and
-- (b) the income of the company includes an amount of attributed CFC income; and
-- (c) an amount of FDP that gives rise to a debit included in the debit balance has been paid—
-  - (i) directly; or
-  - (ii) by reducing a tax loss; or
-  - (iii) to reduce an FDP liability under [section RG 7](#DLM1520405) (Reduction of payments for conduit tax relief).
-
-**Group companies**
-
-(2) This section also applies in relation to a BETA company if another company (**company B**) that is part of the same group of companies has a debit balance in its branch equivalent tax account that arises in the circumstances set out in subsection (1).
-
-**Election**
-
-(3) The company or company B may choose to apply under [section BC 8](#DLM1512355) (Satisfaction of income tax liability) some or all of the debit balance to satisfy an income tax liability in relation to attributed CFC income that is allocated to an income year beginning before 1 July 2011. The election must be made before the end of the first income year beginning on or after 1 July 2011, for the company having the branch equivalent tax account with the debit balance, by recording a credit in that branch equivalent tax account.
-
-**Maximum amount**
-
-(3B) Despite subsection (3) and [section OP 101(2)](#DLM1519661) (Consolidated BETA payment of income tax), the amount of BETA debits applied under elections under subsection (3) and section OP 101(2) relating to the attributed CFC income referred to in subsection (3) must be no more than the amount calculated under [section OE 6(1)](#DLM1519192) for the company that has the attributed CFC income, treating the item **debit balances** as zero.
-
-**Credit**
-
-(4) *\[Repealed\]*
-
-**Table reference**
-
-(5) The branch equivalent tax credit in subsection (3), as limited by subsection (3B), is referred to in table O7: branch equivalent tax credits, row 3 (payment of income tax).
-
-**Excess amount treated as tax loss component**
-
-(6) If a company chooses under subsections (3) and (3B) to apply a debit amount that exceeds the total income tax liability for the attributed CFC income referred to in subsection (3), the excess amount is treated as an amount of tax loss component of the company having the attributed income calculated using the formula—
-
-|  |
-| --- |
-| debit applied – tax liability |
-| tax rate. |
-
-**Definition of items in formula**
-
-(7) In the formula,—
-
-- (a) **debit applied** is the amount of the debit balance applied by the company under an election under subsections (3) and (3B):
-- (b) **tax liability** is the total income tax liability for the attributed CFC income:
-- (c) **tax rate** is the basic rate of income tax set out in—
-  - (i) [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
-  - (ii) [schedule 1](#DLM1523192), part A, clause 7, if the company is a Maori authority.
-
-**Income tax paid**
-
-(8) For the purposes of this section, the income tax liability—
-
-- (a) is calculated by applying the formula in [section OE 6(1)](#DLM1519192) on the basis that the item **debit balances** is zero:
-- (b) is satisfied to the extent to which the liability is no more than the income tax payable in relation to the amount of the attributed CFC income.
-
-**Credit date**
-
-(9) The credit date is the day of election.
-
-amount , attributed CFC income , basic rate , BETA company , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , company , consolidated group , dividend , FDP , income , income interest , income tax , income tax liability , income year , Maori authority , pay , tax loss component , tax year
-
-2004 No 35 ss [MF 4(1)(c), (2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 5(4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OE 7(2): amended, on 1 April 2008, by [section 508(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172850) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OE 7(3): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 106(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324127) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 7(3B): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 115(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(4) heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to [section 115(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(4): repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 115(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(5): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 115(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(6) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to [section 115(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(6): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 115(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(7) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to [section 115(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OE 7(7): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 115(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388856) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 107(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM4289300) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519207"></a>
 
@@ -72796,106 +72660,43 @@ amount , attributed CFC income , basic rate , BETA company , branch equivalent t
 
 #### OE 9 BETA refund of FDP
 
-**Credit**
-
-(1) A BETA company has a branch equivalent tax credit for the amount of a refund of FDP paid to the company. Subsections (2) to (3B) override this subsection.
-
-**Refund giving rise to debit**
-
-(2) A refund under subsection (1) must be a refund of a payment of FDP that gave rise to a debit under [section OE 12](#DLM1519220).
-
-**Reduction**
-
-(3) The amount of the credit under subsection (1) is reduced to the extent to which—
-
-- (a) the payment of FDP is made before a branch equivalent tax credit arises under [section OE 10](#DLM1519215) in the company’s branch equivalent tax account; and
-- (b) the amount of the refund is no more than the amount of the credit for loss of shareholder continuity.
-
-**Limit on amount**
-
-(3B) The amount of the credit under subsection (1), after any reduction under subsection (3), is limited to the amount of the debit in the company's branch equivalent tax account at the time of the refund.
-
-**Table references**
-
-(4) The table references are as follows:
-
-- (a) the branch equivalent tax credit in subsection (1) is referred to in table O7: branch equivalent tax credits, row 4 (refund of FDP):
-- (b) the branch equivalent tax debit in subsection (2) is referred to in table O8: branch equivalent tax debits, row 2 (payment of FDP):
-- (c) the branch equivalent tax credit in subsection (3)(a) is referred to in table O7: branch equivalent tax credits, row 5 (credit for loss of shareholder continuity).
-
-**Credit date**
-
-(5) The credit date is the day the refund is made.
-
-amount , BETA company , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , FDP , pay , shareholder
-
-2004 No 35 s [MF 4(1)(d), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OE 9(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 108(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324129) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 9(3B) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 108(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324129) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OE 9(3B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 108(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324129) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 9: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 109(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324130) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519215"></a>
 
 #### OE 10 BETA credit for loss of shareholder continuity
 
-**Credit**
-
-(1) A BETA company has a branch equivalent tax credit for the amount of a branch equivalent tax debit retained in the branch equivalent tax account and unused at the time at which shareholder continuity is lost.
-
-**Table reference**
-
-(2) The branch equivalent tax credit in subsection (1) is referred to in table O7: branch equivalent tax credits, row 5 (credit for loss of shareholder continuity).
-
-**When credit arises**
-
-(3) The credit arises at the time shareholder continuity is lost.
-
-**Avoidance arrangements**
-
-(4) [Section GB 40](#DLM1517015) (BETA arrangements for carrying amounts forward) may exclude a company from the application of this section.
-
-amount , BETA company , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , shareholder
-
-2004 No 35 s [MF 4(1)(e), (2)(d), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OE 10(1): amended (with effect on 1 April 2008), on 7 December 2009, by [section 91(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516268) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OE 10(3) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 91(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516268) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OE 10(3): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 91(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516268) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section OE 10: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 109(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324130) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519217"></a>
 
 #### OE 11 BETA final balance
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A BETA company has a branch equivalent tax credit for a debit balance in the branch equivalent tax account when the company stops being resident in New Zealand.
+- Section OE 11: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 109(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324130) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-**Table reference**
+</details>
 
-(2) The branch equivalent tax credit in subsection (1) is referred to in table O7: branch equivalent tax credits, row 6 (final balance).
-
-**Credit date**
-
-(3) The credit date is the day the company stops being resident in New Zealand.
-
-BETA company , branch equivalent tax account , branch equivalent tax credit , resident in New Zealand
-
-2004 No 35 s [MF 4(1)(f), (2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Treatment of debits from conduit relief
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 103(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546345) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Heading: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 109(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324130) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -72903,45 +72704,13 @@ BETA company , branch equivalent tax account , branch equivalent tax credit , re
 
 #### OE 11B Company with debit balance, including debits from conduit relief, in some income years
 
-**When this section applies**
-
-(1) This section applies when a BETA company, in an income year beginning on or after 1 July 2009 (an **affected year**), has a debit balance—
-
-- (a) in its branch equivalent tax account; and
-- (b) that includes an amount (the **CTR-relief amount**) equal to the total of amounts that—
-  - (i) relate to branch equivalent tax debits in the branch equivalent tax account that each arose under [section OE 12](#DLM1519220) in relation to a foreign dividend; and
-  - (ii) equal, for each branch equivalent tax debit, the reduction under [section RG 7](#DLM1520405) (Reduction of payments for conduit tax relief) of the company's liability to pay FDP to the Commissioner for the foreign dividend.
-
-**Use of CTR-relief amount**
-
-(2) The BETA company may not choose under [section OE 7](#DLM1519200) to apply the CTR-relief amount to satisfy an income tax liability except by an election—
-
-- (a) relating to attributed CFC income that the company allocates to an income year beginning before 1 July 2009; and
-- (b) made before the earlier of—
-  - (i) the first election under [section OE 7](#DLM1519200) relating to attributed CFC income that the company allocates to an affected year:
-  - (ii) the end of the first affected year.
-
-**Determination of CTR-relief amount**
-
-(3) The CTR-relief amount in a branch equivalent tax account is found by—
-
-- (a) treating a branch equivalent tax debit that arises partly from a reduction of FDP under [section RG 7](#DLM1520405) and partly from a payment of FDP as being 2 debits, one equal to the reduction of FDP and the other equal to the amount of the payment of FDP; and
-- (b) if a branch equivalent tax credit arises before the first affected year other than from an election relating to attributed CFC income allocated to an affected year or arises in an affected year from an election meeting the requirements of the exception to subsection (2), treating the credit as—
-  - (i) reducing branch equivalent tax debits in the order in which the debits arise; and
-  - (ii) for branch equivalent tax debits arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
-- (c) if the treatment of a branch equivalent tax credit is not given by paragraph (b), treating the credit as—
-  - (i) reducing branch equivalent tax debits arising from the payment of FDP in the order in which the debits arise; and
-  - (ii) after all branch equivalent tax debits arising from the payment of FDP are reduced to zero, reducing debits arising from a reduction of FDP under [section RG 7](#DLM1520405) in the order in which the debits arise; and
-  - (iii) for branch equivalent tax debits subject to the same subparagraph and arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
-- (d) counting an amount of a branch equivalent tax credit only once in the reduction of some or all of a branch equivalent tax debit.
-
-attributed CFC income , BETA company , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , Commissioner , company , FDP foreign dividend  income tax liability , income year
-
 <details><summary>Amendment history</summary>
 
-- Section OE 11B: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 103(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546345) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OE 11B: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 109(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324130) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Branch equivalent tax debits
 
@@ -73204,19 +72973,9 @@ BETA person , branch equivalent tax account , branch equivalent tax debit , resi
 
 ### Table O7: branch equivalent tax credits
 
-| **Row** | **Branch equivalent tax credit** | **Credit date** | **Further defined** |
-| --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
-| 2 | *\[Repealed\]* |  |  |
-| 3 | Debit balance applied to satisfy income tax liability | day of election | [section OE 7](#DLM1519200) |
-| 4 | Refund of FDP | day of refund | [section OE 9](#DLM1519213) |
-| 5 | Credit for loss of shareholder continuity | time of loss of continuity | [section OE 10](#DLM1519215) |
-| 6 | Debit balance when company stops being resident in New Zealand | day of cessation | [section OE 11](#DLM1519217) |
-
 <details><summary>Amendment history</summary>
 
-- Table O7 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 436(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401006) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O7 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by [section 92](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516269) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Table O7: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 110(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324131) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -76993,52 +76752,43 @@ consolidated FDP group , FDP account , FDP debit
 
 ### Consolidated groups and branch equivalent tax accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 116(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324137) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
 ### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 116(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324137) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
 
 <a id="DLM1519646"></a>
 
 #### OP 97 Branch equivalent tax accounts of consolidated BETA groups
 
-**Consolidated group accounts**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group is a consolidated branch equivalent tax account (BETA) group for a tax year if—
+- OP 97: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 116(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324137) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-- (a) a group company is a BETA company at a time during the tax year; or
-- (b) the group chooses to maintain a branch equivalent tax account.
+</details>
 
-**Notifying Commissioner**
-
-(2) The nominated company of a consolidated BETA group must notify the Commissioner of an election under subsection (1)(b)—
-
-- (a) no later than 21 days after the day of election; or
-- (b) by a later date if the Commissioner allows.
-
-BETA company , branch equivalent tax account , Commissioner , consolidated BETA group , consolidated group , nominated company , notify , tax year
-
-2004 No 35 s [MF 7(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519648"></a>
 
 #### OP 98 Choosing to stop being consolidated BETA group
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) The nominated company of a consolidated BETA group may choose that the group’s status as a consolidated BETA group is to end.
+- OP 98: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 116(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324137) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-**No election**
+</details>
 
-(2) An election under subsection (1) may be made during a tax year that is later than the tax year in which the group chooses under [section OP 97](#DLM1519646) to become a consolidated BETA group.
-
-**When group ends status**
-
-(3) The election takes effect from the first day of the tax year after the tax year in which the election referred to in subsection (2) is made, but only if—
-
-- (a) the group files an annual ICA return for the year of election in the time allowed by [section 69](../1994/166-tax-administration-act-1994.md#DLM351858) of the Tax Administration Act 1994; and
-- (b) no group company is a BETA company in the tax year after the year of the election.
-
-annual ICA return , BETA company , company , consolidated BETA group , nominated company , tax year
-
-2004 No 35 s [MF 7(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519650"></a>
 
@@ -77054,152 +76804,35 @@ annual ICA return , BETA company , company , consolidated BETA group , nominated
 
 ### Branch equivalent tax credits of consolidated BETA groups
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 118(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324139) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
 <a id="DLM1519653"></a>
 
 #### OP 100 Consolidated BETA payment of income tax on foreign income
 
-**Credit**
-
-(1) A consolidated BETA group has a branch equivalent tax credit for an income year for the lesser of the amount by which the group's branch equivalent tax account is in debit and the amount calculated using the formula—
-
-((group CFC income – group deductions) × tax rate) <br>– foreign tax – debit balances.
-
-**Definition of items in formula**
-
-(2) In the formula,—
-
-- (a) **group CFC income** is the amount of attributed foreign income derived by the consolidated BETA group during the income year:
-- (b) **group deductions** is the total amount for the group for the income year of—
-  - (i) attributed controlled foreign company (CFC) loss; and
-  - (ii) attributed CFC net loss; and
-  - (iii) foreign investment fund (FIF) loss; and
-  - (iv) FIF net loss:
-- (c) **tax rate** is the basic rate of income tax set out in—
-  - (i) [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
-  - (ii) [schedule 1](#DLM1523192), part A, clause 7 if the company is a Maori authority:
-- (d) **foreign tax** is the amount of foreign tax credits allowed under [sections LK 1 to LK 7](#DLM1518135) (which relate to tax credits relating to attributed CFC income), as applicable, relating to the group’s income tax liability for the income year:
-- (e) **debit balances** is the amount of all debit balances in a branch equivalent tax account applied to satisfy the group’s income tax liability for the income year.
-
-**Table reference**
-
-(3) The branch equivalent tax credit in subsection (1) is referred to in table O25: branch equivalent tax credits of consolidated BETA groups, row 2 (payment of income tax on foreign income).
-
-**Credit date**
-
-(4) The credit date is the day the nominated company files the return of income for the tax year corresponding to the income year for which the calculation is made.
-
-amount , attributed CFC loss , attributed CFC net loss , attributed foreign income , basic rate , branch equivalent tax account , branch equivalent tax credit , consolidated BETA group , FDP , FIF loss , FIF net loss , foreign tax , income tax , income tax liability , income year , Maori authority , nominated company , return of income , tax year
-
-2004 No 35 s [MF 8(2)(a), (3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 100(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 117(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324138) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OP 100(2)(c)(i): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 100: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 118(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324139) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519661"></a>
 
 #### OP 101 Consolidated BETA payment of income tax
 
-**When this section applies**
-
-(1) This section applies when, for a consolidated BETA group,—
-
-- (a) attributed CFC income is derived by—
-  - (i) the consolidated BETA group, and there is a debit balance in the branch equivalent tax account of the consolidated BETA group, of a member of the consolidated BETA group, or of a BETA company (a **BETA group company**) that would be part of the same group of companies as the consolidated BETA group if the consolidated BETA group were a single company:
-  - (ii) a BETA group company, and there is a debit balance in the branch equivalent tax account of the consolidated BETA group; and
-- (b) the debits producing the debit balance arise from FDP that has been paid—
-  - (i) directly:
-  - (ii) by reducing a tax loss:
-  - (iii) to reduce an FDP liability under [section RG 7](#DLM1520405) (Reduction of payments for conduit tax relief).
-
-**Election**
-
-(2) The nominated company of the consolidated BETA group may choose to apply some or all of the debit balance to satisfy an income tax liability of the group or of group company B in relation to attributed CFC income that is allocated to an income year beginning before 1 July 2011. The election must be made before the end of the first income year beginning on or after 1 July 2011.
-
-**Maximum amount**
-
-(2B) Despite subsection (2) and [section OE 7(3)](#DLM1519200) (BETA payment of income tax), the amount of BETA debits applied under elections under subsection (2) and section OE 7(3) relating to the attributed CFC income referred to in subsection (2) must be no more than the amount calculated under [section OE 6(1)](#DLM1519192) (BETA payment of income tax on foreign income) for the company that has the attributed CFC income or under [section OP 100(1)](#DLM1519653) for the consolidated BETA group, in both cases treating the item debit balances as zero.
-
-**Credit**
-
-(3) *\[Repealed\]*
-
-**Table reference**
-
-(4) The branch equivalent tax credit in subsection (2), as limited by subsection (2B), is referred to in table O25: branch equivalent tax credits of consolidated BETA groups, row 3 (payment of income tax).
-
-**Excess amount treated as tax loss component**
-
-(4B) If a company chooses under subsections (2) and (2B) to apply a debit amount that exceeds the total income tax liability for the attributed CFC income referred to in subsection (1), the excess amount is treated as an amount of tax loss component—
-
-- (a) of the BETA group company, if it has the attributed CFC income, or of the consolidated BETA group, otherwise; and
-- (b) calculated using the formula—
-
-|  |
-| --- |
-| debit applied – tax liability |
-| tax rate. |
-
-**Definition of items in formula**
-
-(4C) In the formula,—
-
-- (a) **debit applied** is the amount of the debit balance applied by the company under an election under subsections (2) and (2B):
-- (b) **tax liability** is the total income tax liability for the attributed CFC income:
-- (c) **tax rate** is the basic rate of income tax set out in—
-  - (i) [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
-  - (ii) [schedule 1](#DLM1523192), part A, clause 7, if the company is a Maori authority.
-
-**Income tax paid**
-
-(5) *\[Repealed\]*
-
-**Who makes the election**
-
-(6) An election under subsection (2) may be made as follows:
-
-- (a) if the income tax liability of the consolidated BETA group is to be satisfied, the election may be made by—
-  - (i) the nominated company, if the debit balance is in the branch equivalent tax account of the consolidated BETA group:
-  - (ii) a company that is a member of the consolidated BETA group, if the debit balance is in the branch equivalent tax account of that company:
-  - (iii) a BETA group company, if the debit balance is in the branch equivalent tax account of that BETA group company:
-- (b) if the income tax liability of a BETA group company is to be satisfied, the election may be made by the nominated company of the consolidated BETA group.
-
-**How election made**
-
-(7) An election under subsection (2), limited by subsection (2B), is made by recording in the branch equivalent tax account a credit equal to the amount of the debit balance for which the election is made.
-
-**Credit date**
-
-(8) The credit date is the day of election.
-
-amount , attributed CFC income , branch equivalent tax account , branch equivalent tax credit , company , consolidated BETA group , dividend , FDP , group of companies , income , income tax , income tax liability , income year , Maori authority , nominated company , pay , tax loss , tax year
-
-2004 No 35 [ss MF 8(2)(c), (3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 10(3), (4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 101(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(2): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 119(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324140) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OP 101(2B) heading: inserted, on 1 April 2008, by [section 519(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172867) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OP 101(2B): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(3) heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to [section 119(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(3): repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(4B) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(4B): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(4C) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(4C): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(5) heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to [section 119(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(5): repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(6): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(7): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 119(9)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388859) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101 compare note: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101 compare note: amended, on 1 April 2008, by [section 519(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172867) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 101: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 120(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM4289301) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519665"></a>
 
@@ -77217,82 +76850,31 @@ amount , attributed CFC income , branch equivalent tax account , branch equivale
 
 #### OP 103 Consolidated BETA refund of FDP
 
-**Credit**
-
-(1) A consolidated BETA group has a branch equivalent tax credit for a tax year for the amount of a refund of FDP. Subsections (2) to (3B) override this subsection.
-
-**Refund giving rise to debit**
-
-(2) A refund under subsection (1) must be a refund of a payment of FDP that gave rise to a debit under [section OP 105](#DLM1519676).
-
-**Reduction**
-
-(3) The amount of the credit under subsection (1) is reduced to the extent to which—
-
-- (a) the payment of FDP is made before a branch equivalent tax credit arises under [section OP 104](#DLM1519673) in the group’s branch equivalent tax account; and
-- (b) the amount of the refund is no more than the amount of the credit for the loss of shareholder continuity.
-
-**Limit on amount**
-
-(3B) The amount of the credit under subsection (1), after any reduction under subsection (3), is limited to the amount of the debit in the group's branch equivalent tax account at the time of the refund.
-
-**Table references**
-
-(4) The table references are as follows:
-
-- (a) the branch equivalent tax credit in subsection (1) is referred to in table O25: branch equivalent tax credits of consolidated BETA groups, row 4 (refund of FDP):
-- (b) the branch equivalent tax debit in subsection (2) is referred to in table O26: branch equivalent tax debits of consolidated BETA groups, row 2 (payment of FDP):
-- (c) the branch equivalent tax credit in subsection (3)(a) is referred to in table O25: branch equivalent tax credits of consolidated BETA groups, row 5 (credit for loss of shareholder continuity).
-
-**Credit date**
-
-(5) The credit date is the day the refund is made.
-
-amount , branch equivalent tax account , branch equivalent tax credit , consolidated BETA group , consolidated group , FDP , pay , shareholder , tax year
-
-2004 No 35 s [MF 8(2)(d), (3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 103(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 121(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324142) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OP 103(3B) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 121(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324142) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OP 103(3B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 121(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324142) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OP 103: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 122(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324143) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519673"></a>
 
 #### OP 104 Consolidated BETA credit for loss of shareholder continuity
 
-**Credit**
-
-(1) A consolidated BETA group has a branch equivalent tax credit for the amount of a branch equivalent tax debit retained in the branch equivalent tax account and unused at the time at which shareholder continuity is lost.
-
-**Table reference**
-
-(2) The branch equivalent tax credit in subsection (1) is referred to in table O25: branch equivalent tax credits of consolidated BETA groups, row 5 (credit for loss of shareholder continuity).
-
-**When credit arises**
-
-(3) The credit arises at the time shareholder continuity is lost.
-
-amount , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , consolidated BETA group , shareholder
-
-2004 No 35 s [MF 8(2)(e), (3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 104(1): amended (with effect on 1 April 2008), on 7 December 2009, by [section 99(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516276) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OP 104(3) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 99(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516276) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OP 104(3): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 99(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516276) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section OP 104: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 122(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324143) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Treatment by consolidated BETA groups of BETA debits from conduit relief
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 109(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955175) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Heading: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 122(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324143) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -77300,45 +76882,13 @@ amount , branch equivalent tax account , branch equivalent tax credit , branch e
 
 #### OP 104B Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years
 
-**When this section applies**
-
-(1) This section applies when a consolidated BETA group, in an income year beginning on or after 1 July 2009 (an **affected year**), has a debit balance—
-
-- (a) in its branch equivalent tax account; and
-- (b) that includes an amount (the **CTR-relief amount**) equal to the total of amounts that—
-  - (i) relate to branch equivalent tax debits in the branch equivalent tax account that each arose under [section OP 105](#DLM1519676) in relation to a foreign dividend; and
-  - (ii) equal, for each branch equivalent tax debit, the reduction under [section RG 7](#DLM1520405) (Reduction of payments for conduit tax relief) of a company's liability to pay FDP to the Commissioner for the foreign dividend.
-
-**Use of CTR-relief amount**
-
-(2) The consolidated BETA group may not choose under [section OP 101](#DLM1519661) to apply the CTR-relief amount to satisfy an income tax liability except by an election—
-
-- (a) relating to attributed CFC income that the consolidated BETA group allocates to an income year beginning before 1 July 2009; and
-- (b) made before the earlier of—
-  - (i) the first election under [section OP 101](#DLM1519661) relating to attributed CFC income that the group allocates to an affected year:
-  - (ii) the end of the first affected year.
-
-**Determination of CTR-relief amount**
-
-(3) The CTR-relief amount in a branch equivalent tax account is found by—
-
-- (a) treating a branch equivalent tax debit that arises partly from a reduction of FDP under [section RG 7](#DLM1520405) and partly from a payment of FDP as being 2 debits, one equal to the reduction of FDP and the other equal to the amount of the payment of FDP; and
-- (b) if a branch equivalent tax credit arises before the first affected year other than from an election relating to attributed CFC income allocated to an affected year or arises in an affected year from an election meeting the requirements of the exception to subsection (2), treating the credit as—
-  - (i) reducing branch equivalent tax debits in the order in which the debits arise; and
-  - (ii) for branch equivalent tax debits arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
-- (c) if the treatment of a branch equivalent tax credit is not given by paragraph (b), treating the credit as—
-  - (i) reducing branch equivalent tax debits arising from the payment of FDP in the order in which the debits arise; and
-  - (ii) after all branch equivalent tax debits arising from the payment of FDP are reduced to zero, reducing debits arising from a reduction of FDP under [section RG 7](#DLM1520405) in the order in which the debits arise; and
-  - (iii) for branch equivalent tax debits subject to the same subparagraph and arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
-- (d) counting an amount of a branch equivalent tax credit only once in the reduction of some or all of a branch equivalent tax debit.
-
-attributed CFC income , branch equivalent tax account , branch equivalent tax credit , branch equivalent tax debit , Commissioner , company , consolidated BETA group , FDP foreign dividend income tax liability , income year
-
 <details><summary>Amendment history</summary>
 
-- Section OP 104B: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by [section 109(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955175) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OP 104B: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 122(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324143) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Branch equivalent tax debits of consolidated BETA groups
 
@@ -77418,18 +76968,9 @@ attributed CFC income , branch equivalent tax account , branch equivalent tax cr
 
 ### Table O25: branch equivalent tax credits of consolidated BETA groups
 
-| **Row** | **Branch equivalent tax credit** | **Credit date** | **Further defined** |
-| --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
-| 2 | *\[Repealed\]* |  |  |
-| 3 | Debit balance applied to satisfy income tax liability | day of election | [section OP 101](#DLM1519661) |
-| 4 | Refund of FDP | day of refund | [section OP 103](#DLM1519671) |
-| 5 | Credit for loss of shareholder continuity | time of loss of continuity | [section OP 104](#DLM1519673) |
-
 <details><summary>Amendment history</summary>
 
-- Table O25 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 481(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O25 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by [section 100](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516277) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Table O25: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 124(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324145) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -78106,29 +77647,13 @@ amount , co-operative company , imputation credit account , income , Maori autho
 
 #### OZ 16 BETA reductions
 
-**What this section applies to**
-
-(1) This section applies to—
-
-- (a) a credit and a debit in the branch equivalent tax account of a company or a consolidated group before the first day of their 2011–12 income year:
-- (b) a credit and a debit arising to the branch equivalent tax account of a company or a consolidated group on or after the first day of their 2011–12 income year, if the credit and debit relate to their 2010–11 or earlier income years.
-
-**Reduction**
-
-(2) The amount of the credit and debit are reduced by multiplying the amount by 28/30.
-
-amount , branch equivalent tax account , company , consolidated group , income year
-
 <details><summary>Amendment history</summary>
 
-- Section OZ 16: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OZ 16(1)(a): amended, on 1 October 2010, by [section 23(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981041) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 16(1)(b): amended, on 1 October 2010, by [section 23(1)(b)(i)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981041) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 16(1)(b): amended, on 1 October 2010, by [section 23(1)(b)(ii)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981041) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 16(2): amended, on 1 October 2010, by [section 23(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981041) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 16 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section OZ 16: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 125(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324146) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1632293"></a>
 
@@ -86959,6 +86484,12 @@ amount of tax , Commissioner , imputation credit , income year , life insurer , 
 
 In this Act, unless the context requires otherwise,—
 
+**1973 version provisions**
+
+**1988 version provisions**
+
+**1990 version provisions**
+
 **abating WFF tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **absentee**—
@@ -87005,6 +86536,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) its accounting year; or
 - (b) the relevant period of other than 12 months, if a person’s attributed CFC income or loss or FIF income or loss from the foreign company is allowed or required to be calculated on the basis of a period other than 12 months because of a change of residence of the foreign company
+
+**accounting profits method**
 
 **accounting year**,—
 
@@ -87059,6 +86592,10 @@ In this Act, unless the context requires otherwise,—
 **adverse event maximum deposit** is defined in [section EH 61](#DLM1514975) (Meaning of adverse event maximum deposit)
 
 **affected associate** is defined in [section GB 48(1)](#DLM1517056) (Defined terms for [sections GB 45](#DLM1517034) and [GB 46](#DLM1517046)) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
+
+**after-income tax earnings**
+
+**after-income tax loss**
 
 **agent** means a person declared by this Act to be an agent for the purposes of income tax
 
@@ -87314,7 +86851,7 @@ In this Act, unless the context requires otherwise,—
 
 **BETA** has the same meaning as **branch equivalent tax account**
 
-**BETA company** means a company that chooses under [sections OE 1(1)](#DLM1519179) and [OE 3](#DLM1519185) (which relate to companies with branch equivalent tax accounts) to become a BETA company
+**BETA company**
 
 **BETA person** means a person who chooses under [sections OE 1(2)](#DLM1519179) and [OE 17](#DLM1519232) (which relate to persons with branch equivalent tax accounts) to become a BETA person
 
@@ -87340,13 +86877,15 @@ In this Act, unless the context requires otherwise,—
 - (c) no investor in the class described in paragraph (a), other than the manager or trustee of the entity, can control investment decisions relating to the class; and
 - (d) the investor interests of investors in all investor classes described in paragraph (a) of the entity add up to less than 10% of the total value of interests in the entity
 
+**branch equivalent company**
+
 **branch equivalent income**, for a foreign company and for an accounting period, means the amount of income for the accounting period calculated under [section EX 21](#DLM1515470) (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by [section 161](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 **branch equivalent loss**, for a foreign company and for an accounting period, means the amount of loss for the accounting period calculated under [section EX 21](#DLM1515470) (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by [section 161](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 **branch equivalent method** means the method of calculating FIF income or FIF loss in [section EX 50](#DLM1515572) (Branch equivalent method) as that provision read immediately before being amended by [section 35](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012
 
-**branch equivalent tax account** means the account maintained by a BETA company under [section OE 2](#DLM1519183) (Branch equivalent tax accounts of companies) or a BETA person under [section OE 17(3)](#DLM1519232) (Person choosing to become BETA person)
+**branch equivalent tax account** means the account maintained by a BETA person under [section OE 17(3)](#DLM1519232) (Person choosing to become BETA person)
 
 **branch equivalent tax credit** means a credit referred to in [section OA 5(5)](#DLM1518642) (Credits)
 
@@ -87507,6 +87046,8 @@ In this Act, unless the context requires otherwise,—
 
 **closing stock**, for a person and for an income year, means trading stock of the person at the end of the income year
 
+**combined imputation and CTR ratio**
+
 **combined imputation and FDP ratio** means the ratio set out in [section OC 29](#DLM1519033) (FDP credits and imputation credits attached to dividends)
 
 **combined tax and earner-related payment** means, for a PAYE income payment, the total of—
@@ -87595,10 +87136,14 @@ In this Act, unless the context requires otherwise,—
 
 **comparative value method** means the method of calculating FIF income or FIF loss in [section EX 51](#DLM1515581) (Comparative value method)
 
+**compensation**
+
 **completed**, for a film, means the completion of the film to—
 
 - (a) the stage of production at which the film has been completely edited, shot by shot, to its final length; or
 - (b) a production stage equivalent to that described in paragraph (a)
+
+**complying fund calculation period**
 
 **complying fund rules** means, for a superannuation fund and an employee's superannuation accumulation, rules that—
 
@@ -87626,7 +87171,7 @@ In this Act, unless the context requires otherwise,—
   - (iv) [sections FO 18 to FO 20](#DLM1516818) (which relate to companies that are parties to financial arrangements):
   - (v) [section HC 31(4)](#DLM1517346) (When existing trusts come into tax base)
 
-**consolidated BETA group** is defined in [section OP 97(1)](#DLM1519646) (Branch equivalent tax accounts of consolidated BETA groups)
+**consolidated BETA group**
 
 **consolidated FDP group** is defined in [section OP 51(1)](#DLM1519532) (FDP accounts of consolidated FDP groups)
 
@@ -87659,7 +87204,7 @@ In this Act, unless the context requires otherwise,—
 - (f) [section LP 3(4)](#DLM1518289) (Use of remaining credits); and
 - (g) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
 - (h) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity); and
-- (i) [section OE 10](#DLM1519215) (BETA credit for loss of shareholder continuity); and
+- (i) *\[Repealed\]*
 - (j) [section OK 15](#DLM1519374) (MACA debit for loss of shareholder continuity)
 
 **contract activity or service**, for a non-resident contractor, means—
@@ -87682,6 +87227,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) directly; or
 - (b) indirectly by reimbursement through another person
+
+**control**
 
 **control interest**, for a foreign company, is defined in [sections EX 2](#DLM1515411) (Four categories for calculating control interests) and [EX 7](#DLM1515424) (Indirect control interests)
 
@@ -87802,8 +87349,8 @@ In this Act, unless the context requires otherwise,—
 **credit account continuity provisions** means—
 
 - (a) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
-- (b) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity); and
-- (c) [section OE 10](#DLM1519215) (BETA credit for loss of shareholder continuity)
+- (b) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity)
+- (c) *\[Repealed\]*
 
 **credit card repayment insurance** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
@@ -87826,6 +87373,28 @@ In this Act, unless the context requires otherwise,—
 - (b) a suspension in part of the repayment of any deposit, the payment of any debt, or the discharge of any obligation, under [section 44](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954) of the Corporations (Investigation and Management) Act 1989
 
 **Crown Research Institute** is defined in [section 2](../1992/47-crown-research-institutes-act-1992.md#DLM264297) of the Crown Research Institutes Act 1992
+
+**CTR**
+
+**CTR account**
+
+**CTR additional dividend**
+
+**CTR company**
+
+**CTR credit**
+
+**CTR debit**
+
+**CTR group member**
+
+**CTR holding company**
+
+**CTR ratio**
+
+**CTRA**
+
+**current accounting year**
 
 **current value** is defined in [section HR 3(4)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
 
@@ -87911,6 +87480,8 @@ In this Act, unless the context requires otherwise,—
 - (b) includes income that a person had under the corresponding provision of an earlier Act
 
 **derivative instrument** means a derivative as defined in NZIAS 39
+
+**derived from New Zealand**
 
 **designated group investment fund** is defined in [section HR 3(6)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
@@ -88006,6 +87577,8 @@ In this Act, unless the context requires otherwise,—
 **distinctive work clothing** is defined in [section CX 30(2)](#DLM1513395) (Distinctive work clothing) for the purposes of that section
 
 **distribution** is defined in [section HC 14](#DLM1517287) (Distributions from trusts) for the purposes of the trust rules
+
+**district health board**
 
 **dividend**—
 
@@ -88150,6 +87723,8 @@ In this Act, unless the context requires otherwise,—
   - (i) for a superannuation fund with 10 or more unassociated members, reserves that have been allocated to a member of the superannuation fund, other than those allocated to an account of the member’s contributions for smoothing investment returns; or
   - (ii) for all other superannuation funds, reserves
 
+**employer sponsored group policy**
+
 **employer's superannuation cash contribution** is defined in [section RD 65(1)](#DLM1520142) (Employer's superannuation cash contributions)
 
 **employer’s superannuation contribution** means a superannuation contribution made by an employer for the benefit of 1 or more of their employees
@@ -88168,6 +87743,8 @@ In this Act, unless the context requires otherwise,—
 **employment-related loan** means a loan that is a fringe benefit
 
 **end date** is defined in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments) for the purposes of that section
+
+**engaged in full-time work**
 
 **entering owner**––
 
@@ -88226,6 +87803,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) an assumption of normal and reasonable maintenance:
 - (c) for a listed horticultural plant, means the period of time over which the listed horticultural plant might reasonably be expected to be useful to a person in deriving income or in carrying on a business in New Zealand, with the expectation based on an assumption of normal and reasonable maintenance:
 - (d) for a type of pasture, means the period of time over which the pasture might reasonably be expected to be useful to a person in deriving income or carrying on a farming or agricultural business on land in New Zealand
+
+**ETS unit**
 
 **excepted financial arrangement**—
 
@@ -88345,11 +87924,17 @@ In this Act, unless the context requires otherwise,—
 
 **fair value method** means a method under [section EW 15D](#DLM1629852) (IFRS financial reporting method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
 
+**family assistance credit**
+
 **family credit abatement** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+
+**family plus**
 
 **family scheme** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **family scheme income** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+
+**family support**
 
 **family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
@@ -88527,6 +88112,8 @@ In this Act, unless the context requires otherwise,—
 
 **first publication** is defined in [section EI 3(6)](#DLM1515062) (Assigning or granting copyright) for the purposes of that section
 
+**first tracking date**
+
 **fisher** is defined in [section EH 3(1)(b)](#DLM1514819) (Persons to whom main income equalisation scheme applies)
 
 **fishing boat** is defined in [section EJ 2(6)](#DLM1515088) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
@@ -88608,6 +88195,8 @@ In this Act, unless the context requires otherwise,—
 - (a) attributed CFC income:
 - (b) FIF income calculated under the attributed FIF income method
 
+**foreign attributed loss offsets**
+
 **foreign company** means a company that—
 
 - (a) is not resident in New Zealand; or
@@ -88620,6 +88209,12 @@ In this Act, unless the context requires otherwise,—
 
 **foreign country** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
 
+**foreign dividend**
+
+**foreign dividend company**
+
+**foreign dividend company net earnings**
+
 **foreign exempt entity** is defined in [section CW 12(4)](#DLM1513154) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
 **foreign exempt partnership** is defined in [section CW 12(4)](#DLM1513154) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
@@ -88627,6 +88222,8 @@ In this Act, unless the context requires otherwise,—
 **foreign exempt person** is defined in [section CW 12(4)](#DLM1513154) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
 **foreign expenditure** is defined in [section EG 1(10)](#DLM1514791) (Election to use balance date used in foreign country) for the purposes of that section
+
+**foreign group**
 
 **foreign income tax** is defined in [section LJ 3](#DLM1518104) (Meaning of foreign income tax) for the purposes of [Part L](#DLM1517891) (Tax credits and other credits)
 
@@ -88683,6 +88280,8 @@ In this Act, unless the context requires otherwise,—
 
 **forester** is defined in [section EH 3(1)(c)](#DLM1514819) (Persons to whom main income equalisation scheme applies)
 
+**forest land unit**
+
 **forestry assets** is defined in [section FC 6](#DLM1516389) (Forestry assets transferred to close relatives) for the purpose of that section
 
 **forestry business** includes a PFSI forestry business
@@ -88715,6 +88314,8 @@ In this Act, unless the context requires otherwise,—
 
 **fully credited** is defined in [section CD 43(26)](#DLM1512674) (Available subscribed capital (ASC) amount) for the purposes of that section
 
+**fully credited for conduit tax relief**
+
 **fully imputed**,—
 
 - (a) for the purposes of [sections CB 26](#DLM1512473), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), and [RF 10](#DLM1520345) (which relate to distributions by PIEs and certain dividends), means the amount calculated under section [RF 9(2)](#DLM1520331) (When dividends fully imputed or fully credited):
@@ -88738,6 +88339,8 @@ In this Act, unless the context requires otherwise,—
 **gaming-machine venue licence** means a class 4 venue licence as defined in [section 4](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
 **general insurance** means insurance that is not life insurance
+
+**general insurance contract**
 
 **general limitation** means a rule described in any of [section DA 2(1) to (6)](#DLM1513558) (General limitations)
 
@@ -88772,6 +88375,8 @@ In this Act, unless the context requires otherwise,—
 **gifting settlor** is defined in [section EX 46(12)](#DLM1515559) (Limits on choice of calculation methods)
 
 **goods**, in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definition of **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+
+**government screen production payment**
 
 **government stock** is defined in [section DZ 11(3)](#DLM1514234) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
 
@@ -88818,6 +88423,8 @@ In this Act, unless the context requires otherwise,—
 - (b) the company is organised under the laws of the country and the country—
   - (i) imposes on persons holding income interests in the company the liability for income tax on the company's income; and
   - (ii) under the laws of the country, is the source of 80% or more of the income of the company
+
+**grey list dividend**
 
 **gross**, for an amount, means without any deduction from the amount
 
@@ -88913,11 +88520,19 @@ In this Act, unless the context requires otherwise,—
 - (a) for a forestry company, means a company associated with the forestry company:
 - (b) for a mining company, is defined in [section CU 29](#DLM1513056) (Other definitions)
 
+**home**
+
 **home ownership requirements** means home ownership requirements as defined in the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md)
 
 **home vendor mortgage** is defined in [section LZ 8](#DLM1518389) (Meaning of home vendor mortgage) for the purposes of [sections LZ 6](#DLM1518379) and [LZ 7](#DLM1518383) (which relate to credits for interest on home vendor mortgages)
 
 **honorarium** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
+
+**household member**
+
+**housekeeper**
+
+**housekeeping payments**
 
 **ICA** means imputation credit account
 
@@ -88967,6 +88582,8 @@ In this Act, unless the context requires otherwise,—
 **imputation rules** means the provisions listed in [section FN 2](#DLM1516747) (Imputation rules)
 
 **income**, for a person, means income of the person under [section BD 1(1)](#DLM1512361) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
+
+**income derived from New Zealand**
 
 **income from employment**—
 
@@ -89025,6 +88642,8 @@ In this Act, unless the context requires otherwise,—
 
 **indirect income interest** is defined in [section EX 10](#DLM1515434) (Indirect income interests)
 
+**industry research co-operative**
+
 **initial period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
 
 **initial provisional tax liability**, means—
@@ -89053,6 +88672,8 @@ In this Act, unless the context requires otherwise,—
 **instalment date** means a date for payment of provisional tax for a tax year that is the day and month specified for a person with a provisional tax liability in [schedule 3, part A](#DLM1523250) (Payment of provisional tax and terminal tax)
 
 **instalment period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
+
+**institution**
 
 **insurance**,—
 
@@ -89118,7 +88739,7 @@ In this Act, unless the context requires otherwise,—
   - (ix) [section GC 4](#DLM1517078) (Disposals and acquisitions of FIF attributing interests):
   - (x) [subpart IQ](#DLM1517800) (Attributed controlled foreign company net losses and foreign investment fund net losses):
   - (xi) [sections LK 1 to LK 7](#DLM1518135) (which relate to foreign tax credits and CFCs):
-  - (xii) [section OE 5](#DLM1519189) (Treatment of attributed CFC income and FIF income in this subpart):
+  - (xii) *\[Repealed\]*
   - (xiii) [section YA 2](#DLM1522977) (Meaning of income tax varied):
   - (xiv) *\[Repealed\]*
   - (xv) *\[Repealed\]*
@@ -89145,6 +88766,8 @@ In this Act, unless the context requires otherwise,—
 
 **investor interest**, for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity’s investments
 
+**in-work payment**
+
 **in-work tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **issue**,—
@@ -89165,9 +88788,13 @@ In this Act, unless the context requires otherwise,—
 
 **jurisdictional income ratio** is defined in [section IQ 2B(9)](#DLM2576515) (Effect of attributed CFC net loss and some FIF net loss from before first affected year) for the purposes of that section and [section LK 5B](#DLM2580659) (Credits from tax year before first affected year)
 
+**KiwiSaver calculation period**
+
 **KiwiSaver contributions** means a contribution required to be deducted under Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006
 
 **KiwiSaver scheme** means a KiwiSaver scheme, as defined in [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
+
+**Kyoto unit**
 
 **land**—
 
@@ -89198,6 +88825,8 @@ In this Act, unless the context requires otherwise,—
 - (b) [section CB 15](#DLM1512439) (Transactions between associated persons):
 - (c) [sections FB 3 to FB 5](#DLM1516333) (which relate to the transfer of land on a settlement of relationship property)
 
+**LAQC**
+
 **large budget film grant** means a payment that—
 
 - (a) is in the nature of a large budget screen production grant or post-production digital and visual effects grant; and
@@ -89205,6 +88834,8 @@ In this Act, unless the context requires otherwise,—
 - (c) is authorised by the New Zealand Film Commission in relation to a company that—
   - (i) is resident in New Zealand:
   - (ii) has a permanent establishment in New Zealand
+
+**large budget screen production grant**
 
 **late balance date** has the meaning given in [section YE 1(7)](#DLM1523164) (References to balance dates and years)
 
@@ -89335,6 +88966,8 @@ In this Act, unless the context requires otherwise,—
 
 **limited partnership deduction** is defined in [section HG 11(12)](#DLM1185092) (Limitations on deductions by partners in limited partnerships) for the purposes of that section
 
+**limited partnership net deduction**
+
 **limited-recourse amount** is defined in [section GB 48(2)](#DLM1517056) (Defined terms for [sections GB 45](#DLM1517034) and [GB 46](#DLM1517046)) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
 
 **limited-recourse loan** is defined in [section GB 48(3)](#DLM1517056) (Defined terms for [sections GB 45](#DLM1517034) and [GB 46](#DLM1517046)) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
@@ -89381,6 +89014,8 @@ In this Act, unless the context requires otherwise,—
 - (d) has not chosen to cancel PIE status under [section HM 29](#DLM2888768) (Choosing to cancel status); and
 - (e) is not a life fund PIE; and
 - (f) has not chosen under [section HM 2(3)](#DLM2888703) (What is a portfolio investment entity?) to become a multi-rate PIE
+
+**listed research provider**
 
 **livestock on the Chatham Islands** means livestock that are on hand on the Chatham Islands at the end of an income year
 
@@ -89454,6 +89089,8 @@ In this Act, unless the context requires otherwise,—
 - (b) means an attributed CFC loss when used in the expression “attributed CFC income or loss”:
 - (c) means a net attributable FIF loss when used in the expression “net attributable FIF income or loss”:
 - (d) means a FIF loss when used in the expression “FIF income or loss”
+
+**loss-attributing qualifying company**
 
 **loss balance**, for a tax year,—
 
@@ -89697,6 +89334,10 @@ In this Act, unless the context requires otherwise,—
 
 **monthly instalment plan** is defined in [section EZ 30(3)](#DLM1516097) (Base premium for 1998–99 premium year under the Accident Insurance Act 1998) for the purposes of that section
 
+**mortality profit**
+
+**mortality profit formula**
+
 **mortgage** means a mortgage, charge, or other security, whether legal or equitable
 
 **motor vehicle**,—
@@ -89776,6 +89417,8 @@ In this Act, unless the context requires otherwise,—
 - (a) designated by the Minister of Agriculture as a new start grant; and
 - (b) paid by the Government of New Zealand to a person in relation to an emergency event
 
+**new tax rate person**
+
 **New Zealand** includes—
 
 - (a) the continental shelf:
@@ -89828,6 +89471,8 @@ In this Act, unless the context requires otherwise,—
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
+**New Zealand unit**
+
 **Niue International Trust Fund** means the trust governed by the Deed concerning the Niue International Trust Fund dated 25 October 2006 and signed by Her Majesty the Queen in right of New Zealand and the Governments of Niue and Australia
 
 **nominated company**,—
@@ -89854,6 +89499,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is for services provided for a person becoming a party to a financial arrangement; and
 - (b) is payable whether or not the financial arrangement proceeds
+
+**non-creditable dividend**
 
 **non-discretionary trust** is defined in [section HC 16(8)](#DLM1517294) (Ordering rule for distributions from non-complying and foreign trusts) for the purposes of that section
 
@@ -90005,6 +89652,8 @@ In this Act, unless the context requires otherwise,—
 
 **off-market cancellation** means a share cancellation that is not an on-market cancellation
 
+**offshore development**
+
 **offshore permit area** is defined in [section CW 57](#DLM1513306) (Non-resident company involved in exploration and development activities) for the purposes of that section
 
 **old company tax rate** means a 30% or 33% basic tax rate applying before the 2011–12 income year
@@ -90027,6 +89676,8 @@ In this Act, unless the context requires otherwise,—
 - (b) before the transaction, no arrangement existed between the shareholder and the company for the company to acquire the share; and
 - (c) the acquisition is not a treasury stock acquisition to which [section CD 25](#DLM1512628) (Treasury stock acquisitions) applies, but this paragraph does not limit the application of section CD 25(2) to (6); and
 - (d) it includes an acquisition of the company’s shares on the recognised exchange that is undertaken by an associated person under an arrangement for the associate to acquire the shares in lieu of the company
+
+**onshore development**
 
 **operating lease** means, except in [section EW 15I(1)(b)(iib)](#DLM1629867) (Mandatory use of yield to maturity method for some arrangements), a lease that—
 
@@ -90057,6 +89708,8 @@ In this Act, unless the context requires otherwise,—
 - (a) for an insurer who uses IFRS 4, the amount of the insurer's outstanding claims liability for general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) (Income of non-resident general insurer) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements less the amount of reinsurance and non-reinsurance recoveries receivable, as measured for the financial statements:
 - (b) for a life insurer, the amount that would be the life insurer's outstanding claims reserve under [section EY 24(3) and (4)](#DLM1515852) (Outstanding claims reserving amount: non-participation policies not annuities) for general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) applies, if section EY 24(3) and (4) were modified so as to apply to general insurance contracts and reinsurance contracts, instead of to life insurance policies and reinsurance contracts
 
+**overseas eligible expenditure**
+
 **overseas pension** is defined in [section CW 28(2)](#DLM1513229) (Pensions) for the purposes of that section
 
 **overtime** is defined in [section CW 17C(4)](#DLM2539606) (Payments for overtime meals and certain other allowances) for the purposes of that section
@@ -90069,6 +89722,8 @@ In this Act, unless the context requires otherwise,—
 **ownership interest** is defined in [section YC 18(6)](#DLM1523118) (Reverse takeovers) for the purposes of that section and [section YC 18B](#DLM2539606) (Corporate reorganisations not affecting economic ownership)
 
 **owner's interests** means the relevant interests in rights and obligations and other property, status, and things that a person who has an effective look-through interest for a look-through company has as a result of applying [section HB 1](#DLM3676672) (Look-through companies are transparent) or otherwise
+
+**paid work**
 
 **parental entitlement period** means the period of time described in [section MD 11(1)(b)(i)](#DLM1518543) (Entitlement to parental tax credit)
 
@@ -90175,6 +89830,8 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section EH 3(2)](#DLM1514819) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme:
 - (b) is defined in [section EH 37(2)](#DLM1514918) (Persons to whom adverse event income equalisation scheme applies) for the purposes of the adverse event income equalisation scheme:
 - (c) is defined in [section EH 63(2)](#DLM1514998) (Persons to whom thinning operations income equalisation scheme applies) for the purposes of the thinning operations income equalisation scheme
+
+**personal injury by accident**
 
 **personal property**, in [sections CB 4](#DLM1512409) (Personal property acquired for purpose of disposal) and [CB 5](#DLM1512411) (Business of dealing in personal property) does not include land
 
@@ -90285,6 +89942,22 @@ In this Act, unless the context requires otherwise,—
 
 **policyholder base income** means policyholder base income described in [section EY 2(1)](#DLM1515761) (Policyholder base)
 
+**policyholder base income tax liability**
+
+**policyholder credit**
+
+**policyholder credit account**
+
+**policyholder debit**
+
+**policyholder FDP ratio**
+
+**policyholder income**
+
+**policyholder income formula**
+
+**policyholder net loss**
+
 **policyholder unvested liabilities** means benefits that are allocated to policyholders of profit participation policies but are not vested in a specific policyholder
 
 **pool** is defined in [section EE 67](#DLM1514741) (Other definitions)
@@ -90305,6 +89978,30 @@ In this Act, unless the context requires otherwise,—
 - (b) [section 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
 - (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990
 
+**portfolio allocation period**
+
+**portfolio calculation period**
+
+**portfolio class fraction**
+
+**portfolio class investment value**
+
+**portfolio class net income**
+
+**portfolio class net loss**
+
+**portfolio class taxable income**
+
+**portfolio class taxable loss**
+
+**portfolio defined benefit fund**
+
+**portfolio entity formation loss**
+
+**portfolio entity investment**
+
+**portfolio entity tax liability**
+
 **portfolio investment** means an investment of an entity in an item of property of a type to which [section HM 11](#DLM2888727) (Investment types) refers
 
 **portfolio investment entity** means—
@@ -90320,6 +90017,28 @@ In this Act, unless the context requires otherwise,—
 - (b) has become a portfolio investment entity under [section HL 13](#DLM1517530) (Becoming portfolio investment entity); and
 - (c) has not ceased to be a portfolio investment entity under [section HL 15](#DLM1517535) (Ceasing to be portfolio investment entity)
 
+**portfolio investor allocated income**
+
+**portfolio investor allocated loss**
+
+**portfolio investor class**
+
+**portfolio investor exit period**
+
+**portfolio investor interest**
+
+**portfolio investor interest fraction**
+
+**portfolio investor proxy**
+
+**portfolio investor rate**
+
+**portfolio land company**
+
+**portfolio listed company**
+
+**portfolio tax rate entity**
+
 **possession** includes a use that is in fact or effect substantially exclusive
 
 **post-1989 forest land** means post-1989 forest land as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
@@ -90330,6 +90049,8 @@ In this Act, unless the context requires otherwise,—
 - (b) to another person (the **recipient**), who at the time of the transfer is a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) with the person, and—
   - (i) transferred by the recipient to the person, under a provision of the forestry rights agreement relating to the allocation of income or emissions units between the recipient and the person; and
   - (ii) held continuously by the person from the transfer by the recipient
+
+**post-1989 forest land unit**
 
 **post-treaty tax rate** means the rate of tax, after taking into account the overriding effect of a relevant double tax agreement, if there is one, as provided by [section BH 1](#DLM1512385) (Double tax agreements)
 
@@ -90346,6 +90067,8 @@ In this Act, unless the context requires otherwise,—
 - (c) to another person (the **recipient**), who at the time of the transfer is a party to a forestry rights agreement as defined in the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) with the person, and—
   - (i) transferred by the recipient to the person, under a provision of the forestry rights agreement relating to the allocation of income or emissions units between the recipient and the person; and
   - (ii) held continuously by the person from the transfer by the recipient
+
+**pre-1990 forest land unit**
 
 **pre-1991 budget security** means a fixed-rate share, or a debenture to which [section FA 2](#DLM1516258) (Recharacterisation of certain debentures) applies, that—
 
@@ -90364,6 +90087,10 @@ In this Act, unless the context requires otherwise,—
 - (c) in [section EZ 8](#DLM1516011) (Premium paid on land leased before 1 April 1993) and for the purposes of [section DZ 9](#DLM1514229) (Premium paid on land leased before 1 April 1993),—
   - (i) includes a payment in the nature of a fine, a payment for goodwill attaching to the land, and a payment in consideration of the grant, transfer, or renewal of the lease; and
   - (ii) does not include rent
+
+**premium loading**
+
+**premium loading formula**
 
 **premium payback amount** means an amount of life risk component premium refunded in accordance with the terms and conditions of the relevant life insurance policy or the discretion of the life insurer
 
@@ -90489,6 +90216,8 @@ In this Act, unless the context requires otherwise,—
 
 **prospecting permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
+**protected family support**
+
 **protected family tax credit**, for a person, means an amount of family scheme income derived in the way set out in [section MD 14](#DLM1518559) (Person receiving protected family tax credit)
 
 **protective right** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
@@ -90559,6 +90288,8 @@ In this Act, unless the context requires otherwise,—
 - (e) a debenture issued by a forestry company for capitalised interest derived from a debenture described in paragraph (b) or (d); or
 - (f) a debenture issued by a Maori investment company to a shareholder of the company or a trustee for a shareholder
 
+**qualifying event**
+
 **qualifying foreign equity investor** is defined in [section CW 12(4)](#DLM1513154) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
 **qualifying improvement** is defined in [section EZ 27](#DLM1516085) (Meaning of qualifying improvement)
@@ -90593,6 +90324,8 @@ In this Act, unless the context requires otherwise,—
 
 **reduced deficit debit** is defined in [section OC 38](#DLM1519074) (Meaning of reduced deficit debit) for the purposes of [section OC 23](#DLM1519014) (FDPA breach of FDP ratio by PCA company)
 
+**redundancy payment**
+
 **refundable tax credit** means—
 
 - (a) a tax credit under [subpart LB](#DLM1517914) (Tax credits for payments, deductions, and family payments):
@@ -90601,6 +90334,8 @@ In this Act, unless the context requires otherwise,—
 - (c) a tax credit under [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
 - (d) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors):
 - (e) a tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 53](#DLM2888827) or [HM 55](#DLM2888831) (which relate to the use of tax credits other than foreign tax credits)
+
+**registered as a charitable entity**
 
 **registered bank** means a registered bank as defined in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
 
@@ -90675,6 +90410,8 @@ In this Act, unless the context requires otherwise,—
 
 **replaced area fraction** is defined in [section DO 9](#DLM1513956) (Meaning of replaced area fraction and diminished value) for the purposes of [sections DO 5](#DLM1513926) and [DO 6](#DLM1513931) (which relate to horticultural plants)
 
+**replacement ETS unit**
+
 **replacement forest land emissions unit** means an emissions unit acquired by a person if—
 
 - (a) the person has previously disposed of a post-1989 forest land emissions unit or forest sink emissions unit other than by—
@@ -90696,9 +90433,15 @@ In this Act, unless the context requires otherwise,—
 
 **reporting bank** is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
+**reporting standard**
+
+**required interest**
+
 **research** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of that section and [section DB 34](#DLM1513660) (Research or development)
 
 **research and development activities** is defined in [section LH 7(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172685) (Research and development activities and related terms) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
+
+**research and development project**
 
 **resident foreign trustee** is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -90752,12 +90495,14 @@ In this Act, unless the context requires otherwise,—
   - (viii) [section LK 6](#DLM1518151) (Use of tax credits by group companies):
   - (ix) [section LO 1](#DLM1518261) (Tax credits for Maori authority credits):
 - (c) the amount of any credit allowed against the income tax liability arising under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends), other than through [section LP 3(3)](#DLM1518289) (Use of remaining credits):
-- (d) the amount of a debit balance used to pay income tax under [section OE 7](#DLM1519200) or [OP 101](#DLM1519661) (which relate to the payment of tax by BETA companies or consolidated groups):
+- (d) *\[Repealed\]*
 - (e) the amount of a credit used to pay income tax under [section OJ 8](#DLM1519304) or [OJ 18](#DLM1519328) (which relate to the policyholder base)
 
 **resource consent** means a resource consent as defined in [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **restitution** is defined in [section DB 44(3)](#DLM1513693) (Restitution of stolen property) for the purposes of that section
+
+**retained earnings**
 
 **retirement savings scheme** for a person means an entity eligible under [section RH 3](#DLM1690715) (Retirement savings schemes)
 
@@ -90802,6 +90547,8 @@ In this Act, unless the context requires otherwise,—
 **right to take timber** includes an easement or licence or right of taking profits or produce from the land to the extent to which the easement, licence, or right relates to timber
 
 **ring-fenced tax loss** means an amount referred to in [section IA 7](#DLM1517705) (Restrictions relating to ring-fenced tax losses)
+
+**RMBS special purpose vehicle**
 
 **rolling average value** is defined in [section EZ 4(5)](#DLM1515987) (Valuation of livestock bailed or leased as at 2 September 1992) for the purposes of that section
 
@@ -91071,6 +90818,8 @@ In this Act, unless the context requires otherwise,—
 - (a) means an activity that enables a change in the nature or character of a farming activity from that undertaken on the land immediately before the change; and
 - (b) excludes an activity that enables a change in the intensity of a farming practice employed in a farming activity on the land
 
+**significant financial hardship**
+
 **slice rule** means the rule set out in [section CD 23(3)](#DLM1512614) (Ordering rule and slice rule) for calculating the amount of available subscribed capital per share
 
 **small-business person** is defined in [section RC 40](#DLM1519926) (Some definitions) for the purposes of [subpart RC](#DLM1519798) (Provisional tax)
@@ -91193,6 +90942,8 @@ In this Act, unless the context requires otherwise,—
 **stapled**, for a debt security and a share, is defined in [section FA 2B(5)](#DLM2546227) (Stapled debt securities)
 
 **stapled debt security** means a debt security that is stapled to a share, if the share is not a fixed-rate share
+
+**starting date**
 
 **state enterprise** means a person specified in schedule 36, [part A](#DLM4581506) (Government enterprises)
 
@@ -91417,6 +91168,8 @@ In this Act, unless the context requires otherwise,—
 
 **taxi** is defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
+**taxicab**
+
 **taxpayer** means a person who is, or may be, liable to perform or comply with an obligation imposed by this Act
 
 **technology** is defined in [section LH 7(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172685) (Research and development activities and related terms) for the purposes of [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development)
@@ -91455,6 +91208,8 @@ In this Act, unless the context requires otherwise,—
 - (a) at the end of a period specified on the issue of the shares; or
 - (b) on the attainment of a result specified on the issue of the shares
 
+**tertiary institution**
+
 **thinning operations** is defined in [section EH 79](#DLM1515040) (Other definitions)
 
 **thinning operations deposit** is defined in [section EH 79](#DLM1515040) (Other definitions)
@@ -91492,6 +91247,10 @@ In this Act, unless the context requires otherwise,—
 **total tax credit**, for a person, means the total amount of their tax credits under [Part L](#DLM1517891) (Tax credits and other credits)
 
 **total taxable supplies** is defined in [section RC 8(8)](#DLM1519816) (GST ratio method) for the purposes of that section and [sections RC 11](#DLM1519833), [RC 16](#DLM1519846), [RC 19](#DLM1519852), and [RC 31](#DLM1519902) (which relate to the calculation and payment of provisional tax using the GST ratio method)
+
+**tracking account**
+
+**tracking associate**
 
 **trade credit** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
@@ -91579,6 +91338,10 @@ In this Act, unless the context requires otherwise,—
 - (b) does not include the value of closing stock
 
 **type**, in [subparts EC](#DLM1514340) (Valuation of livestock) and [FB](#DLM1516327) (Transfers of relationship property), and in the definitions of **class** and **herd livestock**, means a category of livestock listed in [schedule 17](#DLM1523350), column 1 (Types and classes of livestock)
+
+**UFTC**
+
+**UFTC accounting period**
 
 **ultimate owner** of a company means a person—
 
@@ -91671,6 +91434,8 @@ In this Act, unless the context requires otherwise,—
 
 **wine** is defined in [section CV 8](#DLM1513101) (Regulations: Australian wine producer rebate) for the purposes of that section
 
+**withdrawal**
+
 **withdrawable share**—
 
 - (a) means a share in a building society—
@@ -91707,9 +91472,13 @@ In this Act, unless the context requires otherwise,—
 
 **year** means a 12-month period
 
+**year of payment**
+
 **year of transfer**, for a relationship agreement, means the income year in which the date of transfer falls
 
 **zero-rated investor**, for an investor in an investor class of a PIE, means an investor referred to in [section HM 57](#DLM2888836) (Prescribed investor rates for certain investors: 0%).
+
+**zero-rated portfolio investor**
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -91752,12 +91521,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **beneficial interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **benefit fund PIE** : inserted, on 1 April 2010, by [section 557(19)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **best estimate assumptions**: inserted, on 1 July 2010, by [section 557(20)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **BETA company**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **boutique investor class**: inserted, on 1 April 2010, by [section 557(21)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **boutique investor class** paragraph (d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 132(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **branch equivalent company**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **branch equivalent income**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(22)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **building**: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -91788,8 +91559,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **compulsory employer contribution**: inserted, on 1 April 2008, by [section 135(2)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **consideration** paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(28)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated FDP group**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(29)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **continuity provisions** paragraph (i): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(30)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **continuity provisions** paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(13)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **contract of employment**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(8)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -91797,7 +91569,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 2 December 2011, by [section 14(1)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **credit account continuity provisions** paragraph (c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(34)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **credit account continuity provisions** paragraph (b): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(14)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **credit account continuity provisions** paragraph (c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(14)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **credit card repayment insurance**: inserted, on 1 July 2010, by [section 557(35)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditable membership**: inserted, on 1 April 2008, by [section 135(3)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **creditable membership** paragraph (b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(36)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -91955,20 +91728,16 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development controller**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development group**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **international tax rules** paragraph (a)(xiii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(98)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **international tax rules** paragraph (a)(xiv): repealed, on 1 April 2010, by [section 557(100)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **international tax rules** paragraph (a)(xv): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(99)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **international tax rules** paragraph (a)(xii): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(22)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **international tax rules** paragraph (a)(xiii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(98)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **international tax rules** paragraph (b): amended, on 1 April 2010, by [section 557(101)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **investment activity**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **investor** paragraph (b): substituted, on 1 April 2010, by [section 557(102)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **investor** paragraph (c): repealed, on 1 April 2008, by [section 550(26)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **investor class**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **investor interest**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **non-refundable tax credit**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(10)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section YA 1 **paid work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(11)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **jurisdictional attributed income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92060,6 +91829,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-Kyoto greenhouse gas unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(131)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-Kyoto greenhouse gas unit** paragraph (a): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(18)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **non-refundable tax credit**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(10)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **non-refundable tax credit** paragraph (ab): inserted, on 6 January 2010, by [section 557(132)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(28)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (g): substituted, on 1 April 2010, by [section 557(133)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92099,6 +91869,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **overtime**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(142)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ownership interest**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(143)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **owner's interests**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(33)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **paid work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(11)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **Part F activity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(144)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **partner**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partner’s associate**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -92113,6 +91884,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **PAYE income payment form** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PAYE income payment form** paragraph (i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **payroll donation**: inserted, on 6 January 2010, by [section 557(147)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **personal service rehabilitation payment**: inserted, on 1 April 2008, by [section 550(38)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -92233,6 +92005,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **residual income tax** paragraph (b)(iiib): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **residual income tax** paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by [section 132(39)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **residual income tax** paragraph (b)(vb): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **residual income tax** paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(31)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **retained earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(185)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **retirement savings scheme**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contribution**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92258,6 +92031,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scientific or technological uncertainty**: inserted, on 1 April 2008, by [section 550(59)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **settlor**: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(41)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share** paragraph (bb): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(197)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92276,6 +92050,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **source in New Zealand**: amended, on 21 December 2010, by [section 132(43)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **special excluded depreciable property**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(7)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **starting date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(203)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -93141,7 +92916,7 @@ company , director , public authority , share , special corporate entity , state
 
 2004 No 35 ss [OD 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OD 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-<a id="DLM4575397"></a>
+<a id="DLM4593655"></a>
 
 #### YC 5B Treatment of mixed-ownership enterprises
 
@@ -93602,8 +93377,8 @@ company , continuity provision , market value , market value interest , share
 - (a) an insurer undergoes demutualisation; and
 - (b) the insurer or another company that is part of the same group of companies has, at the time of the commencement of the process of demutualisation, a credit that arose before 1 April 1992 in—
   - (i) its imputation credit account:
-  - (ii) its FDP account:
-  - (iii) its branch equivalent tax account.
+  - (ii) its FDP account.
+  - (iii) *\[Repealed\]*
 
 **Credit treated as arising on 1 April 1992**
 
@@ -93612,6 +93387,13 @@ company , continuity provision , market value , market value interest , share
 branch equivalent tax account , community trust , company , direct market value interest , direct voting interest , FDP account , imputation credit account , insurer , life insurer , market value interest , net income , net loss , share , special corporate entity , tax year , trustee , voting interest
 
 2004 No 35 s [OD 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section YC 17(12)(b)(ii): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 133(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324208) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YC 17(12)(b)(iii): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 133(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324208) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
 
 <a id="DLM1523118"></a>
 
@@ -93698,7 +93480,7 @@ amalgamation , company , continuity provisions , limited attribution company , m
 
 **Loss balance and credit account continuity**
 
-(3) For the purposes of the tests of ownership and control in [Part I](#DLM1517683) and [subparts LP](#DLM1518277), [OA](#DLM1518631), [OB](#DLM1518694), [OC](#DLM1518962), [OE](#DLM1519177), and [OP](#DLM1519408) (which relate to loss balances, tax credits, and memorandum accounts), starting from when the initial parent is first treated under [section YC 11(3) and (4)](#DLM1523090) as holding the ownership interests in another company, the new parent is treated as—
+(3) For the purposes of the tests of ownership and control in [Part I](#DLM1517683) and [subparts LP](#DLM1518277), [OA](#DLM1518631), [OB](#DLM1518694), [OC](#DLM1518962), and [OP](#DLM1519408) (which relate to loss balances, tax credits, and memorandum accounts), starting from when the initial parent is first treated under [section YC 11(3) and (4)](#DLM1523090) as holding the ownership interests in another company, the new parent is treated as—
 
 - (a) existing and having the shareholders it has immediately after the arrangement's implementation:
 - (b) holding the ownership interests that the initial parent is treated under [section YC 11(3) and (4)](#DLM1523090) as holding:
@@ -93715,11 +93497,12 @@ amalgamation , company , continuity provisions , limited attribution company , m
 - (a) **ownership interest** has the same meaning as in [section YC 18(6)](#DLM1523118), except that for the purposes of this section, excluded preference shares are ignored:
 - (b) **excluded preference share** means a share that is disregarded, under section 703–37 of the Income Tax Assessment Act 1997 (Aust), in determining whether a company can be a subsidiary member of a consolidated group for the purposes of that Act.
 
-Defined in this Act: arrangement , company , continuity provision , dividend , excluded preference share , limited attribution company , ownership interest , share , shareholder
+arrangement , company , continuity provision , dividend , excluded preference share , limited attribution company , ownership interest , share , shareholder
 
 <details><summary>Amendment history</summary>
 
 - Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 570](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18B(3): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 134(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324209) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
 
@@ -97044,7 +96827,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 <details><summary>Amendment history</summary>
 
-- Schedule 36 Part A heading: replaced, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Schedule 36 Part A heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
 
@@ -115791,7 +115574,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 30 June 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -115805,7 +115588,7 @@ Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section
 
 Taxation (Budget Measures) Act 2012 (2012 No 38): [sections 4](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [5](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) [6](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [7](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518)
 
-Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [sections 4–16](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324011), [18](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324025), [19(1)–(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028), [20–29](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708504), [31–37](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324036), [39(1)–(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324044), [40–46](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324045), [48](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324055), [49(1)–(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056), [50](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324057), [51(1)–(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058), [52](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324059), [53(1)–(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060), [54](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324063), [55(1)–(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324067), [56–69](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708511), [71–74](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324086), [76](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324090), [77(1)–(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324092), [78–80](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324095), [81(1), (3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098), [82(1), (3), (5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099), [83(1), (3), (5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101), [84(1), (3), (5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103), [85(1), (3), (4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104), [87(1), (3), (5), (6), (8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106), [89(2), (4), (7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108), [90](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324109), [93–99](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324112), [102](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324121), [104](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324125), [106](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324127), [108](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324129), [111–115](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324132), [117](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324138), [119](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324140), [121](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324142), [126–131](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324147), [132(2)–(37)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152), [135–138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324210)
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Sections 3–16](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324010), [18–138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324025)
 
 Income Tax (Minimum Family Tax Credit) Order 2011 (SR 2011/404): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/404-income-tax-minimum-family-tax-credit-order-2011.md)
 
