@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 3 September 1981
 
@@ -43,9 +43,9 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry of Justice
 
-**Chief Registrar of Electors** means the Chief Registrar of Electors holding office under [section 21](../1993/87-electoral-act-1993.md#DLM308173) of the Electoral Act 1993; and includes his or her deputy
-
 **disability** includes visual or aural impairment
+
+**Electoral Commission** means the Electoral Commission established by [section 4B](../1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993
 
 **intellectual disability** has the same meaning as in the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
 
@@ -81,8 +81,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **chief executive**: inserted, on 30 July 2000, by [section 3(1)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 **chief executive**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2 **Chief Registrar of Electors**: substituted, on 15 December 1994, by section 2(1) of the Juries Amendment Act 1994 (1994 No 152).
+- Section 2 **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 57(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 **disability**: inserted, on 10 September 2008, by [section 5(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 2 **Electoral Commission**: inserted, on 1 July 2012, by [section 57(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 **general electoral district** and **Maori electoral district**: repealed, on 30 July 2000, by [section 3(2)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 **intellectual disability**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2 **mental disorder**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -235,14 +236,14 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 #### 9 Preparation of jury lists
 
-(1) Whenever the chief executive considers it expedient he or she may ask the Chief Registrar of Electors to prepare a jury list for 1 or more jury districts.
+(1) Whenever the chief executive considers it expedient he or she may ask the Electoral Commission to prepare a jury list for 1 or more jury districts.
 
-(2) In relation to each jury list requested under subclause (1), the chief executive must advise the Chief Registrar of Electors of—
+(2) In relation to each jury list requested under subclause (1), the chief executive must advise the Electoral Commission of—
 
 - (a) the number of names to be included in the jury list; and
 - (b) the date by which the list is required.
 
-(3) The Chief Registrar of Electors must, for each jury district, prepare a jury list containing a random selection of the names of people who, according to the electoral roll, reside in the jury district and are registered as electors.
+(3) The Electoral Commission must, for each jury district, prepare a jury list containing a random selection of the names of people who, according to the electoral roll, reside in the jury district and are registered as electors.
 
 (4) A jury list must not contain the name of any person—
 
@@ -252,6 +253,9 @@ The following persons shall not serve on any jury in any court on any occasion:
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 9(1): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 9(2): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 9(3): amended, on 1 July 2012, by [section 57(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -259,11 +263,12 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 #### 10 Jury lists sent to chief executive
 
-The Chief Registrar of Electors must, within the time specified by the chief executive, forward a jury list for each jury district to the chief executive in accordance with the jury rules.
+The Electoral Commission must, within the time specified by the chief executive, forward a jury list for each jury district to the chief executive in accordance with the jury rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 10: amended, on 1 July 2012, by [section 57(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -271,11 +276,12 @@ The Chief Registrar of Electors must, within the time specified by the chief exe
 
 #### 11 Currency of jury lists
 
-A jury list remains current until it is replaced by a new list provided by the Chief Registrar of Electors under [section 10](#DLM44693).
+A jury list remains current until it is replaced by a new list provided by the Electoral Commission under [section 10](#DLM44693).
 
 <details><summary>Amendment history</summary>
 
 - Section 11: substituted, on 30 July 2000, by [section 7](../2000/2-juries-amendment-act-2000.md#DLM53426) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 11: amended, on 1 July 2012, by [section 57(6)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -1110,7 +1116,7 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
 - (a) in relation to jury lists, prescribing—
   - (i) what information about each person named on a list must be included on the list:
   - (ii) the form or forms in which lists must be provided:
-  - (iii) the powers and duties of the Chief Registrar of Electors, the chief executive, registrars, and other persons:
+  - (iii) the powers and duties of the Electoral Commission, the chief executive, registrars, and other persons:
   - (iv) that, where more than 1 form is prescribed under subparagraph (ii), the chief executive may from time to time determine in which 1 or more of those forms the list relating to each jury district must be provided:
 - (b) in relation to jury panels, prescribing—
   - (i) the method, methods, or the specifications of the method, by which panels must be compiled from jury lists:
@@ -1147,6 +1153,7 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
 <details><summary>Amendment history</summary>
 
 - Section 35(1)(a): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(a)(iii): amended, on 1 July 2012, by [section 57(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 35(1)(b): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(c): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(d): substituted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
@@ -1332,7 +1339,7 @@ This Act is the [Juries Amendment Act 2008](../2008/40-juries-amendment-act-2008
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1344,7 +1351,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1374,6 +1381,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Juries Amendment Act 2011](../2011/90-juries-amendment-act-2011.md#DLM4058503) (2011 No 90)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 57](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
