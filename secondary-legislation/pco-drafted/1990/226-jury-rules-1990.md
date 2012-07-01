@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2010
+**Version as at:** 1 July 2012
 
 Paul Reeves, Governor-General
 
@@ -70,11 +70,12 @@ Pursuant to [section 35](../../../act/public/1981/23-juries-act-1981.md#DLM44843
 
 #### 3 Requests for jury lists
 
-Every request for a jury list made by the chief executive to the Chief Registrar of Electors under [section 9](../../../act/public/1981/23-juries-act-1981.md#DLM44689) of the Act must clearly describe the jury district for which the list is required.
+Every request for a jury list made by the chief executive to the Electoral Commission under [section 9](../../../act/public/1981/23-juries-act-1981.md#DLM44689) of the Act must clearly describe the jury district for which the list is required.
 
 <details><summary>Amendment history</summary>
 
 - Rule 3: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
+- Rule 3: amended, on 1 July 2012, by [section 62(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -82,7 +83,7 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 
 #### 4 Form of jury lists
 
-(1) Every jury list provided by the Chief Registrar of Electors under [section 10](../../../act/public/1981/23-juries-act-1981.md#DLM44693) of the Act must include the following information about each person named on the list:
+(1) Every jury list provided by the Electoral Commission under [section 10](../../../act/public/1981/23-juries-act-1981.md#DLM44693) of the Act must include the following information about each person named on the list:
 
 - (a) full name:
 - (b) address:
@@ -96,11 +97,13 @@ Every request for a jury list made by the chief executive to the Chief Registrar
 - (a) on paper; and
 - (b) in an electronic form that is accessible by the chief executive.
 
-(4) The chief executive may determine that, in respect of any jury district, the Chief Registrar of Electors need provide the jury list only on paper, or only in electronic form.
+(4) The chief executive may determine that, in respect of any jury district, the Electoral Commission need provide the jury list only on paper, or only in electronic form.
 
 <details><summary>Amendment history</summary>
 
 - Rule 4: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
+- Rule 4(1): amended, on 1 July 2012, by [section 62(3)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Rule 4(4): amended, on 1 July 2012, by [section 62(3)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -674,9 +677,9 @@ Date of notification in *Gazette*: 6 September 1990.
 
 ### 1 General
 
-This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 4 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -686,7 +689,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -714,6 +717,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 62](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709)
 
 [Jury (Deferral of Jury Service) Amendment Rules 2010](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126129) (SR 2010/230)
 
