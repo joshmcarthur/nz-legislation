@@ -10,9 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -58,19 +58,29 @@ In these regulations, unless the context otherwise requires,—
 
 **court** means a Family Court
 
-**court fee** or **fee** means a fee payable for the filing of any document
-
 **Registrar** means a Registrar of the court; and includes a Deputy Registrar of the court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **court fee** or **fee**: revoked, on 1 July 2012, by [regulation 4](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4507201) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+
+</details>
 
 <a id="DLM1847815"></a>
 
 #### 5 Court fees
 
-(1) The court fee, if any, payable in respect of a proceeding or an intended proceeding under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) is specified in the Schedule.
+(1) The fees, if any, payable in respect of a proceeding or an intended proceeding under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) are specified in [Schedule 1](#DLM1847822).
 
-(2) All fees must be prepaid.
+(2) The fees, if any, payable in respect of a proceeding or an intended proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) are specified in [Schedule 2](#DLM4710712).
 
-(3) Subclauses (1) and (2) are subject to [regulations 7](#DLM1847817) and [8](#DLM1847818).
+(3) The fees, if any, payable in respect of a proceeding or an intended proceeding under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) are specified in [Schedule 3](#DLM4710714).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 July 2012, by [regulation 5](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453307) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+
+</details>
 
 <a id="DLM1847816"></a>
 
@@ -147,11 +157,27 @@ The fees prescribed by these regulations include goods and services tax.
 
 (2) An application under subclause (1) must be made in a form approved for the purpose by the chief executive of the Ministry of Justice unless, in a particular case, the Registrar considers that an application in that form is not necessary.
 
+<a id="DLM4710707"></a>
+
+#### 10A Fees to be prepaid
+
+(1) All fees must be prepaid.
+
+(2) The hearing fee specified in item 3 of [Schedule 3](#DLM4710714) must be prepaid not later than the beginning of the hearing of the application to which that fee relates.
+
+(3) This regulation is subject to [regulations 7](#DLM1847817) and [8](#DLM1847818).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2012, by [regulation 6](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453309) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+
+</details>
+
 <a id="DLM1847821"></a>
 
 #### 11 Consequential revocations
 
-(1) [Rules 421](../2002/261-family-courts-rules-2002.md#DLM150132) to 423 (inclusive) of the Family Courts Rules 2002 are consequentially revoked.
+(1) [Rules 421 to 423](../2002/261-family-courts-rules-2002.md#DLM150132) (inclusive) of the Family Courts Rules 2002 are consequentially revoked.
 
 (2) The [Family Proceedings (Court Fee) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/32-family-proceedings-court-fee-regulations-2004.md) (SR 2004/32) are revoked.
 
@@ -161,13 +187,13 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 
 <a id="DLM1847822"></a>
 
-## Schedule Fees payable in respect of applications under Family Proceedings Act 1980
+## Schedule 1 Fees payable in respect of applications under Family Proceedings Act 1980
 
 [r 5(1)](#DLM1847815)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 1 July 2011, by [regulation 4](../2011/162-family-courts-fees-amendment-regulations-2011.md#DLM3744407) of the Family Courts Fees Amendment Regulations 2011 (SR 2011/162).
+- Schedule 1: replaced, on 1 July 2011, by [regulation 4](../2011/162-family-courts-fees-amendment-regulations-2011.md#DLM3744407) of the Family Courts Fees Amendment Regulations 2011 (SR 2011/162).
 
 </details>
 
@@ -179,6 +205,43 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 | 3 | Filing an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) (for an order declaring that the other party to a marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) | 211.50 |
 | 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for an order dissolving a marriage or civil union) | 211.50 |
 
+<a id="DLM4710712"></a>
+
+## Schedule 2 Fees payable in respect of applications under Care of Children Act 2004
+
+[r 5(2)](#DLM1847815)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 July 2012, by [regulation 7](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453311) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+|  |  | **($)** |
+| 1 | Filing an application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) (for a parenting order determining the time or times when specified persons have the role of providing day-to-day care for, or may have contact with, a child) | 220 |
+| 2 | Filing an application under [section 56(1)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) or (b) (for an order varying or discharging a parenting order or other order about the role of providing day-to-day care for, or about contact with, a child) | 220 |
+
+<a id="DLM4710714"></a>
+
+## Schedule 3 Fees payable in respect of applications under Property (Relationships) Act 1976
+
+[r 5(3)](#DLM1847815)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 July 2012, by [regulation 7](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453311) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+|  |  | **($)** |
+| 1 | Filing an application for an order or a declaration (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property) | 700 |
+| 2 | Filing at the same time 2 or more applications for orders or declarations (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property and an application for an order under section 27 granting a spouse or partner the right to occupy the family home for a certain period) | 700 |
+| 3 | Hearing of any application for each half-day, or part half-day | 906 |
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -189,7 +252,7 @@ Date of notification in *Gazette*: 9 April 2009.
 
 ### 1 General
 
-This is a reprint of the Family Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -229,5 +292,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Fees Amendment Regulations 2012](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453300) (SR 2012/101)
 
 [Family Courts Fees Amendment Regulations 2011](../2011/162-family-courts-fees-amendment-regulations-2011.md#DLM3744400) (SR 2011/162)
