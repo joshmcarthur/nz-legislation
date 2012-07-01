@@ -9,9 +9,9 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 July 2012
 
 **Assent:** 14 November 2000
 
@@ -49,12 +49,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **application** means an application under [section 52](#DLM74640)
 
-**Chief Registrar**—
-
-- (a) means the Chief Registrar of Electors referred to in [section 10(1)](#DLM74575); and
-- (b) includes the Chief Registrar's deputy; and
-- (c) includes any person acting under a delegation under [section 11(2)](#DLM74576)
-
 **citizens initiated referendum** means an indicative referendum—
 
 - (a) that a person promotes under the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192); and
@@ -67,6 +61,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 **district** means a General electoral district or a Maori electoral district constituted under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
 
 **elector** means a person whose name lawfully appears on the referendum roll or the supplementary referendum roll
+
+**Electoral Commission** means the Electoral Commission established by [section 4B](../1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993
 
 **electoral roll**, in relation to any district, and subject to [sections 101](../1993/87-electoral-act-1993.md#DLM309133) and [103](../1993/87-electoral-act-1993.md#DLM309138) of the Electoral Act 1993,—
 
@@ -139,7 +135,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Returning Officer's copy of the roll** means the copy of the referendum roll and the supplementary referendum roll supplied under [section 24](#DLM74594)
 
-**roll identifier number** means the randomly generated number assigned to each elector by the Chief Registrar
+**roll identifier number** means the randomly generated number assigned to each elector by the Electoral Commission
 
 **supplementary referendum roll** means the list of electors described in [section 22(1)](#DLM74592)
 
@@ -164,8 +160,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 60(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) **Electoral Commission**: inserted, on 1 July 2012, by [section 60(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **electoral roll** paragraph (b): amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 3(1) **roll identifier number**: amended, on 1 July 2012, by [section 60(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -270,31 +269,42 @@ This Act applies if the Governor-General makes an Order in Council—
 
 <a id="DLM74575"></a>
 
-#### 10 Chief Registrar of Electors
+#### 10 Electoral Commission
 
-(1) The Chief Registrar of Electors referred to in [section 21](../1993/87-electoral-act-1993.md#DLM308173) of the Electoral Act 1993 is, under the direction of the Minister, charged with the duty of implementing [Part 4](#DLM74578).
+(1) The Electoral Commission is charged with the duty of implementing [Part 4](#DLM74578) (which relates to rolls of electors).
 
-(2) For the purposes of implementing [Part 4](#DLM74578), the Chief Registrar may, both in that capacity and in the capacity of the Chief Executive of New Zealand Post Limited, provide such computer and other services, and such facilities, as the Chief Registrar thinks necessary.
+(2) For the purposes of implementing [Part 4](#DLM74578), the Electoral Commission may provide such computer and other services, and such facilities, as the Electoral Commission thinks necessary.
 
 1997 No 13 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 1 July 2012, by [section 60(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
 <a id="DLM74576"></a>
 
-#### 11 Delegation by Returning Officer or Chief Registrar
+#### 11 Delegation by Returning Officer or Electoral Commission
 
 (1) The Returning Officer may, either generally or particularly, delegate any of the Returning Officer's functions, powers, rights, and duties, except this power of delegation, to—
 
 - (a) any specified person employed or engaged under [section 9](#DLM74574); or
 - (b) persons of a specified class employed or engaged under [section 9](#DLM74574).
 
-(2) The Chief Registrar may, either generally or particularly, delegate any of the Chief Registrar's functions, powers, rights, and duties, except this power of delegation, to—
+(2) A delegation under this section must be made in writing, and the document must be signed by the maker of the delegation.
 
-- (a) a specified employee of New Zealand Post Limited; or
-- (b) employees of New Zealand Post Limited of a specified class.
-
-(3) A delegation under this section must be made in writing, and the document must be signed by the maker of the delegation.
+(3) [Section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 (alone, or in conjunction with [section 9](../1993/87-electoral-act-1993.md#DLM308126) of the Electoral Act 1993) enables the Electoral Commission to delegate all or any of its functions or powers under this Act that relate to registration of electors.
 
 1997 No 13 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11 heading: amended, on 1 July 2012, by [section 60(6)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 11(2): replaced, on 1 July 2012, by [section 60(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 11(3): replaced, on 1 July 2012, by [section 60(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74577"></a>
 
@@ -343,13 +353,20 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (1) The preliminary referendum roll for each district is a list of all persons whose names are lawfully on the electoral roll for the district on a date to be appointed for the closing of the preliminary referendum rolls.
 
-(2) The Chief Registrar must appoint the date for the closing of the preliminary referendum rolls and give notice of it in the *Gazette*.
+(2) The Electoral Commission must appoint the date for the closing of the preliminary referendum rolls and give notice of it in the *Gazette*.
 
 (3) The Registrar of each district must print the preliminary referendum roll for the district as soon as practicable after that date.
 
-(4) No printed preliminary referendum roll is to list any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act.
+(4) No printed preliminary referendum roll is to list any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by theElectoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act.
 
 1997 No 13 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 1 July 2012, by [section 60(8)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 14(4): amended, on 1 July 2012, by [section 60(8)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74583"></a>
 
@@ -389,7 +406,7 @@ Although every printed preliminary referendum roll is the main roll for the dist
 - (b) without payment; and
 - (c) at any time between 9 am and 4 pm on any day on which the office is open for the transaction of business, until 4 pm on the day before the first day of the voting period.
 
-(3) Copies of the printed preliminary referendum roll must also be kept at such other places within the district as the Minister or the Chief Registrar directs.
+(3) Copies of the printed preliminary referendum roll must also be kept at such other places within the district as the Minister or the Electoral Commission directs.
 
 (4) Any person may inspect the printed preliminary referendum roll, without payment, at a place at which it is kept as a result of a direction under subsection (3).
 
@@ -398,6 +415,12 @@ Although every printed preliminary referendum roll is the main roll for the dist
 (6) The right of inspection conferred by subsections (2) and (4) does not include the rights to copy or purchase the whole or any part of the printed preliminary referendum roll.
 
 1997 No 13 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): amended, on 1 July 2012, by [section 60(8)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74586"></a>
 
@@ -411,18 +434,26 @@ Although every printed preliminary referendum roll is the main roll for the dist
 
 (2) A person who wants to use a printed preliminary referendum roll for these purposes must—
 
-- (a) complete a form, provided by the Chief Registrar, applying for a copy; and
+- (a) complete a form, provided by the Electoral Commission, applying for a copy; and
 - (b) state in the form that—
   - (i) the roll is required for the purposes set out in subsection (1); and
   - (ii) the roll will not be used for any other purpose.
 
-(3) If a person applies for a copy of a roll and completes the form, the Chief Registrar must supply that copy to that person without charge.
+(3) If a person applies for a copy of a roll and completes the form, the Electoral Commission must supply that copy to that person without charge.
 
-(4) Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Chief Registrar before 4 pm on the day before the first day of the voting period.
+(4) Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Electoral Commission before 4 pm on the day before the first day of the voting period.
 
 (5) The right to use a printed preliminary referendum roll conferred by subsection (1) does not include the right to copy the whole or any part of it.
 
 1997 No 13 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(a): amended, on 1 July 2012, by [section 60(8)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(3): amended, on 1 July 2012, by [section 60(8)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(4): amended, on 1 July 2012, by [section 60(8)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74587"></a>
 
@@ -462,9 +493,15 @@ Nothing in this Act prevents the making of a request for electoral information u
 
 (2) The Governor-General must appoint, by Order in Council, the date for the closing of the referendum roll.
 
-(3) The Chief Registrar must compile the referendum roll as soon as practicable after that date.
+(3) The Electoral Commission must compile the referendum roll as soon as practicable after that date.
 
 1997 No 13 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3): amended, on 1 July 2012, by [section 60(8)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74592"></a>
 
@@ -481,9 +518,15 @@ Nothing in this Act prevents the making of a request for electoral information u
 - (a) the application, or the envelope in which it is contained, bears a postmark or date stamp impressed at any New Zealand Post Limited outlet or agency before the commencement of the voting period; or
 - (b) the applicant produces a receipt that relates to the application and that was issued by any New Zealand Post Limited outlet or agency before the commencement of the voting period.
 
-(3) The Chief Registrar must compile the supplementary referendum roll as soon as practicable after the commencement of the voting period.
+(3) The Electoral Commission must compile the supplementary referendum roll as soon as practicable after the commencement of the voting period.
 
 1997 No 13 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): amended, on 1 July 2012, by [section 60(8)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74593"></a>
 
@@ -507,9 +550,15 @@ The referendum roll and the supplementary referendum roll must—
 
 #### 24 Supply of copy of rolls to Returning Officer
 
-At the request of the Returning Officer, the Chief Registrar must supply the Returning Officer with a copy of the referendum roll and the supplementary referendum roll.
+At the request of the Returning Officer, the Electoral Commission must supply the Returning Officer with a copy of the referendum roll and the supplementary referendum roll.
 
 1997 No 13 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 1 July 2012, by [section 60(8)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74595"></a>
 
@@ -536,7 +585,7 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 
 #### 26 Persons who, at commencement of voting period, are dead or disqualified or removed from roll
 
-(1) The Chief Registrar must supply the Returning Officer with the roll identifier number of every elector who is on the referendum roll or the supplementary referendum roll but who, at the commencement of the voting period, falls into a category described in subsections (2) to (4).
+(1) The Electoral Commission must supply the Returning Officer with the roll identifier number of every elector who is on the referendum roll or the supplementary referendum roll but who, at the commencement of the voting period, falls into a category described in subsections (2) to (4).
 
 (2) The first category is every elector—
 
@@ -553,10 +602,10 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 - (a) [section 95B](../1993/87-electoral-act-1993.md#DLM309111) or [section 96](../1993/87-electoral-act-1993.md#DLM309117) or [section 97](../1993/87-electoral-act-1993.md#DLM309120) of the Electoral Act 1993; or
 - (b) [section 20(3)](#DLM74589).
 
-(5) The Chief Registrar must supply the roll identifier number—
+(5) The Electoral Commission must supply the roll identifier number—
 
 - (a) in electronic form; and
-- (b) as soon as practicable after the Chief Registrar ascertains it, and before the end of the voting period.
+- (b) as soon as practicable after the Electoral Commission ascertains it, and before the end of the voting period.
 
 (6) The Returning Officer must make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the elector is dead, disqualified, or removed from a roll.
 
@@ -564,7 +613,10 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1): amended, on 1 July 2012, by [section 60(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 26(2)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 26(5): amended, on 1 July 2012, by [section 60(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 26(5)(b): amended, on 1 July 2012, by [section 60(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -577,19 +629,25 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 (2) Every person who has a copy of the referendum roll or the supplementary referendum roll must, as soon as practicable after the declaration of the result of the referendum under [section 49](#DLM74634),—
 
 - (a) erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any copy of the whole or any part of the referendum roll and the supplementary referendum roll and any mark made under any of [sections 26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618); and
-- (b) make a declaration to the Chief Registrar in the prescribed form that he or she has complied with paragraph (a).
+- (b) make a declaration to the Electoral Commission in the prescribed form that he or she has complied with paragraph (a).
 
 (3) Subsection (2) does not apply to the Returning Officer acting under [section 50(1)(b)](#DLM74635) or to the Clerk of the House acting under [section 50(2)](#DLM74635).
 
 1997 No 13 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 27(2)(b): amended, on 1 July 2012, by [section 60(8)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
 <a id="DLM74600"></a>
 
 #### 28 Supply and protection of information used for any official publicity campaign
 
-(1) At the request in writing of the panel, the Chief Registrar must supply to the panel in electronic form the information described in subsection (2).
+(1) At the request in writing of the panel, the Electoral Commission must supply to the panel in electronic form the information described in subsection (2).
 
-(2) The information is a list of every person whose name appears on the referendum roll or supplementary referendum roll, except any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act, that shows the following details for each person listed:
+(2) The information is a list of every person whose name appears on the referendum roll or supplementary referendum roll, except any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act, that shows the following details for each person listed:
 
 - (a) full name:
 - (b) postal address:
@@ -600,14 +658,23 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 (4) As soon as practicable after the conclusion of the official publicity campaign, the panel must—
 
 - (a) erase from any electronic storage medium held by the panel, and delete from any electronic system used by the panel, any information supplied under subsection (1); and
-- (b) make a declaration to the Chief Registrar in the prescribed form that it has complied with paragraph (a).
+- (b) make a declaration to the Electoral Commission in the prescribed form that it has complied with paragraph (a).
 
 (5) As soon as practicable after completing every task for which information was supplied under subsection (3), the person must—
 
 - (a) erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any information supplied under subsection (3); and
-- (b) make a declaration to the Chief Registrar in the prescribed form that the person has complied with paragraph (a).
+- (b) make a declaration to the Electoral Commission in the prescribed form that the person has complied with paragraph (a).
 
 1997 No 13 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 1 July 2012, by [section 60(8)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(2): amended, on 1 July 2012, by [section 60(8)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(4)(b): amended, on 1 July 2012, by [section 60(8)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(5)(b): amended, on 1 July 2012, by [section 60(8)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74601"></a>
 
@@ -694,9 +761,15 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 
 - (a) post the elector 1 voting paper addressed to the elector at his or her current postal address; and
 - (b) make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the Returning Officer posted a replacement voting paper to the elector; and
-- (c) provide the Chief Registrar with the name, date of birth, and current postal address of the elector, if the current postal address is different from the postal address shown on the Returning Officer's copy of the roll.
+- (c) provide the Electoral Commission with the name, date of birth, and current postal address of the elector, if the current postal address is different from the postal address shown on the Returning Officer's copy of the roll.
 
 1997 No 13 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(3)(c): amended, on 1 July 2012, by [section 60(8)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74609"></a>
 
@@ -1028,12 +1101,18 @@ When all the voting papers returned in accordance with [section 40](#DLM74615) h
 - (b) published or broadcast by—
   - (i) the panel; or
   - (ii) the Returning Officer; or
-  - (iii) the Chief Registrar; and
+  - (iii) the Electoral Commission; and
 - (c) containing a statement or symbol indicating that the advertisement has been authorised by one of those persons.
 
 (2) This section does not apply to the publication or broadcast of any news or comments relating to any aspect of a referendum.
 
 (3) A person who publishes or broadcasts an advertisement relating to any aspect of a referendum must include in the advertisement a statement setting out the true name of the person who commissioned it and that person's postal address.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(b)(iii): amended, on 1 July 2012, by [section 60(8)(j)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74638"></a>
 
@@ -1077,11 +1156,17 @@ The person complained of is a respondent to the application if the person is—
 
 - (a) the Returning Officer; or
 - (b) a person employed or engaged under [section 9](#DLM74574); or
-- (c) the Chief Registrar; or
+- (c) the Electoral Commission; or
 - (d) an employee of New Zealand Post Limited; or
 - (e) a person acting under a delegation under [section 11](#DLM74576).
 
 1993 No 101 [s 48(2)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(c): amended, on 1 July 2012, by [section 60(8)(k)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 ### Making of application
 
@@ -1190,7 +1275,7 @@ At the end of a hearing, the court must do one of the following:
 
 - (a) the Returning Officer:
 - (b) any person employed or engaged under [section 9](#DLM74574):
-- (c) the Chief Registrar:
+- (c) the Electoral Commission:
 - (d) any employee of New Zealand Post Limited:
 - (e) any person acting under a delegation under [section 11](#DLM74576).
 
@@ -1199,6 +1284,12 @@ At the end of a hearing, the court must do one of the following:
 (3) Every person who commits an offence against this section is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
 1997 No 13 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1)(c): amended, on 1 July 2012, by [section 60(8)(l)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM74657"></a>
 
@@ -1853,7 +1944,7 @@ In the matter of a referendum held on \[*date*\] on \[*describe proposal or ques
 
 ### 1 General
 
-This is a reprint of the Referenda (Postal Voting) Act 2000. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Referenda (Postal Voting) Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1893,6 +1984,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 60](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699)
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
