@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 17 December 1982
 
@@ -178,39 +178,39 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **enactment**: amended, on 19 December 1989, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 - Section 2(1) **local authority**: inserted, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 2(1) **member**: inserted, on 1 April 1987, by [section 2(1)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 2(1) **official information** paragraph (c): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **official information** paragraph (c): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **official information** paragraph (c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2(1) **official information** paragraph (d): substituted, on 1 April 1987, by [section 2(2)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 2(1) **official information** paragraph (d): replaced, on 1 April 1987, by [section 2(2)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(2) **official information** paragraph (d): amended, on 1 January 1990, pursuant to [section 49(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **official information** paragraph (e)(ii): amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 2(1) **official information** paragraph (e)(ii): amended, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
-- Section 2(1) **official information** paragraph (e)(iii): added, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
-- Section 2(1) **official information** paragraph (g): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) **official information** paragraph (e)(iii): inserted, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+- Section 2(1) **official information** paragraph (g): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **official information** paragraph (g): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **official information** paragraph (h): amended, on 1 April 1987, by [section 2(3)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 2(1) **official information** paragraph (i): added, on 1 April 1987, by [section 2(4)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 2(1) **official information** paragraph (i): inserted, on 1 April 1987, by [section 2(4)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **official information** paragraph (i): amended, on 1 July 1993, by [section 2(1)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
-- Section 2(1) **official information** paragraph (j): added, on 1 July 1993, by [section 2(2)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
-- Section 2(1) **official information** paragraph (k): added, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
-- Section 2(1) **official information** paragraph (l): added, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
+- Section 2(1) **official information** paragraph (j): inserted, on 1 July 1993, by [section 2(2)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(1) **official information** paragraph (k): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 2(1) **official information** paragraph (l): inserted, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(1) **official information** paragraph (l)(i): amended, on 23 March 2010, by [section 16(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 2(1) **organisation** paragraph (a): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **organisation** paragraph (a): amended, on 1 July 2000, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
-- Section 2(1) **permanent resident of New Zealand**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **prohibited immigrant**: repealed, on 1 November 1987, by [section 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (1987 No 74).
 - Section 2(1) **State enterprise**: inserted, on 10 April 1992, by section 2(1) of the Official Information Amendment Act 1992 (1992 No 24).
 - Section 2(1) **subsidiary**: repealed, on 1 April 1987, by section 2(5) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 2(1) **working day**: added, on 1 April 1987, by [section 2(5)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 2(1A): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **working day**: inserted, on 1 April 1987, by [section 2(5)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 2(1A): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(3): amended, on 12 December 1983, by section 2 of the Official Information Amendment Act 1983 (1983 No 83).
-- Section 2(4): substituted, on 1 July 1993, by [section 2(3)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(4): replaced, on 1 July 1993, by [section 2(3)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 2(4A): inserted, on 1 July 1993, by [section 2(3)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 2(6)(ba): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(6)(e): amended, on 1 August 2005, by [section 35(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
-- Section 2(6)(f): added, on 1 August 2005, by [section 35(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
+- Section 2(6)(f): inserted, on 1 August 2005, by [section 35(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(6)(f): amended, on 23 March 2010, by [section 16(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 2(6)(g): added, on 1 August 2005, by [section 35(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
+- Section 2(6)(g): inserted, on 1 August 2005, by [section 35(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 
 </details>
 
@@ -267,8 +267,8 @@ Good reason for withholding official information exists, for the purpose of [sec
 
 <details><summary>Amendment history</summary>
 
-- Section 6(d): substituted, on 1 April 1987, by [section 3](../1987/8-official-information-amendment-act-1987.md#DLM101327) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 6(e): added, on 1 April 1987, by [section 3](../1987/8-official-information-amendment-act-1987.md#DLM101327) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 6(d): replaced, on 1 April 1987, by [section 3](../1987/8-official-information-amendment-act-1987.md#DLM101327) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 6(e): inserted, on 1 April 1987, by [section 3](../1987/8-official-information-amendment-act-1987.md#DLM101327) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -337,12 +337,12 @@ Good reason for withholding information exists, for the purpose of [section 5](#
 <details><summary>Amendment history</summary>
 
 - Section 9(2): amended, on 1 April 1987, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2)(b): substituted, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(b): replaced, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(ba): inserted, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(g)(i): amended, on 1 April 1987, by [section 5(2)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(g)(ii): amended, on 1 April 1987, by [section 5(3)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2)(i): substituted, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2)(j): substituted, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(i): replaced, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(j): replaced, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -407,7 +407,7 @@ may request a department or Minister of the Crown or organisation to make availa
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): substituted, on 1 April 1987, by [section 6](../1987/8-official-information-amendment-act-1987.md#DLM101330) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 12(1): replaced, on 1 April 1987, by [section 6](../1987/8-official-information-amendment-act-1987.md#DLM101330) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 12(1A): inserted, on 1 July 1993, by [section 3](../1993/36-official-information-amendment-act-1993.md#DLM299188) of the Official Information Amendment Act 1993 (1993 No 36).
 
 </details>
@@ -446,7 +446,7 @@ the department or Minister of the Crown or organisation to which the request is 
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 14: replaced, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 
 </details>
 
@@ -471,7 +471,7 @@ the department or Minister of the Crown or organisation to which the request is 
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 1 April 1987, by [section 8(1)](../1987/8-official-information-amendment-act-1987.md#DLM101333) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 15: replaced, on 1 April 1987, by [section 8(1)](../1987/8-official-information-amendment-act-1987.md#DLM101333) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 15(1): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(1A): inserted, on 1 December 1989, by [section 2](../1989/122-official-information-amendment-act-1989.md#DLM194217) of the Official Information Amendment Act 1989 (1989 No 122).
 - Section 15(4): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
@@ -665,7 +665,7 @@ Where a request made in accordance with [section 12](#DLM65382) is refused, the 
 
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 1 December 1989, by [section 3(1)](../1989/122-official-information-amendment-act-1989.md#DLM194218) of the Official Information Amendment Act 1989 (1989 No 122).
+- Section 20: replaced, on 1 December 1989, by [section 3(1)](../1989/122-official-information-amendment-act-1989.md#DLM194218) of the Official Information Amendment Act 1989 (1989 No 122).
 - Section 20(1): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 20(2): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 20(2A): inserted, on 22 October 2003, by [section 4](../2003/90-official-information-amendment-act-2003.md#DLM218147) of the Official Information Amendment Act 2003 (2003 No 90).
@@ -694,7 +694,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 <details><summary>Amendment history</summary>
 
-- Section 21(2): substituted, on 1 April 1987, by [section 12](../1987/8-official-information-amendment-act-1987.md#DLM101338) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 21(2): replaced, on 1 April 1987, by [section 12](../1987/8-official-information-amendment-act-1987.md#DLM101338) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -734,8 +734,8 @@ has a right to and shall, on request made under this subsection, be given access
 - Section 22(1): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 22(3): amended, on 1 April 1987, by [section 9(2)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 22(4): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 22(5)(b): substituted, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 22(6): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 22(5)(b): replaced, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 22(6): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -796,8 +796,8 @@ has a right to and shall, on request made under this subsection, be given access
 - Section 23(2A): inserted, on 1 July 1993, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 23(2B): inserted, on 1 July 1993, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 23(3): amended, on 1 April 1987, by [section 9(2)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 23(5): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 23(6): added, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 23(5): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 23(6): inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -833,9 +833,9 @@ has a right to and shall, on request made under this subsection, be given access
 <details><summary>Amendment history</summary>
 
 - Section 24(1): amended, on 1 July 1993, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1993 (1993 No 36).
-- Section 24(2): substituted, on 1 July 1993, by [section 5(2)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 24(2): replaced, on 1 July 1993, by [section 5(2)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 24(3A): inserted, on 1 April 1987, by [section 13](../1987/8-official-information-amendment-act-1987.md#DLM101339) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 24(5): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 24(5): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -901,12 +901,12 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
 
 <details><summary>Amendment history</summary>
 
-- Section 27(1)(a): substituted, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 27(1)(a): replaced, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 27(1)(d): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 27(1)(e): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 27(1)(f): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 27(1A): inserted, on 1 April 1987, by [section 15(2)](../1987/8-official-information-amendment-act-1987.md#DLM101342) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 27(2): substituted, on 1 July 1993, by [section 7(2)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Act 1993 (1993 No 36).
+- Section 27(2): replaced, on 1 July 1993, by [section 7(2)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Act 1993 (1993 No 36).
 
 </details>
 
@@ -939,9 +939,9 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
 
 <details><summary>Amendment history</summary>
 
-- Section 28: substituted, on 1 April 1987, by [section 16(1)](../1987/8-official-information-amendment-act-1987.md#DLM101343) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 28: replaced, on 1 April 1987, by [section 16(1)](../1987/8-official-information-amendment-act-1987.md#DLM101343) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 28(2): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 28(3): substituted, on 22 October 2003, by [section 5](../2003/90-official-information-amendment-act-2003.md#DLM218148) of the Official Information Amendment Act 2003 (2003 No 90).
+- Section 28(3): replaced, on 22 October 2003, by [section 5](../2003/90-official-information-amendment-act-2003.md#DLM218148) of the Official Information Amendment Act 2003 (2003 No 90).
 - Section 28(3A): inserted, on 22 October 2003, by [section 5](../2003/90-official-information-amendment-act-2003.md#DLM218148) of the Official Information Amendment Act 2003 (2003 No 90).
 
 </details>
@@ -1077,7 +1077,7 @@ an Ombudsman shall not recommend that the information be made available, but may
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 1 April 1987, by [section 18](../1987/8-official-information-amendment-act-1987.md#DLM101345) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 32: replaced, on 1 April 1987, by [section 18](../1987/8-official-information-amendment-act-1987.md#DLM101345) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -1197,8 +1197,8 @@ unless a complaint made by that person in respect of that decision has first bee
 
 - Section 35(1A): inserted, on 1 April 1987, by [section 17(2)](../1987/8-official-information-amendment-act-1987.md#DLM101344) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 35(4): amended, on 1 April 1987, by [section 19(1)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 35(7): added, on 1 April 1987, by [section 19(2)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 35(8): added, on 1 April 1987, by [section 19(2)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 35(7): inserted, on 1 April 1987, by [section 19(2)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 35(8): inserted, on 1 April 1987, by [section 19(2)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -1340,7 +1340,7 @@ The Ministry of Justice may, for the purpose of assisting any other department o
 
 <details><summary>Amendment history</summary>
 
-- Section 46: substituted, on 1 December 1989, by [section 4](../1989/122-official-information-amendment-act-1989.md#DLM194219) of the Official Information Act 1989 (1989 No 122).
+- Section 46: replaced, on 1 December 1989, by [section 4](../1989/122-official-information-amendment-act-1989.md#DLM194219) of the Official Information Act 1989 (1989 No 122).
 - Section 46 heading: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 46: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -1377,7 +1377,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 48: substituted, on 1 April 1987, by [section 21](../1987/8-official-information-amendment-act-1987.md#DLM101348) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 48: replaced, on 1 April 1987, by [section 21](../1987/8-official-information-amendment-act-1987.md#DLM101348) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -1429,7 +1429,7 @@ The Official Secrets Act 1951 is hereby repealed.
 <details><summary>Amendment history</summary>
 
 - Section 52(1): amended, on 1 April 1987, by [section 22](../1987/8-official-information-amendment-act-1987.md#DLM101349) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 52(2)(a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 52(2)(a): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 52(3)(b): amended, on 19 December 1989, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 43).
 
 </details>
@@ -1463,7 +1463,7 @@ As from the close of 30 June 1988—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: substituted, on 1 April 1987, by [section 23(1)](../1987/8-official-information-amendment-act-1987.md#DLM101350) of the Official Information Amendment Act 1987 (1987 No 8).
+- Schedule 1: replaced, on 1 April 1987, by [section 23(1)](../1987/8-official-information-amendment-act-1987.md#DLM101350) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -1472,8 +1472,6 @@ Abortion Supervisory Committee
 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002)
 
 Airways Corporation of New Zealand Limited
-
-Alcohol Advisory Council of New Zealand
 
 Animal Control Products Limited
 
@@ -1520,8 +1518,6 @@ Landcorp Farming Limited
 Law Commission
 
 Māori Television Service and every subsidiary of the Māori Television Service (if any)
-
-Mental Health Commission
 
 Meteorological Service of New Zealand Limited
 
@@ -1609,7 +1605,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Air New Zealand Limited: repealed, on 12 May 1989, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966): repealed, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in section 6 of the Local Government Act 2002): inserted, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
-- Schedule 1 Alcohol Advisory Council of New Zealand: inserted, on 20 August 2000, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
+- Schedule 1 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Alcoholic Liquor Advisory Council: repealed, on 20 August 2000, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
 - Schedule 1 Animal Control Products Limited: inserted, on 1 July 1992, by [section 19](../1991/36-animal-control-products-limited-act-1991.md#DLM229571) of the Animal Control Products Limited Act 1991 (1991 No 36).
 - Schedule 1 Apple and Pear Prices Authority: repealed, on 1 April 2000, by section 27(2) of the Apple and Pear Industry Restructuring Act 1999 (1999 No 96).
@@ -1673,7 +1669,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Maternal Deaths Assessment Committee: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Meat Export Prices Committee: repealed, on 12 December 1989, by section 12(1)(d) of the Meat Export Control Amendment Act 1989 (1989 No 132).
 - Schedule 1 Medical Research Council of New Zealand: repealed, on 1 October 1990, by [section 58(2)](../1990/68-health-research-council-act-1990.md#DLM213348) of the Health Research Council Act 1990 (1990 No 68).
-- Schedule 1 Mental Health Commission: inserted, on 1 April 1998, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) of the Mental Health Commission Act 1998 (1998 No 5).
+- Schedule 1 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 4](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165478) of the State-Owned Enterprises Order 1992 (SR 1992/181).
 - Schedule 1 National Council of Adult Education: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 National Housing Commission: repealed, on 1 April 1988, by [section 14(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) of the Finance Act 1987 (1987 No 200).
@@ -1734,7 +1730,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Public Trust: inserted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Public Trust Office Investment Board: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 The Radio Company Limited: repealed, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
-- Schedule 1 Radio New Zealand Limited: substituted, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
+- Schedule 1 Radio New Zealand Limited: replaced, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
 - Schedule 1 Raspberry Marketing Council: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Raspberry Marketing Export Authority: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
@@ -1845,7 +1841,7 @@ Winston Churchill Memorial Trust Board
 
 ### 1 General
 
-This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1885,6 +1881,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Mental Health Commission Amendment Act 2012 (2012 No 42): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
