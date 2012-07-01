@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 28 September 1993
 
@@ -4224,13 +4224,25 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 #### 198 Appointment of partnership
 
-(1) A partnership may be appointed by the firm name to be the auditor of a company if all or some of the partners are persons who are qualified to be appointed as auditors of the company.
+(1) A partnership may be appointed by the firm name to be the auditor of a company if,—
 
-(2) The appointment of a partnership by the firm name to be the auditor of a company is deemed, notwithstanding [section 199](#DLM320887), to be the appointment of all the persons who are partners in the firm from time to time.
+- (a) in the case of a company that is an issuer, the partnership is a registered audit firm:
+- (b) in any other case, all or some of the partners are persons who are qualified to be appointed as auditors of the company.
 
-(3) Where a partnership that includes persons who are not qualified to be appointed as auditors of a company is appointed as auditor of a company, the persons who are not qualified to be appointed as auditors must not act as auditors of the company.
+(2) The appointment of a partnership by the firm name to be the auditor of a company is deemed, despite [section 199](#DLM320887), to be the appointment of,—
 
-1955 No 63 s 163(2)
+- (a) in the case of a company that is an issuer, all the partners in the firm, from time to time, who are licensed auditors:
+- (b) in any other case, all the partners in the firm from time to time.
+
+(3) If a partnership that includes persons who are not qualified to be appointed as auditors of a company is appointed as auditor of a company, the persons who are not qualified to be appointed as auditors must not act as auditors of the company.
+
+(4) In this section and [section 199](#DLM320887), **issuer**, **registered audit firm**, and **licensed auditor** have the same meanings as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 198: replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
 
 <a id="DLM320887"></a>
 
@@ -4239,6 +4251,7 @@ The fees and expenses of an auditor of a company shall be fixed,—
 (1) A person must not be appointed or act as an auditor of a company unless—
 
 - (a) the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
+- (ab) the person is a licensed auditor; or
 - (b) *\[Repealed\]*
 - (c) the person is a member, fellow, or associate of an association of accountants constituted outside New Zealand where—
   - (i) the association is, by notice in the *Gazette*, approved for the time being for the purposes of this section by the Registrar; and
@@ -4246,6 +4259,8 @@ The fees and expenses of an auditor of a company shall be fixed,—
 - (d) the person, not being a person to whom paragraph (c) applies, is—
   - (i) eligible to act as an auditor in a country, State, or territory outside New Zealand; and
   - (ii) approved for the time being for the purposes of this section by the Registrar by notice in the *Gazette*.
+
+(1A) However, if the company is an issuer, a person must not be appointed or act as an auditor of the company unless he or she is a licensed auditor.
 
 (2) None of the following persons may be appointed or act as auditor of a company:
 
@@ -4262,7 +4277,9 @@ The fees and expenses of an auditor of a company shall be fixed,—
 - Section 199(1): substituted, on 16 September 1996, by section 4(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
 - Section 199(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 199(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 199(1)(ab): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 199(1)(b): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 199(1A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
 
@@ -13952,7 +13969,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13996,6 +14013,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Companies Amendment Act 2012](../2012/7-companies-amendment-act-2012.md#DLM4013902) (2012 No 7)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
