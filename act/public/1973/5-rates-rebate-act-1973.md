@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 13 June 1973
 
@@ -146,8 +146,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) so much of the rates payable for that rating year in respect of the property as represents—
   - (i) two-thirds of the amount by which those rates exceed $160, reduced by
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $23,240, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
-- (b) $580,—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $23,650, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+- (b) $590,—
 
 whichever amount is the less.
 
@@ -160,11 +160,11 @@ whichever amount is the less.
 - Section 3(1): replaced, on 1 April 1979, by [section 3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(1)(a)(i): amended, on 6 May 1982, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended, on 1 July 2011, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/98-rates-rebate-specified-amounts-order-2011.md) of the Rates Rebate (Specified Amounts) Order 2011 (SR 2011/98).
+- Section 3(1)(a)(ii): amended (not applying to a determination of a ratepayer’s entitlement to a rebate for a rating year ending on or before the commencement of the Rates Rebate (Specified Amounts) Order 2012 and the amount (if any) of that rebate), on 1 July 2012, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/103-rates-rebate-specified-amounts-order-2012.md) of the Rates Rebate (Specified Amounts) Order 2012 (SR 2012/103).
 - Section 3(1)(a)(ii): amended, on 1 July 2006, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) of the Rates Rebate Order 2006 (SR 2006/60).
 - Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1)(a)(ii): amended, on 1 July 1994, by [section 3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 3(1)(b): amended, on 1 July 2011, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/98-rates-rebate-specified-amounts-order-2011.md) of the Rates Rebate (Specified Amounts) Order 2011 (SR 2011/98).
+- Section 3(1)(b): amended (not applying to a determination of a ratepayer’s entitlement to a rebate for a rating year ending on or before the commencement of the Rates Rebate (Specified Amounts) Order 2012 and the amount (if any) of that rebate), on 1 July 2012, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/103-rates-rebate-specified-amounts-order-2012.md) of the Rates Rebate (Specified Amounts) Order 2012 (SR 2012/103).
 - Section 3(1A): replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
@@ -436,47 +436,11 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 </details>
 
-**Rates Rebate (Specified Amounts) Order 2011**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 11th day of April 2011
-
-Present: <br>His Excellency the Governor-General in Council
-
-Pursuant to section 3(2) of the Rates Rebate Act 1973, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-<a id="DLM4380404"></a>
-
-#### 1 Title
-
-This order is the [Rates Rebate (Specified Amounts) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/98-rates-rebate-specified-amounts-order-2011.md).
-
-<a id="DLM4380405"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 July 2011.
-
-<a id="DLM4380408"></a>
-
-#### 5 Savings
-
-A ratepayer's entitlement to a rebate for a rating year ending on or before the commencement of this order, and the amount (if any) of that rebate, must be determined as if this order had not been made.
-
-Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 14 April 2011.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Rates Rebate Act 1973. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rates Rebate Act 1973. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -488,7 +452,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -517,7 +481,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Rates Rebate (Specified Amounts) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/98-rates-rebate-specified-amounts-order-2011.md) (SR 2011/98)
+[Rates Rebate (Specified Amounts) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/103-rates-rebate-specified-amounts-order-2012.md) (SR 2012/103)
 
 [Rates Rebate Amendment Act 2010](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043800) (2010 No 81)
 
