@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2012-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 28 August 2007
 
@@ -111,7 +111,7 @@ In this Act, unless the context otherwise requires,—
 
 **registering authority** includes the following Commission and officers, and also includes any officer acting on behalf of the following Commission and officers:
 
-- (a) the Charities Commission under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+- (a) the chief executive under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (b) the Registrar of Incorporated Societies under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (c) the Registrar of Industrial and Provident Societies under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
 - (d) the Registrar of Friendly Societies and Credit Unions under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
@@ -126,6 +126,12 @@ In this Act, unless the context otherwise requires,—
 **Sports Minister** means the Minister responsible for the administration of the [Sport and Recreation New Zealand Act 2002](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157116)
 
 **ticket to a major event activity** means a ticket authorised by the major event organiser that permits entry to a major event activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **registering authority** paragraph (a): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM413039"></a>
 
@@ -1673,7 +1679,7 @@ Olympic Gold
 
 ### 1 General
 
-This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Major Events Management Act 2007 as at 7 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1685,7 +1691,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1713,6 +1719,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
 
 [Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416500) (SR 2012/80)
 
