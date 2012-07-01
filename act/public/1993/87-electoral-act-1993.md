@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 17 August 1993
 
@@ -86,8 +86,6 @@ This Act may be cited as the Electoral Act 1993.
 **census** means the census of population and dwellings carried out by the Department of Statistics pursuant to the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
 **Chief Electoral Officer** means the Chief Electoral Officer appointed under this Act; and includes any person authorised to exercise the powers, duties, and functions of the Chief Electoral Officer
-
-**Chief Registrar** means the Chief Registrar of Electors holding office under [section 21](#DLM308173); and includes his or her deputy
 
 **component party** means, in relation to a registered political party (in this definition called the **registered party**) or in relation to a political party that is applying for registration (in this definition called the **applicant party**),—
 
@@ -175,8 +173,6 @@ This Act may be cited as the Electoral Act 1993.
 **meshblock** means statistical meshblock
 
 **Minister** means the Minister of Justice
-
-**New Zealand Post** or **New Zealand Post Limited** means the company called New Zealand Post Limited, which is incorporated under the Companies Act 1955 pursuant to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376); and includes that company on its reregistration under the [Companies Act 1993](105-companies-act-1993.md#DLM319569)
 
 **nomination day**, in relation to any election, means the day appointed in the writ for that election as the latest day for the nomination of candidates
 
@@ -288,6 +284,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **anonymous**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **candidate**: substituted, on 1 January 2011, by [section 4(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **candidate advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 52(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **Clerk of the Writs**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **component party**: inserted, on 6 December 1995, by [section 2(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 3(1) **corrupt practice**: substituted, on 20 December 2007, by [section 4(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
@@ -313,7 +310,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **Maori electoral population** paragraph (a): substituted, on 28 February 2002, by [section 3(5)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **mental institution**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 3(1) **New Zealand Post** or **New Zealand Post Limited**: amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 3(1) **New Zealand Post** or **New Zealand Post Limited**: repealed, on 1 July 2012, by [section 49](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367675) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **party**: substituted, on 1 January 2011, by [section 4(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party secretary**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -353,7 +350,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 (2) None of the following are election advertisements:
 
 - (a) an advertisement that—
-  - (i) is published, or caused or permitted to be published, by the Electoral Commission, the Chief Registrar of Electors, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand; and
+  - (i) is published, or caused or permitted to be published, by the Electoral Commission or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand; and
   - (ii) relates to electoral matters or the conduct of any general election or by-election; and
   - (iii) contains either—
     - (A) a statement indicating that the advertisement has been authorised by that officer or agency; or
@@ -407,6 +404,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 <details><summary>Amendment history</summary>
 
 - Section 3A: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3A(2)(a)(i): amended, on 1 July 2012, by [section 52(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -753,7 +751,7 @@ The provisions of [Schedule 1](#DLM310834) apply to the Electoral Commission and
 
 The functions of the Electoral Commission are to—
 
-- (a) carry the provisions of this Act (except those of [Part 5](#DLM308817)) into effect:
+- (a) carry the provisions of this Act into effect:
 - (b) carry out duties in relation to parliamentary election programmes that are prescribed by [Part 6](../1989/25-broadcasting-act-1989.md#DLM158148) of the Broadcasting Act 1989:
 - (c) promote public awareness of electoral matters by means of the conduct of education and information programmes or by other means:
 - (d) consider and report to the Minister or to the House of Representatives on electoral matters referred to the Electoral Commission by the Minister or the House of Representatives:
@@ -763,6 +761,7 @@ The functions of the Electoral Commission are to—
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 1 October 2010, by [section 7](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469741) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 5(a): amended, on 1 July 2012, by [section 28](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367639) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -834,23 +833,53 @@ The Electoral Commission must act independently in performing its statutory func
 
 <a id="DLM308126"></a>
 
-#### 9 Electoral Commission may delegate functions, duties, or powers to non-employees
+#### 9 Electoral Commission may delegate functions or powers to electoral officials engaged by Commission
 
-(1) The Electoral Commission's board may under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 delegate any of the Commission's functions or powers, either generally or specifically, not only to any person or persons listed in section 73(1) of the Crown Entities Act 2004, but also to any electoral official who is engaged by (rather than employed by) the Electoral Commission.
+(1) The Electoral Commission's board may under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 delegate any of the Commission's functions or powers, either generally or specifically, not only to any person or persons listed in section 73(1) of the Crown Entities Act 2004, but also to any electoral official who is engaged (rather than employed) by the Commission.
 
-(2) The electoral official may (without limiting the definition of that term in [section 3(1)](#DLM307525)) be a person of one of the following kinds that the Electoral Commission engages for the purpose of assisting with the performance of its functions:
+(2) The functions or powers delegated may (without limitation) be or include either or both of the following:
+
+- (a) the Commission's power under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 to delegate particular functions or powers of the Commission:
+- (b) all or any of the Commission's functions or powers that relate to registration of electors.
+
+(3) The electoral official may (without limiting the definition of that term in [section 3(1)](#DLM307525)) be a person of one of the following kinds that the Electoral Commission engages for the purpose of assisting with the performance of its functions:
 
 - (a) a body corporate:
 - (b) an individual who holds an office in, or is employed by, a body corporate.
 
-(3) The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), including in particular [sections 74](../2004/115-crown-entities-act-2004.md#DLM330309) (powers of delegate), [75](../2004/115-crown-entities-act-2004.md#DLM330310) (effect of delegation), and [76](../2004/115-crown-entities-act-2004.md#DLM330311) (revocations), apply in respect of a delegation by virtue of this section to any electoral official who is engaged (rather than employed) by the Electoral Commission as if it were a delegation under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 to any person or persons listed in section 73(1) of the Crown Entities Act 2004.
+(4) For the purposes of this section, the Commission's functions or powers that relate to registration of electors include, without limitation, its functions or powers under (or under any regulations under) [Part 5](#DLM308817) of this Act, and also its functions or powers under (or under any regulations under) the following Acts:
+
+- (a) [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359):
+- (b) [Citizens Initiated Referenda Act 1993](101-citizens-initiated-referenda-act-1993.md#DLM317192):
+- (c) [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121):
+- (d) [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098):
+- (e) [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
+- (f) [Referenda (Postal Voting) Act 2000](../2000/48-referenda-postal-voting-act-2000.md#DLM73880).
+
+(5) The provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), including in particular [sections 74](../2004/115-crown-entities-act-2004.md#DLM330309) (powers of delegate), [75](../2004/115-crown-entities-act-2004.md#DLM330310) (effect of delegation), and [76](../2004/115-crown-entities-act-2004.md#DLM330311) (revocations), apply in respect of a delegation by virtue of this section to any electoral official who is engaged (rather than employed) by the Electoral Commission as if it were a delegation under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 to any person or persons listed in section 73(1) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 1 October 2010, by [section 7](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469741) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 9(1): amended (with effect on 1 October 2010), on 17 August 2011, by [section 6(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367619) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 9(2): added (with effect on 1 October 2010), on 17 August 2011, by [section 6(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367619) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 9(3): added (with effect on 1 October 2010), on 17 August 2011, by [section 6(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367619) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 9: replaced, on 1 July 2012, by [section 29](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367640) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
+<a id="DLM4558604"></a>
+
+#### 9A Ownership of intellectual property developed by delegates of functions or powers
+
+(1) Any intellectual property of any kind in, or in respect of, any matter or thing belongs to the Crown if it is devised or developed (entirely or mainly) after 30 June 2012 by or on behalf of an electoral official to whom or to which all or any of the Commission's functions or powers that relate to registration of electors have been delegated under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 (alone, or in conjunction with [section 9](#DLM308126) of this Act) and—
+
+- (a) in the exercise or performance by or on behalf of that official of those delegated functions or powers; or
+- (b) entirely or mainly by or through the use of public money appropriated by Parliament to facilitate the exercise or performance of those delegated functions or powers.
+
+(2) However, the Crown acting by and through the Minister of Finance may grant to any person a licence in respect of, or transfer to any person all or any ownership of, all or any of that intellectual property.
+
+(3) This section applies despite any contrary instrument or law.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 1 July 2012, by [section 29](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367640) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -1147,72 +1176,63 @@ A delegation under [section 20C](#DLM308168) may be revoked at will by—
 
 #### 21 Chief Registrar of Electors
 
-(1) There shall be a Chief Registrar of Electors who shall be the person exercising the powers, duties, and functions for the time being of the Chief Executive of New Zealand Post Limited.
-
-(2) The Chief Registrar shall, under the direction of the responsible Minister, be charged with the duty of carrying [Part 5](#DLM308817) into effect and to that end the Chief Registrar may, both in that capacity and in the capacity of the Chief Executive of New Zealand Post Limited, provide such computer and other services and such facilities as the Chief Registrar thinks necessary.
-
-(2A) Without limiting the duty imposed by subsection (2), the Chief Registrar must take all reasonable steps to ensure the accuracy of information held on the electoral roll.
-
-(3) The Chief Registrar may from time to time appoint an officer or employee of New Zealand Post Limited to be the Deputy Chief Registrar of Electors, who, subject to the control of the Chief Registrar, shall have and may exercise all the functions, duties, and powers of the Chief Registrar.
-
-(4) The Chief Registrar may from time to time, either generally or particularly, by writing signed by the Chief Registrar, delegate to any officer or employee of New Zealand Post Limited all or any of the Chief Registrar’s powers, except this power of delegation.
-
-(5) Subject to any general or special directions given or conditions imposed from time to time by the Chief Registrar, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on that officer or employee directly by this Act and not by delegation.
-
-(6) Every officer or employee purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
-
-(7) Any delegation under this section may be made to any specified officer or employee or to officers or employees of a specified class, or to the holder or holders for the time being of a specified office or class of offices.
-
-(8) Any delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Chief Registrar.
-
-(9) Any delegation under this section shall until revoked continue in force according to its tenor, notwithstanding that the Chief Registrar by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of the Chief Registrar.
-
-1956 No 107 s 7A; 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
-
 <details><summary>Amendment history</summary>
 
-- Section 21(2): amended, on 1 July 1995, pursuant to [section 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 21(2A): inserted, on 28 February 2002, by [section 7](../2002/1-electoral-amendment-act-2002.md#DLM130212) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 21: repealed, on 1 July 2012, by [section 30](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367643) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM308175"></a>
 
 #### 22 Registrar of Electors
 
-(1) There shall be for each electoral district a Registrar of Electors to be appointed by the Chief Registrar.
+(1) Each electoral district must have a Registrar of Electors to be appointed by the Electoral Commission.
 
-(2) Every Registrar shall be an employee of New Zealand Post Limited appointed by name or as the holder for the time being of any specified office and shall, subject to subsection (3), be stationed at an office occupied by New Zealand Post Limited within the electoral district of which he or she is Registrar.
+(2) Every Registrar—
 
-(3) Where, in the opinion of the Chief Registrar,—
+- (a) must be an individual who is an electoral official (as defined in [section 3(1)](#DLM307525)); and
+- (b) may, but need not, hold an office in, or be an employee of, a body corporate to which all or any of the Commission's functions or powers that relate to registration of electors have been delegated; and
+- (c) must, subject to subsection (3), be stationed at an office within the electoral district of which he or she is Registrar.
 
-- (a) there is no suitable office occupied by New Zealand Post Limited in an electoral district; or
-- (b) an officer more suitable for appointment is stationed at an office occupied by New Zealand Post Limited in an adjoining district; or
-- (c) it appears to be in the public interest to do so,—
+(3) The Electoral Commission may appoint as the Registrar for an electoral district a person stationed at an office occupied by the Electoral Commission, by the electoral official, or by the body corporate in or by which the electoral official holds an office or is employed, and in an adjoining electoral district if, in the Electoral Commission's opinion,—
 
-he or she may appoint as the Registrar for the district an employee of New Zealand Post Limited stationed at an office occupied by New Zealand Post Limited in an adjoining electoral district.
+- (a) there is in the electoral district no suitable office occupied by the Electoral Commission, the electoral official, or that body corporate; or
+- (b) an officer more suitable for appointment is stationed at an office occupied by the Electoral Commission, the electoral official, or that body corporate in an adjoining district; or
+- (c) making the appointment is, for 1 or more other reasons, in the public interest.
 
-(3A) A district is, for the purposes of subsection (3), an **adjoining district** for another district if the boundaries of both districts—
+(4) A district is, for the purposes of subsection (3), an **adjoining district** for another district if the boundaries of both districts—
 
 - (a) are wholly or partly shared; or
 - (b) are separated by no more than 2 intermediate districts.
 
-(4) The Registrar shall, under the direction of the Chief Registrar,—
+(5) The Registrar must, under the Electoral Commission's direction,—
 
 - (a) compile and keep, as required by this Act, the electoral roll for the Registrar’s electoral district; and
-- (b) carry out such other functions and duties as are specified in this Act.
+- (b) carry out the functions and duties conferred and imposed on the Registrar by or under this Act.
 
-(5) The Chief Registrar may from time to time appoint an employee of New Zealand Post Limited to be the Deputy Registrar for any electoral district, who, subject to the control of the Registrar, shall have and may exercise all the powers, functions, and duties of the Registrar.
+(6) The Electoral Commission may from time to time appoint to be the Deputy Registrar for any electoral district an individual who—
 
-(6) Neither the Registrar nor his or her deputy shall hold any official position in any political organisation.
+- (a) is an electoral official (as defined in [section 3(1)](#DLM307525)); and
+- (b) may, but need not, hold an office in, or be an employee of, a body corporate to which all or any of the Commission's functions or powers that relate to registration of electors have been delegated.
 
-(7) The powers conferred on the Chief Registrar by subsections (1) and (5) include the power to appoint a Registrar or a Deputy Registrar for a named electoral district that is not yet in being or in respect of which a roll has not been compiled.
+(7) The Deputy Registrar has and may carry out (exercise or perform), subject to the control of the Registrar for that electoral district, all of that Registrar's powers, functions, and duties.
 
-1956 No 107 s 7B; 1980 No 29 s 5(1); 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
+(8) Neither the Registrar nor his or her deputy may hold any official position in any political organisation.
+
+(9) The powers conferred on the Electoral Commission by subsections (1) and (6) include the power to appoint a Registrar or a Deputy Registrar for a named electoral district—
+
+- (a) that is not yet in being; or
+- (b) in respect of which a roll has not been compiled.
+
+(10) All appointments made under [section 22](#DLM308175) as repealed on 1 July 2012 by [section 31](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367644) of the Electoral (Administration) Act 2011 and in force at the close of 30 June 2012 continue on and after 1 July 2012, and may be amended, revoked, or revoked and replaced, as if they had been made under this section.
+
+1956 No 107 s 7A; 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
 
 <details><summary>Amendment history</summary>
 
-- Section 22(3A): inserted, on 17 August 2011, by [section 7](../2011/57-electoral-administration-amendment-act-2011.md#DLM3931800) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 22: replaced, on 1 July 2012, by [section 31](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367644) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -1220,9 +1240,13 @@ he or she may appoint as the Registrar for the district an employee of New Zeala
 
 #### 23 Appropriation of expenses of New Zealand Post Limited
 
-The expenses incurred by New Zealand Post Limited in the administration of [Part 5](#DLM308817) shall be paid out of public money appropriated by Parliament.
+<details><summary>Amendment history</summary>
 
-1956 No 107 s 7C; 1980 No 29 s 5(1); 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437); 1989 No 44 [s 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+- Section 23: repealed, on 1 July 2012, by [section 32](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367646) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM308177"></a>
 
@@ -1420,12 +1444,12 @@ Any political party to which a member of Parliament belongs and any independent 
 
 (4) As soon as possible after each periodical census, the Surveyor-General shall call a meeting of the members of the Commission who hold office under any of the provisions of paragraphs (a) to (e) of [section 28(2)](#DLM308185) for the purpose of nominating a Chairperson of the Commission.
 
-(5) As soon as possible after each periodical census and each period specified in a notice published under [section 77(2)](#DLM308830), the Chief Registrar shall supply the Government Statistician with the information that he or she is required to supply to the Government Statistician under section 77(6).
+(5) As soon as possible after each periodical census and each period specified in a notice published under [section 77(2)](#DLM308830), the Electoral Commission shall supply the Government Statistician with the information that the Electoral Commission is required to supply to the Government Statistician under section 77(6).
 
 (6) When the Government Statistician—
 
 - (a) has the results of the census; and
-- (b) has been supplied by the Chief Registrar with the information that he or she is required, under [section 77(6)](#DLM308830), to supply to the Government Statistician as soon as practicable after the last day of the period specified in the notice published under section 77(2),—
+- (b) has been supplied by the Electoral Commission with the information that the Electoral Commission is required, under [section 77(6)](#DLM308830), to supply to the Government Statistician as soon as practicable after the last day of the period specified in the notice published under section 77(2),—
 
 the Government Statistician shall thereupon report the results of the census and his or her calculation of the Maori electoral population as at the close of the last day of that period to the Surveyor-General and to the other members of the Commission.
 
@@ -1434,6 +1458,15 @@ the Government Statistician shall thereupon report the results of the census and
 (8) The report so made by the Government Statistician, and the maps so prepared by the Surveyor-General, shall be sufficient evidence as to the General electoral population of New Zealand or of the North Island or of the South Island or of any district.
 
 1956 No 107 s 16; 1965 No 17 [s 3](../../local/1965/17-taranaki-harbours-board-empowering-act-1965.md#DLM63502); 1980 No 29 s 6; 1981 No 120 s 4; 1985 No 149 s 3(2), (3); 1991 No 68 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(5): amended, on 1 July 2012, by [section 52(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 35(5): amended, on 1 July 2012, by [section 52(17)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 35(6)(b): amended, on 1 July 2012, by [section 52(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 35(6)(b): amended, on 1 July 2012, by [section 52(17)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM308196"></a>
 
@@ -1497,7 +1530,7 @@ The Representation Commission, if it is informed by the Remuneration Authority t
 
 #### 39 Communications to officials
 
-(1) When, after the gazetting, pursuant to [section 38](#DLM308199), of a notice stating places (which shall include the office of each Registrar of Electors) at which the public may inspect, without charge, a description of the boundaries of the proposed districts, the Commission makes a determination relating to the boundaries of any district, the Surveyor-General must communicate the details of that determination to the Electoral Commission, the Chief Registrar of Electors, and such other entities or persons directly concerned with the administration of this Act as have been specified by the Representation Commission by name or by position or by the functions they perform.
+(1) When, after the gazetting, pursuant to [section 38](#DLM308199), of a notice stating places (which shall include the office of each Registrar of Electors) at which the public may inspect, without charge, a description of the boundaries of the proposed districts, the Commission makes a determination relating to the boundaries of any district, the Surveyor-General must communicate the details of that determination to the Electoral Commission and such other entities or persons directly concerned with the administration of this Act as have been specified by the Representation Commission by name or by position or by the functions they perform.
 
 (2) Any entity or person to whom information is communicated pursuant to subsection (1) shall use that information only for the purposes of this Act.
 
@@ -1505,6 +1538,7 @@ The Representation Commission, if it is informed by the Remuneration Authority t
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 1 July 2012, by [section 52(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 39(1): amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 39(2): amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -2669,7 +2703,7 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 (5) Notwithstanding subsection (4), where a Parliament is due to expire in a year in which a quinquennial census of population is to be taken, the Minister shall not, in that year, publish a notice under subsection (2), but shall instead, in the year following the year in which the quinquennial census of population is taken, publish such a notice.
 
-(6) For the purpose of enabling the Government Statistician to calculate the Maori electoral population, the Chief Registrar shall, as soon as practicable after the last day of each period specified in a notice published under subsection (2), supply to the Government Statistician—
+(6) For the purpose of enabling the Government Statistician to calculate the Maori electoral population, the Electoral Commission shall, as soon as practicable after the last day of each period specified in a notice published under subsection (2), supply to the Government Statistician—
 
 - (a) the total number of persons registered as electors of the Maori electoral districts as at the close of that last day; and
 - (b) the total number of persons registered as electors of the General electoral districts, who, as at the close of that last day, are recorded as having given written notice to the Registrar that they are persons of New Zealand Maori descent; and
@@ -2681,6 +2715,7 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 <details><summary>Amendment history</summary>
 
 - Section 77(2): amended, on 2 September 1996, by section 2 of the Electoral Amendment Act (No 3) 1996 (1996 No 154).
+- Section 77(6): amended, on 1 July 2012, by [section 52(17)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 77(6)(b): amended, on 18 March 2002, by [section 20](../2002/1-electoral-amendment-act-2002.md#DLM130228) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 77(6)(c): inserted, on 18 March 2002, by [section 20](../2002/1-electoral-amendment-act-2002.md#DLM130228) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 77(6)(d): added, on 18 March 2002, by [section 20](../2002/1-electoral-amendment-act-2002.md#DLM130228) of the Electoral Amendment Act 2002 (2002 No 1).
@@ -2795,13 +2830,13 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 #### 81 Detention in prison pursuant to sentence of imprisonment
 
-(1) Where a person who has been sentenced to imprisonment is received into a prison in which that person is to serve the whole or part of the sentence, the prison manager of that prison shall, not later than the seventh day after the day on which the prisoner is received into the prison, forward to the Chief Registrar of Electors a notice—
+(1) Where a person who has been sentenced to imprisonment is received into a prison in which that person is to serve the whole or part of the sentence, the prison manager of that prison shall, not later than the seventh day after the day on which the prisoner is received into the prison, forward to the Electoral Commission a notice—
 
 - (a) showing the name, previous residential address, and date of birth of that person; and
 - (b) showing the name and address of the prison.
 - (c) *\[Repealed\]*
 
-(2) The Chief Registrar of Electors shall, on receiving a notice under subsection (1), forward a copy of that notice to the appropriate Registrar of Electors.
+(2) The Electoral Commission shall, on receiving a notice under subsection (1), forward a copy of that notice to the appropriate Registrar of Electors.
 
 (3) In subsection (1), **prison manager** has the meaning given to it by [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
 
@@ -2811,11 +2846,13 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 - Section 81 heading: amended, on 16 December 2010, by [section 5(1)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 - Section 81 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 81(1): amended, on 1 July 2012, by [section 52(16)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 81(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 81(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 81(1)(b): amended, on 16 December 2010, by [section 5(2)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 - Section 81(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 81(1)(c): repealed, on 16 December 2010, by [section 5(3)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
+- Section 81(2): amended, on 1 July 2012, by [section 52(16)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 81(3): added, on 16 December 2010, by [section 5(4)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 
 </details>
@@ -2838,7 +2875,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 (4) Where a Maori is qualified to be registered as an elector of both a Maori electoral district and a General electoral district, this section shall apply with respect to only one of those districts, being the district in respect of which he or she has exercised his or her option under [section 76](#DLM308829).
 
-(4A) A person who is or has been a registered elector may, instead of using the prescribed form to make an application required by subsection (1)(c), make it by supplying to the Registrar using an electronic medium approved for the purpose by the Chief Registrar information necessary to complete the prescribed form and identified by the Registrar.
+(4A) A person who is or has been a registered elector may, instead of using the prescribed form to make an application required by subsection (1)(c), make it by supplying to the Registrar using an electronic medium approved for the purpose by the Electoral Commission information necessary to complete the prescribed form and identified by the Registrar.
 
 (4B) Nothing in [section 85(1) and (2)](#DLM308872) applies to an application required by subsection (1)(c) and that a person intends to make, or makes, in accordance with subsection (4A).
 
@@ -2858,6 +2895,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 - Section 82(1)(b): substituted, on 18 March 2002, by [section 22](../2002/1-electoral-amendment-act-2002.md#DLM130230) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 82(4A): inserted, on 17 August 2011, by [section 8](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367620) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 82(4A): amended, on 1 July 2012, by [section 52(17)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 82(4B): inserted, on 17 August 2011, by [section 8](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367620) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -2871,7 +2909,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 (2) An inquiry must be made,—
 
 - (a) where practicable, within the period of 12 months ending with the day on which a Parliament is due to expire; and
-- (b) at any other time directed by the Chief Registrar.
+- (b) at any other time directed by the Electoral Commission.
 
 (3) In any year in which a triennial general election of members of any local authority must be held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), every Registrar of a district that is, in part or in whole, within the local government area of a local authority must direct an inquiry to be made concerning the particulars on the roll of every person who—
 
@@ -2894,6 +2932,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 <details><summary>Amendment history</summary>
 
 - Section 83: substituted, on 18 March 2002, by [section 23](../2002/1-electoral-amendment-act-2002.md#DLM130231) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 83(2)(b): amended, on 1 July 2012, by [section 52(17)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -2910,7 +2949,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 (2) If, following an inquiry under [section 83](#DLM308855), the Registrar receives from an elector a form, or information supplied electronically under subsection (3), that contains a change to any particulars other than a change of place of residence referred to in subsection (1), the Registrar must amend the roll in accordance with the information supplied in the form or electronically.
 
-(3) An elector may, instead of returning a form to the Registrar to notify the Registrar that the elector has changed his or her place of residence and now resides in another electoral district or to notify the Registrar of a change to any other of the elector's particulars, notify the Registrar of a change to any of the elector's particulars by supplying that information to the Registrar using an electronic medium approved for the purpose by the Chief Registrar.
+(3) An elector may, instead of returning a form to the Registrar to notify the Registrar that the elector has changed his or her place of residence and now resides in another electoral district or to notify the Registrar of a change to any other of the elector's particulars, notify the Registrar of a change to any of the elector's particulars by supplying that information to the Registrar using an electronic medium approved for the purpose by the Electoral Commission.
 
 (4) An elector remains on the roll and his or her particulars on the roll remain unchanged if—
 
@@ -2927,6 +2966,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 <details><summary>Amendment history</summary>
 
 - Section 83A: substituted, on 17 August 2011, by [section 9](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367621) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 83A(3): amended, on 1 July 2012, by [section 52(17)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -2957,12 +2997,13 @@ If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), 
 
 (2) If this section applies, the Registrar must—
 
-- (a) make any inquiry as to the whereabouts of the elector that the Registrar thinks fit or that the Chief Registrar directs; and
+- (a) make any inquiry as to the whereabouts of the elector that the Registrar thinks fit or that the Electoral Commission directs; and
 - (b) if the Registrar is then unable to contact the elector, the Registrar must remove the name of the elector from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
 
 <details><summary>Amendment history</summary>
 
 - Section 83C: inserted, on 18 March 2002, by [section 23](../2002/1-electoral-amendment-act-2002.md#DLM130231) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 83C(2)(a): amended, on 1 July 2012, by [section 52(17)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -3109,7 +3150,7 @@ If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), 
 
 #### 87A Procedure if immigration status means applicant apparently not qualified to be registered
 
-(1) This section applies in accordance with [section 263A(6)(a)](#DLM310476) if the Chief Registrar under section 263A(5) advises the Registrar of an electoral district that a comparison carried out pursuant to section 263A(4) indicates that a person who has applied to be (but is not yet) registered as an elector of the electoral district is a person who the chief executive of the responsible department (as defined in section 263A(1)) believes is—
+(1) This section applies in accordance with [section 263A(6)(a)](#DLM310476) if the Electoral Commission under section 263A(5) advises the Registrar of an electoral district that a comparison carried out pursuant to section 263A(4) indicates that a person who has applied to be (but is not yet) registered as an elector of the electoral district is a person who the chief executive of the responsible department (as defined in section 263A(1)) believes is—
 
 - (a) unlawfully in New Zealand; or
 - (b) a person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type.
@@ -3142,6 +3183,7 @@ If the Registrar receives, during an inquiry under [section 83(1)](#DLM308855), 
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 17 August 2011, by [section 10](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367623) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 87A(1): amended, on 1 July 2012, by [section 52(17)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -3203,7 +3245,7 @@ The Registrar must, not later than 14 days after the registration of a person (i
 
 the person holding office as that welfare guardian or the person holding office as that attorney shall, on behalf of the person to whom subsection (1) applies, comply with subsection (1), and the person to whom subsection (1) applies shall not be under any personal obligation to comply with that subsection.
 
-(2A) A person to whom subsection (1) applies (but not a person who is required by subsection (2) to comply with subsection (1)) may, instead of giving a written notice to the Registrar of the change of place of residence and the address of the new place of residence, notify the Registrar of them by supplying that information to the Registrar using an electronic medium approved for the purpose by the Chief Registrar.
+(2A) A person to whom subsection (1) applies (but not a person who is required by subsection (2) to comply with subsection (1)) may, instead of giving a written notice to the Registrar of the change of place of residence and the address of the new place of residence, notify the Registrar of them by supplying that information to the Registrar using an electronic medium approved for the purpose by the Electoral Commission.
 
 (3) Every person commits an offence who knowingly and wilfully fails to comply with subsection (1) or subsection (2).
 
@@ -3214,6 +3256,7 @@ the person holding office as that welfare guardian or the person holding office 
 <details><summary>Amendment history</summary>
 
 - Section 90(2A): inserted, on 17 August 2011, by [section 11](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367627) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 90(2A): amended, on 1 July 2012, by [section 52(17)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -3231,9 +3274,9 @@ A registered elector who has changed his or her place of residence within an ele
 
 #### 92 Notification of death of registered elector
 
-(1) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must, as soon as is reasonably practicable after the registration of the death of any person of or over the age of 17 years, notify the information described in subsection (2) to the Chief Registrar of Electors.
+(1) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must, as soon as is reasonably practicable after the registration of the death of any person of or over the age of 17 years, notify the information described in subsection (2) to the Electoral Commission.
 
-(2) The information referred to in subsection (1) is the fact of the death, together with any particulars known to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 that may be required to enable the Chief Registrar and Electoral Commission—
+(2) The information referred to in subsection (1) is the fact of the death, together with any particulars known to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 that may be required to enable the Electoral Commission—
 
 - (a) to determine the electoral district in which the deceased person resided; and
 - (b) to take appropriate steps in relation to the roll and other records.
@@ -3241,7 +3284,9 @@ A registered elector who has changed his or her place of residence within an ele
 <details><summary>Amendment history</summary>
 
 - Section 92: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 92(1): amended, on 1 July 2012, by [section 52(16)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 92(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 92(2): amended, on 1 July 2012, by [section 52(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 92(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 92(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -3262,7 +3307,7 @@ A registered elector who has changed his or her place of residence within an ele
 
 (1) In this section, **Registrar-General** means the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
-(2) As soon as is reasonably practicable after the registration of a marriage under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, or the registration of a civil union under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act, the Registrar-General must provide to the Chief Registrar the following information in respect of each of the parties to the marriage or civil union:
+(2) As soon as is reasonably practicable after the registration of a marriage under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, or the registration of a civil union under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act, the Registrar-General must provide to the Electoral Commission the following information in respect of each of the parties to the marriage or civil union:
 
 - (a) full name:
 - (b) date of birth:
@@ -3274,7 +3319,7 @@ A registered elector who has changed his or her place of residence within an ele
 - (a) registered as an elector of any district; or
 - (b) a person who has applied under [section 82(2)](#DLM308853) for registration as an elector.
 
-(4) The Chief Registrar must—
+(4) The Electoral Commission must—
 
 - (a) send to the party to the marriage or civil union a notice asking for details of any changes resulting from the marriage or civil union that may be required to the name, address, and occupation under which he or she is registered on the roll; and
 - (b) if a change is required, amend the roll in accordance with the details supplied.
@@ -3284,6 +3329,8 @@ A registered elector who has changed his or her place of residence within an ele
 <details><summary>Amendment history</summary>
 
 - Section 93: substituted, on 7 July 2010, by [section 4](../2010/63-electoral-amendment-act-2010.md#DLM3041905) of the Electoral Amendment Act 2010 (2010 No 63).
+- Section 93(2): amended, on 1 July 2012, by [section 52(17)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 93(4): amended, on 1 July 2012, by [section 52(17)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -3301,7 +3348,7 @@ A registered elector who has changed his or her place of residence within an ele
 
 (1) This section applies if a person registers a change of his or her name under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
-(2) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must provide to the Chief Registrar the following information for the purposes of determining whether any change is required to the name and address under which that person is registered on the roll:
+(2) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must provide to the Electoral Commission the following information for the purposes of determining whether any change is required to the name and address under which that person is registered on the roll:
 
 - (a) the old name and the new name of the person; and
 - (b) the person’s date of birth; and
@@ -3311,6 +3358,7 @@ A registered elector who has changed his or her place of residence within an ele
 
 - Section 94: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 94(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 94(2): amended, on 1 July 2012, by [section 52(17)(j)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 94(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -3386,11 +3434,12 @@ notice in writing of the objection, which notice shall include both the name of 
 - (b) that his or her name will be retained on the roll if he or she provides the Registrar with evidence that satisfies the Registrar that the name of the person objected to should be retained on the roll; and
 - (c) that if he or she fails to forward a statement to the Registrar within 14 days after the day on which that notice is served on the person objected to, the Registrar will, under [section 95B](#DLM309111), remove from the roll the name of the person objected to.
 
-(4) Where, after making such inquiry as he or she thinks fit, or the Chief Registrar directs, the Registrar is unable, after making at least 2 attempts to do so, to serve the notice of objection on that person personally, the Registrar shall remove the name of that person from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
+(4) Where, after making such inquiry as he or she thinks fit, or the Electoral Commission directs, the Registrar is unable, after making at least 2 attempts to do so, to serve the notice of objection on that person personally, the Registrar shall remove the name of that person from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
 
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 6 December 1995, by [section 28](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370835) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 95A(4): amended, on 1 July 2012, by [section 52(17)(k)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 95A(4): amended, on 18 March 2002, by [section 29](../2002/1-electoral-amendment-act-2002.md#DLM130253) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -3474,13 +3523,14 @@ notice in writing of the objection and of such particulars of the objection as a
 - (b) that his or her name will be retained on the roll if he or she provides the Registrar with evidence that satisfies the Registrar that the name of the person objected to should be retained on the roll; and
 - (c) that if he or she fails to forward a statement to the Registrar within 14 days after the day on which that notice is served on the person objected to, the Registrar will, under [section 95B](#DLM309111), remove from the roll the name of the person objected to.
 
-(5) Where, after making such inquiry as he or she thinks fit, or as the Chief Registrar directs, the Registrar is unable, after making at least 2 attempts to do so, to serve notice of objection on that person personally, the Registrar shall remove the name of that person from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
+(5) Where, after making such inquiry as he or she thinks fit, or as the Electoral Commission directs, the Registrar is unable, after making at least 2 attempts to do so, to serve notice of objection on that person personally, the Registrar shall remove the name of that person from the roll and include the name in the dormant roll maintained under [section 109](#DLM309145).
 
 (6) Nothing in this section affects the provisions of this Act as to the removal of names from the roll by the Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 96: substituted, on 6 December 1995, by [section 28](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370835) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 96(5): amended, on 1 July 2012, by [section 52(17)(l)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 96(5): amended, on 18 March 2002, by [section 30](../2002/1-electoral-amendment-act-2002.md#DLM130254) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -3629,21 +3679,21 @@ the Registrar shall enter the name, residence, and description of that person an
 
 #### 101 Electoral rolls
 
-(1) Where a notice is gazetted under [section 40(1)(b)](#DLM308504) or [section 45(9)(b)](#DLM308513), the Chief Registrar shall—
+(1) Where a notice is gazetted under [section 40(1)(b)](#DLM308504) or [section 45(9)(b)](#DLM308513), the Electoral Commission shall—
 
 - (a) decide, on the basis of the then existing rolls, which of the electors are entitled to be registered as electors of each electoral district whose boundaries are fixed by the report to which the notice relates; and
 - (b) compile for each electoral district whose boundaries are fixed by the report to which the notice relates a list of persons appearing to be entitled to be registered as electors of that electoral district (in this section called the **compiled list**).
 
 (2) For the purposes of any inquiry under [section 83](#DLM308855) which is considered before the dissolution or expiration of the Parliament in existence when any list is compiled pursuant to subsection (1)(b), the compiled list shall be the electoral roll for the district to which it relates.
 
-(3) For the purposes of the printing of the main rolls and the supplementary rolls, each compiled list shall, if the Chief Registrar so directs, be the electoral roll for the district to which it relates.
+(3) For the purposes of the printing of the main rolls and the supplementary rolls, each compiled list shall, if the Electoral Commission so directs, be the electoral roll for the district to which it relates.
 
 (4) Where a compiled list is, under subsection (2) or subsection (3), the electoral roll for the district to which it relates, that electoral roll shall come into force on the dissolution or expiry of the then existing Parliament.
 
 (5) The compiled lists shall be compiled immediately before—
 
 - (a) the next succeeding inquiry under [section 83](#DLM308855); or
-- (b) the printing of the main rolls (where the Chief Registrar directs that, for the purposes of the printing of the main rolls and the supplementary rolls, each compiled list shall be the electoral roll for the district to which it relates),—
+- (b) the printing of the main rolls (where the Electoral Commission directs that, for the purposes of the printing of the main rolls and the supplementary rolls, each compiled list shall be the electoral roll for the district to which it relates),—
 
 whichever is the earlier.
 
@@ -3655,8 +3705,11 @@ whichever is the earlier.
 
 <details><summary>Amendment history</summary>
 
+- Section 101(1): amended, on 1 July 2012, by [section 52(17)(m)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 101(2): amended, on 18 March 2002, by [section 32(1)](../2002/1-electoral-amendment-act-2002.md#DLM130256) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 101(3): amended, on 1 July 2012, by [section 52(17)(m)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 101(5)(a): amended, on 18 March 2002, by [section 32(2)](../2002/1-electoral-amendment-act-2002.md#DLM130256) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 101(5)(b): amended, on 1 July 2012, by [section 52(17)(m)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 101(6): substituted, on 18 March 2002, by [section 32(3)](../2002/1-electoral-amendment-act-2002.md#DLM130256) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -3665,21 +3718,29 @@ whichever is the earlier.
 
 #### 102 Maintenance of rolls being replaced
 
-(1) Where the Chief Registrar has compiled the lists referred to in [section 101(1)(b)](#DLM309133), the respective Registrars of Electors shall not be obliged to keep up to date the rolls for the districts that were in existence immediately before the gazetting under [section 40(1)(b)](#DLM308504) or [section 45(9)(b)](#DLM308513) of the notice that immediately preceded the compilation of those lists.
+(1) Where the Electoral Commission has compiled the lists referred to in [section 101(1)(b)](#DLM309133), the respective Registrars of Electors shall not be obliged to keep up to date the rolls for the districts that were in existence immediately before the gazetting under [section 40(1)(b)](#DLM308504) or [section 45(9)(b)](#DLM308513) of the notice that immediately preceded the compilation of those lists.
 
-(2) Notwithstanding subsection (1), the Chief Registrar shall ensure that each Registrar of a district to which that subsection applies has available to him or her, until the roll for that district ceases to be in force, all information necessary to enable him or her to bring his or her roll up to date in the event of a by-election in that district (which information may include or consist of photocopies of original documents).
+(2) Notwithstanding subsection (1), the Electoral Commission shall ensure that each Registrar of a district to which that subsection applies has available to him or her, until the roll for that district ceases to be in force, all information necessary to enable him or her to bring his or her roll up to date in the event of a by-election in that district (which information may include or consist of photocopies of original documents).
 
 (3) Where a by-election is to take place in a district to which subsection (1) applies, the Registrar of that district shall cause an up to date composite roll for the district to be closed and printed as at writ day for the by-election.
 
-(4) Where a by-election has taken place in a district to which subsection (1) applies, the Registrar of that district shall, after the time allowed for the filing of an election petition in respect of the by-election has expired or, where an election petition is filed in respect of that by-election, after that election petition has been finally disposed of, send to other Registrars of Electors such of the original applications for registration as electors held by him or her as the Chief Registrar specifies.
+(4) Where a by-election has taken place in a district to which subsection (1) applies, the Registrar of that district shall, after the time allowed for the filing of an election petition in respect of the by-election has expired or, where an election petition is filed in respect of that by-election, after that election petition has been finally disposed of, send to other Registrars of Electors such of the original applications for registration as electors held by him or her as the Electoral Commission specifies.
 
 1956 No 107 s 60A; 1980 No 29 s 23(1); 1985 No 149 s 13; 1991 No 68 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): amended, on 1 July 2012, by [section 52(17)(n)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 102(2): amended, on 1 July 2012, by [section 52(17)(n)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 102(4): amended, on 1 July 2012, by [section 52(17)(n)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM309138"></a>
 
 #### 103 Rolls where Parliament dissolved after change of boundaries and before new rolls completed
 
-(1) Where a Parliament is dissolved in the period between the gazetting of a notice under [section 40(1)(b)](#DLM308504) or [section 45(9)(b)](#DLM308513) and the completion of the compilation of the rolls pursuant to [section 101](#DLM309133), the Chief Registrar shall—
+(1) Where a Parliament is dissolved in the period between the gazetting of a notice under [section 40(1)(b)](#DLM308504) or [section 45(9)(b)](#DLM308513) and the completion of the compilation of the rolls pursuant to [section 101](#DLM309133), the Electoral Commission shall—
 
 - (a) comply with paragraphs (a) and (b) of [section 101(1)](#DLM309133); and
 - (b) direct which of the applications for registration as electors which constituted the rolls of the electoral districts that were defined immediately before the report to which that notice relates took effect shall be sent to the respective Registrars of the electoral districts fixed by that report.
@@ -3696,6 +3757,7 @@ whichever is the earlier.
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1): amended, on 1 July 2012, by [section 52(17)(o)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 103(4): substituted, on 18 March 2002, by [section 33](../2002/1-electoral-amendment-act-2002.md#DLM130257) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -3709,23 +3771,35 @@ whichever is the earlier.
 (2) The date to be fixed for the purposes of subsection (1) shall,—
 
 - (a) in the case of a year in which Parliament is due to expire, be fixed by the Governor-General by Order in Council; and
-- (b) in the case of any other year, be fixed by the Chief Registrar by notice in the *Gazette*.
+- (b) in the case of any other year, be fixed by the Electoral Commission by notice in the *Gazette*.
 
 (3) Every main roll printed for any district under this section shall be the main roll for the district until a new main roll is printed for the district.
 
 1956 No 107 s 61; 1980 No 29 s 25(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 104(2)(b): amended, on 1 July 2012, by [section 52(17)(p)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
 <a id="DLM309141"></a>
 
 #### 105 Supplementary rolls to be printed
 
-(1) The Registrar for every district shall from time to time cause to be printed a supplementary roll for the district, which shall contain a list of all persons whose names do not appear on the main roll or any existing supplementary roll for the district but are lawfully on the electoral roll for the district on a date to be fixed for the closing of that supplementary roll by the Chief Registrar of Electors:
+(1) The Registrar for every district shall from time to time cause to be printed a supplementary roll for the district, which shall contain a list of all persons whose names do not appear on the main roll or any existing supplementary roll for the district but are lawfully on the electoral roll for the district on a date to be fixed for the closing of that supplementary roll by the Electoral Commission:
 
 provided that a supplementary roll shall be printed as soon as may be after the issue of a writ for an election in the district, and the date for the closing of that roll shall be writ day.
 
 (2) Every supplementary roll printed for any district under this section shall be a supplementary roll for the district until a new main roll is printed for the district.
 
 1956 No 107 s 62; 1980 No 29 ss 5(7), 26
+
+<details><summary>Amendment history</summary>
+
+- Section 105(1): amended, on 1 July 2012, by [section 52(16)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM309142"></a>
 
@@ -3752,7 +3826,7 @@ provided that a supplementary roll shall be printed as soon as may be after the 
 - (a) shall, subject to any additions, alterations, and deletions made to the electoral roll for the district, contain a list of—
   - (i) all persons whose names appear on the main roll for the district; and
   - (ii) all persons whose names appear on any existing supplementary roll for the district; and
-  - (iii) all persons whose names do not appear on the main roll for the district or any existing supplementary roll for the district but are lawfully on the electoral roll for the district on a date to be fixed for the closing of that composite roll by the Chief Registrar of Electors; and
+  - (iii) all persons whose names do not appear on the main roll for the district or any existing supplementary roll for the district but are lawfully on the electoral roll for the district on a date to be fixed for the closing of that composite roll by the Electoral Commission; and
 - (b) shall, subject to paragraph (a), be printed in the manner prescribed by [section 106](#DLM309142) in respect of a main roll.
 
 (2) Notwithstanding anything in subsection (1), in the case of a by-election in any district, the Registrar of Electors for that district shall cause a composite roll for that district to be closed and printed as at writ day for the by-election.
@@ -3776,11 +3850,17 @@ provided that a supplementary roll shall be printed as soon as may be after the 
 
 1956 No 107 ss 63A, 63B; 1979 No 12 s 2; 1980 No 29 ss 5(8), 28
 
+<details><summary>Amendment history</summary>
+
+- Section 107(1)(a)(iii): amended, on 1 July 2012, by [section 52(16)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
 <a id="DLM309144"></a>
 
 #### 108 Habitation indexes
 
-The Chief Registrar—
+The Electoral Commission—
 
 - (a) may from time to time compile in respect of any electoral district a habitation index—
   - (i) listing, in accordance with their residential addresses, the electors who reside in that electoral district; and
@@ -3788,6 +3868,12 @@ The Chief Registrar—
 - (b) shall, as soon as practicable after the printing of a main roll for an electoral district, compile a habitation index under paragraph (a) in respect of that district.
 
 1956 No 107 s 60C(1); 1980 No 29 s 24; 1983 No 104 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 108: amended, on 1 July 2012, by [section 52(17)(q)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM309145"></a>
 
@@ -3831,9 +3917,9 @@ The Chief Registrar—
 - (b) the latest index compiled under [section 108](#DLM309144) in respect of the electoral district; and
 - (c) the most recent computer-compiled list printed pursuant to [section 109(5)](#DLM309145) for the electoral district—
 
-shall be kept for inspection by the public at the Office of the Registrar of Electors, and at such other places within the district as the Minister of Justice or the Chief Registrar directs.
+shall be kept for inspection by the public at the Office of the Registrar of Electors, and at such other places within the district as the Electoral Commission directs.
 
-(2) Any direction given by the Minister of Justice or the Chief Registrar, as the case may be, may be given in respect of any or all of the categories of documents specified in subsection (1).
+(2) Any direction given by the Electoral Commission may be given in respect of any or all of the categories of documents specified in subsection (1).
 
 (3) Any person may inspect at the Registrar’s office, without payment, at any time between 9 am and 4 pm on any day on which the office is open for the transaction of business,—
 
@@ -3870,21 +3956,37 @@ neither the power of inspection conferred by subsection (3) nor the power to ins
 
 1956 No 107 ss 60C(2)–(4), 63(6), 64(1), (2), (3)–(5), (7), 65AD(1), (3)–(6); 1960 No 4 s 2(1); 1975 No 28 s 28(2); 1980 No 29 ss 5(7), 24, 29(1); 1983 No 104 s 12(1); 1985 No 150 ss 3(2), 4(1); 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437); 1990 No 1 ss 25, 26(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 110(1): amended, on 1 July 2012, by [section 52(6)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 110(2): amended, on 1 July 2012, by [section 52(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
+
 <a id="DLM309151"></a>
 
 #### 111 Inspection of rolls at hui
 
-(1) Subject to subsection (2), the Chief Registrar of Electors shall, at the request of any person, make available for public inspection, under the supervision of any Registrar of Electors or person nominated by the Chief Registrar, at any meeting or hui—
+(1) Subject to subsection (2), the Electoral Commission shall, at the request of any person, make available for public inspection, under the supervision of any Registrar of Electors or person nominated by the Electoral Commission, at any meeting or hui—
 
 - (a) the main roll and the supplementary rolls kept for any district:
 - (b) the most recent computer-compiled list which is held by the Registrar of Electors for any district and which shows the names and particulars of the persons who are on the roll for the district:
 - (c) any computer-compiled list printed pursuant to [section 109(5)](#DLM309145).
 
-(2) A request made under subsection (1) shall not be granted unless the Chief Registrar of Electors is satisfied that a large number of persons are likely to attend the meeting or hui in respect of which the request is made.
+(2) A request made under subsection (1) shall not be granted unless the Electoral Commission is satisfied that a large number of persons are likely to attend the meeting or hui in respect of which the request is made.
 
-(3) Where a roll or list is made available for public inspection under subsection (1), the roll or list shall be made available at such times and places as the Chief Registrar of Electors thinks fit.
+(3) Where a roll or list is made available for public inspection under subsection (1), the roll or list shall be made available at such times and places as the Electoral Commission thinks fit.
 
 1956 No 107 s 64(2A), (2B), (2C); 1985 No 150 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1): amended, on 1 July 2012, by [section 52(8)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111(1): amended, on 1 July 2012, by [section 52(16)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111(2): amended, on 1 July 2012, by [section 52(16)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111(3): amended, on 1 July 2012, by [section 52(16)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM309152"></a>
 
@@ -3930,31 +4032,31 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 
 <a id="DLM309162"></a>
 
-#### 111C Chief Registrar may seek consent of Maori electors to supply of information to designated body
+#### 111C Electoral Commission may seek consent of Maori electors to supply of information to designated body
 
-(1) The Chief Registrar may seek the consent of any Maori elector to the supply by the Chief Registrar from time to time of the particulars described in subsection (2) to the designated body for the purpose of establishing and maintaining a register or registers of iwi affiliations.
+(1) The Electoral Commission may seek the consent of any Maori elector to the supply by the Electoral Commission from time to time of the particulars described in subsection (2) to the designated body for the purpose of establishing and maintaining a register or registers of iwi affiliations.
 
 (2) The particulars referred to in subsection (1) are—
 
 - (a) the elector’s name, including first names, surname, and preferred honorific (if any):
 - (b) the elector’s postal address, email address (if any), and contact telephone numbers (if any):
 - (c) the elector’s date of birth:
-- (d) any randomly generated number assigned to that elector by the Chief Registrar.
+- (d) any randomly generated number assigned to that elector by the Electoral Commission.
 
-(3) The Chief Registrar may ask a Maori elector—
+(3) The Electoral Commission may ask a Maori elector—
 
 - (a) whether the Maori elector consents to the supply of his or her iwi affiliation information to the designated body for the purpose of establishing and maintaining a register or registers of iwi affiliations; and
 - (b) if the answer under paragraph (a) is in the affirmative,—
   - (i) to give his or her iwi affiliation information; and
   - (ii) if the elector wishes, to specify the iwi organisation or organisations or other Maori organisation or organisations to which the elector’s iwi affiliation information may be supplied by the designated body.
 
-(4) Despite subsections (1) and (3), the Chief Registrar must not seek the consent under this section of a person in respect of whom the Chief Registrar has given a direction under [section 115](#DLM309404).
+(4) Despite subsections (1) and (3), the Electoral Commission must not seek the consent under this section of a person in respect of whom the Electoral Commission has given a direction under [section 115](#DLM309404).
 
-(5) If the Chief Registrar seeks the consent of a person under this section, the Chief Registrar must advise the person of the provisions of [section 111D(4)](#DLM309164) and [section 111F(1) to (4)](#DLM309168).
+(5) If the Electoral Commission seeks the consent of a person under this section, the Electoral Commission must advise the person of the provisions of [section 111D(4)](#DLM309164) and [section 111F(1) to (4)](#DLM309168).
 
-(6) If the Chief Registrar seeks the consent of a person under subsection (1), the Chief Registrar must advise the person that a consent given under that subsection may be withdrawn at any time.
+(6) If the Electoral Commission seeks the consent of a person under subsection (1), the Electoral Commission must advise the person that a consent given under that subsection may be withdrawn at any time.
 
-(7) The Chief Registrar—
+(7) The Electoral Commission—
 
 - (a) may hold iwi affiliation information obtained in response to a request under subsection (3) only for such time as is reasonable for the purpose of forwarding that information to the designated body; and
 - (b) must not retain any of that iwi affiliation information.
@@ -3962,18 +4064,26 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 <details><summary>Amendment history</summary>
 
 - Section 111C: inserted, on 10 November 2003, by [section 35](../2002/1-electoral-amendment-act-2002.md#DLM130260) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 111C heading: amended, on 1 July 2012, by [section 52(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(1): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 111C(2)(b): amended, on 17 August 2011, by [section 12](../2011/57-electoral-administration-amendment-act-2011.md#DLM3608200) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(2)(d): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(3): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(4): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(5): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(6): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111C(7): amended, on 1 July 2012, by [section 52(18)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
 <a id="DLM309164"></a>
 
-#### 111D Chief Registrar may supply information to designated body
+#### 111D Electoral Commission may supply information to designated body
 
-(1) The Chief Registrar may supply the information described in subsection (2) to the designated body if—
+(1) The Electoral Commission may supply the information described in subsection (2) to the designated body if—
 
-- (a) the Chief Registrar has obtained the consent of a Maori elector under [section 111C(1)](#DLM309162) (and that consent has not been withdrawn); and
-- (b) the Chief Registrar has under [section 111C(3)](#DLM309162) obtained the consent of a Maori elector to the supply of the iwi affiliation information of that elector.
+- (a) the Electoral Commission has obtained the consent of a Maori elector under [section 111C(1)](#DLM309162) (and that consent has not been withdrawn); and
+- (b) the Electoral Commission has under [section 111C(3)](#DLM309162) obtained the consent of a Maori elector to the supply of the iwi affiliation information of that elector.
 
 (2) The information referred to in subsection (1) is—
 
@@ -3981,7 +4091,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 - (b) the elector’s iwi affiliation information; and
 - (c) if, under [section 111C(3)(b)(ii)](#DLM309162), the elector specified a particular organisation or organisations to which the iwi affiliation information may be supplied, the name of that organisation or those organisations.
 
-(3) The Chief Registrar may charge a reasonable fee for the supply of information to the designated body under this section.
+(3) The Electoral Commission may charge a reasonable fee for the supply of information to the designated body under this section.
 
 (4) Information supplied under this section is supplied for the purpose of enabling the designated body to—
 
@@ -3993,6 +4103,11 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 <details><summary>Amendment history</summary>
 
 - Section 111D: inserted, on 10 November 2003, by [section 35](../2002/1-electoral-amendment-act-2002.md#DLM130260) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 111D heading: amended, on 1 July 2012, by [section 52(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111D(1): amended, on 1 July 2012, by [section 52(18)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111D(1)(a): amended, on 1 July 2012, by [section 52(18)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111D(1)(b): amended, on 1 July 2012, by [section 52(18)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 111D(3): amended, on 1 July 2012, by [section 52(18)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -4050,7 +4165,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 
 #### 112 Supply of information on age and Maori descent
 
-(1) Any person may, in the manner specified in subsection (3), request the Chief Registrar to provide to that person,—
+(1) Any person may, in the manner specified in subsection (3), request the Electoral Commission to provide to that person,—
 
 - (a) for the purposes of research conducted by that person on a topic that relates to a scientific matter,—
   - (i) a list of electors in a particular age group as defined in [section 114(9)](#DLM309195); or
@@ -4074,23 +4189,28 @@ but shall not include any request for a random sample of electors.
 
 (4) Every list supplied following a request under subsection (1) may be supplied in the form of a computer-compiled list or in electronic form.
 
-(5) The Chief Registrar shall comply with a request under subsection (1) if—
+(5) The Electoral Commission shall comply with a request under subsection (1) if—
 
 - (a) the person requesting the list pays the prescribed fee; and
 - (b) the person requesting the list supplies a statement that the list is required for research being conducted by that person on a topic which is specified in the statement and which relates to a scientific matter or to human health; and
 - (c) the statement supplied under paragraph (b) is signed by the chief executive of any department, organisation, or local authority to which the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) applies; and
-- (d) the person requesting the list states in a form to be provided by the Chief Registrar that the list is required for the purpose of that person’s research and will not be used for any other purpose; and
-- (e) the Chief Registrar is satisfied that the list should be provided; and
-- (f) if the person requesting the list requires the list to be supplied in electronic form, that person supplies to the Chief Registrar a storage medium for that electronic information that complies with the prescribed requirements.
+- (d) the person requesting the list states in a form to be provided by the Electoral Commission that the list is required for the purpose of that person’s research and will not be used for any other purpose; and
+- (e) the Electoral Commission is satisfied that the list should be provided; and
+- (f) if the person requesting the list requires the list to be supplied in electronic form, that person supplies to the Electoral Commission a storage medium for that electronic information that complies with the prescribed requirements.
 
 1956 No 107 s 64BA; 1990 No 1 s 28(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 112(1): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(1)(a)(i): amended, on 17 August 2011, by [section 13](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367628) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(2): amended, on 6 December 1995, by [section 32](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370839) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 112(4): substituted, on 18 March 2002, by [section 36(1)](../2002/1-electoral-amendment-act-2002.md#DLM130273) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 112(5): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 112(5)(d): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 112(5)(e): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(5)(f): substituted, on 18 March 2002, by [section 36(2)](../2002/1-electoral-amendment-act-2002.md#DLM130273) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 112(5)(f): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -4098,28 +4218,28 @@ but shall not include any request for a random sample of electors.
 
 #### 113 Supply of computer-compiled lists and electronic storage media to local authorities
 
-(1) Subject to this section, if an electoral official of a local authority (as defined in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001) wishes to obtain specified information for the purposes of any election, by-election, or poll that is required by or under any Act, the electoral official is entitled to obtain from the Chief Registrar a computer-compiled list or electronic storage medium containing that information.
+(1) Subject to this section, if an electoral official of a local authority (as defined in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001) wishes to obtain specified information for the purposes of any election, by-election, or poll that is required by or under any Act, the electoral official is entitled to obtain from the Electoral Commission a computer-compiled list or electronic storage medium containing that information.
 
 (2) For the avoidance of doubt, it is hereby declared that subsection (1) shall not apply where the list or information is required for the purpose of determining whether or not there has been a valid demand for a poll or a survey of electors.
 
 (3) The specified information, which shall be provided free of charge, shall be provided in accordance with any regulations made pursuant to [section 267](#DLM310486).
 
-(4) Any electronic storage medium supplied by the Chief Registrar must be returned to the Chief Registrar as soon as practicable after use.
+(4) Any electronic storage medium supplied by the Electoral Commission must be returned to the Electoral Commission as soon as practicable after use.
 
-(5) Where the specified information is requested for a by-election or poll to be conducted at some time other than a triennial general election, the Chief Registrar may supply only such of the specified information as is relevant to the conduct of the by-election or poll.
+(5) Where the specified information is requested for a by-election or poll to be conducted at some time other than a triennial general election, the Electoral Commission may supply only such of the specified information as is relevant to the conduct of the by-election or poll.
 
-(6) If an electoral official requires specified information for any purpose other than a purpose specified in subsection (1), and the latest information already available to the electoral official is not suitable for the purpose, the electoral official may make a special request to the Chief Registrar for the information, which must be supplied subject to, and in accordance with, any regulations made under [section 267](#DLM310486).
+(6) If an electoral official requires specified information for any purpose other than a purpose specified in subsection (1), and the latest information already available to the electoral official is not suitable for the purpose, the electoral official may make a special request to the Electoral Commission for the information, which must be supplied subject to, and in accordance with, any regulations made under [section 267](#DLM310486).
 
 (7) *\[Repealed\]*
 
 (8) Regulations made under [section 267](#DLM310486) may prescribe—
 
-- (a) fees for the supply of an electronic storage medium by the Chief Registrar in any case; and
+- (a) fees for the supply of an electronic storage medium by the Electoral Commission in any case; and
 - (b) fees for providing information under this section on an electronic storage medium in any case to which subsection (1) does not apply.
 
-(9) If an electoral official of a local authority (as defined in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001) wishes to obtain, for the purposes of compiling a roll of electors for the local authority and for no other purpose, any specified information, the Chief Registrar may, in accordance with regulations made under this Act, give that electoral official, on payment of the prescribed fee, a computer-compiled list or electronic storage medium containing that information.
+(9) If an electoral official of a local authority (as defined in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001) wishes to obtain, for the purposes of compiling a roll of electors for the local authority and for no other purpose, any specified information, the Electoral Commission may, in accordance with regulations made under this Act, give that electoral official, on payment of the prescribed fee, a computer-compiled list or electronic storage medium containing that information.
 
-(9A) Any electoral official of a local authority (as defined in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001) may, on payment of the prescribed fee, and in accordance with regulations made under this Act, obtain from the Chief Registrar of Electors a computer-compiled list or electronic storage medium containing specified information, for the purpose of conducting an election for any body, where the Chief Registrar is satisfied that—
+(9A) Any electoral official of a local authority (as defined in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001) may, on payment of the prescribed fee, and in accordance with regulations made under this Act, obtain from the Electoral Commission a computer-compiled list or electronic storage medium containing specified information, for the purpose of conducting an election for any body, where the Electoral Commission is satisfied that—
 
 - (a) the body is established by statute or is a corporate or unincorporate body established by a local authority or local authorities or is a body contracted by a local authority or local authorities to provide services to some or all local residents or is a body that provides health services or disability support services or electricity supply or is a trust that owns shares in a body or bodies involved in electricity supply to some or all local residents; and
 - (b) the body has in place procedures for the democratic conduct of its elections; and
@@ -4127,7 +4247,7 @@ but shall not include any request for a random sample of electors.
 
 (9B) Nothing in subsection (9A) or subsection (9D) requires a local authority to conduct an election on behalf of any other body but, where a local authority conducts an election for another body, the local authority may impose a charge in respect of the conduct of the election.
 
-(9C) Where any officer of a body designated by notice in writing pursuant to subsection (9D) wishes to obtain, for the purpose of compiling a roll of electors for an election and for no other purpose, any specified information, the Chief Registrar may, in accordance with regulations made under this Act, give that officer, on payment of the prescribed fee, a computer-compiled list or electronic storage medium containing that information.
+(9C) Where any officer of a body designated by notice in writing pursuant to subsection (9D) wishes to obtain, for the purpose of compiling a roll of electors for an election and for no other purpose, any specified information, the Electoral Commission may, in accordance with regulations made under this Act, give that officer, on payment of the prescribed fee, a computer-compiled list or electronic storage medium containing that information.
 
 (9D) The Minister may, by notice in writing, designate bodies for the purposes of subsection (9C) if the Minister is satisfied that—
 
@@ -4156,20 +4276,29 @@ in respect of which the elector appears to be entitled to vote.
 
 - Section 113 heading: substituted, on 18 March 2002, by [section 37(1)](../2002/1-electoral-amendment-act-2002.md#DLM130274) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 113(1): substituted, on 25 December 2002, by [section 52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 113(1): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(4): substituted, on 18 March 2002, by [section 37(3)](../2002/1-electoral-amendment-act-2002.md#DLM130274) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 113(4): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 113(5): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(6): substituted, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
+- Section 113(6): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(6): amended, on 25 December 2002, by [section 52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 113(7): repealed, on 18 March 2002, by [section 37(4)](../2002/1-electoral-amendment-act-2002.md#DLM130274) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 113(8): substituted, on 18 March 2002, by [section 37(5)](../2002/1-electoral-amendment-act-2002.md#DLM130274) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 113(8)(a): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(9): substituted, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
+- Section 113(9): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(9): amended, on 25 December 2002, by [section 52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 113(9A): inserted, on 6 December 1995, by [section 33(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 113(9A): amended, on 1 July 2012, by [section 52(10)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 113(9A): amended, on 1 July 2012, by [section 52(16)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(9A): amended, on 25 December 2002, by [section 52](../2002/85-local-electoral-amendment-act-2002.md#DLM181939) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 113(9A): amended, on 18 March 2002, by [section 37(6)](../2002/1-electoral-amendment-act-2002.md#DLM130274) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 113(9A): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 - Section 113(9A)(a): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 113(9B): inserted, on 6 December 1995, by [section 33(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 113(9C): inserted, on 6 December 1995, by [section 33(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 113(9C): amended, on 1 July 2012, by [section 52(18)(d)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 113(9C): amended, on 18 March 2002, by [section 37(6)](../2002/1-electoral-amendment-act-2002.md#DLM130274) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 113(9D): inserted, on 6 December 1995, by [section 33(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 113(10): substituted, on 6 December 1995, by [section 33(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
@@ -4181,7 +4310,7 @@ in respect of which the elector appears to be entitled to vote.
 
 #### 114 Supply of electoral information to candidates, political parties, and members of Parliament
 
-(1) The Chief Registrar must supply to a person specified in subsection (2), on a request made in accordance with this section by that person,—
+(1) The Electoral Commission must supply to a person specified in subsection (2), on a request made in accordance with this section by that person,—
 
 - (a) the information described in subsection (3); and
 - (b) if the person so requests, the information described in subsection (4).
@@ -4191,12 +4320,12 @@ in respect of which the elector appears to be entitled to vote.
 - (a) any candidate or any person acting on behalf of a political party who wishes to obtain the information for the purposes of the candidate or the political party:
 - (b) any candidate or any person acting on behalf of a political party who wishes to obtain the information for the purposes of the candidate or the political party in connection with any local authority elections:
 - (c) a member of Parliament or person acting on behalf of a member of Parliament who wishes to obtain the information for the purposes of the member of Parliament:
-- (d) any Commissioner or officer of the Electoral Commission for the purposes of assisting the Electoral Commission to exercise its functions under [section 5(c)](#DLM308106):
+- (d) *\[Repealed\]*
 - (e) any other person charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election.
 
 (3) The information referred to in subsection (1)(a) is—
 
-- (a) the names, residential addresses, occupations (if any), preferred honorifics (if any), meshblock, and postal addresses of, and any randomly generated number assigned by the Chief Registrar to, any or all of the following persons:
+- (a) the names, residential addresses, occupations (if any), preferred honorifics (if any), meshblock, and postal addresses of, and any randomly generated number assigned by the Electoral Commission to, any or all of the following persons:
   - (i) the electors of an electoral district:
   - (ii) the persons whose names are on the dormant roll for an electoral district:
   - (iii) the electors of an electoral district who were registered as electors for that district on or after the date fixed for the closing of the main roll for the district pursuant to [section 104](#DLM309140), or on or after a date nominated by the applicant, that date being not earlier than the date on which the roll was last closed for printing:
@@ -4211,7 +4340,7 @@ in respect of which the elector appears to be entitled to vote.
 - (d) a list of electors in a particular age group; or
 - (e) any or all of the above.
 
-(5) Information supplied by the Chief Registrar under this section may be supplied—
+(5) Information supplied by the Electoral Commission under this section may be supplied—
 
 - (a) in the form of a computer-compiled list; or
 - (b) in electronic form, including by the giving of remote access to the information by electronic means.
@@ -4220,11 +4349,11 @@ in respect of which the elector appears to be entitled to vote.
 
 - (a) if the information is sought in electronic form supplied on an electronic storage medium, be accompanied by a storage medium for that electronic information; and
 - (b) be accompanied by the prescribed fee; and
-- (c) be accompanied by a statement, on a form to be provided by the Chief Registrar, by the person seeking the information that the information is required for purposes permitted by this section and will not be used for any purpose other than those for which it is supplied.
+- (c) be accompanied by a statement, on a form to be provided by the Electoral Commission, by the person seeking the information that the information is required for purposes permitted by this section and will not be used for any purpose other than those for which it is supplied.
 
 (7) A request for information from a person described in subsection (2)(d) or (e) must, if the information is sought in electronic form supplied on an electronic storage medium, be accompanied by a storage medium for that electronic information.
 
-(8) Regulations made under [section 267](#DLM310486) may prescribe fees, or a scale of fees, for the supply of computer-compiled lists and electronic storage media by the Chief Registrar to any person under this section, and for the giving of remote access to the information by electronic means.
+(8) Regulations made under [section 267](#DLM310486) may prescribe fees, or a scale of fees, for the supply of computer-compiled lists and electronic storage media by the Electoral Commission to any person under this section, and for the giving of remote access to the information by electronic means.
 
 (9) For the purposes of this section and [section 112(1)(a)](#DLM309170),—
 
@@ -4235,19 +4364,26 @@ in respect of which the elector appears to be entitled to vote.
 <details><summary>Amendment history</summary>
 
 - Section 114: substituted, on 18 March 2002, by [section 38](../2002/1-electoral-amendment-act-2002.md#DLM130276) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 114(2)(d): amended, on 17 August 2011, by [section 14](../2011/57-electoral-administration-amendment-act-2011.md#DLM3608201) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(1): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(2)(d): repealed, on 1 July 2012, by [section 52(11)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(3)(a): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(5): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(6)(c): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114(8): amended, on 1 July 2012, by [section 52(17)(r)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
 <a id="DLM309402"></a>
 
-#### 114A General provision concerning supply of information by Chief Registrar in electronic form
+#### 114A General provision concerning supply of information by Electoral Commission in electronic form
 
-If the Chief Registrar is required in accordance with this Act to supply information in electronic form, the Chief Registrar is only required to supply that information in a form, or using a medium, that is compatible with computer systems being used by the Chief Registrar at the time.
+If the Electoral Commission is required in accordance with this Act to supply information in electronic form, the Electoral Commission is only required to supply that information in a form, or using a medium, that is compatible with computer systems being used by the Electoral Commission at the time.
 
 <details><summary>Amendment history</summary>
 
 - Section 114A: inserted, on 18 March 2002, by [section 39](../2002/1-electoral-amendment-act-2002.md#DLM130282) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 114A heading: amended, on 1 July 2012, by [section 52(12)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 114A: amended, on 1 July 2012, by [section 52(18)(e)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -4255,24 +4391,27 @@ If the Chief Registrar is required in accordance with this Act to supply informa
 
 #### 115 Unpublished names
 
-(1) Notwithstanding [sections 101](#DLM309133), [104](#DLM309140), [105](#DLM309141), [107](#DLM309143), [108](#DLM309144), and [110(3)(c) and (d)](#DLM309150), where the Chief Registrar is satisfied, on the application of any person, that the publication of that person’s name would be prejudicial to the personal safety of that person or his or her family, the Chief Registrar may direct that—
+(1) Notwithstanding [sections 101](#DLM309133), [104](#DLM309140), [105](#DLM309141), [107](#DLM309143), [108](#DLM309144), and [110(3)(c) and (d)](#DLM309150), where the Electoral Commission is satisfied, on the application of any person, that the publication of that person’s name would be prejudicial to the personal safety of that person or his or her family, the Electoral Commission may direct that—
 
 - (a) the name, residence, and occupation of that person shall not be published in any main or supplementary roll or in any list or index that may be available for inspection by the public; and
 - (b) the name and particulars of that person shall not be available for inspection under [section 110(3)(c)](#DLM309150); and
 - (c) the application for registration of that person shall not be available for inspection under [section 110(3)(d)](#DLM309150).
 
-(2) Without limiting the discretion conferred on the Chief Registrar by subsection (1), he or she may on the production of—
+(2) Without limiting the discretion conferred on the Electoral Commission by subsection (1), the Electoral Commission may on the production of—
 
 - (a) a protection order that is in force under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) in respect of any person; or
 - (aa) a restraining order that is in force under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) in respect of any person; or
 - (b) a statutory declaration from a constable to the effect that he or she believes that the personal safety of a person or of a person’s family could be prejudiced by the publication of that person’s name,—
 
-exercise in respect of that person’s name, and without further evidence or inquiry, the power conferred on the Chief Registrar by that subsection.
+exercise in respect of that person’s name, and without further evidence or inquiry, the power conferred on the Electoral Commission by that subsection.
 
 1956 No 107 s 62A; 1980 No 29 s 27
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1): amended, on 1 July 2012, by [section 52(18)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 115(2): amended, on 1 July 2012, by [section 52(13)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 115(2): amended, on 1 July 2012, by [section 52(18)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 115(2)(a): substituted, on 1 July 1996, by [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (1995 No 86).
 - Section 115(2)(aa): inserted, on 1 January 1998, by [section 45](../1997/92-harassment-act-1997.md#DLM417799) of the Harassment Act 1997 (1997 No 92).
 - Section 115(2)(b): substituted, on 17 August 2011, by [section 15](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367629) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -4333,7 +4472,7 @@ any information the production of which contravenes subsection (1).
 
 #### 117A Offence relating to misuse of electoral information supplied under section 111D
 
-(1) Every person commits an offence who knowingly and wilfully supplies, receives, or uses information of a kind described in [section 111C(2)](#DLM309162) that is provided by, or derived from information provided by, the Chief Registrar under [section 111D](#DLM309164), for any purpose other than a purpose authorised by section 111D(4) or [section 111F(4)](#DLM309168).
+(1) Every person commits an offence who knowingly and wilfully supplies, receives, or uses information of a kind described in [section 111C(2)](#DLM309162) that is provided by, or derived from information provided by, the Electoral Commission under [section 111D](#DLM309164), for any purpose other than a purpose authorised by section 111D(4) or [section 111F(4)](#DLM309168).
 
 (2) Every person who commits an offence against this section is liable on summary conviction,—
 
@@ -4343,6 +4482,7 @@ any information the production of which contravenes subsection (1).
 <details><summary>Amendment history</summary>
 
 - Section 117A: inserted, on 10 November 2003, by [section 41](../2002/1-electoral-amendment-act-2002.md#DLM130285) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 117A(1): amended, on 1 July 2012, by [section 52(17)(s)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -4425,13 +4565,14 @@ Every person shall be liable on summary conviction to a fine not exceeding $2,00
 - (a) as many copies as he or she may require of the main roll and the supplementary rolls, showing all deletions (except deletions made in the period beginning on the day after writ day and ending on the day before polling day) from the electoral roll and certified correct by the Registrar; and
 - (b) a copy of the list of post-writ day deletions referred to in [section 98(5)](#DLM309122).
 
-(2) Despite [section 106](#DLM309142), the Chief Registrar may, with the agreement of the Electoral Commission, direct Registrars to modify the form of any rolls supplied under this section if that is necessary to facilitate the use of technology for the scrutiny of the rolls under this Act.
+(2) Despite [section 106](#DLM309142), the Electoral Commission may direct Registrars to modify the form of any rolls supplied under this section if that is necessary to facilitate the use of technology for the scrutiny of the rolls under this Act.
 
 1956 No 107 s 65; 1983 No 104 s 14(1); 1990 No 1 s 29
 
 <details><summary>Amendment history</summary>
 
 - Section 123(2): added, on 18 March 2002, by [section 42](../2002/1-electoral-amendment-act-2002.md#DLM130287) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 123(2): amended, on 1 July 2012, by [section 52(14)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 123(2): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -4887,13 +5028,13 @@ Where any vacancy is filled under [section 137](#DLM309474), or the Electoral Co
 
 #### 140 Chief Registrar to be notified of writ
 
-Immediately after receiving a writ for an election to be held in any district, the Electoral Commission must notify the Chief Registrar of the issue of the writ.
-
 <details><summary>Amendment history</summary>
 
-- Section 140: substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 140: repealed, on 1 July 2012, by [section 50](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367678) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM309488"></a>
 
@@ -7640,7 +7781,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -7651,6 +7792,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204B(1)(d): amended, on 1 July 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
 
 </details>
 
@@ -8179,8 +8321,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $25,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $50,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $25,400 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $50,800 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -8189,6 +8331,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 205C(1)(a): amended, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 205C(1)(b): amended, on 1 July 2012, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
 
 </details>
 
@@ -8600,10 +8744,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,065,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $25,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,082,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $25,400 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $25,000 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $25,400 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -8612,7 +8756,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/142-electoral-expenditure-limit-order-2011.md) of the Electoral (Expenditure Limit) Order 2011 (SR 2011/142).
+- Section 206C(1)(a): amended, on 1 July 2012, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 206C(1)(b): amended, on 1 July 2012, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
+- Section 206C(2): amended, on 1 July 2012, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
 
 </details>
 
@@ -9064,13 +9210,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $300,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $305,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 206V(1): amended, on 1 July 2012, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) of the Electoral (Expenditure Limit) Order 2012 (SR 2012/86).
 
 </details>
 
@@ -10786,7 +10933,7 @@ Where any person knowingly provides money for any purpose which is contrary to t
 
 (1) Subject to subsection (2), no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement relating to an election (not being an election advertisement as defined in [section 3A](#DLM3486918)) unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of that person’s place of residence or business.
 
-(2) Subsection (1) shall not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, by the Chief Registrar of Electors, the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
+(2) Subsection (1) shall not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, by the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
 
 (3) Every person is guilty of an illegal practice who wilfully contravenes any provision of subsection (1).
 
@@ -10797,6 +10944,7 @@ Where any person knowingly provides money for any purpose which is contrary to t
 - Section 221A: inserted, on 6 December 1995, by [section 82](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371012) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 221A(1): amended, on 1 January 2011, by [section 31](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3069608) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 221A(1): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 221A(2): amended, on 1 July 2012, by [section 52(15)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 221A(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -11438,9 +11586,21 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 (2) A notice so posted shall be deemed to have been served at the time when the registered letter would in the ordinary course of post be delivered.
 
-(3) Where any notice is sent by registered letter addressed to any person at his or her place of residence as stated on the roll, with a special request that the letter be returned to the sender at the expiration of 15 days if the person to whom the letter is addressed cannot be found, the return of the letter by New Zealand Post Limited shall be deemed sufficient proof that the person has quitted that place of residence.
+(3) Where any notice is sent by registered letter addressed to any person at his or her place of residence as stated on the roll, with a special request that the letter be returned to the sender at the expiration of 15 days if the person to whom the letter is addressed cannot be found, the return of the letter by a person registered as a postal operator under the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) must be treated as sufficient proof that the person has quitted that place of residence.
+
+(4) **Registered letter** includes any service that—
+
+- (a) provides a system of recorded delivery; and
+- (b) is similar in nature to a registered post service provided by a person registered as a postal operator under the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257).
 
 1956 No 107 s 184
+
+<details><summary>Amendment history</summary>
+
+- Section 263(3): amended, on 1 July 2012, by [section 51(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367679) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263(4): inserted, on 1 July 2012, by [section 51(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367679) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM310476"></a>
 
@@ -11462,25 +11622,25 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 **responsible department** means the department of State that is, with the authority of the Prime Minister, responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
-(2) The purpose of this section is to facilitate the disclosure of information from the responsible department to the Chief Registrar for the purposes of—
+(2) The purpose of this section is to facilitate the disclosure of information from the responsible department to the Electoral Commission for the purposes of—
 
 - (a) verifying, for the purposes of this Act, that any person who is, or has applied to be, registered as an elector of an electoral district is qualified to be registered as an elector of that electoral district:
 - (b) verifying that a person who is, or has applied to be, registered as an elector is a person who the chief executive of the responsible department believes to be either—
   - (i) a person who is unlawfully in New Zealand; or
   - (ii) a person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type.
 
-(3) For the purposes of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may, at the request of the Chief Registrar, supply to the Chief Registrar any immigration information held by that department.
+(3) For the purposes of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may, at the request of the Electoral Commission, supply to the Electoral Commission any immigration information held by that department.
 
-(4) If, in relation to any person, immigration information is supplied to the Chief Registrar pursuant to subsection (3), the Chief Registrar may cause a comparison of that information to be made with any information that is held by the Chief Registrar and that relates to that person.
+(4) If, in relation to any person, immigration information is supplied to the Electoral Commission pursuant to subsection (3), the Electoral Commission may cause a comparison of that information to be made with any information that is held by the Electoral Commission and that relates to that person.
 
 (5) If the result of a comparison carried out pursuant to subsection (4) indicates that any person who has applied to be (but is not yet) registered as an elector, or who is on the electoral roll, is—
 
 - (a) a person who the chief executive of the responsible department believes is unlawfully in New Zealand; or
 - (b) a person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type,—
 
-the Chief Registrar must advise the Registrar of the electoral district in which that person is, or has applied to be, registered as an elector accordingly.
+the Electoral Commission must advise the Registrar of the electoral district in which that person is, or has applied to be, registered as an elector accordingly.
 
-(6) After receiving advice from the Chief Registrar under subsection (5) that, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Registrar must,—
+(6) After receiving advice from the Electoral Commission under subsection (5) that, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Registrar must,—
 
 - (a) if the person has applied to be (but is not yet) registered as an elector for the district, follow the procedure specified in [section 87A](#DLM3955636); or
 - (b) if the person is registered as an elector for the district and the name of the person is on the roll for the district, object under [section 96](#DLM309117) to the name of that person being on the roll for the district.
@@ -11488,11 +11648,16 @@ the Chief Registrar must advise the Registrar of the electoral district in which
 <details><summary>Amendment history</summary>
 
 - Section 263A: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 263A(2): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(2)(a): amended, on 17 August 2011, by [section 26(1)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(2)(b): amended, on 17 August 2011, by [section 26(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263A(3): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263A(4): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263A(5): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(5): amended, on 17 August 2011, by [section 26(3)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(5): amended, on 17 August 2011, by [section 26(3)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(6): substituted, on 17 August 2011, by [section 26(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367636) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263A(6): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -11500,7 +11665,7 @@ the Chief Registrar must advise the Registrar of the electoral district in which
 
 #### 263B Disclosure of personal information for enrolment purposes
 
-(1) The purpose of this section is to facilitate the disclosure of information described in subsection (2) by a specified agency to the Chief Registrar only for the purposes of—
+(1) The purpose of this section is to facilitate the disclosure of information described in subsection (2) by a specified agency to the Electoral Commission only for the purposes of—
 
 - (a) identifying persons who are qualified to apply to register as an elector but who have not yet registered; and
 - (b) encouraging those persons identified to register as an elector; and
@@ -11522,7 +11687,7 @@ the Chief Registrar must advise the Registrar of the electoral district in which
 - (c) the New Zealand Transport Agency; and
 - (d) the Department of Internal Affairs.
 
-(4) For the purposes of this section, any officer or employee or agent of a specified agency, authorised by the chief executive of that agency, may from time to time, at the request of the Chief Registrar, supply to the Chief Registrar any of the information described in subsection (2) held by that agency,—
+(4) For the purposes of this section, any officer or employee or agent of a specified agency, authorised by the chief executive of that agency, may from time to time, at the request of the Electoral Commission, supply to the Electoral Commission any of the information described in subsection (2) held by that agency,—
 
 - (a) in the case of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), in relation to any—
   - (i) beneficiary; or
@@ -11534,15 +11699,18 @@ the Chief Registrar must advise the Registrar of the electoral district in which
   - (i) who obtain New Zealand citizenship under the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683); or
   - (ii) by whom, or on whose behalf, an application is made under the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432) for the issue or renewal of a New Zealand passport.
 
-(5) If, in relation to any person, information is supplied to the Chief Registrar under subsection (4), the Chief Registrar may cause a comparison of that information to be made with any information that is held by the Chief Registrar and that relates to that person.
+(5) If, in relation to any person, information is supplied to the Electoral Commission under subsection (4), the Electoral Commission may cause a comparison of that information to be made with any information that is held by the Electoral Commission and that relates to that person.
 
 <details><summary>Amendment history</summary>
 
 - Section 263B: inserted, on 28 February 2002, by [section 97](../2002/1-electoral-amendment-act-2002.md#DLM131130) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 263B(1): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263B(3)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 263B(4): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263B(4)(a)(iii): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 263B(4)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 263B(4)(d): substituted, on 17 August 2011, by [section 27](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367637) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(5): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
 
@@ -11628,7 +11796,7 @@ provided that this section shall not apply with respect to the presentation of a
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing forms for the purposes of this Act:
-- (b) prescribing fees, or a scale of fees, for the supply of computer-compiled lists and electronic storage media by the Chief Registrar to any person under [section 114](#DLM309195), and for the giving of remote access by electronic means under that section:
+- (b) prescribing fees, or a scale of fees, for the supply of computer-compiled lists and electronic storage media by the Electoral Commission to any person under [section 114](#DLM309195), and for the giving of remote access by electronic means under that section:
 - (c) prescribing criteria, in addition to those specified in [section 111E(3)(a) to (d)](#DLM309166), of which the Minister of Justice and the Minister of Maori Affairs must be satisfied in relation to a particular person or body of persons before designating it under section 111E:
 - (ca) defining iwi organisation and other Maori organisation for the purposes of [sections 111A to 111F](#DLM309152):
 - (d) prescribing the time at which, and the manner in which, special voters may vote (whether at a polling place or not and whether in or outside New Zealand):
@@ -11643,6 +11811,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 267(b): substituted, on 28 February 2002, by [section 98](../2002/1-electoral-amendment-act-2002.md#DLM131133) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 267(b): amended, on 1 July 2012, by [section 52(17)(t)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 267(c): substituted, on 28 February 2002, by [section 98](../2002/1-electoral-amendment-act-2002.md#DLM131133) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 267(ca): inserted, on 28 February 2002, by [section 98](../2002/1-electoral-amendment-act-2002.md#DLM131133) of the Electoral Amendment Act 2002 (2002 No 1).
 
@@ -11740,13 +11909,19 @@ provided that this section shall not apply to the repeal of any reserved provisi
 
 (2) For the purpose of enabling the Representation Commission to divide New Zealand into electoral districts on the first occasion after this Act is passed, the Minister shall, as soon as is practicable after the commencement of this section, specify a period of 2 months during which any Maori may exercise the option given by [section 76](#DLM308829).
 
-(3) Following the report of the Chief Registrar under [section 77(6)](#DLM308830), the Government Statistician shall prepare a report on the General electoral population and the Maori electoral population in accordance with the provisions of this Act, based on the results of the periodical census conducted in the year 1991, and the report of the Chief Registrar made pursuant to section 77(6), and shall report the results of the census and his or her calculation of the electoral populations to the Surveyor-General and to the other members of the Commission.
+(3) Following the report of the Electoral Commission under [section 77(6)](#DLM308830), the Government Statistician shall prepare a report on the General electoral population and the Maori electoral population in accordance with the provisions of this Act, based on the results of the periodical census conducted in the year 1991, and the report of the Electoral Commission made pursuant to section 77(6), and shall report the results of the census and his or her calculation of the electoral populations to the Surveyor-General and to the other members of the Commission.
 
 (4) Upon the receipt of that report, the Surveyor-General shall prepare maps showing the distribution of the population and provisional boundaries for the General electoral districts and the Maori electoral districts and shall then call a meeting of the Commission.
 
 (5) The report so made by the Government Statistician, and the maps so prepared by the Surveyor-General, shall be sufficient evidence as to the General electoral population and the Maori electoral population of New Zealand or of the North Island or of the South Island or of any district.
 
 (6) In relation to the first occasion on which, after the commencement of this section, New Zealand is, under this Act, divided into electoral districts, [section 35(3)(f)(i)](#DLM308195) shall not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 269(3): amended, on 1 July 2012, by [section 52(18)(i)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM310498"></a>
 
@@ -13183,7 +13358,7 @@ Proceedings relating to an existing right, interest, title, immunity, or duty, c
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13224,11 +13399,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Electoral (Expenditure Limit) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/86-electoral-expenditure-limit-order-2012.md) (SR 2012/86)
+
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Electoral (Administration) Amendment Act 2011](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367601) (2011 No 57)
-
-[Electoral (Expenditure Limit) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/142-electoral-expenditure-limit-order-2011.md) (SR 2011/142)
 
 [Electoral (Finance Reform and Advance Voting) Amendment Act 2010](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926303) (2010 No 137)
 
@@ -13308,11 +13483,7 @@ Domestic Violence Act 1995 (1995 No 86): [section 132](https://github.com/joshmc
 
 Electoral Amendment Act 1995 (1995 No 60)
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
-
 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16): [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
-
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 Electoral Amendment Act 1993 (1993 No 98): section 31
 
