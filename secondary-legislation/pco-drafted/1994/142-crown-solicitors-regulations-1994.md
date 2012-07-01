@@ -10,9 +10,9 @@ gazetted: "1994-07-14"
 
 # Crown Solicitors Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/142/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/142/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 July 2012
 
 Catherine A Tizard, Governor-General
 
@@ -38,7 +38,16 @@ Pursuant to [section 81(1)(g)](../../../act/public/1989/44-public-finance-act-19
 
 (1) These regulations may be cited as the Crown Solicitors Regulations 1994.
 
-(2) Except as provided in [regulation 6(2)](#DLM192672), these regulations shall come into force on 1 August 1994.
+(2) These regulations (except [regulation 6](#DLM192672) as in force before 1 July 2012) come into force on 1 August 1994.
+
+(3) [Regulation 6](#DLM192672) (as in force before 1 July 2012) came into force on 15 July 1994.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1(2): amended, on 1 July 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 1(3): inserted, on 1 July 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192651"></a>
 
@@ -46,15 +55,39 @@ Pursuant to [section 81(1)(g)](../../../act/public/1989/44-public-finance-act-19
 
 In these regulations, unless the context otherwise requires,—
 
-**certified scale of fees** means the certified scale of all fees payable under these regulations prepared by the Solicitor-General in accordance with [regulation 6(1)](#DLM192672)
+**certified scale of fees** means the certified scale of all regular fees claimable under these regulations prepared by the Solicitor-General in accordance with [regulation 6(1)](#DLM192672)
 
 **civil matter** includes any appeal from any commission, committee, board, authority, or other administrative tribunal
 
 **Crown Solicitor** means a solicitor holding a warrant of appointment as such from the Governor-General
 
+**Crown Solicitor appropriation criminal case** means a criminal case to the extent only that work done on the case by or on behalf of a Crown Solicitor under, or pursuant to, the Crown Solicitor's warrant of appointment is to be funded by way of an appropriation that—
+
+- (a) is in Vote Attorney-General; and
+- (b) covers outputs that are or include work of that kind
+
 **Registrar** means a Registrar of the High Court; and includes a Deputy Registrar
 
 **year** means the period of 12 months ending on the expiration of 30 June.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **certified scale of fees**: amended, on 1 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 2 **Crown Solicitor appropriation criminal case**: inserted, on 1 July 2012, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
+
+<a id="DLM4555812"></a>
+
+#### 2A Crown Solicitor appropriation criminal cases
+
+The Solicitor-General must make available to Crown Solicitors information that enables them to determine what classes, descriptions, or kinds of work done on a criminal case by them or on their behalf under, or pursuant to, their warrants of appointment fall, at a particular time or times on or after 1 July 2012, within the definition in [regulation 2](#DLM192651) of a Crown Solicitor appropriation criminal case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 July 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192662"></a>
 
@@ -62,10 +95,16 @@ In these regulations, unless the context otherwise requires,—
 
 (1) These regulations shall apply to all legal business of the Crown conducted by Crown Solicitors on or after 1 August 1994.
 
+(1A) Despite subclause (1), Crown Solicitors' claims for fees for work done (whether on criminal cases or civil matters) before 1 July 2012 must be dealt with as if the [Crown Solicitors Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) had not been made, except that this subclause and the following regulations (as inserted, amended, or replaced, on 1 July 2012) apply to those claims:
+
+- (a) [regulation 4(2)](#DLM192664) (senior hourly rate of remuneration):
+- (b) [regulation 12](#DLM192680) (special cases).
+
 (2) Nothing in these regulations shall apply to the legal business of Public Trust or the Māori Trustee, except where any such trustee is acting as agent for a government department.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1A): inserted, on 1 July 2012, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
 - Regulation 3(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Regulation 3(2): amended, on 1 March 2002, pursuant to [section 152(1)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124504) of the Public Trust Act 2001 (2001 No 100).
 
@@ -79,43 +118,25 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Senior hourly rate of remuneration
 
-(1) In this regulation—
+(1) In preparing under [regulation 6(1)](#DLM192672) and after 30 June 2012 a certified scale of fees, the Solicitor-General must determine, for the purposes of these regulations and of the certified scale of fees, the senior hourly rate of remuneration for each financial year to which the certified scale of fees is to apply.
 
-**base period** means the period of 11 months beginning on 1 August 1994 and ending with the expiration of 30 June 1995
+(2) The senior hourly rate of remuneration determined under subclauses (1) to (5) (as in force before 1 July 2012), and in force immediately before 1 July 2012, continues in force, and applies or continues to apply in respect of claims for fees for work done before, on, or after 1 July 2012 in respect of criminal cases or civil matters, until it is replaced by a new rate determined under subclause (1) (as replaced on 1 July 2012).
 
-**practice**, in relation to a Crown Solicitor, means,—
+(3) After 30 June 2012 and until a replacement certified scale of fees is prepared and certified under [regulation 6(1)](#DLM192672), the hourly rates prescribed in the certified scale of fees in force immediately before 1 July 2012 and prescribed for the purposes of [regulation 15(2)(c)](#DLM192684) (as in force before 1 July 2012) must be taken to be the hourly rates prescribed for the purposes of [regulations 14A(2)(b)](#DLM4555849) and [15(2)(b)](#DLM192684) (as replaced on 1 July 2012).
 
-- (a) where the Crown Solicitor is in partnership with any other solicitor, the practice of the firm; or
-- (b) where the Crown Solicitor is in practice without any partner, the practice of the Crown Solicitor.
+(4) Subclause (3) does not limit the generality of subclause (2).
 
-(2) For the purposes of these regulations, the senior hourly rate of remuneration for the base period is $153.00 per hour, which rate is determined in accordance with a formula under which—
+(5) *\[Revoked\]*
 
-- (a) C + G + K = the senior hourly rate of remuneration; and
-- (b) C, the salary component, is $85.50 per hour; and
-- (c) G, the salary portion of the overhead component is $45.00 per hour; and
-- (d) K, the non-salary portion of the overhead component, is $22.50 per hour.
+<details><summary>Amendment history</summary>
 
-(3) For the purposes of these regulations, the Solicitor-General shall, for each year following the base period, determine the senior hourly rate of remuneration in accordance with the formula—
+- Regulation 4(1): replaced, on 1 July 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 4(2): replaced, on 1 July 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 4(3): replaced, on 1 July 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 4(4): replaced, on 1 July 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 4(5): revoked, on 1 July 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
 
-C<sub>t+1</sub> + G<sub>t+1</sub> + K<sub>t+1</sub> = the senior hourly rate of remuneration
-
-where—
-
-- (a) the salary component (C<sub>t+1</sub>) is determined in accordance with subclause (4); and
-- (b) the salary portion of the overhead component (G<sub>t+1</sub>) is determined—
-  - (i) in respect of the year beginning on 1 July 1995, by taking the salary component of the senior hourly rate of remuneration for the base period, namely $45.00 per hour, and increasing it by the percentage movement in law firm salaries paid to all staff (excluding any partner remuneration) since 30 September 1993:
-  - (ii) in respect of each year beginning on or after 1 July 1996, by taking the salary portion of the overhead component of the senior hourly rate of remuneration for the immediately preceding year and increasing it by the percentage movement in law firm salaries paid to all staff (excluding any partner remuneration) since the last determination; and
-- (c) the non-salary portion of the overhead component (K<sub>t+1</sub>) is determined—
-  - (i) in respect of the year beginning on 1 July 1995, by taking the non-salary portion of the overhead component of the senior hourly rate of remuneration for the base period, namely $22.50 per hour, and increasing it by the percentage amount by which the Consumer Price Index has increased for the period of 12 months ending with the immediately preceding 31 December:
-  - (ii) in respect of each year beginning on or after 1 July 1996, by taking the non-salary portion of the overhead component of the senior hourly rate of remuneration for the immediately preceding year and increasing it by the percentage amount by which the Consumer Price Index has increased for the period of 12 months ending with the immediately preceding 31 December.
-
-(4) The salary component referred to in subclause (3)(a) shall be determined in the following manner:
-
-- (a) the Solicitor-General shall ascertain from up-to-date independent survey information the average market salary for a solicitor with 8 years or more experience (amount **A**):
-- (b) amount A shall be increased by 50% (amount **B**):
-- (c) amount B shall be divided by 1 400 (being the accepted number of chargeable working hours per year) (amount **C<sub>t+1</sub>**).
-
-(5) The percentage movement in law firm salaries paid to all staff (excluding any partner remuneration) shall, for the purposes of subclause (3)(b), be ascertained from time to time by the Solicitor-General from up-to-date independent survey information.
+</details>
 
 <a id="DLM192671"></a>
 
@@ -127,9 +148,19 @@ Where any work is undertaken by any counsel on instructions by the Solicitor-Gen
 
 #### 6 Certified scale of fees
 
-(1) The Solicitor-General shall, before the commencement of the base period and before the commencement of each year beginning on or after 1 June 1995, prepare and certify a scale of all fees payable in accordance with these regulations, and shall forward a copy to each Crown Solicitor and each Registrar.
+(1) The Solicitor-General may, before 1 July in any year, prepare and certify a scale of all regular fees claimable in accordance with these regulations, and shall forward a copy to each Crown Solicitor and each Registrar.
 
-(2) This regulation shall come into force on the day after the date of the notification of these regulations in the *Gazette*.
+(2) Each of the following applies to each financial year until it is revoked and replaced under subclause (1):
+
+- (a) the certified scale of fees in force immediately before 1 July 2012:
+- (b) each scale of fees prepared and certified under subclause (1) after 30 June 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 1 July 2012, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 6(2): replaced, on 1 July 2012, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192673"></a>
 
@@ -169,13 +200,48 @@ No Crown Solicitor shall, as against the Crown in respect of any legal business 
 
 #### 11 Basis for claiming fees
 
-Fees claimed by a Crown Solicitor from the Crown shall not be assessed on the ordinary solicitor and client basis, but shall be claimed in accordance with [regulation 15](#DLM192684), without further charge for receiving instructions, attendances, correspondence, or reports.
+Fees that a Crown Solicitor claims from the Crown must be—
+
+- (a) assessed not on the ordinary solicitor and client basis, but under these regulations; and
+- (b) claimed under [regulation 14A](#DLM4555849) so far as they are fees for work done after 30 June 2012 in respect of Crown Solicitor appropriation criminal cases; and
+- (c) claimed under [regulation 15](#DLM192684) so far as they are fees for work done after 30 June 2012 in respect of—
+  - (i) criminal cases that are not Crown Solicitor appropriation criminal cases; or
+  - (ii) civil matters.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 1 July 2012, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192680"></a>
 
 #### 12 Special cases
 
-In any special case where the Solicitor-General is satisfied that the fee payable under these regulations is inadequate or excessive having regard to exceptional circumstances, the Solicitor-General may authorise such fee as the Solicitor-General considers fair and reasonable.
+(1) This regulation applies to a fee claimed under the rest of these regulations by a Crown Solicitor after 30 June 2012 (whether for work done before, on, or after 30 June 2012 in respect of a criminal case or a civil matter) (the **fee claimed**) if the Solicitor-General—
+
+- (a) is, under [regulation 14A(4)](#DLM4555849), to determine under this regulation the amount payable; or
+- (b) is, under [regulation 15(4)](#DLM192684), referred the invoice for the fee claimed to determine under this regulation the amount payable; or
+- (c) is satisfied that the fee claimed (whether or not it could properly be claimed under the rest of these regulations) is inadequate or excessive having regard to exceptional circumstances.
+
+(2) The Solicitor-General may authorise, instead of the fee claimed, any special fee (whether lesser or greater than the fee that could properly be claimed under the rest of these regulations) the Solicitor-General considers fair and reasonable.
+
+(3) In determining whether to authorise under subclause (2) a special fee greater than the fee that could properly be claimed under the rest of these regulations, the Solicitor-General may have regard to the extent (if any) to which—
+
+- (a) the Solicitor-General was so far as practicable notified promptly by or on behalf of the Crown Solicitor of—
+  - (i) the work for which the special fee is claimed by the Crown Solicitor; and
+  - (ii) every reason why the Solicitor-General might under subclause (2) authorise the special fee; and
+- (b) the Crown Solicitor has complied with any current relevant guidelines issued under subclause (4).
+
+(4) The Solicitor-General may for the purposes of this regulation issue guidelines relating to special fees.
+
+(5) Subclauses (3) and (4) do not limit the generality of the Solicitor-General's discretion under subclause (2), and subclause (2) does not limit, and is not limited by, the Solicitor-General's discretion under [regulation 26(2)](#DLM192699).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 1 July 2012, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192681"></a>
 
@@ -191,41 +257,94 @@ Where a Crown Solicitor has recovered and received costs in any transaction or p
 
 <a id="DLM192683"></a>
 
-## Part 4 Certification of fees
-
-<a id="DLM192684"></a>
-
-#### 15 Certification of fees
-
-(1) A Crown Solicitor having a claim against the Crown for costs under these regulations shall set out full particulars of the claim in an invoice to be prepared and signed by the Crown Solicitor; and, if the claim is in respect of proceedings in the High Court, shall forward the invoice to the Registrar of the Registry in which the proceedings were heard, and in any other case shall forward it to a Registrar. In any event, the costs claimed shall be at the rates applicable at the time the work or any part of the work was done.
-
-(2) Subject to subclause (5), the Registrar shall certify that the fees claimed are payable in accordance with these regulations, in the following circumstances:
-
-- (a) the Registrar is satisfied that the fees claimed are correct in accordance with the certified scale of fees:
-- (b) these regulations require the fees to be fixed by reference to a maximum, and the fee claimed does not exceed the maximum specified in the certified scale of fees and is, in the Registrar's opinion, fair and reasonable:
-- (c) there being no appropriate fee provided for in these regulations, the fee claimed is in the Registrar's opinion, fair and reasonable and does not exceed,—
-  - (i) in the case of a Crown Solicitor or senior counsel, the senior hourly rate of remuneration; or
-  - (ii) in the case of an intermediate counsel, 80% of the senior hourly rate of remuneration; or
-  - (iii) in the case of a junior counsel, 65% of the senior hourly rate of remuneration—
-
-  for each hour actually involved:
-
-- (d) in respect of appearances in the High Court, the Registrar is also satisfied that the appearances of which particulars are given were duly made.
-
-(3) If, in the opinion of the Registrar, the time involved or the nature of the service actually performed in any case does not justify the payment of the full fees set out in the certified scale of fees, or the work occasioned in any transaction or proceeding is reduced by the fact that the transaction or proceeding is one of a number or series of transactions or proceedings that are similar or that arise out of the same set or circumstances, the Registrar shall approve such lesser fee as the Registrar considers fair and reasonable and shall so certify on the invoice.
-
-(4) In respect of criminal cases in the High Court or Court of Appeal or Supreme Court, and in respect of criminal cases heard on indictment in a District Court, the Registrar shall forward the invoice so certified to the Crown Law Office for payment, and in all other cases the Registrar shall return the invoice so certified to the Crown Solicitor for submission to the appropriate government department, whose chief executive or other authorised certifying officer, if satisfied that the services charged for have been duly performed, shall so certify and arrange payment.
-
-(5) If either—
-
-- (a) the fee claimed exceeds the amount that, in the opinion of the Registrar, could properly be claimed under subclause (2), and is claimed by reason of special circumstances; or
-- (b) the Registrar is in doubt as to whether the fee is a proper fee for the Registrar to certify,—
-
-the Registrar shall refer the invoice with a memorandum setting forth his or her reasons to the Solicitor-General to determine the amount payable pursuant to [regulation 12](#DLM192680).
+## Part 4 Approval and certification of fees
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(4): amended, on 1 April 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/31-crown-solicitors-amendment-regulations-2004.md) of the Crown Solicitors Amendment Regulations 2004 (SR 2004/31).
+- Heading: amended, on 1 July 2012, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
+
+<a id="DLM4555849"></a>
+
+#### 14A Crown Solicitor appropriation criminal cases: Solicitor-General approval
+
+(1) A Crown Solicitor who has a claim against the Crown for fees under these regulations for work done after 30 June 2012 in respect of a Crown Solicitor appropriation criminal case must—
+
+- (a) claim those fees at the rate or rates applicable when the work, or each part of the work, concerned was done or, as the case may be, as special fees payable only if authorised by the Solicitor-General under [regulation 12](#DLM192680); and
+- (b) set out full particulars of the claim in an invoice prepared and signed by the Crown Solicitor; and
+- (c) forward the invoice to the Solicitor-General.
+
+(2) The Solicitor-General must (unless subclause (3) or (4) requires the Solicitor-General to do otherwise) approve the fees claimed as payable in accordance with these regulations if,—
+
+- (a) so far as the fees claimed are subject to a maximum specified in, or are of a kind or kinds otherwise provided for in, the certified scale of fees, the Solicitor-General is satisfied that,—
+  - (i) so far as they are required by these regulations to be fixed by reference to a maximum, they are fair and reasonable and do not exceed the maximum specified in the certified scale of fees:
+  - (ii) so far as they are not required by these regulations to be fixed by reference to a maximum, they are correct in accordance with the certified scale of fees; and
+- (b) so far as the fees claimed are not subject to a maximum specified in, or are not of a kind or kinds otherwise provided for in, the certified scale of fees, in the Solicitor-General's opinion they are fair and reasonable and do not exceed, for each hour actually involved,—
+  - (i) in the case of a Crown Solicitor or senior counsel, the senior hourly rate of remuneration; or
+  - (ii) in the case of an intermediate counsel, 80% of the senior hourly rate of remuneration; or
+  - (iii) in the case of a junior counsel, 65% of the senior hourly rate of remuneration.
+
+(3) The Solicitor-General must, however, approve a fee that is less than the fee claimed, but that the Solicitor-General nevertheless considers fair and reasonable, if, in the Solicitor-General's opinion,—
+
+- (a) the time involved or the nature of the service actually performed in any case does not justify the payment of the fee claimed; or
+- (b) the work occasioned in any transaction or proceeding is reduced by the fact that the transaction or proceeding is one of a number or series of transactions or proceedings that are similar, or that arise out of the same set of circumstances; or
+- (c) the fee claimed appears to the Solicitor-General to be excessive in the light of the amount that, in the Solicitor-General's opinion, could properly be claimed under subclause (2), experience with comparable claims, or both.
+
+(4) The Solicitor-General must, however, determine under regulation 12 the amount payable (instead of approving all, or the relevant part, of the invoice, under subclause (2) or (3)) if—
+
+- (a) the fee claimed exceeds the amount that, in the Solicitor-General's opinion, could properly be claimed under subclause (2), and is claimed by reason of special circumstances; or
+- (b) the Solicitor-General considers that the fee is not a proper fee to approve under subclause (2) or (3).
+
+(5) The Solicitor-General must arrange the payment by the Crown Law Office of the following:
+
+- (a) an invoice approved under subclause (2) or (3):
+- (b) a special fee authorised under regulation 12 for work done in respect of a Crown Solicitor appropriation criminal case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 July 2012, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
+
+<a id="DLM192684"></a>
+
+#### 15 Other criminal cases or civil matters: Registrar certification
+
+(1) A Crown Solicitor who has a claim against the Crown for fees under these regulations for work done after 30 June 2012 in respect of a criminal case that is not a Crown Solicitor appropriation criminal case, or for work done after 30 June 2012 in respect of a civil matter, must—
+
+- (a) claim those fees at the rate or rates applicable when the work, or each part of the work, concerned was done or, as the case may be, as special fees payable only if authorised by the Solicitor-General under regulation 12; and
+- (b) set out full particulars of the claim in an invoice prepared and signed by the Crown Solicitor; and
+- (c) forward the invoice to a Registrar (as defined in [regulation 2](#DLM192651)).
+
+(2) The Registrar must (unless subclause (3) or (4) requires the Registrar to do otherwise) certify that the fees claimed are payable in accordance with these regulations if,—
+
+- (a) so far as the fees claimed are subject to a maximum specified in, or are of a kind or kinds otherwise provided for in, the certified scale of fees, the Registrar is satisfied that,—
+  - (i) so far as they are required by these regulations to be fixed by reference to a maximum, they are fair and reasonable and do not exceed the maximum specified in the certified scale of fees:
+  - (ii) so far as they are not required by these regulations to be fixed by reference to a maximum, they are correct in accordance with the certified scale of fees; and
+- (b) so far as the fees claimed are not subject to a maximum specified in, or are not of a kind or kinds otherwise provided for in, the certified scale of fees, in the Registrar's opinion they are fair and reasonable and do not exceed, for each hour actually involved,—
+  - (i) in the case of a Crown Solicitor or senior counsel, the senior hourly rate of remuneration; or
+  - (ii) in the case of an intermediate counsel, 80% of the senior hourly rate of remuneration; or
+  - (iii) in the case of a junior counsel, 65% of the senior hourly rate of remuneration.
+
+(3) The Registrar must, however, certify a fee that is less than the amount that, in the Registrar's opinion, could properly be claimed under subclause (2), but that is a lesser fee that the Registrar nevertheless considers fair and reasonable, and must certify on the invoice that the Registrar is doing so if, in the Registrar's opinion,—
+
+- (a) the time involved or the nature of the service actually performed in any case does not justify the payment of the full fees set out in the certified scale of fees; or
+- (b) the work occasioned in any transaction or proceeding is reduced by the fact that the transaction or proceeding is one of a number or series of transactions or proceedings that are similar, or that arise out of the same set of circumstances.
+
+(4) The Registrar must, however, refer all, or the relevant part, of the invoice uncertified (along with a memorandum setting out the Registrar's reasons for referring all, or the relevant part, of the invoice) to the Solicitor-General to determine under [regulation 12](#DLM192680) the amount payable, if—
+
+- (a) the fee claimed exceeds the amount that, in the Registrar's opinion, could properly be claimed under subclause (2), and is claimed by reason of special circumstances; or
+- (b) the Registrar is in doubt as to whether the fee is a proper fee for the Registrar to certify.
+
+(5) If the Registrar certifies the invoice under subclause (2) or (3), or receives a copy of the Solicitor-General's authorisation under [regulation 12](#DLM192680) of a special fee for work done in respect of a criminal case that is not a Crown Solicitor appropriation criminal case or in respect of a civil matter,—
+
+- (a) the Registrar must return the certified invoice, or the copy of the authorisation of the special fee, to the Crown Solicitor for submission to the appropriate government department (for example, to the Crown Law Office if the invoice or the special fee is for work done by the Crown Solicitor for the Crown Law Office in respect of a criminal case that is not a Crown Solicitor appropriation criminal case); and
+- (b) the appropriate government department's chief executive or other authorised certifying officer, if satisfied that the services charged for have been duly performed, must so certify and arrange payment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: replaced, on 1 July 2012, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
 
 </details>
 
@@ -273,7 +392,13 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 - (b) in the case of an intermediate counsel, 53% of the senior hourly rate of remuneration:
 - (c) in the case of a junior counsel, 43% of the senior hourly rate of remuneration.
 
-(2) Such special allowance shall not be payable in addition to any other payment for preparation or otherwise in respect of the same time.
+(2) Such special allowance shall not be claimable in addition to any other payment for preparation or otherwise in respect of the same time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: amended, on 1 July 2012, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192691"></a>
 
@@ -283,11 +408,13 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 
 #### 20 Fees for preparation
 
-(1) Subject to subclauses (2) and (3), for preparation in respect of any trial, hearing, or interlocutory matter in respect of any criminal or civil matter before any court, commission, committee, board, authority, or other administrative tribunal there shall be paid remuneration at the following rate per hour:
+(1) For preparation in respect of any trial, hearing, or interlocutory matter in respect of any criminal or civil matter before any court, commission, committee, board, authority, or other administrative tribunal remuneration may be claimed at the following rate per hour:
 
 - (a) in the case of a Crown Solicitor or a senior counsel, the senior hourly rate of remuneration:
 - (b) in the case of an intermediate counsel, 80% of the senior hourly rate of remuneration:
 - (c) in the case of a junior counsel, 65% of the senior hourly rate of remuneration.
+
+(1A) Subclause (1) is subject to subclauses (2) and (3).
 
 (2) The maximum number of hours for which payment may be claimed under subclause (1) shall be as follows:
 
@@ -302,6 +429,9 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(1): amended, on 1 July 2012, by [regulation 15(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 20(1): amended, on 1 July 2012, by [regulation 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 20(1A): inserted, on 1 July 2012, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
 - Regulation 20(2)(c): amended, on 1 April 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/31-crown-solicitors-amendment-regulations-2004.md) of the Crown Solicitors Amendment Regulations 2004 (SR 2004/31).
 
 </details>
@@ -310,11 +440,13 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 
 #### 21 Fees for appearances
 
-(1) Subject to subclauses (2) to (4), for appearance in respect of any trial or hearing, whether of a criminal or civil nature, before any court, commission, committee, board, authority, or other administrative tribunal there shall be paid remuneration at the following rate, multiplied in each case by 4, for each half day or part of a half day:
+(1) For appearance in respect of any trial or hearing, whether of a criminal or civil nature, before any court, commission, committee, board, authority, or other administrative tribunal remuneration may be claimed at the following rate, multiplied in each case by 4, for each half day or part of a half day:
 
 - (a) in the case of a Crown Solicitor or a senior counsel, the senior hourly rate of remuneration:
 - (b) in the case of an intermediate counsel, 80% of the senior hourly rate of remuneration:
 - (c) in the case of a junior counsel, 65% of the senior hourly rate of remuneration.
+
+(1A) Subclause (1) is subject to subclauses (2) to (4).
 
 (2) For appearance in respect of interlocutory matters argued before trial or hearing, including applications for bail, and in respect of appearances on sentencing of prisoners in respect of each indictment or as the result of one committal hearing or committal for sentence, regardless of the number of prisoners or charges, there shall be paid remuneration at the following rate per hour:
 
@@ -328,6 +460,9 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21(1): amended, on 1 July 2012, by [regulation 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 21(1): amended, on 1 July 2012, by [regulation 16(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 21(1A): inserted, on 1 July 2012, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
 - Regulation 21(2): amended, on 29 June 2009, by [section 18](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
@@ -336,51 +471,96 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 
 #### 22 Appeals to High Court against sentence
 
-For preparation and appearance in respect of an appeal against sentence only in the High Court, there shall be paid the following fee:
+For preparation and appearance in respect of an appeal against sentence only in the High Court, the following fee may be claimed:
 
 - (a) where the appeal is brought by the person convicted, a fee equal to the senior hourly rate of remuneration multiplied by one and a half:
 - (b) where the appeal is brought by the informant pursuant to [section 115A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312678) of the Summary Proceedings Act 1957, a fee equal to the senior hourly rate of remuneration multiplied by 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: amended, on 1 July 2012, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192696"></a>
 
 #### 23 Fee for instructing other counsel
 
-Where a Crown Solicitor instructs counsel from outside the Crown Solicitor's own practice to appear on any prosecution or appeal (including preparing and presenting the indictment), the following fee shall be paid for preparing instructions:
+Where a Crown Solicitor instructs counsel from outside the Crown Solicitor's own practice to appear on any prosecution or appeal (including preparing and presenting the indictment), the following fee may be claimed for preparing instructions:
 
 - (a) where the instructions are prepared by the Crown Solicitor himself or herself, or by a senior counsel, a fee equal to 150% of the senior hourly rate of remuneration:
 - (b) where the instructions are prepared by an intermediate counsel, a fee equal to 120% of the senior hourly rate of remuneration:
 - (c) where the instructions are prepared by a junior counsel, a fee equal to 97.5% of the senior hourly rate of remuneration.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 23: amended, on 1 July 2012, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
+
 <a id="DLM192697"></a>
 
 #### 24 Fees for arranging fixtures, attending callovers, etc
 
-For attendance before a Registrar or Judge in the High Court or a District Court for the arrangement of fixtures and the discussion and settlement of related matters, there shall be paid a fee at such hourly rate as the Solicitor-General shall determine for the time actually spent in such attendance, one such fee being payable regardless of the number of fixtures or other matters dealt with on the attendance.
+For attendance before a Registrar or Judge in the High Court or a District Court for the arrangement of fixtures and the discussion and settlement of related matters, a Crown Solicitor may claim a fee at such hourly rate as the Solicitor-General shall determine for the time actually spent in such attendance, one such fee being claimable regardless of the number of fixtures or other matters dealt with on the attendance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: amended, on 1 July 2012, by [regulation 19(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 24: amended, on 1 July 2012, by [regulation 19(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192698"></a>
 
 #### 25 Second counsel
 
-In trials and appeals on a charge of murder in which second counsel is engaged, and in preliminary investigations of such charges where the Solicitor-General has authorised the engagement of second counsel, and in any other civil or criminal matter in respect of which the Solicitor-General has authorised the employment of second counsel, the remuneration payable to that second counsel, whether or not from the Crown Solicitor's own practice, for preparation and appearance shall be determined in accordance with the foregoing provisions of this Part as if the second counsel were acting as sole counsel.
+In trials and appeals on a charge of murder in which second counsel is engaged, and in preliminary investigations of such charges where the Solicitor-General has authorised the engagement of second counsel, and in any other civil or criminal matter in respect of which the Solicitor-General has authorised the employment of second counsel, the remuneration claimable in respect of that second counsel, whether or not from the Crown Solicitor's own practice, for preparation and appearance shall be determined in accordance with the foregoing provisions of this Part as if the second counsel were acting as sole counsel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 1 July 2012, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM192699"></a>
 
 #### 26 Fees where civil proceedings settled before trial
 
-(1) Subject to subclause (2), the fee to be allowed in any civil matter that is settled between the parties before the trial shall be either—
+(1) The claimable fee in any civil matter that is settled between the parties before the trial is either—
 
 - (a) half of such amount as would have been awarded by the court as party and party costs in accordance with the appropriate court scale on the amount of the claim if the matter had gone to trial and had occupied 1 full day; or
 - (b) a fee calculated in accordance with [regulations 20](#DLM192692) and [21](#DLM192694),—
 
 whichever is the greater.
 
-(2) Without limiting the generality of the powers conferred on the Solicitor-General by [regulation 12](#DLM192680), the Solicitor-General may, in any case to which subclause (1) of this regulation applies, fix a higher or lower fee than the fee that would otherwise be payable in accordance with that subclause if, having regard to all the circumstances of the case including the amount of the claim, the Solicitor-General thinks such a different fee would be appropriate.
+(1A) Subclause (1) is subject to subclause (2).
+
+(2) The Solicitor-General may, in any case to which subclause (1) of this regulation applies, fix a higher or lower fee than the fee that would otherwise be claimable in accordance with that subclause if, having regard to all the circumstances of the case including the amount of the claim, the Solicitor-General thinks such a different fee would be appropriate.
+
+(3) Subclause (2) does not limit, and is not limited by, [regulation 12(2)](#DLM192680).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, on 1 July 2012, by [regulation 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 26(1A): inserted, on 1 July 2012, by [regulation 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 26(2): amended, on 1 July 2012, by [regulation 21(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 26(2): amended, on 1 July 2012, by [regulation 21(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+- Regulation 26(3): inserted, on 1 July 2012, by [regulation 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM193100"></a>
 
 #### 27 Counsel assisting
 
-Where, at the request of a court or an administrative tribunal, and with the prior approval of the Solicitor-General, a Crown Solicitor appears in any matter or action, or on any appeal, and argues any question of law or of fact arising in the matter, action, or proceedings, and the court makes no order as to the payment of the Crown Solicitor's costs pursuant to [section 99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, the fees payable to that Crown Solicitor for preparation and appearance shall be determined in accordance with [regulations 20](#DLM192692) and [21](#DLM192694) as if the Crown Solicitor were representing the Crown.
+Where, at the request of a court or an administrative tribunal, and with the prior approval of the Solicitor-General, a Crown Solicitor appears in any matter or action, or on any appeal, and argues any question of law or of fact arising in the matter, action, or proceedings, and the court makes no order as to the payment of the Crown Solicitor's costs pursuant to [section 99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, the fees claimable by that Crown Solicitor for preparation and appearance shall be determined in accordance with [regulations 20](#DLM192692) and [21](#DLM192694) as if the Crown Solicitor were representing the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: amended, on 1 July 2012, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) of the Crown Solicitors Amendment Regulations 2012 (SR 2012/108).
+
+</details>
 
 <a id="DLM193101"></a>
 
@@ -457,7 +637,7 @@ Date of notification in *Gazette*: 14 July 1994.
 
 ### 1 General
 
-This is a reprint of the Crown Solicitors Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Solicitors Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -497,6 +677,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Solicitors Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/108-crown-solicitors-amendment-regulations-2012.md) (SR 2012/108)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
