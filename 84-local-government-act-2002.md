@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 24 December 2002
 
@@ -310,7 +310,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - (d) *\[Repealed\]*
 - (e) New Zealand Local Government Association Incorporated; or
 - (f) New Zealand Local Government Insurance Corporation Limited and its subsidiaries; or
-- (g) Watercare Services Limited and any subsidiary of Watercare Services Limited; or
+- (g) *\[Repealed\]*
 - (h) a company or other organisation (as defined in subsection (2)) of which the New Zealand Local Government Association Incorporated has control directly or indirectly by whatever means; or
 - (i) an organisation exempted under [section 7](#DLM171496).
 
@@ -331,6 +331,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 6(4)(a): substituted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 6(4)(ca): inserted, on 7 July 2004, by [section 3(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303194) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Section 6(4)(d): repealed, on 1 July 2004, by [section 48(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 6(4)(g): repealed, on 1 July 2012, by [section 113(2)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
 
@@ -2196,7 +2197,7 @@ A summary of the information contained in a statement of proposal must—
 
 #### 99 Audit of information in annual report and summary
 
-(1) In addition to the information required by [Part 3 of Schedule 10](#DLM3419233), the annual report must contain the auditor's report on—
+(1) In addition to the information required by [Part 3](#DLM3419233) of Schedule 10, the annual report must contain the auditor's report on—
 
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
 - (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235)of Schedule 10; and
@@ -15617,7 +15618,7 @@ This Act amends the Building Act 2004.
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 13 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -15670,7 +15671,7 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 7](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925111)
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1), (2)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 [Local Government Amendment Act 2009](../2009/48-local-government-amendment-act-2009.md#DLM2491200) (2009 No 48)
 
