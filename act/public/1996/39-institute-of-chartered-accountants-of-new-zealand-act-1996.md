@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2012
 
 **Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
@@ -310,6 +310,14 @@ has the same privileges as witnesses have in a court.
 - (d) any Minister of the Crown or officer charged with the administration of any law or the Controller and Auditor-General from appointing, or authorising or approving the appointment of, any person as auditor in respect of any undertaking.
 
 (4) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+
+(5) Nothing in this section limits [sections 8](../2011/21-auditor-regulation-act-2011.md#DLM3231435) and [9](../2011/21-auditor-regulation-act-2011.md#DLM3616753) of the Auditor Regulation Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(5): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
 
 <a id="DLM391417"></a>
 
@@ -818,7 +826,7 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 ### 1 General
 
-This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996. It incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996. It incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -858,6 +866,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 [New Zealand Institute of Chartered Accountants Amendment Act 2010](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043100) (2010 No 74)
 
