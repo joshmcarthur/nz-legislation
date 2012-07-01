@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 6 September 2006
 
@@ -4836,7 +4836,7 @@ If the registration of a KiwiSaver scheme is cancelled, the KiwiSaver scheme rul
 The persons who were trustees of the relevant KiwiSaver scheme immediately before the scheme was wound up—
 
 - (a) must, within 4 months of the date on which the winding up takes effect, ensure that final financial statements of the scheme, showing the financial position of the scheme as at the date on which the winding up takes effect, are prepared; and
-- (b) must, within 4 months of the date on which the winding up takes effect, ensure that those final financial statements are audited; and
+- (b) must, within 4 months of the date on which the winding up takes effect, ensure that those final financial statements are audited by a licensed auditor or a registered audit firm (within the meaning of [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); and
 - (c) must, within 28 days after the final financial statements have been audited, ensure that—
   - (i) a copy of those financial statements is sent to the FMA and to every person who was a member of the scheme immediately before it was wound up; and
   - (ii) the FMA and the members are advised in writing of the manner in which remaining assets (if any) of the scheme are to be distributed; and
@@ -4847,6 +4847,7 @@ The persons who were trustees of the relevant KiwiSaver scheme immediately befor
 <details><summary>Amendment history</summary>
 
 - Section 174(a): amended, on 1 May 2011, by [section 45(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638429) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 174(b): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 174(b): amended, on 1 May 2011, by [section 45(1)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638429) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 174(c): substituted, on 1 May 2011, by [section 45(2)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638429) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 174(d): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -6859,53 +6860,6 @@ Each of the following KiwiSaver schemes is eligible, on its effective date, to b
 - (h) Supereasy KiwiSaver Superannuation Scheme:
 - (i) Waterfront Industry KiwiSaver Scheme.
 
-<a id="DLM3729725"></a>
-
-#### 63 Parties to trust deed may execute amendment to trust deed
-
-(1) This section applies—
-
-- (a) to a trust deed that, immediately before the commencement date, governs a KiwiSaver scheme; and
-- (b) to a new trust deed that replaces an existing trust deed under section 64; and
-- (c) despite anything to the contrary in the trust deed or a relevant enactment, or in any other enactment, rule of law, or agreement, including anything relating to the consent of any person or organisation to the making of amendments to the trust deed.
-
-(2) The parties to the trust deed may, from time to time, until 30 September 2012, make any amendments to the trust deed that are necessary or desirable to ensure, or in connection with ensuring, that the trust deed complies with the relevant enactments as amended by this Act.
-
-(3) However, the parties must not amend the trust deed under this section without the prior written consent of the FMA.
-
-(4) An amendment to the trust deed made under this section must be treated for all purposes as if it were authorised to be made and were made in accordance with the provisions of the trust deed before the amendment was made.
-
-(5) This section expires, and is repealed, on the close of 30 September 2012.
-
-<a id="DLM3729726"></a>
-
-#### 64 Conversion of umbrella trusts to separate trusts
-
-(1) This section applies—
-
-- (a) to a trust deed (**existing trust deed**) that, immediately before the commencement date, governs a KiwiSaver scheme and a registered superannuation scheme under an umbrella trust; and
-- (b) despite anything to the contrary in the trust deed or a relevant enactment, or in any other enactment, rule of law, or agreement, including anything relating to the consent of any person or organisation to the making of amendments to the trust deed.
-
-(2) The parties to an existing trust deed may, until 30 September 2012, rescind the existing trust deed, provided that the existing trust deed is immediately replaced with a new trust deed in respect of each scheme governed by the existing trust deed.
-
-(3) However,—
-
-- (a) an existing trust deed must not be rescinded, and new trust deeds must not be executed, under this section without the prior written consent of the FMA; and
-- (b) the parties to, and provisions of, a new trust deed must differ from the parties to, and provisions of, the existing trust deed only to the extent that is necessary or desirable to ensure, or in connection with ensuring, that the new trust deed complies with the relevant enactments as amended by this Act.
-
-(4) On the replacement of an existing trust deed with new trust deeds under this section,—
-
-- (a) the KiwiSaver scheme and the registered superannuation scheme—
-  - (i) are governed by separate trusts rather than by an umbrella trust; and
-  - (ii) must be treated as separate persons for the purposes of the Income Tax Act 2007 and the Tax Administration Act 1994; and
-- (b) no assets or liabilities are removed from the KiwiSaver scheme or the registered superannuation scheme; and
-- (c) no new settlement (as defined in section YA 1 of the Income Tax Act 2007) occurs; and
-- (d) the KiwiSaver scheme must be treated as the same scheme; and
-- (e) the registered superannuation scheme must be treated as the same scheme; and
-- (f) the persons who were members of each scheme immediately before the replacement of the existing trust deed continue to be members of the same scheme.
-
-(5) This section expires, and is repealed, on the close of 30 September 2012.
-
 <a id="DLM3729728"></a>
 
 #### 65 Providers must notify existing members of changes
@@ -7001,7 +6955,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7042,11 +6996,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+KiwiSaver Amendment Act 2011 (2011 No 8): [sections 63](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638473), [64](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638474)
+
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
 
 Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 62](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639908)
 
