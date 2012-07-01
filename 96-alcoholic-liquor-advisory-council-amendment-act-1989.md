@@ -9,13 +9,23 @@ assent: "1989-10-25"
 
 # Alcoholic Liquor Advisory Council Amendment Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/96/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/96/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 October 1989
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Health.
 
-An Act to amend the [Alcoholic Liquor Advisory Council Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md)
+<details><summary>Amendment history</summary>
+
+- Alcoholic Liquor Advisory Council Amendment Act 1989: repealed, on 1 July 2012, pursuant to section 13(1) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
+
+An Act to amend the Alcoholic Liquor Advisory Council Act 1976
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -120,3 +130,19 @@ This section amended s [22](https://github.com/joshmcarthur/nz-legislation/blob/
 - Subsection (2) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “the Customs” for the words “any Collector of Customs”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Alcoholic Liquor Advisory Council Amendment Act 1989. The eprint incorporates all the amendments to the Act as at 1 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): section 13(1)
