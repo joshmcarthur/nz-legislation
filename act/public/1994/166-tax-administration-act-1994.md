@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 20 December 1994
 
@@ -164,8 +164,6 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 as the context requires
 
 **challenge notice** means a notice issued by the Commissioner in accordance with [section 89P](#DLM3997033)
-
-**Charities Commission** means the Charities Commission established under [Part 1](../2005/39-charities-act-2005.md#DLM344373) of the Charities Act 2005
 
 **civil penalty** means—
 
@@ -803,7 +801,7 @@ under the tax law
 - Section 3(1) **challenge**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by[section 3(6)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **challenge** paragraph (ab): inserted, on 29 August 2011, by [section 142(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **challenge notice**: inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 3(1) **Charities Commission**: inserted, on 1 November 2006, by [section 70](../2005/39-charities-act-2005.md#DLM345510) of the Charities Act 2005 (2005 No 39).
+- Section 3(1) **Charities Commission**: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 3(1) **civil penalty**: substituted (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -2793,7 +2791,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (eb) has a tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007:
 - (ec) is a listed research provider under [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of that Act:
 - (ed) is an employer to whom [section RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804) of that Act applies in relation to the treatment of a tax credit for a payroll donation:
-- (f) is a company that is an ICA company, a FDPA company, a BETA company, a BETA person, a PCA company, or a PCA person:
+- (f) is a company that is an ICA company, a FDPA company, a BETA person, a PCA company, or a PCA person:
 - (fb) is a resident foreign trustee of a foreign trust in any income year,—
 
 shall keep in New Zealand sufficient records in the English language to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
@@ -2843,7 +2841,7 @@ provided that the Commissioner may, on application in writing being made to the 
 
 - (a) books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure:
 - (b) vouchers, bank statements, invoices, receipts, and such other documents as are necessary to verify the entries in the books of account referred to in paragraph (a):
-- (c) accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or [section OA 3](../2007/97-income-tax-act-2007.md#DLM1518637) for accounts under [subparts OE](../2007/97-income-tax-act-2007.md#DLM1519177) and [OJ](../2007/97-income-tax-act-2007.md#DLM1519284), and [sections OP 97 to OP 108](../2007/97-income-tax-act-2007.md#DLM1519646) of the Income Tax Act 2007, and any statement to be retained under [section 31](#DLM350791) or [71](#DLM351884) of this Act:
+- (c) accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or [section OA 3](../2007/97-income-tax-act-2007.md#DLM1518637) for accounts under [subparts OE](../2007/97-income-tax-act-2007.md#DLM1519177) and [OJ](../2007/97-income-tax-act-2007.md#DLM1519284), of the Income Tax Act 2007, and any statement to be retained under [section 31](#DLM350791) or [71](#DLM351884) of this Act:
 - (d) in the case of a foreign trust, other than for the period for which [section 59B(3)](#DLM351802) applies,—
   - (i) documents that evidence the creation and constitution of the foreign trust; and
   - (ii) particulars of settlements made on, and distributions made by, the foreign trust, including the date of the settlement or distribution, the name and address (if known) of the settlor of the settlement, the name and address (if known) of the recipient of the distribution; and
@@ -2884,6 +2882,7 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(2)(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by [section 605(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(g): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -2916,6 +2915,7 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(7)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(7)(c): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(7)(d): added, on 1 October 2006, by [section 211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)(d)(iii)(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(7)(e): added, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -4596,7 +4596,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 A natural person who derives income in an income year for providing personal services to a person who is a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is not required to furnish a return of income for the corresponding tax year if—
 
 - (a) a personal service rehabilitation payment is made for the claimant and for the personal services; and
-- (b) under [section RD 10(3) of the Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1519961), an amount of tax was withheld by the Corporation from each payment referred to in paragraph (a); and
+- (b) the taxable income of the person does not exceed $14,000 for the tax year; and
 - (c) tax is withheld at the rate of 10.5% from the personal service rehabilitation payment; and
 - (d) the person is not required to furnish a return of income under [section 33A(1)](#DLM351039) for the tax year, ignoring for the purposes of that section income from providing personal services for which personal service rehabilitation payments are made.
 
@@ -6684,9 +6684,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 - (b) the amount and source of all credits and debits that have arisen during the tax year as described in [sections OA 5(2)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(2)](../2007/97-income-tax-act-2007.md#DLM1518651) of the Income Tax Act 2007:
 - (c) the amount of any further income tax payable for the tax year under [sections OB 65 to OB 67](../2007/97-income-tax-act-2007.md#DLM1518870) of that Act:
 - (d) the amount of any imputation penalty tax payable for the tax year:
-- (e) when the company is a branch equivalent tax account (BETA) company,—
-  - (i) the opening balance and closing balance of the company’s branch equivalent tax account for the tax year:
-  - (ii) the amount and source of all credits and debits to the company’s branch equivalent tax account for the tax year that have arisen as described in [sections OA 5(5)(a)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(5)(a)](../2007/97-income-tax-act-2007.md#DLM1518651) of that Act:
+- (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) when the company is a policyholder credit account (PCA) company,—
   - (i) the opening balance and closing balance of the company’s policyholder credit account for the tax year:
@@ -6704,6 +6702,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 <details><summary>Amendment history</summary>
 
 - Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 69(1)(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by [section 145(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by [section 145(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
@@ -6974,23 +6973,13 @@ Where any amalgamating company ceases to exist on an amalgamation, the amalgamat
 
 #### 77 Company electing to maintain branch equivalent tax account to furnish amended annual ICA return
 
-Where any company—
-
-- (a) has made an election under [section OE 3](../2007/97-income-tax-act-2007.md#DLM1519185) of the Income Tax Act 2007 after the end of the tax year in respect of which the election is made; and
-- (b) has furnished to the Commissioner before the election was made an annual ICA return for that year in the prescribed form which does not include the information prescribed in [section 69(1)(e)](#DLM351858),—
-
-the company shall immediately after the making of that election furnish an amended annual ICA return for that tax year including that information.
-
-1976 No 65 s 394ZZN(6)
-
 <details><summary>Amendment history</summary>
 
-- Section 77 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 77: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 77(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 77(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 77: repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by [section 146(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324222) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352108"></a>
 
@@ -8154,9 +8143,9 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (fa) communicating to any person, being an officer, employee, or agent of the Regulator for the purposes of the Accident Insurance Act 1998 any information, being information—
   - (i) which the person is authorised by the Regulator to receive; and
   - (ii) which is communicated to that person for the purposes of section 370 or section 371 of the Accident Insurance Act 1998:
-- (fb) communicating to any person, being a member, an employee, or an agent of the Charities Commission, any information, being information—
-  - (i) that the person is authorised by the Charities Commission to receive; and
-  - (ii) that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the Charities Commission's powers or the performance of its functions and duties:
+- (fb) communicating to any person, being a member, an employee, or an agent of the Board established by [section 8](../2005/39-charities-act-2005.md#DLM345011) of the Charities Act 2005 or the chief executive defined in [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of that Act, any information, being information—
+  - (i) that the person is authorised by that Board or chief executive to receive; and
+  - (ii) that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the powers of that Board or chief executive or the performance of their functions and duties under that Act:
 - (fc) communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
   - (i) the person is authorised by the New Zealand Customs Service to receive; and
   - (ii) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
@@ -8250,7 +8239,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(4)(f)(ii): amended, on 26 September 2006, by [section 51(1)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4)(fb): inserted, on 1 November 2006, by [section 71](../2005/39-charities-act-2005.md#DLM345513) of the Charities Act 2005 (2005 No 39).
+- Section 81(4)(fb): replaced, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 81(4)(fc): inserted, on 8 August 2008, by [section 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)(g): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)(gb): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -9614,11 +9603,11 @@ then, in those circumstances,—
     - (B) specifying the matters required by [section 89G](#DLM353182); or
   - (ii) a notice of proposed adjustment—
     - (A) in respect of a disputable decision referred to in subsection (1B)(b); and
-    - (B) specifying the matters required by [section 89F](#DLM353178); or,—
+    - (B) specifying the matters required by [section 89F](#DLM353178); or
+  - (iii) a statement of position,—
 
   as soon as reasonably practicable after becoming aware of the disputant's failure to reject the Commissioner's proposed adjustment or to issue a notice within the applicable response period, the Commissioner may issue a notice in favour of the disputant stating that—
 
-  - (iii) a statement of position:
 - (c) the disputant's rejection of the Commissioner's notice of proposed adjustment; or
 - (d) the disputant's notice of proposed adjustment; or
 - (e) the disputant's statement of position:
@@ -9657,7 +9646,7 @@ is to be treated for all purposes under this Part as if it had been given within
 - Section 89K(1)(b)(ii)(A): amended, on 29 August 2011, by [section 170(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89K(1)(b)(ii)(A): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(b)(ii)(B): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(b)(iii): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(b)(iii): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(d): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(e): added, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 101(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326278) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1B): inserted, on 29 August 2011, by [section 170(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389019) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -21352,9 +21341,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
+
 Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 2](../2012/38-taxation-budget-measures-act-2012.md#DLM4482533)
 
-Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [sections 140–148](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215)
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Part 2](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324213)
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083)
 
