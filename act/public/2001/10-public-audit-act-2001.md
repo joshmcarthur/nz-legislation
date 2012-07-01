@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 6 April 2001
 
@@ -246,6 +246,32 @@ The provisions set out in [Schedule 3](#DLM89103) apply to the Auditor-General, 
 
 </details>
 
+<a id="DLM4578009"></a>
+
+#### 15A Auditor-General may ask for quality review in respect of audits of issuers
+
+(1) The Auditor-General may ask the Financial Markets Authority to arrange for a quality review to be carried out of the systems, policies, and procedures applying to the employees of the Auditor-General who assist in the carrying out of audits of issuers under this Act.
+
+(2) The purpose of a quality review under this section is to provide the Auditor-General with advice on whether those systems, policies, and procedures are satisfactory in terms of—
+
+- (a) promoting, in relation to audits of issuers under this Act, compliance with the auditing and assurance standards that apply to those audits; and
+- (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of those audits.
+
+(3) The Auditor-General must take reasonable steps to ensure that the period between quality reviews carried out under this section does not exceed 4 years.
+
+(4) The Financial Markets Authority may—
+
+- (a) prepare a report on a quality review carried out under this section; and
+- (b) include recommendations in the report.
+
+(5) The Auditor-General must have regard to a report prepared under subsection (4) (but is not required to comply with any recommendations).
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
+
 <a id="DLM88598"></a>
 
 #### 16 Performance audit
@@ -463,12 +489,32 @@ For the purpose of obtaining documents, information, or other evidence relevant 
 - (b) a person qualified to be an auditor of a company under [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993, regardless of whether the entity concerned is a company:
 - (c) subject to subsection (2), a partnership, if all or some of the partners are persons who are qualified to be appointed as auditors of a company under [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
 
+(1A) The Auditor-General must, before appointing a person to act as the auditor of an issuer under subsection (1)(a) or (b), be satisfied that the person—
+
+- (a) meets the prescribed minimum standards for the issue of a licence prescribed under [subpart 3](../2011/21-auditor-regulation-act-2011.md#DLM3231465) of Part 2 of the Auditor Regulation Act 2011; or
+- (b) has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards.
+
+(1B) The Auditor-General must, before appointing a partnership to act as the auditor of an issuer under subsection (1)(c), be satisfied that the partnership—
+
+- (a) meets the prescribed minimum standards for the registration of an audit firm prescribed under [subpart 3](../2011/21-auditor-regulation-act-2011.md#DLM3231465) of Part 2 of the Auditor Regulation Act 2011; or
+- (b) meets other requirements that are equivalent to, or as satisfactory as, those standards.
+
+(1C) Subsections (1A) and (1B) apply only after the relevant minimum standards have been prescribed under [subpart 3](../2011/21-auditor-regulation-act-2011.md#DLM3231465) of Part 2 of the Auditor Regulation Act 2011.
+
 (2) If a partnership is appointed under subsection (1)(c),—
 
 - (a) the appointment of the partnership is to be treated as an appointment of all the persons who are partners in the firm from time to time; and
 - (b) if the partnership includes persons who are not qualified to be appointed as auditors of a company under [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993, the persons who are not qualified to be appointed as auditors must not act as auditors.
 
 (3) An appointment must be in writing and may be made subject to any restrictions and conditions that the Auditor-General thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(1B): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(1C): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
 
 <a id="DLM88920"></a>
 
@@ -1821,7 +1867,7 @@ The Auditor-General must not do any of the following without the written approva
 
 ### 1 General
 
-This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Audit Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1867,6 +1913,8 @@ Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section
 Maori Trust Boards Amendment Act 2011 (2011 No 75): [section 8(2)](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009727)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
