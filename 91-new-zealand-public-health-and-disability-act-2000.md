@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2011-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 14 December 2000
 
@@ -105,7 +105,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 (6) A statutory entity called the New Zealand Blood Service (**NZBS**) is established (Part 4—[sections 54 to 56](#DLM80896), and [sections 61 to 69](#DLM81227), and [Schedule 6](#DLM82833)), and takes over functions relating to blood and controlled human substances from the company called New Zealand Blood Service Limited, which is dissolved ([Part 7](#DLM81601)).
 
-(7) A statutory entity called the Crown Health Financing Agency (**CHFA**) is continued (Part 4—[sections 57 to 59](#DLM81210), and [sections 61 to 69](#DLM81227), and [Schedule 6](#DLM82833)), and continues to have functions (including the management of certain public health and disability sector assets and liabilities) given to it under any enactment or by the Minister of Health.
+(7) A Crown entity called the Health Promotion Agency (**HPA**) is established (Part 4—[sections 57 to 59](#DLM81210)).
 
 (7A) A statutory entity called the Health Quality and Safety Commission (**HQSC**) is established (Part 4—[sections 59A to 59E](#DLM3397613), [60](#DLM81224), [61](#DLM81227), [66](#DLM81244), [67](#DLM81248), and [69](#DLM81253) and [Schedule 6](#DLM82833)), and has functions that relate to the improvement of the quality and safety of health and disability support services.
 
@@ -122,8 +122,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 5(3)(e): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(5): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(6): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(7): amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 5(7): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(7): replaced, on 1 July 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 5(7A): inserted, on 9 November 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
@@ -139,8 +138,6 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 **board committee**, in relation to the board of a DHB, means the community and public health advisory committee, disability support advisory committee, or hospital advisory committee, and any other committee of the board appointed under [clause 38(1)](#DLM82502) of Schedule 3
 
 **board member**, in relation to a publicly-owned health and disability organisation, means a member of the board of that organisation
-
-**CHFA** means the Crown Health Financing Agency continued by [section 57](#DLM81210)
 
 **community and public health advisory committee** means a committee established under [section 34](#DLM80838)
 
@@ -183,6 +180,8 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 **health services** means personal health services and public health services
 
 **hospital advisory committee** means a committee established under [section 36](#DLM80840)
+
+**HPA** means the Health Promotion Agency established by [section 57](#DLM81210)
 
 **HQSC** means the Health Quality and Safety Commission established by [section 59A(1)](#DLM3397613)
 
@@ -232,7 +231,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
-**publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, CHFA, and HQSC
+**publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, HPA, and HQSC
 
 **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in [Schedule 1](#DLM81650))
 
@@ -268,7 +267,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 - Section 6(1) **annual plan**: repealed, on 24 February 2011, by [section 5(1)](../2004/115-crown-entities-act-2004.md#DLM329639) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(1) **CHFA**: inserted, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) **CHFA**: repealed, on 1 July 2012, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **conflict of interest**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **conflict of interest** paragraph (a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **conflict of interest** paragraph (b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -280,8 +279,10 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 6(1) **good employer**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **health professional body**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **HPA**: inserted, on 1 July 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **HQSC**: inserted, on 9 November 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **publicly-owned health and disability organisation**: amended, on 9 November 2010, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **RHMU**: repealed, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 6(1) **sitting day**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1419,77 +1420,121 @@ The Minister must, as soon as practicable after giving a notice under [section 4
 
 </details>
 
-### Crown Health Financing Agency
+### Health Promotion Agency
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 17 May 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Heading: replaced, on 1 July 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
 
 <a id="DLM81210"></a>
 
-#### 57 CHFA
+#### 57 Health Promotion Agency established
 
-(1) The body corporate established by [section 16](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295141) of the Health Sector (Transfers) Act 1993 is continued under the name of the Crown Health Financing Agency (**CHFA**).
+(1) An organisation called the Health Promotion Agency (**HPA**) is established.
 
-(2) CHFA is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(2) HPA is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to CHFA except to the extent that this Act expressly provides otherwise.
+(3) The board of HPA consists of not fewer than 5 and not more than 7 members appointed under [section 28](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
-(4) CHFA is owned by the Crown.
+(4) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to HPA except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 17 May 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 57: replaced, on 1 July 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
 
 <a id="DLM81214"></a>
 
-#### 58 Functions of CHFA
+#### 58 Functions, duties, and powers of HPA
 
-(1) The functions of CHFA are to undertake the following in accordance with its statement of intent (including the statement of forecast service performance) and any directions given under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
+(1) HPA must lead and support activities for the following purposes:
 
-- (a) any functions that are given to it by or under any enactment (whether before or after the commencement of this Act):
-- (b) any other functions it is authorised to perform by the Minister by written notice to the board of CHFA after consultation with it.
+- (a) promoting health and wellbeing and encouraging healthy lifestyles:
+- (b) preventing disease, illness, and injury:
+- (c) enabling environments that support health and wellbeing and healthy lifestyles:
+- (d) reducing personal, social, and economic harm.
 
-(2) The Minister must, as soon as practicable after giving a notice under subsection (1), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
+(2) HPA has the following alcohol-specific functions:
+
+- (a) giving advice and making recommendations to government, government agencies, industry, non-government bodies, communities, health professionals, and others on the sale, supply, consumption, misuse, and harm of alcohol so far as those matters relate to HPA’s general functions:
+- (b) undertaking or working with others to research the use of alcohol in New Zealand, public attitudes towards alcohol, and problems associated with, or consequent on, the misuse of alcohol.
+
+(3) [Section 103(1)](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 does not apply to HPA's functions under subsection (2), but HPA must have regard to any government policy that relates to those functions if so directed by the Minister.
+
+(4) HPA must also—
+
+- (a) assume the property, rights, and liabilities of the Alcohol Advisory Council and the Health Sponsorship Council that are transferred to HPA by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012; and
+- (b) undertake any other functions that it is for the time being authorised to perform by the Minister by written notice to the board of HPA after consultation with the board.
 
 <details><summary>Amendment history</summary>
 
-- Section 58 heading: amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 58(1): amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 58(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 58(1)(b): amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 58: replaced, on 1 July 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
 
 <a id="DLM81218"></a>
 
-#### 59 Membership of board
+#### 59 Provisions relating to grants, sponsorship, and other matters
 
-(1) The board of CHFA consists of up to 5 members appointed under [section 28](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+(1) HPA may—
 
-(2) *\[Repealed\]*
+- (a) make grants to any body, association, or person engaged in any activity in any field with which HPA is concerned:
+- (b) make advances to any such body, association, or person, on any terms and conditions as to the payment of interest, the repayment of principal, the giving of security, and otherwise that HPA thinks fit:
+- (c) charge any fees (if any) that it may from time to time think reasonable for any material published by it and made available to the public:
+- (d) without further appropriation by Parliament, spend in any year any funds received by HPA in the previous year and not spent by HPA in the previous year:
+- (e) commit itself to spend any money by way of sponsorship, subject to subsection (2).
 
-(3) *\[Repealed\]*
+(2) The power to spend money by way of sponsorship is subject to the following limitations:
 
-(4) Each director of CHFA who holds office as such at the time of the commencement of this section continues in office as a member of the board of CHFA for the remainder of his or her existing term.
+- (a) HPA must have the money in hand at the time; and
+- (b) HPA must not, in any year (the **current year**), commit itself to spend by way of sponsorship in the next succeeding year more than 25% of the amount of the money appropriated by Parliament for the purposes of HPA for the current year.
 
-(5) *\[Repealed\]*
+(3) In this section, **sponsorship** means, in broad terms, the provision of assistance by HPA to any person or organisation and, in return, the promotion by that person or organisation of health and wellbeing and healthy lifestyles in a manner agreed by HPA.
 
-(6) *\[Repealed\]*
+(4) For the purpose of subsection (3),—
+
+- (a) such assistance by HPA may (without limitation) take the form of—
+  - (i) money, whether by way of grant or otherwise; or
+  - (ii) goods and services; or
+  - (iii) trophies, prizes, awards, and scholarships:
+- (b) such promotion by the person or organisation receiving assistance may (without limitation) take the form of—
+  - (i) publicising messages relating to health and wellbeing and healthy lifestyles; or
+  - (ii) publicising messages relating to ill-health and unhealthy lifestyles; or
+  - (iii) promoting HPA's aims and objectives.
+
+(5) This section (other than subsection (2)) does not limit [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 59(1): amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 59(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 59(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 59(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 59(4): amended, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 59(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 59(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 59: replaced, on 1 July 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
+
+### Levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
+
+<a id="DLM4587020"></a>
+
+#### 59AA Levies for alcohol-related purposes
+
+(1) Levies may be imposed for the purpose of enabling HPA to recover costs it incurs—
+
+- (a) in addressing alcohol-related harm; and
+- (b) in its other alcohol-related activities.
+
+(2) [Schedules 4A](#DLM4587310) and [4B](#DLM4587082) apply for the purpose of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 59AA: inserted, on 1 July 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
 
@@ -1623,12 +1668,12 @@ In [sections 61 to 69](#DLM81227), **organisation** means each of the following 
 
 - (a) Pharmac:
 - (b) NZBS:
-- (c) CHFA:
+- (c) HPA:
 - (d) HQSC.
 
 <details><summary>Amendment history</summary>
 
-- Section 60(c): substituted, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 60(c): replaced, on 1 July 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 60(d): added, on 9 November 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
@@ -1727,7 +1772,7 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 
 <a id="DLM81244"></a>
 
-#### 66 Pharmac, NZBS, CHFA to operate in financially responsible manner
+#### 66 Pharmac, NZBS, and HPA to operate in financially responsible manner
 
 (1) Every organisation must operate in a financially responsible manner and for this purpose must endeavour to cover all its annual costs (including the cost of capital) from its net annual income.
 
@@ -1737,7 +1782,7 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 
 <details><summary>Amendment history</summary>
 
-- Section 66 heading: amended, on 9 November 2010, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 66 heading: amended, on 1 July 2012, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 66(1): substituted, on 9 November 2010, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 66(1A): inserted, on 9 November 2010, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 66(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1792,10 +1837,11 @@ The statements of intent, annual financial statements, and annual reports of an 
 
 #### 70 Further provisions
 
-The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, NZBS, CHFA, and HQSC.
+The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, NZBS, HPA, and HQSC.
 
 <details><summary>Amendment history</summary>
 
+- Section 70: amended, on 1 July 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 70: amended, on 9 November 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
@@ -2239,6 +2285,17 @@ Neither the Crown nor any publicly-owned health and disability organisation may 
 
 (4) The [Health Entitlement Card Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) are deemed to have been made under subsection (3) and may be amended or revoked accordingly.
 
+(5) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) providing for returns to be made by persons importing into or manufacturing in New Zealand any alcohol, or any class or kind of alcohol, for the purpose of ascertaining the amount of any levy payable under this Act, and providing for the verification of returns:
+- (b) exempting any person or class of persons from paying any levy that would otherwise be payable under this Act in any case where the cost of assessing or collecting the levy exceeds the amount payable by way of the levy:
+- (c) amending or replacing the table in [Schedule 4B](#DLM4587082), and amending, omitting, or reinserting the description of the method for determining variable rates.
+
+(6) Regulations under subsection (5)(c) may be made only—
+
+- (a) for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996); and
+- (b) after consultation with the Minister of Customs.
+
 <details><summary>Amendment history</summary>
 
 - Section 92(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -2249,6 +2306,8 @@ Neither the Crown nor any publicly-owned health and disability organisation may 
 - Section 92(1)(h): repealed, on 25 December 2002, by [section 51(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181938) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 92(2): amended, on 24 February 2011, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 92(3)(c)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 92(5): inserted, on 1 July 2012, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Section 92(6): inserted, on 1 July 2012, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
 
@@ -4399,6 +4458,176 @@ The following provisions apply when all or any part of a meeting of a committee 
 
 (3) The board must give the Minister a copy of any such notice within 10 working days after the date on which the board issues the notice.
 
+<a id="DLM4587310"></a>
+
+## Schedule 4A Provisions relating to imposition and payment of HPA levies
+
+[s 59AA](#DLM4587020)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 1 July 2012, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
+
+<a id="DLM4587046"></a>
+
+#### 1 Interpretation
+
+(1) In this schedule, unless the context otherwise requires,—
+
+**aggregate expenditure figure**, in relation to any financial year, means the aggregate expenditure figure assessed in respect of that year by the Minister under [clause 2(1)](#DLM4587065)
+
+**aggregate levy figure**, in relation to any financial year, means the aggregate levy figure determined in respect of that year by the Minister under [clause 2(2)](#DLM4587065)
+
+**beer** means the product of the alcoholic fermentation by yeast of liquid derived from a mash of drinking water and malt grains with hops or their extracts that on analysis is found to contain more than 1.15% volume of alcohol
+
+**class of alcohol** means a class of alcohol as identified in the table in [Schedule 4B](#DLM4587082)
+
+**HPA** means the Health Promotion Agency established by [section 57](#DLM81210)
+
+**preceding statistical year** means the latest complete period of 12 consecutive months in respect of which, at any material time, the following information is available to the Minister, that is, the total number of litres of each class of alcohol imported into, and manufactured in, New Zealand during that period
+
+**spirits** means ethyl alcohol, whether denatured or not, and any spirituous beverages, including brandy, gin, rum, vodka, whisky, and every other description of spirituous alcohol derived from ethyl alcohol
+
+**wine** means the product of the complete or partial fermentation of any fruit (including grapes), vegetable, or honey, and—
+
+- (a) includes—
+  - (i) cider, perry, and mead; and
+  - (ii) fortified wines such as sherry, port, and fruit or vegetable-based alcohols; but
+- (b) does not include—
+  - (i) beer or spirits; or
+  - (ii) any alcohol containing no more than 1.15% volume of alcohol
+
+**winemaker** has the same meaning as in the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
+
+(2) For the purposes of [clauses 3](#DLM4587066) and [5](#DLM4587068), where any wine manufactured in New Zealand is sold to another winemaker for blending with other wine, the wine so sold is deemed to be manufactured by the person who blends it, and not by its original maker.
+
+(3) For the purposes of [clause 3(2)](#DLM4587066), the total number of litres of wine manufactured in New Zealand during any statistical year is deemed to be the same as the total number of litres of wine sold by winemakers during that year.
+
+(4) For the purposes of [clauses 5](#DLM4587068) and [6](#DLM4587070), the total number of litres of wine sold in New Zealand during any financial year is deemed to be the same as the total number of litres of wine sold in New Zealand during the preceding statistical year.
+
+(5) For the purposes of [clause 3(2)](#DLM4587066) and [Schedule 4B](#DLM4587082), alcohol that is exported from New Zealand during the preceding statistical year is not to be treated as alcohol that is imported into or manufactured in New Zealand.
+
+<a id="DLM4587065"></a>
+
+#### 2 Minister to assess aggregate expenditure figure and determine aggregate levy figure
+
+(1) For each financial year, the Minister, acting with the concurrence of the Minister of Finance, must assess the aggregate expenditure figure for that year that, in his or her opinion, would be reasonable for HPA to expend during that year—
+
+- (a) in addressing alcohol-related harm; and
+- (b) in meeting its operating costs that are attributable to alcohol-related activities.
+
+(2) Having assessed the aggregate expenditure figure for any financial year under subclause (1), the Minister must determine the aggregate levy figure for that year, being an amount equal to the aggregate expenditure figure less the amount that, in his or her opinion, is likely to be received by HPA during the financial year by way of interest on money invested by HPA or from third party or other revenue.
+
+(3) Nothing in this clause obliges HPA to expend in any financial year the whole of its income received in that year, and HPA may accumulate any part of its income in any financial year and expend it as it sees fit for any of its purposes in any subsequent financial year.
+
+(4) Despite subclause (2), if HPA carries forward any such amount to a subsequent financial year, the Minister may, in determining the aggregate levy figure for that year, take into account the whole or any part of that amount.
+
+<a id="DLM4587066"></a>
+
+#### 3 Minister to determine amounts of levy for each class of alcohol
+
+(1) After assessing the aggregate levy figure for any financial year, the Minister must determine, in accordance with subclause (2), the amounts of the levies payable under [clause 5](#DLM4587068), in respect of each class of alcohol, in order to yield an amount equivalent to the aggregate levy figure.
+
+(2) The process for determining the amounts of levy is as follows:
+
+- (a) *Step 1*—for each class of alcohol, determine the total number of litres of that class of alcohol that was imported into or manufactured in New Zealand during the preceding statistical year:
+- (b) *Step 2*—for each class of alcohol, multiply the result of step 1 by the appropriate rate, as set out in the table in [Schedule 4B](#DLM4587082). This gives the (nominal) total number of litres of alcohol for each class of alcohol:
+- (c) *Step 3*—for each class of alcohol, divide the number of litres of alcohol for that class by the total number of litres of alcohol for all classes. This gives the proportion of the aggregate levy figure that is to be borne by that class of alcohol in the next financial year:
+- (d) *Step 4*—for each class of alcohol, multiply the result of step 3 by the aggregate levy figure. This gives the amount of levy to be borne by each class of alcohol in the next financial year:
+- (e) *Step 5*—for each class of alcohol, divide the result of step 4 by the result of step 1. This gives the amount of levy payable on each litre of alcohol of that class in the next financial year.
+
+(3) If a rate for a class of alcohol is described in the table in [Schedule 4B](#DLM4587082) as a variable rate, the Minister must—
+
+- (a) determine the rate to be applied to that class of alcohol; and
+- (b) in making that determination, use the method for determining variable rates that is described in [Schedule 4B](#DLM4587082).
+
+<a id="DLM4587067"></a>
+
+#### 4 Rate of levy fixed by Order in Council
+
+(1) The Governor-General may, by Order in Council, fix for the next financial year, by reference to each class of alcohol, the amount of levy payable under [clause 5](#DLM4587068).
+
+(2) The amount of levy for each class of alcohol must be as determined by the Minister in accordance with [clause 3(2)](#DLM4587066).
+
+(3) If a rate for a class of alcohol is described in the table in [Schedule 4B](#DLM4587082) as a variable rate, the Order in Council must identify the rate determined by the Minister under [clause 3(3)](#DLM4587066) and used for the purpose of clause 3(2).
+
+<a id="DLM4587068"></a>
+
+#### 5 Levies payable by importers and manufacturers of alcohol
+
+(1) In every financial year, a levy of the amount set by Order in Council made under [clause 4](#DLM4587067) is payable by every person who—
+
+- (a) enters for home consumption (as that expression is used in the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) any imported alcohol that contains more than 1.15% volume of alcohol; or
+- (b) manufactures in New Zealand any beer or spirits; or
+- (c) sells any wine manufactured by that person in New Zealand.
+
+(2) No levy is payable under this Act in respect of any alcohol that is not subject to or is exempt from Customs duty under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+
+(3) If any person may be allowed, under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), any drawback in respect of any alcohol, that person may also be allowed a refund of any levy paid by that person under this Act in respect of that alcohol.
+
+(4) In this section, **Customs duty** has the meaning given to the term duty by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+
+<a id="DLM4587070"></a>
+
+#### 6 Payment and collection of levies in respect of beer, wine, and spirits
+
+(1) All levies payable under this Act in respect of any beer, wine, or spirits are payable to the Customs in addition to any duty payable to the Customs in respect of the beer, wine, or spirits under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+
+(2) For the purposes of subclause (1), the levies are payable to the Customs at the same time as the excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in respect of the beer, wine, or spirits concerned.
+
+<a id="DLM4587071"></a>
+
+#### 7 Powers of the Customs
+
+The powers and authorities of the Customs under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), with any necessary modifications, apply in the same manner to the collection of a levy under this Act as they apply to the collection of duty under that Act.
+
+<a id="DLM4587072"></a>
+
+#### 8 All levies collected to be paid to HPA
+
+(1) The Customs must pay to HPA all levies received under this Act by the Customs.
+
+(2) This clause is subject to [clause 9](#DLM4587073).
+
+<a id="DLM4587073"></a>
+
+#### 9 Crown may be reimbursed for collection of levies
+
+(1) For the purpose of reimbursing the Crown for any expenses incurred by the Customs in collecting any levies under this Act, the Customs may retain any percentage of every levy collected by it that may be determined by the Minister of Finance after consultation with HPA.
+
+(2) The amount of any levy retained under subclause (1) must not exceed 5% of the amount of the levies collected by the Customs.
+
+(3) The Crown is entitled in every financial year to recover from HPA out of the fund any sum in respect of the costs incurred by the Director-General of Health in administering this Act that may be determined by the Minister of Finance after consultation with HPA.
+
+<a id="DLM4587082"></a>
+
+## Schedule 4B Classes of alcohol and rates for each class
+
+[s 59AA](#DLM4587020)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4B: inserted, on 1 July 2012, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
+
+| **Class** | **Legal definition of class**<br>*Alcohol which, if imported, would be classified within the following tariff items* | **Indicative description**<br>*Percentage of alcohol by volume in most items in class* | **Rate** |
+| --- | --- | --- | --- |
+| A | 2203.00.12, 2206.00.37, 2208.70.30, 2208.90.62 | More than 1.15% but not more than 2.5% | 1.5% |
+| B | 2203.00.22, 2203.00.31, 2203.00.39, 2206.00.47, 2208.70.40, 2208.90.68 | More than 2.5% but not more than 6% | Variable |
+| C | 2206.00.57, 2208.70.50, 2208.90.72 | More than 6% but not more than 9% | 8% |
+| D | 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.19, 2205.10.38, 2205.90.19, 2205.90.38, 2206.00.08, 2206.00.68, 2208.70.60, 2208.90.78 | More than 9% but not more than 14% | 10% |
+| E | 2204.21.13, 2204.29.13, 2205.10.12, 2205.10.33, 2205.90.12, 2205.90.33, 2206.00.17, 2206.00.78, 2208.70.71, 2208.90.06, 2208.90.85 | More than 14% but not more than 23% | Variable |
+| F | 2206.00.28, 2206.00.89, 2208.20.04, 2208.20.08, 2208.20.19, 2208.20.29, 2208.30.04, 2208.30.08, 2208.30.19, 2208.40.04, 2208.40.08, 2208.40.19, 2208.50.04, 2208.50.08, 2208.50.19, 2208.60.19, 2208.60.29, 2208.60.99, 2208.70.80, 2208.90.08, 2208.90.48, 2208.90.97 | More than 23% | Variable |
+
+<a id="DLM4587075"></a>
+
+###### Method for determining variable rates
+
+For a given financial year, the variable rate for a class is the average alcohol content by volume of all the alcohol of that class that was imported into or manufactured in New Zealand in the preceding statistical year.
+
 <a id="DLM82811"></a>
 
 ## Schedule 5 Provisions applying to mortality review committees
@@ -4526,12 +4755,13 @@ A mortality review committee may regulate its procedure, at its meetings and oth
 
 <a id="DLM82833"></a>
 
-## Schedule 6 Further provisions applying to Pharmac, NZBS, CHFA, and HQSC
+## Schedule 6 Further provisions applying to Pharmac, NZBS, HPA, and HQSC
 
 [s 70](#DLM81258)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 heading: amended, on 1 July 2012, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 6 heading: amended, on 9 November 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
@@ -4546,12 +4776,12 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 
 - (a) Pharmac:
 - (b) NZBS:
-- (c) CHFA:
+- (c) HPA:
 - (d) HQSC.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 1(c): substituted, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Schedule 6 clause 1(c): replaced, on 1 July 2012, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 6 clause 1(d): added, on 9 November 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
@@ -5591,11 +5821,182 @@ This Act is the [New Zealand Public Health and Disability Amendment Act 2010](ht
 - (b) to which the DHB is a party; and
 - (c) that would apply in the place of the DHB's district strategic plan, or as the case requires, district annual plan.
 
+**New Zealand Public Health and Disability Amendment Act 2012**
+
+2012-06-06
+
+see section 2
+
+#### 1 Title
+
+This Act is the [New Zealand Public Health and Disability Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md).
+
+#### 2 Commencement
+
+This Act comes into force on 1 July 2012.
+
+#### 3 Principal Act amended
+
+This Act amends the New Zealand Public Health and Disability Act 2000.
+
+### Provisions relating to disestablishment of Alcohol Advisory Council and Health Sponsorship Council
+
+#### 15 Interpretation
+
+In sections 16 to 24, unless the context otherwise requires,—
+
+**Alcohol Advisory Council** means the Alcohol Advisory Council of New Zealand established by section 3(1) of the Alcohol Advisory Council Act 1976
+
+**Health Sponsorship Council** means the Health Sponsorship Council established by section 43(1) of the Smoke-free Environments Act 1990.
+
+#### 16 Disestablishment of councils
+
+On the commencement of this section,—
+
+- (a) the Alcohol Advisory Council and the Health Sponsorship Council are disestablished; and
+- (b) the term of office of the members of those councils ends.
+
+#### 17 Transfer of property and liabilities of councils
+
+On and from the commencement of this section,—
+
+- (a) all real and personal property of the Alcohol Advisory Council and the Health Sponsorship Council vests in HPA free of all trusts; and
+- (b) all rights of those councils vest in HPA; and
+- (c) all money payable to either of those councils is payable to HPA; and
+- (d) all liabilities of each of those councils vest in HPA; and
+- (e) all proceedings pending by or against either of those councils may be continued, completed, or enforced by or against HPA.
+
+#### 18 Transfer not gift, supply of goods and services, or disposition for certain purposes
+
+To avoid doubt, anything transferred to HPA by section 17 is not—
+
+- (a) a dutiable gift for the purposes of the Estate and Gift Duties Act 1968:
+- (b) a supply of goods and services for the purposes of the Goods and Services Tax Act 1985:
+- (c) a sale, disposition, distribution, or transfer of property or liability for the purposes of the Income Tax Act 2007.
+
+#### 19 Compensation
+
+No member of the Alcohol Advisory Council or the Health Sponsorship Council is entitled to compensation for loss of office resulting from the disestablishment of the council.
+
+#### 20 Restriction of compensation for technical redundancy
+
+(1) An employee is not entitled to receive any payment or other benefit on the ground that his or her position in the Alcohol Advisory Council, the Health Sponsorship Council, or the Ministry of Health has ceased to exist if—
+
+- (a) the position ceases to exist as a result of a transfer of functions from the council to HPA; and
+- (b) in connection with that transfer of functions,—
+  - (i) the employee is offered equivalent employment in HPA (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in HPA.
+
+(2) In this section, **equivalent employment** to the employee's employment in the Alcohol Advisory Council, the Health Sponsorship Council, or the Ministry of Health is employment in HPA—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
+- (d) on terms that treat the period of service with the council (and any other period of service recognised by the council as continuous service) as if it were continuous service with HPA.
+
+(3) This section overrides Part 6A of the Employment Relations Act 2000.
+
+#### 21 Application of collective agreements to employees
+
+(1) This section limits which employees may be bound by a collective agreement that binds the chief executive of the Alcohol Advisory Council or of the Health Sponsorship Council before a transfer of functions from those councils to HPA and that, as a consequence of section 17, binds the chief executive of HPA after that transfer of functions.
+
+(2) After that transfer of functions, the only employees of HPA who are entitled to be bound by or enforce the collective agreement are those employees who are appointed to a position in HPA that has been established (whether or not previously existing in any of those councils) to enable HPA to perform the transferred functions.
+
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+
+(4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under sections 56(1), 57, 62(3), 63(3), and 243 of the Employment Relations Act 2000.
+
+(5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
+
+#### 22 Superannuation
+
+(1) Any employee of the Alcohol Advisory Council, the Health Sponsorship Council, or the Ministry of Health who, immediately before becoming an employee of HPA, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of HPA.
+
+(2) The Government Superannuation Fund Act 1956 applies to the person in all respects as if the person's service as an employee of HPA were Government service.
+
+(3) Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(4) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of HPA is the controlling authority.
+
+### Provisions relating to disestablishment of Crown Health Financing Agency
+
+#### 27 Disestablishment of Crown Health Financing Agency
+
+On the commencement of this section, the Crown Health Financing Agency is disestablished.
+
+#### 28 Transfer of property and liabilities of Crown Health Financing Agency
+
+On and from the commencement of this section,—
+
+- (a) all real and personal property of the Crown Health Financing Agency (the **Agency**) vests in the Crown free of all trusts; and
+- (b) all rights of the Agency vest in the Crown; and
+- (c) all money payable to the Agency is payable to the Crown; and
+- (d) all liabilities of the Agency vest in the Crown; and
+- (e) all proceedings pending by or against the Agency may be continued, completed, or enforced by or against the Crown.
+
+#### 29 Transfer not gift, supply of goods and services, or disposition for certain purposes
+
+To avoid doubt, anything transferred to the Crown by section 28 is not—
+
+- (a) a dutiable gift for the purposes of the Estate and Gift Duties Act 1968:
+- (b) a supply of goods and services for the purposes of the Goods and Services Tax Act 1985:
+- (c) a sale, disposition, distribution, or transfer of property or liability for the purposes of the Income Tax Act 2007.
+
+#### 30 Compensation
+
+No member of the Crown Health Financing Agency is entitled to compensation for loss of office resulting from the disestablishment of the Agency.
+
+#### 31 Restriction of compensation for technical redundancy
+
+(1) An employee is not entitled to receive any payment or other benefit on the ground that his or her position in the Crown Health Financing Agency has ceased to exist if—
+
+- (a) the position ceases to exist as a result of a transfer of functions from the Agency to a department; and
+- (b) in connection with that transfer of functions,—
+  - (i) the employee is offered equivalent employment in the department (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in the department.
+
+(2) In this section, **equivalent employment** to the employee's employment in the Crown Health Financing Agency is employment in the department—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
+- (d) on terms that treat the period of service with the Agency (and any other period of service recognised by the Agency as continuous service) as if it were continuous service with the department.
+
+(3) This section overrides Part 6A of the Employment Relations Act 2000.
+
+#### 32 Application of collective agreements to employees
+
+(1) This section limits which employees may be bound by a collective agreement that bind the chief executive of the Crown Health Financing Agency before a transfer of functions from the Agency to a department and that, as a consequence of section 28, binds the chief executive of the department after that transfer of functions.
+
+(2) After that transfer of functions, the only employees of the department who are entitled to be bound by or enforce the collective agreement are those employees who are appointed to a position in the department that has been established (whether or not previously existing in the Agency) to enable the department to perform the transferred functions.
+
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+
+(4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under sections 56(1), 57, 62(3), 63(3), and 243 of the Employment Relations Act 2000.
+
+(5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
+
+#### 33 Superannuation
+
+(1) Any employee of the Crown Health Financing Agency who, immediately before becoming an employee of a department, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of the department.
+
+(2) The Government Superannuation Fund Act 1956 applies to the person in all respects as if the person's service as an employee of the Agency were Government service.
+
+(3) Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(4) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
+
+### Other matters
+
+#### 35 Other savings and transitional matters
+
+The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment of an entity under this Part, including the transfer of functions formerly carried out by the entity.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 23 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5607,7 +6008,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5635,6 +6036,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Public Health and Disability Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) (2012 No 41)
 
 [New Zealand Public Health and Disability Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) (2010 No 118)
 
