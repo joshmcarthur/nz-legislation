@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 21 December 2004
 
@@ -2844,15 +2844,14 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Accident Compensation Corporation | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Careers New Zealand |  |  |  |  |  |
 | Civil Aviation Authority of New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
-| Crown Health Financing Agency |  |  |  |  |  |
 | District Health Boards |  |  |  |  |  |
 | Earthquake Commission | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Education New Zealand |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |
+| Health Promotion Agency |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |
-| Health Sponsorship Council |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |
 | Maritime Safety Authority of New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | New Zealand Antarctic Institute |  |  |  |  |  |
@@ -2873,12 +2872,14 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 - Schedule 1 Part 1 Career Services: repealed, on 30 August 2011, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 1 Careers New Zealand: inserted, on 30 August 2011, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Schedule 1 Part 1 Crown Health Financing Agency: inserted, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by [section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Schedule 1 Part 1 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
+- Schedule 1 Part 1 Health Promotion Agency: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Schedule 1 Part 1 Health Sponsorship Council: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2895,14 +2896,11 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
-| Alcohol Advisory Council of New Zealand |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Broadcasting Commission |  |  |  |  |  |
-| Charities Commission |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |
 | Government Superannuation Fund Authority | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |
-| Mental Health Commission |  |  |  |  |  |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |
 | New Zealand Artificial Limb Board |  |  |  |  |  |
 | New Zealand Film Commission |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
@@ -2919,8 +2917,10 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2 Charities Commission: inserted, on 1 July 2005, by [section 76](../2005/39-charities-act-2005.md#DLM345521) of the Charities Act 2005 (2005 No 39).
+- Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
 </details>
 
@@ -3675,7 +3675,7 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 30 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3716,6 +3716,12 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
+
+Mental Health Commission Amendment Act 2012 (2012 No 42): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [sections 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
+
 Education Amendment Act 2011 (2011 No 66): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
@@ -3753,7 +3759,5 @@ Sports Anti-Doping Act 2006 (2006 No 58): [section 61](../2006/58-sports-anti-do
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
 New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md)
-
-Charities Act 2005 (2005 No 39): [section 76](../2005/39-charities-act-2005.md#DLM345521)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
