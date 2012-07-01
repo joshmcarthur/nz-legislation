@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 28 August 1990
 
@@ -86,8 +86,6 @@ Title
 **coastal cargo** has the meaning given to it by [section 198(6)](../1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994
 
 **company name** includes any corporate name, firm name, or business name, whether or not it is registered or registrable under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other enactment
-
-**Council** means the Health Sponsorship Council established by [section 43](#DLM224733)
 
 **craft** means—
 
@@ -333,6 +331,7 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **coastal cargo**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **code of practice** or **code**: repealed, on 11 December 1998, by [section 7(3)(a)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409920) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) **company name**: amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **Council**: repealed, on 1 July 2012, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **craft** paragraph (b): amended, on 1 February 1995, pursuant to [section 202(1)](../1994/104-maritime-transport-act-1994.md#DLM336918) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) **dedicated smoking room**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **Director**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -2175,85 +2174,59 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ## Part 3 Health Sponsorship Council
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
+
 <a id="DLM224731"></a>
 
 #### 42 Meaning of sponsorship
 
-(1) In this Part, **sponsorship** means, in broad terms, the provision of assistance by the Council to any person or organisation and, in return, the promotion by that person or organisation of health and healthy lifestyles in a manner agreed by the Council.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting the generality of the term, such assistance by the Council may take the form of—
+- Section 42: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
-- (a) money, whether by way of grant or otherwise; or
-- (b) goods and services; or
-- (c) trophies, prizes, awards, and scholarships.
+</details>
 
-(3) Also, without limiting the generality of the term, such promotion by the person or organisation receiving assistance may take the form of—
-
-- (a) publicising messages relating to health and healthy lifestyles; or
-- (b) publicising messages relating to ill-health and unhealthy lifestyles; or
-- (c) promoting the aims and objectives of the Council.
+*\[Repealed\]*
 
 <a id="DLM224733"></a>
 
 #### 43 Council established
 
-(1) There is hereby established a council, to be known as the Health Sponsorship Council.
-
-(2) The Council is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Council except to the extent that this Act expressly provides otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 43(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 43(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 43: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM224736"></a>
 
 #### 44 Principal functions of Council
 
-(1) The principal functions of the Council shall be—
-
-- (a) to promote health and to encourage healthy lifestyles, whether through the provision of sponsorship or otherwise; and
-- (b) *\[Repealed\]*
-
-(2) For the purposes of its principal functions, the Council may provide sponsorship to—
-
-- (a) any person or organisation involved in sports participation, artistic endeavour, cultural pursuits, or recreational activities; or
-- (b) any person or organisation involved in arranging any sporting, artistic, or recreational activity; or
-- (c) any person or organisation in accordance with [section 56](#DLM224763).
-
-(3) The Council also has any other functions conferred on it by the Minister in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 44(1)(b): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 44(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 44: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM224739"></a>
 
 #### 45 Membership of Council
 
-(1) The Council must have no fewer than 3, and no more than 6, members.
-
-(2) Members of the Council are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 45(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 45(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 45(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 45(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 45: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM224742"></a>
 
@@ -2295,17 +2268,13 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 #### 49 Council to appoint chief executive
 
-(1) The Council shall appoint and employ a suitably qualified person to be the chief executive of the Council.
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 49 heading: amended, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 49(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 49(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 49: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM224751"></a>
 
@@ -2431,25 +2400,25 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 #### 60 Further provisions relating to funds
 
-(1) Any funds received by the Council in one year and not expended by the Council in that year shall, without further appropriation by Parliament, be available to, and may be expended by, the Council, in any subsequent year.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subsection (3), the Council shall not commit itself to expend any money by way of sponsorship unless it has the money in hand at the time.
+- Section 60: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
-(3) The Council may in any year commit itself to expend by way of sponsorship in the next succeeding year in aggregate up to 25% of the amount of the money appropriated by Parliament for the purposes of the Council for the current year.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM224773"></a>
 
 #### 61 Liability of Council and members
 
-(1) The liability of the Council shall be limited to the aggregate value of its assets, including all money standing to its credit at a bank, and all money to which it is entitled by way of repayment of any loan.
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 61(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 61: repealed, on 1 July 2012, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM224775"></a>
 
@@ -2515,7 +2484,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2527,7 +2496,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2555,6 +2524,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
 
 [Smoke-free Environments (Controls and Enforcement) Amendment Act 2011](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418502) (2011 No 53)
 
@@ -2605,7 +2576,5 @@ Smoke-free Environments Amendment Act 1993 (1993 No 5)
 Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
 
 Smoke-free Environments Amendment Act 1991 (1991 No 35)
-
-Smoke-Free Environments Act 1990 (1990 No 108): [section 32I](#DLM224368)
 
 Civil Aviation Act 1990 (1990 No 98): section 101(1)
