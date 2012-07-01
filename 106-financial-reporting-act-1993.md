@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Financial Reporting Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 28 September 1993
 
@@ -705,19 +705,17 @@ those financial statements shall be taken to comply with this section and every 
 
 (1) The directors of an issuer must ensure that the financial statements of the issuer and, if the issuer is required to complete group financial statements, the group financial statements are audited.
 
-(2) The financial statements and any group financial statements must be audited,—
+(2) The financial statements and any group financial statements must be audited—
 
-- (a) if the issuer is a company, other than an overseas company, by an auditor appointed in accordance with the Companies Act 1955 or the [Companies Act 1993](105-companies-act-1993.md#DLM319569), as the case may be; or
-- (b) if the issuer is an overseas company, by a person who is qualified for appointment as auditor in accordance with [section 199](105-companies-act-1993.md#DLM320887) of the Companies Act 1993; or
-- (c) if the issuer is incorporated or registered under any other Act that provides for the appointment of an auditor, by an auditor appointed under that Act; or
-- (d) if the issuer is not incorporated or registered under an Act that provides for the appointment of an auditor, by an auditor appointed in accordance with the provisions of the [Companies Act 1993](105-companies-act-1993.md#DLM319569) which shall, for that purpose, apply with such modifications as may be necessary:
-- (e) if the issuer is a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540), by the Auditor-General.
+- (a) by a licensed auditor; or
+- (b) by a registered audit firm; or
+- (c) if the issuer is a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540), by the Auditor-General or any other person who may act as the auditor under that Act.
 
 (3) This section shall not apply in respect of a superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) if the annual accounts of that scheme are not required to be audited under [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(2)(e): added, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 15(2): replaced, on 1 July 2012 (not applying to audits in respect of financial statements, or group financial statements, prepared for accounting periods that ended before that date), by [section 6(1)](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701726) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 15(3): added, on 1 October 1997, by [section 6](../1996/103-financial-reporting-amendment-act-no-2-1996.md#DLM406394) of the Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
 
 </details>
@@ -2013,7 +2011,7 @@ The External Reporting Board is not required to carry out consultation in accord
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2025,7 +2023,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2081,8 +2079,6 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): section 337(1)
 
 [Financial Reporting Amendment Act 2001](../2001/21-financial-reporting-amendment-act-2001.md#DLM90713) (2001 No 21)
-
-Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
 [Financial Reporting Amendment Act (No 2) 1997](../1997/45-financial-reporting-amendment-act-no-2-1997.md#DLM410356) (1997 No 45)
 
