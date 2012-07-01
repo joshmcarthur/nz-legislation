@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Advisers (Fees) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/234/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/234/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -56,17 +56,31 @@ These regulations come into force on 16 August 2010.
 
 #### 4 Authorised financial advisers: application fees
 
-(1) The fee in respect of an application for authorisation under [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $1,120.
+(1) The fee in respect of an application for authorisation under [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $1,144.89.
 
-(2) The fee in respect of an application for renewal of authorisation under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $560.
+(2) The fee in respect of an application for renewal of authorisation under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $572.44.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 1 July 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 4(2): amended, on 1 July 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+
+</details>
 
 <a id="DLM3143809"></a>
 
 #### 5 QFEs: application fees
 
-(1) The fee in respect of an application for QFE status under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $4,780.
+(1) The fee in respect of an application for QFE status under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $4,886.22.
 
-(2) The fee in respect of an application for renewal of QFE status under [section 75C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $4,500.
+(2) The fee in respect of an application for renewal of QFE status under [section 75C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act is $4,600.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 1 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 5(2): amended, on 1 July 2012, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+
+</details>
 
 <a id="DLM3143824"></a>
 
@@ -81,17 +95,17 @@ These regulations come into force on 16 August 2010.
 
 <a id="DLM3663703"></a>
 
-#### 6A Fees and costs payable to Commission for application for exemption under section 148 of Act
+#### 6A Fees and costs payable to FMA for application for exemption under section 148 of Act
 
-(1) A person who applies for an exemption under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act must, if required by the Commission, pay the fees and costs set out in this regulation.
+(1) A person who applies for an exemption under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act must, if required by the FMA, pay the fees and costs set out in this regulation.
 
-(2) The Commission may require a person to pay—
+(2) The FMA may require a person to pay—
 
-- (a) an application fee of $112.50; and
+- (a) an application fee of $115; and
 - (b) a fee, for work carried out in respect of the application, calculated at the following hourly rates:
-  - (i) for work carried out by a member of the Commission, an hourly rate of $225:
-  - (ii) for work carried out by an officer or employee of the Commission qualified in accountancy, business, commerce, economics, or law, or who is appropriately qualified by reason of skills, training, or experience, an hourly rate of $163; and
-- (c) the costs incurred by the Commission in processing the application, including—
+  - (i) for work carried out by a member of the FMA, an hourly rate of $230:
+  - (ii) for work carried out by an officer or employee of the FMA qualified in accountancy, business, commerce, economics, or law, or who is appropriately qualified by reason of skills, training, or experience, an hourly rate of $166.62; and
+- (c) the costs incurred by the FMA in processing the application, including—
   - (i) obtaining expert advice or assistance; and
   - (ii) the printing and publication of the relevant exemption notice in the Statutory Regulations; and
   - (iii) the publication in the *Gazette* of a notice under the Acts and Regulations Publication Act 1989 of the exemption notice.
@@ -99,6 +113,15 @@ These regulations come into force on 16 August 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/52-financial-advisers-fees-amendment-regulations-2011.md) of the Financial Advisers (Fees) Amendment Regulations 2011 (SR 2011/52).
+- Regulation 6A heading: amended, on 1 July 2012, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(1): amended, on 1 July 2012, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2): amended, on 1 July 2012, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2)(a): amended, on 1 July 2012, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2)(b)(i): amended, on 1 July 2012, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2)(b)(i): amended, on 1 July 2012, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2)(b)(ii): amended, on 1 July 2012, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2)(b)(ii): amended, on 1 July 2012, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
+- Regulation 6A(2)(c): amended, on 1 July 2012, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) of the Financial Advisers (Fees) Amendment Regulations 2012 (SR 2012/76).
 
 </details>
 
@@ -118,7 +141,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Financial Advisers (Fees) Regulations 2010. The reprint incorporates all the amendments to the regulation as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers (Fees) Regulations 2010. The reprint incorporates all the amendments to the regulation as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -158,5 +181,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Advisers (Fees) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) (SR 2012/76)
 
 [Financial Advisers (Fees) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/52-financial-advisers-fees-amendment-regulations-2011.md) (SR 2011/52)
