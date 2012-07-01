@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 18 April 2011
 
@@ -75,7 +75,7 @@ In this Act, unless the context otherwise requires,—
 
 **financial markets participant**—
 
-- (a) means a person who is, or is required to be, registered, licensed, appointed, or authorised under, or for the purposes of, any of the Acts listed in [Part 1](#DLM3232236) of Schedule 1 or any of the enactments made under those Acts (or would be required to be so registered, licensed, appointed, or authorised but for an exemption granted or provided by or under any of those Acts); and
+- (a) means a person who is, or is required to be, registered, licensed, appointed, accredited, or authorised under, or for the purposes of, any of the Acts listed in [Part 1](#DLM3232236) of Schedule 1 or any of the enactments made under those Acts (or would be required to be so registered, licensed, appointed, accredited, or authorised but for an exemption granted or provided by or under any of those Acts); and
 - (b) includes any of the following:
   - (i) a person who participates in an offer of securities to the public as an issuer or a promoter (within the meaning of those terms in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
   - (ii) a person who acts, in respect of securities offered to the public, as a trustee, a unit trustee, a superannuation trustee, a statutory supervisor, a manager, an expert, or a qualified auditor (within the meaning of those terms in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978):
@@ -101,6 +101,7 @@ In this Act, unless the context otherwise requires,—
 - (f) the Registrar of Financial Service Providers:
 - (g) the Reserve Bank of New Zealand:
 - (h) the Takeovers Panel
+- (i) an accredited body (within the meaning of [section 6(1)](21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011)
 
 **member**—
 
@@ -112,6 +113,13 @@ In this Act, unless the context otherwise requires,—
 **overseas regulator** means a body in another country that performs functions that correspond with, or are similar to, any of those conferred on the FMA
 
 **securities** has the same meaning as in [section 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **financial markets participant** paragraph (a): amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 **law enforcement or regulatory agency** paragraph (i): inserted, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
 
 <a id="DLM3231061"></a>
 
@@ -1524,13 +1532,15 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 ##### Part 1
 
+[Auditor Regulation Act 2011](21-auditor-regulation-act-2011.md#DLM3230554)
+
 [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
 [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
 [Parts 4](../2006/40-kiwisaver-act-2006.md#DLM379122) and [5](../2006/40-kiwisaver-act-2006.md#DLM379444) and [Schedules 1](../2006/40-kiwisaver-act-2006.md#DLM379487) and [2](../2006/40-kiwisaver-act-2006.md#DLM379715) of the KiwiSaver Act 2006
 
-Sections 45U and 45V of the Public Finance Act 1989
+[Sections 45U](../1989/44-public-finance-act-1989.md#DLM4576397) and [45V](../1989/44-public-finance-act-1989.md#DLM4577903) of the Public Finance Act 1989
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -1546,6 +1556,7 @@ Sections 45U and 45V of the Public Finance Act 1989
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 July 2012, by [section 82](21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Schedule 1 Part 1: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Schedule 1 Part 1: amended, on 1 October 2011, by [section 60(2)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639907) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
@@ -4399,7 +4410,7 @@ Clause 1 of Part 2 of the [Schedule](https://github.com/joshmcarthur/nz-legislat
 
 ### 1 General
 
-This is a reprint of the Financial Markets Authority Act 2011. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Markets Authority Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4441,5 +4452,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](21-auditor-regulation-act-2011.md#DLM3231525)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 60(2)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639907)
