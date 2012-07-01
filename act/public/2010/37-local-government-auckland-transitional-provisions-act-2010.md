@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 July 2012
 
 **Assent:** 14 June 2010
 
@@ -452,36 +452,19 @@ Until the end of 30 June 2012, the directors of Watercare Services Limited—
 
 #### 27 Requiring authority status of Watercare Services Limited
 
-(1) In this section,—
-
-**infrastructure** means the infrastructure—
-
-- (a) owned or operated by Watercare Services Limited as at 1 November 2010; and
-- (b) used for the purpose of the supply or distribution of water or the collection, treatment, or disposal of sewage in Auckland
-
-**requiring authority approvals** means the following requiring authority approval order and notices for Watercare Services Limited:
-
-- (a) [Resource Management (Approval of Watercare Services Limited as Requiring Authority) Order 1992:](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md)
-- (b) Resource Management (Approval of Watercare Services Limited as Requiring Authority) Notice 1994 (*Gazette* 1994, p 1278):
-- (c) Resource Management (Approval of Watercare Services Limited as Requiring Authority) Notice (No 2) 1994 (*Gazette* 1994, p 1278).
-
-(2) Subsection (3) applies to infrastructure only—
-
-- (a) to the extent that the operation, maintenance, and improvement of infrastructure are not covered by the requiring authority approvals; and
-- (b) until this section expires.
-
-(3) On and from 1 November 2010, the requiring authority approvals are deemed for the purposes of [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 to include the operation, maintenance, and improvement of infrastructure.
-
-(4) This section expires on the earlier of—
-
-- (a) the close of 30 June 2012:
-- (b) the date of a decision by the Minister for the Environment under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 on an application by Watercare Services Limited for requiring authority status in relation to any project or work related to the operation, maintenance, and improvement of infrastructure.
-
 2012-07-01
 
 [Local Government (Auckland Transitional Provisions) Act 2010](#DLM3016606)
 
 unless s 27(4)(b) above happens earlier.
+
+<details><summary>Amendment history</summary>
+
+- Section 27: expired, on 1 July 2012, by section 27(4).
+
+</details>
+
+*\[Expired\]*
 
 ### Acquisition of shareholding in Auckland International Airport Limited
 
@@ -1788,34 +1771,17 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 #### 96 Hauraki District Council and Waikato District Council may require schedule development contributions
 
-(1) The Hauraki District Council may require a development contribution under [section 198](../2002/84-local-government-act-2002.md#DLM173823) of the Local Government Act 2002, in the territory of its district gained from the former Franklin District, in accordance with the schedule of development contributions payable prepared and adopted by the former Franklin District Council under section 29H(2)(b) of the Reorganisation Act.
-
-(2) For the purpose of subsection (1), the Hauraki District Council must apply the Franklin District Council development contributions policy.
-
-(3) The Waikato District Council may require a development contribution under [section 198](../2002/84-local-government-act-2002.md#DLM173823) of the Local Government Act 2002, in the territory of its district gained from the former Franklin District, in accordance with the schedule of development contributions payable prepared and adopted by the former Franklin District Council under section 29H(2)(b) of the Reorganisation Act.
-
-(4) For the purpose of subsection (3), the Waikato District Council must apply the Franklin District Council development contributions policy.
-
-(5) In this section,—
-
-**development contributions policy** means the policy on development contributions—
-
-- (a) adopted by the Franklin District Council under [section 102(4)(d)](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002; and
-- (b) included in its current long-term plan as at 1 July 2010
-
-**the territory of its district gained from the former Franklin** **District** means the territory gained by the Hauraki District or the Waikato District, as the case may be, in accordance with the boundary adjustment Order.
-
-(6) This section expires on the close of 30 June 2012.
-
 2012-07-01
 
 [Local Government (Auckland Transitional Provisions) Act 2010](#DLM3016606)
 
 <details><summary>Amendment history</summary>
 
-- Section 96(5) **development contributions policy** paragraph (b): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 96: expired, on 1 July 2012, by section 96(6).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM3016841"></a>
 
@@ -3892,7 +3858,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3932,6 +3898,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 27(4)](#DLM3016671), [96(6)](#DLM3016834)
 
 Taxation GST and Remedial Matters Act 2010 (2010 No 130): [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607)
 
