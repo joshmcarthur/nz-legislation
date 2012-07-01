@@ -9,9 +9,9 @@ assent: "2011-06-27"
 
 # Imprest Supply (First for 2011/12) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/26/en/2011-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/26/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 27 June 2011
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2011/12) Act 2011: repealed, on 1 July 2012, by [section 3(2)](#DLM3821509).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -130,7 +136,7 @@ The purposes of this Act are—
 
 ### 1 General
 
-This is a reprint of the Imprest Supply (First for 2011/12) Act 2011. The reprint incorporates all the amendments to the Act as at 13 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imprest Supply (First for 2011/12) Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -171,4 +177,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Imprest Supply (First for 2011/12) Act 2011 (2011 No 26): [section 3(1)](#DLM3821509)
+Imprest Supply (First for 2011/12) Act 2011 (2011 No 26): [section 3(1), (2)](#DLM3821509)
