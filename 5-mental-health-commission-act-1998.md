@@ -9,9 +9,9 @@ assent: "1998-03-27"
 
 # Mental Health Commission Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/5/en/2007-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/5/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2007
+**Version as at:** 1 July 2012
 
 **Assent:** 27 March 1998
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Mental Health Commission Act 1998: expired, on 1 July 2012, by [section 13(1)](#DLM424170).
+
+</details>
 
 Title
 
@@ -226,7 +232,7 @@ The Minister may, at the request of the Commission, appoint under [section 11](h
 
 #### 13 Expiry and repeal of Act
 
-(1) This Act expires at 5 pm on 31 August 2015.
+(1) This Act expires on the close of 30 June 2012.
 
 (2) *\[Repealed\]*
 
@@ -246,8 +252,7 @@ This Act expires at 5 pm on 31 August 2015.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1): substituted, on 1 January 2001, by [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 13(1): amended, on 30 August 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+- Section 13(1): replaced, on 1 July 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Section 13(2): repealed, on 30 August 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
 
 </details>
@@ -489,7 +494,7 @@ Reports that, but for the repeal of the former section 6 of the principal Act, w
 
 ### 1 General
 
-This is a reprint of the Mental Health Commission Act 1998. The reprint incorporates all the amendments to the Act as at 30 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mental Health Commission Act 1998. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -501,7 +506,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -529,6 +534,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Mental Health Commission Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) (2012 No 42)
 
 [Mental Health Commission Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) (2007 No 30)
 
