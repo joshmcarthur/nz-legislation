@@ -9,9 +9,9 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2010-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2010
+**Version as at:** 1 July 2012
 
 **Former title:** Health Reforms (Transitional Provisions) Act 1993
 
@@ -77,8 +77,6 @@ Title
 - (f) goodwill, and any business undertaking:
 - (g) interests of any kind in any of the foregoing
 
-**CHFA** means the Crown Health Financing Agency continued by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **Crown endowment** means, in relation to land held by a DHB, a trust settled by the Crown or by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council in respect of that land, whether before or after it came to be held by the DHB, being a trust—
 
 - (a) for the purpose of providing an income derived from that land—
@@ -108,6 +106,8 @@ Title
 
 **hospital board** means a hospital board constituted by section 25 of the Hospitals Act 1957
 
+**HPA** means the Health Promotion Agency established by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+
 **HQSC** means the Health Quality and Safety Commission established under section 59A of the New Zealand Public Health and Disability Act 2000
 
 **liabilities** includes—
@@ -119,7 +119,7 @@ Title
 
 **predecessor in title**, in relation to a DHB, means any of its predecessors in title that was an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
 
-**publicly-owned health and disability organisation** means any DHB, the CHFA, the NZBS, Pharmac, and HQSC
+**publicly-owned health and disability organisation** means any DHB, the HPA, the NZBS, Pharmac, and HQSC
 
 **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
@@ -168,15 +168,18 @@ and the word **transferred** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **CHFA**: inserted, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 2(1) **CHFA**: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **Crown endowment**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **Crown endowment land**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **Crown entity**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **employee**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **Health Benefits Limited**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) **HPA**: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **HQSC**: inserted, on 9 November 2010, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) **predecessor in title**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **publicly-owned health and disability organisation**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Section 2(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **publicly-owned health and disability organisation**: amended, on 9 November 2010, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) **publicly-owned health and disability organisation**: amended, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) **RHMU**: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
@@ -2057,7 +2060,7 @@ Before the commencement of section 5, an Order in Council, under section 5 of th
 
 ### 1 General
 
-This is a reprint of the Health Sector (Transfers) Act 1993. The reprint incorporates all the amendments to the Act as at 9 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Sector (Transfers) Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2069,7 +2072,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2097,6 +2100,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [sections 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
 
 New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md)
 
