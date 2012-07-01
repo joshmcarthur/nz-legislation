@@ -9,11 +9,23 @@ assent: "2007-08-17"
 
 # Mental Health Commission Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/30-mental-health-commission-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/30-mental-health-commission-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/30-mental-health-commission-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/30-mental-health-commission-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/30/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2012
 
 **Assent:** 17 August 2007
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Mental Health Commission Amendment Act 2007: expired, on 1 July 2012, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) of the Mental Health Commission Act 1998 (1998 No 5).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -142,16 +154,18 @@ Section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 Reports that, but for the repeal of the former section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) of the principal Act, would have been required to be presented in the year in which this Act comes into force need not be presented.
 
-**Legislative history**
+**Notes**
 
-5 December 2006 Introduction (Bill 100-1)
+### 1 General
 
-12 December 2006 First reading and referral to Health Committee
+This is an eprint of the Mental Health Commission Amendment Act 2007. The eprint incorporates all the amendments to the Act as at 1 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-30 May 2007 Reported from Health Committee (Bill 100-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-7 August 2007 Second reading
+### 2 About this eprint
 
-8 August 2007 Committee of the whole House
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-9 August 2007 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Mental Health Commission Act 1998 (1998 No 5): [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md)
