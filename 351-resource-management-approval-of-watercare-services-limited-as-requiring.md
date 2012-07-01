@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Resource Management (Approval of Watercare Services Limited as Requiring Authority) Order 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/351/en/1992-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/351-resource-management-approval-of-watercare-services-limited-as-requiring.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/351/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 1992
+**Version as at:** 1 July 2012
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Resource Management (Approval of Watercare Services Limited as Requiring Authority) Order 1992: revoked, on 1 July 2012, by clause 4(a) of the Resource Management (Approval of Watercare Services Limited as Requiring Authority) Notice 2012 (*Gazette* 2012, p 1968).
+
+</details>
 
 Pursuant to [section 167](../../../act/public/1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister for the Environment, hereby makes the following order.
 
@@ -102,7 +108,7 @@ Date of notification in *Gazette*: 10 December 1992.
 
 ### 1 General
 
-This is a reprint of the Resource Management (Approval of Watercare Services Limited as Requiring Authority) Order 1992. The reprint incorporates all the amendments to the order as at 11 December 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management (Approval of Watercare Services Limited as Requiring Authority) Order 1992. The reprint incorporates all the amendments to the order as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -142,3 +148,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Resource Management (Approval of Watercare Services Limited as Requiring Authority) Notice 2012 (*Gazette* 2012, p 1968)
