@@ -10,9 +10,9 @@ gazetted: "2006-09-28"
 
 # Charities (Fees and Other Matters) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/301/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/301/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2012
 
 **Former title:** Charities (Fees, Forms, and Other Matters) Regulations 2006
 
@@ -77,9 +77,15 @@ These regulations come into force on 1 November 2006.
 - (a) in the case of an electronic return, $50:
 - (b) in the case of a non-electronic return, $75.
 
-(2) The fee must be paid to the Charities Commission.
+(2) The fee must be paid to the chief executive.
 
 (3) The fee includes goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): amended, on 1 July 2012, by [section 16(3)](../../../act/public/2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Forms
 
@@ -145,9 +151,16 @@ The register of charitable entities may be searched by reference to the followin
 
 #### 9 Administrative penalties
 
-(1) The penalty for a failure by a charitable entity to send or deliver to the Charities Commission a notice of change required under [section 40(1)](../../../act/public/2005/39-charities-act-2005.md#DLM345064) of the Act within 3 months is $100.
+(1) The penalty for a failure by a charitable entity to send or deliver to the chief executive a notice of change required under [section 40(1)](../../../act/public/2005/39-charities-act-2005.md#DLM345064) of the Act within 3 months is $100.
 
-(2) The penalty for a failure by a charitable entity to send or deliver to the Charities Commission an annual return under [section 41](../../../act/public/2005/39-charities-act-2005.md#DLM345064) of the Act within 6 months after each balance date of the entity is $200.
+(2) The penalty for a failure by a charitable entity to send or deliver to the chief executive an annual return under [section 41](../../../act/public/2005/39-charities-act-2005.md#DLM345064) of the Act within 6 months after each balance date of the entity is $200.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 July 2012, by [section 16(3)](../../../act/public/2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Regulation 9(2): amended, on 1 July 2012, by [section 16(3)](../../../act/public/2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM410950"></a>
 
@@ -171,7 +184,7 @@ Date of notification in *Gazette*: 28 September 2006.
 
 ### 1 General
 
-This is a reprint of the Charities (Fees and Other Matters) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Charities (Fees and Other Matters) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -211,5 +224,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Charities Amendment Act (No 2) 2012](../../../act/public/2012/43-charities-amendment-act-no-2-2012.md#DLM4484613) (2012 No 43)
 
 [Charities Amendment Act 2012](../../../act/public/2012/4-charities-amendment-act-2012.md#DLM4013602) (2012 No 4)
