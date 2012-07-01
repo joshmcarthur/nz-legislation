@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 1 December 1982
 
@@ -78,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes any interest in land
 
+**licensed auditor** has the same meaning as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011
+
 **licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
 **meeting** includes (where the rules of a society or branch so allow) a meeting of delegates appointed by members
@@ -91,6 +93,8 @@ In this Act, unless the context otherwise requires,—
 **property** means all property, whether real or personal (including accounting records and all documents)
 
 **registered** means received by the Registrar and sealed with his seal of office
+
+**registered audit firm** has the same meaning as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011
 
 **registered society or branch** means a society or branch registered or deemed to be registered under [Part 2](#DLM59827)
 
@@ -118,7 +122,9 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **bank**: amended, on 8 April 1992, pursuant to [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 **bank**: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2 **licensed auditor**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 2 **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2 **registered audit firm**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
 
@@ -1213,12 +1219,19 @@ Friendly Societies Act 1974 s 31 (UK)
 
 #### 63 Qualifications for appointment as auditor
 
-(1) Subject to subsection (3), no person shall be qualified for appointment as auditor of a registered society or branch under this Act unless he is—
+(1) No person is qualified for appointment as auditor of a registered society or branch under this Act unless he or she is,—
 
-- (a) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
-- (b) a member, fellow, or associate of an association of accountants constituted outside New Zealand which is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+- (a) in the case of a registered society or branch that is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993), a licensed auditor:
+- (b) in any other case,—
+  - (i) a chartered accountant (within the meaning of section 19 of the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422)); or
+  - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
 
-(2) The appointment of a partnership by the firm name to be the auditors of a registered society or branch shall be taken to be the appointment of all the persons who are partners in the firm at the time of the appointment.
+(2) The appointment of a partnership by the firm name to be the auditors of a registered society or branch shall be taken to be the appointment of all the persons who are partners in the firm from time to time.
+
+(2A) However, if the registered society or branch is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993),—
+
+- (a) a partnership appointed by its firm name to be the auditors of the registered society or branch must be a registered audit firm; and
+- (b) the appointment of a registered audit firm by its firm name to be the auditors of the registered society or branch is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
 (3) Nothing in subsection (1) shall disqualify any person appointed as auditor of a registered society or branch and holding office as such immediately before the commencement of this Act from acting as auditor of that society or branch, or from being at any time and from time to time during a period of 5 years after the commencement of this Act reappointed as auditor of that society or branch.
 
@@ -1228,7 +1241,7 @@ Friendly Societies Act 1974 s 31 (UK)
 - (b) a person who is a partner of or in the employment of an officer or employee of the society or branch:
 - (c) a body corporate.
 
-(5) Subsections (1) and (4) shall have effect notwithstanding anything to the contrary in the rules of any society or branch.
+(5) Subsections (1), (2A), and (4) shall have effect notwithstanding anything to the contrary in the rules of any society or branch.
 
 (6) Subject to [section 64](#DLM60214), if a registered society or branch appoints any unqualified person to be an auditor—
 
@@ -1241,9 +1254,10 @@ Friendly Societies Act 1974 s 31 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 63(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 63(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 63(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 63(1): replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 63(2): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 63(2A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 63(5): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
 
@@ -2660,12 +2674,19 @@ and any such order may make different provision in relation to different cases o
 
 #### 123 Qualifications for appointment as auditor
 
-(1) For the purposes of [section 122(1)](#DLM60839), no person shall be qualified for appointment as auditor of a credit union unless he is—
+(1) For the purposes of [section 122(1)](#DLM60839), no person is qualified for appointment as auditor of a credit union unless he or she is,—
 
-- (a) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
-- (b) a member, fellow, or associate of an association of accountants constituted outside New Zealand which is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+- (a) in the case of a credit union that is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993), a licensed auditor:
+- (b) in any other case,—
+  - (i) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
+  - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
 
-(2) The appointment of a partnership by the firm name to be auditors shall be taken to be the appointment of all the persons who are partners in the firm at the time of the appointment.
+(2) The appointment of a partnership by the firm name to be auditors shall be taken to be the appointment of all the persons who are partners in the firm from time to time.
+
+(2A) However, if the credit union is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993),—
+
+- (a) a partnership appointed by its firm name to be the auditors of the credit union must be a registered audit firm; and
+- (b) the appointment of a registered audit firm by its firm name to be the auditors of the credit union is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
 (3) Nothing in subsection (1) shall disqualify any person appointed as auditor of a credit union and holding office as such immediately before the commencement of this Act from acting as auditor of that credit union, or from being at any time and from time to time during a period of 5 years after the commencement of this Act reappointed as auditor of that credit union.
 
@@ -2675,7 +2696,7 @@ and any such order may make different provision in relation to different cases o
 - (b) a person who is a partner of or in the employment of an officer or employee of the credit union:
 - (c) a body corporate.
 
-(5) Subsections (1) and (4) shall have effect notwithstanding anything to the contrary in the rules of any credit union.
+(5) Subsections (1), (2A), and (4) shall have effect notwithstanding anything to the contrary in the rules of any credit union.
 
 (6) If a credit union to which [section 122(1)](#DLM60839) applies appoints any unqualified person to be an auditor—
 
@@ -2686,9 +2707,10 @@ and any such order may make different provision in relation to different cases o
 
 <details><summary>Amendment history</summary>
 
-- Section 123(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 123(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 123(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(1): replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 123(2): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 123(2A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 123(5): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
 
@@ -3716,7 +3738,7 @@ Every application, investigation, proceeding, action, or other matter concerning
 
 ### 1 General
 
-This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3756,6 +3778,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this eprint (most recent first)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
