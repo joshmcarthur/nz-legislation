@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2012
+**Version as at:** 1 July 2012
 
 Michael Hardie Boys, Governor General
 
@@ -3356,29 +3356,54 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 
 #### 52 Time for lodgement of entry for excisable goods
 
-(1) The time within which goods to which [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies (other than specified alcoholic products required to be entered in accordance with subclause (2) or (3)) must be entered is 15 working days from the end of the month in which the goods are removed from the Customs controlled area.
+**General requirement if no special requirement applies**
 
-(2) In any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, any specified alcoholic products removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+(1) The time within which goods to which [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be entered (by the licensee or owner specified in section 70(1A)(a) or (b) of the Act) is 15 working days from the end of the month in which the goods are removed from the Customs controlled area, unless those goods are—
 
-(3) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
+- (a) specified alcoholic products required to be entered in accordance with subclause (3) or (4); or
+- (b) biofuel, or biofuel blends, required to be entered in accordance with subclause (5) or (6); or
+- (c) ethanol and petrol blends required to be entered in accordance with subclause (7) or (8).
+
+**Definitions**
+
+(2) In this regulation,—
+
+**biofuel or biofuel blends** means biofuel or biofuel blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
+
+**ethanol and petrol blends** means ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
+
+**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table.
+
+**Specified alcoholic products: estimated liability levels**
+
+(3) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, any specified alcoholic products removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+
+(4) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
 
 - (a) any specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
 - (b) any specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
 
-(4) In this regulation, **specified alcoholic products** means goods specified in items 99.10 to 99.50 of [Part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Excise and Excise-equivalent Duties Table.
+**Biofuel or biofuel blends: estimated liability levels**
 
-- (d) in the case of biofuel and biofuel blends specified in item 99.75 of Part A of the Excise and Excise-Equivalent Duties Table,—
-  - (i) if revenue liability in the period from 1 January to 30 June or from 1 July to 31 December in any one year is more than $30 but less than $60, by the 15th working day of July in each year for goods removed during the most recent 6-month period from 1 January to 30 June and by the 15th working day of January in each year for goods removed during the most recent 6-month period from 1 July to 31 December; or
-  - (ii) if revenue liability in the period from 1 July to 30 June is $30 or less, by the 15th working day of July in each year for goods removed during the most recent 12-month period from 1 July to 30 June:
-- (e) in the case of ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-Equivalent Duties Table,—
-  - (i) if revenue liability in the period from 1 January to 30 June or from 1 July to 31 December in any one year is more than $5,000 but less than $10,000, by the 15th working day of July in each year for goods removed during the most recent 6-month period from 1 January to 30 June and by the 15th working day of January in each year for goods removed during the most recent 6-month period from 1 July to 31 December; or
-  - (ii) if revenue liability in the period from 1 July to 30 June is $5,000 or less, by the 15th working day of July in each year for goods removed during the most recent 12-month period from 1 July to 30 June.
+(5) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $30 or less, any biofuel or biofuel blends removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+
+(6) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $30 but less than $60,—
+
+- (a) any biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
+- (b) any biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
+
+**Ethanol and petrol blends: estimated liability levels**
+
+(7) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $5,000 or less, any ethanol and petrol blends removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+
+(8) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $5,000 but less than $10,000,—
+
+- (a) any ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
+- (b) any ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 52: substituted, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011 (SR 2011/201).
-- Regulation 52(4)(d): inserted, on 6 April 2012, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Regulation 52(4)(e): inserted, on 6 April 2012, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Regulation 52: replaced, on 1 July 2012, by [regulation 4](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489008) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012 (SR 2012/148).
 
 </details>
 
@@ -3436,20 +3461,48 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 
 (1) For the purposes of [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the time within which excise duty must be paid is,—
 
+**Specified alcoholic products: estimated liability levels**
+
 - (a) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs controlled area concerned in that year, the last working day of July immediately following that year:
 - (b) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
   - (i) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
   - (ii) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
-- (c) in respect of specified alcoholic products to which neither paragraph (a) nor (b) applies and that are removed from a manufacturing area or any area licensed for a purpose specified in [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the last working day of the month following the month in which those products are removed from the Customs controlled area:
-- (d) in respect of goods, other than specified alcoholic products, that are removed from a manufacturing area, 15 working days after the last day of the month in which the goods are removed:
-- (e) in respect of goods that are personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (f) in respect of any other goods, immediately on removal from a Customs controlled area.
 
-(2) In this regulation, **specified alcoholic products** means goods specified in items 99.10 to 99.50 of [Part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Excise and Excise-equivalent Duties Table.
+**Biofuel or biofuel blends: estimated liability levels**
+
+- (c) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $30 or less, in respect of biofuel or biofuel blends removed from the Customs controlled area concerned in that year, the last working day of July immediately following that year:
+- (d) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $30 but less than $60,—
+  - (i) in respect of biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
+  - (ii) in respect of biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
+
+**Ethanol and ethanol blends: estimated liability levels**
+
+- (e) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $5,000 or less, in respect of ethanol and petrol blends removed from the Customs controlled area concerned in that year, by the last working day of July immediately following that year:
+- (f) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $5,000 but less than $10,000,—
+  - (i) in respect of ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
+  - (ii) in respect of ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
+
+**Specified goods: other cases**
+
+- (g) in respect of specified alcoholic products, biofuel or biofuel blends, or ethanol and petrol blends, to which none of paragraphs (a) to (f) applies, and that are removed from a manufacturing area or any area licensed for a purpose specified in regulation 6, the last working day of the month following the month in which those products are removed from the Customs controlled area:
+
+**Goods other than specified goods**
+
+- (h) in respect of goods, other than specified alcoholic products, biofuel or biofuel blends, or ethanol and petrol blends, that are removed from a manufacturing area, 15 working days after the last day of the month in which the goods are removed:
+- (i) in respect of goods that are personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](#DLM220504):
+- (j) in respect of any other goods, immediately on removal from a Customs controlled area.
+
+(2) In this regulation,—
+
+**biofuel or biofuel blends** means biofuel or biofuel blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
+
+**ethanol and petrol blends** means ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
+
+**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 57: substituted, on 1 July 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011 (SR 2011/201).
+- Regulation 57: replaced, on 1 July 2012, by [regulation 5](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489017) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012 (SR 2012/148).
 
 </details>
 
@@ -12460,42 +12513,6 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 22 August 1996.
 
-**Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 30th day of May 2011
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 286(1)(m) and (2) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
-
-**Regulations**
-
-<a id="DLM3902914"></a>
-
-#### 1 Title
-
-These regulations are the [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md).
-
-<a id="DLM3902915"></a>
-
-#### 2 Commencement
-
-These regulations come into force on 1 July 2011.
-
-<a id="DLM3902917"></a>
-
-#### 6 Transitional provision
-
-Regulations 52 and 57 of the principal regulations, as in force immediately before 1 July 2011, continue in force in respect of any goods removed from a Customs controlled area before 1 July 2011.
-
-Michael Webster,<br>for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 2 June 2011.
-
 **Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011**
 
 Anand Satyanand, Governor-General
@@ -12580,11 +12597,47 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 26 April 2012.
 
+**Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 18th day of June 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 286(1)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and (2) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4592200"></a>
+
+#### 1 Title
+
+These regulations are the [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489000).
+
+<a id="DLM4592201"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2012.
+
+<a id="DLM4592202"></a>
+
+#### 7 Transitional provision
+
+Regulations 52 and 57 of the principal regulations, as in force immediately before 1 July 2012, continue in force in respect of any goods removed from a Customs controlled area before 1 July 2012.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 21 June 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 30 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12625,6 +12678,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489000) (SR 2012/148)
+
 [Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921721) (SR 2012/77)
 
 Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md)
@@ -12632,8 +12687,6 @@ Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.
 [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353)](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051730)
 
 [Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922321) (SR 2011/276)
-
-[Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) (SR 2011/201)
 
 [Customs and Excise Amendment Regulations 2011](../2011/183-customs-and-excise-amendment-regulations-2011.md#DLM3741604) (SR 2011/183)
 
@@ -12665,44 +12718,44 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 
 [Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034928) (SR 2007/346)
 
-Customs and Excise Amendment Regulations 2007 (SR 2007/225)
+[Customs and Excise Amendment Regulations 2007](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445308) (SR 2007/225)
 
-Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398)
+[Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424652) (SR 2006/398)
 
 Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397)
 
-Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333)
+[Customs and Excise (Tariff Changes) Amendment Regulations 2006](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414432) (SR 2006/333)
 
-Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103)
+[Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379304) (SR 2006/103)
 
-Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176)
+[Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335124) (SR 2005/176)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
-Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379)
+[Customs and Excise Amendment Regulations (No 3) 2004](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295669) (SR 2004/379)
 
-Customs and Excise (Fees) Regulations 2004 (SR 2004/367)
+[Customs and Excise (Fees) Regulations 2004](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294098) (SR 2004/367)
 
-Customs and Excise Amendment Regulations (No 2) 2004 (SR 2004/163)
+[Customs and Excise Amendment Regulations (No 2) 2004](../2004/163-customs-and-excise-amendment-regulations-no-2-2004.md#DLM264067) (SR 2004/163)
 
-Customs and Excise Amendment Regulations 2004 (SR 2004/96)
+[Customs and Excise Amendment Regulations 2004](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254824) (SR 2004/96)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
-Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420)
+[Customs and Excise Amendment Regulations (No 2) 2002](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180069) (SR 2002/420)
 
-Customs and Excise Amendment Regulations 2002 (SR 2002/356)
+[Customs and Excise Amendment Regulations 2002](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166756) (SR 2002/356)
 
-Customs and Excise Amendment Regulations 2001 (SR 2001/110)
+[Customs and Excise Amendment Regulations 2001](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29983) (SR 2001/110)
 
-Customs and Excise Amendment Regulations 2000 (SR 2000/275)
+[Customs and Excise Amendment Regulations 2000](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16547) (SR 2000/275)
 
 Customs and Excise Amendment Act 2000 (2000 No 13): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md)
 
-Customs and Excise Amendment Regulations (No 2) 1999 (SR 1999/309)
+[Customs and Excise Amendment Regulations (No 2) 1999](../1999/309-customs-and-excise-amendment-regulations-no-2-1999.md#DLM293939) (SR 1999/309)
 
 Customs and Excise Amendment Regulations 1999 (SR 1999/222)
 
-Customs and Excise Amendment Regulations 1998 (SR 1998/103)
+[Customs and Excise Amendment Regulations 1998](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248191) (SR 1998/103)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
