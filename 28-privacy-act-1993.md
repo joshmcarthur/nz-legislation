@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 17 May 1993
 
@@ -2138,7 +2138,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the Accident Compensation Corporation:
 - (aa) the Regulator, as defined by [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the Accident Compensation Act 2001:
-- (b) the Chief Registrar of Electors:
+- (b) the Electoral Commission established by [section 4B](87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993:
 - (ba) the company within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992:
 - (bb) the Board of the Government Superannuation Fund Authority:
 - (bc) the Board of Trustees of the National Provident Fund:
@@ -2171,6 +2171,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency**: substituted, on 15 November 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 **specified agency** paragraph (aa): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 **specified agency** paragraph (aa): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 97 **specified agency** paragraph (b): amended, on 1 July 2012, by [section 59(2)](../2011/21-auditor-regulation-act-2011.md#DLM3231496) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 97 **specified agency** paragraph (ba): inserted, on 1 July 2006, by [section 8(1)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 **specified agency** paragraph (bb): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (bc): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -3207,6 +3208,7 @@ The income of the Commissioner shall be exempt from income tax.
 | **Enactment** | **Public register provision** |
 | --- | --- |
 | [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) | [Sections 18](../1999/93-animal-products-act-1999.md#DLM34340), [52](../1999/93-animal-products-act-1999.md#DLM34815), [73](../1999/93-animal-products-act-1999.md#DLM34895), and [112](../1999/93-animal-products-act-1999.md#DLM35711) |
+| [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) | [section 38](../2011/21-auditor-regulation-act-2011.md#DLM3231472) |
 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [Sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | [Sections 216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
 | Building Societies Act 1965 | [Section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
@@ -3260,6 +3262,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Schedule 2 Part 1: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 2 Part 1: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2 Part 1: amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
@@ -3830,7 +3833,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3873,7 +3876,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 59](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367697)
+
 [Privacy Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) (2011 No 44)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
