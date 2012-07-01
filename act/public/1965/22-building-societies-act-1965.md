@@ -9,21 +9,21 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 17 September 1965
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to building societies
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM367772"></a>
 
@@ -31,7 +31,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Building Societies Act 1965.
 
-(2) This Act shall come into force on the 1st day of January 1966.
+(2) This Act shall come into force on 1 January 1966.
 
 <a id="DLM367773"></a>
 
@@ -43,7 +43,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act, unless the context otherwise requires,—
 
-**alteration**, in relation to the rules of a society, includes any addition to the rules, and also includes the rescission of all or any of the rules, with or without the substitution of one or more new rules for any rules rescinded
+**alteration**, in relation to the rules of a society, includes any addition to the rules, and also includes the rescission of all or any of the rules, with or without the substitution of 1 or more new rules for any rules rescinded
 
 **annual return** means the annual return required to be made by a society pursuant to [section 103](#DLM372082)
 
@@ -55,7 +55,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **building society**, or **society**, means a building society incorporated under this Act or under the Building Societies Act 1908
 
-**Court** means a District Court in any case where District Courts have jurisdiction under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
+**court** means a District Court in any case where District Courts have jurisdiction under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
 
 **debt security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
@@ -81,6 +81,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
+**licensed auditor** has the same meaning as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011
+
 **member**, in relation to a society, includes—
 
 - (a) any person who for the time being holds a share (whether advanced or not) in the society:
@@ -90,7 +92,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **officer**, in relation to a society, includes a director, manager, or secretary
 
-**participatory security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+**participatory security** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **permanent society** has the meaning assigned to it by [section 10](#DLM371378)
 
@@ -103,6 +105,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - (c) rights, interests and claims of every kind in or to property, whether arising from, accruing under, created or evidenced by or the subject of, an instrument or otherwise and whether liquidated or unliquidated, actual, contingent, or prospective
 
 **purchase price**, in respect of any leasehold estate in land, means any sum payable as the consideration, or as part of the consideration, for the grant or assignment of the lease
+
+**registered audit firm** has the same meaning as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011
 
 **registered valuer** means a valuer for the time being registered under the [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941)
 
@@ -118,7 +122,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **terminating society** has the meaning assigned to it by [section 10](#DLM371378); and, where a permanent society in existence at the commencement of this Act had, on 1 August 1965, shareholders in terminating groups, includes that part of the society's activities which relates to terminating groups.
 
-(2) For the purposes of [Part 7A](#DLM372307) , **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, issued pursuant to [section 113D](#DLM372317).
+(2) For the purposes of [Part 7A](#DLM372307), **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, issued pursuant to [section 113D](#DLM372317).
 
 (3) For the purposes of any enactment in this Act which provides that an officer of a society who is in default shall be liable to imprisonment or to a fine, the expression **officer who is in default** means any officer of the society who knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in the enactment.
 
@@ -128,11 +132,13 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted, on 1 September 1987, by [section 2](../1987/175-building-societies-amendment-act-1987.md#DLM123666) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 2: replaced, on 1 September 1987, by [section 2](../1987/175-building-societies-amendment-act-1987.md#DLM123666) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 2(1) **appropriate District Registrar of Companies**: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) **land**: substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 2(1) **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **land**: replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) **licensed auditor**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **registered audit firm**: inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 2(1) **security**: amended, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(2): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(4): repealed, on 20 November 1989, by section 2(1) of the Building Societies Amendment Act 1989 (1989 No 111).
@@ -143,15 +149,21 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 3 Registrar of Building Societies
 
-For the purposes of this Act, there shall from time to time be appointed under the State Services Act 1962 a Registrar of Building Societies.
+For the purposes of this Act, there shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of Building Societies.
 
 1908 No 18 s 4; 1955 No 97 s 3(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+
+</details>
+
 <a id="DLM371352"></a>
 
-#### 4 Deputy Registrar of Building Societies
+#### 4 Deputy Registrars of Building Societies
 
-(1) There may also be 1 or more Deputy Registrars of Building Societies appointed under the State Sector Act 1988.
+(1) There may also be 1 or more Deputy Registrars of Building Societies appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 (2) A Deputy Registrar has and may exercise the powers, duties, and functions of the Registrar under this Act (subject to the control of the Registrar).
 
@@ -159,7 +171,7 @@ For the purposes of this Act, there shall from time to time be appointed under t
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 20 September 2007, by [section 4](../2007/43-building-societies-amendment-act-2007.md#DLM968052) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 4: replaced, on 20 September 2007, by [section 4](../2007/43-building-societies-amendment-act-2007.md#DLM968052) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -219,7 +231,7 @@ For the purposes of this Act, there shall from time to time be appointed under t
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Heading: replaced, on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -255,7 +267,7 @@ For the purposes of this Act, there shall from time to time be appointed under t
 - (b) to acquire by purchase, lease, exchange, or in any other way, land or any interest in land:
 - (c) to develop, improve, manage, sell, lease, exchange, or otherwise deal in land or any interest in land.
 
-(2) No society registered under this Act shall be required to carry on all of the functions referred to in subsection (1) if the society carries on one or more of those functions.
+(2) No society registered under this Act shall be required to carry on all of the functions referred to in subsection (1) if the society carries on 1 or more of those functions.
 
 <details><summary>Amendment history</summary>
 
@@ -282,7 +294,7 @@ For the purposes of this Act, there shall from time to time be appointed under t
 
 <a id="DLM371369"></a>
 
-#### 9C *Ultra vires* transactions
+#### 9C Ultra vires transactions
 
 (1) Nothing done by a society and no conveyance or transfer of any property to or by a society shall be invalid, void, or unenforceable by reason only of the fact that the society was without capacity or power to do it, or to execute, or give, or take such conveyance or transfer.
 
@@ -294,16 +306,16 @@ For the purposes of this Act, there shall from time to time be appointed under t
 - (b) in any proceedings by the society or any member of the society against any officer or former officer of the society as a result of any thing done by the society or the conveyance or transfer of any property to or by the society on the ground that the society was without capacity or power to do such thing or to execute, give, or take such conveyance or transfer; or
 - (c) in any application by the FMA to have the society put into liquidation.
 
-(3) In any proceedings to which subsection (2)(a)(i) applies to prevent the doing of any act, or the conveyance or transfer of any property by or to the society pursuant to any contract to which the society is a party, the court may, on the application of any party to the contract (including the society), in addition to making any order restraining or preventing the society from performing the contract, make an order granting such relief as the Court thinks just in respect of any loss or damage which may be sustained as a result of the society being prevented from performing the contract.
+(3) In any proceedings to which subsection (2)(a)(i) applies to prevent the doing of any act, or the conveyance or transfer of any property by or to the society pursuant to any contract to which the society is a party, the court may, on the application of any party to the contract (including the society), in addition to making any order restraining or preventing the society from performing the contract, make an order granting such relief as the court thinks just in respect of any loss or damage which may be sustained as a result of the society being prevented from performing the contract.
 
 (4) Nothing in subsection (3) shall authorise the granting of relief in respect of the loss of anticipated or future profits.
 
-(5) Every proceeding to which subsection (2)(a) or subsection (2)(b) applies shall, notwithstanding anything to the contrary in the rules of the society or in [sections 108 to 113](#DLM372094), be heard and determined by the Court and not by arbitration.
+(5) Every proceeding to which subsection (2)(a) or subsection (2)(b) applies shall, notwithstanding anything to the contrary in the rules of the society or in [sections 108 to 113](#DLM372094), be heard and determined by the court and not by arbitration.
 
 <details><summary>Amendment history</summary>
 
-- Section 9C: inserted, on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 9C(2)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 9C: inserted (with effect on 1 January 1966 and applying to any thing done by a society and any conveyance or transfer of any property to or by a society whether before or after this date, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9C(2)(c): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 9C(2)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -315,14 +327,14 @@ For the purposes of this Act, there shall from time to time be appointed under t
 No person is affected by or is deemed to have notice or knowledge of the rules of a society or any other documents or the contents thereof by reason only that the rules or other documents are—
 
 - (a) pursuant to this Act—
-  - (i) registered by the Registrar, or
+  - (i) registered by the Registrar; or
   - (ii) filed or lodged with the Registrar; or
   - (iii) *\[Repealed\]*
 - (b) available for inspection at an office of the society.
 
 <details><summary>Amendment history</summary>
 
-- Section 9D: inserted, on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9D: inserted (with effect on 1 January 1966, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 9D(a)(iii): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -345,7 +357,7 @@ No person is affected by or is deemed to have notice or knowledge of the rules o
 - (e) an officer or agent of the society who has authority to issue a document on behalf of the society does not have authority to warrant that the document is genuine:
 - (f) an officer or agent of the society who has authority to issue a certified copy of a document on behalf of the society or otherwise certify on behalf of the society does not have authority to warrant that the copy is a true copy or to so certify—
 
-unless that person knows or by reason of that person's position with or relationship to the society ought to know of the matter referred to in paragraphs (a), (b), (c), (d), (e) or (f), as the case may be, of this subsection.
+unless that person knows or by reason of that person's position with or relationship to the society ought to know of the matter referred to in paragraphs (a), (b), (c), (d), (e), or (f), as the case may be, of this subsection.
 
 (2) A society or a guarantor of an obligation of a society may not assert against a person dealing with the society or with any person who has acquired any property, rights, or interests from the society that a document has not been properly sealed by the society if—
 
@@ -364,7 +376,7 @@ unless that person knows or by reason of that person's position with or relation
 
 <details><summary>Amendment history</summary>
 
-- Section 9E: inserted, on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9E: inserted (with effect on 1 January 1966, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -381,7 +393,7 @@ unless the person dealing with the society or with the person who has acquired a
 
 <details><summary>Amendment history</summary>
 
-- Section 9F: inserted, on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9F: inserted (with effect on 1 January 1966, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by [section 4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -400,13 +412,13 @@ unless the person dealing with the society or with the person who has acquired a
   - (ii) when a result specified in its rules is attained; or
 - (b) which has included in its capital any subscriptions paid in respect of groups of shares which are to terminate at the end of given periods or on the attainment of specified results.
 
-(4) No society shall, on or after the 1st day of April 1981, issue or re-issue any shares in groups which are to terminate at the end of given periods or on the attainment of specified results.
+(4) No society shall, on or after 1 April 1981, issue or re-issue any shares in groups which are to terminate at the end of given periods or on the attainment of specified results.
 
-(5) Notwithstanding subsection (1), no terminating society shall be first registered under this Act on or after the 1st day of April 1981.
+(5) Notwithstanding subsection (1), no terminating society shall be first registered under this Act on or after 1 April 1981.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, by [section 3](../1980/92-building-societies-amendment-act-1980.md#DLM39705) of the Building Societies Amendment Act 1980.
+- Section 10: replaced, on 22 December 1980, by [section 3](../1980/92-building-societies-amendment-act-1980.md#DLM39705) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -414,13 +426,13 @@ unless the person dealing with the society or with the person who has acquired a
 
 #### 11 Power to raise and repay funds
 
-(1) A society may from time to time raise funds by the issue of shares of one or more denominations, either as shares paid up in full or as shares to be paid by periodical or other subscriptions, and with or without accumulating interest.
+(1) A society may from time to time raise funds by the issue of shares of 1 or more denominations, either as shares paid up in full or as shares to be paid by periodical or other subscriptions, and with or without accumulating interest.
 
 (2) The society may repay any funds so raised when they are no longer required for the purposes of the society:
 
-Provided that whenever the society proposes to repay any such funds it shall not do so until provision has been made by it to meet applications that have then been duly made by depositors for the repayment of money deposited by them with the society.
+provided that whenever the society proposes to repay any such funds it shall not do so until provision has been made by it to meet applications that have then been duly made by depositors for the repayment of money deposited by them with the society.
 
-1908 No 18 s 8; Building Societies Act 1962, s 6 (U K)
+1908 No 18 s 8; Building Societies Act 1962 s 6 (UK)
 
 <a id="DLM371381"></a>
 
@@ -445,7 +457,7 @@ Any 20 or more persons may establish a society under this Act by—
 - (a) agreeing upon rules for the government of the society, being rules that conform to the requirements of this Act relating to rules of building societies; and
 - (b) sending to the Registrar for registration a copy of those rules, signed by not less than 20 of those persons and by the intended secretary or other officer.
 
-1908 No 18 ss 7, 13; 1955 No 97 s 5(a); Building Societies Act 1962, s 1(3) (UK)
+1908 No 18 ss 7, 13; 1955 No 97 s 5(a); Building Societies Act 1962 s 1(3) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -468,7 +480,7 @@ Any 20 or more persons may establish a society under this Act by—
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 14: replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -480,7 +492,7 @@ Any 20 or more persons may establish a society under this Act by—
 
 (2) The common seal of the society shall bear the registered name of the society.
 
-1908 No 18 s 6; Building Societies Act 1962, s 3 (UK)
+1908 No 18 s 6; Building Societies Act 1962 s 3 (UK)
 
 <a id="DLM371387"></a>
 
@@ -489,6 +501,12 @@ Any 20 or more persons may establish a society under this Act by—
 If the Registrar refuses to register the rules, the society may submit the rules to a Judge of the High Court, together with a statement in writing of the reasons assigned by the Registrar for his refusal, whereupon the Judge may, if he thinks fit, direct the Registrar to register the rules.
 
 1908 No 18 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
 
 ### Rules of society
 
@@ -518,7 +536,7 @@ If the Registrar refuses to register the rules, the society may submit the rules
 - (m) the manner of remunerating auditors, and the manner of appointing, remunerating, and removing the board of directors and other officers:
 - (n) the powers and duties of the board of directors and of other officers:
 - (o) provision for the custody of the mortgage instruments and other securities belonging to the society:
-- (p) whether disputes between the society and any of its members, or any person claiming by or through a member, or under the rules, are (subject to the provisions of this Act) to be settled by reference to the Court, or to arbitration:
+- (p) whether disputes between the society and any of its members, or any person claiming by or through a member, or under the rules, are (subject to the provisions of this Act) to be settled by reference to the court, or to arbitration:
 - (q) the fines and forfeitures to be imposed on members of the society, and the manner of their disposal in the society's accounts:
 - (r) provision for the device, custody, and use of the society's common seal:
 - (s) the manner in which the society (whether permanent or terminating) may be terminated or dissolved:
@@ -536,19 +554,19 @@ If the Registrar refuses to register the rules, the society may submit the rules
 
 (4) The rules of any society may describe in a schedule thereto the forms of mortgage, transfer, agreement, bond, security for deposit or loan, or other instrument necessary for carrying its purposes into execution.
 
-(5) No society may in its rules provide, in respect of any shares issued by it on or after the 1st day of April 1981, a right to an advance by tender, auction, or ballot except by way of a bonus ballot.
+(5) No society may in its rules provide, in respect of any shares issued by it on or after 1 April 1981, a right to an advance by tender, auction, or ballot except by way of a bonus ballot.
 
 (5A) The rules of every society shall be deemed to authorise the society to issue any shares not inconsistent with the provisions of this Act:
 
-Provided that any society that does issue shares not expressly authorised by its rules shall—
+provided that any society that does issue shares not expressly authorised by its rules shall—
 
 - (a) before issuing the shares, give to the Registrar a statement in writing setting out the terms on which the shares are to be issued and on which they may be withdrawn:
-- (b) before the 31st day of March 1982, amend its rules pursuant to [section 19](#DLM371600) to expressly authorise the issue of shares not inconsistent with the provisions of this Act.
+- (b) before 31 March 1982, amend its rules pursuant to [section 19](#DLM371600) to expressly authorise the issue of shares not inconsistent with the provisions of this Act.
 
-(5B) Notwithstanding anything to the contrary in a society's rules, no society shall, on or after the 1st day of April 1981, issue shares on terms which give the society any right—
+(5B) Notwithstanding anything to the contrary in a society's rules, no society shall, on or after 1 April 1981, issue shares on terms which give the society any right—
 
 - (a) to regard any share subscription paid by a member as forfeit:
-- (b) to impose any fine or arrears fee upon any member in respect of those shares:
+- (b) to impose any fine or arrears fee upon any member in respect of those shares.
 - (c) *\[Repealed\]*
 
 (6) *\[Repealed\]*
@@ -557,13 +575,13 @@ Provided that any society that does issue shares not expressly authorised by its
 
 (8) The foregoing provisions of this section shall have effect without prejudice to the provisions of this Act relating to rules that are void as therein mentioned.
 
-1908 No 18 ss 11, 21; Building Societies Act 1962, ss 4, 130, Eighth Schedule (para 3) (UK)
+1908 No 18 ss 11, 21; Building Societies Act 1962 ss 4, 130, Eighth Schedule (para 3) (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 17(1)(f): repealed, on 1 September 1987, by [section 6(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(g): repealed, on 1 September 1987, by [section 6(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(h): amended, on 22 December 1980, by [section 4(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
+- Section 17(1)(h): amended, on 22 December 1980, by [section 4(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(1)(j): repealed, on 1 September 1987, by [section 6(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(k): repealed, on 1 September 1987, by [section 6(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(ka): inserted, on 1 September 1987, by [section 6(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
@@ -571,14 +589,14 @@ Provided that any society that does issue shares not expressly authorised by its
 - Section 17(1)(kc): inserted, on 1 September 1987, by [section 6(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(kd): inserted, on 1 September 1987, by [section 6(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(ke): inserted, on 1 September 1987, by [section 6(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(p): amended, by [section 8(2)(a)](../1970/117-building-societies-amendment-act-1970.md#DLM395783) of the Building Societies Amendment Act 1970.
-- Section 17(1)(t): inserted, on 22 December 1980, by [section 4(2)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
-- Section 17(5): substituted, on 22 December 1980, by [section 4(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
-- Section 17(5A): inserted, on 22 December 1980, by [section 4(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
-- Section 17(5B): inserted, on 22 December 1980, by [section 4(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
-- Section 17(5B)(c): repealed, by [section 6(3)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(6): repealed, on 22 December 1980, by [section 4(4)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
-- Section 17(7): repealed, on 22 December 1980, by [section 4(4)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980.
+- Section 17(1)(p): amended, on 27 November 1970, by [section 8(2)(a)](../1970/117-building-societies-amendment-act-1970.md#DLM395783) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 17(1)(t): inserted, on 22 December 1980, by [section 4(2)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5): replaced, on 22 December 1980, by [section 4(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5A): inserted, on 22 December 1980, by [section 4(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5B): inserted, on 22 December 1980, by [section 4(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5B)(c): repealed, on 1 September 1987, by [section 6(3)](../1987/175-building-societies-amendment-act-1987.md#DLM123670) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(6): repealed, on 22 December 1980, by [section 4(4)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(7): repealed, on 22 December 1980, by [section 4(4)](../1980/92-building-societies-amendment-act-1980.md#DLM39706) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -592,7 +610,7 @@ Provided that any society that does issue shares not expressly authorised by its
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, by [section 7](../1987/175-building-societies-amendment-act-1987.md#DLM123671) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 18: replaced, on 1 September 1987, by [section 7](../1987/175-building-societies-amendment-act-1987.md#DLM123671) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -618,15 +636,16 @@ Provided that any society that does issue shares not expressly authorised by its
 
 (8) If any society fails to comply with subsection (2), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-1908 No 18 ss 18, 19, 20; 1955 No 97 ss 2(3), 5(c), (d); Building Societies Act 1962, s 17 (UK)
+1908 No 18 ss 18, 19, 20; 1955 No 97 ss 2(3), 5(c), (d); Building Societies Act 1962 s 17 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 19(2): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(3): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(2): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(3): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 19(3A): inserted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(4): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(5): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(4): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(5): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(6): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -636,11 +655,11 @@ Provided that any society that does issue shares not expressly authorised by its
 
 (1) On the request of any person, a society shall supply to that person a complete printed copy of its rules with a copy of the society's certificate of incorporation annexed to it.
 
-(2) The society shall be entitled to charge a sum not exceeding 50 cents for every such copy of its rules.
+(2) The society shall be entitled to charge a sum not exceeding 5 shillings for every such copy of its rules.
 
-(3) If any society fails to comply with the requirements of subsection (1), the society, and every officer of the society who is in default, shall be guilty of an offence and shall be liable to a fine not exceeding $100.
+(3) If any society fails to comply with the requirements of subsection (1), the society, and every officer of the society who is in default, shall be guilty of an offence and shall be liable to a fine not exceeding 50 pounds.
 
-1908 No 18 s 17; Building Societies Act 1962, s 107 (UK)
+1908 No 18 s 17; Building Societies Act 1962 s 107 (UK)
 
 ### Name of society
 
@@ -661,13 +680,13 @@ Provided that any society that does issue shares not expressly authorised by its
 
 (4) If any society fails to comply with any requirements of this Act in relation to the name of the society or to a change of name of the society, the society and every officer of the society in default commits an offence against this Act.
 
-1908 No 18 s 16; 1951, No 37; Building Societies Act 1962, s 2(2) (UK)
+1908 No 18 s 16; 1951, No 37; Building Societies Act 1962 s 2(2) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 21(1)(b): repealed, by [section 5(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39707) of the Building Societies Amendment Act 1980.
+- Section 21(1)(b): repealed, on 31 December 1981, by [section 5(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39707) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 21(1A): repealed, on 1 September 1987, by [section 9](../1987/175-building-societies-amendment-act-1987.md#DLM123673) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 21(4): added, on 31 December 1981, by [section 5(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39707) of the Building Societies Amendment Act 1980.
+- Section 21(4): inserted, on 31 December 1981, by [section 5(3)](../1980/92-building-societies-amendment-act-1980.md#DLM39707) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -677,11 +696,11 @@ Provided that any society that does issue shares not expressly authorised by its
 
 (1) A society shall not use any name or title other than its registered name:
 
-Provided that the Registrar may from time to time, by writing, authorise any society to use for any specified purpose or purposes any abbreviation of that name approved by him in that behalf.
+provided that the Registrar may from time to time, by writing, authorise any society to use for any specified purpose or purposes any abbreviation of that name approved by him in that behalf.
 
-(2) If any society contravenes the provisions of subsection (1), the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable to a fine not exceeding $20 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence has continued.
+(2) If any society contravenes the provisions of subsection (1), the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable to a fine not exceeding 10 pounds and, if the offence is a continuing one, to a further fine not exceeding 10 pounds for every day during which the offence has continued.
 
-Building Societies Act 1962, s 15 (UK)
+Building Societies Act 1962 s 15 (UK)
 
 <a id="DLM371610"></a>
 
@@ -701,7 +720,7 @@ Building Societies Act 1962, s 15 (UK)
 
 (7) If a society fails to send to the Registrar a notice of any change of name within the time prescribed or allowed by this section the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-1908 No 18 s 24; Building Societies Act 1962, s 16 (UK)
+1908 No 18 s 24; Building Societies Act 1962 s 16 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -721,7 +740,7 @@ Building Societies Act 1962, s 15 (UK)
 
 (2) Such of the rules as relate to the making of advances to members need not be expressed in terms that treat a member to whom an advance is made as being, by reason of the making of the advance, the holder of a share in the society.
 
-Building Societies Act 1962, s 8 (UK)
+Building Societies Act 1962 s 8 (UK)
 
 <a id="DLM371613"></a>
 
@@ -729,12 +748,13 @@ Building Societies Act 1962, s 8 (UK)
 
 Any person under the age of 20 years may, if the rules do not otherwise provide, be admitted as a member of a building society, and can give all necessary receipts; but while he is under the age of 18 years he cannot vote or hold any office in the society.
 
-1908 No 18 s 42; Building Societies Act 1962, s 9 (UK)
+1908 No 18 s 42; Building Societies Act 1962 s 9 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 25 heading: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 - Section 25: amended, on 22 December 1980, by [section 6](../1980/92-building-societies-amendment-act-1980.md#DLM39708) of the Building Societies Amendment Act 1980 (1980 No 92).
-- Section 25: amended, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970.
+- Section 25: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 
 </details>
 
@@ -746,7 +766,7 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 (2) The provisions of [section 127](#DLM372390) apply to any shares so held.
 
-1908 No 18 s 43; Building Societies Act 1962, s 10 (U K)
+1908 No 18 s 43; Building Societies Act 1962 s 10 (U K)
 
 <a id="DLM371617"></a>
 
@@ -756,17 +776,25 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 (2) The liability of a member in respect of any share on which an advance has been made shall be limited to the amount payable thereon under any mortgage or other security or under the rules of the society.
 
-(3) The liability of a member to whom an advance is made under rules made in accordance with [section 24](#DLM371612)Act shall not be greater than it would be if the rules treated him as being, by reason of the making of the advance, the holder of a share in the society.
+(3) The liability of a member to whom an advance is made under rules made in accordance with [section 24](#DLM371612) shall not be greater than it would be if the rules treated him as being, by reason of the making of the advance, the holder of a share in the society.
 
-1908 No 18 s 9; Building Societies Act 1962, s 11 (UK)
+1908 No 18 s 9; Building Societies Act 1962 s 11 (UK)
 
-<a id="DLM371618"></a>
-
-#### 27A
+### Purchase of shares in terminating societies
 
 <details><summary>Amendment history</summary>
 
-- Section 27A: repealed, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Heading: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
+
+</details>
+
+<a id="DLM371618"></a>
+
+#### 27A Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -774,11 +802,11 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 <a id="DLM371620"></a>
 
-#### 27B
+#### 27B Agreements to purchase shares
 
 <details><summary>Amendment history</summary>
 
-- Section 27B: repealed, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Section 27B: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -786,11 +814,11 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 <a id="DLM371622"></a>
 
-#### 27C
+#### 27C Right of purchaser to cancel agreement
 
 <details><summary>Amendment history</summary>
 
-- Section 27C: repealed, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Section 27C: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -798,11 +826,11 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 <a id="DLM371624"></a>
 
-#### 27D
+#### 27D Effect of cancellation of agreement
 
 <details><summary>Amendment history</summary>
 
-- Section 27D: repealed, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Section 27D: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -810,11 +838,11 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 <a id="DLM371626"></a>
 
-#### 27E
+#### 27E No contracting out
 
 <details><summary>Amendment history</summary>
 
-- Section 27E: repealed, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Section 27E: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -822,11 +850,11 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 <a id="DLM371628"></a>
 
-#### 27F
+#### 27F Schedule 7 may be amended
 
 <details><summary>Amendment history</summary>
 
-- Section 27F: repealed, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Section 27F: repealed, on 1 April 1981, by [section 7(1)(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -840,9 +868,9 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 (1) No society, and no persons representing themselves to be a society, shall commence business without first obtaining a certificate of incorporation under this Act.
 
-(2) Every society or person who acts in contravention of this section commits an offence and is liable, on information laid by the FMA, to a fine not exceeding $10 for every day during which business has been carried on without a certificate of incorporation having been obtained.
+(2) Every society or person who acts in contravention of this section commits an offence and is liable, on information laid by the FMA, to a fine not exceeding 5 pounds for every day during which business has been carried on without a certificate of incorporation having been obtained.
 
-1908 No 18 s 49; Building Societies Act 1962, s 12(1) (UK)
+1908 No 18 s 49; Building Societies Act 1962 s 12(1) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -854,9 +882,9 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 #### 29 Minimum subscription by founding members
 
-(1) A society incorporated after the commencement of this Act shall not commence any business or borrow any money unless there has been produced to the Registrar evidence satisfying him that all those members who signed a copy of the rules for sending to the Registrar under [section 13](#DLM371384)t—
+(1) A society incorporated after the commencement of this Act shall not commence any business or borrow any money unless there has been produced to the Registrar evidence satisfying him that all those members who signed a copy of the rules for sending to the Registrar under [section 13](#DLM371384)—
 
-- (a) have each been issued with shares in the society to the value of $1,000 or more on terms that conform to the requirements of [Schedule 2](#DLM372514) to this Act; and
+- (a) have each been issued with shares in the society to the value of $1,000 or more on terms that conform to the requirements of [Schedule 2](#DLM372514); and
 - (b) have together received shares issued under paragraph (a) to a total value of at least $200,000; and
 - (c) have fully paid to the society in cash the value of the shares issued to them—
 
@@ -868,14 +896,14 @@ and that the Registrar has issued to the society his certificate that the requis
 
 (4) The provisions of [Schedule 2](#DLM372514) shall have effect in respect of shares issued in conformity with subsection (1), for the purpose of ensuring that the conditions attaching to the shares are observed until the end of the period of 5 years beginning with the date on which the Registrar issued his certificate to the society under that subsection.
 
-(5) If any society commences business or borrows any money in contravention of this section, the society shall be guilty of an offence and shall be liable on conviction on indictment to a fine not exceeding $1,000; and every officer of the society who is in default shall be guilty of an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000, or to both.
+(5) If any society commences business or borrows any money in contravention of this section, the society shall be guilty of an offence and shall be liable on conviction on indictment to a fine not exceeding 500 pounds; and every officer of the society who is in default shall be guilty of an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both.
 
-Building Societies Act 1962, s 13 (UK)
+Building Societies Act 1962 s 13 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): replaced, on 22 December 1980, by [section 8(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39710) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 29(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 29(1): substituted, on 22 December 1980, by [section 8(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39710) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 29(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -894,11 +922,11 @@ Building Societies Act 1962, s 13 (UK)
 
 <a id="DLM371636"></a>
 
-#### 31
+#### 31 Commencement of balloting for appropriations
 
 <details><summary>Amendment history</summary>
 
-- Section 31: repealed, by [section 7(1)(c)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980.
+- Section 31: repealed, on 1 April 1981, by [section 7(1)(c)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -908,7 +936,7 @@ Building Societies Act 1962, s 13 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 1981, by [section 9(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39711) of the Building Societies Amendment Act 1980.
+- Heading: inserted, on 1 April 1981, by [section 9(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39711) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -916,7 +944,7 @@ Building Societies Act 1962, s 13 (UK)
 
 #### 31A Bonus balloting shares and bonus ballots
 
-(1) Subject to this section and to any regulations made under [section 137](#DLM372506)Act, a society may, from time to time, issue shares (to be called bonus balloting shares) to any persons who may subscribe for them.
+(1) Subject to this section and to any regulations made under [section 137](#DLM372506), a society may, from time to time, issue shares (to be called bonus balloting shares) to any persons who may subscribe for them.
 
 (2) All subscriptions on bonus balloting shares, and such other money as may be prescribed, shall form a separate fund in each society that issues them.
 
@@ -924,8 +952,8 @@ Building Societies Act 1962, s 13 (UK)
 
 (4) For the purposes of subsection (3), the proportion of annual earnings to be distributed as prizes shall not, in any financial year, exceed—
 
-- (a) an amount equal to 2 percent of the total fund held in that financial year; or
-- (b) an amount equal to 20 percent of the total sum distributed to holders of bonus balloting shares in respect of that financial year by way of prizes under subsection (3) and interest on the shares,—
+- (a) an amount equal to 2% of the total fund held in that financial year; or
+- (b) an amount equal to 20% of the total sum distributed to holders of bonus balloting shares in respect of that financial year by way of prizes under subsection (3) and interest on the shares,—
 
 whichever is the less.
 
@@ -939,9 +967,9 @@ whichever is the less.
 
 <details><summary>Amendment history</summary>
 
-- Section 31A: inserted, on 1 April 1981, by [section 9(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39711) of the Building Societies Amendment Act 1980.
+- Section 31A: inserted, on 1 April 1981, by [section 9(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39711) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 31A(7): amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
-- Section 31A(8): repealed, by section 12(3) of the Income Tax Amendment Act 1981.
+- Section 31A(8): repealed (with effect on 1 April 1981), on 29 September 1981 (applying with respect to the tax on income derived in the income year that commenced on 1 April 1981 and in every subsequent year), by section 12(3) of the Income Tax Amendment Act 1981 (1981 No 33).
 
 </details>
 
@@ -951,7 +979,7 @@ whichever is the less.
 
 #### 32 Union of societies
 
-(1) Two or more building societies may unite and become one society, with or without a dissolution or division of the funds of any one or more of those societies, if the terms of the union are approved by a special resolution of each of the societies.
+(1) Two or more building societies may unite and become 1 society, with or without a dissolution or division of the funds of any 1 or more of those societies, if the terms of the union are approved by a special resolution of each of the societies.
 
 (2) Notice of every union of societies shall be sent to the Registrar for registration.
 
@@ -959,7 +987,7 @@ whichever is the less.
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 32: replaced, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 32(2): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -980,7 +1008,7 @@ whichever is the less.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 33: replaced, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 33(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -989,7 +1017,7 @@ whichever is the less.
 
 #### 34 Supplementary provisions as to union and transfer of engagements
 
-(1) A society (in this section referred to as the relevant society) desiring to unite with one or more other societies, or to transfer all or part of its engagements to another society, shall send to each member referred to in subsection (2) a statement setting out—
+(1) A society (in this section referred to as the relevant society) desiring to unite with 1 or more other societies, or to transfer all or part of its engagements to another society, shall send to each member referred to in subsection (2) a statement setting out—
 
 - (a) the financial position of the relevant society and that of the other society or societies concerned:
 - (b) the interest of the directors of the relevant society in the union or transfer:
@@ -1010,8 +1038,8 @@ whichever is the less.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 34(3): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 34: replaced, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 34(3): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -1047,6 +1075,14 @@ whichever is the less.
 
 </details>
 
+### Special advances on mortgage
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 December 1982, by section 4(1) of the Building Societies Amendment Act 1982 (1982 No 169).
+
+</details>
+
 <a id="DLM371656"></a>
 
 #### 35 Advances on security of mortgage of land for residential purposes
@@ -1061,11 +1097,11 @@ whichever is the less.
 
 <a id="DLM371663"></a>
 
-#### 36
+#### 36 Ordinary limitations on special advances
 
 <details><summary>Amendment history</summary>
 
-- Section 36: repealed, on 17 December 1982, by section 4(2)(a) of the Building Societies Amendment Act 1982.
+- Section 36: repealed, on 17 December 1982, by section 4(2)(a) of the Building Societies Amendment Act 1982 (1982 No 169).
 
 </details>
 
@@ -1073,11 +1109,11 @@ whichever is the less.
 
 <a id="DLM371665"></a>
 
-#### 37
+#### 37 Permission to exceed limit for special advances
 
 <details><summary>Amendment history</summary>
 
-- Section 37: repealed, on 17 December 1982, by section 4(2)(a) of the Building Societies Amendment Act 1982.
+- Section 37: repealed, on 17 December 1982, by section 4(2)(b) of the Building Societies Amendment Act 1982 (1982 No 169).
 
 </details>
 
@@ -1085,11 +1121,11 @@ whichever is the less.
 
 <a id="DLM371667"></a>
 
-#### 38
+#### 38 Permission to make special advance to purchaser of mortgaged property
 
 <details><summary>Amendment history</summary>
 
-- Section 38: repealed, on 17 December 1982, by section 4(2)(a) of the Building Societies Amendment Act 1982.
+- Section 38: repealed, on 17 December 1982, by section 4(2)(c) of the Building Societies Amendment Act 1982 (1982 No 169).
 
 </details>
 
@@ -1201,11 +1237,11 @@ whichever is the less.
 
 <a id="DLM371689"></a>
 
-#### 47
+#### 47 Restrictions on second or subsequent mortgages
 
 <details><summary>Amendment history</summary>
 
-- Section 47: repealed, by section 6(1) of the Building Societies Amendment Act 1982.
+- Section 47: repealed, on 17 December 1982, by section 6(1) of the Building Societies Amendment Act 1982 (1982 No 169).
 
 </details>
 
@@ -1247,6 +1283,14 @@ whichever is the less.
 
 *\[Repealed\]*
 
+### Advances on security of members' shares
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+
+</details>
+
 <a id="DLM371697"></a>
 
 #### 51 Limitation on advances on security of members' shares
@@ -1259,6 +1303,14 @@ whichever is the less.
 
 *\[Repealed\]*
 
+### Unsecured or other advances
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+
+</details>
+
 <a id="DLM371699"></a>
 
 #### 51A Advances on security other than mortgage of land or members' shares, or without security
@@ -1270,6 +1322,14 @@ whichever is the less.
 </details>
 
 *\[Repealed\]*
+
+### Supplementary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+
+</details>
 
 <a id="DLM371702"></a>
 
@@ -1331,11 +1391,11 @@ whichever is the less.
 
 <a id="DLM371721"></a>
 
-#### 55A
+#### 55A Societies to hold certain public securities
 
 <details><summary>Amendment history</summary>
 
-- Section 55A: repealed, by section 14(2) of the Reserve Bank of New Zealand Amendment Act 1973.
+- Section 55A: repealed, on 1 September 1973, by section 14(2) of the Reserve Bank of New Zealand Amendment Act 1973 (1973 No 16).
 
 </details>
 
@@ -1343,7 +1403,7 @@ whichever is the less.
 
 <a id="DLM371723"></a>
 
-## Part 5 Borrowing powers, investors and depositors
+## Part 5 Borrowing powers. Investors and depositors
 
 <details><summary>Amendment history</summary>
 
@@ -1377,7 +1437,7 @@ whichever is the less.
 
 <a id="DLM371737"></a>
 
-#### 57A Home ownership accounts and farm ownership accounts)
+#### 57A Home ownership accounts and farm ownership accounts
 
 <details><summary>Amendment history</summary>
 
@@ -1465,7 +1525,7 @@ whichever is the less.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Part 5A: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1480,7 +1540,7 @@ Without limiting the generality of [section 9A](#DLM371365) or [section 9B](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Section 56A: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56A: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1492,7 +1552,7 @@ Without limiting the generality of [section 9A](#DLM371365) or [section 9B](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Section 56B: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56B: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1504,7 +1564,7 @@ A society may secure the payment of money and the performance of any other oblig
 
 <details><summary>Amendment history</summary>
 
-- Section 56C: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56C: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1512,7 +1572,7 @@ A society may secure the payment of money and the performance of any other oblig
 
 #### 56D Home ownership accounts and farm ownership accounts
 
-(1) Without limiting [section 56B](#DLM371765), any society which is for the time being designated under [section 56F](#DLM371773), or deemed to be so designated, as a society with which trustees may invest trust funds by way of deposit, may, with the approval of the Governor-General by Order in Council, accept deposits from its members in home ownership accounts or farm ownership accounts (any such society being referred to in this section as an approved society).
+(1) Without limiting [section 56B](#DLM371765), any society which is for the time being designated under [section 56F](#DLM371773), or deemed to be so designated, as a society with which trustees may invest trust funds by way of deposit, may, with the approval of the Governor-General by Order in Council, accept deposits from its members in home ownership accounts or farm ownership accounts (any such society being referred to in this section as an **approved society**).
 
 (2) Home ownership accounts or farm ownership accounts may be operated by an approved society upon such terms and conditions as may be specified in regulations made under this Act.
 
@@ -1522,7 +1582,7 @@ A society may secure the payment of money and the performance of any other oblig
 
 <details><summary>Amendment history</summary>
 
-- Section 56D: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56D: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1534,7 +1594,7 @@ A receipt or acknowledgment given to a society by a person under the age of 20 y
 
 <details><summary>Amendment history</summary>
 
-- Section 56E: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56E: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1558,7 +1618,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 56G: inserted, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56G: inserted, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 56G: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
@@ -1569,7 +1629,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Part 6: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Part 6: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1579,7 +1639,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 64: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 64: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1591,7 +1651,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 65: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 65: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1603,7 +1663,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 66: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 66: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1615,7 +1675,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 67: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 67: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1627,7 +1687,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 68: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 68: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1639,7 +1699,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 69: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 69: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1651,7 +1711,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 70: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 70: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1663,7 +1723,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 <details><summary>Amendment history</summary>
 
-- Section 71: repealed, on 1 September 1987, by [section 12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 71: repealed, on 1 September 1987, by [section 13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1683,7 +1743,7 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 (2) Subject to the provisions of this Act, the registered office of a society shall be that specified in its rules.
 
-(3) Where the chief office of any society incorporated before the date of the commencement of this Act and in existence on that date is not the office as specified in its rules, the society shall notify the Registrar, within one month after that date, of the situation of its chief office, and that office shall, until notice of any change is given to the Registrar, be the registered office of the society for the purposes of this Act. On receipt of the notification, the Registrar shall forthwith notify the appropriate District Registrar of Companies of the situation of that office.
+(3) Where the chief office of any society incorporated before the date of the commencement of this Act and in existence on that date is not the office as specified in its rules, the society shall notify the Registrar, within 1 month after that date, of the situation of its chief office, and that office shall, until notice of any change is given to the Registrar, be the registered office of the society for the purposes of this Act. On receipt of the notification, the Registrar shall forthwith notify the appropriate District Registrar of Companies of the situation of that office.
 
 (4) If a society fails to comply with subsection (3), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
@@ -1699,11 +1759,11 @@ For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) 
 
 (4) If a society fails to give notice to the Registrar in accordance with subsection (1), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 108 (UK)
+Building Societies Act 1962 s 108 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 73(1): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 73(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -1718,11 +1778,11 @@ Building Societies Act 1962, s 108 (UK)
 
 (2) Subject to subsection (3), the register shall be kept at the society's registered office.
 
-(3) With the consent in writing of the FMA, the register, or parts of it, may be kept at one or more of the offices of the society other than its registered office.
+(3) With the consent in writing of the FMA, the register, or parts of it, may be kept at 1 or more of the offices of the society other than its registered office.
 
 (4) If a society contravenes any of the provisions of this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 62 (UK)
+Building Societies Act 1962 s 62 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -1738,11 +1798,11 @@ Building Societies Act 1962, s 62 (UK)
 
 (2) The right to inspect the register conferred by subsection (1) shall be deemed to include the right to take or require a copy of the register, or of any part thereof, on payment in advance of 20 cents, or such less sum as the society may prescribe, for every 100 words or fractional part thereof required to be copied. The society shall cause any copy so required by any member to be sent to that member within a period of 10 days commencing on the day next after the day on which the payment is received by the society.
 
-(3) If any inspection required under this section is refused, or if any copy required under this section is not sent within the proper period, the Court may by order compel an immediate inspection of the register or direct that the copies required shall be sent to the member requiring them.
+(3) If any inspection required under this section is refused, or if any copy required under this section is not sent within the proper period, the court may by order compel an immediate inspection of the register or direct that the copies required shall be sent to the member requiring them.
 
 <details><summary>Amendment history</summary>
 
-- Section 75: substituted, by [section 14](../1987/175-building-societies-amendment-act-1987.md#DLM123678) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 75: replaced, on 1 September 1987, by [section 14](../1987/175-building-societies-amendment-act-1987.md#DLM123678) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1765,11 +1825,11 @@ Building Societies Act 1962, s 62 (UK)
 
 (5) If default is made in holding an annual general meeting in accordance with subsections (1) and (2), or in complying with any directions of the FMA under subsection (4), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 64 (UK)
+Building Societies Act 1962 s 64 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 76(4): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 76(4): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 76(5): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -1786,7 +1846,7 @@ Building Societies Act 1962, s 64 (UK)
 
 (4) Notice of a meeting of a society shall not be sent to its members more than 56 days before the date of the meeting.
 
-Building Societies Act 1962, s 65 (UK)
+Building Societies Act 1962 s 65 (UK)
 
 <a id="DLM372009"></a>
 
@@ -1796,7 +1856,7 @@ Building Societies Act 1962, s 65 (UK)
 
 (2) Subject to subsection (1), written notice of any meeting of a society shall be sent to every member of the society:
 
-Provided that, subject as aforesaid and to the society's rules, notice of a meeting is not required by virtue of this subsection to be sent to a member—
+provided that, subject as aforesaid and to the society's rules, notice of a meeting is not required by virtue of this subsection to be sent to a member—
 
 - (a) if at the relevant time the member did not, or, as the case may be, does not, hold shares in the society to a value of $200 or more; or
 - (b) in the case of a meeting called by a terminating society for the purpose of conducting appropriations or ballots for advances, if the meeting is called by advertisement; or
@@ -1809,13 +1869,13 @@ Provided that, subject as aforesaid and to the society's rules, notice of a meet
 
 (4) An accidental omission to give notice of a meeting to, or the non-receipt of notice of a meeting by, any person entitled to receive notice of the meeting shall not invalidate the proceedings at that meeting.
 
-Building Societies Act 1962, s 66 (UK)
+Building Societies Act 1962 s 66 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 78(2) proviso paragraph (a): amended, by [section 15](../1987/175-building-societies-amendment-act-1987.md#DLM123679) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 78(2) proviso paragraph (b): amended, on 22 December 1980, by [section 15(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39717) of the Building Societies Amendment Act 1980.
-- Section 78(2) proviso paragraph (c): added, on 22 December 1980, by [section 15(2)](../1980/92-building-societies-amendment-act-1980.md#DLM39717) of the Building Societies Amendment Act 1980.
+- Section 78(2) proviso paragraph (a): amended, on 1 September 1987, by [section 15](../1987/175-building-societies-amendment-act-1987.md#DLM123679) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 78(2) proviso paragraph (b): amended, on 22 December 1980, by [section 15(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39717) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 78(2) proviso paragraph (c): inserted, on 22 December 1980, by [section 15(2)](../1980/92-building-societies-amendment-act-1980.md#DLM39717) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -1827,7 +1887,7 @@ Building Societies Act 1962, s 66 (UK)
 
 (2) Unless the society's rules otherwise provide, a proxy shall not be entitled to vote except on a poll.
 
-(3) In every notice calling a meeting of a society there shall appear with reasonable prominence a statement that a member entitled to attend and vote is entitled to appoint a proxy, or, where that is allowed, one or more proxies, to attend and vote instead of him, and that a proxy need not also be a member.
+(3) In every notice calling a meeting of a society there shall appear with reasonable prominence a statement that a member entitled to attend and vote is entitled to appoint a proxy, or, where that is allowed, 1 or more proxies, to attend and vote instead of him, and that a proxy need not also be a member.
 
 (4) If default is made in complying with subsection (3) in respect of any meeting, every officer of the society who is in default shall be guilty of an offence against this Act.
 
@@ -1835,11 +1895,11 @@ Building Societies Act 1962, s 66 (UK)
 
 (6) If for the purpose of any meeting of a society invitations to appoint as proxy a person or one of a number of persons specified in the invitations are issued at the society's expense to some only of the members entitled to be sent a notice of the meeting and to vote thereat by proxy, every officer of the company who knowingly and wilfully authorises or permits their issue as aforesaid shall be guilty of an offence against this Act:
 
-Provided that an officer shall not be liable under this subsection by reason only of the issue of a member at his request in writing of a form of appointment naming the proxy or of a list of persons willing to act as proxy if the form is available on request in writing to every member entitled to vote at the meeting by proxy.
+provided that an officer shall not be liable under this subsection by reason only of the issue of a member at his request in writing of a form of appointment naming the proxy or of a list of persons willing to act as proxy if the form is available on request in writing to every member entitled to vote at the meeting by proxy.
 
 (7) This section shall apply to meetings of any class of members of a society as it applies to general meetings of the society.
 
-Building Societies Act 1962, s 67 (UK)
+Building Societies Act 1962 s 67 (UK)
 
 <a id="DLM372014"></a>
 
@@ -1852,7 +1912,7 @@ Building Societies Act 1962, s 67 (UK)
 
 (2) The instrument appointing a proxy to vote at a meeting of a society shall be taken also to confer authority to demand or join in demanding a poll; and for the purposes of subsection (1) a demand by a person as proxy of a member shall be the same as a demand by the member.
 
-Building Societies Act 1962, s 68 (UK)
+Building Societies Act 1962 s 68 (UK)
 
 <a id="DLM372015"></a>
 
@@ -1871,13 +1931,12 @@ Building Societies Act 1962, s 68 (UK)
 
 (5) In any rules made by a society after the commencement of this Act, the expression **special resolution**, unless the context otherwise requires, means a special resolution as defined in this section.
 
-Building Societies Act 1962, s 69 (UK)
+Building Societies Act 1962 s 69 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 81(2): amended, on 1 September 1987, by [section 16](../1987/175-building-societies-amendment-act-1987.md#DLM123680) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 81(2): amended, on 22 December 1980, by [section 16(a)](../1980/92-building-societies-amendment-act-1980.md#DLM39718) of the Building Societies Amendment Act 1980 (1980 No 92).
-- Section 81(2): amended, on 22 December 1980, by [section 16(b)](../1980/92-building-societies-amendment-act-1980.md#DLM39718) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -1893,7 +1952,7 @@ Building Societies Act 1962, s 69 (UK)
 
 (4) In this section, the expression **special resolution** means a resolution that will not be effective unless it is passed as a special resolution.
 
-Building Societies Act 1962, s 70 (UK)
+Building Societies Act 1962 s 70 (UK)
 
 ### Directors and other officers
 
@@ -1945,7 +2004,7 @@ Every society shall have at least 2 directors.
 
 (7) Nothing in this section shall prejudice the operation of any rule of law restricting directors of a society from having any interest in contracts with the society.
 
-Building Societies Act 1962, s 73 (UK)
+Building Societies Act 1962 s 73 (UK)
 
 <a id="DLM372028"></a>
 
@@ -1959,7 +2018,7 @@ Building Societies Act 1962, s 73 (UK)
 (2) If any director or other officer contravenes any of the foregoing provisions of this section—
 
 - (a) that director or other officer commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both; and
-- (b) if, having been convicted of an offence against subsection (1), that director or other officer fails to pay to the society the amount or value of the commission referred to in that subsection, as and when directed to do so by the convicting Court, that director or other officer commits a further offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
+- (b) if, having been convicted of an offence against subsection (1), that director or other officer fails to pay to the society the amount or value of the commission referred to in that subsection, as and when directed to do so by the convicting court, that director or other officer commits a further offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
 
 (3) If any person pays to any director or other officer any commission to which this section applies, that person commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
 
@@ -1967,7 +2026,7 @@ Building Societies Act 1962, s 73 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 87: substituted, on 1 September 1987, by [section 19](../1987/175-building-societies-amendment-act-1987.md#DLM123683) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 87: replaced, on 1 September 1987, by [section 19](../1987/175-building-societies-amendment-act-1987.md#DLM123683) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -1983,11 +2042,11 @@ Building Societies Act 1962, s 73 (UK)
 
 (3) If a society fails to comply with this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 75 (UK)
+Building Societies Act 1962 s 75 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 88(1): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 88(1): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 88(1A): inserted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 88(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
@@ -2008,11 +2067,11 @@ Building Societies Act 1962, s 75 (UK)
 - (a) fails to take all reasonable steps to ensure compliance by the society with this section; or
 - (b) has by his own wilful act been the cause of any default by the society thereunder—
 
-he commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $400, or to both.
+he commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding 200 pounds, or to both.
 
 (4) It shall be a defence to a charge of an offence against paragraph (a) of subsection (3) to prove that the person charged had reasonable grounds to believe, and did believe, that a competent and reliable person was charged with the duty of seeing that the requirements of this section were complied with and was in a position to discharge that duty.
 
-Building Societies Act 1962, ss 76(3), (5), 79(1) (UK)
+Building Societies Act 1962 ss 76(3)–(5), 79(1) (UK)
 
 ### Accounts and audit
 
@@ -2031,11 +2090,11 @@ Building Societies Act 1962, ss 76(3), (5), 79(1) (UK)
 - (b) in the case of a society that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, be such as are necessary to give a true and fair view of the affairs of the society; and
 - (c) in the case of a society that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, be such as are necessary to ensure that the financial statements of the society within the meaning of that Act comply with that Act.
 
-1908 No 18 s 44(1); Building Societies Act 1962, s 76(1), (2) (UK)
+1908 No 18 s 44(1); Building Societies Act 1962 s 76(1), (2) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 90(2): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 90(2): replaced, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
 
@@ -2046,7 +2105,7 @@ Building Societies Act 1962, ss 76(3), (5), 79(1) (UK)
 (1) Every society shall, not later than 4 months after the end of each financial year, prepare the following financial statements:
 
 - (a) a revenue and appropriation account for that financial year; and
-- (b) a balance sheet as at the end of that financial year; and
+- (b) a statement of financial position as at the end of that financial year; and
 - (c) a statement of cash flows for that financial year; and
 - (d) such other financial statements in respect of the financial year as may be prescribed by regulations made under this Act—
 
@@ -2058,8 +2117,9 @@ including any notes or documents giving information relating to the statements.
 
 <details><summary>Amendment history</summary>
 
-- Section 91: substituted, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 91(1): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 91: replaced, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 91(1): replaced, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 91(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2091,7 +2151,7 @@ including any notes or documents giving information relating to the statements.
 
 <details><summary>Amendment history</summary>
 
-- Section 92: substituted, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 92: replaced, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -2121,7 +2181,7 @@ the financial year to which they relate; and
 
 - (a) give a true and fair view,—
   - (i) in the case of any revenue and appropriation account, of the society's income and expenditure for; and
-  - (ii) in the case of any balance sheet, of the state of the society's affairs as at the end of—
+  - (ii) in the case of any statement of financial position, of the state of the society's affairs as at the end of—
 
   the half-year to which they relate; and
 
@@ -2129,8 +2189,9 @@ the financial year to which they relate; and
 
 <details><summary>Amendment history</summary>
 
-- Section 93: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 93: replaced, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 - Section 93(1A): inserted, on 15 April 2004, by [section 4](../2004/22-building-societies-amendment-act-2004.md#DLM244101) of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 93(2)(a)(ii): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2147,7 +2208,7 @@ the financial year to which they relate; and
 
 <details><summary>Amendment history</summary>
 
-- Section 92: substituted, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 94: replaced, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -2163,23 +2224,27 @@ the financial year to which they relate; and
 
 <details><summary>Amendment history</summary>
 
-- Section 95: substituted, on 15 April 2004, by [section 5](../2004/22-building-societies-amendment-act-2004.md#DLM244102) of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 95: replaced, on 15 April 2004, by [section 5](../2004/22-building-societies-amendment-act-2004.md#DLM244102) of the Building Societies Amendment Act 2004 (2004 No 22).
 
 </details>
 
 <a id="DLM372054"></a>
 
-#### 96 Documents required to be annexed to balance sheets
+#### 96 Documents required to be annexed to statements of financial position
 
-(1) The revenue and appropriation account, statement of cash flows, and such other financial statements as are required under [section 91](#DLM372037), and the auditor's report shall be annexed to the balance sheet required by that section.
+(1) The revenue and appropriation account, statement of cash flows, and such other financial statements as are required under [section 91](#DLM372037), and the auditor's report shall be annexed to the statement of financial position required by that section.
 
-(2) Any revenue and appropriation account required pursuant to regulations made under [section 92](#DLM372042) and such other financial statements as are required pursuant to those regulations shall be annexed to any balance sheet required pursuant to those regulations.
+(2) Any revenue and appropriation account required pursuant to regulations made under [section 92](#DLM372042) and such other financial statements as are required pursuant to those regulations shall be annexed to any statement of financial position required pursuant to those regulations.
 
-(3) If any copy of a balance sheet is issued, circulated, or published without having annexed to it a copy of the financial statements required to be annexed to it, and, in the case of a balance sheet required by [section 91(1)(b)](#DLM372037), a copy of the auditor's report, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
+(3) If any copy of a statement of financial position is issued, circulated, or published without having annexed to it a copy of the financial statements required to be annexed to it, and, in the case of a statement of financial position required by [section 91(1)(b)](#DLM372037), a copy of the auditor's report, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 96: substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 96: replaced, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 96 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 96(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 96(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 96(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2189,13 +2254,15 @@ the financial year to which they relate; and
 
 (1) The directors shall prepare for submission at the annual general meeting a report of the state of the affairs of the society.
 
-(2) The directors' report shall be attached to the balance sheet laid before that meeting.
+(2) The directors' report shall be attached to the statement of financial position laid before that meeting.
 
-(3) If any copy of a balance sheet required by [section 91(1)(b)](#DLM372037) is issued, circulated, or published without having attached to it a copy of the directors' report, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
+(3) If any copy of a statement of financial position required by [section 91(1)(b)](#DLM372037) is issued, circulated, or published without having attached to it a copy of the directors' report, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 91: substituted, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 97: replaced, on 1 September 1987, by [section 20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 97(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 97(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -2226,8 +2293,8 @@ the financial year to which they relate; and
 
 <details><summary>Amendment history</summary>
 
-- Section 97A: substituted, on 15 April 2004, by [section 6](../2004/22-building-societies-amendment-act-2004.md#DLM244104) of the Building Societies Amendment Act 2004 (2004 No 22).
-- Section 97A(2): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 97A: replaced, on 15 April 2004, by [section 6](../2004/22-building-societies-amendment-act-2004.md#DLM244104) of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 97A(2): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -2235,7 +2302,7 @@ the financial year to which they relate; and
 
 #### 97B Election to receive summary financial statements
 
-(1) A member of a society may, by written notice to the society, elect to be sent each year, in place of the financial statements prepared under [section 91](#DLM372037), summary financial statements pre-pared under [section 91A](#DLM372040) (if any) and a directors' report, and the society must cause those documents to be sent to the member in accordance with [section 97A(1)](#DLM372063).
+(1) A member of a society may, by written notice to the society, elect to be sent each year, in place of the financial statements prepared under [section 91](#DLM372037), summary financial statements prepared under [section 91A](#DLM372040) (if any) and a directors' report, and the society must cause those documents to be sent to the member in accordance with [section 97A(1)](#DLM372063).
 
 (2) The society must cause to be sent to a member of the society financial statements prepared under [section 91](#DLM372037) and any reports required to be attached to those statements if the member—
 
@@ -2254,7 +2321,12 @@ the financial year to which they relate; and
 
 (1) Every society shall at each annual general meeting appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
 
-(2) The appointment of a partnership by the firm name to be the auditors of a society shall be taken to be the appointment of all the persons who are partners in the firm at the time of the appointment.
+(2) The appointment of a partnership by the firm name to be the auditors of a society shall be taken to be the appointment of all the persons who are partners in the firm from time to time.
+
+(2A) However, if the society is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993),—
+
+- (a) a partnership appointed by its firm name to be the auditors of the society must be a registered audit firm; and
+- (b) the appointment of a registered audit firm by its firm name to be the auditors of the society is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
 (3) At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
 
@@ -2262,17 +2334,24 @@ the financial year to which they relate; and
 - (b) a resolution has been passed at that meeting appointing somebody instead of him or providing expressly that he shall not be reappointed; or
 - (c) he has given to the society notice in writing of his unwillingness to be reappointed:
 
-Provided that where notice is given of an intended resolution to appoint some person or persons in place of a retiring auditor, and by reason of the death, incapacity, or disqualification of that person or of those persons, as the case may be, the resolution cannot be proceeded with, the retiring auditor shall not be automatically reappointed by virtue of this subsection.
+provided that where notice is given of an intended resolution to appoint some person or persons in place of a retiring auditor, and by reason of the death, incapacity, or disqualification of that person or of those persons, as the case may be, the resolution cannot be proceeded with, the retiring auditor shall not be automatically reappointed by virtue of this subsection.
 
 (4) With respect to the first auditors of a society, the following provisions shall apply:
 
-- (a) they may be appointed by the directors at any time before the first annual general meeting; and, subject to paragraph (b) of this subsection, auditors so appointed shall hold office until the conclusion of that meeting:
+- (a) they may be appointed by the directors at any time before the first annual general meeting; and, subject to paragraph (b), auditors so appointed shall hold office until the conclusion of that meeting:
 - (b) subject to [section 99](#DLM372071), the society may at a general meeting remove any auditors so appointed, and appoint in their place any other persons who have been nominated for appointment by any member of the society and of whose nomination notice has been given to the members of the society not less than 14 days before the date of the meeting:
-- (c) if the directors fail to exercise their powers under paragraph (a) of this subsection, the society in general meeting may appoint the first auditors, and thereupon the said powers of the directors shall cease.
+- (c) if the directors fail to exercise their powers under paragraph (a), the society in general meeting may appoint the first auditors, and thereupon the said powers of the directors shall cease.
 
 (5) The directors may fill any casual vacancy in the office of auditor; but while any such vacancy continues the surviving or continuing auditor or auditors, if any, may act.
 
-Building Societies Act 1962, s 84 (UK)
+Building Societies Act 1962 s 84 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 98(2): amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 98(2A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+
+</details>
 
 <a id="DLM372071"></a>
 
@@ -2285,7 +2364,7 @@ Building Societies Act 1962, s 84 (UK)
 
 shall not be effective unless notice of the intention to move it has been given to the society not less than 28 days before the meeting at which it is moved:
 
-Provided that if, after notice of the intention to move such a resolution has been given to the society, the annual general meeting is called for a date less than 28 days after the notice has been given, the notice, though not given within the time required by this subsection, shall be taken to have been so given.
+provided that if, after notice of the intention to move such a resolution has been given to the society, the annual general meeting is called for a date less than 28 days after the notice has been given, the notice, though not given within the time required by this subsection, shall be taken to have been so given.
 
 (2) A society shall give to its members notice of any such resolution at the same time and in the same manner as it gives notice of the meeting, or, if that is not practicable, shall give them notice of the resolution, not less than 21 days before the meeting, either by advertisement in a newspaper having an appropriate circulation or in any other way allowed by the society's rules.
 
@@ -2298,20 +2377,28 @@ Provided that if, after notice of the intention to move such a resolution has be
 
 and if a copy of the representations is not so sent either because they were received too late or because of the society's default, the auditor (without prejudice to his right to be heard orally) may require that they be read out at the meeting.
 
-(5) Copies of any such representations need not be sent out, and they need not be read out at the meeting, if, on the application either of the society or of any other person who claims to be aggrieved, the High Court or a Judge thereof is satisfied that the rights conferred by this section are being abused to secure needless publicity for defamatory matter; and the Court or Judge may order the society's costs on any such application to be paid in whole or in part by the auditor, notwithstanding that he is not a party to the application.
+(5) Copies of any such representations need not be sent out, and they need not be read out at the meeting, if, on the application either of the society or of any other person who claims to be aggrieved, the High Court or a Judge thereof is satisfied that the rights conferred by this section are being abused to secure needless publicity for defamatory matter; and the court or Judge may order the society's costs on any such application to be paid in whole or in part by the auditor, notwithstanding that he is not a party to the application.
 
 (6) Subsections (4) and (5) shall apply in relation to a resolution to remove the first auditors of a society, by virtue of subsection (4) of [section 98](#DLM372070), as they apply in relation to a resolution that a retiring auditor shall not be reappointed.
 
-Building Societies Act 1962, s 85 (UK)
+Building Societies Act 1962 s 85 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 99(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
 
 <a id="DLM372072"></a>
 
 #### 100 Disqualifications for appointment as auditor
 
-(1) Subject to subsection (2), no person shall be qualified for appointment as auditor of a society unless he is—
+(1) No person is qualified for appointment as auditor of a society unless he or she is,—
 
-- (a) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996):
-- (b) a member, fellow, or associate of an association of accountants constituted outside New Zealand which is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
+- (a) in the case of a society that is an issuer (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993), a licensed auditor:
+- (b) in any other case,—
+  - (i) a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
+  - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
 
 (2) Nothing in subsection (1) shall disqualify any person appointed as auditor of a society before the commencement of this Act from acting as auditor of that society, or from being at any time and from time to time reappointed as auditor thereof.
 
@@ -2332,13 +2419,11 @@ Building Societies Act 1962, s 85 (UK)
 - (a) the appointment shall be void, and the FMA may appoint a qualified person to fill the vacancy:
 - (b) the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 86 (UK)
+Building Societies Act 1962 s 86 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 100(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 100(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 100(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 100(1): replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 100(7)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -2354,7 +2439,7 @@ Building Societies Act 1962, s 86 (UK)
 (3) In the case of a society that is not an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the report shall state whether the financial statements are properly prepared in accordance with the requirements of this Act and any regulations made thereunder, and whether, in the opinion of the auditors, they give a true and fair view,—
 
 - (a) in the case of the revenue and appropriation account of the society's income and expenditure for the financial year; and
-- (b) in the case of the balance sheet, of the state of the society's affairs as at the end of the financial year; and
+- (b) in the case of the statement of financial position, of the state of the society's affairs as at the end of the financial year; and
 - (c) in the case of the statement of cash flows, of the society's cash flows for the financial year.
 
 (4) In the case of a society that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the auditor's report shall state whether the financial statements are properly prepared in accordance with the requirements of this Act and any regulations made thereunder and shall also state the matters required to be stated in an auditors' report under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
@@ -2373,14 +2458,15 @@ Building Societies Act 1962, s 86 (UK)
 - (a) to attend any general meeting of the society, and to receive notices of and other communications relating to any general meeting which any member of the society is entitled to receive; and
 - (b) to be heard at any meeting which they attend on any part of the business of the meeting which concerns them as auditors.
 
-Building Societies Act 1962, s 87 (UK)
+Building Societies Act 1962 s 87 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 101(1): substituted, on 1 September 1987, by [section 21](../1987/175-building-societies-amendment-act-1987.md#DLM123685) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 101(2): substituted, on 1 September 1987, by [section 21](../1987/175-building-societies-amendment-act-1987.md#DLM123685) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 101(3): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Section 101(4): substituted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 101(1): replaced, on 1 September 1987, by [section 21](../1987/175-building-societies-amendment-act-1987.md#DLM123685) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 101(2): replaced, on 1 September 1987, by [section 21](../1987/175-building-societies-amendment-act-1987.md#DLM123685) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 101(3): replaced, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Section 101(3)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 101(4): replaced, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 - Section 101(4A): inserted, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
@@ -2397,8 +2483,8 @@ Building Societies Act 1962, s 87 (UK)
 
 (4) For the purposes of [sections 96](#DLM372054) and [101](#DLM372075) (as applied by this section),—
 
-- (a) it shall not be necessary for the auditors' report on the financial statements prepared in respect of each group to be attached to the balance sheet or to be read before the society at the annual general meeting, if the auditors' report attached to the society's balance sheet includes a report on all financial statements prepared in respect of each group:
-- (b) where in the auditors' opinion any financial statements prepared in respect of a group are not properly prepared, or do not give a true and fair view of the affairs, income and expenditure, and cash flows of the group, or are not in agreement with the books and records of the society, the auditors shall state that fact in their report attached to the society's balance sheet as well as in their report on the financial statements prepared in respect of the group.
+- (a) it shall not be necessary for the auditors' report on the financial statements prepared in respect of each group to be attached to the statement of financial position or to be read before the society at the annual general meeting, if the auditors' report attached to the society's statement of financial position includes a report on all financial statements prepared in respect of each group:
+- (b) where in the auditors' opinion any financial statements prepared in respect of a group are not properly prepared, or do not give a true and fair view of the affairs, income and expenditure, and cash flows of the group, or are not in agreement with the books and records of the society, the auditors shall state that fact in their report attached to the society's statement of financial position as well as in their report on the financial statements prepared in respect of the group.
 
 (5) Any member of any group in a terminating society shall be entitled, on demand and without charge, to be supplied with a copy of the last financial statements relating to that group and, on payment to the society of a fee not exceeding $2, with copies of the last financial statements relating to all other groups; but no such member shall be entitled to more than 1 copy of any such statements in respect of any 1 financial year.
 
@@ -2406,7 +2492,9 @@ Building Societies Act 1962, s 87 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 102: substituted, on 1 September 1987, by [section 22](../1987/175-building-societies-amendment-act-1987.md#DLM123686) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 102: replaced, on 1 September 1987, by [section 22](../1987/175-building-societies-amendment-act-1987.md#DLM123686) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 102(4)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 102(4)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 102(4)(b): amended, on 1 July 1994, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
 
 </details>
@@ -2419,7 +2507,7 @@ Building Societies Act 1962, s 87 (UK)
 
 (1) Every society shall, in the first 3 months of each financial year, send to the Registrar for registration a return relating to its affairs for the previous financial year:
 
-Provided that a society need not make a return under this subsection in the financial year in which it is incorporated.
+provided that a society need not make a return under this subsection in the financial year in which it is incorporated.
 
 (2) The annual return shall contain such information and be in such form as may be prescribed, and must be signed by 2 of the directors and by the manager or secretary of the society.
 
@@ -2427,7 +2515,7 @@ Provided that a society need not make a return under this subsection in the fina
 
 (4) If a society fails to comply with any of the provisions of this section or of any regulations made for the purposes thereof, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-1908 No 18 ss 44, 45; Building Societies Act 1962, s 88(1)-(3), (5), (6) (UK)
+1908 No 18 ss 44, 45; Building Societies Act 1962 s 88(1)–(3), (5), (6) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -2444,10 +2532,10 @@ Provided that a society need not make a return under this subsection in the fina
 (1) The annual return shall also contain particulars showing the amount of any advances made by the society during the relevant financial year—
 
 - (a) to any director or the manager or secretary of the society; or
-- (b) to any person who, after the making of the advance became a director or the manager or secretary of the society; or
+- (b) to any person who, after the making of the advance, became a director or the manager or secretary of the society; or
 - (c) to a company or other body corporate in which, when the advance was made, or at any later time in the relevant financial year, a director or manager or secretary of the society held (either directly or through a nominee),—
-  - (i) in the case of a company registered under the Companies Act 1955 or any other body corporate, shares whose nominal value exceeded two and a half percent of the total paid up share capital of the company or other body corporate; or
-  - (ii) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), shares on which the amount paid under the constitution of the company or under the terms of issue exceeded two and a half percent of the amount paid on the issued shares of the company under the constitution or under the terms of issue; or
+  - (i) in the case of a company registered under the Companies Act 1955 or any other body corporate, shares whose nominal value exceeded 2.5% of the total paid up share capital of the company or other body corporate; or
+  - (ii) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), shares on which the amount paid under the constitution of the company or under the terms of issue exceeded 2.5% of the amount paid on the issued shares of the company under the constitution or under the terms of issue; or
 - (d) to a company or other body corporate of which, when the advance was made, or at any later time in the relevant financial year, a director or the manager or secretary of the society was a director, general manager, secretary, or other similar officer.
 
 (2) *\[Repealed\]*
@@ -2460,11 +2548,11 @@ Provided that a society need not make a return under this subsection in the fina
 
 (6) In this section, the expression **the relevant financial year** means the financial year to which the annual return relates.
 
-Building Societies Act 1962, s 89 (UK)
+Building Societies Act 1962 s 89 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 104(1)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 104(1)(c): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 104(2): repealed, on 1 September 1987, by [section 23(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123687) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 104(5): amended, on 1 September 1987, by [section 23(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123687) of the Building Societies Amendment Act 1987 (1987 No 175).
 
@@ -2496,7 +2584,7 @@ Building Societies Act 1962, s 89 (UK)
 - (b) whether the annual return gives a true and fair view of the matters to which it is to be addressed, other than those with which the auditors, by virtue of regulations made under this Act, are not required to deal:
 - (c) whether the annual return is in agreement with the books of account and records of the society.
 
-1908 No 18 s 44(2); Building Societies Act 1962, s 91 (UK)
+1908 No 18 s 44(2); Building Societies Act 1962 s 91 (UK)
 
 ### Liability of officers
 
@@ -2513,11 +2601,11 @@ Building Societies Act 1962, s 89 (UK)
 
 (3) In respect of anything done at any time before the expiry of a period of 6 months from the commencement of this Act, nothing in subsection (2) shall deprive any person of any exemption or right to be indemnified by virtue of any such provision, if that provision was in force at the commencement of this Act.
 
-(4) This section shall not prevent a society from indemnifying a person against any liability incurred by him in defending any proceedings, whether civil or criminal, in which judgement is given in his favour or in which he is acquitted.
+(4) This section shall not prevent a society from indemnifying a person against any liability incurred by him in defending any proceedings, whether civil or criminal, in which judgment is given in his favour or in which he is acquitted.
 
-(5) Section 468 of the Companies Act 1955 (which empowers the Court to grant relief in certain cases of negligence, default, breach of duty, or breach of trust) shall apply in relation to directors and other officers of a society as it applies in relation to officers of a company.
+(5) Section 468 of the Companies Act 1955 (which empowers the court to grant relief in certain cases of negligence, default, breach of duty, or breach of trust) shall apply in relation to directors and other officers of a society as it applies in relation to officers of a company.
 
-Building Societies Act 1962, ss 92, 130, Eighth Schedule (para 10) (UK)
+Building Societies Act 1962 ss 92, 130, Eighth Schedule (para 10) (UK)
 
 ### Determination of disputes
 
@@ -2532,13 +2620,13 @@ Building Societies Act 1962, ss 92, 130, Eighth Schedule (para 10) (UK)
 
 (2) [Sections 109 to 112](#DLM372096) shall have effect in respect of disputes to which this section applies, but, except so far as a society's rules otherwise expressly provide, shall not have effect in respect of any other dispute.
 
-(3) Where the provisions of those sections have effect, and in accordance therewith a dispute is to be determined by arbitration, no Court shall have jurisdiction to determine it except so far as those provisions confer jurisdiction in that behalf.
+(3) Where the provisions of those sections have effect, and in accordance therewith a dispute is to be determined by arbitration, no court shall have jurisdiction to determine it except so far as those provisions confer jurisdiction in that behalf.
 
 (4) Nothing in those sections shall prevent a society or any member thereof, or any person claiming through or under a member, from obtaining in the ordinary course of law any remedy in respect of any mortgage or in respect of any other contract, other than the society's rules, to which he or the society would otherwise be entitled by law.
 
 (5) Any reference in a society's rules to disputes shall, except so far as the rules otherwise expressly provide, be construed as referring, and as referring only, to disputes to which this section applies.
 
-1908 No 18 s 2(2); Building Societies Act 1962, s 93 (UK)
+1908 No 18 s 2(2); Building Societies Act 1962 s 93 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -2565,18 +2653,18 @@ Building Societies Act 1962, ss 92, 130, Eighth Schedule (para 10) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 109: substituted, on 27 November 1970, by [section 7(1)](../1970/117-building-societies-amendment-act-1970.md#DLM395782) of the Building Societies Amendment Act 1970 (1970 No 117).
-- Section 109(4): substituted, by [section 25](../1987/175-building-societies-amendment-act-1987.md#DLM123689) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 109: replaced, on 27 November 1970, by [section 7(1)](../1970/117-building-societies-amendment-act-1970.md#DLM395782) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 109(4): replaced, on 1 September 1987, by [section 25](../1987/175-building-societies-amendment-act-1987.md#DLM123689) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
 <a id="DLM372099"></a>
 
-#### 110
+#### 110 Determination of disputes by Registrar
 
 <details><summary>Amendment history</summary>
 
-- Section 110: repealed, by [section 8(1)](../1970/117-building-societies-amendment-act-1970.md#DLM395783) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 110: repealed, on 27 November 1970, by [section 8(1)](../1970/117-building-societies-amendment-act-1970.md#DLM395783) of the Building Societies Amendment Act 1970 (1970 No 117).
 
 </details>
 
@@ -2584,22 +2672,22 @@ Building Societies Act 1962, ss 92, 130, Eighth Schedule (para 10) (UK)
 
 <a id="DLM372301"></a>
 
-#### 111 Determination of disputes by Court
+#### 111 Determination of disputes by court
 
-The Court may hear and determine a dispute in any case where—
+The court may hear and determine a dispute in any case where—
 
-- (a) the society's rules direct that disputes shall be referred to the Court or to Justices; or
-- (b) it appears to the Court, on the application of any person concerned, that either party to the dispute has applied to the other party for the purpose of having the dispute settled by arbitration under the society's rules, and that either the last-mentioned application has not been complied with within 40 days or the arbitrators have refused, or have neglected for a period of 21 days, to make an award.
+- (a) the society's rules direct that disputes shall be referred to the court or to Justices; or
+- (b) it appears to the court, on the application of any person concerned, that either party to the dispute has applied to the other party for the purpose of having the dispute settled by arbitration under the society's rules, and that either the last-mentioned application has not been complied with within 40 days or the arbitrators have refused, or have neglected for a period of 21 days, to make an award.
 
-1908 No 18 s 39; Building Societies Act 1962, s 96 (UK)
+1908 No 18 s 39; Building Societies Act 1962 s 96 (UK)
 
 <a id="DLM372302"></a>
 
 #### 112 Effect of determination
 
-Subject to [section 113](#DLM372304), every determination of a dispute by arbitrators, or by the Court, shall be final and conclusive and binding on all parties, and shall not be subject to appeal; and no proceedings on or determination of a dispute, whether referred to arbitrators, or the Court, shall be removed into or restrained by injunction granted by any Court.
+Subject to [section 113](#DLM372304), every determination of a dispute by arbitrators, or by the court, shall be final and conclusive and binding on all parties, and shall not be subject to appeal; and no proceedings on or determination of a dispute, whether referred to arbitrators, or the court, shall be removed into or restrained by injunction granted by any court.
 
-1908 No 18 s 40(1); Building Societies Act 1962, s 97 (UK)
+1908 No 18 s 40(1); Building Societies Act 1962 s 97 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -2613,14 +2701,17 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 (1) At the request of either party to the dispute, the arbitrators, or the District Court Judge where a District Court is hearing the dispute, may state a case for the opinion of the High Court on any question of law.
 
-(2) *\[Repealed\]*
+(2) [Clause 4](../1996/99-arbitration-act-1996.md#DLM405762) of Schedule 2 of the Arbitration Act 1996 shall not apply to any dispute that is so referred.
 
-1908 No 18 s 40(1); Building Societies Act 1962, s 98 (UK)
+1908 No 18 s 40(1); Building Societies Act 1962 s 98 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 113 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 113(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 113(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 113(1): amended, on 27 November 1970, by [section 8(2)(d)](../1970/117-building-societies-amendment-act-1970.md#DLM395783) of the Building Societies Amendment Act 1970 (1970 No 117).
-- Section 113(2): repealed, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
+- Section 113(2): replaced, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
 
 </details>
 
@@ -2636,7 +2727,7 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 <a id="DLM372309"></a>
 
-#### 113A Building society may approve scheme for conversion of society into company under Companies Act 1955
+#### 113A Building society may approve scheme for conversion of society into company under Companies Act 1993
 
 (1) A society may, by special resolution, approve a scheme for conversion of the society into a company having limited liability under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
@@ -2652,15 +2743,15 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 (3) A society that has passed a special resolution approving a scheme for the conversion of the society into a company pursuant to this section shall, within 14 days after the date on which the resolution was passed, file a notice, stating that such a resolution has been passed, and specifying the terms thereof, with the Registrar.
 
-(4) Before a special resolution is passed pursuant to subsection [(1)](#DLM372309) a notice complying with the provisions of subsection [(5)](#DLM372309) shall be sent to every member qualified to vote on the special resolution together with the notice of meeting required by section [78](#DLM372009) to be sent to each such member.
+(4) Before a special resolution is passed pursuant to subsection (1) a notice complying with the provisions of subsection (5) shall be sent to every member qualified to vote on the special resolution together with the notice of meeting required by [section 78](#DLM372009) to be sent to each such member.
 
-(5) Every notice required for the purposes of subsection [(4)](#DLM372309) shall—
+(5) Every notice required for the purposes of subsection (4) shall—
 
-- (a) summarise, in sufficient detail to enable the members of the society to properly determine how to vote on the resolution, the matters required to be referred to in, and the contents of any documents required to be annexed to, the scheme for conversion as specified in subsection [(2)](#DLM372309):
+- (a) summarise, in sufficient detail to enable the members of the society to properly determine how to vote on the resolution, the matters required to be referred to in, and the contents of any documents required to be annexed to, the scheme for conversion as specified in subsection (2):
 - (b) specify any proposed change in the principal activities of the society:
 - (c) specify the names of the persons who will be the directors of the proposed company:
 - (d) state whether any financial benefits are to be conferred as a consequence of the scheme on any director of the society or the proposed company:
-- (e) sState whether it is intended that the proposed company will, within 6 months of the conversion date, issue any shares in the proposed company other than in accordance with the scheme for conversion:
+- (e) state whether it is intended that the proposed company will, within 6 months of the conversion date, issue any shares in the proposed company other than in accordance with the scheme for conversion:
 - (f) state that a copy of the scheme for conversion is available for inspection by any member at every place of business of the society at any time during normal business hours.
 
 (6) No scheme for conversion including a statement purporting to be made by an expert, and no document relating to a scheme for conversion including a statement purporting to be made by an expert, shall be sent to, or made available for inspection by, any person for the purposes of this section, unless—
@@ -2671,12 +2762,14 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 - (d) a statement which appears in the scheme or other document, as the case may be, states whether or not the expert is or is intended to be a director, officer, or employee of, or professional adviser to, the society or the proposed company; and
 - (e) the statement was made not earlier than 4 months before the scheme or other document, as the case may be, was sent to, or made available for inspection by, any person for the purposes of this section.
 
-(7) For the purposes of subsection [(6)](#DLM372309), **expert** means any person who holds himself or herself out to be of a profession or calling that gives authority to a statement made by him or her; and includes an accountant or valuer; but does not include a person acting in his or her capacity as an auditor or as a director or officer of a society.
+(7) For the purposes of subsection (6), **expert** means any person who holds himself or herself out to be of a profession or calling that gives authority to a statement made by him or her; and includes an accountant or valuer; but does not include a person acting in his or her capacity as an auditor or as a director or officer of a society.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Subsections (1) and (2) were substituted, as from 1 July 1994, by section [2](../1993/111-building-societies-amendment-act-1993.md#DLM327416) Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113A: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113A heading: amended, on 1 July 1994, by [section 2](../1993/111-building-societies-amendment-act-1993.md#DLM327416) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113A(1): replaced, on 1 July 1994, by [section 2](../1993/111-building-societies-amendment-act-1993.md#DLM327416) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113A(2): replaced, on 1 July 1994, by [section 2](../1993/111-building-societies-amendment-act-1993.md#DLM327416) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -2684,37 +2777,37 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 #### 113B Cancellation of approval of scheme for conversion by High Court
 
-(1) An application for the cancellation of the approval, by special resolution passed under section [113A](#DLM372309), of a scheme for conversion of a society into a company may be made to the High Court—
+(1) An application for the cancellation of the approval, by special resolution passed under [section 113A](#DLM372309), of a scheme for conversion of a society into a company may be made to the High Court—
 
 - (a) by persons—
   - (i) who together comprise not less than one-tenth of the whole number of members of the society who were qualified to vote on the special resolution of the society to approve the scheme for conversion; and
   - (ii) who all voted, by person or by proxy, against that resolution; or
-- (b) with the leave of the Court,—
+- (b) with the leave of the court,—
   - (i) by any member of the society; or
   - (ii) by any creditor of the society.
 
-(2) An application under subsection [(1)](#DLM372313) shall be made within 21 days after the date on which the notice that a special resolution has been passed by the society is filed with the Registrar in accordance with section [113A(3)](#DLM372309).
+(2) An application under subsection (1) shall be made within 21 days after the date on which the notice that a special resolution has been passed by the society is filed with the Registrar in accordance with [section 113A(3)](#DLM372309).
 
-(3) An application under subsection [(1)](#DLM372313) may be made on behalf of one or more of the persons entitled to make the application by such one or more of their number as may be appointed in writing for the purpose.
+(3) An application under subsection (1) may be made on behalf of 1 or more of the persons entitled to make the application by such 1 or more of their number as may be appointed in writing for the purpose.
 
-(4) A copy of every application made under subsection [(1)](#DLM372313) shall be filed with the Registrar within 21 days after the date on which the notice that a special resolution has been passed by the society is filed with the Registrar in accordance with section [113A(3)](#DLM372309).
+(4) A copy of every application made under subsection (1) shall be filed with the Registrar within 21 days after the date on which the notice that a special resolution has been passed by the society is filed with the Registrar in accordance with [section 113A(3)](#DLM372309).
 
-(5) On an application under subsection [(1)](#DLM372313), the Court may—
+(5) On an application under subsection (1), the court may—
 
 - (a) make an order confirming or cancelling the approval of the scheme for the conversion of the society into a company either wholly or in part, and on such terms and conditions as it thinks fit:
-- (b) adjourn the proceedings in order that an arrangement may be made, to the satisfaction of the Court, for the purchase of the interests of dissentient members:
+- (b) adjourn the proceedings in order that an arrangement may be made, to the satisfaction of the court, for the purchase of the interests of dissentient members:
 - (c) give such directions and make such orders as it thinks fit for facilitating or carrying into effect any such arrangement.
 
-(6) In exercising its powers under subsection [(5)](#DLM372313), the Court—
+(6) In exercising its powers under subsection (5), the court—
 
 - (a) shall have regard to the rights and interests of the members of the society, or any class of them; and
 - (b) may also have regard to any other matter that it thinks fit.
 
-(7) Except by special leave of the Court by whom the judgment or order appealed from was made, or by special leave of the Court of Appeal, no appeal from any judgment or order made under subsection [(5)](#DLM372313) shall be brought after the expiration of 30 days from the time the decision of the Court is given.
+(7) Except by special leave of the court by whom the judgment or order appealed from was made, or by special leave of the Court of Appeal, no appeal from any judgment or order made under subsection (5) shall be brought after the expiration of 30 days from the time the decision of the court is given.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113B: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -2722,26 +2815,26 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 #### 113C Special resolution approving scheme for conversion to be registered by Registrar of Building Societies
 
-(1) A copy of a special resolution passed by a society pursuant to section [113A](#DLM372309) to approve a scheme for the conversion of the society into a company shall not be delivered to the Registrar for registration pursuant to this section before the expiration of the latest of the following:
+(1) A copy of a special resolution passed by a society pursuant to [section 113A](#DLM372309) to approve a scheme for the conversion of the society into a company shall not be delivered to the Registrar for registration pursuant to this section before the expiration of the latest of the following:
 
-- (a) twenty-one days after the date on which the notice that a special resolution has been passed has been filed with the Registrar pursuant to section [113A(3)](#DLM372309); or
-- (b) if an application to the Court has been made under section [113B](#DLM372313), the date the application is determined by the Court; or
+- (a) 21 days after the date on which the notice that a special resolution has been passed has been filed with the Registrar pursuant to [section 113A(3)](#DLM372309); or
+- (b) if an application to the court has been made under [section 113B](#DLM372313), the date the application is determined by the court; or
 - (c) if there is an appeal against that determination, the date the appeal is finally determined.
 
-(2) A copy of the special resolution together with a copy of the scheme for conversion shall, if an application under section [113B](#DLM372313) has not been made to the Court, be delivered to the Registrar by the society within 14 days after the expiration of the period of 21 days referred to in subsection [(1)(a)](#DLM372315).
+(2) A copy of the special resolution together with a copy of the scheme for conversion shall, if an application under [section 113B](#DLM372313) has not been made to the court, be delivered to the Registrar by the society within 14 days after the expiration of the period of 21 days referred to in subsection (1)(a).
 
-(3) If an application has been made to the Court under section [113B](#DLM372313), a copy of the special resolution, together with a sealed copy of the order of the Court confirming the approval of the scheme for conversion, and a copy of the scheme for conversion, shall be delivered to the Registrar by the later of the following:
+(3) If an application has been made to the court under [section 113B](#DLM372313), a copy of the special resolution, together with a sealed copy of the order of the court confirming the approval of the scheme for conversion, and a copy of the scheme for conversion, shall be delivered to the Registrar by the later of the following:
 
-- (a) thirty days after the date the application is determined by the Court; or
+- (a) 30 days after the date the application is determined by the court; or
 - (b) if there is an appeal against that determination, 30 days after the date that appeal is finally determined.
 
-(4) The Registrar, on being satisfied that the requirements of section [113A](#DLM372309) have been complied with, shall retain and register the documents delivered in accordance with subsection [(2)](#DLM372315) or subsection [(3)](#DLM372315), as the case may be, and shall certify the registration, which shall be conclusive evidence that the requirements of this section and section [113A](#DLM372309) have been complied with.
+(4) The Registrar, on being satisfied that the requirements of [section 113A](#DLM372309) have been complied with, shall retain and register the documents delivered in accordance with subsection (2) or subsection (3), as the case may be, and shall certify the registration, which shall be conclusive evidence that the requirements of this section and section 113A have been complied with.
 
 (5) If a society makes default in delivering to the Registrar any document required by this section to be delivered to the Registrar, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113C: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 113C(4): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -2750,21 +2843,21 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 #### 113D Registrar of Companies to register society as company on receipt of certain documents
 
-(1) As soon as reasonably practicable after the registration, pursuant to section [113C(4)](#DLM372315), of a copy of the special resolution approving the scheme for the conversion of the society into a company, the society shall deliver to the Registrar of Companies the following documents and fee:
+(1) As soon as reasonably practicable after the registration, pursuant to [section 113C(4)](#DLM372315), of a copy of the special resolution approving the scheme for the conversion of the society into a company, the society shall deliver to the Registrar of Companies the following documents and fee:
 
-- (a) a copy of the special resolution certified under the hand of the Registrar of Building Societies as having been registered under section [113C(4)](#DLM372315):
+- (a) a copy of the special resolution certified under the hand of the Registrar of Building Societies as having been registered under [section 113C(4)](#DLM372315):
 - (b) the constitution of the proposed company, if it is proposed to have one, annexed to the scheme approved by the society:
-- (c) confirmation from the Registrar of Companies that the name of the proposed company has been reserved pursuant to section [22](../1993/105-companies-act-1993.md#DLM320125) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (c) confirmation from the Registrar of Companies that the name of the proposed company has been reserved pursuant to [section 22](../1993/105-companies-act-1993.md#DLM320125) of the Companies Act 1993:
 - (d) the address of the registered office and the address for service of the proposed company:
-- (e) the written consents to act as directors as required by section [152](../1993/105-companies-act-1993.md#DLM320694) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of all persons to be appointed directors of the proposed company:
+- (e) the written consents to act as directors as required by [section 152](../1993/105-companies-act-1993.md#DLM320694) of the Companies Act 1993 of all persons to be appointed directors of the proposed company:
 - (f) the certificate of incorporation of the society issued under this Act:
 - (g) such fee as is payable for the registration of the company.
 
-(2) The Registrar of Companies, on being satisfied that the documents delivered under subsection [(1)](#DLM372317) are in accordance with that subsection, shall retain and register them and issue a certificate of incorporation for the company.
+(2) The Registrar of Companies, on being satisfied that the documents delivered under subsection (1) are in accordance with that subsection, shall retain and register them and issue a certificate of incorporation for the company.
 
 (3) The certificate of incorporation shall be conclusive evidence that the requirements of this section have been complied with and that the society was, on the date shown in the certificate, duly registered as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(4) From the commencement of the date shown in the certificate of incorporation, the society shall cease to be incorporated under this Act and shall be a company incorporated under Part [2](../1993/105-companies-act-1993.md#DLM320106) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and that Act shall apply to it accordingly.
+(4) From the commencement of the date shown in the certificate of incorporation, the society shall cease to be incorporated under this Act and shall be a company incorporated under [Part 2](../1993/105-companies-act-1993.md#DLM320106) of the Companies Act 1993 and that Act shall apply to it accordingly.
 
 (5) The Registrar shall forthwith publish notice of the registration of the society as a company pursuant to this section in the *Gazette*.
 
@@ -2777,7 +2870,7 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
   - (ii) the address of that person to which notices and other documents are to be sent:
   - (iii) the class of share and the number of the shares in the company to be held by that person calculated in accordance with the terms of the scheme for conversion.
 
-(7) Where any shares are, pursuant to subsection [(6)](#DLM372317), deemed to have been issued to shareholders of the company, the company shall, as soon as practicable, deliver to the Registrar of Companies—
+(7) Where any shares are, pursuant to subsection (6), deemed to have been issued to shareholders of the company, the company shall, as soon as practicable, deliver to the Registrar of Companies—
 
 - (a) a list, verified by the statutory declaration of a director, showing—
   - (i) the number of shares issued:
@@ -2786,17 +2879,16 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
   - (iv) the consideration for which the shares were issued:
 - (b) a statutory declaration by a director of the company to the effect that the consideration provided is not less than the amount by which the shares have been paid up otherwise than in cash and describing the consideration for the issue of the shares (or, where the effect of the issue of the shares is to satisfy the whole or part of a liability of the company, for the liability) in sufficient detail to identify it and stating an estimate of its value and how that value was assessed.
 
-(8) Notwithstanding anything contained in subsection [(7)(a)](#DLM372317) or section [87](../1993/105-companies-act-1993.md#DLM320447) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), no company into which a society has become converted pursuant to this Part shall be required—
+(8) Notwithstanding anything contained in subsection (7)(a) of this section or [section 87](../1993/105-companies-act-1993.md#DLM320447) of the Companies Act 1993, no company into which a society has become converted pursuant to this Part shall be required—
 
-- (a) to show on the list required to be delivered to the Registrar of Companies by subsection [(7)(a)](#DLM372317); or
+- (a) to show on the list required to be delivered to the Registrar of Companies by subsection (7)(a) of this section; or
 - (b) to enter in its share register—
 
 the description of any person who immediately before the conversion date was a member of the society if the register of members of the society did not contain a description of that person.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Section 113D was substituted, as from 1 July 1994, by section [3](../1993/111-building-societies-amendment-act-1993.md#DLM327417) Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113D: replaced, on 1 July 1994, by [section 3](../1993/111-building-societies-amendment-act-1993.md#DLM327417) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -2806,12 +2898,12 @@ the description of any person who immediately before the conversion date was a m
 
 (1) Where any society becomes converted into a company pursuant to this Part, the undertaking of the society shall, on the conversion date, vest in the company by virtue of this Act.
 
-(2) For the purposes of subsection [(1)](#DLM372320), **undertaking**, in relation to any society, means the property, rights, and liabilities of that society.
+(2) For the purposes of subsection (1), **undertaking**, in relation to any society, means the property, rights, and liabilities of that society.
 
-(3) Without limiting the generality of subsection [(1)](#DLM372320), the following provisions shall have effect in respect of any society that becomes converted into a company pursuant to this Part on and after the conversion date:
+(3) Without limiting the generality of subsection (1), the following provisions shall have effect in respect of any society that becomes converted into a company pursuant to this Part on and after the conversion date:
 
 - (a) a reference (express or implied) to the society in any instrument made, given, passed, or executed before the conversion date shall be read and construed as a reference to the company:
-- (b) except as provided in section [113F](#DLM372323), all contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether or not in writing) entered into by, made with, given to or by, or addressed to the society (whether alone or with any other person) before the conversion date and subsisting immediately before the conversion date shall, to the extent that they were previously binding on and enforceable by, against, or in favour of the society, be binding on and enforceable by, against, or in favour of the company as fully and effectually in every respect as if, instead of the society, the company had been the person by whom they were entered into, with whom they were made, or to or by whom they were given or addressed, as the case may be:
+- (b) except as provided in [section 113F](#DLM372323), all contracts, agreements, conveyances, deeds, leases, licences, and other instruments, undertakings, and notices (whether or not in writing) entered into by, made with, given to or by, or addressed to the society (whether alone or with any other person) before the conversion date and subsisting immediately before the conversion date shall, to the extent that they were previously binding on and enforceable by, against, or in favour of the society, be binding on and enforceable by, against, or in favour of the company as fully and effectually in every respect as if, instead of the society, the company had been the person by whom they were entered into, with whom they were made, or to or by whom they were given or addressed, as the case may be:
 - (c) an instruction, order, direction, mandate, or authority given to the society and subsisting immediately before the conversion date shall be deemed to have been given to the company:
 - (d) a security held by the society as security for a debt or other liability to the society incurred before the conversion date shall be available to the company as security for the discharge of that debt or liability and, where the security extends to future or prospective debts or liabilities, shall be available as security for the discharge of debts or liabilities to the company incurred on or after the conversion date; and, in relation to a security, the company shall be entitled to all the rights and priorities (howsoever arising) and shall be subject to all liabilities to which the society would have been entitled or subject if the society had not become converted into a company:
 - (e) all the rights and liabilities of the society as bailor or bailee of documents or chattels shall be vested in and assumed by the company:
@@ -2826,7 +2918,7 @@ the description of any person who immediately before the conversion date was a m
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113E: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -2834,13 +2926,13 @@ the description of any person who immediately before the conversion date was a m
 
 #### 113F Enforceability of rights and liabilities altered by or arising under scheme for conversion
 
-(1) Where a scheme for conversion approved under section [113A](#DLM372309) provides for the conversion or alteration of the rights or liabilities of any person that were subsisting immediately before the conversion date those rights and liabilities shall, notwithstanding section [113E](#DLM372320), cease to be enforceable by, against, or in favour of the company on or after the conversion date except in accordance with that scheme.
+(1) Where a scheme for conversion approved under [section 113A](#DLM372309) provides for the conversion or alteration of the rights or liabilities of any person that were subsisting immediately before the conversion date those rights and liabilities shall, notwithstanding [section 113E](#DLM372320), cease to be enforceable by, against, or in favour of the company on or after the conversion date except in accordance with that scheme.
 
-(2) Where a scheme for conversion approved under section [113A](#DLM372309) provides for any rights or liabilities to arise immediately after the conversion date those rights and liabilities shall be enforceable by, against, or in favour of the company on and after the conversion date.
+(2) Where a scheme for conversion approved under [section 113A](#DLM372309) provides for any rights or liabilities to arise immediately after the conversion date those rights and liabilities shall be enforceable by, against, or in favour of the company on and after the conversion date.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113F: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -2852,8 +2944,8 @@ No shares in the capital of a company into which a society has become converted 
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Section 113G was amended, as from 1 July 1994, by section [4](../1993/111-building-societies-amendment-act-1993.md#DLM327418) Building Societies Amendment Act 1993 (1993 No 111) by substituting the words “put into liquidation” for the words “wound up”.
+- Section 113G: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113G: amended, on 1 July 1994, by [section 4](../1993/111-building-societies-amendment-act-1993.md#DLM327418) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -2866,15 +2958,15 @@ No shares in the capital of a company into which a society has become converted 
 - (a) are to terminate at the end of given periods or on the attainment of specified results; or
 - (b) entitle the holder to participate in a ballot for the purpose of ascertaining which of the holders of such shares are entitled to receive any prizes arising in respect of those shares.
 
-(2) Nothing in subsection [(1)](#DLM372328) prevents a company into which a society has become converted from issuing any shares that,—
+(2) Nothing in subsection (1) prevents a company into which a society has become converted from issuing any shares that,—
 
 - (a) if the company is incorporated under the Companies Act 1955, a company incorporated under that Act is authorised or permitted to issue; or
 - (b) if the company is incorporated under the Companies Act 1933, a company incorporated under that Act is authorised or permitted to issue.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Subsection (2) was substituted by section [5](../1993/111-building-societies-amendment-act-1993.md#DLM327419) Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113H: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113H(2): replaced, on 1 July 1994, by [section 5](../1993/111-building-societies-amendment-act-1993.md#DLM327419) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -2882,29 +2974,30 @@ No shares in the capital of a company into which a society has become converted 
 
 #### 113I Preservation of rights of terminating shareholders
 
-(1) Subject to subsection [(3)](#DLM372331), and notwithstanding anything to the contrary contained in any scheme for conversion in relation to a society, every person who, immediately before the conversion date, was a holder of one or more shares in a society which becomes converted into a company pursuant to this Part, being a share or shares that was or were to terminate at the end of a given period or on the attainment of a specified result, shall be issued with debt or participatory securities of the company into which the society becomes converted corresponding in value to, and, subject to subsection [(2)](#DLM372331), carrying the same rights and liabilities as, the shares of that class held by that person in the capital of the society.
+(1) Subject to subsection (3), and notwithstanding anything to the contrary contained in any scheme for conversion in relation to a society, every person who, immediately before the conversion date, was a holder of 1 or more shares in a society which becomes converted into a company pursuant to this Part, being a share or shares that was or were to terminate at the end of a given period or on the attainment of a specified result, shall be issued with debt or participatory securities of the company into which the society becomes converted corresponding in value to, and, subject to subsection (2), carrying the same rights and liabilities as, the shares of that class held by that person in the capital of the society.
 
-(2) No debt or participatory securities issued pursuant to subsection [(1)](#DLM372331) shall confer on the holder of those securities—
+(2) No debt or participatory securities issued pursuant to subsection (1) shall confer on the holder of those securities—
 
 - (a) any right to vote at any meeting of the company:
 - (b) any right to receive notice of any meeting of the company:
 - (c) any right to appoint any director of the company:
 - (d) any other rights ordinarily only conferred on shareholders of a company.
 
-(3) Subsection [(1)](#DLM372331) shall not apply to any person—
+(3) Subsection (1) shall not apply to any person—
 
-- (a) who has received a notice that complies with subsection [(4)](#DLM372331); and
-- (b) who has consented in writing to the conversion of that person's shares into any interest other than those specified in subsection [(1)](#DLM372331).
+- (a) who has received a notice that complies with subsection (4); and
+- (b) who has consented in writing to the conversion of that person's shares into any interest other than those specified in subsection (1).
 
-(4) Every notice referred to in subsection [(3)](#DLM372331) shall inform the person to whom it is addressed, in sufficient detail as to enable that person to make an informed assessment as to the nature of the interests into which his or her shares may be converted,—
+(4) Every notice referred to in subsection (3) shall inform the person to whom it is addressed, in sufficient detail as to enable that person to make an informed assessment as to the nature of the interests into which his or her shares may be converted,—
 
-- (a) of that person's entitlement under subsection [(1)](#DLM372331):
-- (b) Oof the nature of the interest into which that person's shares may be converted if that person so consents.
+- (a) of that person's entitlement under subsection (1):
+- (b) of the nature of the interest into which that person's shares may be converted if that person so consents.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Subsection (2)(a) and (b) were amended by section [6](../1993/111-building-societies-amendment-act-1993.md#DLM327420) Building Societies Amendment Act 1993 (1993 No 111) by omitting the word “general” from both paragraphs.
+- Section 113I: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113I(2)(a): amended, on 1 July 1994, by [section 6](../1993/111-building-societies-amendment-act-1993.md#DLM327420) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113I(2)(b): amended, on 1 July 1994, by [section 6](../1993/111-building-societies-amendment-act-1993.md#DLM327420) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -2912,29 +3005,30 @@ No shares in the capital of a company into which a society has become converted 
 
 #### 113J Terms and conditions of bonus balloting securities not to be substantially different from terms and conditions of bonus balloting shares
 
-(1) Subject to subsection [(2)](#DLM372334), where a scheme for conversion of any society that is to become converted into a company pursuant to this Part provides for the conversion into debt or participatory securities of any bonus balloting shares issued by the society, the terms and conditions of those debt or participatory securities shall not be substantially different from the terms and conditions of those bonus balloting shares.
+(1) Subject to subsection (2), where a scheme for conversion of any society that is to become converted into a company pursuant to this Part provides for the conversion into debt or participatory securities of any bonus balloting shares issued by the society, the terms and conditions of those debt or participatory securities shall not be substantially different from the terms and conditions of those bonus balloting shares.
 
-(2) Nothing in subsection [(1)](#DLM372334) shall require the issue of any debt or participatory securities which confer on the holder of those securities—
+(2) Nothing in subsection (1) shall require the issue of any debt or participatory securities which confer on the holder of those securities—
 
 - (a) any right to vote at any meeting of the company:
 - (b) any right to receive notice of any meeting of the company:
 - (c) any right to appoint any director of the company:
 - (d) any other rights ordinarily only conferred on shareholders of a company.
 
-(3) Subsection [(1)](#DLM372334) shall not apply to any person—
+(3) Subsection (1) shall not apply to any person—
 
-- (a) who has received a notice that complies with subsection [(4)](#DLM372334); and
+- (a) who has received a notice that complies with subsection (4); and
 - (b) who has consented in writing to the conversion of that person's shares into any debt or participatory securities the terms and conditions of which are substantially different from the terms and conditions of that person's bonus balloting shares.
 
-(4) Every notice referred to in subsection [(3)](#DLM372334) shall inform the person to whom it is addressed, in sufficient detail as to enable that person to make an informed assessment as to the nature of the interests into which his or her shares may be converted,—
+(4) Every notice referred to in subsection (3) shall inform the person to whom it is addressed, in sufficient detail as to enable that person to make an informed assessment as to the nature of the interests into which his or her shares may be converted,—
 
-- (a) of that person's entitlement under subsection [(1)](#DLM372334):
+- (a) of that person's entitlement under subsection (1):
 - (b) of the nature of the interest into which that person's shares may be converted if that person so consents.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Subsection (2)(a) and (b) were amended, as from 1 July 1994, by section [7](../1993/111-building-societies-amendment-act-1993.md#DLM327421) Building Societies Amendment Act 1993 (1993 No 111) by omitting the word “general” from both paragraphs.
+- Section 113J: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113J(2)(a): amended, on 1 July 1994, by [section 7](../1993/111-building-societies-amendment-act-1993.md#DLM327421) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113J(2)(b): amended, on 1 July 1994, by [section 7](../1993/111-building-societies-amendment-act-1993.md#DLM327421) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -2950,22 +3044,24 @@ Notwithstanding any other provision of this Act, the following provisions shall 
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113K: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
 <a id="DLM372339"></a>
 
-#### 113L Application of [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) to company ballots
+#### 113L Application of Gambling Act 2003 to company ballots
 
-(1) The [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) shall not apply to any ballot which is conducted at any time before the expiry of 3 years from the conversion date by a company into which a society has become converted pursuant to this Part of this Act for the purpose of determining the entitlement for prizes of any person who, immediately before the conversion date, was a holder of any bonus balloting share in the capital of the society and which is conducted in accordance with any regulations relating to bonus ballots made under this Act.
+(1) The [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) shall not apply to any ballot which is conducted at any time before the expiry of 3 years from the conversion date by a company into which a society has become converted pursuant to this Part for the purpose of determining the entitlement for prizes of any person who, immediately before the conversion date, was a holder of any bonus balloting share in the capital of the society and which is conducted in accordance with any regulations relating to bonus ballots made under this Act.
 
-(2) The [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) shall not apply to any ballot which is conducted by a company into which a society has become converted pursuant to this Part of this Act for the purpose of determining the entitlement for loans of any person who, immediately before the conversion date, was a holder of any share in the society of a group that was to terminate at the end of a given period or on the attainment of specified results.
+(2) The [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) shall not apply to any ballot which is conducted by a company into which a society has become converted pursuant to this Part for the purpose of determining the entitlement for loans of any person who, immediately before the conversion date, was a holder of any share in the society of a group that was to terminate at the end of a given period or on the attainment of specified results.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Section 113L was amended, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51) by substituting the words “Gambling Act 2003” for the words “Gaming and Lotteries Act 1977” wherever they occur. *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- Section 113L: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113L heading: amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 113L(1): amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 113L(2): amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 
 </details>
 
@@ -2973,11 +3069,11 @@ Notwithstanding any other provision of this Act, the following provisions shall 
 
 #### 113M Prohibition on opening of new bonus balloting accounts after conversion date
 
-No company into which a society has become converted pursuant to this Part of this Act shall permit any person to open an account with the company to which a number is given that is drawn in any ballot conducted for the purpose of determining entitlements for prizes.
+No company into which a society has become converted pursuant to this Part shall permit any person to open an account with the company to which a number is given that is drawn in any ballot conducted for the purpose of determining entitlements for prizes.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113M: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -2987,7 +3083,7 @@ No company into which a society has become converted pursuant to this Part of th
 
 <details><summary>Amendment history</summary>
 
-- Section 113N was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175), and repealed, as from 1 October 1988, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) Trustees Amendment Act 1988 (1988 No 119).
+- Section 113N: repealed, on 1 October 1988, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
 
@@ -2997,11 +3093,11 @@ No company into which a society has become converted pursuant to this Part of th
 
 #### 113O Retention of approved status for accepting deposits in home ownership or farm ownership accounts
 
-Where a society becomes converted into a company pursuant to this Part of this Act and that society was, immediately before the conversion date, a society approved by Order in Council made under section [56D](#DLM371769), or deemed to be so approved, as a society that may accept deposits from its members in home ownership accounts or farm ownership accounts, the company into which the society has become converted shall be deemed to be an approved society that may accept deposits from its members or from any other person in home ownership accounts or farm ownership accounts, and the provisions of this Act and any regulations made under this Act relating to the approval of societies as societies that may accept deposits in home ownership or farm ownership accounts, and the operation of such accounts, shall apply to that company in all respects as if it were a society.
+Where a society becomes converted into a company pursuant to this Part and that society was, immediately before the conversion date, a society approved by Order in Council made under [section 56D](#DLM371769), or deemed to be so approved, as a society that may accept deposits from its members in home ownership accounts or farm ownership accounts, the company into which the society has become converted shall be deemed to be an approved society that may accept deposits from its members or from any other person in home ownership accounts or farm ownership accounts, and the provisions of this Act and any regulations made under this Act relating to the approval of societies as societies that may accept deposits in home ownership or farm ownership accounts, and the operation of such accounts, shall apply to that company in all respects as if it were a society.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113O: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3009,39 +3105,39 @@ Where a society becomes converted into a company pursuant to this Part of this A
 
 #### 113P Prohibition of bonus ballots after expiry of 3 years from conversion date
 
-(1) No company into which a society has become converted in accordance with this Part of this Act, and no person acting on behalf of any such company, shall, at any time after the expiry of 3 years from the conversion date, conduct any ballot for the purpose of ascertaining the entitlement of any person to receive prizes.
+(1) No company into which a society has become converted in accordance with this Part, and no person acting on behalf of any such company, shall, at any time after the expiry of 3 years from the conversion date, conduct any ballot for the purpose of ascertaining the entitlement of any person to receive prizes.
 
-(2) Every company that, at any time after its conversion from a society pursuant to this Part of this Act, is under a liability to any person to hold ballots for the purpose of ascertaining the entitlement of any person to receive prizes shall, before the expiry of 3 years from the conversion date, except to the extent that such liabilities may have been otherwise discharged, discharge those liabilities in accordance with regulations made under section [113Q](#DLM372350).
+(2) Every company that, at any time after its conversion from a society pursuant to this Part, is under a liability to any person to hold ballots for the purpose of ascertaining the entitlement of any person to receive prizes shall, before the expiry of 3 years from the conversion date, except to the extent that such liabilities may have been otherwise discharged, discharge those liabilities in accordance with regulations made under [section 113Q](#DLM372350).
 
 (3) Every company, and every person acting on behalf of a company, commits an offence and is liable to a fine not exceeding $1,000 who—
 
-- (a) conducts any ballot in contravention of subsection [(1)](#DLM372348); or
-- (b) fails to comply with the provisions of subsection [(2)](#DLM372348).
+- (a) conducts any ballot in contravention of subsection (1); or
+- (b) fails to comply with the provisions of subsection (2).
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113P: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
 <a id="DLM372350"></a>
 
-#### 113Q Regulations for purposes of this Part of Act
+#### 113Q Regulations for purposes of this Part
 
-The Governor-General may from time to time, by Order in Council, make regulations under section [137](#DLM372506) for all or any of the following purposes:
+The Governor-General may from time to time, by Order in Council, make regulations under [section 137](#DLM372506) for all or any of the following purposes:
 
-- (a) prescribing the procedure to be followed by a society for the purpose of becoming converted into a company pursuant to this Part of this Act:
-- (b) regulating ballots conducted by any company into which a society has become converted pursuant to this Part of this Act:
+- (a) prescribing the procedure to be followed by a society for the purpose of becoming converted into a company pursuant to this Part:
+- (b) regulating ballots conducted by any company into which a society has become converted pursuant to this Part:
 - (c) providing for the maintenance of any fund or funds by any such company for the purpose of discharging the liabilities (whether existing, future, vested, or contingent) of any such company to any person interested in any ballots conducted by the company for the purpose of determining entitlements to prizes or loans:
 - (d) prescribing the procedure to be followed for the purpose of—
   - (i) discharging any liabilities to persons interested in ballots conducted by the company:
-  - (ii) disposing of any funds required to be maintained by the company in accordance with regulations made under paragraph [(c)](#DLM372350):
+  - (ii) disposing of any funds required to be maintained by the company in accordance with regulations made under paragraph (c):
 - (e) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section and prescribing fines, not exceeding $1,000 in any case, in respect of any such offences:
-- (f) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Part of this Act.
+- (f) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113Q: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3049,15 +3145,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 113R Taxes and duties
 
-For the purposes of the Acts of Parliament specified in the Schedule to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), and any other enactment that imposes or provides for the collection of a tax, duty, levy, rate, or other charge—
+For the purposes of the Acts of Parliament specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994, and any other enactment that imposes or provides for the collection of a tax, duty, levy, rate, or other charge—
 
 - (a) any society that has become converted into a company and the company into which the society has become converted shall be deemed to be the same person; and
 - (b) all transactions entered into by, and acts of, the society before the conversion date shall be deemed to have been entered into by, or to be those of, the company and to have been entered into or performed by the company at the time when they were entered into or performed by the society.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
-- Section 113R was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1995 (1995 No 164) by substituting the words “Schedule to the Tax Administration Act 1994” for the words “Schedule 1 to the Inland Revenue Department Act 1974”.
+- Section 113R: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113R: amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
 
@@ -3065,24 +3161,24 @@ For the purposes of the Acts of Parliament specified in the Schedule to the [Tax
 
 #### 113S Registers
 
-(1) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the foregoing provisions of this Part of this Act to change the name of a society to that of a company in those books or registers or in any document.
+(1) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the foregoing provisions of this Part to change the name of a society to that of a company in those books or registers or in any document.
 
 (2) The presentation to any registrar or other person of any instrument, whether or not comprising an instrument of transfer by the company,—
 
 - (a) executed or purporting to be executed by the company; and
 - (b) relating to any property held immediately before the conversion date by the society; and
-- (c) containing a recital that that property has become vested in the company, by virtue of the provisions of this Part of this Act—
+- (c) containing a recital that that property has become vested in the company, by virtue of the provisions of this Part—
 
 shall, in the absence of evidence to the contrary, be sufficient proof that the property is vested in the company.
 
 (3) No fee shall be payable to any District Land Registrar under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any regulations made under that Act for any act, matter, or thing in respect of which a fee is prescribed if the act or thing is done or the matter arises—
 
-- (a) solely by reason of the change of name of a society to that of a company pursuant to this Part of this Act; and
+- (a) solely by reason of the change of name of a society to that of a company pursuant to this Part; and
 - (b) other than at the request of the society or the company into which the society has become converted.
 
 <details><summary>Amendment history</summary>
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113S: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3096,7 +3192,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 A society may be dissolved in the manner prescribed by its rules.
 
-1908 No 18 s 33(1)(b); Building Societies Act 1962, s 99 (UK)
+1908 No 18 s 33(1)(b); Building Societies Act 1962 s 99 (UK)
 
 <a id="DLM372359"></a>
 
@@ -3110,23 +3206,23 @@ A society may be dissolved in the manner prescribed by its rules.
 - (b) the number of members, and the amount standing to their credit in the society's books:
 - (c) the claims of depositors and other creditors, and the provision to be made for their payment:
 - (d) the intended appropriation or division of the funds and property of the society:
-- (e) the names of one or more persons to be appointed as trustees for the purposes of the dissolution, and their remuneration.
+- (e) the names of 1 or more persons to be appointed as trustees for the purposes of the dissolution, and their remuneration.
 
 (3) Alterations in the instrument of dissolution may be made with the like consent, testified in the same manner.
 
 (4) The instrument of dissolution, and all alterations therein, shall be registered in the manner provided by this Act for the registration of rules, and shall be binding on all the members of the society.
 
-1908 No 18 s 33(1)(c); Building Societies Act 1962, s 100 (UK)
+1908 No 18 s 33(1)(c); Building Societies Act 1962 s 100 (UK)
 
 <a id="DLM372360"></a>
 
 #### 116 Provisions as to dissolution under last 2 preceding sections
 
-(1) The provisions of this section shall have effect in relation to the dissolution of a society under section [114](#DLM372358) or section [115](#DLM372359).
+(1) The provisions of this section shall have effect in relation to the dissolution of a society under [section 114](#DLM372358) or [section 115](#DLM372359).
 
 (2) The provisions of this Act shall continue to apply in relation to the society as if the liquidators or other persons conducting its dissolution, or, as the case may be, the trustees appointed under the instrument of dissolution, were the board of directors of the society.
 
-(3) Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar for registration an account and balance sheet signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable to a fine not exceeding $10 for every day during which the default has continued.
+(3) Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar for registration an account and statement of financial position signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable to a fine not exceeding 5 pounds for every day during which the default has continued.
 
 (4) *\[Repealed\]*
 
@@ -3137,13 +3233,14 @@ A society may be dissolved in the manner prescribed by its rules.
 
 shall be of any effect if the purpose of the proposed dissolution is to effect or facilitate the transfer of the society's engagements to any other society.
 
-(6) Any provision in a resolution or document that members of a society proposed to be dissolved shall accept investments in another society, whether in shares, deposits, or any other form, in or towards satisfaction of their rights in the dissolution shall be conclusive evidence of such a purpose as is mentioned in subsection [(5)](#DLM372360).
+(6) Any provision in a resolution or document that members of a society proposed to be dissolved shall accept investments in another society, whether in shares, deposits, or any other form, in or towards satisfaction of their rights in the dissolution shall be conclusive evidence of such a purpose as is mentioned in subsection (5).
 
-Building Societies Act 1962, s 102 (UK)
+Building Societies Act 1962 s 102 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 116(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 116(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 116(4): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -3154,7 +3251,7 @@ Building Societies Act 1962, s 102 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 117 was repealed, as from 1 September 1987, by section [27](../1987/175-building-societies-amendment-act-1987.md#DLM123691) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 117: repealed, on 1 September 1987, by [section 27](../1987/175-building-societies-amendment-act-1987.md#DLM123691) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3164,34 +3261,32 @@ Building Societies Act 1962, s 102 (UK)
 
 #### 118 Dissolution by appointment of liquidator
 
-(1) Nothing in the foregoing provisions of this Part of this Act limits or affects this section or any other enactment that provides for the dissolution or liquidation of societies.
+(1) Nothing in the foregoing provisions of this Part limits or affects this section or any other enactment that provides for the dissolution or liquidation of societies.
 
-(2) A society may be put into liquidation by the appointment by the Court as liquidator of a named person or an Official Assignee for a named district.
+(2) A society may be put into liquidation by the appointment by the court as liquidator of a named person or an Official Assignee for a named district.
 
-(3) An application for the appointment of a liquidator under subsection [(2)](#DLM372363) may be made by—
+(3) An application for the appointment of a liquidator under subsection (2) may be made by—
 
 - (a) a member authorised by special resolution to make the application:
 - (b) a judgment creditor for a sum exceeding $100:
-- (c) the FMAin the exercise of any power conferred by this Act.
+- (c) the FMA in the exercise of any power conferred by this Act.
 
-(4) Subject to the provisions of this Act and of any regulations made under this Act, a society shall be deemed for the purposes of any liquidation under this section to be a company, and the provisions of Parts [16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-companies-act-1993.md#DLM322825) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) relating to the liquidation of companies, so far as they are applicable and with the necessary modifications, shall apply accordingly.
+(4) Subject to the provisions of this Act and of any regulations made under this Act, a society shall be deemed for the purposes of any liquidation under this section to be a company, and the provisions of [Parts 16](../1993/105-companies-act-1993.md#DLM321666) and [17](../1993/105-companies-act-1993.md#DLM322825) of the Companies Act 1993 relating to the liquidation of companies, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
-(5) Where in the exercise of any power conferred by this Act the FMA makes an application under this section, the Court may, if it thinks fit, having regard to the interests of those members of the society (if any) who were not responsible for the relevant default, and to all the other circumstances, refuse to make an order appointing a liquidator, and may make its refusal subject to any conditions.
+(5) Where in the exercise of any power conferred by this Act the FMA makes an application under this section, the court may, if it thinks fit, having regard to the interests of those members of the society (if any) who were not responsible for the relevant default, and to all the other circumstances, refuse to make an order appointing a liquidator, and may make its refusal subject to any conditions.
 
-(6) The conditions that the Court may impose under subsection [(5)](#DLM372363) may include conditions for ensuring—
+(6) The conditions that the court may impose under subsection (5) may include conditions for ensuring—
 
-- (a) that the society be dissolved under section [114](#DLM372358) or section [115](#DLM372359); or
-- (b) that the society unite under section [32](#DLM371645) with another society, or that it transfer its engagements to another society under section [33](#DLM371647)—
+- (a) that the society be dissolved under [section 114](#DLM372358) or [section 115](#DLM372359); or
+- (b) that the society unite under [section 32](#DLM371645) with another society, or that it transfer its engagements to another society under [section 33](#DLM371647)—
 
 and may also include conditions for ensuring that the relevant default be made good, and that the costs of the proceedings on the application be met by the person or persons responsible for that default.
 
 (7) In this section, the expression **the relevant default**, in relation to an application for the appointment of a liquidator, means the default that was the occasion of the application being made.
 
-1908 No 18 s 33(1)(d); Building Societies Act 1894, s 8 (UK); Building Societies Act 1962, s 103 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 118: substituted, on 1 July 1994, by [section 8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 118: replaced, on 1 July 1994, by [section 8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) of the Building Societies Amendment Act 1993 (1993 No 111).
 - Section 118(3)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 118(5): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -3203,11 +3298,9 @@ and may also include conditions for ensuring that the relevant default be made g
 
 Where a society is being dissolved or is in liquidation, a member to whom an advance has been made under a mortgage or other security, or under the rules of the society, shall not be liable to pay the amount payable thereunder except at the time or times and subject to the conditions set out in the mortgage or other security, or in the rules, as the case may be.
 
-Building Societies Act 1962, s 104 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Sections 118, 119, and 120 were substituted, as from 1 July 1994, by section [8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) Building Societies Amendment Act 1993 (1993 No 111). *See* section [9](../1993/111-building-societies-amendment-act-1993.md#DLM327423) of that Act for the transitional provisions applying to the winding up of societies.
+- Section 119: replaced, on 1 July 1994, by [section 8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -3221,11 +3314,9 @@ Building Societies Act 1962, s 104 (UK)
 
 (3) If a society fails to send any such notice, the society, and every officer of the society who is in default, commits an offence against this Act.
 
-1908 No 18 s 33(3); Building Societies Act 1962, s 105 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Sections 118, 119, and 120 were substituted, as from 1 July 1994, by section [8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) Building Societies Amendment Act 1993 (1993 No 111). *See* section [9](../1993/111-building-societies-amendment-act-1993.md#DLM327423) of that Act for the transitional provisions applying to the winding up of societies.
+- Section 120: replaced, on 1 July 1994, by [section 8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) of the Building Societies Amendment Act 1993 (1993 No 111).
 - Section 120(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 120(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
@@ -3235,9 +3326,9 @@ Building Societies Act 1962, s 104 (UK)
 
 #### 121 Provision as to terminating societies
 
-In relation to a terminating society, the provisions of this Part of this Act shall have effect without prejudice to the termination of the society on the happening of any event on which the society is to terminate.
+In relation to a terminating society, the provisions of this Part shall have effect without prejudice to the termination of the society on the happening of any event on which the society is to terminate.
 
-1908 No 18 s 33(1)(a); Building Societies Act 1962, s 106 (UK)
+1908 No 18 s 33(1)(a); Building Societies Act 1962 s 106 (UK)
 
 <a id="DLM1001203"></a>
 
@@ -3371,7 +3462,7 @@ A person may, on payment of the prescribed fee (if any), inspect—
 - (a) a registered document; or
 - (b) evidence of the entry of particulars of a registered document in an electronic register—
 
-must not issue from the Court without the leave of the Court and, if it does, it must have a statement attached to it that it is issued with the leave of the Court.
+must not issue from the court without the leave of the court and, if it does, it must have a statement attached to it that it is issued with the leave of the court.
 
 <details><summary>Amendment history</summary>
 
@@ -3403,7 +3494,7 @@ must not issue from the Court without the leave of the Court and, if it does, it
 
 <details><summary>Amendment history</summary>
 
-- Section 122 was repealed, as from 1 September 1987, by section [28](../1987/175-building-societies-amendment-act-1987.md#DLM123692) Building Societies Amendment Act 1987 (1987 No 175)
+- Section 122: repealed, on 1 September 1987, by [section 28](../1987/175-building-societies-amendment-act-1987.md#DLM123692) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3416,42 +3507,42 @@ must not issue from the Court without the leave of the Court and, if it does, it
 (1) The Registrar or any person authorised by the Registrar may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of the Registrar's rights or powers under this Act, or of detecting offences against this Act,—
 
 - (a) require a society or any officer of a society to produce for inspection any registers, records, accounts, books, or papers that are kept by the society; and
-- (b) in any case where the Registrar or the person authorised by the Registrar considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph [(a)](#DLM372374) of this subsection, or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any Government Department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
+- (b) in any case where the Registrar or the person authorised by the Registrar considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph (a), or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any government department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
 - (c) inspect and make records of any such registers, records, accounts, books, or papers; and
 - (d) for the purpose of making records thereof, take possession of and remove from the premises where they are kept, for such period of time as is reasonable in the circumstances, any such registers, records, accounts, books, or papers.
 
-(2) Nothing in subsection [(1)](#DLM372374) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+(2) Nothing in subsection (1) limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
-(3) Subsection [(1)](#DLM372374) shall apply also in relation to any registers, records, accounts, books, or papers of a person carrying on the business of banking so far as they relate to the society's affairs.
+(3) Subsection (1) shall apply also in relation to any registers, records, accounts, books, or papers of a person carrying on the business of banking so far as they relate to the society's affairs.
 
-(4) A person who has made an inspection under subsection [(1)](#DLM372374) shall give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as may require such records or information, namely:
+(4) A person who has made an inspection under subsection (1) shall give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as may require such records or information, namely:
 
 - (a) the Registrar:
 - (b) a Deputy Registrar.
 
-(5) A person who has made an inspection under subsection [(1)](#DLM372374) shall, upon being directed to do so by a person for the time being holding the office of Registrar or Deputy Registrar, give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as that Registrar or Deputy Registrar specifies, namely:
+(5) A person who has made an inspection under subsection (1) shall, upon being directed to do so by a person for the time being holding the office of Registrar or Deputy Registrar, give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as that Registrar or Deputy Registrar specifies, namely:
 
 - (a) the Minister:
 - (b) the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
 - (c) any person authorised by that Registrar or Deputy Registrar to receive such records or information.
 
-(6) The Minister or the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act may, by written notice to that person, require a person for the time being holding the office of Registrar or Deputy Registrar to give a direction under subsection [(5)](#DLM372374); and that person shall comply with any such requirement.
+(6) The Minister or the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act may, by written notice to that person, require a person for the time being holding the office of Registrar or Deputy Registrar to give a direction under subsection (5); and that person shall comply with any such requirement.
 
-(7) If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection [(1)](#DLM372374), any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable to a fine not exceeding $1,000.
+(7) If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable to a fine not exceeding $1,000.
 
-(8) If any officer of a society or other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection [(1)](#DLM372374), any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required that officer or person to produce, that officer or person commits an offence and shall be liable to a fine not exceeding $1,000.
+(8) If any officer of a society or other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required that officer or person to produce, that officer or person commits an offence and shall be liable to a fine not exceeding $1,000.
 
-(9) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection [(1)](#DLM372374), while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable to a fine not exceeding $1,000.
+(9) Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable to a fine not exceeding $1,000.
 
 (10) Nothing in this section limits or affects legal professional privilege.
 
 <details><summary>Amendment history</summary>
 
-- Sections 122A to 122D were inserted, as from 1 September 1987, by section [29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) Building Societies Amendment Act 1987 (1987 No 175).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 122A: inserted, on 1 September 1987, by [section 29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122A(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 122A(4)(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Subsection (5)(b) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Subsection (6) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A(5)(b): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A(6): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -3459,13 +3550,13 @@ must not issue from the Court without the leave of the Court and, if it does, it
 
 #### 122B Registrar may refuse to disclose information relating to inspection
 
-(1) Notwithstanding anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), but subject to subsections [(4)](#DLM372374) and [(5)](#DLM372374) of section 122A, any person who makes an inspection under section [122A(1)](#DLM372374), and any person to whom that person has, pursuant to subsection [(4)](#DLM372374) or subsection [(5)](#DLM372374) of section 122A or otherwise, given, divulged, or communicated any information that the first-mentioned person has acquired as a result of that inspection, may refuse to disclose any such information to any other person until the purpose for which that inspection is carried out has been satisfied.
+(1) Notwithstanding anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), but subject to subsections (4) and (5) of [section 122A](#DLM372374), any person who makes an inspection under section 122A(1), and any person to whom that person has, pursuant to subsection (4) or subsection (5) of section 122A or otherwise, given, divulged, or communicated any information that the first-mentioned person has acquired as a result of that inspection, may refuse to disclose any such information to any other person until the purpose for which that inspection is carried out has been satisfied.
 
-(2) Notwithstanding anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), where any person requests the Registrar or any person referred to in subsection [(4)(a)](#DLM372374) or [(b)](#DLM372374) or subsection [(5)(a)](#DLM372374) or [(b)](#DLM372374) of section 122A to disclose whether an inspection under section [122A(1)](#DLM372374) is being, or is proposed to be, or has been carried out, the Registrar or, as the case may require, that person shall not be required to disclose that information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) unless the disclosure of that information would not be likely to prejudice the commercial position of any society or other person, and there is no other good reason for withholding that information under that Act.
+(2) Notwithstanding anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), where any person requests the Registrar or any person referred to in subsection (4)(a) or (b) or subsection (5)(a) or (b) of [section 122A](#DLM372374) to disclose whether an inspection under section 122A(1) is being, or is proposed to be, or has been carried out, the Registrar or, as the case may require, that person shall not be required to disclose that information under the Official Information Act 1982 unless the disclosure of that information would not be likely to prejudice the commercial position of any society or other person, and there is no other good reason for withholding that information under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Sections 122A to 122D were inserted, as from 1 September 1987, by section [29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122B: inserted, on 1 September 1987, by [section 29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3473,13 +3564,13 @@ must not issue from the Court without the leave of the Court and, if it does, it
 
 #### 122C Appeals from decisions under section 122B
 
-(1) Any person who is aggrieved by the refusal of any person to disclose any information under section [122B](#DLM372379) may appeal to the Court within 21 days after being notified of that refusal, or within such further time as the Court may allow.
+(1) Any person who is aggrieved by the refusal of any person to disclose any information under [section 122B](#DLM372379) may appeal to the court within 21 days after being notified of that refusal, or within such further time as the court may allow.
 
-(2) On hearing the appeal, the Court may confirm the refusal, or give such directions or make such determination in the matter as the Court thinks fit.
+(2) On hearing the appeal, the court may confirm the refusal, or give such directions or make such determination in the matter as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Sections 122A to 122D were inserted, as from 1 September 1987, by section [29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122C: inserted, on 1 September 1987, by [section 29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3491,7 +3582,7 @@ must not issue from the Court without the leave of the Court and, if it does, it
 
 (2) The FMA may at any time by notice in writing to a company into which a terminating society has become converted that conducts ballots for the purpose of determining entitlement to loans call upon the company to supply the FMA with a certificate from an actuary, approved for the purposes of this section by the Minister, certifying that every person entitled to participate in any ballot conducted for that purpose, if that person complies with any terms and conditions to which that entitlement is subject, has a reasonable prospect of receiving appropriations within not more than 30 years from the date of the formation of the terminating group of the society that has become so converted in which that person's share or shares were originally issued.
 
-(3) If the society or the company, as the case may be, fails to supply the certificate within one month after the date of the notice, or within such further time as the FMA may in the FMA's discretion allow, the FMA shall, by a further notice to the society or the company, call upon the society or the company so to amend its rules within 3 months after the date of the further notice as to enable such a certificate to be given.
+(3) If the society or the company, as the case may be, fails to supply the certificate within 1 month after the date of the notice, or within such further time as the FMA may in the FMA's discretion allow, the FMA shall, by a further notice to the society or the company, call upon the society or the company so to amend its rules within 3 months after the date of the further notice as to enable such a certificate to be given.
 
 (4) If a society or the company, as the case may be, fails to comply with a further notice under subsection (3) and to supply the certificate within the said period of 3 months, the FMA may,—
 
@@ -3505,7 +3596,7 @@ must not issue from the Court without the leave of the Court and, if it does, it
 - Section 122D(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 122D(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 122D(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 122D(4): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122D(4): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122D(4): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -3520,15 +3611,15 @@ must not issue from the Court without the leave of the Court and, if it does, it
 - (b) call a special meeting of the society; or
 - (c) either on the same or on different occasions, both appoint such an inspector and call such a meeting.
 
-(2) For the purposes of subsection [(1)](#DLM372386), the requisite number of members is—
+(2) For the purposes of subsection (1), the requisite number of members is—
 
-- (a) one hundred in the case of a society that has more than 1,000 members; and
+- (a) 100 in the case of a society that has more than 1 000 members; and
 - (b) one-tenth of the whole number of members in the case of any other society.
 
 (3) Where such an application is made by the requisite number of members, the following provisions shall apply:
 
 - (a) the application shall be supported by such evidence as the FMA may direct for the purpose of showing that the applicants have good reason for requiring an inspection or a special meeting, as the case may be, and that they are not actuated by malicious motives in making the application:
-- (b) such notice of the application shall be given to the society by the applicants or one or more of them as the FMA may direct:
+- (b) such notice of the application shall be given to the society by the applicants or 1 or more of them as the FMA may direct:
 - (c) the FMA shall require the applicants to give security for the costs of the proposed inspection or meeting before the inspector is appointed or the meeting is called:
 - (d) all expenses of and incidental to the inspection or meeting shall be defrayed by the applicants, or out of the funds of the society, or by the members or officers or former members or officers of the society, in such proportions as the FMA may direct.
 
@@ -3549,7 +3640,7 @@ must not issue from the Court without the leave of the Court and, if it does, it
 
 (7) If a society fails to allow an inspector appointed under this section to do anything that he is authorised to do thereunder, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 110 (UK)
+Building Societies Act 1962 s 110 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -3558,8 +3649,8 @@ Building Societies Act 1962, s 110 (UK)
 - Section 123(3)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 123(3)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 123(3)(d): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 123(4): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 123(6): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 123(4): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 123(6): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 123(6A): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -3585,13 +3676,14 @@ Building Societies Act 1962, s 110 (UK)
 
 (6) The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section and must register the cancellation, suspension, or extension of a suspension.
 
-(7) Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the Court or Judge, if it or he thinks fit just to do so, may set aside the cancellation or suspension.
+(7) Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the court or Judge, if it or he thinks fit just to do so, may set aside the cancellation or suspension.
 
-Building Societies Act 1962, s 113 (UK)
+Building Societies Act 1962 s 113 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 124(6): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 124(7): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -3599,44 +3691,44 @@ Building Societies Act 1962, s 113 (UK)
 
 #### 125 Cancellation of registration at request of society
 
-Without prejudice to section [124](#DLM372387), the Registrar may, if he thinks fit, cancel the registration of a society at the society's request, evidenced in such manner as the Registrar may direct.
+Without prejudice to [section 124](#DLM372387), the Registrar may, if he thinks fit, cancel the registration of a society at the society's request, evidenced in such manner as the Registrar may direct.
 
-Building Societies Act 1962, s 114 (UK)
+Building Societies Act 1962 s 114 (UK)
 
 <a id="DLM372389"></a>
 
 #### 126 Effect of cancellation or suspension of registration
 
-(1) Subject to the provisions of this section and to the right of appeal under section [124](#DLM372387), where the registration of a society is cancelled or suspended under that section, or is cancelled under section [125](#DLM372388), the society shall, as from the time of the cancellation or suspension and, in the case of a suspension, so long as the suspension continues, cease to enjoy the privileges of a society under this Act.
+(1) Subject to the provisions of this section and to the right of appeal under [section 124](#DLM372387), where the registration of a society is cancelled or suspended under that section, or is cancelled under [section 125](#DLM372388), the society shall, as from the time of the cancellation or suspension and, in the case of a suspension, so long as the suspension continues, cease to enjoy the privileges of a society under this Act.
 
 (2) This section shall have effect in relation to a society without prejudice to any liability actually incurred by it; and any such liability may be enforced against it as if the cancellation or suspension had not taken place.
 
-Building Societies Act 1962, s 115 (U K)
+Building Societies Act 1962 s 115 (UK)
 
 <a id="DLM372390"></a>
 
 #### 127 Provisions as to shares held jointly
 
-(1) This section shall have effect where shares in a society are held by two or more persons jointly; and in this section seniority of joint holders shall be determined by the order in which the names stand in the register of members and the expression **first named joint holder**, in relation to any shares so held, means such one of the joint holders as is named first in the society's books.
+(1) This section shall have effect where shares in a society are held by 2 or more persons jointly; and in this section seniority of joint holders shall be determined by the order in which the names stand in the register of members and the expression **first named joint holder**, in relation to any shares so held, means such one of the joint holders as is named first in the society's books.
 
 (2) The joint holders of any shares shall be entitled to choose the order in which they are named in the society's books.
 
-(3) Subject to subsection [(4)](#DLM372390), except where the society's rules otherwise provide, any notice or other document may be given or sent by the society to the joint holders by being given or sent to the first named joint holder.
+(3) Subject to subsection (4), except where the society's rules otherwise provide, any notice or other document may be given or sent by the society to the joint holders by being given or sent to the first named joint holder.
 
-(4) Nothing in subsection [(3)](#DLM372390) shall prevent any of the joint holders from exercising the right under this Act of a member of a society to obtain from it on demand a copy of the balance sheet.
+(4) Nothing in subsection (3) shall prevent any of the joint holders from exercising the right under this Act of a member of a society to obtain from it on demand a copy of the statement of financial position.
 
 (5) Except where the society's rules otherwise provide, the vote of the senior who tenders a vote at a meeting of the society whether in person or by proxy shall be accepted to the exclusion of the votes of the other joint holders.
 
-(6) For the purposes of section [115](#DLM372359), the shares shall be treated as being held by the first named joint holder alone; and accordingly a person who is a member of the society by reason only of being a joint holder of those shares, other than the first named joint holder, shall not be regarded as a member of the society for the purposes of that section.
+(6) For the purposes of [section 115](#DLM372359), the shares shall be treated as being held by the first named joint holder alone; and accordingly a person who is a member of the society by reason only of being a joint holder of those shares, other than the first named joint holder, shall not be regarded as a member of the society for the purposes of that section.
 
-(7) The first named joint holder, but none of the other joint holders, shall have the right to join in making an application under section [123](#DLM372386); and any reference in that section to the total membership of a society shall be construed accordingly.
+(7) The first named joint holder, but none of the other joint holders, shall have the right to join in making an application under [section 123](#DLM372386); and any reference in that section to the total membership of a society shall be construed accordingly.
 
-(8) In the register to be maintained under section [74](#DLM372003), it shall not be necessary to enter the name and address of a person who is one of the joint holders, other than the first named joint holder, by reason only that that person is a joint holder of those shares; and if that person's name and address are entered in the register in respect of those shares the entry shall indicate that that person is a joint holder who is not the first named joint holder.
+(8) In the register to be maintained under [section 74](#DLM372003), it shall not be necessary to enter the name and address of a person who is one of the joint holders, other than the first named joint holder, by reason only that that person is a joint holder of those shares; and if that person's name and address are entered in the register in respect of those shares the entry shall indicate that that person is a joint holder who is not the first named joint holder.
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (3) proviso was amended, as from 27 November 1970, by section [9](../1970/117-building-societies-amendment-act-1970.md#DLM395784) Building Societies Amendment Act 1970 (1970 No 117) by omitting the words “or of the annual return”.
-- Section 127 was substituted, as from 1 September 1987, by section [30](../1987/175-building-societies-amendment-act-1987.md#DLM123694) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 127: replaced, on 1 September 1987, by [section 30](../1987/175-building-societies-amendment-act-1987.md#DLM123694) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 127(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -3646,7 +3738,7 @@ Building Societies Act 1962, s 115 (U K)
 
 <details><summary>Amendment history</summary>
 
-- Section 128 was repealed, as from 1 September 1987, by section [31](../1987/175-building-societies-amendment-act-1987.md#DLM123695) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 128: repealed, on 1 September 1987, by [section 31](../1987/175-building-societies-amendment-act-1987.md#DLM123695) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3662,7 +3754,7 @@ Building Societies Act 1962, s 115 (U K)
 
 (3) Any printed document purporting to be a copy of the rules of a society, and certified by the secretary or other officer of the society to be a true copy of its rules as registered, shall be received in evidence and shall, in the absence of any evidence to the contrary, be deemed to be a true copy of the rules.
 
-1908 No 18 s 22; Building Societies Act 1962, s 121 (UK)
+1908 No 18 s 22; Building Societies Act 1962 s 121 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -3680,17 +3772,17 @@ Building Societies Act 1962, s 115 (U K)
 
 (2) Where any such register, record, or book of account is not kept by making records in a bound book but is kept by some other means, adequate precautions shall be taken for guarding against falsification and for facilitating its discovery.
 
-(3) Where default is made in complying with subsection [(2)](#DLM372397), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
+(3) Where default is made in complying with subsection (2), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
-Building Societies Act 1962, s 122 (UK)
+Building Societies Act 1962 s 122 (UK)
 
 <a id="DLM372398"></a>
 
-#### 131
+#### 131 Exemptions from stamp duties
 
 <details><summary>Amendment history</summary>
 
-- Section 131 was repealed by section 2 of the Stamp Duties Amendment Act 1968.
+- Section 131: repealed, on 1 October 1968, by section 2 of the Stamp Duties Amendment Act 1968 (1968 No 6).
 
 </details>
 
@@ -3698,39 +3790,39 @@ Building Societies Act 1962, s 122 (UK)
 
 <a id="DLM372500"></a>
 
-#### 132 Offences in relation to property of Societies
+#### 132 Offences in relation to property of societies
 
 (1) Every person commits an offence who—
 
 - (a) by false representation or imposition obtains possession of any money, securities, books, papers, or other effects of a society; or
 - (b) having any of the same in his possession, withholds or misapplies them, or wilfully applies any part of them to purposes other than those authorised by the society's rules or by this Act.
 
-(2) Every person who commits an offence against this section shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000, or to both.
+(2) Every person who commits an offence against this section shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds, or to both.
 
-(3) The Court by which any person is convicted of an offence against this section may order him to deliver up or repay to the society any money, securities, books, papers, or other effects in respect of which he is so convicted.
+(3) The court by which any person is convicted of an offence against this section may order him to deliver up or repay to the society any money, securities, books, papers, or other effects in respect of which he is so convicted.
 
 (4) An information in respect of an offence against this section may not be laid by a member of the society, unless he is authorised to do so by the society or the board of directors or the Registrar.
 
-1908 No 18 s 32; Building Societies Act 1962, s 111 (UK)
+1908 No 18 s 32; Building Societies Act 1962 s 111 (UK)
 
 <a id="DLM372501"></a>
 
 #### 133 False statements in documents
 
-(1) If any person wilfully makes, or orders or allows to be made, any false statement in any document to which this section applies, or by erasure, omission, or otherwise wilfully falsifies any such document, he commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $1,000 or to both.
+(1) If any person wilfully makes, or orders or allows to be made, any false statement in any document to which this section applies, or by erasure, omission, or otherwise wilfully falsifies any such document, he commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding 500 pounds or to both.
 
 (2) This section applies—
 
 - (a) to any document sent to the Registrar under or pursuant to this Act; and
-- (b) to any document consisting of a statement issued by a society pursuant to subsection [(1)](#DLM371649) of section 34.
+- (b) to any document consisting of a statement issued by a society pursuant to subsection (1) of [section 34](#DLM371649).
 
-1908 No 18 s 49(1)(c); Building Societies Act 1962, s 112 (UK)
+1908 No 18 s 49(1)(c); Building Societies Act 1962 s 112 (UK)
 
 <a id="DLM372502"></a>
 
 #### 134 Summary jurisdiction in respect of indictable offences
 
-Part [2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of Schedule 1 to the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) is hereby amended in the manner indicated in Schedule [5](#DLM372534) to this Act.
+[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of Schedule 1 of the Summary Proceedings Act 1957 is hereby amended in the manner indicated in [Schedule 5](#DLM372534).
 
 <a id="DLM372503"></a>
 
@@ -3738,15 +3830,15 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of Schedule 1 to 
 
 (1) Except where this Act otherwise provides, every offence against this Act, or against any regulations made under this Act, shall be punishable on summary conviction.
 
-(2) Notwithstanding anything in section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information laid by the Registrar in respect of any offence against this Act to which that section applies may, subject to subsection [(3)](#DLM372503), be laid at any time within 2 years beginning from the date on which evidence, sufficient in the opinion of the Registrar to justify a prosecution for the offence, comes to his knowledge.
+(2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information laid by the Registrar in respect of any offence against this Act to which that section applies may, subject to subsection (3), be laid at any time within 2 years beginning from the date on which evidence, sufficient in the opinion of the Registrar to justify a prosecution for the offence, comes to his knowledge.
 
-(3) Nothing in subsection [(2)](#DLM372503) shall authorise the laying of an information in respect of any such offence at a time more than 3 years after the date on which the offence was committed.
+(3) Nothing in subsection (2) shall authorise the laying of an information in respect of any such offence at a time more than 3 years after the date on which the offence was committed.
 
-Building Societies Act 1962, s 120 (UK)
+Building Societies Act 1962 s 120 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 22 December 1980, section [18](../1980/92-building-societies-amendment-act-1980.md#DLM39720) Building Societies Amendment Act 1980 by substituting the expression “2 years” for the words “one year”.
+- Section 135(2): amended, on 22 December 1980, by [section 18](../1980/92-building-societies-amendment-act-1980.md#DLM39720) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
@@ -3754,7 +3846,7 @@ Building Societies Act 1962, s 120 (UK)
 
 #### 136 General penalty for offences
 
-Every society or person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding $1,000.
+Every society or person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding 500 pounds.
 
 <a id="DLM372506"></a>
 
@@ -3764,8 +3856,8 @@ Every society or person who commits an offence against this Act, or against any 
 
 - (a) prescribing the forms of, and the particulars to be included in, applications, notices, certificates, returns, reports, or other documents made or issued under or for the purposes of this Act (and those regulations may require the inclusion in, or attachment to, forms of specified information or documents and forms to be signed by specified persons), and prescribing requirements, not inconsistent with this Act, with which those documents must comply:
 - (aa) prescribing the financial statements to be prepared by a society, and prescribing the forms of, and the information and particulars to be included in, such financial statements:
-- (ab) prescribing the manner in which any financial statements required under section [92](#DLM372042) are to be published or distributed:
-- (ac) prescribing requirements for the auditing of any financial statements required under section [92](#DLM372042), and conferring on the auditors such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of auditing those statements:
+- (ab) prescribing the manner in which any financial statements required under [section 92](#DLM372042) are to be published or distributed:
+- (ac) prescribing requirements for the auditing of any financial statements required under [section 92](#DLM372042), and conferring on the auditors such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of auditing those statements:
 - (b) prescribing the procedure to be followed in respect of applications to and proceedings before the Registrar:
 - (c) prescribing fees to be paid to the Registrar in respect of the registration of rules, alterations in rules, and other documents and matters under this Act, the issue of certificates and other documents, search or inspection of the register, and the exercise by the Registrar of any of his functions under this Act:
 - (ca) regulating bonus ballots and bonus balloting shares:
@@ -3778,16 +3870,18 @@ Every society or person who commits an offence against this Act, or against any 
 
 (3) Any fee payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Crown.
 
-1908 No 18 s 51; Building Societies Act 1962, s 123 (UK)
+1908 No 18 s 51; Building Societies Act 1962 s 123 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 137(1)(a): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Paragraphs (aa), (ab), and (ac) were inserted by section [32](../1987/175-building-societies-amendment-act-1987.md#DLM123696) Building Societies Amendment Act 1987 (1987 No 175).
-- Paragraph (ca) was inserted by section [19](../1980/92-building-societies-amendment-act-1980.md#DLM39721) Building Societies Amendment Act 1980. *See* [Building Societies Regulations 1989](../../../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md#DLM128302) (SR 1989/33).
+- Section 137(1)(aa): inserted, on 1 September 1987, by [section 32](../1987/175-building-societies-amendment-act-1987.md#DLM123696) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 137(1)(ab): inserted, on 1 September 1987, by [section 32](../1987/175-building-societies-amendment-act-1987.md#DLM123696) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 137(1)(ac): inserted, on 1 September 1987, by [section 32](../1987/175-building-societies-amendment-act-1987.md#DLM123696) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 137(1)(c): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 137(2): added, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 137(3): added, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(1)(ca): inserted, on 22 December 1980, by [section 19](../1980/92-building-societies-amendment-act-1980.md#DLM39721) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 137(2): inserted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(3): inserted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -3805,13 +3899,13 @@ Every society or person who commits an offence against this Act, or against any 
 
 #### 139 Repeals, consequential amendments, and savings
 
-(1) The enactments specified in Schedule [6](#DLM372535) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 6](#DLM372535) are hereby repealed.
 
-(2) The amendments specified in this subsection have been incorporated in the reprint of s [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md) of the [National Expenditure Adjustment Act 1932](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md).
+(2) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md).*
 
-(3) The amendments specified in this subsection have been incorporated in the reprint of s [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md) of the [National Expenditure Adjustment Amendment Act 1932](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md).
+(3) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md).*
 
-(4) The amendment specified in this subsection has been incorporated in the reprint of s [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+(4) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).*
 
 (5) Every reference in any enactment or document to the Registrar of Building Societies under the Building Societies Act 1908, or to any District Registrar or Assistant Registrar of Building Societies under that Act shall hereafter, unless the context otherwise requires, be read as a reference to the Registrar of Building Societies under this Act.
 
@@ -3823,12 +3917,13 @@ Every society or person who commits an offence against this Act, or against any 
 
 (9) *\[Repealed\]*
 
-Building Societies Act 1962, s 132(2) (UK)
+Building Societies Act 1962 s 132(2) (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 139(6): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Subsections (8) and (9) were repealed, as from 1 September 1987, by section [33](../1987/175-building-societies-amendment-act-1987.md#DLM123697) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 139(8): repealed, on 1 September 1987, by [section 33](../1987/175-building-societies-amendment-act-1987.md#DLM123697) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 139(9): repealed, on 1 September 1987, by [section 33](../1987/175-building-societies-amendment-act-1987.md#DLM123697) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3836,11 +3931,11 @@ Building Societies Act 1962, s 132(2) (UK)
 
 ## Schedule 1 Standard rules for meetings
 
-Section [17(7)](#DLM371389)
+[s 17(7)](#DLM371389)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was repealed, as from 1 September 1987, pursuant to section [34](../1987/175-building-societies-amendment-act-1987.md#DLM123698) Building Socieites Act 1987 (1987 No 175).
+- Schedule 1: repealed, on 1 September 1987, by [section 34](../1987/175-building-societies-amendment-act-1987.md#DLM123698) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3848,7 +3943,7 @@ Section [17(7)](#DLM371389)
 
 ## Schedule 2 Requirements relating to founders' and directors' shares
 
-Sections [29(1)](#DLM371632), [(4)](#DLM371632), [70(3)(a)](#DLM371792), [71(5)](#DLM371795)
+[ss 29(1), (4)](#DLM371632), [70(3)(a)](#DLM371792), [71(5)](#DLM371795)
 
 <a id="DLM372515"></a>
 
@@ -3856,12 +3951,12 @@ Sections [29(1)](#DLM371632), [(4)](#DLM371632), [70(3)(a)](#DLM371792), [71(5)]
 
 In this Schedule—
 
-**The relevant period of 5 years** means—
+**the relevant period of 5 years** means—
 
-- (a) where the relevant shares are issued in compliance with subsection [(1)](#DLM371632) of section 29, the period of 5 years beginning with the date on which a certificate is issued by the Registrar under that subsection; and
-- (b) where the relevant shares are issued in compliance with section [70](#DLM371792), the period of 5 years beginning with the date of the service on the society of a notice under that section:
+- (a) where the relevant shares are issued in compliance with subsection (1) of [section 29](#DLM371632), the period of 5 years beginning with the date on which a certificate is issued by the Registrar under that subsection; and
+- (b) where the relevant shares are issued in compliance with [section 70](#DLM371792), the period of 5 years beginning with the date of the service on the society of a notice under that section:
 
-**The relevant shares** means shares issued by a society in compliance with subsection [(1)](#DLM371632) of section 29 or section [70](#DLM371792).
+**the relevant shares** means shares issued by a society in compliance with subsection (1) of [section 29](#DLM371632) or [section 70](#DLM371792).
 
 <a id="DLM372520"></a>
 
@@ -3875,7 +3970,7 @@ Neither at the time when the relevant shares are issued, nor at any other time b
 
 Until the end of the relevant period of 5 years, the society shall not give effect to or recognise any transfer of the relevant shares by the person to whom they were issued, and the terms attaching to those shares shall so provide:
 
-Provided that this clause shall not prevent the society from giving effect to any transmission of those shares by operation of law.
+provided that this clause shall not prevent the society from giving effect to any transmission of those shares by operation of law.
 
 <a id="DLM372522"></a>
 
@@ -3885,29 +3980,29 @@ Until the end of the relevant period of 5 years, and so long as the society is n
 
 <a id="DLM372523"></a>
 
-#### 5
+#### 5(1)
 
-(1) If at any time before the end of the relevant period of 5 years there is a failure to comply with clauses 2 to 4 of this Schedule in relation to any of the relevant shares, the Registrar may, subject to the succeeding provisions of this Schedule, apply to the Court for the appointment of a liquidator under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+If at any time before the end of the relevant period of 5 years there is a failure to comply with clauses 2 to 4 of this schedule in relation to any of the relevant shares, the Registrar may, subject to the succeeding provisions of this Schedule, apply to the court for the appointment of a liquidator under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993.
 
-(2) Not less than one month before making the application, the Registrar shall send to the society notice of his or her decision, and may, if he or she thinks fit, afford to the society an opportunity of submitting, as an alternative to the liquidation of the society under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), proposals for—
+(2) Not less than 1 month before making the application, the Registrar shall send to the society notice of his or her decision, and may, if he or she thinks fit, afford to the society an opportunity of submitting, as an alternative to the liquidation of the society under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), proposals for—
 
-- (a) dissolving the society in one of the ways mentioned in sections [114](#DLM372358) and [115](#DLM372359); or
-- (b) uniting the society under section [32](#DLM371645) with another society, or transferring its engagements to another society under section [33](#DLM371647);—
+- (a) dissolving the society in one of the ways mentioned in [sections 114](#DLM372358) and [115](#DLM372359) of this Act; or
+- (b) uniting the society under [section 32](#DLM371645) of this Act with another society, or transferring its engagements to another society under [section 33](#DLM371647) of this Act;—
 
 and the Registrar may, having regard to the proposals, postpone his or her decision to make the application.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(1) was amended by section [10(1)](../1993/111-building-societies-amendment-act-1993.md#DLM327424) Building Societies Amendment Act 1993 (1993 No 111) by substituting the words “apply to the Court for the appointment of a liquidator under Part 16 of the Companies Act 1993” for the words “present a petition for the winding up of the society under the Companies Act 1955”.
-- Clause 5(2) was substituted by section [10(2)](../1993/111-building-societies-amendment-act-1993.md#DLM327424) Building Societies Amendment Act 1993 (1993 No 111).
+- Schedule 2 clause 5(1): amended, on 1 July 1994, by [section 10(1)](../1993/111-building-societies-amendment-act-1993.md#DLM327424) of the Building Societies Amendment Act 1993 (1993 No 111).
+- Schedule 2 clause 5(2): replaced, on 1 July 1994, by [section 10(2)](../1993/111-building-societies-amendment-act-1993.md#DLM327424) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
 <a id="DLM372526"></a>
 
-#### 6
+#### 6(1)
 
-(1) Until the end of the relevant period of 5 years, the society shall not, without the consent of the Registrar, unite with another society under section [32](#DLM371645), or transfer its engagements to another society under section [33](#DLM371647), unless the other society (or, in the case of a union with 2 or more societies, one of those societies) has been incorporated for more than 5 years and has assets which exceed $200,000 in value.
+Until the end of the relevant period of 5 years, the society shall not, without the consent of the Registrar, unite with another society under [section 32](#DLM371645), or transfer its engagements to another society under [section 33](#DLM371647), unless the other society (or, in the case of a union with 2 or more societies, one of those societies) has been incorporated for more than 5 years and has assets which exceed 100,000 pounds in value.
 
 (2) In giving his consent under this clause—
 
@@ -3916,13 +4011,13 @@ and the Registrar may, having regard to the proposals, postpone his or her decis
 
 the Registrar may attach to his consent conditions that are in his opinion equivalent to the conditions that under the foregoing provisions of this Schedule attach to the relevant shares.
 
-(3) If at any time during the remainder of the relevant period of 5 years any conditions attached by virtue of subclause [(2)](#DLM372526) of this clause are broken, the Registrar may apply to the Court for the appointment of a liquidator under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of the society formed on the union, or of the society to which the engagements are transferred, as the case may be.
+(3) If at any time during the remainder of the relevant period of 5 years any conditions attached by virtue of subclause (2) are broken, the Registrar may apply to the court for the appointment of a liquidator under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) of the society formed on the union, or of the society to which the engagements are transferred, as the case may be.
 
-Building Societies Act 1962, First Schedule (UK)
+Building Societies Act 1962 First Schedule (UK)
 
 <details><summary>Amendment history</summary>
 
-- Clause 6(3) was amended by section [10(3)](../1993/111-building-societies-amendment-act-1993.md#DLM327424) Building Societies Amendment Act 1993 (1993 No 111) by substituting the words “apply to the Court for the appointment of a liquidator under the Companies Act 1993” for the words “present a petition for the winding up under the Companies Act 1955”.
+- Schedule 2 clause 6(3): amended, on 1 July 1994, by [section 10(3)](../1993/111-building-societies-amendment-act-1993.md#DLM327424) of the Building Societies Amendment Act 1993 (1993 No 111).
 
 </details>
 
@@ -3930,13 +4025,11 @@ Building Societies Act 1962, First Schedule (UK)
 
 ## Schedule 3 Requirements relating to advertising
 
-Section [30(3)](#DLM371634)
+[s 30(3)](#DLM371634)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3 and heading were substituted for the original clause 3 and heading by section 11 Building Societies Amendment Act 1982.
-- Clause 3 was substituted, as from 12 December 1983, by section 2(4) Building Societies Amendment Act 1983 by substituting the words “complied with section 35(1)” for the words “been for residential purposes (within the meaning of section 35)”.
-- Schedule 3 was repealed, as from 1 September 1987, pursuant to section [35](../1987/175-building-societies-amendment-act-1987.md#DLM123699) Building Societies Act 1987 (1987 No 175).
+- Schedule 3: repealed, on 1 September 1987, by [section 35](../1987/175-building-societies-amendment-act-1987.md#DLM123699) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
@@ -3944,47 +4037,169 @@ Section [30(3)](#DLM371634)
 
 ## Schedule 4 Societies authorised to accept savings bank deposits
 
-Section [57(1)](#DLM371732)
+[s 57(1)](#DLM371732)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 was repealed, as from 1 September 1987, by section [36](../1987/175-building-societies-amendment-act-1987.md#DLM124100) Building Societies Amendment Act 1987 (1987 No 175).
+- Schedule 4: repealed, on 1 September 1987, by [section 36](../1987/175-building-societies-amendment-act-1987.md#DLM124100) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
 
 <a id="DLM372534"></a>
 
-## Schedule 5 Amendment to Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
+## Schedule 5 Amendment to Part 2 of Schedule 1 of the Summary Proceedings Act 1957
 
-Section [134](#DLM372502)
+[s 134](#DLM372502)
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
 <a id="DLM372535"></a>
 
 ## Schedule 6 Enactments repealed
 
-Section [139(1)](#DLM372510)
+[s 139(1)](#DLM372510)
 
-- 1908, No 18—The Building Societies Act 1908. (1957 Reprint, Vol 1, p 693).
-- 1930, No 40—The [Finance Act 1930 (No 2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1930/40-finance-act-no-2-1930.md): Section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1930/40-finance-act-no-2-1930.md). (1957 Reprint, Vol 1, p 716; Vol 5, p 78)
-- 1932, No 8—The [National Expenditure Adjustment Act 1932](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md): Paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md) of subsection (1) of section 51, and section [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md). (1957 Reprint, Vol 10, pp 723, 724)
-- 1932, No 30—The Finance Act 1932 (No 2): Sections 31 and 32. (1957 Reprint, Vol 1, pp 699, 717; Vol 5, p 93)
-- 1933, No 41—The [Finance Act 1933 (No 2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/41-finance-act-1933-no-2.md): Section [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/41-finance-act-1933-no-2.md). (1957 Reprint, Vol 1, pp 697, 717; Vol 5, p 98)
-- 1944, No 31—The Finance Act (No 3) 1944: Section 35. (1957 Reprint, Vol 1, p 718; Vol 5, p 132)
-- 1951, No 37—The Building Societies Amendment Act 1951. (1957 Reprint, Vol 1, p 718)
-- 1955, No 97—The Building Societies Amendment Act 1955. (1957 Reprint, Vol 1, p 719)
-- 1957, No 106—The [Finance Act 1957](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md): Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md). (1957 Reprint, Vol 1, p 719; Vol 5, p 177)
+<a id="DLM4543431"></a>
+
+#### Building Societies Act 1908 (1908 No 18) (1957 Reprint, Vol 1, p 693)
+
+<a id="DLM4543432"></a>
+
+#### Building Societies Amendment Act 1951 (1951 No 37) (1957 Reprint, Vol 1, p 718)
+
+<a id="DLM4543433"></a>
+
+#### Building Societies Amendment Act 1955 (1955 No 97) (1957 Reprint, Vol 1, p 719)
+
+<a id="DLM4543434"></a>
+
+#### Finance Act 1930 (No 2) (1930 No 40) (1957 Reprint, Vol 1, p 716; Vol 5, p 78)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1930/40-finance-act-no-2-1930.md).*
+
+<a id="DLM4543435"></a>
+
+#### Finance Act 1932 (No 2) (1932 No 30) (1957 Reprint, Vol 1, pp 699, 717; Vol 5, p 93)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4543436"></a>
+
+#### Finance Act 1933 (No 2) (1933 No 41) (1957 Reprint, Vol 1, pp 697, 717; Vol 5, p 98)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/41-finance-act-1933-no-2.md).*
+
+<a id="DLM4543437"></a>
+
+#### Finance Act (No 3) 1944 (1944 No 31) (1957 Reprint, Vol 1, p 718; Vol 5, p 132)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4543438"></a>
+
+#### Finance Act 1957 (1957 No 106) (1957 Reprint, Vol 1, p 719; Vol 5, p 177)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md).*
+
+<a id="DLM4543439"></a>
+
+#### National Expenditure Adjustment Act 1932 (1932 No 8) (1957 Reprint, Vol 10, pp 723, 724)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md).*
 
 <a id="DLM372536"></a>
 
 ## Schedule 7
 
+[ss 27A](#DLM371618), [27B(2)](#DLM371620)
+
 <details><summary>Amendment history</summary>
 
-- Schedule 7 was inserted by section 3 Building Societies Amendment Act 1974, and repealed by section [7(1)(b)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Schedule 7: repealed, on 1 April 1981, by [section 7(1)(b)](../1980/92-building-societies-amendment-act-1980.md#DLM39709) of the Building Societies Amendment Act 1980 (1980 No 92).
 
 </details>
 
-*\[Repealed\]*
+**Building Societies Amendment Act 1980**
+
+1980-12-22
+
+see section 1(2)
+
+An Act to amend the Building Societies Act 1965
+
+<a id="DLM4610001"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Building Societies Amendment Act 1980](../1980/92-building-societies-amendment-act-1980.md#DLM39498), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
+
+(2) Except as provided in sections 5(4), 7(6), and 9(2) of this Act, this Act shall come into force on the day on which it receives the Governor-General's assent.
+
+<a id="DLM4610007"></a>
+
+#### 8 Minimum subscription by founding members
+
+(1) *Amendment(s) incorporated in the [Act(s)](#DLM371632).*
+
+(2) Nothing in subsection (1) shall apply in respect of any society properly carrying on business as such at the coming into force of that subsection.
+
+**Building Societies Amendment Act 1987**
+
+1987-07-20
+
+section 1(2)
+
+An Act to amend the Building Societies Act 1965
+
+<a id="DLM4544425"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Building Societies Amendment Act 1987](../1987/175-building-societies-amendment-act-1987.md#DLM123660), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
+
+(2) This Act shall come into force on 1 September 1987.
+
+<a id="DLM4544428"></a>
+
+#### 38 References to advances
+
+Any reference in the principal Act to the term “advance” shall be read and construed as a reference to a loan or other investment.
+
+<a id="DLM4544429"></a>
+
+#### 39 Approval of societies for acceptance of deposits from members in home ownership accounts or farm ownership accounts before coming into force of this Act deemed to be approval under new section 56D
+
+Every society which was an approved society for the purposes of section 57A of the principal Act as in force immediately before the commencement of this Act shall be deemed to be an approved society for the purposes of section 56D of the principal Act (as enacted by section 12).
+
+<a id="DLM4544433"></a>
+
+#### 42 Application of existing regulations
+
+Any regulations made under the principal Act that are in force immediately before the commencement of this Act, not being regulations referred to in Schedule 2, shall continue in full force and effect after the commencement of this Act, with such modifications as may be necessary, except in so far as they contain any provisions that are inconsistent with the principal Act (as amended by this Act).
+
+**Building Societies Amendment Act 1993**
+
+1993-09-28
+
+see section 1(2)
+
+An Act to amend the Building Societies Act 1965
+
+<a id="DLM4544440"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Building Societies Amendment Act 1993](../1993/111-building-societies-amendment-act-1993.md#DLM327410), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
+
+(2) This Act shall come into force on 1 July 1994.
+
+<a id="DLM4544443"></a>
+
+#### 9 Transitional provisions applying to winding up of societies
+
+(1) Nothing in section 8 of this Act applies to or affects the winding up of a society commenced before the commencement of this Act or anything done by or in relation to a society under Part 6 of the Companies Act 1955 before the commencement of this Act, and sections 118, 119, and 120 of the principal Act and Part 6 of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in relation thereto as if this Act had not been passed.
+
+(2) In the liquidation of a society under Part 16 of the Companies Act 1993, nothing in any of sections 292 to 299 of that Act shall apply in relation to any transaction entered into by a society, or any matter that arose, before the commencement of this Act, but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in respect of that transaction or matter as if this Act had not been passed.
 
 **Building Societies Amendment Act 2007**
 
@@ -3994,34 +4209,117 @@ see section 2
 
 #### 1 Title
 
-This Act is the Building Societies Amendment Act 2007.
+This Act is the [Building Societies Amendment Act 2007](../2007/43-building-societies-amendment-act-2007.md#DLM968045).
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="DLM4551500"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Building Societies Act 1965.
+
 #### 9 Transitional provision for register
 
-All documents registered under the principal Act and sent to the appropriate District Registrar of Companies before the amendments in this Act come into force form part of the register under [section 121A](#DLM1001204) of the principal Act as inserted by this Act.
+All documents registered under the principal Act and sent to the appropriate District Registrar of Companies before the amendments in this Act come into force form part of the register under section 121A of the principal Act as inserted by this Act.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Building Societies Act 1965. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Building Societies Act 1965. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Building Societies Amendment Act 2007](../2007/43-building-societies-amendment-act-2007.md#DLM968045) (2007 No 43)
+
+[Building Societies Amendment Act 2004](../2004/22-building-societies-amendment-act-2004.md#DLM243593) (2004 No 22)
+
+Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Arbitration Act 1996 (1996 No 99): [section 17](../1996/99-arbitration-act-1996.md#DLM405707)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Income Tax Act 1994 (1994 No 164): section YB 1
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+[Building Societies Amendment Act 1993](../1993/111-building-societies-amendment-act-1993.md#DLM327410) (1993 No 111)
+
+Financial Reporting Act 1993 (1993 No 106): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+Building Societies Amendment Act 1989 (1989 No 111)
+
+Trustee Amendment Act 1988 (1988 No 119): [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+[Building Societies Amendment Act 1987](../1987/175-building-societies-amendment-act-1987.md#DLM123660) (1987 No 175)
+
+Building Societies Amendment Act 1982 (1982 No 169)
+
+Income Tax Amendment Act 1981 (1981 No 33): section 12(3)
+
+[Building Societies Amendment Act 1980](../1980/92-building-societies-amendment-act-1980.md#DLM39498) (1980 No 92)
+
+District Courts Amendment Act 1979 (1979 No 125) [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Reserve Bank of New Zealand Amendment Act 1973 (1973 No 16): section 14(2)
+
+Age of Majority Act 1970 (1970 No 137): [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805)
+
+[Building Societies Amendment Act 1970](../1970/117-building-societies-amendment-act-1970.md#DLM395769) (1970 No 117)
+
+Stamp Duties Amendment Act 1968 (1968 No 6): section 2
