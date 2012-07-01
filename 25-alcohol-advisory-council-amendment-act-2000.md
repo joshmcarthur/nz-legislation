@@ -9,9 +9,23 @@ assent: "2000-08-19"
 
 # Alcohol Advisory Council Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/25/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2012
 
 **Assent:** 19 August 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Alcohol Advisory Council Amendment Act 2000: repealed, on 1 July 2012, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -336,16 +350,18 @@ s [25](#DLM63085)
 - **Wine Makers Act (1981 No 125)**
 - Omit from paragraphs (c) and (d) of section 12(4) the expression “Alcoholic Liquor Advisory Council Act 1976”, and substitute in each case the expression “Alcohol Advisory Council Act 1976”.
 
-**Legislative history**
+**Notes**
 
-29 April 1999 Introduction and first reading (Bill 277-1)
+### 1 General
 
-30 June 1999 Second reading and referral to Health Committee
+This is an eprint of the Alcohol Advisory Council Amendment Act 2000. The eprint incorporates all the amendments to the Act as at 1 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-26 June 2000 Reported from Health Committee (Bill 277-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-5 July 2000 Consideration of report
+### 2 About this eprint
 
-2 August 2000 Committee of the whole House (Bill 277-3)
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-16 August 2000 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
