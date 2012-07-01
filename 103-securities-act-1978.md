@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 1 July 2012
 
 **Assent:** 20 October 1978
 
@@ -535,16 +535,15 @@ those advertisements are deemed to be a single advertisement within the meaning 
 
 #### 2C Meaning of qualified auditor
 
-(1) For the purposes of this Act, a person is a **qualified auditor** only if—
+(1) For the purposes of this Act, **qualified auditor** means—
 
-- (a) the person is a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996); or
-- (b) the person is an auditor appointed by the Auditor-General under [section 32](../2001/10-public-audit-act-2001.md#DLM88919) of the Public Audit Act 2001; or
-- (c) the person is a member, fellow, or associate of an association of accountants constituted outside New Zealand where—
-  - (i) the association is, by notice in the *Gazette*, approved for the time being for the purposes of this Act by the Registrar; and
-  - (ii) the person is entitled to act as an auditor in the country, State, or territory in which the association is constituted; or
-- (d) the person, not being a person referred to in paragraph (c), is—
-  - (i) entitled to act as an auditor in a country, State, or territory outside New Zealand; and
-  - (ii) approved for the time being for the purposes of this Act by the Registrar by notice in the *Gazette*.
+- (a) a licensed auditor; or
+- (b) a registered audit firm; or
+- (c) in the case of an issuer that is a public entity under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540), the Auditor-General or any other person who may act as the auditor under that Act.
+
+(1A) In this section, **licensed auditor** and **registered audit firm** have the same meanings as in [section 6](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
+
+(1B) The appointment of a registered audit firm by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
 (2) None of the following persons is qualified for appointment as an auditor of the accounting or other records of an issuer of securities:
 
@@ -557,8 +556,9 @@ those advertisements are deemed to be a single advertisement within the meaning 
 <details><summary>Amendment history</summary>
 
 - Section 2C: inserted, on 1 October 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2C(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 2C(1)(b): amended, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 2C(1): replaced, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2C(1A): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2C(1B): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 
 </details>
 
@@ -6668,7 +6668,7 @@ If a trust deed or deed of participation was registered under the principal Act 
 
 ### 1 General
 
-This is a reprint of the Securities Act 1978. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act 1978. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6710,6 +6710,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
+
+Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 68–73](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651303)
 
