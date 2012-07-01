@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2010-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2010
+**Version as at:** 1 July 2012
 
 Silvia Cartwright, Governor-General
 
@@ -241,7 +241,7 @@ The voting methods that may be used at an election or poll are—
 - (a) for each residential elector,—
   - (i) his or her postal address; and
   - (ii) the statistical meshblock area of his or her residence; and
-  - (iii) any other information that has been supplied by the Chief Registrar of Electors under [section 113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 in respect of the elector; and
+  - (iii) any other information that has been supplied by the Electoral Commission under [section 113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 in respect of the elector; and
   - (iv) identification of the elections in which the elector is qualified to exercise a vote; and
 - (b) for each ratepayer elector,—
   - (i) his or her postal address; and
@@ -251,6 +251,12 @@ The voting methods that may be used at an election or poll are—
 (3) The names of residential electors and ratepayer electors must be arranged in alphabetical order of surname on the electoral roll.
 
 (4) If the names of 2 or more electors are the same, the electoral officer may distinguish those electors by any appropriate abbreviations or marks that the electoral officer thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(a)(iii): amended, on 1 July 2012, by [section 63(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367710) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+
+</details>
 
 <a id="DLM55151"></a>
 
@@ -3342,7 +3348,7 @@ Date of notification in *Gazette*: 28 June 2001.
 
 ### 1 General
 
-This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 2 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3354,7 +3360,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3383,7 +3389,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Local Electoral Regulations 2001 (SR 2001/145): [regulation 3](#DLM49299)
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 63](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367710)
 
 [Local Electoral Amendment Regulations 2010](../2010/69-local-electoral-amendment-regulations-2010.md#DLM2811200) (SR 2010/69)
 
@@ -3398,3 +3404,5 @@ Local Electoral Amendment Act 2004 (2004 No 62): [section 19](../../../act/publi
 [Local Electoral Amendment Regulations 2002](../2002/399-local-electoral-amendment-regulations-2002.md#DLM174592) (SR 2002/399)
 
 [Local Electoral Amendment Regulations 2001](315-local-electoral-amendment-regulations-2001.md#DLM88631) (SR 2001/315)
+
+Local Electoral Regulations 2001 (SR 2001/145): [regulation 3](#DLM49299)
