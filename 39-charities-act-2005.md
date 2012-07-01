@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 20 April 2005
 
@@ -55,7 +55,13 @@ SR 2006/300
 
 <a id="DLM344373"></a>
 
-## Part 1 Charities Commission
+## Part 1 Preliminary matters and functions relating to charities
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2012, by [section 4](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484619) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Preliminary matters
 
@@ -63,15 +69,20 @@ SR 2006/300
 
 #### 3 Purpose
 
-The purpose of this Act is to—
+The purpose of this Act is—
 
-- (a) establish the Commission as a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004:
-- (b) state the Commission's functions and powers:
-- (c) require the Commission—
-  - (i) to have regard to certain matters; and
-  - (ii) to comply with certain other obligations:
-- (d) provide for the registration of societies, institutions, and trustees of trusts as charitable entities:
-- (e) require charitable entities and certain other persons to comply with certain obligations.
+- (a) to promote public trust and confidence in the charitable sector:
+- (b) to encourage and promote the effective use of charitable resources:
+- (c) to provide for the registration of societies, institutions, and trustees of trusts as charitable entities:
+- (d) to require charitable entities and certain other persons to comply with certain obligations:
+- (e) to provide for the Board to make decisions about the registration and deregistration of charitable entities and to meet requirements imposed in relation to those functions:
+- (f) to provide for the chief executive to carry out functions under this Act and to meet requirements imposed in relation to those functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: replaced, on 1 July 2012, by [section 5](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484620) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM344376"></a>
 
@@ -79,11 +90,15 @@ The purpose of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**Board** means the board established by [section 8](#DLM345011)
+
 **charitable entity** means a society, an institution, or the trustees of a trust that is or are registered as a charitable entity under this Act
+
+**chief executive** means the chief executive of the department
 
 **collector** means a person who, on behalf of a charitable entity, requests funds, canvasses for subscriptions, sells raffle or lottery tickets, or appeals for donations
 
-**Commission** means the Charities Commission established by [section 8](#DLM345011)
+**department** means the department that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **document** has the meaning set out in [section 2(1)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986
 
@@ -131,6 +146,10 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **Board**: inserted, on 1 July 2012, by [section 6(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 4(1) **chief executive**: inserted, on 1 July 2012, by [section 6(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 4(1) **Commission**: repealed, on 1 July 2012, by [section 6(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 4(1) **department**: inserted, on 1 July 2012, by [section 6(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 4(1) **officer** paragraph (b)(i): amended, on 25 February 2012, by [section 4(2)](../2012/4-charities-amendment-act-2012.md#DLM4013607) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 4(1) **officer** paragraph (b)(ii): amended, on 25 February 2012, by [section 4(3)](../2012/4-charities-amendment-act-2012.md#DLM4013607) of the Charities Amendment Act 2012 (2012 No 4).
 
@@ -187,101 +206,167 @@ The purpose of this Act is to—
 
 This Act binds the Crown.
 
-### Establishment of Commission
+### Board and chief executive
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345011"></a>
 
-#### 8 Commission established
+#### 8 Establishment, functions, duties, and powers of Board
 
-This section establishes the Charities Commission.
+(1) A Board comprising 3 members appointed by the Minister is established.
+
+(2) The Minister must notify in the *Gazette*—
+
+- (a) the names of the members of the Board; and
+- (b) the name of the chairperson of the Board.
+
+(3) The Board has the functions, duties, and powers relating to the registration and deregistration of charitable entities that are conferred or imposed on it by this Act.
+
+(4) In performing or exercising his or her functions, duties, or powers, each member of the Board—
+
+- (a) must act independently in exercising his or her professional judgement; and
+- (b) is not subject to direction from the Minister.
+
+(5) The Board must, subject to subsection (6), consider whether it could most efficiently and effectively perform or exercise any functions, duties, or powers itself or by delegating the functions, duties, or powers to the chief executive or some other person under [section 9](#DLM345013).
+
+(6) The chief executive must supply all secretarial and administrative services required to enable the Board to perform or exercise its functions, duties, and powers.
+
+(7) The [Schedule](#DLM345522) applies to the Board and to the members and chairperson of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Nature of Commission
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345013"></a>
 
-#### 9 Commission is Crown entity
+#### 9 Board may delegate
 
-(1) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(1) The Board may, either generally or particularly and by resolution, delegate any of its functions, duties, or powers under this Act to—
 
-(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
+- (a) the chief executive; or
+- (b) any member of the Board.
+
+(2) If functions, duties, or powers are delegated to the chief executive under subsection (1),—
+
+- (a) the chief executive is not responsible to the Minister for the performance or exercise of those functions, duties, or powers but must act independently in exercising his or her professional judgement; and
+- (b) the chief executive may delegate those functions or powers to employees or holders of specified offices in the department under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+(3) No delegation under subsection (1) or (2)(b) affects the responsibility of the Board for the actions of any person acting under the delegation.
+
+(4) The Board must not make a delegation under this section unless satisfied that the delegation is consistent with [section 8(5)](#DLM345011).
+
+(5) A person to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Commission's functions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345015"></a>
 
-#### 10 Commission's functions
+#### 10 Functions of chief executive
 
-(1) The functions of the Commission are to—
+The functions of the chief executive are—
 
-- (a) promote public trust and confidence in the charitable sector; and
-- (b) encourage and promote the effective use of charitable resources; and
-- (c) educate and assist charities in relation to matters of good governance and management, for example,—
+- (a) to educate and assist charities in relation to matters of good governance and management, for example,—
   - (i) by issuing guidelines or recommendations on the best practice to be observed by charities and by persons concerned with the management or administration of charities:
   - (ii) by issuing model rules:
   - (iii) by providing information to charities about their rights, duties, and obligations under this Act and other enactments; and
-- (d) make appropriate information available to assist persons to make registration applications under this Act; and
-- (e) receive, consider, and process applications for registration as charitable entities; and
-- (f) ensure that the register of charitable entities is compiled and maintained; and
-- (g) receive, consider, and process annual returns submitted by charitable entities; and
-- (h) supply information and documents in appropriate circumstances for the purposes of the Inland Revenue Acts; and
-- (i) monitor charitable entities and their activities to ensure that entities that are registered as charitable entities continue to be qualified for registration as charitable entities; and
-- (j) inquire into charitable entities and into persons who have engaged in, or are engaging in, conduct that constitutes, or may constitute, a breach of this Act or serious wrongdoing in connection with a charitable entity; and
-- (k) monitor and promote compliance with this Act, including by taking prosecutions for offences against this Act in appropriate circumstances; and
-- (l) consider, and to report and make recommendations on, any matter (for example, a proposed government policy) relating to charities—
-  - (i) that is referred to it by any Minister of the Crown; or
-  - (ii) on its own motion; and
-- (m) stimulate and promote research into any matter relating to charities, for example,—
+- (b) to make appropriate information available to assist persons to make applications for registration under this Act; and
+- (c) to receive and process applications for registration as charitable entities; and
+- (d) to refer to the Board for its decision all applications for registration as charitable entities and proposals for deregistration as charitable entities; and
+- (e) to ensure that the register of charitable entities is compiled and maintained; and
+- (f) to receive, consider, and process annual returns submitted by charitable entities; and
+- (g) to supply information and documents in appropriate circumstances for the purposes of the Inland Revenue Acts; and
+- (h) to monitor charitable entities and their activities to ensure that entities that are registered as charitable entities continue to be qualified for registration as charitable entities; and
+- (i) to inquire into charitable entities and into persons who have engaged in, or are engaging in, conduct that constitutes, or may constitute, a breach of this Act or serious wrongdoing in connection with a charitable entity; and
+- (j) to monitor and promote compliance with this Act, including by taking prosecutions for offences against this Act in appropriate circumstances; and
+- (k) to stimulate and promote research into any matter relating to charities, for example,—
   - (i) by collecting and disseminating information or research about charities:
   - (ii) by advising on areas where further research or information about charities should be undertaken or collected:
-  - (iii) by entering into contracts or arrangements for research or information about charities to be undertaken or collected; and
-- (n) carry out any other functions that the Minister may direct the Commission to perform in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
+  - (iii) by entering into contracts or arrangements for research or information about charities to be undertaken or collected.
 
-(2) Without limiting subsection (1), the Commission may perform its functions under subsection (1)(a) to (c), (l), and (m) in relation to any charity regardless of whether or not the charity is registered as a charitable entity.
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Membership of Commission
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345017"></a>
 
-#### 11 Membership of Commission
+#### 11 Status of entity does not affect performance of functions
 
-(1) The Commission consists of no more than 7, and no fewer than 5, members.
+(1) The Board and the chief executive may perform functions to which this section applies in relation to any charity regardless of whether the charity is registered as a charitable entity.
 
-(2) Members of the Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) This section applies to the functions of the Board and the chief executive that relate to—
 
-(3) Despite [clause 1(1)](../2004/115-crown-entities-act-2004.md#DLM331133) of Schedule 5 of the Crown Entities Act 2004, the Minister must appoint 1 member to be the chairperson of the board.
+- (a) the promotion of public trust and confidence in the charitable sector; or
+- (b) the encouragement and promotion of the effective use of charitable resources; or
+- (c) the provision of education and assistance to charities in relation to matters of good governance and management; or
+- (d) the stimulation and promotion of research into any matter relating to charities.
 
-(4) The Minister may appoint members under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) on and after the commencement of this subsection.
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Annual meeting
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345019"></a>
 
-#### 12 Commission must hold annual meeting
+#### 12 Annual meeting with representatives of charitable entities
 
-(1) The Commission must hold at least 1 annual meeting not later than 30 November in each year with the representatives of charitable entities who attend the meeting.
+(1) The chief executive must hold at least 1 meeting in each year with representatives of charitable entities.
 
-(2) However, the Commission does not have to hold an annual meeting in the 12-month period after its establishment.
+(2) At each meeting, the representatives of charitable entities who attend the meeting must be given a reasonable opportunity to—
 
-(3) The Minister or representatives of the Minister, or both the Minister and representatives of the Minister, must attend at least 1 annual meeting in each year in which a meeting is held.
+- (a) ask questions concerning the operation of this Act; and
+- (b) make submissions on the operation of this Act to the chief executive.
 
-(4) The Commission may hold an annual meeting in 1 or more areas or regions.
+<details><summary>Amendment history</summary>
 
-(5) The Commission must give not less than 30 days' notice of each annual meeting—
+- Section 12: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
-- (a) in 1 or more daily newspapers circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
-- (b) on a website maintained by, or on behalf of, the Commission.
-
-(6) At each annual meeting, the Commission must—
-
-- (a) report on the operation of the Commission during the preceding financial year; and
-- (b) table the financial statements of the Commission for that year; and
-- (c) report on any matters that the Commission has knowledge of that may significantly affect the charitable sector in the current financial year; and
-- (d) give a reasonable opportunity for persons who attend the meeting to—
-  - (i) ask questions concerning the operation of the Commission during the preceding financial year; and
-  - (ii) make submissions to the Commission concerning the operation of the Commission during the preceding financial year; and
-  - (iii) ask questions concerning the matters referred to in paragraph (c) and to make submissions to the Commission concerning those matters.
-
-(7) Nothing in subsection (6) requires the Commission to disclose any information if disclosure of that information would involve a breach of confidence, of trust, of contract, of any enactment, or of any other rule of law.
+</details>
 
 <a id="DLM345020"></a>
 
@@ -339,14 +424,14 @@ This section establishes the Charities Commission.
 
 <a id="DLM345024"></a>
 
-#### 14 Commission may act on basis of reasonable assumptions in relation to charitable trusts
+#### 14 Board may act on basis of reasonable assumptions in relation to charitable trusts
 
-(1) A trust is not prevented from being of a kind referred to in [section 13(1)(a)](#DLM345023) merely because the trustees of the trust have not yet derived an amount of income in trust for charitable purposes if, in the opinion of the Commission,—
+(1) A trust is not prevented from being of a kind referred to in [section 13(1)(a)](#DLM345023) merely because the trustees of the trust have not yet derived an amount of income in trust for charitable purposes if, in the opinion of the Board,—
 
 - (a) an amount of income will be derived by the trustees in trust for charitable purposes; and
 - (b) it is fit and proper to register the trustees of the trust as a charitable entity.
 
-(2) For the purposes of subsection (1), the Commission may act on the basis of any assumptions concerning the future derivation of income for charitable purposes that, in the opinion of the Commission, are reasonable in the circumstances of the case.
+(2) For the purposes of subsection (1), the Board may act on the basis of any assumptions concerning the future derivation of income for charitable purposes that, in the opinion of the Board, are reasonable in the circumstances of the case.
 
 **Example**
 
@@ -354,11 +439,20 @@ This section establishes the Charities Commission.
 
 A charitable trust has recently been created.
 
-The trustees of that trust have not yet derived an amount of income in trust for charitable purposes. However, the Commission is of the opinion, having regard to reasonable assumptions, that the trustees will derive an amount of income in trust for charitable purposes. The Commission is also of the opinion that it is fit and proper to register the trustees. Accordingly, the Commission is satisfied that the trust is of a kind referred to in section 13(1)(a).
+The trustees of that trust have not yet derived an amount of income in trust for charitable purposes. However, the Board is of the opinion, having regard to reasonable assumptions, that the trustees will derive an amount of income in trust for charitable purposes. The Board is also of the opinion that it is fit and proper to register the trustees. Accordingly, the Board is satisfied that the trust is of a kind referred to in section 13(1)(a).
 
 The trust has a name that complies with section 15 and the trustees of the charitable trust are qualified to be officers of a charitable entity.
 
 The trustees of the trust qualify for registration as a charitable entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 14(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 14(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 14 example: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345025"></a>
 
@@ -370,9 +464,15 @@ The name of an entity complies with this section if—
 - (b) the entity is incorporated under that name under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795); or
 - (c) the entity is incorporated under that name under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (d) the entity is established, or constituted, by an Act under that name; or
-- (e) in any other case, in the opinion of the Commission, the name is not—
+- (e) in any other case, in the opinion of the Board, the name is not—
   - (i) offensive; or
   - (ii) liable to mislead the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(e): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345026"></a>
 
@@ -393,19 +493,27 @@ The name of an entity complies with this section if—
 
 (3) Subsection (2) does not apply to an officer of an entity if that officer was appointed, under an Act, by the Governor-General, by the Governor-General in Council, or by a Minister.
 
-(4) The Commission may, by written notice to an entity, waive the application of any of the disqualifying factors set out in subsection (2)(a) to (g), in relation to an officer of that entity.
+(4) The Board may waive the application of any of the disqualifying factors set out in subsection (2)(a) to (g) in relation to an officer of that entity.
 
-(5) If the Commission waives the application of a disqualifying factor set out in subsection (2)(a) to (g), the officer to whom the waiver relates must not be treated as being disqualified from being an officer of a charitable entity in relation to the entity by reason of the application of that disqualifying factor.
+(5) If the Board waives the application of a disqualifying factor set out in subsection (2)(a) to (g), the officer to whom the waiver relates must not be treated as being disqualified from being an officer of a charitable entity in relation to the entity by reason of the application of that disqualifying factor.
 
-(6) The waiver may be granted on any terms or conditions that the Commission thinks fit.
+(6) The waiver may be granted on any terms or conditions that the Board thinks fit.
 
-(7) The Commission may vary a waiver in the same way as a waiver may be granted under this section.
+(7) The Board may vary a waiver in the same way as a waiver may be granted under this section.
 
-(8) The Commission may, by written notice to an entity, revoke a waiver granted under this section.
+(8) The Board may revoke a waiver granted under this section.
+
+(9) If the Board decides to exercise a power under subsection (4), (7), or (8), it must direct the chief executive to give the entity written notice of the decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 16(2)(d): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 16(4): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(5): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(6): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(7): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(8): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(9): inserted, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
 
@@ -415,34 +523,38 @@ The name of an entity complies with this section if—
 
 #### 17 Application for registration
 
-(1) An application for registration of an entity as a charitable entity must be sent or delivered to the Commission and must—
+(1) An application for registration of an entity as a charitable entity must be sent or delivered to the chief executive and must—
 
-- (a) be in the form prescribed by the Commission; and
-- (b) be accompanied by a document in the form prescribed by the Commission, signed by, or on behalf of, every person who is an officer of the entity, that contains a certification that the person is not disqualified from being an officer of a charitable entity in relation to the entity under [section 16](#DLM345026); and
+- (a) be in the form prescribed by the chief executive; and
+- (b) be accompanied by a document in the form prescribed by the chief executive, signed by, or on behalf of, every person who is an officer of the entity, that contains a certification that the person is not disqualified from being an officer of a charitable entity in relation to the entity under [section 16](#DLM345026); and
 - (c) be accompanied by a copy of the rules of the entity; and
 - (d) be accompanied by the fee prescribed by regulations for the application (if any); and
-- (e) contain, or be accompanied by, any other information or documentation prescribed by the Commission.
+- (e) contain, or be accompanied by, any other information or documentation prescribed by the chief executive.
 
 (2) If a request for a waiver under [section 16](#DLM345026) has been made in relation to an officer of an entity, the document referred to in subsection (1)(b) is not required to contain a certification referred to in that paragraph in relation to that officer.
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 17(1)(a): replaced, on 25 February 2012, by [section 6(1)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 17(1)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 17(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 17(1)(b): amended, on 25 February 2012, by [section 6(2)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 17(1)(d): amended, on 25 February 2012, by [section 6(3)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 17(1)(e): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 17(1)(e): amended, on 25 February 2012, by [section 6(4)](../2012/4-charities-amendment-act-2012.md#DLM4013611) of the Charities Amendment Act 2012 (2012 No 4).
 
 </details>
 
 <a id="DLM345030"></a>
 
-#### 18 Commission to consider application
+#### 18 Chief executive to consider application
 
-(1) The Commission must, as soon as practicable after receiving a properly completed application for registration of an entity as a charitable entity, consider whether the entity qualifies for registration as a charitable entity.
+(1) The chief executive must, as soon as practicable after receiving a properly completed application for registration of an entity as a charitable entity, consider whether the entity qualifies for registration as a charitable entity.
 
-(2) In considering the application, the Commission may request that the applicant supply further information or documentation.
+(2) In considering the application, the chief executive may request that the applicant supply further information or documentation.
 
-(3) In considering an application, the Commission must—
+(3) In considering an application, the chief executive must—
 
 - (a) have regard to—
   - (i) the activities of the entity at the time at which the application was made; and
@@ -451,39 +563,67 @@ The name of an entity complies with this section if—
 - (b) observe the rules of natural justice; and
 - (c) give the applicant—
   - (i) notice of any matter that might result in its application being declined; and
-  - (ii) a reasonable opportunity to make submissions to the Commission on the matter.
+  - (ii) a reasonable opportunity to make submissions to the chief executive on the matter.
 
-(4) Despite subsection (1), the Commission is not required to consider an application that has been made in breach of [section 31(4)](#DLM345049).
+(4) Despite subsection (1), the chief executive is not required to consider an application that has been made in breach of [section 31(4)](#DLM345049).
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(3)(c)(ii): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345031"></a>
 
-#### 19 Commission to register entity or decline application
+#### 19 Board to decide application for registration
 
-(1) If, after considering an application, the Commission is satisfied that an entity is qualified to be registered as a charitable entity, the Commission must—
+(1) After considering an application, the chief executive must recommend to the Board that it either grant or decline the application.
+
+(2) If the Board is satisfied that the entity qualifies for registration as a charitable entity, the Board must grant the application and direct the chief executive to—
 
 - (a) register the entity as a charitable entity; and
 - (b) allocate a registration number to the entity; and
 - (c) notify the entity of its registration and of its registration number.
 
-(2) If, after considering an application, the Commission is not satisfied that an entity is qualified to be registered as a charitable entity, the Commission must notify the entity of its decision and the reasons for it.
+(3) The Board is not required to follow a formal process when it acts under subsection (2).
+
+(4) If, after considering an application, the Board is not satisfied that an entity is qualified to be registered as a charitable entity, the Board must give the chief executive the reasons for its decision and direct the chief executive to notify the entity of the Board's decision and the reasons for it.
+
+(5) Before acting under subsection (4) in any case, the Board must be satisfied that the chief executive has complied with [section 18(3)](#DLM345030) in that case.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345032"></a>
 
-#### 20 Commission may backdate registration of entity as charitable entity
+#### 20 Board may backdate registration of entity as charitable entity
 
-(1) The Commission may, if it thinks fit, register a notice in the register of charitable entities that specifies that an entity must be treated as having become registered as a charitable entity at a time (the **effective registration time**) that is before the time at which the entity actually became registered as a charitable entity.
+(1) The Board may, if it thinks fit, direct the chief executive to register a notice in the register of charitable entities that specifies that an entity must be treated as having become registered as a charitable entity at a time (the **effective registration time**) that is before the time at which the entity actually became registered as a charitable entity.
 
 (2) However, the effective registration time must not,—
 
 - (a) in the case of a trust, society, or an institution referred to in [section 73(1)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387126) of the Estate and Gift Duties Act 1968 created or established by a gift after the commencement of this section, be earlier than the time that the gift was made; and
-- (b) in any other case, be earlier than the time that the Commission received a properly completed application for registration of the entity as a charitable entity.
+- (b) in any other case, be earlier than the time that the chief executive received a properly completed application for registration of the entity as a charitable entity.
 
-(3) Before the Commission exercises its powers under subsection (1), the Commission must be satisfied that the entity was qualified for registration as a charitable entity at all times during the period between the effective registration time and the time at which the entity actually became registered as a charitable entity.
+(3) Before the Board exercises its powers under subsection (1), the Board must be satisfied that the entity was qualified for registration as a charitable entity at all times during the period between the effective registration time and the time at which the entity actually became registered as a charitable entity.
 
-(4) If the Commission exercises its powers under subsection (1) in relation to an entity, the entity must be treated as having become registered as a charitable entity at the effective registration time for the purposes of this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+(4) If the Board exercises its powers under subsection (1) in relation to an entity, the entity must be treated as having become registered as a charitable entity at the effective registration time for the purposes of this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 <details><summary>Amendment history</summary>
 
+- Section 20 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 20(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 20(2)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 20(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 20(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 20(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -499,14 +639,22 @@ The name of an entity complies with this section if—
 (2) The register may be—
 
 - (a) an electronic register; or
-- (b) kept in any other manner that the Commission thinks fit.
+- (b) kept in any other manner that the chief executive thinks fit.
 
 (3) The register must be operated at all times unless—
 
-- (a) the Commission suspends the operation of the register, in whole or in part, in accordance with subsection (4); or
+- (a) the chief executive suspends the operation of the register, in whole or in part, in accordance with subsection (4); or
 - (b) otherwise provided in regulations.
 
-(4) The Commission may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the Commission considers that it is not practical to provide access to the register.
+(4) The chief executive may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the chief executive considers that it is not practical to provide access to the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 21(3)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 21(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345036"></a>
 
@@ -524,11 +672,19 @@ The purpose of the register is—
 
 <a id="DLM345037"></a>
 
-#### 23 Commission is registrar of register
+#### 23 Chief executive is registrar of register
 
-(1) The Commission holds the office of registrar of the register.
+(1) The chief executive holds the office of registrar of the register.
 
-(2) The Commission must ensure that the register is compiled and maintained.
+(2) The chief executive must ensure that the register is compiled and maintained.
+
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 23(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 23(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345038"></a>
 
@@ -542,7 +698,7 @@ The purpose of the register is—
 - (d) the names of the officers of the entity and of all persons who have been officers of the entity since the entity was first registered as a charitable entity; and
 - (e) a copy of the rules of the entity; and
 - (f) the application for registration of the entity as a charitable entity (including all required accompanying information and documents); and
-- (g) each annual return sent or delivered to the Commission by the entity; and
+- (g) each annual return sent or delivered to the chief executive by the entity; and
 - (h) each notice of change sent or delivered under [section 40](#DLM345062); and
 - (i) the terms and conditions of any exemption granted under [section 43](#DLM345067) that is in force in relation to the entity.
 
@@ -552,35 +708,53 @@ The purpose of the register is—
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1)(g): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 24(2): amended, on 25 February 2012, by [section 7](../2012/4-charities-amendment-act-2012.md#DLM4013612) of the Charities Amendment Act 2012 (2012 No 4).
 
 </details>
 
 <a id="DLM345039"></a>
 
-#### 25 Commission may allow information and documents to be omitted or removed from register and may restrict public access to information and documents
+#### 25 Chief executive may allow information and documents to be omitted or removed from register and may restrict public access to information and documents
 
-(1) The Commission may remove or omit from the register any information or documents that relate to a charitable entity if—
+(1) The chief executive may remove or omit from the register any information or documents that relate to a charitable entity if—
 
 - (a) the charitable entity is removed from the register; or
-- (b) the Commission considers, in the public interest, that the information or documents should not form part of the register.
+- (b) the chief executive considers, in the public interest, that the information or documents should not form part of the register.
 
-(2) The Commission may, on a request from an entity or on its own motion, prevent or restrict public access to any information or documents that relate to the entity if the Commission considers, in the public interest, that public access to that information or those documents should be prevented or restricted.
+(2) The chief executive may, on a request from an entity or on its own motion, prevent or restrict public access to any information or documents that relate to the entity if the chief executive considers, in the public interest, that public access to that information or those documents should be prevented or restricted.
 
-(3) For the purposes of subsection (2), the Commission may prevent or restrict access subject to any terms and conditions that it thinks fit.
+(3) For the purposes of subsection (2), the chief executive may prevent or restrict access subject to any terms and conditions that it thinks fit.
 
 (4) This section does not limit the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 25(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 25(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 25(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 25(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345040"></a>
 
 #### 26 Amendments to register
 
-The Commission may, at any time, make any amendments to the register that are necessary—
+The chief executive may, at any time, make any amendments to the register that are necessary—
 
 - (a) to reflect any changes in the information that relates to a charitable entity; or
-- (b) to correct a mistake caused by any error or omission on the part of the Commission; or
+- (b) to correct a mistake caused by any error or omission on the part of the chief executive; or
 - (c) for the purposes of [section 25](#DLM345039); or
 - (d) to comply with any order made under [section 60](#DLM345092) or [section 61](#DLM345093).
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 26(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Searches of register
 
@@ -626,9 +800,9 @@ A search of the register for personal information that has not been carried out 
 
 <a id="DLM345046"></a>
 
-#### 30 Commission may supply register information or documents for purposes of Inland Revenue Acts
+#### 30 Chief executive may supply register information or documents for purposes of Inland Revenue Acts
 
-(1) The Commission may supply any register information or documents to a person for the purpose of assisting the person in the exercise of the person's powers under any of the Inland Revenue Acts or in the performance of the person's functions under any of the Inland Revenue Acts if, in the opinion of the Commission, it is in all the circumstances appropriate to do so.
+(1) The chief executive may supply any register information or documents to a person for the purpose of assisting the person in the exercise of the person's powers under any of the Inland Revenue Acts or in the performance of the person's functions under any of the Inland Revenue Acts if, in the opinion of the chief executive, it is in all the circumstances appropriate to do so.
 
 (2) For the purposes of this section, **register information or documents** means—
 
@@ -645,11 +819,14 @@ Members of the public donate money to the society and claim rebates of income ta
 
 In order to determine whether a rebate can properly be claimed, the Inland Revenue Department needs to consider whether the society is of a kind referred to in subpart LD of the Income Tax Act 2007. The information contained in the application for registration of the society as a charitable entity could assist in this process.
 
-The Commission may supply a copy of the application for registration of the society as a charitable entity to the Inland Revenue Department.
+The chief executive may supply a copy of the application for registration of the society as a charitable entity to the Inland Revenue Department.
 
 <details><summary>Amendment history</summary>
 
-- Section 30(2) example: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 30(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 30 example: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 30 example: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -661,89 +838,134 @@ The Commission may supply a copy of the application for registration of the soci
 
 (1) An entity is deregistered as a charitable entity if it is removed from the register.
 
-(2) An entity is removed from the register if the Commission registers a notice in the register that—
+(2) An entity is removed from the register if the Board directs that a notice be registered in the register that—
 
 - (a) states that the entity is removed from the register; and
 - (b) states the date on which the removal is effective.
 
 (3) The entity ceases to be a charitable entity on the date referred to in subsection (2)(b).
 
-(4) The Commission may, if it has removed an entity from the register, make either or both of the following orders:
+(4) The Board may, if it has removed an entity from the register, make either or both of the following orders:
 
 - (a) an order that an application for the re-registration of the entity as a charitable entity must not be made before the expiry of a specified period:
 - (b) an order disqualifying an officer of the entity from being an officer of a charitable entity for a specified period that does not exceed 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 31(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345050"></a>
 
 #### 32 Grounds for removal from register
 
-(1) The Commission may remove an entity from the register if—
+(1) The Board may direct that an entity be removed from the register if—
 
 - (a) the entity is not, or is no longer, qualified for registration as a charitable entity; or
 - (b) there has been a significant or persistent failure by the entity to meet its obligations under this Act or any other enactment; or
 - (c) there has been a significant or persistent failure by any 1 or more of the officers of the entity to meet their obligations under this Act; or
 - (d) there has been a significant or persistent failure by any 1 or more collectors who act on behalf of the entity to meet their obligations under this Act; or
 - (e) the entity has engaged in serious wrongdoing or any person has engaged in serious wrongdoing in connection with the entity; or
-- (f) the entity has sent or delivered to the Commission a request to be removed from the register.
+- (f) the entity has sent or delivered to the chief executive a request to be removed from the register.
 
 (2) For the purposes of subsection (1)(a), the trustees of a trust must be treated as being no longer qualified for registration as a charitable entity if, as a result of a change to the rules or purposes of the entity, the trust is no longer of a kind in relation to which an amount of income can be derived by the trustees in trust for charitable purposes.
 
 (3) Subsection (2) does not limit the circumstances in which an entity may be considered to be no longer qualified for registration as a charitable entity.
 
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 32(1)(f): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345051"></a>
 
 #### 33 Notice of intention to remove from register
 
-(1) The Commission must, before an entity is removed from the register under [section 32(1)(a) to (e)](#DLM345050), give notice of the matters set out in subsection (2) to the entity.
+(1) The chief executive must, before an entity is removed from the register under [section 32(1)(a) to (e)](#DLM345050), give notice of the matters set out in subsection (2) to the entity.
 
 (2) That notice must specify—
 
 - (a) the name of the entity; and
 - (b) the registration number of the entity; and
 - (c) the provision of this Act under which, and the grounds on which, it is intended to remove the entity from the register; and
-- (d) the date by which an objection to the removal from the register must be received by the Commission, which must be not less than 20 working days after the date of the notice.
+- (d) the date by which an objection to the removal from the register must be received by the chief executive, which must be not less than 20 working days after the date of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 33(2)(d): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345052"></a>
 
 #### 34 Objection to removal from register
 
-The entity and any officer of the entity may send or deliver to the Commission an objection to the entity's removal from the register on either or both of the following grounds:
+The entity and any officer of the entity may send or deliver to the chief executive an objection to the entity's removal from the register on either or both of the following grounds:
 
 - (a) that the grounds on which it is intended to remove the entity from the register have not been satisfied:
 - (b) that, for any other reason, it would not be in the public interest to remove the entity from the register.
 
+<details><summary>Amendment history</summary>
+
+- Section 34: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345053"></a>
 
-#### 35 Duties of Commission if objection received
+#### 35 Duties of Board and chief executive if objection received
 
-(1) If an objection to the removal of an entity from the register under [section 34](#DLM345052) is received by the Commission on or before the date referred to in [section 33(2)(d)](#DLM345051), the Commission must not proceed with the removal unless the Commission is satisfied that it is in the public interest to proceed with the removal from the register and that—
+(1) If an objection to the removal of an entity from the register under [section 34](#DLM345052) is received by the chief executive on or before the date referred to in [section 33(2)(d)](#DLM345051), the Board must not proceed with the removal unless the Board is satisfied that it is in the public interest to proceed with the removal from the register and that—
 
 - (a) 1 or more of the grounds of removal from the register have been satisfied; or
 - (b) the objection has been withdrawn; or
 - (c) any facts on which the objection is based are not, or are no longer, correct; or
 - (d) the objection is frivolous or vexatious.
 
-(2) If an objection to the removal of an entity from the register under [section 34](#DLM345052) is received by the Commission on or before the date referred to in [section 33(2)(d)](#DLM345051) and the Commission decides to proceed with the removal of the entity from the register,—
+(2) If an objection to the removal of an entity from the register under [section 34](#DLM345052) is received by the chief executive on or before the date referred to in [section 33(2)(d)](#DLM345051) and the Board decides to proceed with the removal of the entity from the register,—
 
-- (a) the Commission must give to the charitable entity notice of—
-  - (i) the Commission's decision to proceed with the removal of the entity from the register; and
-  - (ii) the reasons for the Commission's decision; and
-  - (iii) the entity's right to appeal the decision under [section 59](#DLM345091); and
-- (b) the Commission must not proceed to remove the entity from the register earlier than 20 working days after the date on which the notice referred to in paragraph (a) is given to the charitable entity.
+- (a) the chief executive must give to the charitable entity notice of—
+  - (i) the Board's decision to proceed with the removal of the entity from the register; and
+  - (ii) the reasons for the Board's decision; and
+  - (iii) the entity's right to appeal against the decision under [section 59](#DLM345091); and
+- (b) the chief executive must not proceed to remove the entity from the register earlier than 20 working days after the date on which the notice referred to in paragraph (a) is given to the charitable entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 35 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 35(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 35(2): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345054"></a>
 
-#### 36 Commission to observe rules of natural justice
+#### 36 Board to observe rules of natural justice
 
-(1) In considering whether to remove an entity from the register and whether to make an order under [section 31(4)](#DLM345049), the Commission must—
-
-- (a) observe the rules of natural justice; and
-- (b) give the entity a reasonable opportunity to make submissions to the Commission on the matter.
-
-(2) In considering whether to disqualify a person from being an officer of a charitable entity under [section 31(4)](#DLM345049), the Commission must—
+(1) In considering whether to remove an entity from the register and whether to make an order under [section 31(4)](#DLM345049), the Board must—
 
 - (a) observe the rules of natural justice; and
-- (b) give the person a reasonable opportunity to make submissions to the Commission on the matter.
+- (b) give the entity a reasonable opportunity to make submissions to the Board on the matter.
+
+(2) In considering whether to disqualify a person from being an officer of a charitable entity under [section 31(4)](#DLM345049), the Board must—
+
+- (a) observe the rules of natural justice; and
+- (b) give the person a reasonable opportunity to make submissions to the Board on the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 36 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 36(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 36(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 36(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 36(2)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345055"></a>
 
@@ -789,9 +1011,9 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 <a id="DLM345062"></a>
 
-#### 40 Duty to notify changes to Commission
+#### 40 Duty to notify changes to chief executive
 
-(1) Every charitable entity must ensure that it sends or delivers to the Commission notice of any of the following changes:
+(1) Every charitable entity must ensure that it sends or delivers to the chief executive notice of any of the following changes:
 
 - (a) a change to the name of the charitable entity:
 - (b) a change to the address for service of the charitable entity:
@@ -803,10 +1025,10 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (2) A notice under subsection (1) must—
 
-- (a) be in the form prescribed by the Commission (if any); and
-- (b) contain, or be accompanied by, any other information or documentation prescribed by the Commission; and
+- (a) be in the form prescribed by the chief executive (if any); and
+- (b) contain, or be accompanied by, any other information or documentation prescribed by the chief executive; and
 - (c) specify the effective date of the change; and
-- (d) be sent or delivered to the Commission within 3 months of the later of—
+- (d) be sent or delivered to the chief executive within 3 months of the later of—
   - (i) the effective date of the change; or
   - (ii) the charitable entity first becoming aware of the change.
 
@@ -814,9 +1036,14 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 <details><summary>Amendment history</summary>
 
+- Section 40 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 40(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 40(1)(ca): inserted, on 25 February 2012, by [section 9(1)](../2012/4-charities-amendment-act-2012.md#DLM4013614) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 40(2)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 40(2)(a): amended, on 25 February 2012, by [section 9(2)](../2012/4-charities-amendment-act-2012.md#DLM4013614) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 40(2)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 40(2)(b): amended, on 25 February 2012, by [section 9(3)](../2012/4-charities-amendment-act-2012.md#DLM4013614) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 40(2)(d): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
 
@@ -830,9 +1057,9 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 - (a) completed in relation to the entity and that balance date; and
 - (b) dated and signed on behalf of the entity; and
-- (c) sent or delivered to the Commission.
+- (c) sent or delivered to the chief executive.
 
-(2) The annual returns of charitable entities must be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed by the Commission under [section 42](#DLM345065).
+(2) The annual returns of charitable entities must be in the form, contain the particulars, and comply with the directions as to the preparation of those returns that are prescribed by the chief executive under [section 42](#DLM345065).
 
 (3) For the purposes of this Act,—
 
@@ -845,39 +1072,47 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (5) An entity may change its balance date for the purposes of this Act either—
 
-- (a) without the approval of the Commission if—
+- (a) without the approval of the chief executive if—
   - (i) the period between any 2 balance dates does not exceed 15 months; and
   - (ii) the entity continues to have a balance date in each calendar year; or
-- (b) with the approval of the Commission before the change is made.
+- (b) with the approval of the chief executive before the change is made.
 
-(6) The Commission may approve a change of balance date with or without conditions.
+(6) The chief executive may approve a change of balance date with or without conditions.
 
 (7) Subsection (3)(b) is subject to subsections (5) and (6).
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 41(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 41(2): amended, on 25 February 2012, by [section 10](../2012/4-charities-amendment-act-2012.md#DLM4013615) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 41(5)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 41(5)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 41(6): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
 
 <a id="DLM345065"></a>
 
-#### 42 Commission must prescribe content of annual returns
+#### 42 Chief executive must prescribe content of annual returns
 
-(1) The Commission must prescribe the following matters in relation to the annual returns of charitable entities:
+(1) The chief executive must prescribe the following matters in relation to the annual returns of charitable entities:
 
 - (a) the form of the returns:
 - (b) the particulars to be contained in the returns:
 - (c) directions to be complied with in the preparation of the returns.
 
-(2) The Commission may prescribe different requirements for different types or classes of entities.
+(2) The chief executive may prescribe different requirements for different types or classes of entities.
 
 (3) [Section 72A(2) and (5) to (7)](#DLM4320438) apply to a form or requirement to be prescribed under this section.
 
 <details><summary>Amendment history</summary>
 
+- Section 42 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 42 heading: amended, on 25 February 2012, by [section 11(1)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 42(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 42(1): amended, on 25 February 2012, by [section 11(2)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 42(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 42(2): amended, on 25 February 2012, by [section 11(3)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 42(3): inserted, on 25 February 2012, by [section 11(4)](../2012/4-charities-amendment-act-2012.md#DLM4013616) of the Charities Amendment Act 2012 (2012 No 4).
 
@@ -887,40 +1122,60 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 <a id="DLM345067"></a>
 
-#### 43 Commission may grant exemptions
+#### 43 Chief executive may grant exemptions
 
-(1) The Commission may, by written notice to an entity, exempt the entity from compliance with any provision or provisions of—
+(1) The chief executive may, by written notice to an entity, exempt the entity from compliance with any provision or provisions of—
 
 - (a) [section 17](#DLM345029); or
 - (b) this subpart; or
 - (c) any regulations made under this Act.
 
-(2) The exemption may be granted on any terms and conditions that the Commission thinks fit.
+(2) The exemption may be granted on any terms and conditions that the chief executive thinks fit.
 
-(3) The Commission may vary an exemption in the same way as an exemption may be granted under this section.
+(3) The chief executive may vary an exemption in the same way as an exemption may be granted under this section.
 
-(4) The Commission may, by written notice to an entity, revoke an exemption granted under this section.
+(4) The chief executive may, by written notice to an entity, revoke an exemption granted under this section.
 
 (5) An exemption under this section is not a regulation within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
-### Commission may treat entity and affiliated or closely related entities as single entity
+<details><summary>Amendment history</summary>
+
+- Section 43 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 43(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 43(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 43(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 43(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
+### Board or chief executive may treat entity and affiliated or closely related entities as single entity
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345069"></a>
 
-#### 44 Commission may treat entity and affiliated or closely related entities as single entity
+#### 44 Board or chief executive may treat entity and affiliated or closely related entities as single entity
 
-(1) The Commission may, on the request of an entity, treat the entity (the **parent entity**) and 1 or more other entities as forming part of a single entity (the **single entity**) for the purposes of any or all of the provisions of this Act if the Commission is satisfied that—
+(1) The Board or the chief executive may, on the request of an entity, treat the entity (the **parent entity**) and 1 or more other entities as forming part of a single entity (the **single entity**) for the purposes of any or all of the provisions of this Act if the Board or the chief executive is satisfied that—
 
 - (a) the other entity, or those other entities, are affiliated or closely related to the parent entity; and
 - (b) each of the entities qualifies for registration as a charitable entity; and
 - (c) it is fit and proper to treat the entities as forming part of a single entity.
 
-(2) In considering whether to act under subsection (1), the Commission must have regard to the extent to which the entities have similar charitable purposes.
+(2) In considering whether to act under subsection (1), the Board or the chief executive must have regard to the extent to which the entities have similar charitable purposes.
 
-(3) A request made under this section must be in the form prescribed by the Commission (if any).
+(3) A request made under this section must be in the form prescribed by the chief executive (if any).
 
 <details><summary>Amendment history</summary>
 
+- Section 44 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 44(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 44(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 44(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 44(3): amended, on 25 February 2012, by [section 12](../2012/4-charities-amendment-act-2012.md#DLM4013617) of the Charities Amendment Act 2012 (2012 No 4).
 
 </details>
@@ -938,21 +1193,23 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
   - (i) separately complied with by each entity that forms part of the single entity; or
   - (ii) complied with by the parent entity in relation to the single entity on behalf of the single entity and all of the entities that form part of the single entity.
 
-(2) A request made under this section must be in the form prescribed by the Commission (if any).
+(2) A request made under this section must be in the form prescribed by the chief executive (if any).
 
-(3) The Commission must have regard to a request made under this section when it is setting terms and conditions under [section 46](#DLM345073).
+(3) The Board or the chief executive must have regard to a request made under this section when it is setting terms and conditions under [section 46](#DLM345073).
 
 <details><summary>Amendment history</summary>
 
+- Section 45(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 45(2): amended, on 25 February 2012, by [section 13](../2012/4-charities-amendment-act-2012.md#DLM4013618) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 45(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
 
 <a id="DLM345073"></a>
 
-#### 46 Commission may treat parent entity and 1 or more other entities as forming part of single entity on certain terms and conditions
+#### 46 Board or chief executive may treat parent entity and 1 or more other entities as forming part of single entity on certain terms and conditions
 
-(1) The Commission may treat the parent entity and 1 or more other entities as forming part of the single entity on any terms and conditions that the Commission thinks fit, including terms and conditions relating to—
+(1) The Board or the chief executive may treat the parent entity and 1 or more other entities as forming part of the single entity on any terms and conditions that the Board or the chief executive thinks fit, including terms and conditions relating to—
 
 - (a) the manner in which the single entity may apply for registration as a charitable entity; and
 - (b) the name that must be treated as being the name of the single entity for the purposes of this Act; and
@@ -962,9 +1219,9 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - (f) the information and documents that must be included in the register in relation to the single entity and the entities that form part of that single entity; and
 - (g) the manner in which rights or powers conferred under this Act on a charitable entity may be exercised by the single entity.
 
-(2) The Commission must give written notice of those terms and conditions to the parent entity.
+(2) The Board or the chief executive must give written notice of those terms and conditions to the parent entity.
 
-(3) The Commission may vary those terms and conditions by written notice to the parent entity.
+(3) The Board or the chief executive may vary those terms and conditions by written notice to the parent entity.
 
 (4) If those terms and conditions provide that the duty under—
 
@@ -977,6 +1234,15 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - (b) being qualified for registration as a charitable entity if all of the entities that form part of the single entity are qualified for registration as charitable entities.
 
 (6) This section is subject to [section 45](#DLM345072).
+
+<details><summary>Amendment history</summary>
+
+- Section 46 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 46(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 46(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 46(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345074"></a>
 
@@ -1000,18 +1266,18 @@ If a single entity is registered as a charitable entity, then, unless the terms 
 
 <a id="DLM345075"></a>
 
-#### 48 Commission may revoke entity's status as forming part of single entity
+#### 48 Board may revoke entity's status as forming part of single entity
 
-(1) The Commission may revoke an entity's status as forming part of a single entity if—
+(1) The Board may revoke an entity's status as forming part of a single entity if—
 
-- (a) the Commission is no longer satisfied that—
+- (a) the Board is no longer satisfied that—
   - (i) the entity is affiliated or closely related to the parent entity; or
   - (ii) the entity qualifies for registration as a charitable entity; or
   - (iii) it is fit and proper to treat the entity as forming part of the single entity; or
-- (b) the Commission is satisfied that the entity has failed to comply with a term or condition referred to in [section 46](#DLM345073); or
-- (c) the parent entity has sent or delivered to the Commission a request for the Commission to revoke the entity's status as forming part of the single entity.
+- (b) the Board is satisfied that the entity has failed to comply with a term or condition referred to in [section 46](#DLM345073); or
+- (c) the parent entity has sent or delivered to the Board a request for the Board to revoke the entity's status as forming part of the single entity.
 
-(2) An entity's status as forming part of a single entity is revoked if the Commission registers a notice in the register that—
+(2) An entity's status as forming part of a single entity is revoked if the Board registers a notice in the register that—
 
 - (a) states that the entity's status as forming part of the single entity is revoked; and
 - (b) states the date on which the revocation is effective.
@@ -1021,14 +1287,33 @@ If a single entity is registered as a charitable entity, then, unless the terms 
 - (a) part of the single entity; and
 - (b) treated as a charitable entity under [section 47](#DLM345074).
 
+<details><summary>Amendment history</summary>
+
+- Section 48 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 48(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 48(1)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 48(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 48(1)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 48(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345076"></a>
 
-#### 49 Commission to observe rules of natural justice
+#### 49 Board to observe rules of natural justice
 
-In considering whether to revoke an entity's status as forming part of a single entity, the Commission must—
+In considering whether to revoke an entity's status as forming part of a single entity, the Board must—
 
 - (a) observe the rules of natural justice; and
-- (b) give the entity whose status is proposed to be revoked and the parent entity a reasonable opportunity to make submissions to the Commission on the matter.
+- (b) give the entity whose status is proposed to be revoked and the parent entity a reasonable opportunity to make submissions to the Board on the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 49: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 49(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Inquiries into charitable entities and other persons
 
@@ -1036,14 +1321,14 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 #### 50 Inquiries into charitable entities and other persons
 
-(1) The Commission may, if it considers it reasonably necessary for the purposes of carrying out its functions and exercising its powers under this Act, examine and inquire into—
+(1) The chief executive may, if it considers it reasonably necessary for the purposes of carrying out its functions and exercising its powers under this Act, examine and inquire into—
 
 - (a) any charitable entity:
 - (b) any person who has engaged in, or is engaging in, conduct that constitutes or may constitute—
   - (i) a breach of this Act; or
   - (ii) serious wrongdoing in connection with a charitable entity.
 
-(2) The Commission's power to examine and inquire into any charitable entity or person under subsection (1) includes the power to examine and inquire into the following matters in connection with the charitable entity or person:
+(2) The power to examine and inquire into any charitable entity or person under subsection (1) includes the power to examine and inquire into the following matters in connection with the charitable entity or person:
 
 - (a) the activities and proposed activities of the charitable entity or person:
 - (b) the nature, objects, and purposes of the charitable entity:
@@ -1051,16 +1336,32 @@ In considering whether to revoke an entity's status as forming part of a single 
 - (d) the results and outcomes achieved by the charitable entity or person:
 - (e) the value, condition, management, and application of the property and income belonging to the charitable entity or person.
 
+<details><summary>Amendment history</summary>
+
+- Section 50(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 50(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345079"></a>
 
 #### 51 Duty to assist
 
-(1) If the Commission considers it reasonably necessary for the purposes of carrying out its functions and exercising its powers under this Act, the Commission may, by notice in writing served on any person, require that person—
+(1) If the chief executive considers it reasonably necessary for the purposes of carrying out its functions and exercising its powers under this Act, the chief executive may, by notice in writing served on any person, require that person—
 
-- (a) to supply to the Commission, in writing signed by that person or, in the case of an entity, by an officer or competent employee or agent of the entity, within the time and in the manner specified in the notice, any information or class of information specified in the notice; or
-- (b) to supply to the Commission, or to a person specified in the notice acting on its behalf in accordance with the notice, any document or class of documents specified in the notice.
+- (a) to supply to the chief executive, in writing signed by that person or, in the case of an entity, by an officer or competent employee or agent of the entity, within the time and in the manner specified in the notice, any information or class of information specified in the notice; or
+- (b) to supply to the chief executive, or to a person specified in the notice acting on its behalf in accordance with the notice, any document or class of documents specified in the notice.
 
-(2) The person has the same privileges in relation to supplying information and documents to the Commission as witnesses have in proceedings before a court.
+(2) The person has the same privileges in relation to supplying information and documents to the chief executive as witnesses have in proceedings before a court.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 51(1)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 51(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 51(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345080"></a>
 
@@ -1077,30 +1378,38 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 <a id="DLM345081"></a>
 
-#### 53 Commission may supply inquiry information or documents
+#### 53 Chief executive may supply inquiry information or documents
 
-(1) The Commission may supply any information or documents that the Commission obtains under [sections 50 to 52](#DLM345078) to any person for either or both of the following purposes:
+(1) The chief executive may supply any information or documents that the chief executive obtains under [sections 50 to 52](#DLM345078) to any person for either or both of the following purposes:
 
 - (a) assisting the person in the exercise of the person's powers under this Act or in the performance of the person's functions under this Act:
 - (b) detecting and prosecuting offences against any other Act, but, in this case, that information and those documents are not admissible in any criminal proceedings against the person from whom the information or documents were acquired or any person to whom the information or documents relate.
 
-(2) Any person may use and disclose any information or documents supplied to the person by the Commission under this section for the purposes referred to in subsection (1).
+(2) Any person may use and disclose any information or documents supplied to the person by the chief executive under this section for the purposes referred to in subsection (1).
 
 (3) This section does not limit [sections 27 to 30](#DLM345042).
+
+<details><summary>Amendment history</summary>
+
+- Section 53 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 53(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 53(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Warning notices and publication of details of breach, serious wrongdoing, and other matters
 
 <a id="DLM345083"></a>
 
-#### 54 Commission may give warning notices
+#### 54 Chief executive may give warning notices
 
-(1) This section applies if the Commission considers that—
+(1) This section applies if the chief executive considers that—
 
 - (a) a charitable entity, or a person in connection with a charitable entity, has engaged in, or is engaging in, conduct that constitutes, or may constitute, a breach of this Act or serious wrongdoing; or
 - (b) a charitable entity is, or may be, no longer qualified to be registered as a charitable entity; or
 - (c) a person has engaged in, or is engaging in, conduct that constitutes, or may constitute, a breach of [section 37](#DLM345057).
 
-(2) The Commission may give a warning notice to—
+(2) The chief executive may give a warning notice to—
 
 - (a) the charitable entity concerned in the case of subsection (1)(a) or (b); or
 - (b) the person concerned in the case of subsection (1)(c).
@@ -1108,35 +1417,62 @@ In considering whether to revoke an entity's status as forming part of a single 
 (3) The warning notice must contain information or statements to the following effect:
 
 - (a) the name of the charitable entity or person:
-- (b) a statement of the matters that caused the Commission to give the notice:
-- (c) a statement of the action that the Commission has taken, or is considering taking, in relation to the matters that caused the Commission to give the notice:
-- (d) a statement of the action that the Commission considers should be taken to remedy the matters that caused the Commission to give the notice and the date by which this action must be taken:
-- (e) a summary of the grounds for the Commission's opinion:
+- (b) a statement of the matters that caused the chief executive to give the notice:
+- (c) a statement of the action that the chief executive has taken, or is considering taking, in relation to the matters that caused the chief executive to give the notice:
+- (d) a statement of the action that the chief executive considers should be taken to remedy the matters that caused the chief executive to give the notice and the date by which this action must be taken:
+- (e) a summary of the grounds for the chief executive's opinion:
 - (f) a statement of what might happen if the charitable entity or person does not comply with the warning notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 54 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 54(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 54(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 54(3)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 54(3)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 54(3)(d): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 54(3)(e): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345084"></a>
 
-#### 55 Commission may publish details of possible breach, possible serious wrongdoing, and other matters
+#### 55 Board may publish details of possible breach, possible serious wrongdoing, and other matters
 
-(1) This section applies if the Commission considers that the entity or person to whom the notice is given under [section 54](#DLM345083) has failed to remedy 1 or more of the matters that caused the Commission to give a notice under section 54 by the date referred to in section 54(3)(d).
+(1) This section applies if the Board considers that the entity or person to whom a notice is given under [section 54](#DLM345083) has failed to remedy, by the date referred to in section 54(3)(d), 1 or more of the matters that caused the chief executive to give the notice under section 54.
 
-(2) The Commission may, in any manner that it thinks fit, publish a notice that contains information or statements to the following effect:
+(2) The Board may, in any manner that it thinks fit, publish a notice that contains information or statements to the following effect:
 
 - (a) the name of the charitable entity or person:
-- (b) a statement to the effect that the Commission considers that—
+- (b) a statement to the effect that the Board considers that—
   - (i) the charitable entity, or a person in connection with the charitable entity, has engaged in, or is engaging in, conduct that constitutes, or may constitute, a breach of this Act or serious wrongdoing; or
   - (ii) the charitable entity is, or may be, no longer qualified to be registered as a charitable entity; or
   - (iii) the person has engaged in, or is engaging in, conduct that constitutes, or may constitute, a breach of [section 37](#DLM345057):
-- (c) a statement of the action that the Commission has taken, or is considering taking, in relation to those matters:
-- (d) a summary of the grounds for the Commission's opinion.
+- (c) a statement of the action that the Board has taken, or is considering taking, in relation to those matters:
+- (d) a summary of the grounds for the Board's opinion.
 
 (3) However,—
 
-- (a) before the Commission exercises its powers under subsection (2), the Commission must give to the charitable entity or person notice of—
-  - (i) the Commission's decision to publish a notice under this section; and
-  - (ii) the reasons for the Commission's decision; and
+- (a) before the Board exercises its powers under subsection (2), the Board must give to the charitable entity or person notice of—
+  - (i) the Board's decision to publish a notice under this section; and
+  - (ii) the reasons for the Board's decision; and
   - (iii) the entity's or person's right to appeal the decision under [section 59](#DLM345091); and
-- (b) the Commission must not exercise its powers under subsection (2) earlier than 20 working days after the date on which the notice referred to in paragraph (a) is given to the charitable entity or person.
+- (b) the Board must not exercise its powers under subsection (2) earlier than 20 working days after the date on which the notice referred to in paragraph (a) is given to the charitable entity or person.
+
+<details><summary>Amendment history</summary>
+
+- Section 55 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(1): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(2)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(2)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(2)(d): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(3)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(3)(a)(i): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(3)(a)(ii): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 55(3)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Provisions relating to how notices are given and served for purposes of various sections
 
@@ -1144,28 +1480,30 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 #### 56 Notices
 
-(1) Any notice given by the Commission under any of [sections 33](#DLM345051), [35](#DLM345053), [51](#DLM345079), [54](#DLM345083), or [55](#DLM345084) is sufficiently given if—
+(1) Any notice given under this Act by the chief executive is sufficiently given if—
 
 - (a) it is in writing; and
-- (b) it is—
-  - (i) under the seal of the Commission; or
-  - (ii) signed by the chairperson of the board of the Commission; or
-  - (iii) signed by 1 or more of the members of the Commission; or
-  - (iv) signed by any person purporting to act by direction of the Commission; and
-- (c) it is served or given in accordance with [section 57](#DLM345087) on or to the person or persons primarily concerned or on or to any person considered by the Commission to represent the person or persons primarily concerned.
+- (b) it is signed by the chief executive or a person authorised by him or her for the purpose; and
+- (c) it is served or given in accordance with [section 57](#DLM345087) on or to the person or persons primarily concerned or on or to any person considered by the chief executive or authorised person to represent the person or persons primarily concerned.
 
-(2) In all courts and in all proceedings under this Act, notices given under any of [sections 33](#DLM345051), [35](#DLM345053), [51](#DLM345079), [54](#DLM345083), or [55](#DLM345084) that purport to be signed by, or on behalf of, the Commission or to be sealed with the seal of the Commission must be treated as having been signed or sealed with due authority in accordance with subsection (1)(b) unless the contrary is proved.
+(2) In all courts and in all proceedings under this Act, notices given under this Act that purport to be signed by, or on behalf of, the chief executive must be treated as having been signed with due authority in accordance with subsection (1)(b) unless the contrary is proved.
+
+<details><summary>Amendment history</summary>
+
+- Section 56: replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345087"></a>
 
 #### 57 Service of notices
 
-(1) Any notice that is authorised to be served on, or given to, any person for the purposes of any of [sections 33](#DLM345051), [35](#DLM345053), [51](#DLM345079), [54](#DLM345083), or [55](#DLM345084) may be served or given by—
+(1) If this Act authorises the chief executive to serve a notice on, or give a notice to, any person, the notice may be served or given by—
 
 - (a) delivering it to that person; or
 - (b) leaving it at—
   - (i) the person's usual or last known place of residence or business; or
-  - (ii) the address specified by the person in any notice, application, or other document made, given, or tendered to the Commission under this Act; or
+  - (ii) the address specified by the person in any notice, application, or other document made, given, or tendered to the chief executive under this Act; or
 - (c) posting it by letter addressed to the person at that place of residence or business or at that address.
 
 (2) If any notice is sent to any person by registered letter, then,—
@@ -1176,33 +1514,58 @@ In considering whether to revoke an entity's status as forming part of a single 
 (3) If the notice is required to be served on, or given to, an entity,—
 
 - (a) the notice may be served on, or given to, an officer or any other person holding a similar position in the entity; and
-- (b) service on the entity must, unless otherwise directed by the Commission, be treated as service on all persons who are officers of the entity, or who are represented on the entity by those officers.
+- (b) service on the entity must, unless otherwise directed by the chief executive, be treated as service on all persons who are officers of the entity, or who are represented on the entity by those officers.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 57(1)(b)(ii): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 57(3)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 ### Administrative penalties
 
 <a id="DLM345089"></a>
 
-#### 58 Commission may require payment of administrative penalty
+#### 58 Chief executive may require payment of administrative penalty
 
-(1) The Commission may, by written notice to a charitable entity, require the entity to pay to the Commission an amount prescribed by regulations by way of penalty for—
+(1) The chief executive may, by written notice to a charitable entity, require the entity to pay to the chief executive an amount prescribed by regulations by way of penalty for—
 
-- (a) a failure by the charitable entity to send or deliver to the Commission a notice under [section 40](#DLM345062) within the time prescribed by that section; or
-- (b) a failure by the charitable entity to send or deliver to the Commission an annual return under [section 41](#DLM345064) within the time prescribed by that section.
+- (a) a failure by the charitable entity to send or deliver to the chief executive a notice under [section 40](#DLM345062) within the time prescribed by that section; or
+- (b) a failure by the charitable entity to send or deliver to the chief executive an annual return under [section 41](#DLM345064) within the time prescribed by that section.
 
 (2) The amounts payable under this section—
 
-- (a) must be paid to the Commission by the date for payment specified in the notice; and
-- (b) are recoverable by the Commission in any court of competent jurisdiction as a debt due to the Commission.
+- (a) must be paid to the chief executive by the date for payment specified in the notice; and
+- (b) are recoverable by the chief executive in any court of competent jurisdiction as a debt due to the chief executive.
 
-### Appeals against decisions of Commission
+<details><summary>Amendment history</summary>
+
+- Section 58 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 58(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 58(1)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 58(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 58(2)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 58(2)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
+### Appeals against decisions of Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345091"></a>
 
 #### 59 Right of appeal
 
-(1) A person who is aggrieved by a decision of the Commission under this Act may appeal to the High Court.
+(1) A person who is aggrieved by a decision of the Board under this Act may appeal to the High Court.
 
-(2) An appeal under this section must be made by lodging a notice of appeal with the Registrar of the High Court in Wellington and with the Commission within—
+(2) An appeal under this section must be made by lodging a notice of appeal with the Registrar of the High Court in Wellington and with the Board within—
 
 - (a) 20 working days after the date of the decision; or
 - (b) any further time that the High Court may allow on application made before or after the expiration of that period.
@@ -1210,8 +1573,16 @@ In considering whether to revoke an entity's status as forming part of a single 
 (3) Every notice of appeal must specify—
 
 - (a) the decision or the part of the decision appealed from; and
-- (b) the grounds of appeal in sufficient detail to fully inform the High Court and the Commission of the issues in the appeal; and
+- (b) the grounds of appeal in sufficient detail to fully inform the High Court and the Board of the issues in the appeal; and
 - (c) the relief sought.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 59(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 59(3)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345092"></a>
 
@@ -1225,18 +1596,26 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 (2) The specified date may be a date that is before or after the order is made.
 
-(3) At any time before the final determination of an appeal relating to a decision under [section 55](#DLM345084), the High Court may make an interim order preventing or restricting the exercise of a power by the Commission under that section.
+(3) At any time before the final determination of an appeal relating to a decision under [section 55](#DLM345084), the High Court may make an interim order preventing or restricting the exercise of a power by the chief executive under that section.
 
 (4) An interim order may be subject to any terms or conditions that the High Court thinks fit.
 
 (5) If the High Court refuses to make an interim order, the person or persons who applied for the order may, within 1 month after the date of the refusal, appeal to the Court of Appeal against the decision.
 
-(6) If an interim order is made under subsection (1), the Commission must,—
+(6) If an interim order is made under subsection (1), the chief executive must,—
 
 - (a) amend the register of charitable entities in accordance with the order as soon as is reasonably practicable after receiving the order; and
 - (b) include a copy of the order in the register of charitable entities, unless the court orders otherwise.
 
-(7) To enable the Commission to fulfil the duties imposed by this section, the Registrar of the court in which the interim order is made must send a copy of the order to the Commission as soon as practicable.
+(7) To enable the chief executive to fulfil the duties imposed by this section, the Registrar of the court in which the interim order is made must send a copy of the order to the chief executive as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 60(6): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 60(7): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345093"></a>
 
@@ -1244,8 +1623,8 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 (1) In determining an appeal, the High Court may—
 
-- (a) confirm, modify, or reverse the decision of the Commission or any part of it:
-- (b) exercise any of the powers that could have been exercised by the Commission in relation to the matter to which the appeal relates.
+- (a) confirm, modify, or reverse the decision of the Board or the chief executive or any part of it:
+- (b) exercise any of the powers that could have been exercised by the Board or the chief executive in relation to the matter to which the appeal relates.
 
 (2) Without limiting subsection (1), the High Court may make an order requiring an entity—
 
@@ -1262,6 +1641,13 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 (6) Nothing in this section affects the right of any person to apply, in accordance with law, for judicial review.
 
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(a): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 61(1)(b): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 <a id="DLM345094"></a>
 
 ## Part 3 Miscellaneous matters and amendments to other Acts
@@ -1270,31 +1656,51 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 ### Subpart 1 Miscellaneous matters relating to Commission
 
+<details><summary>Amendment history</summary>
+
+- Subpart 1: repealed, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
 ### Reporting obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345097"></a>
 
 #### 62 Reporting obligations in respect of financial year commencing on 1 July 2005
 
-(1) The reporting requirements and provisions that would have applied if the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) and the [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268) had not been enacted apply to the Commission in respect of the financial year commencing on 1 July 2005, rather than the reporting requirements and provisions enacted by the Crown Entities Act 2004.
+<details><summary>Amendment history</summary>
 
-(2) Therefore, for example, the Commission must comply, in respect of that financial year, with the requirements relating to annual financial statements, annual reports, statements of intent, and audits that were in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) immediately before the commencement of the [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268).
+- Section 62: repealed, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
-(3) For the purposes of this section, the Commission must be treated as if it were named in [Schedules 4](../1989/44-public-finance-act-1989.md#DLM163544), [5](../1989/44-public-finance-act-1989.md#DLM163652), and [6](../1989/44-public-finance-act-1989.md#DLM163731) of the Public Finance Act 1989 as in force immediately before the commencement of the [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268).
+</details>
 
-(4) Despite subsections (1) and (2), [section 152](../2004/115-crown-entities-act-2004.md#DLM330554) of the Crown Entities Act 2004 applies in respect of the financial year commencing on 1 July 2005.
+*\[Repealed\]*
 
 ### Bank accounts
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345099"></a>
 
 #### 63 Crown Entities Act 2004 provisions concerning bank accounts apply to Commission
 
-Despite [section 195](../2004/115-crown-entities-act-2004.md#DLM331105) of the Crown Entities Act 2004, the following apply to the Commission on and after the commencement of this section:
+<details><summary>Amendment history</summary>
 
-- (a) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of that Act; and
-- (b) every notice published in the *Gazette* for the purposes of [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of that Act (unless under the terms of the notice, the notice does not apply to the Commission); and
-- (c) every regulation made for the purposes of [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of that Act (unless under the terms of the regulation, the regulation does not apply to the Commission).
+- Section 63: repealed, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM345500"></a>
 
@@ -1388,9 +1794,9 @@ OIC Estate 2008-07-01
 
 <a id="DLM4320438"></a>
 
-#### 72A Forms and requirements prescribed by Commission
+#### 72A Forms and requirements prescribed by chief executive
 
-(1) The Commission may do 1 or more of the following things:
+(1) The chief executive may do 1 or more of the following things:
 
 - (a) prescribe forms for the purposes of this Act:
 - (b) prescribe requirements for—
@@ -1398,7 +1804,7 @@ OIC Estate 2008-07-01
   - (ii) forms to be signed by specified persons:
 - (c) prescribe requirements with which documents sent or delivered for registration must comply.
 
-(2) The Commission may prescribe a form or requirement only for the purpose of collecting information or documentation required for the Commission to perform its functions and duties under this Act.
+(2) The chief executive may prescribe a form or requirement only for the purpose of collecting information or documentation required for the chief executive to perform its functions and duties under this Act.
 
 (3) However, a form prescribed under this section may require information or documents to be included in or attached to the form for the purpose of assisting any person—
 
@@ -1407,18 +1813,23 @@ OIC Estate 2008-07-01
 
 (4) Subsection (3) applies regardless of whether the information or documentation is collected for the purposes of this Act.
 
-(5) In order to prescribe a form or requirement, the Commission—
+(5) In order to prescribe a form or requirement, the chief executive—
 
 - (a) must publish it on its Internet site; and
 - (b) may publish it in any other way.
 
-(6) In developing a form or requirement to be prescribed, the Commission must consult persons or organisations that the Commission considers to be representative of the interests of charitable entities.
+(6) In developing a form or requirement to be prescribed, the chief executive must consult persons or organisations that the chief executive considers to be representative of the interests of charitable entities.
 
 (7) A failure to comply with subsection (6) does not affect the validity of the prescribed form or requirement.
 
 <details><summary>Amendment history</summary>
 
 - Section 72A: inserted, on 25 February 2012, by [section 14](../2012/4-charities-amendment-act-2012.md#DLM4013619) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 72A heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 72A(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 72A(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 72A(5): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 72A(6): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
 
@@ -1430,8 +1841,8 @@ OIC Estate 2008-07-01
 
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
-- (c) prescribing fees payable to the Commission in respect of any matter under this Act or the manner in which fees may be calculated:
-- (d) prescribing amounts payable to the Commission by way of penalty for the purposes of [section 58](#DLM345089) or the manner in which penalties may be calculated:
+- (c) prescribing fees payable to the Board or the chief executive in respect of any matter under this Act or the manner in which fees may be calculated:
+- (d) prescribing amounts payable to the Board or the chief executive by way of penalty for the purposes of [section 58](#DLM345089) or the manner in which penalties may be calculated:
 - (e) prescribing procedures, requirements, and other matters for the register of charitable entities, including matters relating to—
   - (i) the operation of that register:
   - (ii) access to that register:
@@ -1441,19 +1852,24 @@ OIC Estate 2008-07-01
 
 (2) *\[Repealed\]*
 
-(3) The Commission may refuse to perform a function or exercise a power until the fee prescribed by regulations is paid.
+(3) The Board or the chief executive may refuse to perform a function or exercise a power until the fee prescribed by regulations is paid.
 
-(4) Any Order in Council made under subsection (1) may authorise the Commission to refund or waive, in whole or in part and on any conditions as may be prescribed by regulations, payment of any fee or amount payable in relation to any person or class of persons.
+(4) Any Order in Council made under subsection (1) may authorise the Board or the chief executive to refund or waive, in whole or in part and on any conditions as may be prescribed by regulations, payment of any fee or amount payable in relation to any person or class of persons.
 
-(5) Any fee or amount payable to the Commission is recoverable by the Commission in any court of competent jurisdiction as a debt due to the Commission.
+(5) Any fee or amount payable to the Board or the chief executive is recoverable by the Board or the chief executive in any court of competent jurisdiction as a debt due to the Board or the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 73(1)(a): repealed, on 25 February 2012, by [section 15(1)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
 - Section 73(1)(b): repealed, on 25 February 2012, by [section 15(1)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(1)(c): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 73(1)(d): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 73(2): repealed, on 25 February 2012, by [section 15(2)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 73(3): amended, on 25 February 2012, by [section 15(3)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 73(4): amended, on 25 February 2012, by [section 15(4)](../2012/4-charities-amendment-act-2012.md#DLM4013621) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 73(5): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
 
@@ -1461,23 +1877,39 @@ OIC Estate 2008-07-01
 
 #### 74 Prosecution of offences
 
-(1) An information in respect of an offence against this Act must be laid by the Commission or a person authorised by the Commission (the **authorised person**).
+(1) An information in respect of an offence against this Act must be laid by the chief executive or a person authorised by the chief executive (the **authorised person**).
 
-(2) Before an information in respect of an offence against this Act is laid against a person, the Commission or the authorised person must lay the facts of the case, so far as the Commission or the authorised person is acquainted with them, before a Crown Solicitor.
+(2) Before an information in respect of an offence against this Act is laid against a person, the chief executive or the authorised person must lay the facts of the case, so far as the chief executive or the authorised person is acquainted with them, before a Crown Solicitor.
 
-(3) The Commission or the authorised person may lay an information against a person only if a Crown Solicitor certifies that there are reasonable grounds for a prosecution.
+(3) The chief executive or the authorised person may lay an information against a person only if a Crown Solicitor certifies that there are reasonable grounds for a prosecution.
 
-(4) No action may be taken against the Commission or the authorised person for malicious prosecution in relation to a prosecution under this Act if a Crown Solicitor certified that there were reasonable grounds for bringing the prosecution.
+(4) No action may be taken against the chief executive or the authorised person for malicious prosecution in relation to a prosecution under this Act if a Crown Solicitor certified that there were reasonable grounds for bringing the prosecution.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 74(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 74(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 74(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345520"></a>
 
-#### 75 No obligation on Commission or any other person to supervise
+#### 75 No obligation on Board or chief executive or any other person to supervise
 
-This Act does not impose on the Commission or any other person any duty or obligation—
+This Act does not impose on the Board or the chief executive or any other person any duty or obligation—
 
 - (a) to supervise the affairs of any person; or
 - (b) to apply or operate any system of supervision of any class of person or of charities generally; or
 - (c) to exercise any powers conferred by this Act in respect of any particular person.
+
+<details><summary>Amendment history</summary>
+
+- Section 75 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 75: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM345521"></a>
 
@@ -1487,7 +1919,7 @@ The enactments in the [Schedule](#DLM345522) are amended in the manner indicated
 
 <a id="DLM345522"></a>
 
-## Schedule Amendments to other Acts
+## Schedule 1 Amendments to other Acts
 
 [s 76](#DLM345521)
 
@@ -1508,6 +1940,327 @@ The enactments in the [Schedule](#DLM345522) are amended in the manner indicated
 ###### Ombudsmen Act 1975 (1975 No 9)
 
 *Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296)*.
+
+<a id="DLM4572443"></a>
+
+## Schedule 2 Provisions relating to Board, chairperson, and members
+
+[s 8](#DLM345011)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 July 2012, by [section 8](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484637) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
+### Appointments in general
+
+<a id="DLM4572445"></a>
+
+#### 1 Method of appointment
+
+(1) The Minister appoints or reappoints a member of the Board, and a chairperson of the Board, by giving written notice to the member concerned.
+
+(2) A notice under subclause (1) must—
+
+- (a) state the date on which the appointment takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) in the case of the appointment of a member, state the term of the appointment.
+
+<a id="DLM4572446"></a>
+
+#### 2 Membership of Board and criteria for appointment
+
+(1) The Board comprises 3 members (*see* [section 8(1)](#DLM345011)).
+
+(2) The Minister may only appoint as a member a person who, in the Minister's opinion, has the appropriate knowledge, skills, and experience to assist the Board to perform its functions.
+
+<a id="DLM4572447"></a>
+
+#### 3 Validity of members' acts
+
+The acts of a person as a member or chairperson of the Board are valid even though—
+
+- (a) a defect existed in the appointment of the person; or
+- (b) the occasion for the person's acting, or for his or her appointment, had not arisen or had ended.
+
+<a id="DLM4572448"></a>
+
+#### 4 Validity of appointments
+
+(1) The appointment of a person as a member or chairperson of the Board is not invalid only because a defect existed in the appointment of the person.
+
+(2) This clause does not apply to a defect in the qualifications for appointment of a member.
+
+<a id="DLM4572449"></a>
+
+#### 5 Term of office
+
+(1) A member of the Board holds office for 3 years or any shorter period stated in the notice of appointment.
+
+(2) A member may be reappointed.
+
+(3) A member continues in office despite the expiry of his or her term of office until—
+
+- (a) the member is reappointed; or
+- (b) the member's successor is appointed; or
+- (c) the Minister informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed at that time.
+
+(4) This clause is subject to [clauses 6](#DLM4572450) and [7](#DLM4572451).
+
+<a id="DLM4572450"></a>
+
+#### 6 Removal of members
+
+(1) The Minister may at any time, after consultation with the person concerned, remove a member of the Board from office.
+
+(2) The removal must be made by written notice to the member (with a copy to the Board).
+
+(3) The notice must state the date on which the removal takes effect, which must not be earlier than the date on which the notice is received.
+
+(4) The Minister must notify the removal in the *Gazette* as soon as practicable after giving the notice.
+
+(5) To avoid doubt, the Minister may not remove a member unless the Minister has properly considered the matter and complied with the principles of natural justice.
+
+<a id="DLM4572451"></a>
+
+#### 7 Resignation of member
+
+(1) A member of the Board may resign from office by written notice to the Minister (with a copy to the Board) signed by the member.
+
+(2) The resignation is effective on receipt by the Minister of the notice or at any later time specified in the notice.
+
+(3) The Minister must notify the resignation in the *Gazette* as soon as practicable after receiving the notice.
+
+### Chairperson of Board
+
+<a id="DLM4572453"></a>
+
+#### 8 Term of appointment of chairperson
+
+The chairperson of the Board holds that office until—
+
+- (a) he or she resigns that office; or
+- (b) he or she is removed from it by the Minister; or
+- (c) he or she ceases to hold office as a member; or
+- (d) the term of office that may have been specified on appointment expires, unless the member is reappointed for a further term.
+
+<a id="DLM4572454"></a>
+
+#### 9 Resignation of chairperson
+
+(1) The chairperson of the Board may, without resigning as a member, resign that office by written notice to the Minister (with a copy to the Board).
+
+(2) The notice of resignation must state the date on which the resignation takes effect.
+
+(3) The Minister must notify the resignation in the *Gazette* as soon as practicable after receiving the notice.
+
+<a id="DLM4572455"></a>
+
+#### 10 Removal of chairperson
+
+(1) The Minister may, after consultation with the person concerned, remove a chairperson of the Board from that office with or without also removing that person as a member by written notice to the person (with a copy to the Board).
+
+(2) The notice of removal must state the date on which the removal takes effect.
+
+(3) The Minister must notify the removal in the *Gazette* as soon as practicable after giving the notice.
+
+### No compensation for loss of office
+
+<a id="DLM4572457"></a>
+
+#### 11 No compensation for loss of office
+
+A member or chairperson of the Board is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member or chairperson, as the case may be.
+
+### Procedure of Board
+
+<a id="DLM4572459"></a>
+
+#### 12 Procedure of Board
+
+(1) The Board may regulate its own procedure.
+
+(2) This clause is subject to [clauses 13 to 15](#DLM4572460).
+
+<a id="DLM4572460"></a>
+
+#### 13 Meetings
+
+(1) The Board or its chairperson must appoint the times and places of meetings of the Board, and give notice of those meetings to each member not present when the appointment is made.
+
+(2) The chairperson must preside at a meeting if the chairperson is present and not interested (as defined in [clause 21(5)](#DLM4572470)) in the matter.
+
+(3) If the chairperson is not present, or is interested in the matter, the Board must appoint one of its members to preside.
+
+(4) No business may be transacted at a meeting of the Board if a quorum is not present.
+
+(5) For the purposes of subclause (4) and [clause 14](#DLM4572462), **quorum** means a majority of the members.
+
+(6) Each member has 1 vote and, in addition to his or her general vote, the chairperson has a casting vote in the case of an equality of votes.
+
+(7) A resolution of the Board is passed if it is agreed to by all members present without dissent or if a majority of the votes cast on it are in favour of it.
+
+<a id="DLM4572462"></a>
+
+#### 14 Methods of holding meetings
+
+A meeting of the Board may be held—
+
+- (a) by a quorum of the members, being assembled together at the time and place appointed for the meeting; or
+- (b) by means of audio, audio and visual, or electronic communication provided that—
+  - (i) all of the members who wish to participate in the meeting have access to the technology needed to participate in the meeting; and
+  - (ii) a quorum of members can simultaneously communicate with each other throughout the meeting.
+
+<a id="DLM4572463"></a>
+
+#### 15 Unanimous written resolutions
+
+(1) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic communication) by all members is as valid and effectual as if it had been passed at a meeting of the Board duly called and constituted.
+
+(2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
+### Individual duties of members
+
+<a id="DLM4572465"></a>
+
+#### 16 Duty to comply with this Act
+
+A member must not contravene, or cause the contravention of, or agree to the Board's contravening, this Act.
+
+<a id="DLM4572466"></a>
+
+#### 17 Duty to act with honesty and integrity
+
+A member must, when acting as a member, act with honesty and integrity.
+
+<a id="DLM4572467"></a>
+
+#### 18 Duty to act in good faith
+
+A member must, when acting as a member, act in good faith.
+
+<a id="DLM4572468"></a>
+
+#### 19 Duty to act with reasonable care, diligence, and skill
+
+A member must, when acting as a member, exercise the care, diligence, and skill that a reasonable person would exercise in the same circumstances, taking into account (without limitation)—
+
+- (a) the nature of the Board; and
+- (b) the nature of the action; and
+- (c) the position of the member and the nature of the responsibilities undertaken by him or her.
+
+<a id="DLM4572469"></a>
+
+#### 20 Duty not to disclose information
+
+(1) A member who has information in his or her capacity as a member that would not otherwise be available to him or her must not disclose that information to any person, or make use of, or act on, that information, except—
+
+- (a) in the performance of the Board's functions; or
+- (b) as required or permitted by law; or
+- (c) in accordance with subclause (2); or
+- (d) in complying with the requirement for members to disclose interests.
+
+(2) A member may disclose, make use of, or act on the information if—
+
+- (a) the member is first authorised to do so by the Board or by the Minister; and
+- (b) the disclosure, use, or act in question will not, or will be unlikely to, prejudice the Board.
+
+<a id="DLM4572470"></a>
+
+#### 21 Duty to disclose conflict of interest
+
+(1) A member who is interested in a matter relating to the Board must disclose details of the nature and extent of the interest (including any monetary value of the interest)—
+
+- (a) to the chairperson of the Board; and
+- (b) in an interests register kept by the Board.
+
+(2) Disclosure under subclause (1) must be made as soon as practicable after the member becomes aware that he or she is interested.
+
+(3) A member who is interested in a matter relating to the Board must not vote or take part in any discussion or decision of the Board relating to the matter.
+
+(4) In this clause, **matter** means the Board's performance of its functions under this Act.
+
+(5) For the purposes of this clause, a person is **interested** in a matter if he or she—
+
+- (a) may derive a financial benefit from the matter; or
+- (b) is the spouse, civil union partner, de facto partner, child, or parent of a person who may derive a financial benefit from the matter; or
+- (c) may have a financial interest in a person to whom the matter relates; or
+- (d) is a partner, director, officer, Board member, or trustee of a person who may have a financial interest in a person to whom the matter relates; or
+- (e) is otherwise directly or indirectly interested in the matter.
+
+(6) However, a person is not interested in a matter—
+
+- (a) because he or she receives insurance cover, remuneration, or other benefits authorised under this Act; or
+- (b) if his or her interest is so remote or insignificant that it cannot reasonably be regarded as likely to influence him or her in carrying out his or her responsibilities under this Act.
+
+<a id="DLM4572473"></a>
+
+#### 22 Accountability for individual duties
+
+(1) A member is not liable for a breach of an individual duty under this Act.
+
+(2) However, this clause does not affect—
+
+- (a) anything in [clause 6](#DLM4572450) or [10](#DLM4572455) (removal of member or chairperson); or
+- (b) anything else for which the member may be liable under any other Act or rule of law arising from the act or omission that constitutes the breach.
+
+### Immunities and insurance
+
+<a id="DLM4572475"></a>
+
+#### 23 Immunity from civil liability
+
+(1) A member is not liable, in respect of an excluded act or omission,—
+
+- (a) to the Minister, unless it is also a breach of an individual duty under any of clauses 16 to 21:
+- (b) to any other person.
+
+(2) Nothing in this section affects—
+
+- (a) the liability of any person that is not a civil liability:
+- (b) the right of any person to apply, in accordance with the law, for judicial review.
+
+<a id="DLM4572476"></a>
+
+#### 24 Insurance for liability of member, office holder, or employee
+
+The chief executive may effect insurance cover for a member in relation to his or her acts or omissions, except an act done or omission made that is—
+
+- (a) in bad faith:
+- (b) not in the performance or intended performance of the Board's functions.
+
+<a id="DLM4572477"></a>
+
+#### 25 Breach of insurance limits
+
+(1) A member who is insured by the chief executive in breach of this Act must repay to the chief executive the cost of providing or effecting that insurance cover, to the extent that the insurance cover exceeds that which could have been provided or effected under this Act.
+
+(2) The chief executive may recover the amount as a debt due in a court of competent jurisdiction.
+
+<a id="DLM4572478"></a>
+
+#### 26 Definitions for protections from liability
+
+In [clauses 23 to 25](#DLM4572475),—
+
+**effect insurance** includes pay, whether directly or indirectly, the costs of the insurance
+
+**excluded act or omission** means an act or omission by the member in good faith and in performance or intended performance of the Board's functions
+
+**member** includes a person who was a member at any time after the commencement of this Schedule but who is no longer a member.
+
+### Fees and allowances
+
+<a id="DLM4572486"></a>
+
+#### 27 Fees and allowances
+
+(1) The members of the Board are entitled to be paid, in accordance with the fees framework,—
+
+- (a) fees as determined by the Minister; and
+- (b) reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions and duties of the Board.
+
+(2) In subclause (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
 
 **Income Tax Act 2007**
 
@@ -1555,19 +2308,29 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) This section applies if a person becomes an officer of a charitable entity because of the amendments made to the definition of officer by section 4.
 
-(2) The charitable entity must ensure that it sends or delivers notice of the change to the Commission.
+(2) The charitable entity must ensure that it sends or delivers notice of the change to the Commission or the chief executive.
 
 (3) The notice must—
 
-- (a) be in the form prescribed by the Commission (if any); and
-- (b) be accompanied by a document in the form prescribed by the Commission that is signed by, or on behalf of, the person who became an officer and that contains a certification that the person is not disqualified under section 16 of the principal Act from being an officer of the entity; and
-- (c) contain, or be accompanied by, any other information or documentation prescribed by the Commission; and
+- (a) be in the form prescribed by the Commission or the chief executive (if any); and
+- (b) be accompanied by a document in the form prescribed by the Commission or the chief executive that is signed by, or on behalf of, the person who became an officer and that contains a certification that the person is not disqualified under section 16 of the principal Act from being an officer of the entity; and
+- (c) contain, or be accompanied by, any other information or documentation prescribed by the Commission or the chief executive; and
 - (d) specify the date of commencement of this Act as the effective date of the change; and
-- (e) be sent or delivered to the Commission together with, or as part of, the first annual return to be provided by the charitable entity under section 41 of the principal Act after the commencement of this Act.
+- (e) be sent or delivered to the Commission or the chief executive together with, or as part of, the first annual return to be provided by the charitable entity under section 41 of the principal Act after the commencement of this Act.
 
 (4) This section overrides section 40(1)(c) of the principal Act and, until the notice is sent or delivered, section 24(1)(d) of that Act.
 
 (5) A term or expression that is used in this section and is defined in the principal Act has the meaning given by that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(3)(a): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(3)(b): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(3)(c): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16(3)(e): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM4320471"></a>
 
@@ -1575,19 +2338,129 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) This section applies if, before the commencement of this Act, the Commission received any information or documentation that complied with the principal Act's requirements when it was received.
 
-(2) The Commission must deal with the information or documentation as if the principal Act had not been amended by this Act.
+(2) The Commission or the chief executive, as the case may be, must deal with the information or documentation as if the principal Act had not been amended by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
 
 <a id="DLM4320472"></a>
 
 #### 18 Transitional provision for Commission prescribing form or requirement
 
-The Commission may satisfy the requirement for consultation under section 42(3) or 72A(6) of the principal Act even if the consultation occurs before the commencement of this Act.
+The Commission or the chief executive, as the case may be, may satisfy the requirement for consultation under section 42(3) or 72A(6) of the principal Act even if the consultation occurs before the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+
+</details>
+
+**Charities Amendment Act (No 2) 2012**
+
+2012-06-06
+
+see section 2
+
+<a id="DLM4577314"></a>
+
+#### 1 Title
+
+This Act is the [Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613).
+
+<a id="DLM4577315"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 July 2012.
+
+<a id="DLM4577316"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Charities Act 2005.
+
+### Provisions relating to disestablishment of Charities Commission
+
+<a id="DLM4577321"></a>
+
+#### 9 Disestablishment of Charities Commission
+
+The Charities Commission is disestablished.
+
+<a id="DLM4577322"></a>
+
+#### 10 Compensation
+
+No member of the Charities Commission is entitled to compensation for loss of office resulting from the disestablishment of the Commission.
+
+<a id="DLM4577323"></a>
+
+#### 11 Transfer of property and liabilities of Commission
+
+On the commencement of this section,—
+
+- (a) all real and personal property of the Charities Commission and all rights and liabilities of the Commission vest in the Crown; and
+- (b) all proceedings pending by or against the Commission may be continued, completed, or enforced by or against the Crown; and
+- (c) the Commission's work in progress may be carried on and completed by the chief executive or the Board.
+
+<a id="DLM4577324"></a>
+
+#### 12 Restriction of compensation for technical redundancy
+
+(1) An employee is not entitled to receive any payment or other benefit on the ground that his or her position in the Charities Commission has ceased to exist if—
+
+- (a) the position ceases to exist as a result of a transfer of functions from the Commission to the chief executive; and
+- (b) in connection with that transfer of functions,—
+  - (i) the employee is offered equivalent employment in the department (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in the department.
+
+(2) In this section, **equivalent employment** to the employee's employment in the Charities Commission is employment in the department—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
+- (d) on terms that treat the period of service with the Commission (and any other period of service recognised by the Commission as continuous service) as if it were continuous service with the department.
+
+(3) This section overrides Part 6A of the Employment Relations Act 2000.
+
+<a id="DLM4577326"></a>
+
+#### 13 Application of collective agreements to employees
+
+(1) This section limits which employees may be bound by a collective agreement that binds the chief executive of the Charities Commission before a transfer of functions from the Commission to the chief executive of the department and that, as a consequence of section 11, binds the chief executive of the department after that transfer of functions.
+
+(2) After that transfer of functions, the only employees of the department who are entitled to be bound by or enforce the collective agreement are those employees who are appointed to a position in the department that has been established (whether or not previously existing in the Commission) to enable the chief executive to perform the transferred functions.
+
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+
+(4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under sections 56(1), 57, 62(3), 63(3), and 243 of the Employment Relations Act 2000.
+
+(5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
+
+<a id="DLM4577327"></a>
+
+#### 14 Superannuation
+
+(1) Any employee of the Charities Commission who, immediately before becoming an employee of the department, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of the department.
+
+(2) Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(3) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
+
+<a id="DLM4577328"></a>
+
+#### 15 Other savings and transitional matters
+
+The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment of the Charities Commission, including the transfer of functions formerly carried out by the Commission.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1627,6 +2500,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613) (2012 No 43)
 
 [Charities Amendment Act 2012](../2012/4-charities-amendment-act-2012.md#DLM4013602) (2012 No 4)
 
