@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2012
+**Version as at:** 1 July 2012
 
 **Assent:** 30 March 1988
 
@@ -3080,15 +3080,11 @@ Canterbury Earthquake Recovery Authority
 
 Crown Law Office
 
-Department of Building and Housing
-
 Department of Conservation
 
 Department of Corrections
 
 Department of Internal Affairs
-
-Department of Labour
 
 Department of the Prime Minister and Cabinet
 
@@ -3106,9 +3102,9 @@ Ministry for Primary Industries
 
 Ministry for the Environment
 
-Ministry of Defence
+Ministry of Business, Innovation, and Employment
 
-Ministry of Economic Development
+Ministry of Defence
 
 Ministry of Education
 
@@ -3121,8 +3117,6 @@ Ministry of Justice
 Ministry of Maori Development
 
 Ministry of Pacific Island Affairs
-
-Ministry of Science and Innovation
 
 Ministry of Social Development
 
@@ -3148,11 +3142,12 @@ The Treasury
 - Schedule 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/65-state-sector-canterbury-earthquake-recovery-authority-order-2011.md) of the State Sector (Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/65).
 - Schedule 1 Customs Department: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Schedule 1 Department for Courts: repealed, on 1 October 2003, by [section 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Schedule 1 Department of Building and Housing: inserted, on 1 November 2004, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/324-state-sector-department-of-building-and-housing-order-2004.md) of the State Sector (Department of Building and Housing) Order 2004 (SR 2004/324).
+- Schedule 1 Department of Building and Housing: repealed, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 - Schedule 1 Department of Child, Youth and Family Services: repealed, on 1 July 2006, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/128-state-sector-department-of-child-youth-and-family-services-order-2006.md) of the State Sector (Department of Child, Youth and Family Services) Order 2006 (SR 2006/128).
 - Schedule 1 Department of Corrections: inserted, on 1 October 1995, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/28-state-sector-order-1995.md) of the State Sector Order 1995 (SR 1995/28).
 - Schedule 1 Department of Health: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Schedule 1 Department of Justice: repealed, on 1 December 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Schedule 1 Department of Labour: repealed, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 - Schedule 1 Department of Scientific and Industrial Research: repealed, on 10 April 1998, by [section 48(3)](../1992/47-crown-research-institutes-act-1992.md#DLM265669) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Department of Social Welfare: repealed (with effect on 1 October 2001), on 2 August 2003, by [section 7(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Department of Statistics: repealed, on 15 December 1994, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
@@ -3169,10 +3164,11 @@ The Treasury
 - Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+- Schedule 1 Ministry of Business, Innovation, and Employment: inserted, on 1 July 2012, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 - Schedule 1 Ministry of Commerce: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Schedule 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Ministry of Defence: amended, on 1 April 1990, by [section 103](../1990/28-defence-act-1990.md#DLM206944) of the Defence Act 1990 (1990 No 28).
-- Schedule 1 Ministry of Economic Development: inserted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Schedule 1 Ministry of Economic Development: repealed, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 - Schedule 1 Ministry of Energy: repealed, on 31 December 1990, by [section 3(2)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
 - Schedule 1 Ministry of External Relations and Trade: repealed, on 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Schedule 1 Ministry of Fisheries: repealed, on 1 July 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011 (SR 2011/136).
@@ -3185,7 +3181,7 @@ The Treasury
 - Schedule 1 Ministry of Maori Development: inserted, on 1 January 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/95-state-sector-order-1991.md) of the State Sector Order 1991 (SR 1991/95).
 - Schedule 1 Ministry of Pacific Island Affairs: inserted, on 1 July 1990, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) of the State Sector Order 1990 (SR 1990/97).
 - Schedule 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Schedule 1 Ministry of Science and Innovation: inserted, on 1 November 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/247-state-sector-ministry-of-science-and-innovation-order-2010.md) of the State Sector (Ministry of Science and Innovation) Order 2010 (SR 2010/247).
+- Schedule 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 - Schedule 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by [section 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Ministry of Youth Affairs: repealed, on 1 October 2003, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/240-state-sector-ministry-of-youth-affairs-order-2003.md) of the State Sector (Ministry of Youth Affairs) Order 2003 (SR 2003/240).
 - Schedule 1 National Library Department: repealed, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
@@ -3701,6 +3697,8 @@ At Wellington this 26th day of March 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
+Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
 **Order**
 
 <a id="DLM4440402"></a>
@@ -3725,11 +3723,87 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 29 March 2012.
 
+**State Sector (Ministry of Business, Innovation, and Employment) Order 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 14th day of May 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 30A, 30C, and 30K of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
+
+<a id="DLM4584210"></a>
+
+#### 1 Title
+
+This order is the [State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md).
+
+<a id="DLM4584211"></a>
+
+#### 2 Commencement
+
+(1) Clauses 3 and 7 come into force on 24 May 2012.
+
+(2) The rest of this order comes into force on 1 July 2012.
+
+<a id="DLM4584215"></a>
+
+#### 5 Application of employee provisions
+
+Sections 30E to 30G of the State Sector Act 1988 apply to the transfer of the functions of the former departments and ministries to the Ministry of Business, Innovation, and Employment.
+
+<a id="DLM4584216"></a>
+
+#### 6 Application of consequential changes to references provisions
+
+Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 24 months, beginning on 1 July 2012 and ending on 30 June 2014, after the transfer of the functions of the former departments and ministries to the Ministry of Business, Innovation, and Employment.
+
+<a id="DLM4584217"></a>
+
+#### 7 Transitional provision relating to 2012 Budget documents
+
+(1) To avoid doubt, any reference in the following documents to any of the former departments and ministries or to the Ministry of Consumer Affairs must, on and after 1 July 2012, be read as a reference to the Ministry of Business, Innovation, and Employment or to part of the Ministry of Business, Innovation, and Employment, as the context requires:
+
+- (a) *The Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2013* (B.5):
+- (b) *Information Supporting the Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2013* (B.5A).
+
+(2) To avoid doubt, any reference in the following documents to the Responsible Minister for any of the former departments and ministries must, on and after 1 July 2012, be read as a reference to the Responsible Minister for the Ministry of Business, Innovation, and Employment:
+
+- (a) *The Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2013* (B.5):
+- (b) *Information Supporting the Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2013* (B.5A).
+
+(3) The statements of intent for 2012–2015 for the former departments and ministries must be taken to be the Statement of Intent for 2012–2015 for the Ministry of Business, Innovation, and Employment.
+
+<a id="DLM4584218"></a>
+
+#### 8 Transitional provision relating to Ministry of Consumer Affairs
+
+(1) The purpose of this clause is to provide a transitional period relating to certain functions, duties, and powers of the Ministry of Consumer Affairs, which was, until 1 July 2012, part of the Ministry of Economic Development.
+
+(2) References in the following regulations to the Ministry of Consumer Affairs must be read as if they were references to the Ministry of Business, Innovation, and Employment:
+
+- (a) regulations 17 and 18(1) of the Financial Service Providers (Dispute Resolution—Reserve Scheme Fees) Rules 2010:
+- (b) the definition of reserve scheme governance contract in regulation 3 of the Financial Service Providers (Appointment of Reserve Scheme) Order 2010:
+- (c) paragraph (d) of the definition of competent organisation in regulation 16, and forms 2, 6, and 8 of Schedule 5 of the Weights and Measures Regulations 1999.
+
+(3) The reference in regulation 35A(5)(b) of the Disputes Tribunals Rules 1989 to the head of the Ministry of Consumer Affairs must be read as if it were a reference to the chief executive of the Ministry of Business, Innovation, and Employment.
+
+(4) This clause expires on 30 June 2014.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 17 May 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 30 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3770,6 +3844,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) (SR 2012/91)
+
 [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109) (SR 2012/54)
 
 [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136)
@@ -3781,8 +3857,6 @@ Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
-
-[State Sector (Ministry of Science and Innovation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/247-state-sector-ministry-of-science-and-innovation-order-2010.md) (SR 2010/247)
 
 [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894849) (SR 2010/93)
 
@@ -3839,8 +3913,6 @@ Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-
 Valuation Department (Restructuring) Act 1998 (1998 No 70): [section 14(2)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790)
 
 Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617)
-
-[State Sector Order 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/164-state-sector-order-1997.md) (SR 1997/164)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
