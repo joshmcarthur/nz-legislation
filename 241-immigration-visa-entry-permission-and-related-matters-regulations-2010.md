@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2012
+**Version as at:** 2 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -72,7 +72,14 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **civilian component** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
 
-**dependent child** means a child who is totally or substantially reliant on the applicant or the applicant's spouse or partner for financial support, regardless of whether the child lives with the applicant or his or her spouse or partner, or both
+**dependent child**—
+
+- (a) means a child who is totally or substantially reliant on the applicant or the applicant's spouse or partner for financial support, regardless of whether the child lives with the applicant or his or her spouse or partner, or both; and
+- (b) includes, for the purposes of [regulations 20(2)(a) and (4)](#DLM3148143) and [21(6)(b)(i)](#DLM3148144), a child who—
+  - (i) is financially independent; and
+  - (ii) is at least 18 years old but less than 21 years old; and
+  - (iii) is single; and
+  - (iv) has no children
 
 **identity document** means a document that—
 
@@ -101,6 +108,7 @@ These regulations come into force at 2 am on 29 November 2010.
 - Regulation 4(1) **approved form**: amended, at 2 am on 29 November 2010, by [regulation 5(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **Armed Forces**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **Civil Staff**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **dependent child**: replaced, on 2 July 2012, by [regulation 4](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487656) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012 (SR 2012/107).
 - Regulation 4(1) **military craft**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **person who previously held a resident visa**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **prescribed fee**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -1376,82 +1384,78 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: added, at 2 am on 29 November 2010, by [regulation 35](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317355) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 4: replaced, on 2 July 2012, by [regulation 5](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487645) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012 (SR 2012/107).
 
 </details>
 
-| **Regulation under which fee prescribed** | **Matter for which fee prescribed** | **New Zealand** | **The Pacific** | **Fee (NZ$)**<br>**Country of citizenship, residence, etc (as determined in accordance with regulation 4A)** | <br>**Rest of**<br>**World** |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [5(1) and (2)(d)(iia)](#DLM3148123) | Residence class visa application—Skilled Migrant Category |  |  | 1,550 |  | 1,350 | 2,050 |
-|  | Residence class visa application—Investor Plus (Investor 1 Category) |  |  | 3,500 |  | 3,400 | 3,400 |
-|  | Residence class visa application—Investor (Investor 2 Category) |  |  | 3,500 |  | 3.400 | 3,400 |
-|  | Residence class visa application—Entrepreneur Plus Category |  |  | 2,800 |  | 2,800 | 2,800 |
-|  | Residence class visa application—Entrepreneur Category |  |  | 2,800 |  | 2,800 | 2,800 |
-|  | Residence class visa application—Family Category |  |  | 790 |  | 790 | 1,350 |
-|  | Residence class visa application—Samoan Quota scheme |  |  | 615 |  | 600 |  |
-|  | Residence class visa application—Pacific Access Category |  |  | 665 |  | 650 |  |
-|  | Residence class visa application—Refugee Family Support Category |  |  | 500 |  | 490 | 690 |
-|  | Residence class visa application—Residence from Work Category |  |  | 790 |  |  |  |
-|  | Residence class visa application—Parent Retirement Category |  |  | 2,800 |  | 2,800 | 2,800 |
-|  | Residence class visa application—any other residence category of immigration instruction |  |  | 790 |  | 790 | 1,350 |
-| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa |  |  | 160 |  | 160 | 160 |
-| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa |  |  | 160 |  | 160 | 160 |
-| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa |  |  | 160 |  | 160 | 160 |
-| [6(1)(d) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa |  |  | 160 |  | 160 | 160 |
-| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (physical) |  |  | 560 |  | 560 | 560 |
-|  | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (electronic) |  |  | 440 |  | 440 | 440 |
-|  | Notification of expression of interest in applying for residence class visa—Investor 2 Category |  |  | 510 |  | 510 | 510 |
-|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) |  |  | 60 |  | 60 |  |
-|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) |  |  | 25 |  | 25 |  |
-| [10(1) and (2)(e)(iia)](#DLM3148131) | Temporary visa application—visitor visa |  |  | 140 |  | 110 | 140 |
-|  | Temporary visa application—student visa |  |  | 220 |  | 170 | 230 |
-|  | Temporary entry class visa application—limited visa: limited student visa |  |  | 220 |  | 170 | 230 |
-|  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer |  |  | 230 |  | 200 | 230 |
-|  | Temporary entry class visa application—limited visa: any other category |  |  | 140 |  | 110 | 140 |
-|  | Temporary visa application—student visa made online by education provider |  |  | 80 |  |  |  |
-|  | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) |  |  | 310 |  | 310 | 310 |
-|  | Temporary visa application—work visa under working holiday scheme |  |  | 140 |  |  | 140 |
-|  | Temporary visa application—work visa under working holidaymaker extension |  |  | 140 |  |  | 140 |
-|  | Temporary visa application—work visa under any other category of immigration instruction (physical) |  |  | 230 |  | 200 | 230 |
-|  | Temporary visa application—work visa under any other category of immigration instruction (electronic) |  |  | 200 |  | 200 | 200 |
-|  | Temporary visa application—Long-term Business Visa |  |  | 2,800 |  | 2,400 | 2,800 |
-|  | Temporary visa application—group visitor visa per person (made offshore only): Beijing, Shanghai, Taipei |  |  |  |  |  | 70 |
-|  | Temporary visa application—group visitor visa per person (made offshore only): Bangkok (Thai citizens only) |  |  |  |  |  | 70 |
-|  | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) |  |  |  |  |  | 45 |
-|  | Temporary visa application—group visitor visa per person (made offshore only): other |  |  | 70 |  | 70 | 70 |
-|  | Temporary visa application—Retirement Category visitor visa |  |  | 2,800 |  | 2,800 | 2,800 |
-| [10(1)(a)](#DLM3148131), [12(1) and (3)(g)](#DLM3148133) | Temporary visa application—work visa under working holiday scheme described in Schedule 1 |  |  | 140 |  |  | 140 |
-| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa |  |  | 160 |  |  |  |
-| [15(1)(d)(iia)](#DLM3148137) | Transit visa application |  |  | 130 |  | 130 | 130 |
-|  | Transit visa application—group Chinese nationals per person |  |  | 70 |  |  | 70 |
-| [26AA(a)](#DLM3463812) | Request for special direction |  |  | 160 |  | 160 | 160 |
-| [26AA(b)](#DLM3463812) | Residence class visa granted under section 61 of Act |  |  | 715 |  |  |  |
-| [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act |  |  | 300 |  |  |  |
-| [26AA(c)](#DLM3463812) | Application for variation of travel conditions imposed by immigration instructions on temporary entry class visa |  |  | 140 |  |  |  |
-| [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval to recruit overseas workers |  |  | 210 |  |  |  |
-| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle |  |  | 210 |  |  |  |
-| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter |  |  | 240 |  | 240 | 240 |
-| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category |  |  | 75 |  |  |  |
-| [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation |  |  | 1,430 |  |  |  |
-|  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation |  |  | 410 |  |  |  |
-| [26AA(i)](#DLM3463812) | Reconsideration of application from employer for accreditation |  |  | 160 |  |  |  |
-| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation |  |  | 1,430 |  |  |  |
-|  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation |  |  | 410 |  |  |  |
-| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status |  |  | 715 |  |  |  |
-| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions |  |  | 190 |  |  |  |
-| [26AA(l)](#DLM3463812) | First or subsequent, or change of, business plan—investor category |  |  | 770 |  | 750 | 750 |
-| [32(1)(a)](#DLM3148157) | Confirmation of immigration status |  |  | 90 |  |  |  |
-| [32(1)(b)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another |  |  | 90 |  | 90 | 90 |
-| [33(1)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport |  |  | 130 |  | 130 | 130 |
-| [33(2)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport |  |  | 80 |  | 80 | 80 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4: amended, on 30 April 2012, by [regulation 5(2)](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331108) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
-- Schedule 4: amended, on 17 April 2012, by [regulation 5(1)](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331108) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
-- Schedule 4: amended, at 2 am on 29 November 2010, by [regulation 4](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010 (SR 2010/429).
-
-</details>
+| **Regulation under which fee prescribed** | **Matter for which fee prescribed**<br>**New Zealand** | **Fee (NZ$)**<br>**Pacific** | **Rest of World** |  |
+| --- | --- | --- | --- | --- |
+| [5(1) and (2)(d)(iia)](#DLM3148123) | Residence class visa application—Skilled Migrant Category | 1,810 | 1,550 | 2,400 |
+|  | Residence class visa application—Investor Plus (Investor 1 Category) | 4,100 | 3,990 | 3,990 |
+|  | Residence class visa application—Investor (Investor 2 Category) | 4,100 | 3,990 | 3,990 |
+|  | Residence class visa application—Entrepreneur Plus Category | 3,200 | 3,200 | 3,200 |
+|  | Residence class visa application—Entrepreneur Category | 3,200 | 3,200 | 3,200 |
+|  | Residence class visa application—Family Category | 930 | 930 | 1,600 |
+|  | Residence class visa application—Samoan Quota scheme | 710 | 690 |  |
+|  | Residence class visa application—Pacific Access Category | 770 | 750 |  |
+|  | Residence class visa application—Refugee Family Support Category | 580 | 570 | 800 |
+|  | Residence class visa application—Residence from Work Category | 930 |  |  |
+|  |  |  |  |  |
+|  | Residence class visa application—Parent Retirement Category | 3,200 | 3,200 | 3,200 |
+|  | Residence class visa application—any other residence category | 930 | 930 | 1,600 |
+| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 180 | 180 | 180 |
+| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa | 180 | 180 | 180 |
+| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa | 180 | 180 | 180 |
+| [6(1)(d) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa | 180 | 180 | 180 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (physical) | 650 | 650 | 650 |
+|  | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (electronic) | 510 | 510 | 510 |
+|  | Notification of expression of interest in applying for residence class visa—Investor 2 Category | 595 | 595 | 595 |
+|  | Notification of expression of interest in applying for residence class visa—Parent Category (physical) | 420 | 420 | 420 |
+|  | Notification of expression of interest in applying for residence class visa—Parent Category (electronic) | 330 | 330 | 330 |
+|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 70 | 70 | 70 |
+|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) | 30 | 30 | 30 |
+| [10(1) and (2)(e)(iia)](#DLM3148131) | Temporary visa application—visitor visa | 165 | 130 | 165 |
+|  | Temporary visa application—student visa | 250 | 195 | 270 |
+|  | Temporary entry class visa application—limited visa: limited student visa | 250 | 195 | 270 |
+|  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer | 270 | 230 | 270 |
+|  | Temporary entry class visa application—limited visa: any other category | 165 | 135 | 165 |
+|  | Temporary visa application—student visa made online by education provider | 95 |  |  |
+|  | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List) | 360 | 360 | 360 |
+|  | Temporary visa application—work visa under working holiday scheme | 165 |  | 165 |
+|  | Temporary visa application—work visa under working holidaymaker extension | 165 |  | 165 |
+|  | Temporary visa application—work visa under any other category of immigration instruction (physical) | 270 | 230 | 270 |
+|  | Temporary visa application—work visa under any other category of immigration instruction (electronic) | 230 | 230 | 230 |
+|  | Temporary visa application—Long-term Business Visa | 3,200 | 2,700 | 3,200 |
+|  | Temporary visa application— group visitor visa per person (made offshore only): Beijing, Shanghai, Taipei |  |  | 80 |
+|  | Temporary visa application— group visitor visa per person (made offshore only): Bangkok (Thai citizens only) |  |  | 80 |
+|  | Temporary visa application— group visitor visa per person (made offshore only): approved destination status (China) |  |  | 50 |
+|  | Temporary visa application— group visitor visa per person (made offshore only): other | 80 | 80 | 80 |
+|  | Temporary visa application— Retirement Category visitor visa | 3,200 | 3,200 | 3,200 |
+| [10(1)(a)](#DLM3148131), [12(1) and (3)(g)](#DLM3148133) | Temporary visa application—work visa under working holiday scheme described in Schedule 1 | 140 |  | 140 |
+| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa | 185 |  |  |
+| [15(1)(d)(iia)](#DLM3148137) | Transit visa application | 140 | 140 | 140 |
+|  | Transit visa application—group Chinese nationals per person | 80 |  | 80 |
+| [26AA(a)](#DLM3463812) | Request for special direction | 185 | 185 | 185 |
+| [26AA(b)](#DLM3463812) | Residence class visa granted under section 61 of Act | 835 |  |  |
+| [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act | 350 |  |  |
+| [26AA(c)](#DLM3463812) | Application for variation of travel conditions imposed by immigration instructions on temporary entry class visa | 165 |  |  |
+| [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 250 |  |  |
+| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 250 |  |  |
+| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 280 | 280 | 280 |
+| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category | 85 |  |  |
+| [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation | 1,700 |  |  |
+|  |  |  |  |  |
+|  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation | 480 |  |  |
+| [26AA(i)](#DLM3463812) | Reconsideration of application from employer for talent employer accreditation | 185 |  |  |
+| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,700 |  |  |
+|  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 480 |  |  |
+| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 835 |  |  |
+| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 220 |  |  |
+| [26AA(l)](#DLM3463812) | First or subsequent, or change of, business plan-investor category | 900 | 875 | 875 |
+| [32(1)(a)](#DLM3148157) | Confirmation of immigration status | 105 |  |  |
+| [32(1)(b)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 105 | 105 | 105 |
+| [33(1)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 130 | 130 | 130 |
+| [33(2)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 80 | 80 | 80 |
 
 <a id="DLM3463820"></a>
 
@@ -1523,7 +1527,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 30 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 2 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1564,10 +1568,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487649) (SR 2012/107)
+
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331100) (SR 2012/36)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812811) (SR 2011/214)
-
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369612) (SR 2010/429)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317300) (SR 2010/382)
