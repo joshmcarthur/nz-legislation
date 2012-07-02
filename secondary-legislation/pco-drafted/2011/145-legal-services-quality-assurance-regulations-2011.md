@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services (Quality Assurance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2011-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2012-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2011
+**Version as at:** 2 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -106,15 +106,16 @@ These regulations come into force on 1 July 2011.
 
 (3) For the purposes of subclause (2)(c), the Secretary may take into account any course that the applicant has successfully completed and that the Secretary considers relevant to an area of law to which the application relates.
 
-(4) The applicant must provide work samples as proof of the applicant's recent experience in each area of law to which the application relates.
+(4) Subclauses (5) to (7) apply to an applicant who, in relation to the relevant experience and competence requirements set out in the [Schedule](#DLM3744314), does not satisfy the requirement that his or her relevant experience be recent experience.
 
-(5) In subclause (4), **work samples** includes any—
+(5) The Secretary may decide that the applicant meets the criteria in subclause (1) if, having taken into account the applicant's experience as a lawyer, the Secretary—
 
-- (a) correspondence to or on behalf of a client:
-- (b) research notes:
-- (c) affidavits:
-- (d) opening and closing addresses:
-- (e) examination notes.
+- (a) is satisfied that the applicant meets the relevant experience and competence requirements in all other respects; and
+- (b) is satisfied of the matter in subclause (2)(c).
+
+(6) The Secretary may require the applicant to provide other proof of the applicant's current legal knowledge and experience.
+
+(7) Subclause (2)(a) is subject to subclause (5).
 
 <details><summary>Amendment history</summary>
 
@@ -122,7 +123,10 @@ These regulations come into force on 1 July 2011.
 - Regulation 6(2)(b): amended, on 20 October 2011, by [regulation 4](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996107) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
 - Regulation 6(2)(c): amended, on 8 September 2011, by [regulation 4(2)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
 - Regulation 6(3): amended, on 8 September 2011, by [regulation 4(3)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
-- Regulation 6(4): amended, on 8 September 2011, by [regulation 4(4)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
+- Regulation 6(4): replaced, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+- Regulation 6(5): replaced, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+- Regulation 6(6): inserted, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+- Regulation 6(7): inserted, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
 
 </details>
 
@@ -141,17 +145,13 @@ These regulations come into force on 1 July 2011.
 
 #### 8 References
 
-(1) The applicant must provide at least 2 references.
-
-(2) If the applicant intends to provide legal aid services or specified legal services in more than 1 area of law, the applicant must provide 1 reference for each area.
-
-(3) The references provided must be based on the referee's direct experience and knowledge of the applicant's skill in the area of law to which the application relates.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8(3): amended, on 8 September 2011, by [regulation 5](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920919) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
+- Regulation 8: revoked, on 2 July 2012, by [regulation 5](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462709) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3744358"></a>
 
@@ -168,6 +168,54 @@ These regulations come into force on 1 July 2011.
   - (i) an information for clients form:
   - (ii) a standard letter of engagement to be provided to new clients at the commencement of a retainer:
 - (e) evidence of the applicant's existing office management practices.
+
+### Work samples and references
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 July 2012, by [regulation 6](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462710) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+
+</details>
+
+<a id="DLM4590512"></a>
+
+#### 9A Work samples
+
+(1) Every applicant must provide work samples as proof of the applicant's recent experience in each area of law to which the application relates, unless the Secretary gives the applicant written notice that the applicant is not required to do so for the reasons specified in that notice.
+
+(2) If the Secretary gives notice that an applicant is not required to provide work samples in accordance with subclause (1), the Secretary may require the applicant to provide other proof of the applicant's recent experience.
+
+(3) In this regulation, **work samples** includes any—
+
+- (a) correspondence to or on behalf of a client:
+- (b) research notes:
+- (c) affidavits:
+- (d) opening and closing addresses:
+- (e) examination notes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 2 July 2012, by [regulation 6](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462710) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+
+</details>
+
+<a id="DLM4590514"></a>
+
+#### 9B References
+
+(1) Every applicant must provide at least 2 references, unless the Secretary gives the applicant written notice that the applicant is not required to do so for the reasons specified in that notice.
+
+(2) If an applicant intends to provide legal aid services or specified legal services in more than 1 area of law, the applicant must provide 1 reference for each area, unless the Secretary gives the applicant written notice that the applicant is not required to do so for the reasons specified in that notice.
+
+(3) If the Secretary gives notice that an applicant is not required to provide references in accordance with subclauses (1) and (2), the Secretary may require the applicant to provide other proof of the applicant's experience and competence.
+
+(4) The references provided must be based on the referee's direct experience and knowledge of the applicant's skill in the area of law to which the application relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9B: inserted, on 2 July 2012, by [regulation 6](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462710) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+
+</details>
 
 ### Conditions that may be imposed by Secretary
 
@@ -546,13 +594,21 @@ For mental health proceedings, the applicant must have—
 
 <a id="DLM3744501"></a>
 
-#### 12 Refugee and immigration
+#### 12 Refugees and protected persons
 
-For any refugee or immigration proceedings, the applicant must have—
+For any refugee proceedings, the applicant must have—
 
 - (a) at least 18 months' recent experience working on refugee and protected persons cases; and
 - (b) had substantial and active involvement in at least 5 cases at the Refugee Status Branch level; and
-- (c) actively participated in at least 1 proceeding before the Immigration Protection Tribunal, the Deportation Review Tribunal, the Refugee Status Appeal Authority, or the Removal Review Authority.
+- (c) actively participated in at least 1 proceeding before the Immigration and Protection Tribunal, the Deportation Review Tribunal, the Refugee Status Appeal Authority, or the Removal Review Authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 12 heading: replaced, on 2 July 2012, by [regulation 7(1)(a)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+- Schedule clause 12: amended, on 2 July 2012, by [regulation 7(1)(b)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+- Schedule clause 12(c): amended, on 2 July 2012, by [regulation 7(1)(c)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+
+</details>
 
 ### Experience and competence requirements in relation to appeals (civil or criminal)
 
@@ -563,7 +619,13 @@ For any refugee or immigration proceedings, the applicant must have—
 For proceedings before the Court of Appeal or Supreme Court, the applicant must have—
 
 - (a) at least 5 years' recent experience in litigation work; and
-- (b) had substantial and active involvement in 5 appeal proceedings of various types including, without limitation, pre-trial hearings, Solicitor-General’s appeal, and appeal by way of case stated.
+- (b) had substantial and active involvement in 5 appeal proceedings of various types (including, without limitation, pre-trial hearings, Solicitor-General's appeal, and appeal by way of case stated), all of which must have been held in the High Court or in another higher court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 13(b): replaced, on 2 July 2012, by [regulation 7(2)](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462715) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+
+</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -575,7 +637,7 @@ Date of notification in *Gazette*: 26 May 2011.
 
 ### 1 General
 
-This is a reprint of the Legal Services (Quality Assurance) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 20 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services (Quality Assurance) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 2 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -615,6 +677,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Legal Services (Quality Assurance) Amendment Regulations 2012](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462700) (SR 2012/96)
 
 [Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996100) (SR 2011/319)
 
