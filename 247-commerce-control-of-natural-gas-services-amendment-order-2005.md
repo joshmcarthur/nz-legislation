@@ -2,6 +2,7 @@
 title: "Commerce (Control of Natural Gas Services) Amendment Order 2005"
 work: "secondary-legislation/pco-drafted/2005/247"
 number: "SR 2005/247"
+made: "2005-08-15"
 gazetted: "2005-08-18"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2005-08-18"
 
 # Commerce (Control of Natural Gas Services) Amendment Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/247/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/247/en/2012-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 July 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Commerce (Control of Natural Gas Services) Amendment Order 2005: expired, on 2 July 2012, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) of the Commerce (Control of Natural Gas Services) Order 2005 (SR 2005/213).
+
+</details>
 
 Pursuant to section [53](../../../act/public/1986/5-commerce-act-1986.md#DLM88438) of the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy, who is satisfied that the services described in this order may be controlled under section [52](../../../act/public/1986/5-commerce-act-1986.md#DLM88436) of the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622), makes the following order.
 
@@ -83,3 +96,19 @@ Thirdly, the amendment states, for the avoidance of doubt, that Vector Limited i
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 August 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Commerce (Control of Natural Gas Services) Amendment Order 2005. The eprint incorporates all the amendments to the order as at 2 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Commerce (Control of Natural Gas Services) Order 2005 (SR 2005/213): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md)
