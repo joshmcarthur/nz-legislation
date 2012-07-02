@@ -10,9 +10,9 @@ gazetted: "2005-07-28"
 
 # Commerce (Control of Natural Gas Services) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/213/en/2008-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/213-commerce-control-of-natural-gas-services-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/213/en/2012-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2008
+**Version as at:** 2 July 2012
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Commerce (Control of Natural Gas Services) Order 2005: expired, on 2 July 2012, by [clause 3](#DLM340945).
+
+</details>
 
 Pursuant to [section 53](../../../act/public/1986/5-commerce-act-1986.md#DLM88438) of the Commerce Act 1986, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy, who is satisfied that the services described in this order may be controlled under [section 52](../../../act/public/1986/5-commerce-act-1986.md#DLM88436) of the Commerce Act 1986, makes the following order.
 
@@ -179,7 +185,7 @@ Date of notification in *Gazette*: 28 July 2005.
 
 ### 1 General
 
-This is a reprint of the Commerce (Control of Natural Gas Services) Order 2005. The reprint incorporates all the amendments to the order as at 14 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce (Control of Natural Gas Services) Order 2005. The reprint incorporates all the amendments to the order as at 2 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -223,3 +229,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Commerce Amendment Act 2008 (2008 No 70): [section 33](../../../act/public/2008/70-commerce-amendment-act-2008.md#DLM1453537)
 
 [Commerce (Control of Natural Gas Services) Amendment Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/247-commerce-control-of-natural-gas-services-amendment-order-2005.md) (SR 2005/247)
+
+Commerce (Control of Natural Gas Services) Order 2005 (SR 2005/213): [clause 3](#DLM340945)
