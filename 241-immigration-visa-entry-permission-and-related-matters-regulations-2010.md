@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2012
+**Version as at:** 5 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -843,6 +843,7 @@ A prescribed fee is imposed for the following matters:
 - (b) the grant of a residence class or temporary entry class visa under section 61 of the Act:
 - (c) an application for variation of travel conditions on any type or class of visa for which travel conditions may be imposed by immigration instructions:
 - (d) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under Essential Skills Category immigration instructions:
+- (da) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign charter fishing vessels instructions:
 - (e) a request under immigration instructions for supplementary seasonal employment approval in principle:
 - (f) a call-out fee where an office of the Department is opened outside normal working hours in order to process an immigration matter:
 - (g) registration under the Refugee Family Support Category immigration instructions:
@@ -856,6 +857,7 @@ A prescribed fee is imposed for the following matters:
 <details><summary>Amendment history</summary>
 
 - Regulation 26AA: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26AA(da): inserted, on 5 July 2012, by [regulation 4](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
 - Regulation 26AA(ia): inserted, on 30 April 2012, by [regulation 4](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331107) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 
 </details>
@@ -1440,6 +1442,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act | 350 |  |  |
 | [26AA(c)](#DLM3463812) | Application for variation of travel conditions imposed by immigration instructions on temporary entry class visa | 165 |  |  |
 | [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 250 |  |  |
+| [26AA(da)](#DLM3463812) | Request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign charter fishing vessels instructions | 4,900 |  |  |
 | [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 250 |  |  |
 | [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 280 | 280 | 280 |
 | [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category | 85 |  |  |
@@ -1456,6 +1459,12 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [32(1)(b)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 105 | 105 | 105 |
 | [33(1)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 130 | 130 | 130 |
 | [33(2)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 80 | 80 | 80 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 5 July 2012, by [regulation 5](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487908) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
+
+</details>
 
 <a id="DLM3463820"></a>
 
@@ -1527,7 +1536,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 2 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 5 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1567,6 +1576,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487900) (SR 2012/117)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487649) (SR 2012/107)
 
