@@ -10,9 +10,9 @@ gazetted: "2000-12-14"
 
 # Shipping (Charges) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/269/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/269/en/2012-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 5 July 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -96,20 +96,19 @@ For the purposes of [regulations 5(1)](#DLM16500), [7](#DLM16503), and [Schedule
 
 <a id="DLM16501"></a>
 
-#### 6 Charges for seafarer certificates, permits, and endorsements
+#### 6 Charges for seafarer certificates, licences, permits, and endorsements
 
-(1) The charges set out in [Schedule 2](#DLM16517) are payable to the Authority for the matters stated in that schedule, being matters concerning the issue of certificates, permits, and endorsements.
+(1) The charges set out in [Schedule 2](#DLM16517) are payable to the Authority for the matters stated in that schedule, being matters concerning the issue of certificates, licences, permits, and endorsements.
 
-(1A) The charges set out in—
-
-- (a) the third column of [Schedule 2](#DLM16517) are payable for the 8 months starting on 1 November 2008:
-- (b) the fourth column of [Schedule 2](#DLM16517) are payable for the year starting on 1 July 2009 and subsequent years.
+(1A) *\[Revoked\]*
 
 (2) If a charge for the recognition of a particular non-New Zealand certificate is not specified in [Schedule 2](#DLM16517), the charge for the recognition of that certificate is the same as the charge for the equivalent New Zealand certificate.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(1A): inserted, on 1 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/320-shipping-charges-amendment-regulations-2008.md) of the Shipping (Charges) Amendment Regulations 2008 (SR 2008/320).
+- Regulation 6 heading: amended, on 5 July 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/112-shipping-charges-amendment-regulations-2012.md) of the Shipping (Charges) Amendment Regulations 2012 (SR 2012/112).
+- Regulation 6(1): amended, on 5 July 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/112-shipping-charges-amendment-regulations-2012.md) of the Shipping (Charges) Amendment Regulations 2012 (SR 2012/112).
+- Regulation 6(1A): revoked, on 5 July 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/112-shipping-charges-amendment-regulations-2012.md) of the Shipping (Charges) Amendment Regulations 2012 (SR 2012/112).
 - Regulation 6(2): added, on 8 August 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/209-shipping-charges-amendment-regulations-2004.md) of the Shipping (Charges) Amendment Regulations 2004 (SR 2004/209).
 
 </details>
@@ -219,60 +218,63 @@ The Shipping (Fees) Regulations 1990 (SR 1990/320) are revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 November 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/320-shipping-charges-amendment-regulations-2008.md) of the Shipping (Charges) Amendment Regulations 2008 (SR 2008/320).
+- Schedule 2: replaced, on 5 July 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/112-shipping-charges-amendment-regulations-2012.md) of the Shipping (Charges) Amendment Regulations 2012 (SR 2012/112).
 
 </details>
 
-| **Certificates issued** | **Reference to legislation** | **2008/09 charge (incl GST)**<br>**($)** | **Charge (incl GST) for 2009/10 and subsequent years** <br>**($)** |
-| --- | --- | --- | --- |
-| Certified deckhand | Part 32 MR | 192 | 231 |
-| Advanced deckhand | Part 32 MR | 340 | 407 |
-| Advanced deckhand fishing endorsement | Part 32 MR | 340 | 407 |
-| Deck watch rating certificate | Part 32 MR | 192 | 231 |
-| AB certificate | Part 32 MR | 192 | 231 |
-| Engine room watch rating certificate | Part 32 MR | 192 | 231 |
-| Local launch operator (LLO) | Part 32 MR | 340 | 407 |
-| Revalidation of local launch operator | Part 32 MR | 192 | 231 |
-| Local launch operator endorsements | Part 32 MR | 192 | 231 |
-| Inshore launchmaster (ILM) | Part 32 MR | 340 | 407 |
-| New Zealand offshore watchkeeper (NZOW) | Part 32 MR | 444 | 533 |
-| New Zealand offshore master | Part 32 MR | 594 | 713 |
-| New Zealand offshore master holding NZOW | Part 32 MR | 192 | 231 |
-| STCW95 (for offshore master) | Part 32 MR | 254 | 305 |
-| STCWF endorsement (for offshore master) | Part 32 MR | 254 | 305 |
-| Mate of deep sea fishing vessel | Part 32 MR | 594 | 713 |
-| Master of deep sea fishing vessel | Part 32 MR | 594 | 713 |
-| Officer in charge of navigational watch of foreign-going ship | Part 32 MR | 594 | 713 |
-| Chief mate of foreign-going ship | Part 32 MR | 848 | 1,018 |
-| Master of foreign-going ship less than 3000 gross tonnage | Part 32 MR | 600 | 720 |
-| Master of foreign-going ship (master mariner) | Part 32 MR | 600 | 720 |
-| Marine engineer class 6 | Part 32 MR | 426 | 512 |
-| Marine engineer class 5 | Part 32 MR | 426 | 512 |
-| Marine engineer class 4 | Part 32 MR | 426 | 512 |
-| Marine engineer class 3 | Part 32 MR | 426 | 512 |
-| Marine engineer class 2F | Part 32 MR | 884 | 1,061 |
-| Marine engineer class 2 | Part 32 MR | 848 | 1,018 |
-| Marine engineer class 2 endorsed chief engineer | Part 32 MR | 254 | 305 |
-| Marine engineer class 1 | Part 32 MR | 426 | 512 |
-| GMDSS radio operator | Part 32 MR | 192 | 231 |
-| Tanker endorsements (class 1 and 2) | Part 32 MR | 192 | 231 |
-| Ro-ro passenger ship endorsement | Part 31 MR | 192 | 231 |
-| Sailing vessel endorsement | Part 32 MR | 192 | 231 |
-| High speed vessel endorsement | Part 32 MR | 192 | 231 |
-| Revalidation of certificate of competency | Parts 31A and 31C MR | 192 | 231 |
-| Compass adjuster | Part 45 MR | 254 | 305 |
-| Replacement certificates and licences (when lost) |  | 192 | 231 |
-| Second or subsequent examination attempt | Part 32 MR | 136 | 163 |
-| New Zealand chief mate (yacht) | Part 32 MR | 594 | 713 |
-| New Zealand master (yacht less than 500 gross tonnage) | Part 32 MR | 594 | 713 |
-| New Zealand master (yacht) | Part 32 MR | 594 | 713 |
-| Pilot’s licence | Part 90 MR | 192 | 231 |
-| Master’s pilotage exemption | Part 90 MR | 192 | 231 |
-| Recognition of non-New Zealand certificate as equivalent to master of foreign-going ship | s 41 MTA | 889 | 1,067 |
-| Recognition of non-New Zealand certificate as equivalent to first or second mate of foreign-going ship | s 41 MTA | 889 | 1,067 |
-| Recognition of non-New Zealand certificate as equivalent to marine engineer class 1 | s 41 MTA | 889 | 1,067 |
-| Recognition of non-New Zealand certificate as equivalent to marine engineer class 2 | s 41 MTA | 889 | 1,067 |
-| Recognition of non-New Zealand certificate as equivalent to marine engineer class 3 | s 41 MTA | 889 | 1,067 |
+| **Certificates issued** | **Reference to legislation** | **Charge (incl GST)** <br>**($)** |
+| --- | --- | --- |
+| Ro-ro passenger ship endorsement | Part 31 MR | 236.13 |
+| Revalidation of certificate of competency | Parts 31A and 31C MR | 236.13 |
+| Certified deckhand | Part 32 MR | 236.13 |
+| Advanced deckhand | Part 32 MR | 416.04 |
+| Advanced deckhand fishing endorsement | Part 32 MR | 416.04 |
+| Deck watch rating certificate | Part 32 MR | 236.13 |
+| Able seafarer deck | Part 32 MR | 236.13 |
+| Able seafarer engine | Part 32 MR | 236.13 |
+| Electrotechnical rating | Part 32 MR | 236.13 |
+| Electrotechnical officer | Part 32 MR | 523.38 |
+| Engine room watch rating certificate | Part 32 MR | 236.13 |
+| Local launch operator (LLO) | Part 32 MR | 416.04 |
+| Revalidation of local launch operator | Part 32 MR | 236.13 |
+| Local launch operator endorsements | Part 32 MR | 236.13 |
+| Inshore launchmaster (ILM) | Part 32 MR | 416.04 |
+| New Zealand offshore watchkeeper (NZOW) | Part 32 MR | 544.84 |
+| New Zealand offshore master | Part 32 MR | 728.84 |
+| New Zealand offshore master holding NZOW | Part 32 MR | 236.13 |
+| STCW95 (for offshore master) | Part 32 MR | 311.78 |
+| STCWF endorsement (for offshore master) | Part 32 MR | 311.78 |
+| Mate of deep-sea fishing vessel | Part 32 MR | 728.84 |
+| Master of deep-sea fishing vessel | Part 32 MR | 728.84 |
+| Officer in charge of navigational watch of foreign-going ship | Part 32 MR | 728.84 |
+| Chief mate of foreign-going ship | Part 32 MR | 1,040.62 |
+| Master of foreign-going ship less than 3 000 gross tonnage | Part 32 MR | 736.00 |
+| Master of foreign-going ship (master mariner) | Part 32 MR | 736.00 |
+| Marine engineer class 6 | Part 32 MR | 523.38 |
+| Marine engineer class 5 | Part 32 MR | 523.38 |
+| Marine engineer class 4 | Part 32 MR | 523.38 |
+| Marine engineer class 3 | Part 32 MR | 523.38 |
+| Marine engineer class 2F | Part 32 MR | 1,084.58 |
+| Marine engineer class 2 | Part 32 MR | 1,040.62 |
+| Marine engineer class 2 endorsed chief engineer | Part 32 MR | 311.78 |
+| Marine engineer class 1 | Part 32 MR | 523.38 |
+| GMDSS radio operator | Part 32 MR | 236.13 |
+| Tanker endorsements (class 1 and 2) | Part 32 MR | 236.13 |
+| Sailing vessel endorsement | Part 32 MR | 236.13 |
+| High-speed vessel endorsement | Part 32 MR | 236.13 |
+| Second or subsequent examination attempt | Part 32 MR | 166.62 |
+| New Zealand chief mate (yacht) | Part 32 MR | 728.84 |
+| New Zealand master (yacht less than 500 gross tonnage) | Part 32 MR | 728.84 |
+| New Zealand master (yacht) | Part 32 MR | 728.84 |
+| Compass adjuster | Part 45 MR | 311.78 |
+| Pilot’s licence | Part 90 MR | 236.13 |
+| Pilotage exemption certificate | Part 90 MR | 236.13 |
+| Recognition of non-New Zealand certificate as equivalent to master of foreign-going ship | [s 41](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335706) MTA | 1,090.71 |
+| Recognition of non-New Zealand certificate as equivalent to first or second mate of foreign-going ship | [s 41](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335706) MTA | 1,090.71 |
+| Recognition of non-New Zealand certificate as equivalent to marine engineer class 1 | [s 41](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335706) MTA | 1,090.71 |
+| Recognition of non-New Zealand certificate as equivalent to marine engineer class 2 | [s 41](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335706) MTA | 1,090.71 |
+| Recognition of non-New Zealand certificate as equivalent to marine engineer class 3 | [s 41](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335706) MTA | 1,090.71 |
+| Replacement certificates and licences (when lost) | [s 445(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338862) MTA | 236.13 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -284,9 +286,9 @@ Date of notification in *Gazette*: 14 December 2000.
 
 ### 1 General
 
-This is a reprint of the Shipping (Charges) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Shipping (Charges) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 5 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -324,6 +326,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Shipping (Charges) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/112-shipping-charges-amendment-regulations-2012.md) (SR 2012/112)
 
 [Shipping (Charges) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/320-shipping-charges-amendment-regulations-2008.md) (SR 2008/320)
 
