@@ -10,9 +10,9 @@ gazetted: "1998-11-26"
 
 # Community Work Centre (Rewi Street (Te Aroha)) Notice 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/408-community-work-centre-rewi-street-te-aroha-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/408-community-work-centre-rewi-street-te-aroha-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/408-community-work-centre-rewi-street-te-aroha-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/408/en/2002-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/408-community-work-centre-rewi-street-te-aroha-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/408-community-work-centre-rewi-street-te-aroha-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/408-community-work-centre-rewi-street-te-aroha-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/408/en/2012-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2002
+**Version as at:** 13 July 2012
 
 **Former title:** Periodic Detention Centre (Rewi Street (Te Aroha)) Notice 1998
 
@@ -24,6 +24,7 @@ This notice is administered by the Department of Corrections.
 
 <details><summary>Amendment history</summary>
 
+- Community Work Centre (Rewi Street (Te Aroha)) Notice 1998: revoked, on 13 July 2012, by the [Community Work Centre (Rewi Street (Te Aroha)) Revocation Notice 2012](../2012/179-community-work-centre-rewi-street-te-aroha-revocation-notice-2012.md#DLM4548904) (SR 2012/179).
 - Notice name: amended, on 30 June 2002, pursuant to [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 
 </details>
@@ -91,9 +92,9 @@ Date of notification in *Gazette*: 26 November 1998.
 
 ### 1 General
 
-This is a reprint of the Community Work Centre (Rewi Street (Te Aroha)) Notice 1998. The reprint incorporates all the amendments to the notice as at 30 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Community Work Centre (Rewi Street (Te Aroha)) Notice 1998. The reprint incorporates all the amendments to the notice as at 13 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -131,5 +132,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Community Work Centre (Rewi Street (Te Aroha)) Revocation Notice 2012](../2012/179-community-work-centre-rewi-street-te-aroha-revocation-notice-2012.md#DLM4548904) (SR 2012/179)
 
 Criminal Justice Act 1985 (1985 No 120): [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
