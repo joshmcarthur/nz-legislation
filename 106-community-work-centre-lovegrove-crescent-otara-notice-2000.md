@@ -10,9 +10,9 @@ gazetted: "2000-06-15"
 
 # Community Work Centre (Lovegrove Crescent (Otara)) Notice 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/106-community-work-centre-lovegrove-crescent-otara-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/106-community-work-centre-lovegrove-crescent-otara-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/106-community-work-centre-lovegrove-crescent-otara-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/106/en/2002-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/106-community-work-centre-lovegrove-crescent-otara-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/106-community-work-centre-lovegrove-crescent-otara-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/106-community-work-centre-lovegrove-crescent-otara-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/106/en/2012-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2002
+**Version as at:** 13 July 2012
 
 **Former title:** Periodic Detention Centre (Lovegrove Crescent (Otara)) Notice 2000
 
@@ -24,6 +24,7 @@ This notice is administered by the Department of Corrections.
 
 <details><summary>Amendment history</summary>
 
+- Community Work Centre (Lovegrove Crescent (Otara)) Notice 2000: revoked, on 13 July 2012, by [clause 4](../2012/175-community-work-centre-bairds-road-otara-notice-2012.md#DLM4549312) of the Community Work Centre (Bairds Road (Otara)) Notice 2012 (SR 2012/175).
 - Notice name: amended, on 30 June 2002, pursuant to [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 
 </details>
@@ -89,9 +90,9 @@ Date of notification in *Gazette*: 15 June 2000.
 
 ### 1 General
 
-This is a reprint of the Community Work Centre (Lovegrove Crescent (Otara)) Notice 2000. The reprint incorporates all the amendments to the notice as at 30 June 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Community Work Centre (Lovegrove Crescent (Otara)) Notice 2000. The reprint incorporates all the amendments to the notice as at 13 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -101,7 +102,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -129,5 +130,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Community Work Centre (Bairds Road (Otara)) Notice 2012 (SR 2012/175): [clause 4](../2012/175-community-work-centre-bairds-road-otara-notice-2012.md#DLM4549312)
 
 Criminal Justice Act 1985 (1985 No 120): [section 126(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
