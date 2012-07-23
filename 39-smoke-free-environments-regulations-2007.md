@@ -10,9 +10,9 @@ gazetted: "2007-03-01"
 
 # Smoke-free Environments Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/39/en/2007-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/39/en/2012-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2007
+**Version as at:** 23 July 2012
 
 Anand Satyanand, Governor-General
 
@@ -535,6 +535,130 @@ Subject to [regulation 25](#DLM427391), a corresponding graphic that is required
 
 SR 1999/70 [r 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/70-smoke-free-environments-regulations-1999.md)
 
+<a id="DLM4612505"></a>
+
+## Part 2A Provision of information about tobacco products
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4612506"></a>
+
+#### 26A Display of information inside retailer's place of business about availability of tobacco products
+
+(1) This regulation specifies, for the purposes of [section 23(1)(b)(ii)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223989) of the Act, requirements in relation to displaying a printed or handwritten notice inside a retailer's place of business for the public about the location or locations where tobacco products in general are available for purchase in that place of business.
+
+(2) The notice must not be larger than A4 size.
+
+(3) The information in the notice must be printed or handwritten in black on a white background.
+
+(4) The notice must contain only the following information:
+
+- (a) the words “TOBACCO AVAILABLE HERE”, in lettering not larger than the typeface known as Helvetica 70 pt; and
+- (b) the words “No sales to persons under the age of 18”, in lettering not smaller than the typeface known as Helvetica 40 pt.
+
+(5) The notice—
+
+- (a) may be displayed only where the tobacco is stored or where the tobacco can be purchased; and
+- (b) must be displayed together with a pictorial health warning (of the same size as the notice) of one of the warnings set out in [Part 1](#DLM427514) of Schedule 2; and
+- (c) must not be displayed so as to be visible from outside the retailer's place of business.
+
+(6) The number of notices that may be displayed inside a retailer's place of business is as follows:
+
+- (a) only 1 notice if the retailer's place of business is less than 200 m<sup>2</sup>:
+- (b) not more than 2 notices if the retailer's place of business is 200 m<sup>2</sup> or more but not more than 500 m<sup>2</sup>:
+- (c) not more than 3 notices if the retailer's place of business is more than 500 m<sup>2</sup>.
+
+(7) For the purposes of subclause (6), the size of a retailer's place of business is the area within the place of business to which, generally, members of the public have access.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4612507"></a>
+
+#### 26B Provision of information about tobacco products offered for Internet sale
+
+(1) This regulation specifies, for the purposes of [section 23(3)(b)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223989) of the Act, requirements in relation to the offer of a tobacco product for Internet sale.
+
+(2) The information, which is limited by [section 23(3)(a)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223989) of the Act to identifying the tobacco product and indicating its price, must—
+
+- (a) be provided in a way that is printable and not editable; and
+- (b) when displayed, comply with the requirements of subclauses (3) to (6).
+
+(3) The information must be printed or handwritten in black on a white background.
+
+(4) The information must be—
+
+- (a) limited to the brand of tobacco product, the variant, the amount or quantity or size, and the price; and
+- (b) printed or handwritten in black lettering that is not larger than the typeface known as Helvetica 16 pt.
+
+(5) At the top and bottom of each page containing the product and price information, there must be a health warning—
+
+- (a) that says—
+
+  SMOKING KILLS
+
+  Ka mate koe i te kai hikareti
+
+  :
+
+- (b) the first line of which must not be smaller than the typeface known as Helvetica 70 pt:
+- (c) the second line of which must not be smaller than the typeface known as Helvetica 40 pt.
+
+(6) At the bottom of each page, below the health warning, there must be the following information, which must not be smaller than the typeface known as Helvetica 22 pt:
+
+No sales to persons under the age of 18
+
+.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26B: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4612508"></a>
+
+## Part 2B Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 2B: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4612509"></a>
+
+#### 26C Infringement fees for infringement offences
+
+The infringement fee for an infringement offence is the fee specified in relation to the offence in the third column of [Schedule 4A](#DLM4612525).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26C: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4612510"></a>
+
+#### 26D Infringement and reminder notices
+
+(1) An infringement notice in relation to an infringement offence must be in [form 1](#DLM4612528) set out in Schedule 4B.
+
+(2) A reminder notice in relation to an infringement offence must be in [form 2](#DLM4612529) set out in Schedule 4B.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26D: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
 <a id="DLM427395"></a>
 
 ## Part 3 Other matters
@@ -575,27 +699,25 @@ SR 1999/70 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 30 Display of retailers' names and trade names outside shops
 
-If a retailer's name or trade name contains any word or expression signifying that any tobacco product is available for purchase in the retailer's place of business, its display on the exterior of that place is in accordance with these regulations if—
+<details><summary>Amendment history</summary>
 
-- (a) it is not displayed more than twice on that exterior; or
-- (b) each display of the name or trade name on that exterior is accompanied, immediately beneath it, by a warning message, in lettering not less than half the size of the name or trade name.
+- Regulation 30: revoked, on 23 July 2012, by [section 18](../../../act/public/2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418554) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 
-SR 1999/70 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/70-smoke-free-environments-regulations-1999.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM427501"></a>
 
 #### 31 Vending machines
 
-(1) If a tobacco product is offered for sale by way of an automatic vending machine, the area that is used to depict or identify each brand of that product and its price on the machine must not exceed 90 mm × 55 mm.
+<details><summary>Amendment history</summary>
 
-(2) An automatic vending machine from which a tobacco product is offered for sale must display on the front of the machine the health message “Smoking Causes Fatal Diseases”,—
+- Regulation 31: revoked, on 23 July 2012, by [section 18](../../../act/public/2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418554) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 
-- (a) in the case of a vending machine from which not more than 8 brands of the product are offered for sale, in Helvetica bold condensed lettering of 48-point type; and
-- (b) in the case of a vending machine from which more than 8 brands of the product are offered for sale, in Helvetica bold condensed lettering that occupies not less than 25% of the aggregate area used for the brand display with the point size being increased in proportion.
+</details>
 
-(3) The attribution “Ministry of Health Warning” must appear in upper and lower case on a separate line below the health message in Univers light condensed 9 point.
-
-SR 1999/70 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/70-smoke-free-environments-regulations-1999.md)
+*\[Revoked\]*
 
 <a id="DLM427502"></a>
 
@@ -923,6 +1045,292 @@ The [Smoke-free Environments Regulations 1999](https://github.com/joshmcarthur/n
 
 ![Quitline 0800 778 778 black on white and white on black versions](39-smoke-free-environments-regulations-2007/reg_nzl_pub.2007_039_end_sch.4_pt.2_gph.89_v2.jpg) Quitline 0800 778 778
 
+<a id="DLM4612525"></a>
+
+## Schedule 4A Infringement fees for infringement offences
+
+[r 26C](#DLM4612509)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 23 July 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+| **Section** <br>**of Act** | **Description of offence** |  | **Fee** <br>**($)** |
+| --- | --- | --- | --- |
+| [36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 29(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224309) (publishing an advertisement for a tobacco product that directly or indirectly states or suggests that the product is suitable for chewing or for any other oral use (other than smoking)) or section 29(2) (importing for sale, selling, packing, or distributing a tobacco product labelled or otherwise described as suitable for chewing, or for any other oral use (other than smoking)) |  | 1,000 (in the case of a manufacturer, importer, or distributor) |
+|  |  | 500 (in any other case) |  |
+| [36(5A)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 29A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224311), which relates to distributing a tobacco product to which section 29A(1) applies, or supplying a tobacco product to which section 29A(1) applies to another person for later distribution, or, in the case of a retailer, supplying a tobacco product to which section 29A(1) applies to another person for the purpose of that retailer's business |  | 1,000 (in the case of a manufacturer, importer, or distributor) |
+|  |  | 500 (in any other case) |  |
+| [36(5B)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 29B](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224313), which relates to permitting an automatic vending machine that dispenses or is capable of dispensing tobacco products or herbal smoking products to be located in a place to which members of the public have access, and also to permitting a tobacco product or herbal smoking product to be sold by way of an automatic vending machine in a place to which members of the public have access |  | 200 |
+| [36(6)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 30(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224315) by selling, or after selling them delivering or arranging for the delivery of, tobacco products to people younger than 18 years |  | 1,000 (in the case of a body corporate) |
+|  |  | 500 (in any other case) |  |
+| [36(6A)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 30(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224315) by selling, or after selling them deliverying or arranging for the delivery of, herbal smoking products to people younger than 18 years |  | 200 |
+| [36(7A)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380) | Contravening [section 30A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224324) or (3), both of which impose restrictions on the sale of certain tobacco products in small quantities |  | 200 |
+| [36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391) | Contravening [section 36A(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391), which prohibits sale of a toy tobacco product to a person younger than 18 years |  | 200 |
+
+<a id="DLM4612527"></a>
+
+## Schedule 4B Forms of infringement notice and reminder notice
+
+[r 26D](#DLM4612510)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4B: inserted, on 23 July 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4612528"></a>
+
+### 1 Infringement notice
+
+[Section 38C(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM3913932), Smoke-free Environments Act 1990
+
+Infringement notice number:
+
+Date of notice:
+
+Name of enforcement officer issuing the notice:
+
+###### Person served
+
+Full name:
+
+Full address:
+
+Date of birth:
+
+Gender:
+
+Occupation:
+
+Telephone number(s):
+
+###### Details of alleged infringement offence
+
+Date:
+
+Time:
+
+Place:
+
+Details of offence:
+
+\_\_\_\_
+
+which is in breach of section \[[36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380), 36(5A), 36(5B), 36(6), 36(6A), 36(7A), [36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391)\*\] of the Smoke-free Environments Act 1990.
+
+|  |
+| --- |
+| \*Select one. |
+
+The infringement fee is $\[*amount*\]
+
+The infringement fee is payable within 28 days after \[*earliest date notice delivered personally or posted*\].
+
+The infringement fee is payable to the Director-General, Ministry of Health, at \[*address where fee payable*\].
+
+IMPORTANT: Please read the summary of rights printed on the following pages.
+
+###### Summary of rights
+
+- (1) If you do not understand anything in this summary you should consult a lawyer immediately.
+
+###### Payments
+
+- (2) If you pay the infringement fee within 28 days after the service on you of this notice, no further action will be taken for that offence. Payment must be made at the place indicated on the first page of this notice.
+
+###### Payment by instalments
+
+- (3) The Director-General, Ministry of Health, may, but is not required to, enter into an agreement allowing you to pay the infringement fee by instalments (*see* subsections (3A) to (3D) of [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957).
+- (4) If you wish to pay the infringement fee by instalments, you should ask the Director-General, Ministry of Health, by letter whether the Ministry of Health will agree to payment by instalments.
+- (5) If, under [section 21(3A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) or (3C)(a) of the Summary Proceedings Act 1957, you arrange with the Director-General, Ministry of Health, to pay the infringement fee by instalments, you will not be entitled to request a hearing in respect of the offence and paragraphs 7(b), 7(c), 8, 9, and 10 below will not apply.
+
+###### Defence
+
+- (6) You have a complete defence against proceedings for the alleged infringement offence if you prove that the infringement fee has been paid to the Director-General, Ministry of Health, at the address shown on the first page of this notice within 28 days after service on you of a reminder notice in respect of the offence.
+
+  **Note**: Late payment or payment at any other place will not be a defence.
+
+###### Further action
+
+- (7) You must write to the Director-General, Ministry of Health, if you wish to do any of the following things:
+  - (a) raise any matter relating to the alleged offence for consideration by the Director-General, Ministry of Health; or
+  - (b) deny liability for the offence and request a District Court hearing (refer to paragraphs 8, 9, and 13 below); or
+  - (c) admit liability for the offence, but have a District Court consider written submissions as to penalty or otherwise (refer to paragraphs 10 and 13 below), you should write to the Director-General, Ministry of Health, at the address shown on the first page of this notice. Any such letter should be personally signed.
+
+###### Court hearing
+
+- (8) You have a right to a District Court hearing. If you deny liability for the offence and request a hearing in respect of the alleged offence, the Director-General, Ministry of Health, will (unless the Ministry of Health decides not to commence court proceedings) serve you with a notice of hearing setting out the place and time at which the matter will be heard by a District Court.
+
+  **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
+
+- (9) A request for a hearing must—
+  - (a) be in writing signed by you; and
+  - (b) be delivered to the Director-General, Ministry of Health, at the address shown on the first page of this notice; and
+  - (c) be so delivered before or within 28 days after service on you of a reminder notice.
+- (10) If you admit liability in respect of the offence but want the court to consider your submissions as to penalty or otherwise, you should, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish to be considered by the court.
+- The Ministry of Health will then file your letter with the court (unless the Ministry of Health decides not to commence court proceedings). There will be no oral hearing before the court if you follow this course of action.
+
+  **Note**: Costs will be imposed in addition to any penalty.
+
+###### Reminder notice
+
+- (11) If, at the end of 28 days after the date of service of this notice, the infringement fee has not been paid to the Ministry of Health at the address shown on the first page of this notice and the Director-General, Ministry of Health, has not received at that address a notice requesting a hearing in respect of the offence, you will be served with a reminder notice (unless the Ministry of Health decides otherwise).
+- (12) If, at the end of 28 days after the date of service of the reminder notice, the infringement fee has not been paid to the Director-General, Ministry of Health, at the address shown on the first page of this notice and the Director-General, Ministry of Health, has not received at that address a notice requesting a hearing,—
+  - (a) the Ministry of Health may provide particulars of the reminder notice for filing in a District Court; and
+  - (b) you will, under [section 21(5)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, become liable to pay **costs in addition to the infringement fee**.
+
+###### Queries and other correspondence
+
+- (13) When writing or making payment, please include—
+  - (a) the date of the infringement; and
+  - (b) the infringement notice number; and
+  - (c) the identifying number of the alleged offence; and
+  - (d) the course of action you are taking in respect of the alleged offence; and
+  - (e) your address for replies.
+
+###### Notes
+
+Further details of your rights and obligations are in [section 38C](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM3913932) of the Smoke-free Environments Act 1990 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+All queries and all correspondence regarding this infringement notice must be directed to the Director-General, Ministry of Health, at the address shown on the first page of this notice.
+
+<a id="DLM4612529"></a>
+
+### 2 Reminder notice
+
+[Section 38C(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM3913932), Smoke-free Environments Act 1990
+
+Reminder notice number:
+
+Date of notice:
+
+Name of enforcement officer issuing the notice:
+
+###### Person served
+
+Full name:
+
+Full address:
+
+Date of birth:
+
+Gender:
+
+Occupation:
+
+Telephone number(s):
+
+###### Details of alleged infringement offence
+
+Date:
+
+Time:
+
+Place:
+
+Details of offence:
+
+\_\_\_\_
+
+which is in breach of section \[[36(5)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224380), 36(5A), 36(5B), 36(6), 36(6A), 36(7A), [36A(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224391)\*\] of the Smoke-free Environments Act 1990.
+
+|  |
+| --- |
+| \*Select one. |
+
+Infringement notice number \[*number*\].
+
+The infringement notice served by personal service/prepaid post\* on \[*date*\].
+
+This reminder notice served by personal service/prepaid post\* on \[*date*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+The infringement fee was $\[*amount*\] payable within 28 days after \[*earliest date notice delivered personally or posted*\].
+
+The last day for payment is \[*date*\].
+
+No fee has been received.
+
+The infringement fee remains payable to the Director-General, Ministry of Health, at \[*address where fee payable*\].
+
+IMPORTANT: Please read the summary of rights printed on the following pages.
+
+###### Summary of rights
+
+- (1) If you do not understand anything in this summary you should consult a lawyer immediately.
+
+###### Payments
+
+- (2) If you pay the infringement fee within 28 days after the service on you of this notice, no further action will be taken for that offence. Payment must be made at the place indicated on the first page of this notice.
+
+###### Payment by instalments
+
+- (3) The Director-General, Ministry of Health, may, but is not required to, enter into an agreement allowing you to pay the infringement fee by instalments (*see* subsections (3A) to (3D) of [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957).
+- (4) If you wish to pay the infringement fee by instalments, you should ask the Director-General, Ministry of Health, by letter whether the Ministry of Health will agree to payment by instalments.
+- (5) If, under [section 21(3A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) or (3C)(a) of the Summary Proceedings Act 1957, you arrange with the Director-General, Ministry of Health, to pay the infringement fee by instalments, you will not be entitled to request a hearing in respect of the offence and paragraphs 7(b), 7(c), 8, 9, and 10 below will not apply.
+
+###### Defence
+
+- (6) You have a complete defence against proceedings for the alleged infringement offence if you prove that the infringement fee has been paid to the Director-General, Ministry of Health, at the address shown on the first page of this notice within 28 days after service on you of this notice in respect of the offence.
+
+  **Note**: Late payment or payment at any other place will not be a defence.
+
+###### Further action
+
+- (7) You must write to the Director-General, Ministry of Health, if you wish to do any of the following things:
+  - (a) raise any matter relating to the alleged offence for consideration by the Director-General, Ministry of Health; or
+  - (b) deny liability for the offence and request a District Court hearing (refer to paragraphs 8, 9, and 12 below); or
+  - (c) admit liability for the offence, but have a District Court consider written submissions as to penalty or otherwise (refer to paragraphs 10 and 12 below), you should write to the Director-General, Ministry of Health, at the address shown on the first page of this notice. Any such letter should be personally signed.
+
+###### Court hearing
+
+- (8) You have a right to a District Court hearing. If you deny liability for the offence and request a hearing in respect of the alleged offence, the Director-General, Ministry of Health, will (unless the Ministry of Health decides not to commence court proceedings) serve you with a notice of hearing setting out the place and time at which the matter will be heard by a District Court.
+
+  **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
+
+- (9) A request for a hearing must—
+  - (a) be in writing signed by you; and
+  - (b) be delivered to the Director-General, Ministry of Health, at the address shown on the first page of this notice; and
+  - (c) be so delivered within 28 days after service on you of this notice.
+- (10) If you admit liability in respect of the offence but want the court to consider your submissions as to penalty or otherwise, you should, in your letter,—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the written submissions you wish to be considered by the court.
+- The Ministry of Health will then file your letter with the court (unless the Ministry of Health decides not to commence court proceedings). There will be no oral hearing before the court if you follow this course of action.
+
+  **Note**: Costs will be imposed in addition to any penalty.
+
+###### Next steps
+
+- (11) If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining within 28 days after service on you of this notice,—
+  - (a) the Ministry of Health may provide particulars of the reminder notice for filing in a District Court; and
+  - (b) you will, under [section 21(5)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, become liable to pay **costs in addition to the infringement fee**.
+
+###### Queries and other correspondence
+
+- (12) When writing or making payment, please include—
+  - (a) the date of the infringement; and
+  - (b) the infringement notice number; and
+  - (c) the identifying number of the alleged offence; and
+  - (d) the course of action you are taking in respect of the alleged offence; and
+  - (e) your address for replies.
+
+###### Notes
+
+Further details of your rights and obligations are in [section 38C](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM3913932) of the Smoke-free Environments Act 1990 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+All queries and all correspondence regarding this reminder notice must be directed to the Director-General, Ministry of Health, at the address shown on the first page of this notice.
+
 <a id="DLM427567"></a>
 
 ## Schedule 5 Form of return
@@ -1000,29 +1408,6 @@ Date:
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM427572"></a>
-
-## Explanatory
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 28 February 2008, revoke and replace the [Smoke-free Environments Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/70-smoke-free-environments-regulations-1999.md) (the **existing regulations**).
-
-[Part 2](#DLM427509) specifies new labelling requirements for retail packages of tobacco products. The new requirements are based on and are intended to have the same effect as the equivalent Australian legislation. They require most retail packages of tobacco products to display the following:
-
-- a warning message, comprising a brief warning in English and te reo Māori about the effects of smoking; and
-- a corresponding explanatory message, comprising a longer explanation of the brief warning and details of the Quitline telephone number that people who want to quit smoking may call; and
-- a corresponding graphic that must appear alongside the warning message and corresponding explanatory message.
-
-In addition, retail packages of cigarettes, loose or pipe tobacco, and cigars must display an information message on the side of the package.
-
-The provisions in [Part 3](#DLM427511) are carried over from the existing regulations. These deal with—
-
-- the content of price lists that must be given to retailers of tobacco products:
-- the requirement for manufactured cigarettes to be tested and the standards for testing:
-- the display of retailers' names and trade names outside shops where any tobacco product is available:
-- the return and report that must be filed under [section 35(1)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224377) of the Smoke-free Environments Act 1990.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 March 2007.
@@ -1031,9 +1416,9 @@ Date of notification in *Gazette*: 1 March 2007.
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Regulations 2007. The reprint incorporates all the amendments to the Smoke-free Environments Regulations 2007 as at 2 March 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Smoke-free Environments Regulations 2007. The reprint incorporates all the amendments to the regulations as at 23 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1043,7 +1428,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1071,3 +1456,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Smoke-free Environments Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) (SR 2012/164)
+
+Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53): [section 18](../../../act/public/2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418554)
