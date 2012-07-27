@@ -10,9 +10,9 @@ gazetted: "2004-06-03"
 
 # Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2004-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2012-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2004
+**Version as at:** 27 July 2012
 
 Silvia Cartwright, Governor-General
 
@@ -232,34 +232,36 @@ Every person convicted of an offence under [regulation 13](#DLM259534) is liable
 
 [rr 3](#DLM259096), [15](#DLM259536)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 27 July 2012, by [regulation 4](../2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md#DLM4606408) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2012 (SR 2012/187).
+
+</details>
+
 The fees for permits to use Crown facilities in the lake are as follows:
 
 | **Type of permit** | **Period for which issued** | **Fee per craft**<br>**($)** |
 | --- | --- | --- |
-| Ramp permit for any ramp in lake | up to 24 hours | 3.80 |
-|  | 1 week | 8.50 |
-|  | 1 month | 19.20 |
-|  | 1 year | 51.00 |
-| Berthing permit (short term, at any Crown facility) |  |  |
-|  | 1 day | 11.50 |
-|  | 1 week | 25.50 |
-|  | 1 month | 56.00 |
+| Ramp permit for any ramp in lake | up to 24 hours | 5.00 |
+|  | 2 weeks | 35.00 |
+|  | 1 year | 90.00 |
+| Berthing permit<br>(short term, at any Crown facility) | 1 week | 100.00 |
+|  | 1 month | 200.00 |
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Berthing permit (long term)** |  |  | **Per year**<br>**($)** |
-| Application fee (for all long-term permits) |  |  | 56.00 |
-| **Taupo—** | (i) | parallel and more than 12.5 m in length | 1,328.00 |
-|  | (ii) | parallel and 12.5 m in length | 1,107.00 |
-|  | (iii) | parallel and less than 12.5 m in length | 73.40 per metre |
-|  | (iv) | bow-in and 3 m or more in width (jetty included) | 887.00 |
-|  | (v) | bow-in and 3 m or more in width (jetty not included) | 740.00 |
-|  | (vi) | bow-in and less than 3 m in width (jetty included) | 591.00 |
-|  | (vii) | bow-in and less than 3 m in width (jetty not included) | 480.00 |
-| **Nukuhau** |  | all berths | 371.00 |
-| **Motuoapa—** | (i) | with jetty | 480.00 |
-|  | (ii) | without jetty | 294.00 |
-| **Tokaanu** |  | all berths | 294.00 |
+| **Berthing permit (long term)** |  |  | **From 27 July 2012**<br>**($)** | **From 1 July 2013**<br>**($)** | **From 1 July 2014**<br>**($)** |
+| --- | --- | --- | --- | --- | --- |
+| **Taupo and Nukuhau—** | (i) | parallel and more than 12.5 m in length | 2,700.00 | 4,000.00 |  |
+|  | (ii) | parallel and 12.5 m in length | 2,200.00 | 3,500.00 |  |
+|  | (iii) | parallel and less than 12.5 m in length | 150.00 per metre | 280.00 per metre |  |
+|  | (iv) | bow-in and 3 m or more in width (jetty included) | 1,500.00 | 2,700.00 |  |
+|  | (v) | bow-in and 3 m or more in width (jetty not included) | 1,260.00 | 2,300.00 |  |
+|  | (vi) | bow-in and less than 3 m in width (jetty included) | 1,000.00 | 1,800.00 |  |
+|  | (vii) | bow-in and less than 3 m in width (jetty not included) | 820.00 | 1,500.00 |  |
+| **Motuoapa—** | (i) | bow-in and 3 m or more in width (jetty not included) | 610.00 | 730.00 | 1150.00 |
+|  | (ii) | bow-in and less than 3 m in width (jetty not included) | 450.00 | 600.00 | 750.00 |
+| **Tokaanu** | (i) | parallel and less than 12.5 m in length |  |  | 280.00 per metre |
+|  | (ii) | bow-in and 3 m or more in width (jetty included) | 1,500.00 | 2,100.00 | 2,700.00 |
+|  | (iii) | bow-in and less than 3 m in width (jetty included) | 1,000.00 | 1,400.00 | 1,800.00 |
 
 <a id="DLM259539"></a>
 
@@ -342,10 +344,8 @@ Date:  \_\_\_\_
 
 |  |  |
 | --- | --- |
-| Charge for berth | $ \_\_\_\_ |
-| Application fee (non-refundable) | $ \_\_\_\_ |
-| TOTAL | $ \_\_\_\_ |
-| Receipt number:  \_\_\_\_ |  |
+| Charge for berth | $ |
+| Receipt number: |  |
 
 ###### Supporting documents checklist
 
@@ -414,28 +414,13 @@ Please retain and produce when requesting position on waiting list, etc.
 - 6 Once allocated, a berthing facility is not transferable. If you change or vary the ownership of the craft, you may have to vacate the existing berthing facility and make a fresh application for a berthing permit. However, this does not prevent a permit holder from planning to acquire a craft not suitable for the existing berthing facility or from applying for an additional berthing facility, while remaining in the existing berthing facility with the original craft until the application is decided.
 - 7 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): The particulars in this form that relate to individuals is personal information in terms of the Privacy Act 1993. This information is collected by the Lake Taupo harbourmaster so that your application for a berthing facility can be considered under the Lake Taupo (Crown Facilities, Permits, and Fees) Regulations 2004. You have the right to access and correct this personal information. The use of unique identifiers is necessary to ensure that your privacy is protected while allowing us to operate efficiently.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form: amended, on 27 July 2012, by [regulation 5](../2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md#DLM4615700) of the Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2012 (SR 2012/187).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM259545"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2004, replace in part the Lake Taupo Regulations 1976 which expire on 30 June 2004. They do not replace the navigation elements of the 1976 regulations, or the fees for moorings, matters which will be dealt with by a navigation bylaw made under [section 684B](../../../act/public/1974/66-local-government-act-1974.md#DLM423833) of the Local Government Act 1974.
-
-The regulations provide for fees to be paid for the use of 2 categories of maritime facility that are Crown-owned or administered by the Secretary for Local Government:
-
-- daily, weekly, monthly, and annual fees for the use of a ramp to launch a craft into, or take it out of, the lake; and
-- annual fees for the use of a berthing facility, the scale of fee depending on the location of the berthing facility, the manner in which the craft is berthed (whether parallel or bow-in), and the size of the craft.
-
-The regulations empower the Secretary or harbourmaster to impose conditions on the use of a berthing facility, and set out the general conditions that apply to the use of all berthing facilities. The regulations also provide for how priority is to be accorded if there is more than 1 application for an available berthing facility, and enable the harbourmaster to cancel a berthing permit.
-
-Berthing permits cannot be transferred, assigned, or hired out by the holder. The harbourmaster may, if the holder consents, modify a permit so that it applies to another craft or another berthing facility, or may do so without the holder's consent for the sake of efficiency. The regulations also provide for the circumstance when a berthing facility becomes unusable.
-
-The regulations make it an offence to use a Crown facility without the relevant permit, and provide, on summary conviction, for a penalty by way of a fine of not more than $500, and in the case of a continuing offence in relation to the use of a berthing facility without a permit, a fine of a further $50 for each day that the offence continues.
-
-[*Schedule 1*](#DLM259537) sets out the fees for permits, and [*Schedule 2*](#DLM259539) provides the prescribed form for an application for a berthing permit.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -445,9 +430,9 @@ Date of notification in *Gazette*: 3 June 2004.
 
 ### 1 General
 
-This is a reprint of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 4 June 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 27 July 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -457,7 +442,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -485,3 +470,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2012](../2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md#DLM4606400) (SR 2012/187)
