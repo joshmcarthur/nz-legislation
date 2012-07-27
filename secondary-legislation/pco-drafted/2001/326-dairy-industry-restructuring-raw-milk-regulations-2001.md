@@ -10,9 +10,9 @@ gazetted: "2001-11-01"
 
 # Dairy Industry Restructuring (Raw Milk) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/326/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/326/en/2012-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 27 July 2012
 
 Silvia Cartwright, Governor-General
 
@@ -251,7 +251,7 @@ New co-op must, within 20 working days after the close of a season, provide a re
 
 #### 6 Raw milk estimates
 
-(1) This regulation applies to a quantity of raw milk to be supplied in 1 day to an independent processor and any interconnected body corporate of the independent processor, except a quantity of winter milk to which [regulation 7](#DLM90551) applies.
+(1) This regulation applies to a quantity of raw milk to be supplied in 1 day to an independent processor and any interconnected body of the independent processor, except a quantity of winter milk to which [regulation 7](#DLM90551) applies.
 
 (2) For a quantity of raw milk to which subclause (1) applies, an independent processor must provide new co-op with an estimate for supply—
 
@@ -262,6 +262,7 @@ New co-op must, within 20 working days after the close of a season, provide a re
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 27 July 2012, by [section 22(2)](../../../act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544204) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Regulation 6(2): amended, on 1 June 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 6(2)(a): amended, on 1 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009 (SR 2009/148).
 - Regulation 6(2)(b): amended, on 1 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009 (SR 2009/148).
@@ -272,7 +273,7 @@ New co-op must, within 20 working days after the close of a season, provide a re
 
 #### 7 Winter milk estimates for quantities exceeding 20 000 litres
 
-(1) This regulation applies to a quantity of winter milk that exceeds 20 000 litres to be supplied in 1 day to an independent processor and any interconnected body corporate of the independent processor.
+(1) This regulation applies to a quantity of winter milk that exceeds 20 000 litres to be supplied in 1 day to an independent processor and any interconnected body of the independent processor.
 
 (2) For a quantity of winter milk to which subclause (1) applies, an independent processor must provide new co-op with an estimate for supply—
 
@@ -283,6 +284,7 @@ New co-op must, within 20 working days after the close of a season, provide a re
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): amended, on 27 July 2012, by [section 22(3)](../../../act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544204) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Regulation 7(2): substituted, on 1 June 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 7(2)(a): amended, on 1 June 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009 (SR 2009/148).
 - Regulation 7(2)(b): amended, on 1 June 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009 (SR 2009/148).
@@ -372,9 +374,9 @@ farm gate milk price + $0.10 per kilogram of milksolids
 
 (2A) *\[Revoked\]*
 
-(3) The total volume of that raw milk that new co-op must supply to 1 independent processor (except New Zealand Dairy Foods Limited and interconnected bodies corporate of that company), and interconnected bodies of the independent processor, is limited to 50 million litres per season.
+(3) The total volume of that raw milk that new co-op must supply to 1 independent processor (except New Zealand Dairy Foods Limited and interconnected bodies of that company), and interconnected bodies of the independent processor, is limited to 50 million litres per season.
 
-(4) The total volume of that raw milk that new co-op must supply to New Zealand Dairy Foods Limited, and interconnected bodies corporate of that company (other than new co-op), is limited to 250 million litres per season.
+(4) The total volume of that raw milk that new co-op must supply to New Zealand Dairy Foods Limited, and interconnected bodies of that company (other than new co-op), is limited to 250 million litres per season.
 
 (5) The total volume of that raw milk that is organic milk that new co-op must supply to 1 independent processor in a season is limited to the volume of organic milk supplied to that independent processor by The New Zealand Co-operative Dairy Company Limited and Kiwi Co-operative Dairies Limited in the 2000/01 season.
 
@@ -382,6 +384,8 @@ farm gate milk price + $0.10 per kilogram of milksolids
 
 - Regulation 11(2): amended, on 1 June 2009, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
 - Regulation 11(2A): revoked, on 1 June 2009, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008 (SR 2008/399).
+- Regulation 11(3): amended, on 27 July 2012, by [section 22(4)](../../../act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544204) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Regulation 11(4): amended, on 27 July 2012, by [section 22(5)](../../../act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544204) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
 
@@ -539,7 +543,7 @@ Date of notification in *Gazette*: 1 November 2001.
 
 ### 1 General
 
-This is a reprint of the Dairy Industry Restructuring (Raw Milk) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dairy Industry Restructuring (Raw Milk) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 27 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -579,6 +583,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Dairy Industry Restructuring Amendment Act 2012 (2012 No 51): [section 22](../../../act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4544204)
 
 [Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) (SR 2010/114)
 
