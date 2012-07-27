@@ -9,17 +9,17 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 27 July 2012
 
 **Assent:** 4 December 1964
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Social Development.
 
@@ -9497,6 +9497,94 @@ Without limiting the general power to make regulations conferred by [section 132
 
 ## Part 3 General provisions
 
+<a id="DLM4649325"></a>
+
+#### 123E Services to encourage young persons to move to education, training, and employment
+
+The chief executive may do either or both of the following things:
+
+- (a) provide services to encourage and help young persons to move into education, training, and employment rather than to receiving financial support under this Act:
+- (b) enter (under [section 125A](#DLM4649323)) into contracts with service providers to provide services of that kind on the chief executive's behalf.
+
+<details><summary>Amendment history</summary>
+
+- Section 123E: inserted, on 27 July 2012, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM4649331"></a>
+
+#### 123F Chief executive may enter into information-sharing agreement with chief executive of Ministry of Education
+
+(1) The chief executive may enter into an agreement with the chief executive of the Ministry of Education relating to the sharing, for the purposes of facilitating the provision of services of a kind described in [section 123E(a)](#DLM4649325), of information about young persons who have ceased to be enrolled at a registered school (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary education organisation (being an organisation as defined in [section 159B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act).
+
+(2) While the agreement is in force, the chief executive of the Ministry of Education—
+
+- (a) may provide to the chief executive any information to which subsection (1) applies that the former considers may facilitate the provision by the latter of services of a kind described in [section 123E(a)](#DLM4649325); and
+- (b) may use national student numbers for the purpose of gathering the information.
+
+(3) Subsection (2) overrides [section 344(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 123F: inserted, on 27 July 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM4649334"></a>
+
+#### 123G Consultation on proposed agreement
+
+(1) Before entering into an agreement under [section 123F(1)](#DLM4649331), the parties must—
+
+- (a) consult on the proposed agreement, and invite submissions on it from,—
+  - (i) the Privacy Commissioner; and
+  - (ii) any person or organisation that they consider represents the interests of the kinds of people whose personal information will be shared under the proposed agreement; and
+  - (iii) any other person or organisation that the parties consider should be consulted; and
+- (b) consider all submissions received within a reasonable time of being invited.
+
+(2) The Privacy Commissioner—
+
+- (a) must consider the privacy implications of the proposed agreement; and
+- (b) may make any submissions under subsection (1)(a)(i) that he or she thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 123G: inserted, on 27 July 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM4649342"></a>
+
+#### 123H Agreements to be reviewed after 3 years
+
+(1) Promptly after an agreement under [section 123F(1)](#DLM4649331) has been in effect for 3 years, the chief executive must conduct a review of its operation.
+
+(2) In conducting the review, the chief executive must consult—
+
+- (a) the chief executive of the Ministry of Education (as the other party to the agreement); and
+- (b) the Privacy Commissioner; and
+- (c) any organisation or other person that he or she considers to represent the interests of the kinds of people whose personal information may be shared under the agreement.
+
+(3) In conducting the review, the chief executive must consider—
+
+- (a) whether (and if so, to what extent) the agreement is operating—
+  - (i) in a way that is unusual; or
+  - (ii) otherwise than was expected by the parties when they entered into it; or
+  - (iii) otherwise than was expected by the Privacy Commissioner when he or she was consulted on it under [section 123G(1)(a)(i)](#DLM4649334); and
+- (b) the extent to which the agreement is facilitating the provision of services of a kind described in [section 123E(a)](#DLM4649325); and
+- (c) the extent to which the agreement is impinging on the privacy of individuals; and
+- (d) whether (and if so, to what extent) the benefits of sharing information under the agreement justify the costs of sharing it; and
+- (e) all submissions made in the course of the consultation required by subsection (2).
+
+(4) After conducting the review, the chief executive must report to the Minister on its findings, and make to the Minister any recommendations arising from them that the chief executive considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 123H: inserted, on 27 July 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
 <a id="DLM365476"></a>
 
 #### 124 Money payable out of Crown Bank Account
@@ -9595,6 +9683,85 @@ Without limiting the general power to make regulations conferred by [section 132
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM4649323"></a>
+
+#### 125A Chief executive may contract with service providers
+
+(1) The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **contracted service provider**) for the provision by the contracted service provider of services—
+
+- (a) that are—
+  - (i) services of the kind referred to in [section 123E(a)](#DLM4649325); or
+  - (ii) services in relation to Part 5; and
+- (b) that are services of a kind or description stated for the purposes of this section by regulations under this Act.
+
+(2) The chief executive must not enter into a contract with a person, body, or organisation for the provision of services of a kind stated in subsection (1) unless the chief executive is satisfied that it—
+
+- (a) is suitable to provide the services specified in the contract; and
+- (b) is suitable to work with young persons in providing those services; and
+- (c) has the powers and capacity to enter into and perform a contract for those services.
+
+(3) In this section, **young person** has the meaning given by section 157.
+
+<details><summary>Amendment history</summary>
+
+- Section 125A: inserted, on 27 July 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM4649343"></a>
+
+#### 125B Contracts with service providers: contents and form
+
+(1) A contract under [section 125A](#DLM4649323)—
+
+- (a) must set out the responsibilities of the contracted service provider and the chief executive in respect of each of the services the provider is to provide under the contract; and
+- (b) must require the provider to co-operate with the chief executive; and
+- (c) must contain all terms and conditions (if any) stated for the purposes of that section by regulations under this Act.
+
+(2) The contract must be in writing.
+
+(3) Subsection (1) does not limit [section 125A](#DLM4649323).
+
+<details><summary>Amendment history</summary>
+
+- Section 125B: inserted, on 27 July 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM4649344"></a>
+
+#### 125E Chief executive may adopt existing contracts
+
+The chief executive may agree in writing with the other party to any contract the chief executive has entered into before the commencement of the [Social Security (Youth Support and Work Focus) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) that this Act applies to the contract as if it had been entered into under [section 125A](#DLM4649323); and in that case, after the agreement takes effect, this Act applies to the contract (to the extent that it was capable of being entered into under that section) as if it had been entered into under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 125E: inserted, on 27 July 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM4658101"></a>
+
+#### 125I Complaints to Privacy Commissioner
+
+(1) A person may complain to the Privacy Commissioner if personal information relating to the person has been disclosed under section 125C or 125D, on the grounds that the disclosure was in breach of—
+
+- (a) regulations of the kind referred to in section 125C; or
+- (b) the requirements of section 125D.
+
+(2) A person may complain to the Privacy Commissioner if personal information relating to the person has been disclosed pursuant to an information-sharing agreement under section 123F, on the grounds that the disclosure was in breach of the agreement.
+
+(3) [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993—
+
+- (a) applies to a complaint under subsection (1) as if the regulations concerned and section 125D together constituted a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+- (b) applies to a complaint under subsection (2) as if the information-sharing agreement concerned were a code of practice issued under Part 6 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 125I: inserted, on 27 July 2012, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
 
 <a id="DLM365820"></a>
 
@@ -12355,46 +12522,17 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 
 ### 1 General
 
-This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 27 July 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-### 2 Status of reprints
+### 2 About this eprint
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Social Security (Youth Support and Work Focus) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) (2012 No 50)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/88-social-security-long-term-residential-care-amendment-regulations-no-4-2012.md) (SR 2012/88)
 
