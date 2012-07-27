@@ -10,9 +10,9 @@ gazetted: "2010-10-14"
 
 # Lake Taupo Navigation Safety Bylaw 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2011-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2012-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2011
+**Version as at:** 27 July 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -574,11 +574,13 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 | **Type of fee** | **Fee ($)** |
 | --- | --- |
 | Application fee | $90.00 |
-| Annual fee | Either $136.00 or an amount calculated at a rate of $10.70 per metre of the length of the vessel to be moored at the site, on the basis of the overall length of the vessel, including all permanent extrusions, whichever is the greater. |
+| Annual fee | $190.00 |
+| Monthly fee | $50.00 |
 | Registration fee for personal watercraft | $35.00 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 27 July 2012, by clause 4 of the Lake Taupo Navigation Safety Amendment Bylaw 2012 (*Gazette* 2012, p 2434).
 - Schedule 1: amended, on 30 September 2011, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
 
 </details>
@@ -805,7 +807,7 @@ Date of notification in *Gazette*: 14 October 2010.
 
 ### 1 General
 
-This is a reprint of the Lake Taupo Navigation Safety Bylaw 2010. The reprint incorporates all the amendments to the bylaw as at 30 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lake Taupo Navigation Safety Bylaw 2010. The reprint incorporates all the amendments to the bylaw as at 27 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -845,5 +847,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Lake Taupo Navigation Safety Amendment Bylaw 2012 (*Gazette* 2012, p 2434)
 
 [Lake Taupo Navigation Safety Amendment Bylaw 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) (SR 2011/298)
