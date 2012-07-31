@@ -10,9 +10,9 @@ gazetted: "2006-08-03"
 
 # Commodity Levies (Arable Crops) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/205-commodity-levies-arable-crops-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/205-commodity-levies-arable-crops-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/205-commodity-levies-arable-crops-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/205/en/2006-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/205-commodity-levies-arable-crops-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/205-commodity-levies-arable-crops-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/205-commodity-levies-arable-crops-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/205/en/2012-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 August 2006
+**Version as at:** 31 July 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Commodity Levies (Arable Crops) Order 2006 is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Arable Crops) Order 2006: revoked, on 31 July 2012 (with the amounts of levy payable to FAR before this date continuing to be due and payable as if this order has not been revoked), by [clause 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/161-commodity-levies-arable-crops-order-2012.md) of the Commodity Levies (Arable Crops) Order 2012 (SR 2012/161).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -49,6 +55,12 @@ This order comes into force on 1 September 2006.
 [Commodity Levies (Arable Crops) Order 2006](#DLM398574)
 
 Expiry
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Arable Crops) Order 2006: confirmed, on 13 December 2006, by [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md) of the Subordinate Legislation (Confirmation and Validation) Act 2006 (2006 No 80).
+
+</details>
 
 <a id="DLM398582"></a>
 
@@ -427,7 +439,7 @@ Date of notification in *Gazette*: 3 August 2006.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Arable Crops) Order 2006. The reprint incorporates all the amendments to the Commodity Levies (Arable Crops) Order 2006 as at 4 August 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Arable Crops) Order 2006. The reprint incorporates all the amendments to the Commodity Levies (Arable Crops) Order 2006 as at 31 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -439,7 +451,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -467,3 +479,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Commodity Levies (Arable Crops) Order 2012 (SR 2012/161): [clause 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/161-commodity-levies-arable-crops-order-2012.md)
+
+Subordinate Legislation (Confirmation and Validation) Act 2006 (2006 No 80): [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md)
