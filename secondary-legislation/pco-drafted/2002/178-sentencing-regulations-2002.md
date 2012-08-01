@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 August 2012
 
 Silvia Cartwright, Governor-General
 
@@ -48,20 +48,11 @@ These regulations come into force on 30 June 2002.
 
 #### 3 Interpretation
 
-In these regulations, unless the context otherwise requires,—
-
-**Act** means the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341)
-
-**chief executive**—
-
-- (a) means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); and
-- (b) includes—
-  - (i) any person to whom the chief executive has delegated the functions of the Registrar of motor vehicles under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
-  - (ii) any person appointed to be the Registrar of Motor Vehicles under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998.
+In these regulations, unless the context otherwise requires, **Act** means the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **chief executive** paragraph (b)(ii): substituted, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Regulation 3: replaced, on 1 August 2012, by [regulation 4](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508846) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -69,39 +60,26 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Changes to ownership of confiscated motor vehicles
 
-(1) If a court makes an order for the confiscation of a motor vehicle under [section 128](../../../act/public/2002/9-sentencing-act-2002.md#DLM136850) or [section 129](../../../act/public/2002/9-sentencing-act-2002.md#DLM136853) of the Act, the Registrar must give written notice of the terms of the order to the chief executive.
-
-(2) On receipt of any notice under subclause (1), the chief executive must—
-
-- (a) issue to the Registrar of the court a duplicate certificate of registration in respect of the motor vehicle; and
-- (b) make an appropriate entry in the appropriate register, and endorse a memorandum of that entry on the duplicate certificate of registration.
-
-(3) *\[Revoked\]*
-
-(4) *\[Revoked\]*
-
-(5) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4(3): revoked, on 1 December 2009, by [regulation 4](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544477) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
-- Regulation 4(4): revoked, on 1 December 2009, by [regulation 4](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544477) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
-- Regulation 4(5): revoked, on 1 December 2009, by [regulation 4](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544477) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Regulation 4: revoked, on 1 August 2012, by [regulation 5](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508823) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM2606114"></a>
 
-#### 4A Security interests in respect of confiscated vehicles
+#### 4A Registrar of court to check personal property securities register
 
 (1) This regulation applies if a motor vehicle is confiscated under [section 128](../../../act/public/2002/9-sentencing-act-2002.md#DLM136850), [129](../../../act/public/2002/9-sentencing-act-2002.md#DLM136853), or [129A](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602502) of the Act and—
 
 - (a) surrendered in accordance with [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Act; or
 - (b) seized under a warrant issued under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Act.
 
-(2) The Registrar of the court must, on the day after the vehicle is surrendered or seized, take all lawful and reasonable steps to check whether any security interest is registered in respect of the vehicle.
+(2) The Registrar of the court must, on the day after the vehicle is surrendered or seized, take all lawful and reasonable steps to check whether a financing statement has been registered in respect of the vehicle on the personal property securities register kept under the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
 
-(3) If a security interest is found to be registered, the Registrar must immediately notify the person entered in the register as the secured party of the following matters:
+(3) If a financing statement is found to be registered, the Registrar must immediately notify the person entered in the register as the secured party (including any lessor) of the following matters:
 
 - (a) that the Registrar may—
   - (i) sell the motor vehicle under [section 137](../../../act/public/2002/9-sentencing-act-2002.md#DLM136866) of the Act; or
@@ -112,6 +90,10 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 December 2009, by [regulation 5](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544478) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Regulation 4A heading: replaced, on 1 August 2012, by [regulation 6(1)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508849) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
+- Regulation 4A(2): replaced, on 1 August 2012, by [regulation 6(2)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508849) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
+- Regulation 4A(3): amended, on 1 August 2012, by [regulation 6(3)(a)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508849) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
+- Regulation 4A(3): amended, on 1 August 2012, by [regulation 6(3)(b)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508849) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -141,7 +123,7 @@ In these regulations, unless the context otherwise requires,—
 
 (2) [Forms 1 to 9](#DLM131784), [11](#DLM1116503), [11AA](#DLM3075512), [11A](#DLM2606132), [11B](#DLM2606133), [12](#DLM1116505), and [12B to 12F](#DLM3192225), or forms to the same effect, may be used in respect of the matters under the Act to which those forms relate.
 
-(3) [Forms 10](#DLM1116501), [12A](#DLM2606143) and [13 to 27](#DLM2605605), or forms to the same effect, must be used in respect of the matters under the Act to which those forms relate.
+(3) [Forms 10](#DLM1116501), [12A](#DLM2606143), [12AB](#DLM4657717), and [13 to 27](#DLM2605605), or forms to the same effect, must be used in respect of the matters under the Act to which those forms relate.
 
 (4) A form specified in subclause (2) or (3) is used in accordance with that subclause even if the form is used with either or both of the following, so long as the form is not misleading:
 
@@ -154,6 +136,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 5(2): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
 - Regulation 5(2): amended, on 26 August 2010, by [regulation 4](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124965) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
 - Regulation 5(3): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+- Regulation 5(3): amended, on 1 August 2012, by [regulation 7](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508831) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -1069,13 +1052,13 @@ The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inc
 
 <a id="DLM2606132"></a>
 
-### 11A Warning notice to secured party
+### 11A Warning notice to party to security agreement or lease
 
 [Section 129F](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602509), Sentencing Act 2002
 
 **Note**: In this form, illegal street racing offence means an offence against [section 36A(1)(a) or (c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653) of the Land Transport Act 1998.
 
-###### To every party to an encumbrance relating to the following vehicle:
+###### To every party to a security agreement or lease relating to the following vehicle:
 
 Make and model:
 
@@ -1130,6 +1113,8 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 11A: inserted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Schedule form 11A heading: replaced, on 1 August 2012, by [regulation 8(1)(a)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
+- Schedule form 11A: amended, on 1 August 2012, by [regulation 8(1)(b)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -1219,7 +1204,7 @@ You have the right to seek a review of the decision to serve you with this writt
 
 - (a) the motor vehicle was stolen or converted at the material time:
 - (b) you did not own or have an interest in the motor vehicle at the material time:
-- (c) you are a party to an encumbrance (eg, a hire purchase agreement) relating to the motor vehicle but have no other relationship to the offender:
+- (c) you are a secured party under a security agreement relating to the motor vehicle or the lessor of the motor vehicle under a lease, but have no relationship of another kind with the offender:
 - (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
 To apply for a review, you must send an application to the court that issued this caution within 20 working days of the date that this written caution was served on you. Your application must include a statutory declaration stating why 1 or more of the grounds above applies. You may use [form 61](../1958/38-summary-proceedings-regulations-1958.md#DLM12123) of the Summary Proceedings Regulations 1958 as a guide on how to make your application. The [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295) are available online at www.legislation.govt.nz.
@@ -1227,6 +1212,7 @@ To apply for a review, you must send an application to the court that issued thi
 <details><summary>Amendment history</summary>
 
 - Schedule form 11B: inserted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Schedule form 11B: amended, on 1 August 2012, by [regulation 8(2)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -1234,7 +1220,7 @@ To apply for a review, you must send an application to the court that issued thi
 
 ### 12 Warrant for confiscation of motor vehicle
 
-[Section 132(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861), Sentencing Act 2002
+[Section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861), Sentencing Act 2002
 
 **To** every constable and every bailiff, and to the Registrar of the High Court/District Court\* at \[*place*\]
 
@@ -1282,6 +1268,10 @@ To apply for a review, you must send an application to the court that issued thi
   | --- |
   | \*Select one. |
 
+###### Entry to premises
+
+For the purpose of executing this warrant, you may enter any premises, by force if necessary, if you have reasonable cause to believe that the motor vehicle is on those premises. You must show this warrant to any person who is on the premises.
+
 Date:
 
 Place:
@@ -1292,7 +1282,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 12: substituted, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
+- Schedule form 12: replaced, on 1 August 2012, by [regulation 8(3)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -1300,7 +1290,7 @@ Signature:
 
 ### 12A Warrant for recovery of motor vehicle
 
-[Section 137B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602774), Sentencing Act 2002
+[Section 137B](../../../act/public/2002/9-sentencing-act-2002.md#DLM2602774), Sentencing Act 2002
 
 **To** every constable and every bailiff, and to the Registrar of the High Court/District Court\* at \[*place*\]
 
@@ -1322,13 +1312,17 @@ Signature:
 
 - (2) The vehicle was sold to \[*full name, address, occupation, date of birth*\] (the purchaser) on \[*date*\].
 - (3) The sale was subject to a condition that the vehicle be dismantled for any saleable parts and the remainder destroyed to the satisfaction of the Registrar within 30 working days or any longer period specified in writing by the Registrar.
-- (4) The purchaser did not comply with this condition of sale and the person in possession of the vehicle was required to surrender the vehicle to a constable or bailiff or the Registrar at \[*place, date, time*\].
-- (5) The person has failed to surrender the motor vehicle.
+- (4) The purchaser did not comply with that condition of sale and the person in possession of the vehicle was required to surrender the vehicle to a constable or bailiff or the Registrar at \[*place, date, time*\].
+- (5) The person in possession of the vehicle has failed to surrender the motor vehicle.
 - (6) I direct you, unless the motor vehicle is sooner surrendered to a constable or bailiff or the Registrar, to seize the motor vehicle and to deliver it into the custody of the Registrar of the High Court/District Court\* at \[*place*\].
 
   |  |
   | --- |
   | \*Select one. |
+
+###### Entry to premises
+
+For the purpose of executing this warrant, you may enter any premises, by force if necessary, if you have reasonable cause to believe that the motor vehicle is on those premises. You must show this warrant to any person who is on the premises.
 
 Date:
 
@@ -1340,8 +1334,59 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 12A: added, as form 13, on 1 December 2009, by [regulation 6](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544480) of the Sentencing Amendment Regulations 2009 (SR 2009/360).
-- Schedule form 12A form number: amended, on 1 July 2010, by [regulation 6(2)](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997612) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+- Schedule form 12A: replaced, on 1 August 2012, by [regulation 8(3)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
+
+</details>
+
+<a id="DLM4657717"></a>
+
+### 12AB Warrant for recovery of motor vehicle from secured party
+
+[Section 141C](../../../act/public/2002/9-sentencing-act-2002.md#DLM4640205), Sentencing Act 2002
+
+**To** every constable and every bailiff, and to the Registrar of the High Court/District Court\* at \[*place*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+- (1) On \[*date*\], an order was made by the High Court/District Court\* at \[*place*\] for the confiscation of the following motor vehicle:
+
+  Make and model:
+
+  Year of first registration:
+
+  Registration number:
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The vehicle was transferred to \[*full name, address, occupation, date of birth*\] (the secured party) on \[*date*\].
+- (3) The transfer was made under a court order that the vehicle be sold within a reasonable period.
+- (4) The secured party has not complied with that order and the person in possession of the vehicle was required to surrender the vehicle to a constable or bailiff or the Registrar at \[*place, date, time*\].
+- (5) The person in possession of the vehicle has failed to surrender the motor vehicle.
+- (6) I direct you, unless the motor vehicle is sooner surrendered to a constable or bailiff or the Registrar, to seize the motor vehicle and to deliver it into the custody of the Registrar of the High Court/District Court\* at \[*place*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+###### Entry to premises
+
+For the purpose of executing this warrant, you may enter any premises, by force if necessary, if you have reasonable cause to believe that the motor vehicle is on those premises. You must show this warrant to any person who is on the premises.
+
+Date:
+
+Place:
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12AB: inserted, on 1 August 2012, by [regulation 8(3)](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508820) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
 
@@ -2292,7 +2337,7 @@ Date of notification in *Gazette*: 20 June 2002.
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2304,7 +2349,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2333,13 +2378,13 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Sentencing Amendment Regulations 2012](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508838) (SR 2012/132)
+
 [Sentencing Amendment Regulations (No 2) 2010](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124958) (SR 2010/207)
 
 [Sentencing Amendment Regulations 2010](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997617) (SR 2010/123)
 
 [Sentencing Amendment Regulations 2009](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544470) (SR 2009/360)
-
-Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438740) (SR 2009/315)
 
