@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2012-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 22 July 1991
 
@@ -23391,9 +23391,13 @@ Ngaa Rauru Kiitahi Claims Settlement Act 2005
 
 Ngāi Tahu Claims Settlement Act 1998
 
+Ngai Tāmanuhiri Claims Settlement Act 2012
+
 Ngāti Apa (North Island) Claims Settlement Act 2010
 
 Ngāti Awa Claims Settlement Act 2005
+
+Ngāti Mākino Claims Settlement Act 2012
 
 Ngāti Manawa Claims Settlement Act 2012
 
@@ -23415,6 +23419,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000
 
+Rongowhakaata Claims Settlement Act 2012
+
 Te Arawa Lakes Settlement Act 2006
 
 Te Roroa Claims Settlement Act 2008
@@ -23426,8 +23432,10 @@ Te Uri o Hau Claims Settlement Act 2002
 - Schedule 11 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 48](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375785) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 11 Maraeroa A and B Blocks Claims Settlement Act 2012: inserted, on 31 July 2012, by [section 36(2)](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 - Schedule 11 Ngaa Rauru Kiitahi Claims Settlement Act 2005: inserted, on 28 June 2005, by [section 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
+- Schedule 11 Ngai Tāmanuhiri Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 40(2)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Schedule 11 Ngāti Mākino Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 36(2)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062829) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 - Schedule 11 Ngāti Manawa Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 54](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277018) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 - Schedule 11 Ngāti Mutunga Claims Settlement Act 2006: inserted, on 22 November 2006, by [section 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
 - Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
@@ -23438,6 +23446,7 @@ Te Uri o Hau Claims Settlement Act 2002
 - Schedule 11 Ngāti Whare Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 - Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
+- Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43(2)](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
@@ -23462,15 +23471,11 @@ Te Uri o Hau Claims Settlement Act 2002
 
 see section 2
 
-<a id="DLM2612760"></a>
-
 #### 1 Title
 
 (1) This Act is the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
-
-<a id="DLM2612761"></a>
 
 #### 2 Commencement
 
@@ -23482,25 +23487,17 @@ see section 2
 
 ### Subpart 3 Transitional and savings provisions
 
-<a id="DLM2612765"></a>
-
 #### 109 Transitional provisions relating to New Zealand coastal policy statements
 
 Despite sections 62(3), 67(2), and 75(2) of the principal Act (as substituted by this Act), a regional policy statement or a plan in force on the date of the commencement of this section does not need to give effect to a New Zealand coastal policy statement, but must not be inconsistent with it.
-
-<a id="DLM2612766"></a>
 
 #### 110 Transitional provisions for restricted discretionary activities
 
 If on the date of commencement of this section a plan or proposed plan includes any rule specifying an activity as a discretionary activity and restricting any discretion under section 68(3B) or section 76(3B) of the principal Act, an application for that activity must be treated as an application for a restricted discretionary activity.
 
-<a id="DLM2612767"></a>
-
 #### 111 Transitional provisions for certain rules
 
 Despite sections 68(5)(e) and 76(4)(e) of the principal Act (as repealed and substituted by this Act), a rule included in accordance with those provisions before the commencement of this section is to be treated as if those provisions had not been repealed and substituted.
-
-<a id="DLM2612768"></a>
 
 #### 112 Continuation and completion of matters under principal Act
 
@@ -23523,8 +23520,6 @@ the continuation and completion of that matter (including any rights of appeal) 
 
 (6) For the purposes of this section, an appeal includes a reference to, or an inquiry by, the Environment Court.
 
-<a id="DLM2612769"></a>
-
 #### 113 Exercise of authority granted under Historic Places Act 1993
 
 (1) An authority given under section 9F, section 9H, or section 9L of the Historic Places Act 1954, or section 44, section 46, or section 48 of the Historic Places Act 1980 that has not been wholly or partially exercised on or before the date of commencement of this section lapses.
@@ -23537,8 +23532,6 @@ the continuation and completion of that matter (including any rights of appeal) 
 
 see section 2
 
-<a id="DLM2612901"></a>
-
 #### 1 Title
 
 (1) This Act is the [Resource Management (Energy and Climate Change) Amendment Act 2004](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583).
@@ -23547,13 +23540,9 @@ see section 2
 
 ## Part 1 Preliminary provisions
 
-<a id="DLM2612799"></a>
-
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM4380900"></a>
 
 #### 3 Purpose
 
@@ -23569,8 +23558,6 @@ The purpose of this Act is to amend the principal Act—
 
 ## Part 2 Amendments to principal Act and transitional provisions
 
-<a id="DLM2612904"></a>
-
 #### 8 Transitional provision relating to applications made before commencement of Act
 
 (1) The matters referred to in subsection (2) must be continued and completed in all respects in accordance with the principal Act as if this Act had not been enacted.
@@ -23582,8 +23569,6 @@ The purpose of this Act is to amend the principal Act—
 
 (3) For the purposes of subsection (1), an application is made, or a notice is given, on the day on which the local authority receives the application, or the notice is given, in accordance with the requirements of the principal Act.
 
-<a id="DLM2612905"></a>
-
 #### 9 Transitional provision relating to rules made before commencement of Act
 
 On the commencement of this Act, an existing rule or part of a rule in a regional plan that controls the discharge into air of greenhouse gases solely for its effects on climate change is revoked.
@@ -23594,23 +23579,17 @@ On the commencement of this Act, an existing rule or part of a rule in a regiona
 
 see section 2
 
-<a id="DLM2614800"></a>
-
 #### 1 Title
 
 (1) This Act is the [Resource Management (Foreshore and Seabed) Amendment Act 2004](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320711).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
 
-<a id="DLM2614801"></a>
-
 #### 2 Commencement
 
 (1) This section and sections 3, 13, 27, 28, 33, 34, 35, 42, and 43 come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on 17 January 2005.
-
-<a id="DLM2614814"></a>
 
 #### 40 Continuation and completion of applications, etc, under principal Act
 
@@ -23623,8 +23602,6 @@ see section 2
 
 (3) However, a submission, request, or application made under section 85B(1) in relation to a rule in a plan or a proposed plan must be undertaken in accordance with the principal Act as amended by this Act.
 
-<a id="DLM2614815"></a>
-
 #### 41 Continuation and completion of appeals, etc, under principal Act
 
 (1) If, before the commencement of this section, an appeal has been lodged or an objection made, the continuation and completion of that appeal or objection must be in accordance with the principal Act as if this Act had not been enacted.
@@ -23634,8 +23611,6 @@ see section 2
 (3) If, before 17 January 2005, an application for a subdivision consent has been made, the continuation and completion of all proceedings in relation to that subdivision, including the approval and deposit of a survey plan, must be in accordance with the principal Act as if this Act had not been enacted.
 
 (4) If, before 17 January 2005, a declaration, enforcement, or abatement action under Part 12 of the principal Act has been commenced, the continuation and completion of that action (including any appeals) must be in accordance with the principal Act as if this Act had not been enacted.
-
-<a id="DLM2614816"></a>
 
 #### 42 Coastal permits relating to public foreshore and seabed
 
@@ -23656,8 +23631,6 @@ see section 2
 
 (4) Despite section 17 of the Foreshore and Seabed Act 2004, a right of renewal under an authorisation referred to in subsection (3) does not apply.
 
-<a id="DLM2614818"></a>
-
 #### 43 Activities carried out without authorisation
 
 If an activity that involves an occupation of land in, or the removal of sand, shingle, shell, or other natural material from, the public foreshore and seabed is being carried out without an authorisation granted by the relevant local authority, as the land owner, section 12(2) of the principal Act does not apply until 1 January 2008.
@@ -23668,15 +23641,11 @@ If an activity that involves an occupation of land in, or the removal of sand, s
 
 see section 2
 
-<a id="DLM2615275"></a>
-
 #### 1 Title
 
 (1) This Act is the [Resource Management Amendment Act 2005](../2005/87-resource-management-amendment-act-2005.md#DLM359901).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
-
-<a id="DLM2615276"></a>
 
 #### 2 Commencement
 
@@ -23697,8 +23666,6 @@ see section 2
 - (b) section 115(2) to (4):
 - (c) section 117.
 
-<a id="DLM4546886"></a>
-
 #### 3 Purpose
 
 The purpose of this Act is to amend the Resource Management Act 1991
@@ -23711,8 +23678,6 @@ The purpose of this Act is to amend the Resource Management Act 1991
   - (v) consultation with iwi and resource planning by iwi; and
   - (vi) the allocation of natural resources; and
 - (b) to make related and other amendments of a minor or technical nature.
-
-<a id="DLM2616821"></a>
 
 #### 131 Transitional provisions relating to provisions of principal Act
 
@@ -23751,8 +23716,6 @@ The purpose of this Act is to amend the Resource Management Act 1991
 
 (10) Any material incorporated into a plan by reference before the commencement of this Act is treated as if it had been incorporated under clause 30 of Schedule 1 of the principal Act, and clauses 31 to 35 of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
 
-<a id="DLM2616823"></a>
-
 #### 133 Transitional provision for service of notice
 
 (1) Subsection (2) applies—
@@ -23765,13 +23728,9 @@ The purpose of this Act is to amend the Resource Management Act 1991
 - (a) that such an application does not need to be notified; or
 - (b) that notice of such an application does not need to be served.
 
-<a id="DLM2616824"></a>
-
 #### 134 Transitional provision on allocation plans
 
 The enactment of section 30(1)(fa) and (fb) and (4) of the principal Act by this Act has no effect on any plan made before the day after the date on which this Act receives the Royal assent.
-
-<a id="DLM2616825"></a>
 
 #### 135 Transitional provisions relating to regulations made under provisions of principal Act
 
@@ -23785,13 +23744,9 @@ The enactment of section 30(1)(fa) and (fb) and (4) of the principal Act by this
 
 see section 2
 
-<a id="DLM2424800"></a>
-
 #### 1 Title
 
 This Act is the [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218400).
-
-<a id="DLM2424801"></a>
 
 #### 2 Commencement
 
@@ -23805,8 +23760,6 @@ This Act amends the Resource Management Act 1991.
 
 ### Subpart 1 Transitional provisions
 
-<a id="DLM2424802"></a>
-
 #### 151 Legal effect of rules
 
 (1) This section applies to—
@@ -23815,8 +23768,6 @@ This Act amends the Resource Management Act 1991.
 - (b) a rule in a change, if the change was notified under clause 26(b) of Schedule 1 of the principal Act before 1 October 2009.
 
 (2) The legal effect of the rule must be determined as if the amendments made by this Act had not been made.
-
-<a id="DLM2424803"></a>
 
 #### 152 Existing rules providing for protection of trees
 
@@ -23838,19 +23789,13 @@ This Act amends the Resource Management Act 1991.
 
 (5) In this section, **urban environment** has the meaning given in section 76(4B) of the principal Act.
 
-<a id="DLM2424805"></a>
-
 #### 153 National environmental standards
 
 The amendments made by this Act apply to a national environmental standard whether the standard was in force before or after the commencement of this section.
 
-<a id="DLM2424806"></a>
-
 #### 154 National policy statements
 
 The amendments made by this Act apply to a national policy statement whether the statement was issued before or after the commencement of this section.
-
-<a id="DLM2424807"></a>
 
 #### 155 Proposals of national significance called in
 
@@ -23861,8 +23806,6 @@ The amendments made by this Act apply to a national policy statement whether the
 - (c) had not proceeded to the stage at which no further appeal was possible.
 
 (2) The application, notice of requirement, or request must be determined as if the amendments made by this Act had not been made.
-
-<a id="DLM2424808"></a>
 
 #### 156 Restricted coastal activities
 
@@ -23883,8 +23826,6 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (4) The application or review must be determined as if the amendments made by this Act had not been made.
 
-<a id="DLM2424809"></a>
-
 #### 157 Notices of requirement
 
 (1) Subsection (2) applies to a requirement for a designation or heritage order if, immediately before the commencement of this section,—
@@ -23901,8 +23842,6 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (3) Subsections (1) and (2) also apply as if a requirement to alter a designation or heritage order were a requirement for a designation or heritage order.
 
-<a id="DLM2424810"></a>
-
 #### 158 Enforcement proceedings
 
 (1) Subsection (2) applies to an application for an enforcement order or to an information that—
@@ -23916,8 +23855,6 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (3) The period for laying an information in respect of an offence against section 338(1A) or (1B) of the principal Act is the period specified in section 338(4) of the principal Act, as amended by this Act, only if the offence is committed after the commencement of this section.
 
-<a id="DLM2424811"></a>
-
 #### 159 Outstanding applications for resource consent where further information requested
 
 (1) A consent authority must determine that an application for a resource consent has lapsed if—
@@ -23929,8 +23866,6 @@ The amendments made by this Act apply to a national policy statement whether the
   - (ii) the date on which the request was made.
 
 (2) An application that is lodged again with a consent authority after lapsing under subsection (1) must be treated for the purposes of the principal Act as if it were a new application for a resource consent.
-
-<a id="DLM2424812"></a>
 
 #### 160 Applications and matters lodged before commencement
 
@@ -23952,8 +23887,6 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (4) This section is subject to sections 156 and 159.
 
-<a id="DLM2424813"></a>
-
 #### 161 Certain proposed policy statements or plans, changes, and variations publicly notified before commencement
 
 (1) Subsection (2) applies to a proposed policy statement or plan or a change that, immediately before 1 October 2009,—
@@ -23967,7 +23900,7 @@ The amendments made by this Act apply to a national policy statement whether the
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 31 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -24007,6 +23940,12 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55): [section 40](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234)
+
+Rongowhakaata Claims Settlement Act 2012 (2012 No 54): [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847)
+
+Ngāti Mākino Claims Settlement Act 2012 (2012 No 53): [section 36](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062829)
 
 Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52): [section 36](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092)
 
