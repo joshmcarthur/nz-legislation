@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 1 August 2012
 
 **Assent:** 3 December 1985
 
@@ -738,7 +738,7 @@ provided that a supply of services shall, in respect of any such contract, be de
 - (b) a payment made by a waste disposal facility operator to the Secretary for the Ministry for the Environment; and
 - (c) a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in [section 30](../2008/89-waste-minimisation-act-2008.md#DLM1154598) of the Waste Minimisation Act 2008.
 
-(6B) For the purposes of this Act, any amount of road user charge paid on or after 26 April 1993 pursuant to [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+(6B) For the purposes of this Act, any amount of road user charges paid pursuant to the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) is deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6C) For the purposes of this Act, the amount of any deposit specified in, and paid under, [section 127A](../1993/87-electoral-act-1993.md#DLM309440) or [section 144](../1993/87-electoral-act-1993.md#DLM309498) or [section 146F](../1993/87-electoral-act-1993.md#DLM309617) of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
@@ -894,8 +894,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(6A): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by [section 155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 5(6B): substituted, on 26 April 1993 (applying with respect to road user charges paid on or after 26 April 1993), by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
-- Section 5(6B): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(6B): replaced, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 5(6C): substituted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
@@ -6322,7 +6321,7 @@ Sections 235 to 244 amend the Goods and Services Tax Act 1985.
 
 ### 1 General
 
-This is a reprint of the Goods and Services Tax Act 1985. The reprint incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Goods and Services Tax Act 1985. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6362,6 +6361,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 234–244](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819780)
 
