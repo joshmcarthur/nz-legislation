@@ -9,9 +9,9 @@ assent: "2011-07-22"
 
 # Summary Proceedings Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/32-summary-proceedings-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/32-summary-proceedings-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/32-summary-proceedings-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/32/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/32-summary-proceedings-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/32-summary-proceedings-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/32-summary-proceedings-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/32/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 22 July 2011
 
@@ -50,6 +50,7 @@ This Act is the Summary Proceedings Amendment Act 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 4, 6, 10–16, 18–26, 27 (but only to the extent that it relates to section 88A of the Summary Proceedings Act 1957), 28–30, 31 (except as it relates to section 92I of the Summary Proceedings Act 1957), 32–40, 41(2), 42–44, 46, 47, and Schedules 1, 2, and 3 brought into force, on 13 February 2012, by the [Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394).
+- Section 2(2): sections 5, 7–9, and 41(1) brought into force, on 1 August 2012, by the [Summary Proceedings Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/133-summary-proceedings-amendment-act-2011-commencement-order-2012.md#DLM4504506) (SR 2012/133).
 
 </details>
 
@@ -64,12 +65,6 @@ This Act amends the [Summary Proceedings Act 1957](../1957/87-summary-proceeding
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
 s 2(1)— sections 3, 17, 45, and s 27 (but only to the extent that it relates to section 88B of the Summary Proceedings Act 1957), and s 31 (but only to the extent that it relates to section 92I of the Summary Proceedings Act 1957).
-
-2012-10-22
-
-[Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
-
-s 2(3)— Any provisions of this Act that are not in force on the expiry of the period of 15 months (that starts on the date on which this Act receives the Royal assent) come into force (despite subsection (2)) on that expiry. See COG 48.10 – 48.13 and also 10.38 Amends Note manual (Commencement Orders).
 
 OIC SR 2011/394 2012-02-13
 
@@ -322,7 +317,7 @@ The following section is inserted after [section 78B](../1957/87-summary-proceed
 >
 > **traffic offence** means—
 >
-> - (a) any offence against the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or the Land Transport Management Act 2003 or against any regulation, rule, or bylaw made under any of those Acts:
+> - (a) any offence against the Transport Act 1962, the Road User Charges Act 2012, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or the Land Transport Management Act 2003 or against any regulation, rule, or bylaw made under any of those Acts:
 > - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 >
 > **use**, in relation to a motor vehicle, includes driving, drawing, towing, or propelling by means of another vehicle, and permitting to be on any road
@@ -435,6 +430,12 @@ The following section is inserted after [section 78B](../1957/87-summary-proceed
 > (5) If a document is served by sending it in electronic form, then, unless the contrary is shown, the document is served at the time the electronic communication first enters an information system outside the control of its originator, and in proving service it is sufficient to prove that the document concerned was properly addressed and sent.
 >
 > (6) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM3558615"></a>
 
@@ -1723,7 +1724,7 @@ The following heading and sections are inserted after [section 92](../1957/87-su
 > - (f) in payment of the fine specified in the warrant:
 > - (g) in payment to any secured party or secured parties of the applicable default balance or the applicable default balances certified under section 100K and deducted under paragraph (c):
 > - (h) in payment of any fees and accident insurance levies prescribed under section 242(2)(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
-> - (i) in payment of any road user charges under section 9 of the Road User Charges Act 1977 that are outstanding in respect of the vehicle:
+> - (i) in payment of any road user charges under Road User Charges Act 2012 that are outstanding in respect of the vehicle:
 > - (j) to the defendant or, as the case requires, to the substitute for the defendant.
 >
 > (2) If any proceeds of sale are required to be applied to 2 or more security interests under subsection (1)(c), those proceeds must be applied in the order of the priority determined for those security interests by Part 7 or 8 of the Personal Property Securities Act 1999.
@@ -1766,6 +1767,12 @@ The following heading and sections are inserted after [section 92](../1957/87-su
 > (2) If this section applies, a Judge may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
 >
 > (3) Subsection (2) does not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM3557906"></a>
 
@@ -2201,7 +2208,7 @@ Omit “a fine” in each place where it appears and substitute in each case “
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2241,5 +2248,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Summary Proceedings Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/133-summary-proceedings-amendment-act-2011-commencement-order-2012.md#DLM4504506) (SR 2012/133)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 [Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394)
