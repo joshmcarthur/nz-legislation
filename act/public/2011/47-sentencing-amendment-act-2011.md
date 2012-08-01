@@ -9,9 +9,9 @@ assent: "2011-07-22"
 
 # Sentencing Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/47-sentencing-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/47-sentencing-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/47-sentencing-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/47/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/47-sentencing-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/47-sentencing-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/47-sentencing-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/47/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 22 July 2011
 
@@ -41,7 +41,8 @@ This Act is the Sentencing Amendment Act 2011.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 3–6, 8, 9, 11–14, 31, 39, and 40 brought into force, on 13 February 2012, by the [Sentencing Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/392-sentencing-amendment-act-2011-commencement-order-2011.md#DLM4116310) (SR 2011/392).
+- Section 2(1): sections 3–6, 8, 9, 11–14, 31, 39, and 40 brought into force, on 13 February 2012, by the [Sentencing Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/392-sentencing-amendment-act-2011-commencement-order-2011.md#DLM4116310) (SR 2011/392).
+- Section 2(1): sections 7, 10, 15–30, and 32–38 brought into force, on 1 August 2012, by the [Sentencing Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/131-sentencing-amendment-act-2011-commencement-order-2012.md#DLM4504607) (SR 2012/131).
 
 </details>
 
@@ -57,7 +58,7 @@ OIC SR 2011/392 2012-02-13
 
 Sections 3 to 6, 8, 9, 11 to 14, 31, 39, and 40 of the Sentencing Amendment Act 2011 come into force on 13 February 2012.
 
-OIC SR 2012/31 2012-08-01
+OIC SR 2012/131 2012-08-01
 
 [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
 
@@ -414,7 +415,7 @@ The following section is inserted after [section 129E](../2002/9-sentencing-act-
 (4) [Section 137(3)](../2002/9-sentencing-act-2002.md#DLM136866) is amended by inserting the following paragraphs after paragraph (f):
 
 > - (fa) in payment of any fees and accident insurance levies prescribed under section 242(2)(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
-> - (fb) in payment of any road user charges under section 9 of the Road User Charges Act 1977 that are outstanding in respect of the vehicle:
+> - (fb) in payment of any road user charges under the Road User Charges Act 2012 that are outstanding in respect of the vehicle:
 
 .
 
@@ -435,6 +436,12 @@ The following section is inserted after [section 129E](../2002/9-sentencing-act-
 > (6) If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold under this section, apply, under the Land Transport Act 1998, to have the registration of the motor vehicle cancelled as if the Registrar were the person who, under that Act, is entitled to apply for that cancellation.
 >
 > (7) The person to whom a motor vehicle is sold under this section obtains, by virtue of this section, good title to the motor vehicle free of all ownership interests and other proprietary interests held in the motor vehicle before that sale.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(4): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM3558539"></a>
 
@@ -638,7 +645,7 @@ The following section is inserted after [section 141B](../2002/9-sentencing-act-
 
 ### 1 General
 
-This is a reprint of the Sentencing Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -650,7 +657,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -678,5 +685,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/131-sentencing-amendment-act-2011-commencement-order-2012.md#DLM4504607) (SR 2012/131)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 [Sentencing Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/392-sentencing-amendment-act-2011-commencement-order-2011.md#DLM4116310) (SR 2011/392)
