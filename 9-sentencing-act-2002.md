@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 5 May 2002
 
@@ -1075,7 +1075,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - (b) a sentence of reparation and a sentence of a fine on an offender; or
 - (c) a sentence of reparation on an offender who is subject to an earlier sentence or order of reparation or an earlier sentence of a fine, or a combination of any of those.
 
-(3) The court must take into account that any payments received from the offender must be applied in the order of priority set out in sections 86E to 86G of the Summary Proceedings Act 1957.
+(3) The court must take into account that any payments received from the offender must be applied in the order of priority set out in [sections 86E to 86G](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957.
 
 1985 No 120 [s 22(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -1126,6 +1126,45 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 1985 No 120 [s 24(e), (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<a id="DLM4639405"></a>
+
+#### 38A Cancellation of sentence of reparation
+
+(1) A court may, on an application under subsection (2) or (3) or on its own initiative,—
+
+- (a) cancel a sentence of reparation; or
+- (b) cancel a sentence of reparation and substitute any other sentence (including another sentence of reparation) that could have been imposed on the offender at the time when the offender was convicted of the offence for which the sentence was imposed.
+
+(2) An offender who is subject to a sentence of reparation or a Registrar may apply in accordance with [section 72](#DLM136086) for an order under subsection (1) on the ground that the reparation is unaffordable because the offender's financial position has changed significantly since the sentence was imposed.
+
+(3) A Registrar may apply in accordance with [section 72](#DLM136086) for an order under subsection (1) on the ground that the Registrar reasonably believes that the sentence is unenforceable because the offender provided false or misleading information about the offender's financial position that the court relied on in imposing the sentence or because of any other reason.
+
+(4) The court may make an order under subsection (1) (whether on application or on its own initiative) only if—
+
+- (a) the person to whom the offender is required to pay the reparation—
+  - (i) has been informed and has been given the opportunity to be heard about the matter; or
+  - (ii) is unable to be found despite reasonable efforts made by the Registrar; and
+- (b) the court is satisfied that—
+  - (i) the ground in subsection (2) or (3) has been established; and
+  - (ii) enforcement of the original sentence of reparation under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 (or, if applicable, under [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is unlikely to be effective.
+
+(5) If the court is considering a substitute sentence,—
+
+- (a) the court must take the following matters into account:
+  - (i) the amount of the original sentence of reparation that has been paid and the amount outstanding:
+  - (ii) any other sentences or orders imposed on the offender for the offending for which the original reparation was imposed and the extent to which the reparation was taken into account in imposing those sentences or orders; and
+- (b) if the offender provided false or misleading information about the offender's financial position, the court may take the following matters into account:
+  - (i) the extent to which the information was false or misleading:
+  - (ii) the offender's culpability in providing the information, including whether, in the court's opinion, the offender intended to mislead the court.
+
+(6) If the court cancels a sentence of reparation, the amount of reparation outstanding is deemed to be remitted from the date the order is made or any other date that the court may specify.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 1 August 2012, by [section 7](../2011/47-sentencing-amendment-act-2011.md#DLM3558506) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
+
 ### Fines
 
 <a id="DLM136008"></a>
@@ -1173,7 +1212,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 (4A) In fixing the amount of the fine, the court must take into account—
 
 - (a) the amount of reparation payable; and
-- (b) that any payments received from the offender must be applied in the order of priority set out in sections 86E to 86G of the Summary Proceedings Act 1957.
+- (b) that any payments received from the offender must be applied in the order of priority set out in [sections 86E to 86G](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957.
 
 (5) When considering the financial capacity of the offender under subsection (1), the court must not take into account that the offender is required to pay a levy under [section 105B](#DLM3051112).
 
@@ -2390,13 +2429,19 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 </details>
 
-### Review of community-based sentences
+### Review of community-based sentences and cancellation of sentences of reparation
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2012, by [section 10(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
 
 <a id="DLM136086"></a>
 
 #### 72 Jurisdiction and procedure
 
-(1) Every application under [section 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076) must be made—
+(1) Every application under [section 38A](#DLM4639405), [54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076) must be made—
 
 - (a) to the High Court, if the sentence was passed—
   - (ia) by the Supreme Court on appeal against a sentence imposed by the High Court, or imposed by the Court of Appeal on appeal from the High Court; or
@@ -2411,7 +2456,16 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 (2) A copy of the application must, either before or as soon as practicable after the application is lodged in the office of the court, be served—
 
 - (a) on the offender, if the offender is not the applicant; or
-- (b) on the chief executive of the Department of Corrections, if a probation officer is not the applicant.
+- (b) on the chief executive of the Ministry of Justice, if a Registrar is not the applicant under [section 38A](#DLM4639405); or
+- (c) on the chief executive of the Department of Corrections, if a probation officer is not the applicant under [section 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076).
+
+(2A) An application under [section 38A](#DLM4639405) must be served in accordance with [section 79A](../1957/87-summary-proceedings-act-1957.md#DLM4289162) or [79B](../1957/87-summary-proceedings-act-1957.md#DLM4289171) of the Summary Proceedings Act 1957.
+
+(2B) If an application under [section 38A](#DLM4639405) has been lodged in a court by a Registrar, the Registrar may, for the purpose of having the offender brought before the court dealing with the application, issue a warrant for the arrest of the offender.
+
+(2C) [Sections 88AA](../1957/87-summary-proceedings-act-1957.md#DLM4290126) and [88AC](../1957/87-summary-proceedings-act-1957.md#DLM4290128) of the Summary Proceedings Act 1957 apply with any necessary modifications to a warrant to arrest issued under subsection (2B).
+
+(2D) For the purposes of [sections 280C to 280F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and [sections 295 to 297](../2009/51-immigration-act-2009.md#DLM1441050) of the Immigration Act 2009, a warrant for the arrest of the offender issued under subsection (2B) is to be treated as a warrant for arrest that has been issued in respect of the non-payment of the whole, or of any part, of a fine.
 
 (3) If an application under [section 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076) has been lodged in a court by a probation officer, a probation officer or a constable may, for the purpose of having the offender brought before the court dealing with the application, apply to a court for the issue of a warrant to arrest the offender.
 
@@ -2423,9 +2477,16 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 <details><summary>Amendment history</summary>
 
+- Section 72(1): amended, on 1 August 2012, by [section 10(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(1): amended, on 1 October 2007, by [section 36(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410636) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 72(1)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 72(1)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 72(2)(b): replaced, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 72(2)(c): inserted, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 72(2A): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 72(2B): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 72(2C): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 72(2D): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 72(3): amended, on 1 October 2007, by [section 36(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410636) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 72(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -3961,7 +4022,7 @@ Subsection (6) of this section expires and repeals on the commencement of s 46 o
 
 - (a) if the offender has been sentenced under [section 86D](#DLM3023017), re-sentence the offender for the offence concerned:
 - (b) in the case of a stage-3 offence that is murder, cancel any sentence or order imposed on the offender under [section 86E(2)](#DLM3023018) and any order under section 86E(4) and re-sentence the offender under [subpart 4](#DLM136495) of this Part:
-- (c) administer a first warning to the offender by taking the action described in  [section 86B(1)](#DLM3023015).
+- (c) administer a first warning to the offender by taking the action described in [section 86B(1)](#DLM3023015).
 
 The commencement of s 46 of the Sentencing Amendment Act 2007
 
@@ -5186,23 +5247,30 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) For the purposes of this section and [sections 128 to 142](#DLM136850), unless the context otherwise requires,—
 
-**encumbrance**, in relation to a motor vehicle in respect of which a confiscation order is made, includes—
+**constable** has the meaning given to it in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-- (a) a hire purchase agreement:
-- (b) a leasing agreement:
-- (c) any other agreement entered into between the offender and another party under which the other party obtains or retains any interest in the motor vehicle
+**hire purchase agreement** means—
 
-**hire purchase agreement** means a hire purchase agreement within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+- (a) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid:
+- (b) an agreement for the purchase of goods by instalment payments, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid
 
 **impoundment costs**, in relation to a motor vehicle that has been confiscated while impounded under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), means the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under [section 167](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, and, where those fees and charges have already been paid by the chief executive of the Ministry of Justice, means the amount required to reimburse the chief executive for that payment
 
 **interest** means any proprietary interest, whether legal or equitable, and whether vested or contingent
 
-**leasing agreement** does not include any agreement entered into between the offender and the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+**lease** does not include a hire purchase agreement or a rental service agreement to which the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) is a party
 
 **motor vehicle** means a motor vehicle within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; but does not include a trailer
 
 **person who is registered**, in relation to a motor vehicle, means the person who is registered under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in respect of the vehicle, and where several persons are so registered, means any one of those persons
+
+**Police employee** has the meaning given to it in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
+**secured party** has the meaning given to it in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999, except that the reference to security interest is a reference to security interest as defined by this subsection
+
+**security agreement** has the meaning given to it in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999, but does not include a lease
+
+**security interest** has the meaning given to it in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999, but does not include a lease
 
 **written caution** means a caution issued under [section 129B](#DLM2602505).
 
@@ -5211,16 +5279,23 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (3) For the purposes of [sections 128 to 142](#DLM136850), a person is, in relation to an offender, a **substitute for the offender** or a **substitute** if—
 
 - (a) the person is served with a written caution, under [section 129B](#DLM2602505), about an offence committed by the offender; and
-- (b) within 4 years after the date of the commission of the offence for which that written caution was served, the offender commits a further offence specified in section 128(1) involving a motor vehicle that, at the time of the commission of that offence, the person owns or has an interest in.
+- (b) within 4 years after the date of the commission of the offence for which that written caution was served, the offender commits a further offence specified in [section 128(1)](#DLM136850) involving a motor vehicle that, at the time of the commission of that offence, the person owns or has an interest in.
 
 1985 No 120 [s 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 127(1) **hire purchase agreement**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 127(1) **constable**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 127(1) **encumbrance**: repealed, on 1 August 2012, by [section 15(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 127(1) **hire purchase agreement**: replaced, on 1 August 2012, by [section 15(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **impoundment costs**: inserted, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 127(1) **leasing agreement**: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 127(1) **lease**: inserted, on 1 August 2012, by [section 15(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 127(1) **leasing agreement**: repealed, on 1 August 2012, by [section 15(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **person who is registered**: added, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 127(1) **Police employee**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 127(1) **secured party**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 127(1) **security agreement**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 127(1) **security interest**: inserted, on 1 August 2012, by [section 15(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558513) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 127(1) **written caution**: added, on 1 December 2009, by [section 5(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 127(3): added, on 1 December 2009, by [section 5(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470204) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 
@@ -5319,9 +5394,15 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (4) The court must not make an order under subsection (3) if it will result in extreme hardship to the offender or undue hardship to any other person, including, without limitation, to any substitute for the offender.
 
+(5) The court must not make an order under subsection (3) in respect of a motor vehicle that 1 or more persons treated as a substitute have an interest in if it is satisfied that either of the following applies to each substitute:
+
+- (a) the substitute did not know, and could not reasonably have known, that the offender would commit the offence or offences; or
+- (b) the substitute took all reasonable steps to prevent the offender from committing the offence or offences.
+
 <details><summary>Amendment history</summary>
 
 - Section 129A: inserted, on 1 December 2009, by [section 7](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470214) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 129A(5): inserted, on 1 August 2012, by [section 16](../2011/47-sentencing-amendment-act-2011.md#DLM3558528) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5335,7 +5416,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (b) the court is satisfied the offence was committed in circumstances that would permit or require the confiscation of the motor vehicle under [section 128](#DLM136850), [129](#DLM136853), or [129A](#DLM2602502) if the offender owned or had an interest in it at the time of conviction; and
 - (c) it appears to the court that the offender does not own or have an interest in the motor vehicle.
 
-(2) The court by or before which the offender is convicted must order that a written caution be served on every person (other than the offender) who is registered in respect of the motor vehicle or who the court believes owns or has an interest in the motor vehicle.
+(2) The court by or before which the offender is convicted must order that a written caution be issued and served on every person (other than the offender) who is registered in respect of the motor vehicle or who the court believes owns or has an interest in the motor vehicle.
 
 (3) Despite subsection (2), a written caution must not be served—
 
@@ -5344,7 +5425,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
   - (ii) was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 - (b) on a person who the court is satisfied—
   - (i) did not own or have an interest in the motor vehicle at the material time; or
-  - (ii) is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the offender.
+  - (ii) is a secured party under a security agreement relating to the motor vehicle, or the lessor of the motor vehicle under a lease, but has no relationship of another kind with the offender.
 
 (4) On any one occasion, a court may only order that 1 written caution is to be served on each recipient described in subsection (2), regardless of the number of convictions entered against the offender.
 
@@ -5362,20 +5443,28 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (7) A written caution ordered to be served on a person must be served on the person in one of the following ways:
 
 - (a) by being delivered to the person personally or by being brought to the person's notice if the person refuses to accept it:
-- (b) by being left for the person at the person's place of residence with another person (other than the offender) who appears to be of or over the age of 14 years.
+- (b) by being left for the person at the person's place of residence with another person (other than the offender) who appears to be of or over the age of 14 years:
+- (c) by being left for the person at the person's place of business with another person (other than the offender).
 
 (8) A written caution may be served by one of the following persons:
 
-- (a) a Police employee:
+- (aa) a constable:
+- (a) a Police employee authorised by the Commissioner of Police to serve documents under this Act:
 - (b) an officer of the court:
 - (c) any person who is authorised to serve the written caution under a general or particular authority given by a District Court Judge or Registrar:
 - (d) any officer or employee of a corporation that is authorised by the Secretary for Justice to serve the written caution.
 
-(9) An endorsement on a copy of a written caution stating the fact, the date, and the time of service and purporting to be signed by a person of a kind described in subsection (8) is, in the absence of evidence to the contrary, sufficient proof of service of the written caution in accordance with this section.
+(9) An endorsement on a copy of a written caution stating the fact, date, time, and mode of service and purporting to be signed by a person of a kind described in subsection (8) is, in the absence of evidence to the contrary, sufficient proof of service of the written caution in accordance with this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 129B: inserted, on 1 December 2009, by [section 7](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470214) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 129B(2): amended, on 1 August 2012, by [section 17(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558529) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129B(3)(b)(ii): replaced, on 1 August 2012, by [section 17(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558529) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129B(7)(c): inserted, on 1 August 2012, by [section 17(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558529) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129B(8)(aa): inserted, on 1 August 2012, by [section 17(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558529) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129B(8)(a): amended, on 1 August 2012, by [section 17(5)](../2011/47-sentencing-amendment-act-2011.md#DLM3558529) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129B(9): amended, on 1 August 2012, by [section 17(6)](../2011/47-sentencing-amendment-act-2011.md#DLM3558529) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5387,7 +5476,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 - (a) the motor vehicle was stolen or converted at the material time:
 - (b) the applicant did not own or have an interest in the motor vehicle at the material time:
-- (c) the applicant is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the offender:
+- (c) the applicant is a secured party under a security agreement relating to the motor vehicle, or the lessor of the motor vehicle under a lease, but has no relationship of another kind with the offender:
 - (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) Every application must include a statutory declaration that specifies a ground stated in subsection (1) and why that ground applies.
@@ -5408,6 +5497,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 129C: inserted, on 1 December 2009, by [section 7](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470214) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 129C(1)(c): replaced, on 1 August 2012, by [section 18](../2011/47-sentencing-amendment-act-2011.md#DLM3558530) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5431,18 +5521,19 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) If the court orders, under [section 128](#DLM136850) or [129A](#DLM2602502), the confiscation of a motor vehicle on the basis that the person who owns it, or has an interest in it, is a substitute for the offender, that person may, within 20 working days after the date of the order, or within any further time that the appropriate court allows, appeal to the appropriate court against the order on 1 or more of the following grounds:
 
-- (a) the appellant did not own or have an interest in the motor vehicle at the material time:
-- (b) the motor vehicle was stolen or converted at the material time:
-- (c) the appellant did not know, and could not reasonably have known, that the offender would commit the offence or offences:
-- (d) the appellant took all reasonable steps to prevent the offender from committing the offence or offences:
-- (e) the appellant had not, prior to the commission of the offence or offences, been served with a written caution under [section 129B](#DLM2602505) in relation to the offender:
-- (f) the appellant is a party to an encumbrance relating to the motor vehicle but has no relationship of another kind with the offender:
-- (g) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+- (a) the motor vehicle was stolen or converted at the material time:
+- (b) the appellant did not own or have an interest in the motor vehicle at the material time:
+- (c) the appellant is a secured party under a security agreement relating to the motor vehicle, or the lessor of the motor vehicle under a lease, but has no relationship of another kind with the offender:
+- (d) the motor vehicle was let on hire at the material time in accordance with a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+- (e) the appellant took all reasonable steps to prevent the offender from committing the offence or offences:
+- (f) the appellant had not, before the commission of the offence or offences, been served with a written caution under [section 129B](#DLM2602505) in relation to the offender:
+- (g) the appellant did not know, and could not reasonably have known, that the offender would commit the offence or offences:
+- (h) confiscation of the motor vehicle is causing, or will cause, undue hardship to the appellant or any other person (other than the offender).
 
 (2) The appellant must serve the notice of appeal on—
 
 - (a) the prosecuting agency in the proceeding that resulted in the relevant conviction; and
-- (b) any other person treated as a substitute who owns or has an interest in the motor vehicle.
+- (b) any other person treated as a substitute or who owns or has an interest in the motor vehicle.
 
 (3) The persons described in subsection (2) are parties to the appeal.
 
@@ -5450,7 +5541,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (5) The court must set aside the confiscation of the motor vehicle if satisfied that—
 
-- (a) a ground stated in subsection (1)(b) or (g) applies; or
+- (a) a ground stated in subsection (1)(a), (d), or (h) applies; or
 - (b) another ground stated in that subsection applies to the appellant and to every other person who is treated as a substitute for the offender.
 
 (6) For the purposes of subsection (1),—
@@ -5461,6 +5552,44 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 129E: inserted, on 1 December 2009, by [section 7](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470214) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 129E(1)(a): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(b): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(c): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(d): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(e): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(f): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(g): replaced, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(1)(h): inserted, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(2)(b): amended, on 1 August 2012, by [section 19(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(5)(a): amended, on 1 August 2012, by [section 19(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
+
+<a id="DLM4640203"></a>
+
+#### 129EA Appeal against confiscation by third party
+
+(1) If the court orders the confiscation of a motor vehicle under [section 128](#DLM136850), [129](#DLM136853), or [129A](#DLM2602502), a person (other than the offender or, as the case may be, the substitute for the offender) may, within 20 working days after the date of the order, or within any further time that the appropriate court allows, appeal to the appropriate court against the order on the ground that the confiscation is causing, or will cause, undue hardship to the appellant or any other person (other than the offender or, as the case may be, the substitute for the offender).
+
+(2) The appellant must serve the notice of appeal on—
+
+- (a) the prosecuting agency in the proceeding that resulted in the relevant conviction; and
+- (b) any person (other than the offender or, as the case may be, the substitute for the offender) who owns or has an interest in the vehicle.
+
+(3) The persons described in subsection (2) are parties to the appeal.
+
+(4) The right of appeal under subsection (1) is independent of the offender's right of appeal against conviction and sentence for the relevant offence or offences.
+
+(5) The court must set aside the confiscation of the motor vehicle if satisfied that the ground of appeal stated in subsection (1) applies.
+
+(6) For the purposes of subsection (1),—
+
+- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the High Court Rules:
+- (b) if the order was made in the High Court, the appeal must be brought in the Court of Appeal in accordance with the rules of court governing civil appeals to that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 129EA: inserted, on 1 August 2012, by [section 20](../2011/47-sentencing-amendment-act-2011.md#DLM3558532) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5479,13 +5608,14 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 - (a) check whether a financing statement has been registered in respect of the motor vehicle on the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); and
 - (b) issue a warning notice stating that any motor vehicle owned by the offender or by the substitute for the offender or in which the offender or the substitute has an interest is liable to be confiscated and destroyed if the offender commits another offence against [section 36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653) of the Land Transport Act 1998 before the expiry of 4 years from the commission of the previous offence; and
-- (c) send the warning notice, by ordinary post, facsimile, email, or other electronic means to every person (other than the offender or the substitute) who the Registrar believes is a party to an encumbrance relating to the motor vehicle.
+- (c) send the warning notice, by ordinary post, facsimile, email, or other electronic means to every person (other than the offender or the substitute) who the Registrar believes is a party to a security agreement or lease relating to the motor vehicle.
 
 (3) The jurisdiction of a court to make a confiscation and destruction order under [section 129A](#DLM2602502) or [136(4)](#DLM136865) or the validity of any order made under those sections is not affected by a failure to comply with subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 129F: inserted, on 1 December 2009, by [section 7](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470214) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 129F(2)(c): amended, on 1 August 2012, by [section 21](../2011/47-sentencing-amendment-act-2011.md#DLM3558534) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5498,7 +5628,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (2) The declaration of ownership must specify—
 
 - (a) whether the offender owns, or has any interest in, the motor vehicle at the date of conviction; and
-- (b) whether any other person owns, or has any interest (including any encumbrance) in, the motor vehicle at the date of conviction and, if so, the name of that person and the nature of that interest; and
+- (b) whether any other person owns, or has any interest (including any security interest or lease) in, the motor vehicle at the date of conviction and, if so, the name of that person and the nature of that interest; and
 - (c) whether the offender has ceased to be the owner of, or to have any interest in, the motor vehicle at any time subsequent to the commission of the offence but before the date of his or her conviction; and
 - (d) if the offender has disposed of his or her interest in the motor vehicle during the period referred to in paragraph (c), to whom the ownership or interest in the motor vehicle was disposed, the relationship of that person to the offender, and the consideration received by the offender.
 
@@ -5511,6 +5641,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 130(1): amended, on 1 December 2009, by [section 8(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470225) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 130(2)(b): amended, on 1 August 2012, by [section 22](../2011/47-sentencing-amendment-act-2011.md#DLM3558535) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 130(2)(b): amended, on 1 December 2009, by [section 8(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470225) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 
 </details>
@@ -5580,10 +5711,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (4) If any person is in actual occupation of the premises, the Registrar or bailiff or constable must, on entering, produce the warrant to that person.
 
-(5) Despite any enactment, rule of law, or agreement to the contrary, the property in the motor vehicle passes absolutely to the Crown free of all encumbrances when—
-
-- (a) an offender or a substitute for an offender surrenders a motor vehicle in accordance with an order; or
-- (b) the Registrar or a bailiff or constable pursuant to a warrant issued under this section seizes the motor vehicle described in the warrant.
+(5) *\[Repealed\]*
 
 (6) If a motor vehicle is surrendered to or seized by any bailiff or constable under this section, that officer must, as soon as practicable, deliver it into the custody of the Registrar of the court.
 
@@ -5593,7 +5721,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 - Section 132(1): substituted, on 1 December 2009, by [section 11(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470229) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 132(2): amended, on 1 December 2009, by [section 11(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470229) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 132(5)(a): amended, on 1 December 2009, by [section 11(3)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470229) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 132(5): repealed, on 1 August 2012, by [section 23](../2011/47-sentencing-amendment-act-2011.md#DLM3558536) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5640,11 +5768,17 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 #### 135 Registrar may direct order to be enforced in another District Court
 
-(1) Despite anything in [section 132](#DLM136861), if it appears to the Registrar of a District Court in which an order for the confiscation of any motor vehicle is made that the order may be more effectively enforced in another District Court, the Registrar may, by order signed by the Registrar, so direct.
+(1) Despite anything in [section 132](#DLM136861), if it appears to the Registrar of a District Court in which an order for the confiscation of any motor vehicle is made that the order may be more effectively enforced in another District Court, the Registrar may so direct.
 
 (2) If the Registrar makes a direction under subsection (1), [sections 132 to 134](#DLM136861) and [sections 137 to 141](#DLM136866) apply accordingly.
 
 1985 No 120 [s 84(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended, on 1 August 2012, by [section 24](../2011/47-sentencing-amendment-act-2011.md#DLM3558537) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
 
 <a id="DLM136865"></a>
 
@@ -5661,7 +5795,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (4) If a court convicts a person of an offence against this section, then instead of, or in addition to, imposing a fine, the court may order that the motor vehicle concerned be confiscated and, where this section applies because of an order under [section 129A](#DLM2602502), may also order that the motor vehicle be destroyed.
 
-(5) If a court orders the confiscation, or the confiscation and destruction, of a motor vehicle under subsection (4), [sections 130](#DLM136859), [131 to 135](#DLM136860), this section, and [sections 136A to 142](#DLM2602757) apply accordingly.
+(5) If a court orders the confiscation, or the confiscation and destruction, of a motor vehicle under subsection (4), [sections 129EA](#DLM4640203), [130](#DLM136859), [131 to 135](#DLM136860), this section, and [sections 136A to 142](#DLM2602757) apply accordingly.
 
 1985 No 120 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -5670,18 +5804,22 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 136(1)(a): amended, on 1 December 2009, by [section 13(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 136(4): substituted, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 136(5): substituted, on 1 December 2009, by [section 13(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470232) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 136(5): amended, on 1 August 2012, by [section 25](../2011/47-sentencing-amendment-act-2011.md#DLM3558538) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
 <a id="DLM2602757"></a>
 
-#### 136A Registrar must seek deregistration of motor vehicle subject to confiscation and destruction order
+#### 136A Registrar must apply for deregistration of motor vehicle subject to confiscation and destruction order
 
-If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders a motor vehicle to be confiscated and destroyed, a Registrar must, before the motor vehicle is sold, seek to have the registration of the motor vehicle cancelled by taking, so far as practicable, any steps required to be taken, under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), for that purpose by the owner of, or the person who is registered in respect of, the motor vehicle.
+If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders a motor vehicle to be confiscated and destroyed, the Registrar—
+
+- (a) is, for the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations made under it, entitled to apply for the cancellation of the registration of the motor vehicle; and
+- (b) must make that application before the motor vehicle is sold or disposed of.
 
 <details><summary>Amendment history</summary>
 
-- Section 136A: inserted, on 1 December 2009, by [section 14](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470233) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 136A: replaced, on 1 August 2012, by [section 26](../2011/47-sentencing-amendment-act-2011.md#DLM3558567) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5691,28 +5829,52 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 (1) Subject to [section 138](#DLM136867), as soon as practicable after a motor vehicle is delivered into a Registrar's custody under [section 132](#DLM136861), the Registrar must arrange for the sale of the motor vehicle by public auction or in any other manner that the Registrar, subject to any direction by the court, thinks fit.
 
-(2) The Registrar, or any officer of the Ministry of Justice authorised in writing by the Registrar, may conduct the auction even if the Registrar or that officer does not hold a licence under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) or the Motor Vehicle Dealers Act 1975.
+(2) The Registrar, or any officer of the Ministry of Justice authorised by the Registrar, may conduct the auction even if the Registrar or that officer does not hold a licence under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) or the Motor Vehicle Dealers Act 1975.
 
 (3) Subject to subsection (4), the proceeds of the sale must be applied in the following manner and order of priority:
 
 - (a) if the motor vehicle has been impounded under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), in paying any impoundment costs:
 - (b) in payment of the costs of the sale (including all costs incurred in seizing the motor vehicle, towing and storing the vehicle, and complying with the provisions of this subpart preliminary to sale):
-- (c) in satisfaction of any amount owed under any encumbrance brought to the notice of the Registrar within 1 month after the date of sale and established to the Registrar's satisfaction:
+- (c) if 1 or more security agreements have been brought to the notice of the Registrar before the proceeds of sale are fully applied, and have been established to the Registrar's satisfaction, in payment to each secured party of the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under that agreement:
 - (d) in payment of any sentence or order of reparation payable by the offender:
-- (e) in payment of any levy payable by the offender under this Act:
+- (e) in payment of any levy payable by the offender under [section 105B](#DLM3051112) of this Act:
 - (f) in payment of any fine or court costs payable by the offender:
+- (fa) in payment of any fees and accident insurance levies prescribed under [section 242(2)(b)](../1998/110-land-transport-act-1998.md#DLM3701427) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
+- (fb) in payment of any road user charges under the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) that are outstanding in respect of the vehicle:
 - (g) to the offender or, as the case requires, the substitute for the offender.
 
-(4) If the proceeds arise out of the sale of a motor vehicle owned by a substitute for the offender or in which the substitute had an interest, the proceeds must be applied in the manner and order of priority specified in subsection (3), except that the payment described in paragraphs (d) and (f) of that subsection are limited to sums imposed in respect of offences committed by the offender in a motor vehicle that, at the material time, was owned by the substitute or in which the substitute had an interest.
+(3A) If any proceeds of sale are required to be applied to 2 or more security interests under subsection (3)(c), those proceeds must be applied in the order of priority determined for those security interests by [Part 7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the Personal Property Securities Act 1999.
+
+(4) If the proceeds arise out of the sale of a motor vehicle owned by a substitute for the offender or in which the substitute had an interest, the proceeds must be applied in the manner and order of priority specified in subsection (3), except that the payment described in paragraphs (d) to (f) of that subsection are limited to sums imposed in respect of offences committed by the offender in a motor vehicle that, at the material time, was owned by the substitute or in which the substitute had an interest.
+
+(5) A motor vehicle may be sold under this section even though it fails to comply in any respect with [section 242](../1998/110-land-transport-act-1998.md#DLM3701427) of the Land Transport Act 1998, and the purchaser of that motor vehicle—
+
+- (a) is, despite that Act or any other enactment, entitled to tow the motor vehicle to any appropriate place; and
+- (b) in so towing the vehicle, is under no criminal or civil liability merely because of the failure of the vehicle to comply with that section; and
+- (c) must comply in all respects with that Act as soon as the motor vehicle has been towed to that place.
+
+(6) If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold under this section, apply, under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), to have the registration of the motor vehicle cancelled as if the Registrar were the person who, under that Act, is entitled to apply for that cancellation.
+
+(7) The person to whom a motor vehicle is sold under this section obtains, by virtue of this section, good title to the motor vehicle free of all ownership interests and other proprietary interests held in the motor vehicle before that sale.
 
 1985 No 120 [s 87(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 137(1): amended, on 1 December 2009, by [section 15(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137(2): amended, on 1 August 2012, by [section 27(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(2): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 137(3): substituted, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137(3)(c): replaced, on 1 August 2012, by [section 27(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(3)(e): amended, on 1 August 2012, by [section 27(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(3)(fa): inserted, on 1 August 2012, by [section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(3)(fb): inserted, on 1 August 2012, by [section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(3A): inserted, on 1 August 2012, by [section 27(5)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(4): added, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137(4): amended, on 1 August 2012, by [section 27(6)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(5): inserted, on 1 August 2012, by [section 27(7)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(6): inserted, on 1 August 2012, by [section 27(7)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(7): inserted, on 1 August 2012, by [section 27(7)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5726,11 +5888,12 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 (3) The condition imposed by subsection (2) must be fulfilled within 30 working days after the date of the sale, or within any longer period that the Registrar specifies in writing.
 
-(4) The property in the motor vehicle does not pass from the Crown to the purchaser until the condition imposed by subsection (2) has been fulfilled.
+(4) Despite [section 137(7)](#DLM136866), the property in the motor vehicle does not pass to the purchaser until the condition imposed by subsection (2) has been fulfilled.
 
 <details><summary>Amendment history</summary>
 
 - Section 137A: inserted, on 1 December 2009, by [section 16](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470236) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137A(4): amended, on 1 August 2012, by [section 28](../2011/47-sentencing-amendment-act-2011.md#DLM3558539) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5760,7 +5923,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 #### 137C Sale of motor vehicle surrendered or recovered under section 137B
 
-(1) As soon as practicable after a motor vehicle is delivered into a Registrar’s custody under [section 137B](#DLM2602774), the Registrar must arrange for the sale of the motor vehicle, and [sections 137(1) and (2)](#DLM136866), [137A](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470237), and [137B](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470238) apply to that sale with any necessary modifications.
+(1) As soon as practicable after a motor vehicle is delivered into a Registrar’s custody under [section 137B](#DLM2602774), the Registrar must arrange for the sale of the motor vehicle, and [sections 137(1), (2), (5), and (7)](#DLM136866), [137A](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470237), and [137B](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470238) apply to that sale with any necessary modifications.
 
 (2) The proceeds of the sale must be applied in the following manner and order of priority:
 
@@ -5771,6 +5934,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 <details><summary>Amendment history</summary>
 
 - Section 137C: inserted, on 1 December 2009, by [section 16](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470236) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 137C(1): amended, on 1 August 2012, by [section 29](../2011/47-sentencing-amendment-act-2011.md#DLM3558571) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5778,11 +5942,20 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 #### 138 Disposal of unsaleable confiscated vehicle
 
-If the Registrar has reasonable grounds to believe that a motor vehicle that is delivered into his or her custody under [section 132](#DLM136861) or [137B](#DLM2602774) is unsaleable, the Registrar may dispose of the vehicle in any manner he or she thinks fit.
+(1) If the Registrar has reasonable grounds to believe that a motor vehicle that is delivered into his or her custody under [section 132](#DLM136861) or [137B](#DLM2602774) is unsaleable, the Registrar may dispose of the vehicle in any manner he or she thinks fit.
+
+(2) If the Registrar proposes to dispose of a motor vehicle under subsection (1), the Registrar—
+
+- (a) is, for the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations made under it, entitled to apply for the cancellation of the registration of the motor vehicle; and
+- (b) must make that application before the disposal of the motor vehicle.
+
+(3) The person to whom a motor vehicle is disposed of under this section obtains, by virtue of this section, good title to the motor vehicle free of all ownership interests and other proprietary interests held in the motor vehicle before that disposition.
 
 <details><summary>Amendment history</summary>
 
-- Section 138: amended, on 1 December 2009, by [section 17](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470240) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 138(1): amended, on 1 December 2009, by [section 17](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470240) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 138(2): inserted, on 1 August 2012, by [section 30](../2011/47-sentencing-amendment-act-2011.md#DLM3558572) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 138(3): inserted, on 1 August 2012, by [section 30](../2011/47-sentencing-amendment-act-2011.md#DLM3558572) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5814,9 +5987,9 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 
 <a id="DLM136868"></a>
 
-#### 139 Procedure if notice given that vehicle subject to encumbrance
+#### 139 Procedure if notice given that vehicle subject to security agreement
 
-(1) If notice is given to the Registrar within 1 month after the date of sale under [section 137](#DLM136866) that the confiscated motor vehicle is subject to any encumbrance and the claim is not established to the Registrar's satisfaction, the Registrar must issue a summons calling before the court the party making the claim.
+(1) If notice is given to the Registrar before the proceeds of sale are fully applied under [section 137](#DLM136866) that the confiscated motor vehicle is subject to a security agreement and the claim is not established to the Registrar's satisfaction, the Registrar must issue a summons calling before the court the party making the claim.
 
 (2) The following provisions apply to every summons issued under subsection (1) so far as they are applicable and with the necessary modifications:
 
@@ -5825,19 +5998,66 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 
 1985 No 120 [s 87(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 139 heading: amended, on 1 August 2012, by [section 32(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 139(1): amended, on 1 August 2012, by [section 32(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 139(1): amended, on 1 August 2012, by [section 32(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
+
 <a id="DLM136869"></a>
 
-#### 140 Lessor under leasing agreement may apply to Registrar
+#### 140 Lessor may apply to Registrar
 
-(1) The lessor (not being the offender or a substitute for the offender whose motor vehicle has been confiscated) under a leasing agreement of a confiscated motor vehicle (not being a motor vehicle that is to be destroyed under [section 129A](#DLM2602502) or [136(4)](#DLM136865)) may apply to the Registrar, at any time before the Registrar has sold the motor vehicle, for the transfer of the motor vehicle to the lessor as if the offender or the substitute had breached the terms of the agreement.
+(1) The lessor (not being the offender or a substitute for the offender whose motor vehicle has been confiscated) under a lease of a confiscated motor vehicle (not being a motor vehicle that is to be destroyed under [section 129A](#DLM2602502) or [136(4)](#DLM136865)) may apply to the Registrar, at any time before the Registrar has sold or disposed of the motor vehicle, for the transfer of the motor vehicle to the lessor as if the offender or the substitute had breached the terms of the lease.
 
 (2) If subsection (1) applies, the Registrar may transfer the motor vehicle to the lessor accordingly.
+
+(2A) On the transfer of the motor vehicle under subsection (2) to the lessor, the lease is cancelled.
 
 (3) This section is subject to [section 141A](#DLM2603010).
 
 <details><summary>Amendment history</summary>
 
 - Section 140: substituted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 140 heading: amended, on 1 August 2012, by [section 33(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 140(1): amended, on 1 August 2012, by [section 33(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 140(1): amended, on 1 August 2012, by [section 33(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 140(1): amended, on 1 August 2012, by [section 33(2)(c)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 140(2A): inserted, on 1 August 2012, by [section 33(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558542) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
+
+<a id="DLM4640204"></a>
+
+#### 140A What happens if lessor does not apply to Registrar before motor vehicle sold or disposed of
+
+(1) This section applies if—
+
+- (a) [section 140](#DLM136869) applies; but
+- (b) the lessor does not apply to the court for the transfer of the motor vehicle under [section 140(1)](#DLM136869) before it is sold or disposed of; and
+- (c) the vehicle is sold; and
+- (d) the proceeds of the sale have not been fully applied.
+
+(2) The lessor may apply to the court for the release of the proceeds of the sale of the motor vehicle that have not been applied.
+
+(3) On an application under subsection (2), the Registrar or a District Court Judge may release the proceeds of the sale of the motor vehicle in accordance with subsections (4) and (5).
+
+(4) The proceeds of the sale of the motor vehicle must be applied in accordance with [section 137](#DLM136866) as if the lease were a security agreement as defined in [section 127(1)](#DLM136837) and the lessor were a secured party as defined in that subsection.
+
+(5) However, despite subsection (4), [section 137](#DLM136866) applies subject to the following modifications:
+
+- (a) the proceeds of the sale of the motor vehicle must be applied in payment to the lessor of the amount to which the lessor would, but for the sale, have been entitled to under the lease; and
+- (b) the proceeds of the sale of the motor vehicle must be applied in the manner and order of priority set out in [section 137](#DLM136866), except that,—
+  - (i) in the case of a lease for a term of less than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in [section 137(3)(a) and (b)](#DLM136866), but before they are applied for the remainder of the payments described in section 137(3)(c) to (g); and
+  - (ii) in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in [section 137(3)(c)](#DLM136866), and section 137(3)(c) and (3A) applied.
+
+(6) On the release of the proceeds of the sale of the motor vehicle to the lessor, the lease is cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 140A: inserted, on 1 August 2012, by [section 34](../2011/47-sentencing-amendment-act-2011.md#DLM3558543) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5845,7 +6065,7 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 
 #### 141 Secured party may apply to court
 
-(1) Any party (not being the offender or a substitute for the offender whose motor vehicle has been confiscated) to any encumbrance (other than a leasing agreement) over a confiscated motor vehicle may apply to the court, at any time before the Registrar has sold the motor vehicle, for an order under subsection (3).
+(1) Any party (not being the offender or a substitute for the offender whose motor vehicle has been confiscated) to a security agreement over a confiscated motor vehicle may apply to the court, at any time before the Registrar has sold or disposed of the motor vehicle, for an order under subsection (3).
 
 (2) Subsection (1) does not apply to a motor vehicle that is to be destroyed under [section 129A](#DLM2602502) or [136(4)](#DLM136865).
 
@@ -5854,11 +6074,20 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 - (a) directing the Registrar to transfer the motor vehicle to that other party; and
 - (b) directing that party to sell the motor vehicle and account for the proceeds of sale in accordance with [section 141B](#DLM2603011).
 
-(4) This section is subject to [section 141A](#DLM2603010).
+(3A) If 2 or more secured parties have applied for an order under subsection (3), then the court must transfer the motor vehicle to the secured party with the highest-ranking security interest under the order of priority determined by [Part 7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the Personal Property Securities Act 1999.
+
+(4) Subsection (3) is subject to [section 141A](#DLM2603010).
+
+(5) The person to whom a motor vehicle is sold under a direction given under subsection (3)(b) obtains, by virtue of this section, good title to the motor vehicle free of all ownership interests and other proprietary interests held in the motor vehicle before that sale.
 
 <details><summary>Amendment history</summary>
 
 - Section 141: substituted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 141(1): amended, on 1 August 2012, by [section 35(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 141(1): amended, on 1 August 2012, by [section 35(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 141(3A): inserted, on 1 August 2012, by [section 35(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 141(4): amended, on 1 August 2012, by [section 35(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 141(5): inserted, on 1 August 2012, by [section 35(5)](../2011/47-sentencing-amendment-act-2011.md#DLM3558573) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5873,11 +6102,12 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 
 (2) Any costs required to be paid by subsection (1) must be paid within 10 working days after the day on which the lessor or the secured party is notified of the decision to transfer the vehicle, or within any longer period specified by the Registrar in writing.
 
-(3) If the costs specified in subsection (1) are not paid within the time required by or under subsection (2), the Registrar may proceed with the sale of the vehicle under [section 137](#DLM136866).
+(3) If the costs specified in subsection (1) are not paid within the time required by or under subsection (2), the Registrar may proceed with the sale of the vehicle under [section 137](#DLM136866) or its disposal under [section 138](#DLM136867).
 
 <details><summary>Amendment history</summary>
 
 - Section 141A: inserted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 141A(3): amended, on 1 August 2012, by [section 36](../2011/47-sentencing-amendment-act-2011.md#DLM3558545) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -5888,15 +6118,43 @@ If the Registrar has reasonable grounds to believe that a motor vehicle that is 
 (1) Every person to whom a motor vehicle is transferred under [section 141](#DLM136870) must, on disposing of the motor vehicle,—
 
 - (a) account to the Registrar for the proceeds of the sale:
-- (b) pay into court the proceeds of the sale, less any costs paid under [section 141A](#DLM2603010), and—
-  - (i) if the encumbrance is a hire purchase agreement and the motor vehicle is used or was acquired for use primarily for personal, domestic, or household purposes, the amount of the costs and expenses of, and incidental to, the sale within the meaning of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 and the amount required to settle the agreement under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of that Act; or
-  - (ii) in any other case, the amount of the costs and expenses of, and incidental to, the sale within the meaning of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) of the Credit (Repossession) Act 1997 and the amount owed by the offender under the encumbrance.
+- (b) pay into court the proceeds of the sale, less—
+  - (i) any costs paid under [section 141A](#DLM2603010); and
+  - (ii) the amount of the costs and expenses of, and incidental to, the sale.
 
-(2) The Registrar must then apply the balance remaining in accordance with [section 137(3)(d) to (g)](#DLM136866) with all necessary modifications.
+(2) The Registrar must then apply the balance remaining in accordance with [section 137(3)(c) to (g) and (3A)](#DLM136866) with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 141B: inserted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 141B(1)(b): replaced, on 1 August 2012, by [section 37(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558546) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 141B(2): amended, on 1 August 2012, by [section 37(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558546) of the Sentencing Amendment Act 2011 (2011 No 47).
+
+</details>
+
+<a id="DLM4640205"></a>
+
+#### 141C Failure by secured party to sell or account for proceeds
+
+(1) If the court has directed a secured party under [section 141(3)(b)](#DLM136870) to sell a motor vehicle and the secured party fails to do so within a reasonable time, the Registrar may require any person in possession of the vehicle to surrender it to the Registrar, or a bailiff or constable, at a specified time and place.
+
+(2) If the person in possession of the motor vehicle fails to surrender the motor vehicle at the time and place specified by the Registrar, the court may issue a warrant in the prescribed form authorising the Registrar or any bailiff or constable to recover the motor vehicle.
+
+(3) For the purpose of executing a warrant issued under subsection (2), the Registrar or bailiff or constable executing it may enter on any premises, by force if necessary, if the Registrar, bailiff, or constable has reasonable cause to believe that the motor vehicle in respect of which the warrant is issued is on those premises.
+
+(4) If any person is in actual occupation of the premises, the Registrar or bailiff or constable must, on entering, produce the warrant to that person.
+
+(5) If a motor vehicle is surrendered to or recovered by any bailiff or constable under this section, that officer must, as soon as practicable, deliver it into the custody of the Registrar.
+
+(6) [Sections 133](#DLM136862) and [134](#DLM136863) apply, with any necessary modifications, in respect of a motor vehicle surrendered or recovered under this section and to a warrant issued under this section.
+
+(7) As soon as practicable after the motor vehicle is delivered into the Registrar's custody under subsection (5), the Registrar must arrange for its sale under [section 137](#DLM136866) or its disposal under [section 138](#DLM136867).
+
+(8) A secured party who fails, in whole or in part, to pay into court the money required under [section 141B(1)(b)](#DLM2603011) is liable to the Crown for any amount not paid, and that amount may be recovered from the secured party as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 141C: inserted, on 1 August 2012, by [section 38](../2011/47-sentencing-amendment-act-2011.md#DLM3558547) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
 
@@ -7284,7 +7542,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
