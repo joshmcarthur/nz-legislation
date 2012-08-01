@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 10 October 1975
 
@@ -1572,13 +1572,15 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 
 (4) If, on the conviction of any person for an offence against [section 6](#DLM436222), the court is satisfied that any motor vehicle, aircraft, or ship or boat or other vessel owned by the convicted person (whether solely or as joint tenant or tenant in common with any other person or persons) or in which he has any interest (whether pursuant to a hire purchase agreement, leasing agreement, or otherwise) at the time of his conviction was used by the convicted person in the commission of that offence (whether or not he was the driver or person in charge), the court shall, unless in the circumstances of the case the court considers that it would be unjust to do so, order, in addition to any other penalty imposed under this Act, that the motor vehicle, aircraft, or ship or boat or other vessel be forfeited to Her Majesty.
 
-(5) If an order for forfeiture is made under subsection (4), the following provisions of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) apply, so far as they are applicable and with any necessary or specific modifications:
+(5) If the Court is considering whether to make an order for forfeiture under subsection (4), [sections 128(5)](../2002/9-sentencing-act-2002.md#DLM136850), [130](../2002/9-sentencing-act-2002.md#DLM136859), and [131](../2002/9-sentencing-act-2002.md#DLM136860) of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications.
 
-- (a) [section 127](../2002/9-sentencing-act-2002.md#DLM136837):
-- (b) [section 128](../2002/9-sentencing-act-2002.md#DLM136850), except subsection (2):
-- (c) [sections 130 to 136](../2002/9-sentencing-act-2002.md#DLM136859):
-- (d) [section 137](../2002/9-sentencing-act-2002.md#DLM136866), except that paragraphs (c) and (d) of subsection (3) do not apply and, instead, any proceeds of sale remaining after payment in accordance with subsection (3)(a) and (b) must be paid into a Crown Bank Account:
-- (e) [sections 138 to 142](../2002/9-sentencing-act-2002.md#DLM136867).
+(6) If an order for forfeiture is made under subsection (4), the following provisions of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) apply to the extent that they are applicable and subject to any necessary modifications and the exception in paragraph (b):
+
+- (a) [sections 132](../2002/9-sentencing-act-2002.md#DLM136861) to 136:
+- (b) [section 137](../2002/9-sentencing-act-2002.md#DLM136866), except that section 137(3)(c) and (g) do not apply and, instead, any proceeds of sale remaining after payment in accordance with section 137(3)(a), (b), and (d) to (fb) must be paid into a Crown Bank Account:
+- (c) [sections 138](../2002/9-sentencing-act-2002.md#DLM136867), [138A](../2002/9-sentencing-act-2002.md#DLM2602799), and [140](../2002/9-sentencing-act-2002.md#DLM136869):
+- (d) section 140A (including section 140A(4), which applies despite [section 137(3)(c)](../2002/9-sentencing-act-2002.md#DLM136866) not otherwise being applicable):
+- (e) [sections 141A](../2002/9-sentencing-act-2002.md#DLM2603010) and [142](../2002/9-sentencing-act-2002.md#DLM136872).
 
 1965 No 45 s 18
 
@@ -1586,8 +1588,8 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 
 - Section 32(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 32(4): added, on 7 January 1981, by section 4 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
-- Section 32(5): substituted, on 7 July 2004, by [section 19](../2004/68-sentencing-amendment-act-2004.md#DLM304802) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 32(5)(d): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 35(5): replaced, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
+- Section 35(6): inserted, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
 
 </details>
 
@@ -5604,7 +5606,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5648,6 +5650,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause 3](../../../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md#DLM3832914)
 
 [Misuse of Drugs Amendment Act (No 2) 2011](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827700) (2011 No 54)
+
+[Misuse of Drugs Amendment Act 2011](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557308) (2011 No 40)
 
 [Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270010) (SR 2009/256)
 
