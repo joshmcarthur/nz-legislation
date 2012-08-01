@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2012
 
 **Assent:** 12 November 2003
 
@@ -392,7 +392,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 In this Act, unless the context otherwise requires, **land transport revenue** means—
 
-- (a) all road user charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) calculated in accordance with [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977, any additional charges under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of that Act, and any assessments under [section 18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) or [18D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of that Act:
+- (a) all road user charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) calculated in accordance with regulations made under [section 85](../2012/1-road-user-charges-act-2012.md#DLM3395071) of the Road User Charges Act 2012 and any assessments for unpaid road user charges under [Part 3](../2012/1-road-user-charges-act-2012.md#DLM3395012) of that Act:
 - (b) all excise duty and excise-equivalent duty on motor spirits, compressed natural gas, or liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (excluding applicable refunds or drawbacks of duties, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)):
 - (c) all fees and charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) identified, in regulations made for the purposes of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998, as land transport revenue for the purposes of this Act:
 - (d) the amount of interest, calculated according to a formula determined by the Minister and the Minister of Finance, earned from the investment of cash held by the Crown from the revenues referred to in paragraphs (a) to (c):
@@ -401,6 +401,7 @@ In this Act, unless the context otherwise requires, **land transport revenue** m
 <details><summary>Amendment history</summary>
 
 - Section 6: substituted, on 1 August 2008, by [section 7](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313379) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 6(c): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
@@ -5236,7 +5237,7 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5276,6 +5277,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
