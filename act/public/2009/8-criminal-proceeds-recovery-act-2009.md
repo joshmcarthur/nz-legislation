@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 21 April 2009
 
@@ -1354,7 +1354,10 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 - (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
 - (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
-- (c) thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
+- (c) thirdly, by paying, in the order of priority set out in [section 86E](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957, any of the following amounts imposed on the former interest holder:
+  - (i) any amount of reparation (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
+  - (ii) any offender levy (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
+  - (iii) any other type of fine (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
 - (d) fourthly, by paying any remaining money to the Crown.
 
 (2) The specified period expires—
@@ -1372,6 +1375,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 <details><summary>Amendment history</summary>
 
 - Section 82(1)(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 82(1)(c): replaced, on 1 August 2012, by [section 4](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3851200) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
 
 </details>
 
@@ -1385,7 +1389,10 @@ If an appeal by any person against the making of an instrument forfeiture order 
 
 - (a) first, by paying the costs recoverable by the Official Assignee under [section 87](#DLM1451238):
 - (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
-- (c) thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
+- (c) thirdly, by paying, in the order of priority set out in [section 86E](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957, any of the following amounts imposed on the former interest holder:
+  - (i) any amount of reparation (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
+  - (ii) any offender levy (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
+  - (iii) any other type of fine (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
 - (d) fourthly, by paying to the Crown the following amount, less the sum of the payments made under paragraphs (a) to (c),—
   - (i) if the sum resulting from realising the property is equal to, or more than, the maximum recoverable amount specified by the Court under [section 55](#DLM1451191), the maximum recoverable amount:
   - (ii) if the sum resulting from realising the property is less than the maximum recoverable amount, the sum resulting from realising the property:
@@ -1410,6 +1417,7 @@ If an appeal by any person against the making of an instrument forfeiture order 
 <details><summary>Amendment history</summary>
 
 - Section 83(1)(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 83(1)(c): replaced, on 1 August 2012, by [section 5](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3851201) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
 
 </details>
 
@@ -1440,12 +1448,16 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 
 - (a) first, by paying the costs recoverable by the Official Assignee under section 87:
 - (b) secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
-- (c) thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
+- (c) thirdly, by paying, in the order of priority set out in [section 86E](../1957/87-summary-proceedings-act-1957.md#DLM4289562) of the Summary Proceedings Act 1957, any of the following outstanding amounts imposed on the former interest holder:
+  - (i) any amount of reparation (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
+  - (ii) any offender levy (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
+  - (iii) any other type of fine (as defined in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957):
 - (d) fourthly, by paying any remaining money to the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 85(b): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 85(c): replaced, on 1 August 2012, by [section 6](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3555903) of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
 
 </details>
 
@@ -3511,7 +3523,7 @@ Rule 19.2(r) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob
 
 ### 1 General
 
-This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3553,6 +3565,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Criminal Proceeds (Recovery) Amendment Act 2012](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014300) (2012 No 9)
+
+[Criminal Proceeds (Recovery) Amendment Act 2011](../2011/35-criminal-proceeds-recovery-amendment-act-2011.md#DLM3555904) (2011 No 35)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
