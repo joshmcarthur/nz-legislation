@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Building Societies Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/33/en/2002-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/33/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2002
+**Version as at:** 1 August 2012
 
 Paul Reeves, Governor-General
 
@@ -206,17 +206,19 @@ Subject to the provisions of [Part 7A](../../../act/public/1965/22-building-soci
 
 (2) Any notice or document so sent by post shall be deemed to have been served at the expiry of the fourth working day after the date on which the notice or document was posted.
 
-<a id="DLM128337"></a>
+<a id="DLM4650409"></a>
 
 #### 16 Fees
 
+(1) The fees specified in [Schedule 3](#DLM128821) are prescribed as the fees to be paid to the Registrar in respect of the matters specified in that schedule.
+
+(2) The fees prescribed by subclause (1) are inclusive of goods and services tax.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 16: revoked, on 1 April 1996, by regulation 2 of the Building Societies Regulations 1989, Amendment No 1 (SR 1996/39).
+- Regulation 16: replaced, on 1 August 2012, by [regulation 4](../2012/118-building-societies-amendment-regulations-2012.md#DLM4481112) of the Building Societies Amendment Regulations 2012 (SR 2012/118).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM128339"></a>
 
@@ -853,15 +855,21 @@ Date:
 
 <a id="DLM128821"></a>
 
-## Schedule 3 Fees payable to the Registrar
+## Schedule 3 Fees payable to Registrar
 
-[r 16(1)](#DLM128337)
+[r 16](#DLM128337)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: revoked, on 1 April 1996, by regulation 2 of the Building Societies Regulations 1989, Amendment No 1 (SR 1996/39).
+- Schedule 3: replaced, on 1 August 2012, by [regulation 5](../2012/118-building-societies-amendment-regulations-2012.md#DLM4481099) of the Building Societies Amendment Regulations 2012 (SR 2012/118).
 
 </details>
+
+|  |  |
+| --- | --- |
+|  | **$** |
+| For the registration of the rules of a building society under [section 14](../../../act/public/1965/22-building-societies-act-1965.md#DLM371385) of the Act | 250 |
+| For the registration of an annual return under [section 103](../../../act/public/1965/22-building-societies-act-1965.md#DLM372082) of the Act | 40 |
 
 <a id="DLM128823"></a>
 
@@ -1023,7 +1031,7 @@ Date of notification in *Gazette*: 23 February 1989.
 
 ### 1 General
 
-This is a reprint of the Building Societies Regulations 1989. The reprint incorporates all the amendments to the regulations as at 1 December 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Societies Regulations 1989. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1064,10 +1072,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Building Societies Amendment Regulations 2012](../2012/118-building-societies-amendment-regulations-2012.md#DLM4481104) (SR 2012/118)
+
 Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
 
 Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
-
-Building Societies Regulations 1989, Amendment No 1 (SR 1996/39)
 
 Building Societies Amendment Act 1989 (1989 No 111): section 2(2)
