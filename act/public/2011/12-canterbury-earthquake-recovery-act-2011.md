@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Canterbury Earthquake Recovery Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2011-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2011
+**Version as at:** 1 August 2012
 
 **Assent:** 18 April 2011
 
@@ -1172,7 +1172,7 @@ The exercise of the power giving rise to a claim for compensation under this sub
 - (p) the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296):
 - (q) the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (r) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (s) the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md):
+- (s) the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800):
 - (t) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (u) the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
 - (v) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md):
@@ -1202,6 +1202,12 @@ The exercise of the power giving rise to a claim for compensation under this sub
 - (d) contain any provision having the effect of amending this section or [section 3](#DLM3570800), [6](#DLM3653577), [72 to 76](#DLM3653658), or [93](#DLM3570841).
 
 (7) Subsections (2) to (5) do not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 71(3)(s): replaced, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 ### Canterbury Earthquake Recovery Review Panel
 
@@ -1571,7 +1577,7 @@ Date:
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake Recovery Act 2011. The reprint incorporates all the amendments to the Act as at 17 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake Recovery Act 2011. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1611,5 +1617,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311): [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md)
