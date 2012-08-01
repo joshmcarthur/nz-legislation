@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 8 December 1998
 
@@ -259,11 +259,11 @@ An Act—
 
 **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-**land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), or this Act
+**land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), or this Act
 
 **land transport register** includes—
 
-- (a) registers kept under this Act, the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567); and
+- (a) registers kept under this Act, the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), or the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800); and
 - (b) other information and records relating to vehicle and operator licensing kept by the Agency
 
 **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
@@ -766,8 +766,10 @@ used on a road for the purpose of traffic control
 - Section 2(1) **infringement offence** paragraph (c): amended, on 10 May 2011, by [section 4(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (ca): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **invalid carriage**: repealed, on 22 June 2005, by [section 4(2)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **land transport documents**: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **land transport documents**: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **land transport documents**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **land transport register** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **land transport register** paragraph (a): amended, on 1 October 2007, by [section 4(7)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **land transport register** paragraph (a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **land transport register** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2977,8 +2979,10 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 (1) A driver must—
 
-- (a) retain a logbook required to be maintained by that driver under [section 30ZF](#DLM434629) for a period of 12 months after the date of the last entry in that logbook; and
-- (b) in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 12 months from the date of the record.
+- (a) retain a logbook required to be maintained by that driver under [section 30ZF](#DLM434629) for a period of 36 months after the date of the last entry in that logbook; and
+- (b) in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 36 months from the date of the record.
+
+(1A) Despite anything in subsection (1), if the logbook only contains entries for a light RUC vehicle (as defined in [section 5(1)](../2012/1-road-user-charges-act-2012.md#DLM3394838) of the Road User Charges Act 2012), the driver must retain the logbook only for a period of 12 months.
 
 (2) A driver must—
 
@@ -3003,6 +3007,9 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 <details><summary>Amendment history</summary>
 
 - Section 30ZH: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZH(1)(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 30ZH(1)(b): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 30ZH(1A): inserted, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 30ZH(2)(a): amended, on 1 October 2007, by [section 6](../2007/66-land-transport-amendment-act-2007.md#DLM968377) of the Land Transport Amendment Act 2007 (2007 No 66).
 
 </details>
@@ -6776,7 +6783,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (1) An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-- (a) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
+- (a) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
 - (b) regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
 (2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
@@ -6803,6 +6810,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1)(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 113(1)(a): amended, on 10 May 2011, by [section 67](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231243) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 113(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 113(1)(a): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
@@ -7183,7 +7191,7 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 
 - (a) inspect the load on the vehicle:
 - (b) measure, or require to be measured, the weight of the vehicle or the weight on any of its axles:
-- (c) direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
+- (c) direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
 
 (2) The power conferred by subsection (1)(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
 
@@ -7193,6 +7201,12 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 - (b) more than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
 
 (4) The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words “ALL TRUCKS STOP” or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 125(1)(c): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM435126"></a>
 
@@ -7343,8 +7357,8 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 - (a) may enforce the provisions of any stationary vehicle offence or special vehicle lane offence:
 - (b) may, in relation to enforcing the provisions of any stationary vehicle offence or special vehicle lane offence, direct any person on any road, and apparently in charge of or in any vehicle, to—
-  - (i) provide the person's name and address and give any other particulars required as to the person's identity:
-  - (ii) give any information that is within the person's knowledge and that may lead to the identification of the driver or person in charge of any vehicle:
+  - (i) provide the person’s full name and full address and give any other identifying particulars required as to the person’s identity (for example, the person’s date of birth, occupation, and telephone number):
+  - (ii) give any information that is within the person’s knowledge and that may lead to the identification of the driver or person in charge of any vehicle (for example, the other person’s full name, full address, date of birth, occupation, and telephone number):
 - (c) may direct the driver or person in charge of any vehicle on any road to remove the vehicle from the road or any specified part of any road, if the parking warden believes on reasonable grounds that—
   - (i) the vehicle causes an obstruction in the road or to any vehicle entrance to any property; or
   - (ii) the removal of the vehicle is desirable in the interests of road safety or for the convenience or in the interests of the public:
@@ -7369,6 +7383,7 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 <details><summary>Amendment history</summary>
 
 - Section 128E: inserted, on 10 May 2011, by [section 71](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231247) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 128E(1)(b): replaced, on 1 August 2012, by [section 12](../2011/31-land-transport-amendment-act-2011.md#DLM3850900) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -7524,7 +7539,9 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
   - (ii) another person was driving the vehicle; and
 - (b) immediately after becoming aware of the alleged offence, the person advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person was driving the vehicle (as the case may be); and
 - (c) the person has given the enforcement authority a statutory declaration—
-  - (i) identifying the driver, by giving the name and address of the driver or such other particulars within the person's knowledge as may lead to the identification of the driver; or
+  - (i) identifying the driver, by giving—
+    - (A) the full name and full address of the driver; and
+    - (B) any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, telephone number; or
   - (ii) establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
 (5) In proceedings for a moving vehicle offence or a special vehicle lane offence, a statutory declaration given under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
@@ -7537,6 +7554,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 133(2): amended, on 10 May 2011, by [section 72(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(2)(a): amended, on 10 May 2011, by [section 72(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(3): amended, on 10 May 2011, by [section 72(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133(4)(c)(i): replaced, on 1 August 2012, by [section 13](../2011/31-land-transport-amendment-act-2011.md#DLM3556238) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 133(5): amended, on 10 May 2011, by [section 72(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -7566,7 +7584,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
   - (i) he or she was not lawfully entitled to possession of the vehicle (either jointly with any other person or individually); or
   - (ii) another person was unlawfully in charge of the vehicle; and
 - (b) as soon as practicable after becoming aware of the alleged offence, he or she advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person unlawfully had charge of the vehicle, as the case may be; and
-- (c) he or she has done everything reasonably possible on his or her part to comply with all requests of the enforcement authority to supply to the enforcement authority information regarding the person lawfully entitled to possession, or the person who was in charge, of the vehicle at the time of the alleged offence.
+- (c) he or she has given the enforcement authority a statutory declaration that—
+  - (i) identifies another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge, of the vehicle by providing—
+    - (A) the full name and full address of the other person; and
+    - (B) any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, and telephone number); or
+  - (ii) establishes that the person making the declaration was unable to identify the other person after taking all reasonable steps to do so.
 
 (5) In the case of any stationary vehicle offence, any defence available under subsection (3) or (4) is in addition to and not in substitution for any defences available under the enactment creating the offence.
 
@@ -7575,6 +7597,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 <details><summary>Amendment history</summary>
 
 - Section 133A: inserted, on 10 May 2011, by [section 73](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231251) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133A(4)(c): replaced, on 1 August 2012, by [section 14](../2011/31-land-transport-amendment-act-2011.md#DLM3850901) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -7709,17 +7732,9 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) an infringement notice attached to a vehicle under paragraph (a) of subsection (2) is to be treated as having been served when it is attached to the vehicle:
 - (b) an infringement notice sent to a person by post under paragraph (c) or paragraph (d) of that subsection is to be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
-(4) Every infringement notice must be in the prescribed form and must inform the person to whom it is issued that:
+(4) *\[Repealed\]*
 
-- (a) no proceedings in respect of the infringement offence will be taken if the infringement fee (including any towage fees) is paid, within 28 days after the date of issue of the notice, to the enforcement authority at the address shown in the notice; and
-- (b) the person should write to the enforcement authority if the person wishes to—
-  - (i) raise a matter concerning the circumstances of the offence for consideration by the enforcement authority; or
-  - (ii) deny liability for the offence and request a court hearing; or
-  - (iii) admit liability for the offence, but make written submissions to the court; and
-- (c) if the person does nothing, a reminder notice explaining fully how to defend the charge and containing a statement of the person's rights will be issued to the person; and
-- (d) in the case of a moving vehicle offence, the owner of the vehicle is responsible for moving vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established.
-
-(5) Different forms of infringement notices may be prescribed for different kinds of infringement offences.
+(5) *\[Repealed\]*
 
 (6) If a parking warden has reason to believe that the user of a vehicle has committed an infringement offence that may be enforced by a parking warden under [section 128E](#DLM3812421),—
 
@@ -7732,6 +7747,8 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <details><summary>Amendment history</summary>
 
+- Section 139(4): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 139(5): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(7): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -7758,28 +7775,33 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <a id="DLM435156"></a>
 
-#### 140 Reminder notices
+#### 140 Contents of infringement and reminder notices
 
-(1) A reminder notice must be in the form prescribed by regulations made under this Act, and must contain—
+(1) An infringement notice must be in the form prescribed by regulations made under this Act and must contain—
 
-- (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
+- (a) details of the alleged infringement offence that are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
 - (b) in the case of a speeding offence, the applicable speed limit and the speed at which it is alleged the driver was travelling at the time of the alleged offence; and
-- (c) in the case of an offence to which demerit points apply, a statement that demerit points apply to the alleged offence; and
-- (d) in the case of an infringement offence (other than a speeding offence) in respect of which a scale of infringement fees is prescribed having regard to the extent of the alleged offence, the extent of the infringement offence alleged; and
-- (e) the amount of the infringement fee specified in respect of that offence; and
-- (f) the address of the place at which the infringement fee may be paid; and
-- (g) the time within which the infringement fee may be paid; and
-- (h) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
-- (i) in the case of an alleged infringement offence that is a moving vehicle offence, a summary of the provisions of [section 133](#DLM435145); and
-- (j) a statement of the right of the person served with the notice to request a hearing; and
-- (k) a statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
-- (l) such other particulars as are prescribed.
+- (c) in the case of an infringement offence (other than a speeding offence) in respect of which a scale of infringement fees is prescribed having regard to the extent of the alleged offence, the extent of the infringement offence alleged; and
+- (d) the amount of the infringement fee specified in respect of that offence; and
+- (e) the address of the place at which the infringement fee may be paid; and
+- (f) the time within which the infringement fee may be paid; and
+- (g) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (h) in the case of an alleged infringement offence that is a moving vehicle offence, a summary of the provisions of [section 133](#DLM435145) of this Act; and
+- (i) a statement of the right of the person served with the notice to request a hearing; and
+- (j) a statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
+- (k) any other particulars as are prescribed.
 
-(2) Different forms of reminder notices may be prescribed for different kinds of infringement offences.
+(2) A reminder notice must—
+
+- (a) be in the form prescribed by regulations made under this Act; and
+- (b) include the same particulars, or substantially the same particulars, as the infringement notice; and
+- (c) in the case of an offence to which demerit points apply, include a statement that demerit points apply to the alleged offence.
+
+(3) Different forms of infringement notices and reminder notices may be prescribed for different kinds of infringement offences.
 
 <details><summary>Amendment history</summary>
 
-- Section 140(1): amended, on 9 October 2006, by [section 35](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372299) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 140: replaced, on 1 August 2012, by [section 16](../2011/31-land-transport-amendment-act-2011.md#DLM3556239) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -7933,7 +7955,7 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
 
 #### 146 Evidence of testing and accuracy of speed-measuring devices, etc
 
-(1) In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a constable or Police employee who is not a constable authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Agency, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
+(1) In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (or any regulations made under that Act), the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a constable or Police employee who is not a constable authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Agency, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
 
 (2) Every document purporting to be a copy of a certificate issued under this section is, in the absence of proof to the contrary, to be presumed to be a true copy.
 
@@ -7949,6 +7971,7 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
 
 <details><summary>Amendment history</summary>
 
+- Section 146(1): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 146(1): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 146(1): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 146(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -7961,7 +7984,7 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
 
 #### 147 Evidence of accuracy of weighing devices and sites
 
-(1) In proceedings for an offence against this Act or an offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the production of a certificate (or a document purporting to be a copy of a certificate) purporting to be signed by a constable or Police employee who is not a constable authorised by the Commissioner in that behalf (either generally or in a particular case) to the effect described in subsection (2) is, in the absence of evidence to the contrary, sufficient evidence that the device or site to which the certificate relates has been tested and was accurate on the date of the alleged offence.
+(1) In proceedings for an offence against this Act or an offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (or any regulations made under that Act), the production of a certificate (or a document purporting to be a copy of a certificate) purporting to be signed by a constable or Police employee who is not a constable authorised by the Commissioner in that behalf (either generally or in a particular case) to the effect described in subsection (2) is, in the absence of evidence to the contrary, sufficient evidence that the device or site to which the certificate relates has been tested and was accurate on the date of the alleged offence.
 
 (2) A certificate referred to in subsection (1) may be to the effect that,—
 
@@ -7983,7 +8006,7 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
 
 (6) Every certificate issued under this section is, in the absence of evidence to the contrary, to be presumed to have been signed by a person duly authorised to sign it; and it is not necessary for any such certificate to show on its face that the person signing it was so authorised.
 
-(7) In proceedings for an offence against this Act or an offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), evidence that—
+(7) In proceedings for an offence against this Act or an offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (or any regulations made under that Act), evidence that—
 
 - (a) a weighing device bore the stamp of a mark of verification under the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) indicating that the weighing device had been so stamped; or
 - (b) at the time of the alleged offence, there was in force in respect of a weighing device a certificate of accuracy issued under the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241)—
@@ -7994,12 +8017,14 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 
 <details><summary>Amendment history</summary>
 
+- Section 147(1): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 147(1): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 147(1): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 147(1): amended, on 19 December 2001, by [section 12](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128666) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 147(2)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 147(2)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 147(2)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 147(7): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 147(7): amended, on 19 December 2001, by [section 12](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128666) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
 </details>
@@ -8618,7 +8643,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (e) setting the infringement fee for each offence prescribed under paragraph (b), which,—
   - (i) in the case of an individual, may not exceed $2,000; or
   - (ii) in the case of a body corporate, may not exceed $10,000; or
-  - (iii) in the case of an infringement offence involving road user charges, may not exceed $15,000; or
+  - (iii) *\[Repealed\]*
   - (iv) in the case of an overloading offence, may not exceed $10,000:
 - (f) setting the penalty for each overloading infringement offence against [section 43](#DLM434669):
 - (fa) setting the infringement fee for a toll offence:
@@ -8664,7 +8689,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 <details><summary>Amendment history</summary>
 
-- Section 167(1)(e)(iii): amended, on 22 June 2005, by [section 78(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(e)(iii): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 167(1)(e)(iv): added, on 22 June 2005, by [section 78(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(fa): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -8686,7 +8711,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (1) Without limiting the generality of [section 167(1)(j)](#DLM435407), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-- (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
+- (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
 - (b) to meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport:
 - (c) to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of commercial public transport services under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
 
@@ -8706,10 +8731,11 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (5) *\[Repealed\]*
 
-(6) Nothing in this section affects or limits the power under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) to set rates of road user charges.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 168(1)(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 168(1)(a): amended, on 10 May 2011, by [section 88](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231273) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 168(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 168(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -8720,6 +8746,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 168(1)(c): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(2): amended, on 1 October 2007, by [section 79(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168(5): repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 168(6): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 
 </details>
 
@@ -9518,7 +9545,8 @@ The functions of the Minister under this Act are—
 - (a) an enforcement officer for the purposes of—
   - (i) this Act:
   - (ii) [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the Land Transport Management Act 2003:
-  - (iii) the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); or
+  - (iii) the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md):
+  - (iv) the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800); or
 - (b) a dangerous goods enforcement officer.
 
 (2) The Commissioner may, by warrant, appoint any constable to be a dangerous goods enforcement officer.
@@ -9544,6 +9572,8 @@ The functions of the Minister under this Act are—
 
 - Section 208(1): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 208(1)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 208(1)(a)(iii): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 208(1)(a)(iv): inserted, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 208(2): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 208(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(3)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
@@ -9806,7 +9836,7 @@ Without limiting the powers conferred by [section 167](#DLM435407), the Governor
 
 (3) The enactments specified in subsection (1) or subsection (2), which were made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding empowering provision in this Act) as if this section contained the relevant empowering provision (as it read immediately before the commencement of [section 214](#DLM435654)).
 
-(4) Every regulation prescribing or providing for the fixing of fees and charges (other than rates of road user charges), which regulation is made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), or the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), and is in force immediately before the commencement of this section, continues to have effect and may be amended, revoked, or replaced under [section 167](#DLM435407).
+(4) Every regulation prescribing or providing for the fixing of fees and charges under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), or the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), and is in force immediately before the commencement of this section, continues to have effect and may be amended, revoked, or replaced under [section 167](#DLM435407).
 
 <details><summary>Amendment history</summary>
 
@@ -9820,6 +9850,7 @@ Without limiting the powers conferred by [section 167](#DLM435407), the Governor
 - Section 218(2)(c): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(2)(d): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(2)(f): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(4): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 218(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -11599,7 +11630,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11639,6 +11670,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
