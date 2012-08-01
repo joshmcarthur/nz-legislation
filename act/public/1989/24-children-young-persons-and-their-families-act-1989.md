@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2011-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2011
+**Version as at:** 1 August 2012
 
 **Assent:** 27 May 1989
 
@@ -162,7 +162,7 @@ An Act to reform the law relating to children and young persons who are in need 
 
 **traffic offence** means—
 
-- (a) any offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
+- (a) any offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
 - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
 **victim** means a person who, through or by means of an offence, suffers physical or emotional harm, or loss of or damage to property; and where an offence results in death, the term includes the members of the immediate family of the deceased
@@ -236,6 +236,7 @@ but nothing in this subsection shall—
 - Section 2(1) **social worker**: substituted, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **traffic offence**: substituted, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
+- Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **working day**: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -6616,9 +6617,9 @@ A Youth Court before which a charge against a young person is proved may, subjec
 - (g) order the young person or, in the case of a young person who is under the age of 16 years, a parent or guardian of the young person to make restitution in accordance with [section 404](../1961/43-crimes-act-1961.md#DLM332179) of the Crimes Act 1961:
 - (h) make an order for the forfeiture of property to the Crown if the forfeiture of that property would have been obligatory or could have been ordered under an enactment applicable to the offence if the young person were an adult and had been convicted of that offence by a District Court:
 - (i) make an order under [section 293A](#DLM153459) (which relates to disqualification from driving):
-- (j) make an order that could have been made by a court other than a Youth Court under [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [129](../2002/9-sentencing-act-2002.md#DLM136853) of the Sentencing Act 2002 (which relate to confiscation of motor vehicles) if the young person were an adult and had been convicted of the offence in a court other than a Youth Court; and if the court makes such an order, the following sections of that Act apply accordingly:
-  - (i) [sections 127](../2002/9-sentencing-act-2002.md#DLM136837) and [130 to 142](../2002/9-sentencing-act-2002.md#DLM136859):
-  - (ii) [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [129](../2002/9-sentencing-act-2002.md#DLM136853) (as the case may be):
+- (j) make an order that could have been made by a court other than a Youth Court under [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [129](../2002/9-sentencing-act-2002.md#DLM136853) of the Sentencing Act 2002 (which relate to confiscation of motor vehicles) if the young person were an adult and had been convicted of the offence in a court other than a Youth Court, and, if the court makes the order, the following sections of that Act apply (to the extent they are applicable and subject to any necessary modifications):
+  - (i) [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [129](../2002/9-sentencing-act-2002.md#DLM136853) (as the case may be):
+  - (ii) sections 129EA, [130](../2002/9-sentencing-act-2002.md#DLM136859), [131 to 136](../2002/9-sentencing-act-2002.md#DLM136860), [137](../2002/9-sentencing-act-2002.md#DLM136866), and [138 to 142](../2002/9-sentencing-act-2002.md#DLM136867):
 
 **Group 3 responses**
 
@@ -6650,6 +6651,7 @@ A Youth Court before which a charge against a young person is proved may, subjec
 <details><summary>Amendment history</summary>
 
 - Section 283: substituted, on 1 October 2010, by [section 23](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837952) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 283(j): replaced, on 1 August 2012, by [section 5](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555802) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 
 </details>
 
@@ -11410,7 +11412,7 @@ The Criminal Disclosure Act 2008.
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11450,6 +11452,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 [Children, Young Persons, and Their Families Amendment Act 2011](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555803) (2011 No 33)
 
