@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 17 May 1993
 
@@ -3519,7 +3519,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 | *New Zealand Transport Agency records*<br>**Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
-| Driver licence register (except photographic images on driver licences) | A national register of all driver licences | Department of Corrections<br>Ministry of Justice<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be—<br>- (a) *\[Repealed\]*<br>- (b) holders of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)<br>Registrar of Motor Vehicles (access is limited to obtaining information for the purposes of—<br>- (a) verifying the identity of people who are or apply to be registered in respect of motor vehicles on the register of motor vehicles; or<br>- (b) correcting or updating information held on the register of motor vehicles about such people) |
+| Driver licence register (except photographic images on driver licences) | A national register of all driver licences | Department of Corrections<br>Ministry of Justice<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be—<br>- (a) *\[Repealed\]*<br>- (b) holders of licences issued under the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800)<br>Registrar of Motor Vehicles (access is limited to obtaining information for the purposes of—<br>- (a) verifying the identity of people who are or apply to be registered in respect of motor vehicles on the register of motor vehicles; or<br>- (b) correcting or updating information held on the register of motor vehicles about such people) |
 | Transport services licensing register | A national register of all transport service licences | Police |
 | Demerit points | The recording of demerit points in relation to traffic offences | Police |
 | Rail licensing register | A national register of all licences under the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) | Police |
@@ -3541,6 +3541,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Schedule 5: amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Schedule 5: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5: amended, on 1 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) of the Privacy Amendment Act 2009 (2009 No 39).
@@ -3833,7 +3834,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3873,6 +3874,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
