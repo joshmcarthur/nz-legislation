@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2012-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 10 October 1975
 
@@ -1461,9 +1461,13 @@ Ngaa Rauru Kiitahi Claims Settlement Act 2005, [section 15(3)](../2005/84-ngaa-r
 
 Ngāi Tahu Claims Settlement Act 1998, [section 461(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430672) and (4)
 
+Ngai Tāmanuhiri Claims Settlement Act 2012, [section 13(4)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947196) and (5)
+
 Ngāti Apa (North Island) Claims Settlement Act 2010, [section 13(3)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274872) and (4)
 
 Ngāti Awa Claims Settlement Act 2005, [section 15(3)](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339353) and (4)
+
+Ngāti Mākino Claims Settlement Act 2012, [section 11(4)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062785) and (5)
 
 Ngāti Manawa Claims Settlement Act 2012, [section 13(3) to (6)](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM4339800)
 
@@ -1487,6 +1491,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000, [section 12(3)](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79840) and (4)
 
+Rongowhakaata Claims Settlement Act 2012, [section 15(4)](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321797) and (5)
+
 Te Arawa Lakes Settlement Act 2006, [section 15(4)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381863) and (5)
 
 Te Roroa Claims Settlement Act 2008, [section 13(2)](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132448) and (3)
@@ -1499,6 +1505,9 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 August 2012, by [section 14(2)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947198) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
+- Schedule 3: amended, on 1 August 2012, by [section 16(2)](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321799) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
+- Schedule 3: amended, on 1 August 2012, by [section 12(2)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062787) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 - Schedule 3: amended, on 31 July 2012, by [section 15(2)](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329060) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 - Schedule 3: amended, on 6 April 2012, by [section 14(2)](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548916) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 3: amended, on 6 April 2012, by [section 15(2)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562647) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
@@ -1517,7 +1526,7 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2
 
 ### 1 General
 
-This is a reprint of the Treaty of Waitangi Act 1975. The reprint incorporates all the amendments to the Act as at 31 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Treaty of Waitangi Act 1975. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1557,6 +1566,12 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55): [section 14(2)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947198)
+
+Rongowhakaata Claims Settlement Act 2012 (2012 No 54): [section 16(2)](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321799)
+
+Ngāti Mākino Claims Settlement Act 2012 (2012 No 53): [section 12(2)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062787)
 
 Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52): [section 15(2)](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329060)
 
