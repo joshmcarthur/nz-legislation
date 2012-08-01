@@ -10,9 +10,9 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2012
 
 Silvia Cartwright, Governor-General
 
@@ -81,6 +81,10 @@ In these regulations, unless the context otherwise requires,—
 
 **financing statement registration number**, in relation to a financing statement, means the unique identifier assigned to the financing statement on its registration
 
+**G2B agreement** means an agreement between the Ministry of Economic Development and another party under which the other party agrees to accept and use, via a Government to Business (**G2B**) service, the register of personal property securities established under [section 139](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47156) of the Act
+
+**G2B user** means a person who is a party to a G2B agreement with the Ministry of Economic Development
+
 **nationality mark**, in relation to an aircraft, has the same meaning as in the Civil Aviation Rules
 
 **registering party** means an authorised user who submits a financing statement or financing change statement for registration
@@ -97,6 +101,8 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **G2B agreement**: inserted, on 1 August 2012, by [regulation 4](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481075) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 3 **G2B user**: inserted, on 1 August 2012, by [regulation 4](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481075) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
 - Regulation 3 **registration number**: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Regulation 3 **vehicle identification number**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -264,9 +270,15 @@ The Registrar may disclose access information only if—
 
 (1) The fees set out below are payable for the following matters:
 
-- (a) for registering a financing statement under [section 141](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47160) of the Act, $3:
-- (b) for renewing the registration of a financing statement under [section 154](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47178) of the Act, $3:
-- (c) for a search of the register, $1:
+- (a) for registering a financing statement under [section 141](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47160) of the Act,—
+  - (i) for a person who is a G2B user, $10:
+  - (ii) for any other person, $20:
+- (b) for renewing the registration of a financing statement under [section 154](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47178) of the Act,—
+  - (i) for a person who is a G2B user, $10:
+  - (ii) for any other person, $20:
+- (c) for searching the register, and obtaining a printed search result, under [section 171](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47608) of the Act,—
+  - (i) for a person who is a G2B user, $1.50:
+  - (ii) for any other person, $3:
 - (d) for sending a verification statement by post, $10:
 - (e) for a certified copy of a registered financing statement, $25.
 
@@ -275,7 +287,9 @@ The Registrar may disclose access information only if—
 <details><summary>Amendment history</summary>
 
 - Regulation 21(1): substituted, on 1 July 2004, by [regulation 3](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257862) of the Personal Property Securities Amendment Regulations 2004 (SR 2004/133).
-- Regulation 21(1)(b): amended, on 1 July 2007, by [regulation 4](../2007/136-personal-property-securities-amendment-regulations-2007.md#DLM437847) of the Personal Property Securities Amendment Regulations 2007 (SR 2007/136).
+- Regulation 21(1)(a): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(b): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(c): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
 
 </details>
 
@@ -734,7 +748,7 @@ Date of notification in *Gazette*: 26 April 2001.
 
 ### 1 General
 
-This is a reprint of the Personal Property Securities Regulations 2001. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Property Securities Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -775,12 +789,12 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Personal Property Securities Amendment Regulations 2012](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481068) (SR 2012/126)
+
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Personal Property Securities Amendment Regulations (No 2) 2007](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061013) (SR 2007/362)
-
-[Personal Property Securities Amendment Regulations 2007](../2007/136-personal-property-securities-amendment-regulations-2007.md#DLM437838) (SR 2007/136)
 
 [Personal Property Securities Amendment Regulations 2004](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257855) (SR 2004/133)
