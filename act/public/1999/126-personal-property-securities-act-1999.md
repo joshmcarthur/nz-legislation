@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 14 October 1999
 
@@ -3379,8 +3379,10 @@ Personal Property Security Act 1993 s 50(7) (New Brunswick)
 
 <details><summary>Amendment history</summary>
 
-- Section 167A(1)(b)(i), (ii), (iv): not yet in force.
 - Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b)), by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)(b)(i): not yet in force.
+- Section 167A(1)(b)(ii): brought into force, on 1 August 2012, by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)(b)(iv): not yet in force.
 
 </details>
 
@@ -4381,7 +4383,7 @@ During the transitional period,—
 
 ### 1 General
 
-This is a reprint of the Personal Properties Securities Act 1999. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Properties Securities Act 1999. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
