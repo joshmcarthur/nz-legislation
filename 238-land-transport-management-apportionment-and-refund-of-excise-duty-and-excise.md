@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2012
 
 Silvia Cartwright, Governor-General
 
@@ -79,7 +79,7 @@ These regulations come into force on 9 September 2004.
 
 **garage** means any place, whether a building or other structure or not, in which a motor vehicle is usually kept when not in use
 
-**licensed vehicle** means a motor vehicle that is required to be licensed under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and to which a licence within the meaning of that Act relates at all times during any period in respect of which a refund is applied for under [section 41](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003
+**licensed vehicle** means a motor vehicle that is required to be licensed under the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) and to which a licence within the meaning of that Act relates at all times during any period in respect of which a refund is applied for under [section 41](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003
 
 **plants** includes hops, peas, potatoes, tobacco, and other crops of any kind whatsoever.
 
@@ -88,6 +88,7 @@ These regulations come into force on 9 September 2004.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **exempted vehicle**: substituted, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Regulation 3(1) **licensed vehicle**: amended, on 1 August 2012, by [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Regulation 3(2): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -140,13 +141,13 @@ These regulations come into force on 9 September 2004.
 
 Refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) are payable at the following rates:
 
-- (a) in respect of motor spirits, at the rate of 55.8026 cents per litre:
+- (a) in respect of motor spirits, at the rate of 58.1026 cents per litre:
 - (b) in respect of liquefied petroleum gas, at the rate of 11.96 cents per litre:
 - (c) in respect of compressed natural gas, at the rate of $3.65 per gigajoule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): amended, on 1 October 2010, by [regulation 4](../2010/244-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3148707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2010 (SR 2010/244).
+- Regulation 6(a): amended, on 1 August 2012, by [regulation 4](../2012/136-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM4493220) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2012 (SR 2012/136).
 - Regulation 6(b): amended, on 1 October 2010, by [regulation 4(1)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 - Regulation 6(c): amended, on 1 October 2010, by [regulation 4(2)](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184707) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010 (SR 2010/286).
 
@@ -321,7 +322,7 @@ Date of notification in *Gazette*: 12 August 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -361,6 +362,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2012](../2012/136-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM4493213) (SR 2012/136)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
