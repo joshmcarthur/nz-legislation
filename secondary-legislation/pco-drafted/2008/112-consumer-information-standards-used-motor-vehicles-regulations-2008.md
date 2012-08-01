@@ -10,9 +10,9 @@ gazetted: "2008-05-01"
 
 # Consumer Information Standards (Used Motor Vehicles) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/112/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/112/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 August 2012
 
 Anand Satyanand, Governor-General
 
@@ -370,7 +370,7 @@ The motor vehicle trader must state the operating fuel type of the motor vehicle
 
 ###### Road user charges apply
 
-The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is subject to road user charges under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md).
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is subject to road user charges under the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800).
 
 <a id="DLM1271256"></a>
 
@@ -418,6 +418,7 @@ Both the motor vehicle trader and a buyer of a motor vehicle must sign and date 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 August 2012, by [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Schedule 2: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2: amended, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
@@ -433,7 +434,7 @@ Date of notification in *Gazette*: 1 May 2008.
 
 ### 1 General
 
-This is a reprint of the Consumer Information Standards (Used Motor Vehicles) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Consumer Information Standards (Used Motor Vehicles) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -473,6 +474,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Motor Vehicle Sales Amendment Act 2010 (2010 No 112): [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941)
 
