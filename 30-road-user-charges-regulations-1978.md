@@ -10,9 +10,9 @@ gazetted: "1978-02-23"
 
 # Road User Charges Regulations 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/30/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/30/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 August 2012
 
 Keith Holyoake, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges Regulations 1978: revoked, on 1 August 2012, by [section 95(2)](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395081) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 Pursuant to the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -392,7 +398,7 @@ Date of notification in *Gazette*: 23 February 1978.
 
 ### 1 General
 
-This is a reprint of the Road User Charges Regulations 1978. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges Regulations 1978. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -432,6 +438,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 95(2)](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395081)
 
 [Road User Charges Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/376-road-user-charges-amendment-regulations-no-2-2009.md) (SR 2009/376)
 
