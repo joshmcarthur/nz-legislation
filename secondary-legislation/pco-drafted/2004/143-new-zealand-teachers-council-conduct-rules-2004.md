@@ -10,9 +10,9 @@ gazetted: "2004-06-03"
 
 # New Zealand Teachers Council (Conduct) Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 August 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -150,7 +150,7 @@ The Teachers Council may disclose personal information held by it in connection 
 (1) The Teachers Council must appoint a CAC that comprises—
 
 - (a) at least 1 member, and no more than 5 members, of the Teachers Council; and
-- (b) at least 5, and no more than 12, other people who are not members of the Teachers Council.
+- (b) at least 5, and no more than 20, other people who are not members of the Teachers Council.
 
 (2) The Teachers Council must appoint one of the members who is a member of the Teachers Council to be the convenor of the CAC and may appoint any other member of the CAC to be the deputy convenor.
 
@@ -161,6 +161,7 @@ The Teachers Council may disclose personal information held by it in connection 
 <details><summary>Amendment history</summary>
 
 - Rule 7(1): substituted, on 1 November 2007, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Rule 7(1)(b): amended, on 1 August 2012, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/170-new-zealand-teachers-council-conduct-amendment-rules-2012.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2012 (SR 2012/170).
 
 </details>
 
@@ -860,7 +861,7 @@ Date of notification in *Gazette*: 3 June 2004.
 
 ### 1 General
 
-This is a reprint of the New Zealand Teachers Council (Conduct) Rules 2004. The reprint incorporates all the amendments to the rules as at 1 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Teachers Council (Conduct) Rules 2004. The reprint incorporates all the amendments to the rules as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -900,6 +901,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Teachers Council (Conduct) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/170-new-zealand-teachers-council-conduct-amendment-rules-2012.md) (SR 2012/170)
 
 [New Zealand Teachers Council (Conduct) Amendment Rules 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) (SR 2007/305)
 
