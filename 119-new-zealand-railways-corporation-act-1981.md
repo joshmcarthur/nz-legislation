@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 23 October 1981
 
@@ -2381,12 +2381,13 @@ For the preparation of Proclamations, Orders in Council, deeds, leases, agreemen
 
 #### 119A Application of certain transport Acts to Corporation
 
-Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law, proceedings for any offence committed on or after 1 November 1989 against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations or bylaws made under any of those Acts, may be brought against the Corporation as if the Corporation were not an instrument of the Executive Government of New Zealand for the purposes of those Acts.
+Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law, proceedings for any offence committed on or after 1 November 1989 against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations or bylaws made under any of those Acts, may be brought against the Corporation as if the Corporation were not an instrument of the Executive Government of New Zealand for the purposes of those Acts.
 
 <details><summary>Amendment history</summary>
 
 - Section 119A: inserted, on 1 October 1989, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 (1989 No 74).
 - Section 119A heading: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 119A: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 119A: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 119A: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 119A: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -2614,7 +2615,7 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2656,6 +2657,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [New Zealand Railways Corporation Amendment Act 2012](../2012/15-new-zealand-railways-corporation-amendment-act-2012.md#DLM4014600) (2012 No 15)
+
+Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
