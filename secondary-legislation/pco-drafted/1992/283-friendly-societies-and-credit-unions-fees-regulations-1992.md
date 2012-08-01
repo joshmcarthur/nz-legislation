@@ -10,9 +10,9 @@ gazetted: "1992-10-08"
 
 # Friendly Societies and Credit Unions (Fees) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/283/en/1992-10-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/283/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 October 1992
+**Version as at:** 1 August 2012
 
 Catherine A Tizard, Governor-General
 
@@ -85,21 +85,26 @@ The Friendly Societies and Credit Unions (Fees) Regulations 1990 (SR 1990/270) a
 
 ### Part 1 Fees payable in respect of societies and branches registered under Part 2 of the Act
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  |  |  | **$** |
-| 1 | On application to register a society under [section 12](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59830) of the Act |  | 400 |
-| 2 | On application to register a branch under [section 14](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59832) or [section 19](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59837) of the Act |  | 100 |
-| 3 | For filing an annual return under [section 70](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60225) of the Act— |  |  |
-|  | (a) | for working men's clubs and UFS dispensaries | 200 |
-|  | (b) | for other societies or branches registered under [Part 2](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59827) of the Act | $2 per $1,000 or part thereof of total members' assets, with a minimum fee of $160 and a maximum fee of $2,000 |
-|  | Plus, where the annual return of a branch is comprised in the annual return of a society under [section 70(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60225) of the Act, an additional fee, for each such branch, of |  | 80 |
-|  | Plus, where the annual return is filed more than 3 months after the close of the financial year of the society or branch, an additional fee, for each society and each branch concerned and for each complete month in excess of 3 months, of |  | 20 |
-| 4 | For filing, under [section 82(3)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60251) of the Act, a copy of a special resolution passed for the purpose of amalgamation or transfer of engagements or conversion into a company |  | 150 |
-| 5 | On application for confirmation of an amalgamation, transfer of engagements, or conversion into a company under [section 86(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60261) of the Act |  | 400 |
-| 6 | For filing a resolution for conversion of a society into a branch under [section 88](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60263) of the Act |  | 200 |
-| 7 | For any cancellation or suspension of the registration of a society or branch under any of paragraphs (d) to (g) of [section 92(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60272) of the Act |  | 150 |
-| 8 | For filing an instrument of dissolution under [section 94](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60276) of the Act |  | 350 |
+|  |  |  |
+| --- | --- | --- |
+|  |  | **$** |
+| 1 | On application to register a society under [section 12](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59830), or a branch under [section 14](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59832) or [19](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59837), of the Act | 250 |
+| 2 | For filing an annual return under [section 70](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60225) of the Act | 40 |
+|  | Plus, where the annual return of a branch is comprised in the annual return of a society under [section 70(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60225) of the Act, an additional fee, for each such branch, of | 40 |
+| 3 | \[*Revoked*\] |  |
+| 4 | For filing, under [section 82(3)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60251) of the Act, a copy of a special resolution passed for the purpose of amalgamation or transfer of engagements or conversion into a company | 150 |
+| 5 | On application for confirmation of an amalgamation, transfer of engagements, or conversion into a company under [section 86(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60261) of the Act | 400 |
+| 6 | For filing a resolution for conversion of a society into a branch under [section 88](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60263) of the Act | 200 |
+| 7 | For any cancellation or suspension of the registration of a society or branch under any of paragraphs (d) to (g) of [section 92(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60272) of the Act | 150 |
+| 8 | For filing an instrument of dissolution under [section 94](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60276) of the Act | 350 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 item 1: replaced, on 1 August 2012, by [regulation 4(1)](../2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md#DLM4480807) of the Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012 (SR 2012/124).
+- Schedule Part 1 item 2: replaced, on 1 August 2012, by [regulation 4(1)](../2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md#DLM4480807) of the Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012 (SR 2012/124).
+- Schedule Part 1 item 3: revoked, on 1 August 2012, by [regulation 4(1)](../2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md#DLM4480807) of the Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012 (SR 2012/124).
+
+</details>
 
 <a id="DLM166587"></a>
 
@@ -108,13 +113,20 @@ The Friendly Societies and Credit Unions (Fees) Regulations 1990 (SR 1990/270) a
 |  |  |  |
 | --- | --- | --- |
 |  |  | **$** |
-| 1 | On application to register a credit union under [section 12](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59830) (as applied by [section 104(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60294)) of the Act | 400 |
-| 2 | For filing an annual return under [section 127](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60850) of the Act | 350 |
+| 1 | On application to register a credit union under [section 12](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59830) (as applied by [section 104(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60294)) of the Act | 250 |
+| 2 | For filing an annual return under [section 127](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60850) of the Act | 40 |
 |  | Plus, where the annual return is filed more than 3 months after the close of the financial year of the credit union, an additional fee, for each complete month in excess of 3 months, of | 20 |
 | 3 | For filing, under [section 82(3)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60251) (as applied by [section 135(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60867)) of the Act, a copy of a special resolution passed for the purpose of amalgamation or transfer of engagements | 150 |
 | 4 | On application for confirmation of an amalgamation or transfer of engagements under [section 136(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60870) of the Act | 400 |
 | 5 | For filing an instrument of dissolution under [section 94](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60276) (as applied by [section 140(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60880)) of the Act | 350 |
 | 6 | On application to register an Association of credit unions under [section 145(1)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60891) of the Act | 400 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 item 1: amended, on 1 August 2012, by [regulation 4(2)](../2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md#DLM4480807) of the Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012 (SR 2012/124).
+- Schedule Part 2 item 2: amended, on 1 August 2012, by [regulation 4(3)](../2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md#DLM4480807) of the Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012 (SR 2012/124).
+
+</details>
 
 <a id="DLM166589"></a>
 
@@ -127,23 +139,13 @@ The Friendly Societies and Credit Unions (Fees) Regulations 1990 (SR 1990/270) a
 
 Marie Shroff, <br>Clerk of the Executive Council.
 
-<a id="DLM166592"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations prescribe fees payable under the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) to the Registrar of Friendly Societies and Credit Unions. All of the fees are inclusive of goods and services tax.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
 Date of notification in *Gazette*: 8 October 1992.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Friendly Societies and Credit Unions (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 9 October 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Friendly Societies and Credit Unions (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -183,3 +185,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012](../2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md#DLM4480819) (SR 2012/124)
