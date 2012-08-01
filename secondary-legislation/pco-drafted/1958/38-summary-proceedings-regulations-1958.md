@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 August 2012
 
 Cobham, Governor-General
 
@@ -430,7 +430,7 @@ The court may, in respect of the suspension pursuant to [section 138](../../../a
 
 - (a) the date and method of service of the infringement notice; and
 - (b) the date and method of service of the reminder notice; and
-- (c) the full address at which the reminder notice was served.
+- (c) the full address or, in the case of a reminder notice served electronically in accordance with [section 24(1)(e)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311378) of the Act, the electronic address at which the reminder notice was served.
 
 (3) The particulars of a reminder notice referred to in [section 21(4)(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act are—
 
@@ -447,6 +447,7 @@ The court may, in respect of the suspension pursuant to [section 138](../../../a
 <details><summary>Amendment history</summary>
 
 - Regulation 15B: replaced, on 1 March 2007, by [regulation 5](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407105) of the Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+- Regulation 15B(2)(c): amended, on 1 August 2012, by [regulation 4](../2012/134-summary-proceedings-amendment-regulations-2012.md#DLM4507019) of the Summary Proceedings Amendment Regulations 2012 (SR 2012/134).
 
 </details>
 
@@ -483,11 +484,12 @@ The court may, in respect of the suspension pursuant to [section 138](../../../a
 
 #### 15D Certain court fees relating to infringement offences payable by local authorities, etc
 
-Notwithstanding the provisions of [section 207(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314084) of the Act, the court fees prescribed in [Schedule 2](#DLM12129) for filing a copy of a reminder notice, or providing particulars of a reminder notice that is deemed to have been filed in a court under [section 21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act, in respect of an infringement offence shall be payable where the informant is a local authority or a body or board other than a department of State.
+Notwithstanding the provisions of [section 207(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314084) of the Act, the court fees prescribed in [Schedule 2](#DLM12129) for filing a copy of a reminder notice, or providing particulars of a reminder notice that is deemed to have been filed in a court under [section 21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act, in respect of an infringement offence shall be payable where the informant is a local authority or other organisation that, under [section 73](../../../act/public/1989/44-public-finance-act-1989.md#DLM163137) of the Public Finance Act 1989, is entitled to payment of a proportion of fines recovered.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15D: replaced, on 1 November 1987, by regulation 2 of the Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15D: amended, on 1 August 2012, by [regulation 5](../2012/134-summary-proceedings-amendment-regulations-2012.md#DLM4507020) of the Summary Proceedings Amendment Regulations 2012 (SR 2012/134).
 - Regulation 15D: amended, on 1 March 2007, by [regulation 7](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423959) of the Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
 
 </details>
@@ -496,14 +498,13 @@ Notwithstanding the provisions of [section 207(3)](../../../act/public/1957/87-s
 
 #### 15E Applications for correction of irregularities in proceedings for infringement offences
 
-Every application by a defendant under [section 78B](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311858) of the Act for correction of any irregularity in procedures leading up to an order for the payment of a fine or costs, or both, in respect of an infringement offence must be made by the defendant in [form 57](#DLM12106) of Schedule 1 or in a form to the like effect.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 15E: replaced, on 1 November 1987, by regulation 2 of the Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
-- Regulation 15E: amended, on 10 October 2006, by [regulation 6](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407107) of the Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+- Regulation 15E: revoked, on 1 August 2012, by [regulation 6](../2012/134-summary-proceedings-amendment-regulations-2012.md#DLM4507021) of the Summary Proceedings Amendment Regulations 2012 (SR 2012/134).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM11484"></a>
 
@@ -1364,7 +1365,9 @@ The office hours of the court are:
 
 ### 10 Reminder notice in respect of infringement offence
 
-[Section 21(2) and (3C)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346), Summary Proceedings Act 1957
+[r 3](#DLM11437)
+
+[Section 21(2), (2AA), and (3C)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346), Summary Proceedings Act 1957
 
 ###### (Front page)
 
@@ -1382,11 +1385,9 @@ Address:
 
 ###### Details of person to whom infringement notice issued
 
-Full name:
+Full name: \[*first name(s), family name*\]
 
 Full address:
-
-Telephone number(s):
 
 Date of birth:
 
@@ -1394,15 +1395,15 @@ Gender:
 
 Occupation:
 
+Telephone number(s):
+
 ###### Details of alleged infringement offence
 
-The informant alleges that you committed an infringement offence:
+The informant shown above alleges that you committed an infringement offence:
 
-On: \[*date*\]
+On: \[*date and time of offence*\]
 
 At: \[*place*\]
-
-At: \[*time*\]
 
 In that you: \[*specify details of offence*\]
 
@@ -1410,98 +1411,83 @@ The offence is one against \[*specify enactment and provision contravened*\].
 
 Name or number, if any, of officer who issued notice: \[*specify*\]
 
-###### Penalty for offence
-
-The penalty for the offence is:
-
-Infringement fee: $
-
-Amount of infringement fee unpaid: $
-
-Other fees \[*specify if any*\]: $
-
-**Total payable: $**
-
-Other penalties \[*specify if any*\]:
-
-###### Payment of infringement fee
-
-The infringement fee was payable to the informant within 28 days after \[*specify date infringement notice was delivered personally or posted*\].
-
-The infringement fee remains payable to the informant at \[*specify informant's address at which fee may be paid*\].
-
-The last day for payment is 28 days after service of this notice \[*specify date*\].
-
-Payments by cheque should be made out to \[*specify name of payee*\] and crossed “Not negotiable”.
-
 ###### Service details
 
-\[*To be provided for filing in court.*\]
+(*To be provided for filing in court.*)
 
-###### Infringement notice
+Infringement notice served by personal service/by prepaid post/electronically (if permitted)\* on: \[*date*\]
 
-Served by personal service (*or* registered post *or* ordinary post)
+Reminder notice served by personal service/by prepaid post/electronically (if permitted)\* on: \[*date*\]
 
-On: \[*date of service*\]
+At: \[*address*\]
 
-###### Reminder notice
+|  |
+| --- |
+| \*Select one. |
 
-Served by personal service (*or* registered post *or* ordinary post)
+###### Infringement fee
 
-On: \[*date of service*\]
+The infringement fee for this offence is: $\[*amount*\]
 
-At: \[*full address at which reminder notice served*\]
+Amount of infringement fee unpaid: $\[*amount*\]
 
-###### Important
+Other fees \[*specify (if any)*\]: $\[*amount*\]
 
-Queries or other correspondence related to the offence must be directed to the informant at the address specified above.
+**Total payable: $\[amount\]**
 
-Please include in all written correspondence—
+Other penalties \[*specify (if any)*\]:
 
-- the date of the alleged infringement offence; and
-- the number of this reminder notice; and
-- your full name and full address for replies.
+###### Procedure for payment of infringement fee
 
-If you wish to deny the offence or wish to have a court consider submissions in respect of the offence, follow the directions in paragraphs 2 to 4 of the notes below.
+\[*Specify method(s) of payment*.\]
 
-Please read the notes below. If, after reading those notes, you do not understand something in them, you should consult a lawyer immediately.
+You must pay the infringement fee within 28 days after the service of this notice. The last day for payment is \[*date*\].
+
+###### Information
+
+If you wish to deny the alleged offence or wish to have a court consider submissions, follow the directions in paragraph 4 of the notes below.
+
+If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with the informant in respect of an infringement fee payable by you, paragraphs 4(b) and (c) below do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions in respect of the infringement.
+
+Please read the notes below. If there is anything you do not understand in the notes, you should consult a lawyer.
 
 ###### (Back page)
 
-###### **Notes to defendant**
+###### Notes to defendant
 
-You have not paid the infringement fee described on the front page, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice.
+###### Payment
 
-**Note**: If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time to pay arrangement with the informant in respect of an infringement fee payable by you, paragraphs 3 and 4 below do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+- (1) If you pay the infringement fee or the amount of the infringement fee remaining unpaid within 28 days after the service of this notice, no further enforcement action will be taken against you.
 
-###### Payment of infringement fee
+###### Defences
 
-- (1) If you pay the infringement fee or the amount of the infringement fee remaining unpaid not later than the last day for payment, no further enforcement action will be taken against you. Payments should be made to the informant at the address shown on the front page of this notice.
+- (2) You will have a complete defence against proceedings relating to the alleged offence if you can show the infringement fee or the amount of the infringement fee remaining unpaid has been paid to the informant and received at the address shown on the front page of this notice within 28 days after the service of this notice.
+- (3) Late payment, or payment made to any other address, will not constitute a defence to proceedings in respect of the alleged offence.
 
 ###### Further action
 
-- (2) If you wish to raise any matter relating to the circumstances of the alleged offence or to seek further information about the alleged offence, you should do so by writing to the informant at the address shown on the front page of this notice not later than the last day for payment.
-- (3) If you wish to deny liability in respect of the alleged offence, you should, not later than the last day for payment, write to the informant at the address shown on the front page of this notice requesting a hearing in respect of the offence. The informant will then decide whether to commence court proceedings. If the informant does decide to commence court proceedings you will be served with a notice of hearing setting out the place and time at which the matter will be heard by the court.
-- **Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty.
-- (4) If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you should, not later than the last day for payment, write to the informant at the address shown on the front page of this notice requesting a hearing in respect of the offence and in that same letter—
-  - (a) admit liability in respect of the offence; and
-  - (b) set out the submissions that you would wish to be considered by the court.
-- The informant will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. You are not entitled to make oral submissions to the court if you follow this course of action.
-- **Note**: Costs will be imposed in addition to any penalty.
+- (4) You must write to the informant if you wish to do any of the following things:
+  - (a) raise a matter concerning the circumstances of the alleged offence for consideration by the informant; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the offence, but have the court consider submissions as to penalty or otherwise. In your letter, you must request a hearing, admit liability in respect of the offence, and set out the submissions that you would like the court to consider.
 
-###### Non-payment of infringement fee
+You must ensure that your request is received on or before the last day for payment.
 
-- (5) If you do not pay the infringement fee or the amount of the infringement fee remaining unpaid and do not request a hearing in respect of the alleged infringement offence not later than the last day for payment, you will become liable to pay costs in addition to a fine (if the informant decides to commence court proceedings against you). The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+If you deny liability and request a court hearing, the informant will then, if it decides to commence court proceedings in respect of the alleged offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.
 
-###### Defence
+If you admit liability but wish to have the court consider submissions, the informant will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. You are not entitled to make oral submissions to the court.
 
-- (6) You will have a complete defence against proceedings relating to the alleged offence if the infringement fee, or the amount of the infringement fee remaining unpaid, is paid to the informant at the address shown on the front page of this notice not later than the last day for payment. Late payment or payment made to any other address will not constitute a defence to proceedings in respect of the alleged offence.
+If the court finds you guilty or you make submissions, costs will be imposed in addition to any penalty.
 
-**Note**: All payments, all queries, and all correspondence about this reminder notice must be directed to the informant at the address shown on the front page of this notice.
+###### Next steps
+
+If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining unpaid within 28 days after the service of this notice, you will become liable to pay a fine and court costs.
+
+**Note**: All payments, queries, and correspondence regarding this reminder notice must be directed to the informant at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, and your address for replies.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 10: replaced, on 10 October 2006, by [regulation 9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) of the Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+- Schedule 1 form 10: replaced, on 1 August 2012, by [regulation 7(1)](../2012/134-summary-proceedings-amendment-regulations-2012.md#DLM4507007) of the Summary Proceedings Amendment Regulations 2012 (SR 2012/134).
 
 </details>
 
@@ -3555,71 +3541,13 @@ Examining District Court Judge
 
 ### 57 Application to correct irregularities in proceedings for infringement offence
 
-[Section 78B](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311858), Summary Proceedings Act 1957
-
-CR No:
-
-**To** the Registrar (*or* District Court Judge)
-
-I
-
-\[*full name*\]
-
-\[*full address*\]
-
-\[*date of birth*\]
-
-\[*telephone number(s)*\]
-
-apply for correction of irregularities in the procedure leading up to an order made against me in respect of an infringement offence alleged to have been committed against \[*specify the enactment and provision applicable*\] on \[*date*\].
-
-I make this application on the following grounds:
-
-- (\*1) I am not a person to whom the infringement notice was issued or on whom the notice is deemed to have been served.
-- (\*2) I did not in fact receive the reminder notice, or a copy of the notice of hearing, required to have been served on me under [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
-- (\*3) I believed on reasonable grounds that I had requested a hearing under [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, but this request was not acted on by the informant.
-- (\*4) I reasonably believed that I had been advised by the informant that action would not be taken under [section 21(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
-- (\*5) I reasonably believed that I had been advised by the informant that further time for requesting a hearing would be allowed under [section 21(6)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, but action was taken under section 21(3) of that Act before that further time had expired.
-- (\*6) I—
-  - (a) had, in writing, requested further relevant information from the informant in relation to the infringement offence; and
-  - (b) had made the request within a time that would reasonably enable the informant to respond before the earliest time at which the informant would be entitled to take action under [section 21(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
-  - (c) believed on reasonable grounds that the informant had not refused to provide the requested information and that action would not be taken under [section 21(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 before that information had been provided; and
-  - (d) was not provided with the information before action was taken under [section 21(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
-- (\*7) Some other irregularity occurred in the procedures leading up to the order for the fine or costs, or both.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Statutory declaration in support of application
-
-I \[*full name*\] of \[*full address*\], \[*occupation*\], solemnly and sincerely declare that:
-
-- (1) \[*specify particulars of irregularity in support of application*\]
-- (2) \[*specify particulars of the ground on which the application is made and sufficient information to inform the court of the matters relied on in support of the application*\]
-- (3) In the event that the court orders service of a reminder notice on me—
-
-  \*I will accept service by post at \[*full address*\].
-
-  \*There is no suitable address at which I might accept service by post but I will accept personal service at \[*full address*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-And I make this declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
-
-Declared at \[*place*\]<br>this \[*date*\]
-
-before me:
-
-(Registrar, Justice of the Peace, Solicitor, or other person authorised to take a statutory declaration)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 57: replaced, on 10 October 2006, by [regulation 9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) of the Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+- Schedule 1 form 57: revoked, on 1 August 2012, by [regulation 7(2)](../2012/134-summary-proceedings-amendment-regulations-2012.md#DLM4507007) of the Summary Proceedings Amendment Regulations 2012 (SR 2012/134).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM12111"></a>
 
@@ -3816,7 +3744,7 @@ Date of notification in the *Gazette*: 20 March 1958.
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Regulations 1958. The reprint incorporates all the amendments to the regulations as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Regulations 1958. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3856,6 +3784,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Summary Proceedings Amendment Regulations 2012](../2012/134-summary-proceedings-amendment-regulations-2012.md#DLM4507012) (SR 2012/134)
 
 [Summary Proceedings Amendment Regulations 2011](../2011/398-summary-proceedings-amendment-regulations-2011.md#DLM4122880) (SR 2011/398)
 
