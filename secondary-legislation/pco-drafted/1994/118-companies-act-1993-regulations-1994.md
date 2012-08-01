@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2007-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2007
+**Version as at:** 1 August 2012
 
 Catherine A Tizard, Governor-General
 
@@ -1633,13 +1633,13 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 |  |  |  |
 | --- | --- | --- |
-| For an application to register a company under [section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111) of the Act |  | $250 (or $150 if application is lodged by electronic means) |
+| For an application to register a company under [section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111) of the Act |  | $130 |
 | For an application to reserve the name of a company under [section 22(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320125) of the Act |  | $25 (or $10 if application is lodged by electronic means) |
-| For registration of an annual return under [section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131) of the Act |  | $30 (or nil if return is lodged by electronic means) |
+| For registration of an annual return under [section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131) of the Act |  | $25 |
 | For registration of documents to effect an amalgamation under [section 223](../../../act/public/1993/105-companies-act-1993.md#DLM321151) of the Act |  | $300 |
 | For an application to restore a company to the New Zealand register under [section 328](../../../act/public/1993/105-companies-act-1993.md#DLM322855) of the Act |  | $200 |
-| For an application to register an overseas company under [section 336(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322868) of the Act |  | $100 |
-| For registration of an annual return by an overseas company under [section 340(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322876) of the Act |  | $30 |
+| For an application to register an overseas company under [section 336(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322868) of the Act |  | $130 |
+| For registration of an annual return by an overseas company under [section 340(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322876) of the Act |  | $25 |
 | For inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any number of documents contained in a single file that is part of the New Zealand register or the overseas register |  | $10 (but no fee if inspection is carried out by electronic means) |
 | For certification of a copy of or extract from any document |  | $25 |
 | For a copy of, or extract from, a document that is part of the New Zealand register or the overseas register, in addition to any fee for certifying the copy or extract,— |  |  |
@@ -1649,9 +1649,12 @@ Every concise annual report for a company must, for the purposes of [sections 20
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(a)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
+- Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(b)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
+- Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(c)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
+- Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(d)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
 - Schedule 2 Part 1: amended, on 1 July 2007, by [regulation 4(1)](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437833) of the Companies Act 1993 Amendment Regulations (No 2) 2007 (SR 2007/135).
 - Schedule 2 Part 1: amended, on 1 July 2007, by [regulation 4(2)](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437833) of the Companies Act 1993 Amendment Regulations (No 2) 2007 (SR 2007/135).
-- Schedule 2 Part 1: amended, on 1 July 2004, by [regulation 3(a)](../2004/132-companies-act-1993-amendment-regulations-2004.md#DLM257852) of the Companies Act 1993 Amendment Regulations 2004 (SR 2004/132).
 
 </details>
 
@@ -1675,7 +1678,7 @@ Date of notification in *Gazette*: 16 June 1994.
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993 Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993 Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1716,13 +1719,13 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Companies Act 1993 Amendment Regulations 2012](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480500) (SR 2012/119)
+
 [Companies Act 1993 Amendment Regulations (No 2) 2007](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437824) (SR 2007/135)
 
 [Companies Act 1993 Amendment Regulations 2007](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435242) (SR 2007/107)
 
 [Companies Act 1993 Amendment Regulations (No 2) 2004](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM306191) (SR 2004/453)
-
-[Companies Act 1993 Amendment Regulations 2004](../2004/132-companies-act-1993-amendment-regulations-2004.md#DLM257845) (SR 2004/132)
 
 [Companies Act 1993 Amendment Regulations 2001](../2001/361-companies-act-1993-amendment-regulations-2001.md#DLM94520) (SR 2001/361)
 
