@@ -9,9 +9,15 @@ assent: "2001-12-19"
 
 # Land Transport (Road Safety Enforcement) Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/104/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/104/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2012
 
 **Assent:** 19 December 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -44,9 +50,15 @@ The Parliament of New Zealand enacts as follows:
 The purpose of this Act is to improve road safety enforcement by—
 
 - (a) removing the defence of error or possible error in the result of an evidential breath test and ensuring that an evidential breath test is conclusive, but subject to safeguards to protect the rights of defendants:
-- (b) enabling certificates of accuracy for distance-measuring devices, speed-measuring devices, approved vehicle surveillance equipment, and tuning forks to be admitted as evidence in proceedings for speeding offences against any bylaws or enactment, other offences against the principal Act, and offences against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md):
+- (b) enabling certificates of accuracy for distance-measuring devices, speed-measuring devices, approved vehicle surveillance equipment, and tuning forks to be admitted as evidence in proceedings for speeding offences against any bylaws or enactment, other offences against the principal Act, and offences against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (or any regulations made under that Act):
 - (c) enabling certificates of accuracy of weighing devices to be admitted as evidence in proceedings for any road user charge offence as well as for offences against the principal Act:
 - (d) confirming that fines of up to $1,000 may be prescribed for offences relating to temporary speed limits on roads controlled by road controlling authorities and for other offences under the [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 <a id="DLM128653"></a>
 
@@ -56,15 +68,15 @@ The purpose of this Act is to improve road safety enforcement by—
 
 #### 4 Interpretation
 
-(1) Section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by inserting, after the definition of **carriage**, the following definition:
+(1) [Section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by inserting, after the definition of **carriage**, the following definition:
 
 > **certificate of compliance** means a certificate given under section 75A by a person authorised by the Science Minister.
 
-(2) Section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by repealing the definition of **conclusive evidential breath-testing device**.
+(2) [Section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by repealing the definition of **conclusive evidential breath-testing device**.
 
-(3) Section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by omitting from the definition of **speed limit** the words “the Transport Act 1962 or the rules”, and substituting the words “this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules”.
+(3) [Section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by omitting from the definition of **speed limit** the words “the Transport Act 1962 or the rules”, and substituting the words “this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules”.
 
-(4) Section [2(2)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by inserting, after the words “for any purpose specified in subsection [(1)](../1998/110-land-transport-act-1998.md#DLM433619)”, the words “or in section 75A(5)”.
+(4) [Section 2(2)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act is amended by inserting, after the words “for any purpose specified in subsection (1)”, the words “or in section 75A(5)”.
 
 <a id="DLM128657"></a>
 
@@ -217,16 +229,18 @@ Section [147](../1998/110-land-transport-act-1998.md#DLM435170) of the principal
 
 (2) Despite section [2(1)](#DLM128651), persons may be appointed, certificates may be issued, and notices may be given for the purposes of section [75A](../1998/110-land-transport-act-1998.md#DLM434846) of the principal Act at any time on or after the commencement of this section.
 
-**Legislative history**
+**Notes**
 
-26 November 2001 Introduction (Bill 173-1)
+### 1 General
 
-29 November 2001 First reading and referral to Transport and Industrial Relations Committee
+This is an eprint of the Land Transport (Road Safety Enforcement) Amendment Act 2001. The eprint incorporates all the amendments to the Act as at 1 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-10 December 2001 Reported from Transport and Industrial Relations Committee (Bill 173-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-13 December 2001 Second reading
+### 2 About this eprint
 
-18 December 2001 Committee of the whole House, third reading
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-19 December 2001 Royal assent
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road Safety Enforcement) Amendment Act 2001 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
