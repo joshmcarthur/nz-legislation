@@ -9,11 +9,21 @@ assent: "2002-03-25"
 
 # Road User Charges Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/4-road-user-charges-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/4-road-user-charges-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/4-road-user-charges-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/4-road-user-charges-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/4/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 March 2002
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges Amendment Act 2002: repealed, on 1 August 2012, pursuant to [section 95(1)](../2012/1-road-user-charges-act-2012.md#DLM3395081) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -68,14 +78,18 @@ Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 - (b) by omitting from subsection [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “(or, where the licence has ceased to be valid by virtue of section 21 of this Act, at the time the licence ceased to be valid)”:
 - (c) by omitting from subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “(or, where the licence has ceased to be valid by virtue of section 21 of this Act, the time the licence ceased to be valid)”.
 
-**Legislative history**
+**Notes**
 
-28 February 2002 Introduction (Bill 204-1)
+### 1 General
 
-14 March 2002 First reading, second reading
+This is an eprint of the Road User Charges Amendment Act 2002. The eprint incorporates all the amendments to the Act as at 1 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-19 March 2002 Committee of the whole House
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-20 March 2002 Third reading
+### 2 About this eprint
 
-25 March 2002 Royal assent
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 95(1)](../2012/1-road-user-charges-act-2012.md#DLM3395081)
