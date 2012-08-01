@@ -9,9 +9,9 @@ assent: "2011-07-22"
 
 # Personal Property Securities Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/42/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/42-personal-property-securities-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/42/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 August 2012
 
 **Assent:** 22 July 2011
 
@@ -40,6 +40,7 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 <details><summary>Amendment history</summary>
 
 - Section 2: this Act (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b) of the Personal Property Securities Act 1999) brought into force, on 13 February 2012, by the [Personal Property Securities Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/389-personal-property-securities-amendment-act-2011-commencement-order-2011.md#DLM4120507) (SR 2011/389).
+- Section 2: section 5 (to the extent that it relates to subparagraph (ii) of section 167A(1)(b) of the Personal Property Securities Act 1999) brought into force, on 1 August 2012, by the [Personal Property Securities Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/130-personal-property-securities-amendment-act-2011-commencement-order-2012.md#DLM4504709) (SR 2012/130).
 
 </details>
 
@@ -64,6 +65,12 @@ OIC SR 2012/130 2012-08-01
 [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599)
 
 Brings into force section 167A(1)(b)(ii) only (which is in section 5 below).
+
+OIC SR 2013/424 2014-04-14
+
+[Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599)
+
+Brings into force section 167A(1)(b)(i) only (which is in section 5 below).
 
 <a id="DLM3558102"></a>
 
@@ -112,7 +119,7 @@ The following section is inserted after [section 167](../1999/126-personal-prope
 
 ### 1 General
 
-This is a reprint of the Personal Property Securities Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Property Securities Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -152,5 +159,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Personal Property Securities Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/130-personal-property-securities-amendment-act-2011-commencement-order-2012.md#DLM4504709) (SR 2012/130)
 
 [Personal Property Securities Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/389-personal-property-securities-amendment-act-2011-commencement-order-2011.md#DLM4120507) (SR 2011/389)
