@@ -9,11 +9,23 @@ assent: "1981-09-16"
 
 # Road User Charges Amendment Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/29-road-user-charges-amendment-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/29-road-user-charges-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/29/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/29-road-user-charges-amendment-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/29-road-user-charges-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/29/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2012
 
 **Assent:** 16 September 1981
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Department of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges Amendment Act 1981: repealed, on 1 August 2012, pursuant to [section 95(1)](../2012/1-road-user-charges-act-2012.md#DLM3395081) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 An Act to amend the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and other related Acts
 
@@ -160,3 +172,19 @@ Section [5(2)](#DLM44893)
 - Schedule 2 was repealed, as from 1 January 1983, by section 15(2) Customs Acts Amendment Act 1982 (1982 No 126).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Road User Charges Amendment Act 1981. The eprint incorporates all the amendments to the Act as at 1 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 95(1)](../2012/1-road-user-charges-act-2012.md#DLM3395081)
