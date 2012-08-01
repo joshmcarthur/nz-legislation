@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Road User Charges Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 August 2012
 
 **Assent:** 23 December 1977
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges Act 1977: repealed, on 1 August 2012, by [section 95(1)](../2012/1-road-user-charges-act-2012.md#DLM3395081) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
 
 An Act to impose a charge for the use of roads by heavy vehicles and certain other vehicles; and to abolish mileage tax and heavy-traffic licensing
 
@@ -1833,7 +1839,7 @@ In calculating the road user charges payable in respect of a time licence for a 
 
 ### 1 General
 
-This is a reprint of the Road User Charges Act 1977. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges Act 1977. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1873,6 +1879,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Road User Charges Act 2012 (2012 No 1): [section 95(1)](../2012/1-road-user-charges-act-2012.md#DLM3395081)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
