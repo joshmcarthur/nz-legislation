@@ -10,9 +10,9 @@ gazetted: "1990-12-20"
 
 # Commerce Act (Fees) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/356/en/1990-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/356/en/2012-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 1990
+**Version as at:** 2 August 2012
 
 Catherine A Tizard, Governor-General
 
@@ -46,10 +46,17 @@ Pursuant to [section 108](../../../act/public/1986/5-commerce-act-1986.md#DLM899
 
 Subject to [regulation 3](#DLM143452), for the purposes of the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622), the fees set out below shall be payable in respect of the following matters:
 
+- (aa) for a proposal for a customised price-quality path under [section 53Q](../../../act/public/1986/5-commerce-act-1986.md#DLM1685624) of the Act, a standard application fee of $23,000:
 - (a) for an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) of the Act, a fee of $11,250:
 - (b) for giving a notice under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) of the Act, a fee of $2,250:
 - (c) for giving a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Act, a fee of $22,500:
 - (d) for an application under [section 70(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89078) of the Act, a fee of $22,500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(aa): inserted, on 2 August 2012, by [regulation 4](../2012/166-commerce-act-fees-amendment-regulations-2012.md#DLM4530915) of the Commerce Act (Fees) Amendment Regulations 2012 (SR 2012/166).
+
+</details>
 
 <a id="DLM143452"></a>
 
@@ -73,18 +80,6 @@ The Commerce Act (Fees) Regulations 1989 (SR 1989/168) are hereby consequentiall
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM3672803"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 January 1991, prescribe the fees payable for applications under the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622).
-
-The fee for an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) of that Act for authorisation of a restrictive trade practice is increased from $5,085 to $11,250. The fee for a notice under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) of that Act seeking a clearance of a business acquisition is fixed at $2,250. The fee for a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of that Act seeking an authorisation of a business acquisition is fixed at $22,500. The Commerce Commission is given power to refund $20,250 of the prescribed fee paid by a person who gives such a notice in any case where the Commission gives a clearance under that section. Under the Commerce Act (Fees) Regulations 1989 a fee of $5,085 was payable in the case of notices under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) of the Act seeking a clearance of a merger or takeover proposal whether or not the Commission gave a clearance or granted an authorisation. The fee for an application under [section 70(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89078) of that Act to authorise a price for controlled goods or services is increased from $5,085 to $22,500. The Commerce Commission is given power to refund $20,250 of the prescribed fee paid by a person who makes such an application in any case where a written undertaking is obtained or accepted from that person in accordance with [section 72](../../../act/public/1986/5-commerce-act-1986.md#DLM89095) of the Act.
-
-The fees are inclusive of goods and services tax.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 December 1990.
@@ -93,7 +88,7 @@ Date of notification in *Gazette*: 20 December 1990.
 
 ### 1 General
 
-This is a reprint of the Commerce Act (Fees) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 21 December 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce Act (Fees) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 2 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -133,3 +128,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Commerce Act (Fees) Amendment Regulations 2012](../2012/166-commerce-act-fees-amendment-regulations-2012.md#DLM4530908) (SR 2012/166)
