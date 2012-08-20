@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 20 August 2012
 
 Catherine A Tizard, Governor-General
 
@@ -359,9 +359,11 @@ The Director-General may make arrangements with any manufacturer, printer, or di
   - (ii) a domestic purposes benefit:
   - (iii) an invalid's benefit:
   - (iv) a community wage:
-  - (v) an independent youth benefit:
+  - (v) *\[Revoked\]*
   - (vi) an emergency benefit granted instead of a domestic purposes benefit or a community wage:
   - (vii) a veteran's pension:
+  - (viii) a youth payment:
+  - (ix) a young parent payment.
 - (b) a child in respect of whom an orphan's benefit, an unsupported child's benefit, or a child disability allowance is payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) a person whose family credit income is of or less than the appropriate amount specified in subclause (6), and who has 1 or more dependent children, and who—
   - (i) is ordinarily resident in New Zealand; or
@@ -408,7 +410,10 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 - Regulation 8(1): substituted, on 1 February 1999, by [regulation 6(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 8(1)(a): amended, on 15 April 2005, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Regulation 8(1)(a)(v): revoked, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 8(1)(a)(vii): added, on 1 April 2000, by [regulation 3(1)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) of the Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43).
+- Regulation 8(1)(a)(viii): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 8(1)(a)(ix): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 8(1)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(v): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -908,7 +913,7 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is a reprint of the Health Entitlement Cards Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Entitlement Cards Regulations 1993. The reprint incorporates all the amendments to the regulations as at 20 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -948,6 +953,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 [Health Entitlement Cards Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/16-health-entitlement-cards-amendment-regulations-2012.md) (SR 2012/16)
 
