@@ -10,9 +10,9 @@ gazetted: "2007-03-29"
 
 # Social Security (Debt Recovery Suspension) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/86/en/2007-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/86/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2007
+**Version as at:** 20 August 2012
 
 Anand Satyanand, Governor-General
 
@@ -94,9 +94,17 @@ In these regulations, unless the context otherwise requires,—
 - (b) a sickness benefit; or
 - (c) a domestic purposes benefit; or
 - (d) an emergency benefit (other than one payable under [section 17(2)(c)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114223) of the New Zealand Superannuation and Retirement Income Act 2001); or
-- (e) an independent youth benefit; or
+- (e) a youth payment; or
+- (ea) a young parent payment; or
 - (f) an invalid's benefit; or
 - (g) a widow's benefit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **working age benefit** paragraph (e): replaced, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 3 **working age benefit** paragraph (ea): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
 
 ### Eligibility to request debt recovery suspension
 
@@ -268,19 +276,6 @@ The **period of suspension** means the period that—
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1349400"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which are made under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), come into force on 30 April 2007. They require the suspension, after a request made by a person, of the recovery (under specified sections of that Act) of the person's benefit debts (as defined by *[regulation 3](#DLM432821)*). A person eligible to request suspension (as defined by *[regulation 4](#DLM432849)*) means a person—
-
-- who has entered, or is to enter, into a permanent employment position, and complies with, or is treated as complying with, the other work status and associated requirements specified in *[regulation 5](#DLM432850)*; and
-- who complies with the cash assets, income, and associated requirements specified in *[regulation 6](#DLM432851)*.
-
-If a person eligible to do so makes, before the suspension deadline, a request for suspension, recovery is suspended for the period of suspension (as defined by *[regulation 9](#DLM432855)*) unless the person, before that deadline, withdraws the request. (A person is not prevented from making or withdrawing requests for suspension just because the person has earlier made, and withdrawn, requests of that kind.)
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 March 2007.
@@ -289,9 +284,9 @@ Date of notification in *Gazette*: 29 March 2007.
 
 ### 1 General
 
-This is a reprint of the Social Security (Debt Recovery Suspension) Regulations 2007. The reprint incorporates all the amendments to the Social Security (Debt Recovery Suspension) Regulations 2007 as at 30 March 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Debt Recovery Suspension) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 20 August 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -301,7 +296,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -329,3 +324,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
