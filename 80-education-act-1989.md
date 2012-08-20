@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 20 August 2012
 
 **Assent:** 29 September 1989
 
@@ -14015,7 +14015,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 **allowance** means an allowance established by regulations made under [section 303](#DLM186860), or identified by *Gazette* notice under [section 307AB](#DLM187003)
 
-**benefit** means an unemployment benefit or a sickness benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or an independent youth benefit under [section 60F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+**benefit** means an unemployment benefit or a sickness benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **chief executive** means the chief executive of the department
 
@@ -14068,6 +14068,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 - Section 226A: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) **allowance**: amended, on 17 May 2006, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 226A(1) **benefit**: amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 226A(1) **benefit**: amended, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 226A(1) **student loan**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(1) **student loan scheme**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -15343,7 +15344,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 **allowance** means an allowance established by regulations made under [section 303](#DLM186860), or identified by *Gazette* notice under [section 307AB](#DLM187003)
 
-**benefit** means an unemployment benefit or a sickness benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or an independent youth benefit under [section 60F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+**benefit** means an unemployment benefit or a sickness benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **chief executive** means the chief executive of the department
 
@@ -15397,6 +15398,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 <details><summary>Amendment history</summary>
 
 - Section 235F: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235F(1) **benefit**: amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 235F(1) **student loan**: replaced, on 1 April 2012, pursuant to [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 235F(1) **student loan scheme**: replaced, on 1 April 2012, pursuant to [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
@@ -19108,7 +19110,7 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 - (aa) in the case of a student loan debt, by deduction from—
   - (i) any allowance (including any case where the living costs have already been paid under the loan for the period to which the debt relates); or
   - (ii) any benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to which that person may become subsequently entitled; or
-- (ab) in the case of a benefit debt, by deduction from any allowance; or
+- (ab) in the case of a debt described in [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, by deduction from any allowance; or
 - (b) at the suit of the Secretary; or
 - (c) by deduction notice under [section 86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
@@ -19121,6 +19123,7 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 - Section 307B(2)(a): substituted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)(aa): inserted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)(ab): inserted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(ab): amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 
 </details>
 
@@ -22942,7 +22945,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
-<a id="DLM6620002"></a>
+<a id="DLM6620802"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -22955,7 +22958,7 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM6620004"></a>
+<a id="DLM6620804"></a>
 
 #### 76 Validation in respect of Part 20
 
@@ -22966,7 +22969,7 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-<a id="DLM6620005"></a>
+<a id="DLM6620805"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -23127,6 +23130,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) (2011 No 80)
 
