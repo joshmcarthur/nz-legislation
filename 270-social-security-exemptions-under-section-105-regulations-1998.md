@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2011-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2011
+**Version as at:** 20 August 2012
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -58,9 +58,11 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 2 Interpretation
 
-In these regulations, unless the context otherwise requires,—
+(1) In these regulations, unless the context otherwise requires,—
 
 **the Act** means the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+**family violence** includes, but is not limited to, domestic violence as that term is defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
 **foster child** means a child (except a dependent child) placed in a person's charge under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Children, Young Persons, and Their Families Act 1989
 
@@ -73,9 +75,13 @@ In these regulations, unless the context otherwise requires,—
 - (c) a chronic or recurring illness:
 - (d) a learning or behavioural difficulty.
 
+(2) Unless the context otherwise requires, terms and expressions used, but not defined, in these regulations but defined in the Act have the same meaning as in the Act.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **foster child**: inserted, on 27 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 2(1) **family violence**: inserted, on 20 August 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
+- Regulation 2(1) **foster child**: inserted, on 27 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 2(2): inserted, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
 
 </details>
 
@@ -138,7 +144,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) the person is living in temporary accommodation (for example, a refuge) while seeking a more permanent accommodation:
 - (b) the exemption is required to allow the person to help any children who are in the person's care to adjust to the new family situation.
 
-(4) In subclause (2)(cc), **family violence** includes, but is not limited to, domestic violence as that term is defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -158,7 +164,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 4(2)(f)(i): amended, on 27 September 2010, by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 4(2)(f)(ii): substituted, on 27 September 2010, by [regulation 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 4(3): added, on 27 September 2010, by [regulation 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 4(4): added, on 27 September 2010, by [regulation 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 4(4): revoked, on 20 August 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
 
 </details>
 
@@ -286,6 +292,69 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM4688406"></a>
+
+#### 8A Exemption from obligations under section 170 or 171: youth support payment recipients and spouses and partners of specified beneficiaries
+
+(1) Any young person who is subject to obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of those obligations, on any ground specified in subclause (2).
+
+(2) A person referred to in subclause (1) may be granted an exemption from some or all of his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the ground that—
+
+- (a) the person has recently changed his or her living circumstances because of family violence and needs time to adjust to the change; or
+- (b) the person would qualify for an invalid's benefit under the Act; or
+- (c) the person would meet the criteria (except for his or her age) for a sickness benefit in [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and the person's capacity to meet his or her obligations is limited because of sickness, injury, or disability; or
+- (d) the person is caring full-time for his or her spouse or partner (who has a sickness, injury, or disability of a kind that requires that person to be cared for full-time); or
+- (e) the person is serving a sentence of home detention under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); or
+- (f) the person’s capacity to meet his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is limited because the person is subject to—
+  - (i) a sentence of supervision under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); or
+  - (ii) release conditions (as that term is defined in [section 4(1)](../../../act/public/2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002); or
+  - (iii) conditions of release on bail under any enactment; or
+  - (iv) any other sentence or order imposed by a court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 20 August 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
+
+</details>
+
+<a id="DLM4688407"></a>
+
+#### 8B Exemption from obligations under section 170: young parent payment recipients who have been married or in civil union or de facto relationship
+
+(1) Any young person who receives a young parent payment because he or she meets the criterion in [section 166(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act on the ground specified in subclause (2).
+
+(2) A person referred to in subclause (1) may be granted an exemption from some or all of his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the ground that the person needs time to adjust to managing the care of children alone because—
+
+- (a) the person's spouse or partner has recently died; or
+- (b) the person has recently separated from or ceased to live together with his or her spouse or partner; or
+- (c) the person's de facto relationship has recently ended.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8B: inserted, on 20 August 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
+
+</details>
+
+<a id="DLM4688408"></a>
+
+#### 8C Exemption from obligations under section 170 or 171: young parent payment recipients, and young persons with dependent children who are spouses or partners of specified beneficiaries
+
+(1) This regulation applies to any young person who is subject to obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act because—
+
+- (a) he or she receives a young parent payment; or
+- (b) [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies.
+
+(2) Any young person to whom this regulation applies may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act on the ground that—
+
+- (a) the person is the principal caregiver of a dependent child or foster child with special needs whose welfare would be unduly harmed if the person were required to comply with an obligation of the kind referred to in [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that requires full-time attendance, and for whom satisfactory alternative care arrangements are not available, or are unable to be made by the caregiver; or
+- (b) the person is aged 18 years and has primary responsibility for the day-to-day care of a foster child, other than temporarily, and the foster child is aged less than 12 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8C: inserted, on 20 August 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
+
+</details>
+
 <a id="DLM258980"></a>
 
 #### 9 Revocations
@@ -306,7 +375,7 @@ Date of notification in *Gazette*: 17 September 1998.
 
 ### 1 General
 
-This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 2 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 20 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -346,6 +415,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Exemptions under Section 105) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) (SR 2012/208)
 
 [Social Security (Exemptions under Section 105) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) (SR 2011/105)
 
