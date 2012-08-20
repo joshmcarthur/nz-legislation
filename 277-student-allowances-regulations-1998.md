@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 20 August 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -632,9 +632,11 @@ SR 1991/295 rr 9, 22(3)
 - (ab) an unemployment benefit:
 - (b) a domestic purposes benefit:
 - (c) an emergency benefit:
-- (d) an independent youth benefit:
+- (d) *\[Revoked\]*
 - (e) an invalid's benefit:
-- (f) a widow's benefit.
+- (f) a widow's benefit:
+- (g) a youth payment:
+- (h) a young parent payment.
 
 (2) No student is eligible for an allowance continued by [regulation 3](#DLM259987) while that student or that student's spouse or partner is receiving either or both of the following:
 
@@ -652,6 +654,9 @@ SR 1991/295 r 19
 - Regulation 13(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 13(1)(a): substituted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 - Regulation 13(1)(ab): inserted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 13(1)(d): revoked, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 13(1)(g): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 13(1)(h): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 13(2): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 13(3): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 
@@ -1656,13 +1661,9 @@ Pursuant to [section 303](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **Regulations**
 
-<a id="DLM1785317"></a>
-
 #### 1 Title
 
 These regulations are the Student Allowances Amendment Regulations (No 2) 2008.
-
-<a id="DLM1785318"></a>
 
 #### 2 Commencement
 
@@ -1673,8 +1674,6 @@ These regulations are the Student Allowances Amendment Regulations (No 2) 2008.
 (3) [Regulations 4](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407), [5](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486413), [6(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492902), [7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414), [10](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486446), and [11](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486417) and [Schedule 3](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492912) come into force on 1 January 2009.
 
 (4) The rest of these regulations come into force on the day after the date of their notification in the *Gazette*.
-
-<a id="DLM1785343"></a>
 
 #### 11 Transitional provision
 
@@ -1701,7 +1700,7 @@ Date of notification in *Gazette*: 28 August 2008.
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 20 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1741,6 +1740,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 [Student Allowances Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/23-student-allowances-amendment-regulations-2012.md) (SR 2012/23)
 
