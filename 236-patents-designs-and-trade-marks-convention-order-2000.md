@@ -10,9 +10,9 @@ gazetted: "2000-11-09"
 
 # Patents, Designs, and Trade Marks Convention Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/236/en/2000-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/236/en/2012-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 2000
+**Version as at:** 23 August 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Patents, Designs, and Trade Marks Convention Order 2000: revoked, on 23 August 2012, by [clause 4](../2012/189-patents-designs-and-trade-marks-convention-order-2012.md#DLM4606227) of the Patents, Designs, and Trade Marks Convention Order 2012 (SR 2012/189).
+
+</details>
 
 Pursuant to [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, [section 20](../../../act/public/1953/65-designs-act-1953.md#DLM281739) of the Designs Act 1953, and section 72 of the Trade Marks Act 1953, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and, in relation to Niue, at the request and with the consent of the Cabinet Ministers of Niue, makes the following order.
 
@@ -441,9 +447,9 @@ Date of notification in *Gazette*: 9 November 2000.
 
 ### 1 General
 
-This is a reprint of the Patents, Designs, and Trade Marks Convention Order 2000. The reprint incorporates all the amendments to the order as at 10 November 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Patents, Designs, and Trade Marks Convention Order 2000. The reprint incorporates all the amendments to the order as at 23 August 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -453,7 +459,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -481,3 +487,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Patents, Designs, and Trade Marks Convention Order 2012](../2012/189-patents-designs-and-trade-marks-convention-order-2012.md#DLM4606221) (SR 2012/189)
