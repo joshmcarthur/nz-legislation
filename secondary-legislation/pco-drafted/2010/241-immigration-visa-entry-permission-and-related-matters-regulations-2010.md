@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2012-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2012
+**Version as at:** 24 August 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Labour.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 400 to 402](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) of the Immigration Act 2009, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -1420,7 +1420,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Temporary visa application—student visa | 250 | 195 | 270 |
 |  | Temporary entry class visa application—limited visa: limited student visa | 250 | 195 | 270 |
 |  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer | 270 | 230 | 270 |
-|  | Temporary entry class visa application—limited visa: any other category | 165 | 135 | 165 |
+|  | Temporary entry class visa application—limited visa: any other category | 165 | 130 | 165 |
 |  | Temporary visa application—student visa made online by education provider | 95 |  |  |
 |  | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List) | 360 | 360 | 360 |
 |  | Temporary visa application—work visa under working holiday scheme | 165 |  | 165 |
@@ -1462,6 +1462,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 24 August 2012, by [regulation 4](../2012/224-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4673812) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2012 (SR 2012/224).
 - Schedule 4: amended, on 5 July 2012, by [regulation 5](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487908) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
 
 </details>
@@ -1536,7 +1537,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 5 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 24 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1576,6 +1577,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2012](../2012/224-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4673805) (SR 2012/224)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487900) (SR 2012/117)
 
