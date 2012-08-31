@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 31 August 2012
 
 **Assent:** 31 March 1987
 
@@ -2037,6 +2037,158 @@ In granting any concession, the Minister may impose such conditions as he or she
 
 - Section 17Z: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 17Z(2): amended, on 20 April 2010, by [section 6](../2010/14-conservation-amendment-act-2010.md#DLM2853109) of the Conservation Amendment Act 2010 (2010 No 14).
+
+</details>
+
+<a id="DLM4717400"></a>
+
+#### 17ZAA Concession may continue after application for new concession
+
+(1) This section applies if—
+
+- (a) a concession is due to expire; and
+- (b) the concessionaire applies for a new concession for the same activity; and
+- (c) the application complies with [section 17R](#DLM104642) and includes the information required by [section 17S(1)](#DLM104644) and (2); and
+- (d) the application meets the timing requirement in subsection (2) or (3); and
+- (e) the concessionaire has complied with the terms and conditions of the existing concession.
+
+(2) The application meets the timing requirement if it is made at least 6 months before the existing concession expires.
+
+(3) The application also meets the timing requirement if—
+
+- (a) it is made in the period starting 6 months before, and ending 3 months before, the existing concession expires; and
+- (b) the Minister, in his or her discretion, allows the application to be made within that period.
+
+**Minister decides to grant new concession**
+
+(4) Subsection (5) applies if—
+
+- (a) the Minister decides to grant the new concession; and
+- (b) the concessionaire does not apply for reconsideration under [section 17ZJ(b)](#DLM104679) before 1 of the following things happens:
+  - (i) the new concession document is signed by the parties:
+  - (ii) the specified deadline is reached.
+
+(5) The concessionaire may continue to operate under the existing concession until 1 of the things described in subsection (4)(b)(i) and (ii) happens.
+
+(6) Subsection (7) applies if—
+
+- (a) the Minister decides to grant the new concession; and
+- (b) the concessionaire applies for reconsideration under [section 17ZJ(b)](#DLM104679) before 1 of the following things happens:
+  - (i) the new concession document is signed by the parties:
+  - (ii) the specified deadline is reached.
+
+(7) The concessionaire may continue to operate under the existing concession until 1 of the following things happens:
+
+- (a) the new concession document is signed by the parties:
+- (b) the Minister completes or declines to carry out the reconsideration.
+
+**Minister declines to grant new concession**
+
+(8) Subsection (9) applies if—
+
+- (a) the Minister declines to grant the new concession; and
+- (b) the concessionaire does not apply for reconsideration under [section 17ZJ(a)](#DLM104679) before the specified deadline.
+
+(9) The concessionaire may continue to operate under the existing concession until the specified deadline.
+
+(10) Subsection (11) applies if—
+
+- (a) the Minister declines to grant the new concession; and
+- (b) the concessionaire applies for reconsideration under [section 17ZJ(a)](#DLM104679) before the specified deadline.
+
+(11) The concessionaire may continue to operate under the existing concession until the Minister completes or declines to carry out the reconsideration.
+
+(12) This section does not apply to an existing concession if [section 17ZAAB](#DLM4717402) already applies to the concession.
+
+**Meaning of specified deadline**
+
+(13) In this section, **specified deadline** means the sooner of the following times:
+
+- (a) the end of the day that is 1 month after the day of the Minister's decision to grant or to decline to grant the new concession:
+- (b) the end of any time limit for the concessionaire to apply for reconsideration under [section 17ZJ](#DLM104679) that is prescribed by regulations made under [section 48AA](#DLM4717423), including any extension of the time limit.
+
+<details><summary>Amendment history</summary>
+
+- Section 17ZAA: inserted, on 31 August 2012, by [section 4](../2012/61-conservation-amendment-act-2012.md#DLM4444007) of the Conservation Amendment Act 2012 (2012 No 61).
+
+</details>
+
+<a id="DLM4717402"></a>
+
+#### 17ZAAB Concession may continue after process initiated under section 17ZG(2)(a)
+
+(1) This section applies if—
+
+- (a) a concession is due to expire; and
+- (b) the Minister has exercised a power under [section 17ZG(2)(a)](#DLM104673) to initiate a process that relates to an application for a concession; and
+- (c) an application by the concessionaire for a new concession for the same activity would be inconsistent with the process if the application were made when written notice is given under paragraph (d); and
+- (d) the concessionaire gives written notice to the Minister that the concessionaire wants to continue to operate under the existing concession under this section; and
+- (e) the written notice meets the timing requirement in subsection (2) or (3); and
+- (f) the concessionaire has complied with the terms and conditions of the existing concession.
+
+(2) The written notice meets the timing requirement if it is given at least 6 months before the existing concession expires.
+
+(3) The written notice also meets the timing requirement if—
+
+- (a) it is given in the period starting 6 months before, and ending 3 months before, the existing concession expires; and
+- (b) the Minister, in his or her discretion, allows the written notice to be given within that period.
+
+(4) The concessionaire may continue to operate under the existing concession until—
+
+- (a) the Minister has decided to grant or to decline to grant a concession for each application made in accordance with the process initiated under [section 17ZG(2)(a)](#DLM104673); and
+- (b) each applicant's right to apply for reconsideration under [section 17ZJ](#DLM104679) has been resolved as described in subsection (6), (8), (10), or (12).
+
+**Minister decides to grant applicant's concession**
+
+(5) Subsection (6) applies if—
+
+- (a) the Minister decides to grant the applicant's concession; and
+- (b) the applicant does not apply for reconsideration under [section 17ZJ(b)](#DLM104679) before 1 of the following things happens:
+  - (i) the concession document is signed by the parties:
+  - (ii) the specified deadline is reached.
+
+(6) The applicant's right to apply for reconsideration is resolved when 1 of the things described in subsection (5)(b)(i) and (ii) happens.
+
+(7) Subsection (8) applies if—
+
+- (a) the Minister decides to grant the applicant's concession; and
+- (b) the applicant applies for reconsideration under [section 17ZJ(b)](#DLM104679) before 1 of the following things happens:
+  - (i) the concession document is signed by the parties:
+  - (ii) the specified deadline is reached.
+
+(8) The applicant's right to apply for reconsideration is resolved when 1 of the following things happens:
+
+- (a) the concession document is signed by the parties:
+- (b) the Minister completes or declines to carry out the reconsideration.
+
+**Minister declines to grant applicant's concession**
+
+(9) Subsection (10) applies if—
+
+- (a) the Minister declines to grant the applicant's concession; and
+- (b) the applicant does not apply for reconsideration under [section 17ZJ(a)](#DLM104679) before the specified deadline.
+
+(10) The applicant's right to apply for reconsideration is resolved when the specified deadline is reached.
+
+(11) Subsection (12) applies if—
+
+- (a) the Minister declines to grant the applicant's concession; and
+- (b) the applicant applies for reconsideration under [section 17ZJ(a)](#DLM104679) before the specified deadline.
+
+(12) The applicant's right to apply for reconsideration is resolved when the Minister completes or declines to carry out the reconsideration.
+
+(13) This section does not apply to an existing concession if [section 17ZAA](#DLM4717400) already applies to the concession.
+
+**Meaning of specified deadline**
+
+(14) In this section, **specified deadline** means the sooner of the following times:
+
+- (a) the end of the day that is 1 month after the day of the Minister's decision to grant or to decline to grant the relevant applicant's concession:
+- (b) the end of any time limit for the relevant applicant to apply for reconsideration under [section 17ZJ](#DLM104679) that is prescribed by regulations made under [section 48AA](#DLM4717423), including any extension of the time limit.
+
+<details><summary>Amendment history</summary>
+
+- Section 17ZAAB: inserted, on 31 August 2012, by [section 4](../2012/61-conservation-amendment-act-2012.md#DLM4444007) of the Conservation Amendment Act 2012 (2012 No 61).
 
 </details>
 
@@ -5206,6 +5358,27 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 </details>
 
+<a id="DLM4717423"></a>
+
+#### 48AA Regulations prescribing time limits for applications for concessions
+
+(1) The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
+
+- (a) prescribing a time limit for the Minister or the applicant to do anything under [Part 3B](#DLM104633) in relation to an application for a concession under Part 3B or another enactment that applies Part 3B, if Part 3B does not already prescribe a time limit for doing that thing:
+- (b) prescribing a time limit for the Director-General to satisfy the requirement of [section 49(2)(c)](#DLM106907) or (d) in relation to an application for a concession under [Part 3B](#DLM104633) or another enactment that applies Part 3B:
+- (c) providing for how a prescribed time limit may be extended (for example, at the Minister's discretion or by agreement between the Minister and the applicant):
+- (d) providing for the extent to which a prescribed time limit may be extended:
+- (e) providing for the consequences of not meeting a prescribed time limit or any extension of the time limit:
+- (f) providing for any other matters relating to a prescribed time limit.
+
+(2) In this section, **prescribed time limit** means a time limit prescribed by regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 48AA: inserted, on 31 August 2012, by [section 5](../2012/61-conservation-amendment-act-2012.md#DLM4444012) of the Conservation Amendment Act 2012 (2012 No 61).
+
+</details>
+
 <a id="DLM106694"></a>
 
 #### 48A Special regulations relating to freshwater fisheries
@@ -6803,7 +6976,7 @@ This Act amends the Conservation Act 1987.
 
 ### 1 General
 
-This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6815,7 +6988,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6843,6 +7016,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Conservation Amendment Act 2012](../2012/61-conservation-amendment-act-2012.md#DLM4444000) (2012 No 61)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [sections 127(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597422), [128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
