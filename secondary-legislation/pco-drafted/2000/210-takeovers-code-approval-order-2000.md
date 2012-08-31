@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Code Approval Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 31 August 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -80,11 +80,7 @@ This code comes into force on 1 July 2001.
 
 **Act** means the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
 
-**code company** means a company that—
-
-- (a) is a party to a listing agreement with a registered exchange and has securities that confer voting rights quoted on the registered exchange's securities market; or
-- (b) was within paragraph (a) at any time during the period of 12 months before a date or the occurrence of an event referred to in this code; or
-- (c) has 50 or more shareholders
+**code company** has the meaning given to it in [rule 3A](#DLM4721704)
 
 **company** has the same meaning as in [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
@@ -184,12 +180,11 @@ This code comes into force on 1 July 2001.
 
 (2) If, under this code, the time within which or the day on which any thing is to be done expires or falls on a day other than a working day as defined in [section 2](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, the time so limited is extended to, and such thing may be done, on the next day that is a working day as so defined.
 
-(3) The definition of **code company** in this rule specifies the period of time to be specified by the code for the purposes of the definition of code company in the Act.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 3(1) **code company**: substituted, on 25 October 2006, by [section 27(1)](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384832) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Schedule rule 3(1) **code company** paragraph (a): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Schedule rule 3(1) **code company**: replaced, on 31 August 2012, by [section 8(1)](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816) of the Takeovers Amendment Act 2012 (2012 No 68).
 - Schedule rule 3(1) **engaging in conduct**: inserted, on 25 October 2006, by [section 27(2)](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384832) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Schedule rule 3(1) **listed**: inserted, on 1 July 2007, by [regulation 4(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **offer period**: substituted, on 1 July 2007, by [regulation 4(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
@@ -197,8 +192,29 @@ This code comes into force on 1 July 2001.
 - Schedule rule 3(1) **registered exchange**: inserted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 3(1) **registered exchange's securities market**: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Schedule rule 3(1) **Stock Exchange**: revoked, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Schedule rule 3(3): added, on 25 October 2006, by [section 27(3)](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384832) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Schedule rule 3(3): amended, on 7 July 2010, by [section 20](../../../act/public/2010/88-takeovers-amendment-act-2010.md#DLM3044625)of the Takeovers Amendment Act 2010 (2010 No 88).
+- Schedule rule 3(3): revoked, on 31 August 2012, by [section 8(2)](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816) of the Takeovers Amendment Act 2012 (2012 No 68).
+
+</details>
+
+<a id="DLM4721704"></a>
+
+#### 3A Meaning of code company
+
+(1) **Code company** means a company that—
+
+- (a) is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's securities market; or
+- (b) was within paragraph (a) at any time during the period of 12 months before a date or the occurrence of an event referred to in this code; or
+- (c) has 50 or more shareholders and 50 or more share parcels.
+
+(2) However, if, as a result of a transaction or an event regulated under this code, a company that previously satisfied subclause (1)(c) ceases to have 50 or more shareholders and 50 or more share parcels, that company continues to be a code company for the purposes of [Part 7](#DLM10548).
+
+(3) In this rule, **shareholder** means a shareholder holding a security that confers a voting right.
+
+(4) The definition of **code company** in this rule specifies the period of time to be specified by the code for the purposes of the definition of code company in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 3A: inserted, on 31 August 2012, by [section 9](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444819) of the Takeovers Amendment Act 2012 (2012 No 68).
 
 </details>
 
@@ -2300,7 +2316,7 @@ Date of notification in *Gazette*: 24 May 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code Approval Order 2000. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code Approval Order 2000. The reprint incorporates all the amendments to the order as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2341,7 +2357,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Takeovers Amendment Act 2010 (2010 No 88): [section 20](../../../act/public/2010/88-takeovers-amendment-act-2010.md#DLM3044625)
+Takeovers Amendment Act 2012 (2012 No 68): [sections 8](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816), [9](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444819)
 
 Financial Advisers Amendment Act 2010 (2010 No 40): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)
 
