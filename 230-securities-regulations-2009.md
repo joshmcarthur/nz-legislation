@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 31 August 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [70AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce in accordance with [sections 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, makes the following regulations.
 
@@ -300,7 +300,7 @@ SR 1983/121 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (i) financial statements for the borrowing group for the relevant accounting period that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (or that are prepared and audited as if they were to be registered under that Act); and
   - (ii) financial statements for the group comprising the issuer and all of its subsidiaries for the relevant accounting period that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (or that are prepared and audited as if they were to be registered under that Act):
 - (c) means, in the case of an offer of units in a unit trust, whichever of the following are the most recent:
-  - (i) the most recent financial statements of the unit trust that were sent under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960:
+  - (i) the most recent financial statements of the unit trust made available under [sections 11 to 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960:
   - (ii) financial statements of the unit trust for the relevant accounting period that comply with, and have been registered under, the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (or that are prepared and audited as if they were to be registered under that Act)
 
 **relevant accounting period** means—
@@ -309,6 +309,12 @@ SR 1983/121 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) if the issuer or unit trust (as the case may be) has not completed its first accounting period, the period from the date of commencement of business and ending on a stated date that is not more than 4 months before the specified date.
 
 SR 1983/121 [r 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(5) **latest financial statements** paragraph (c)(i): amended, on 31 August 2012, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) of the Unit Trusts Amendment Act 2012 (2012 No 69).
+
+</details>
 
 <a id="DLM2284279"></a>
 
@@ -5390,21 +5396,15 @@ Pursuant to sections 70 and 70AA of the Securities Act 1978, His Excellency the 
 
 **Regulations**
 
-<a id="DLM3885718"></a>
-
 #### 1 Title
 
 These regulations are the [Securities Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md).
-
-<a id="DLM3885719"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 1 July 2011.
 
 ### Transitional provisions
-
-<a id="DLM3885721"></a>
 
 #### 15 Interpretation
 
@@ -5414,8 +5414,6 @@ In regulations 16 to 18,—
 
 **effective date** and **existing KiwiSaver scheme** have the same meanings as in section 57 of the KiwiSaver Amendment Act 2011.
 
-<a id="DLM3885727"></a>
-
 #### 16 Investment statements dated before 1 August 2011
 
 (1) This regulation applies if the date of an investment statement is earlier than 1 August 2011.
@@ -5423,8 +5421,6 @@ In regulations 16 to 18,—
 (2) The principal regulations as in force immediately before their amendment by these regulations apply to the investment statement.
 
 (3) However, if the investment statement contains a statement to the effect that the investment statement has been prepared in accordance with the amended principal regulations, then, subject to clause 17, the amended principal regulations apply to the investment statement.
-
-<a id="DLM3885728"></a>
 
 #### 17 Investment statements relating to interests in existing KiwiSaver schemes
 
@@ -5439,8 +5435,6 @@ In regulations 16 to 18,—
 
 - (a) the investment statement relates only to interests in the scheme to be allotted on or after the scheme's effective date; or
 - (b) the date of the investment statement is on or after the scheme's effective date.
-
-<a id="DLM3885729"></a>
 
 #### 18 Prospectuses relating to interests in existing KiwiSaver schemes
 
@@ -5474,19 +5468,13 @@ Pursuant to section 70 of the Securities Act 1978, section 28 of the Unit Trusts
 
 **Regulations**
 
-<a id="DLM4097711"></a>
-
 #### 1 Title
 
 These regulations are the [Securities Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md).
 
-<a id="DLM4097712"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 1 October 2011.
-
-<a id="DLM4097714"></a>
 
 #### 12 Transitional provision
 
@@ -5500,7 +5488,7 @@ Date of notification in *Gazette*: 25 August 2011.
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5512,7 +5500,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5540,6 +5528,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Unit Trusts Amendment Act 2012 (2012 No 69): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md)
 
 [Securities Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) (SR 2011/281)
 
