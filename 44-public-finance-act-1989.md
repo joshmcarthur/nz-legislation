@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-06-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 31 August 2012
 
 **Assent:** 26 July 1989
 
@@ -5716,11 +5716,13 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 | Road Safety Trust |  |  |  |  |  |  |  |  |
 | Sentencing Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
 | Southern Response Earthquake Services Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| Tāmaki Redevelopment Company Limited |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Te Ariki trust |  |  |  |  |  |  |  |  |
 | Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679005) of the Public Finance (Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/250).
 - Schedule 4: amended, on 18 April 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414006) of the Public Finance (Southern Response Earthquake Services Limited) Order 2012 (SR 2012/70).
 - Schedule 4: amended, on 29 February 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104) of the Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15).
 - Schedule 4: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823404) of the Public Finance (Dispute Resolution Services Limited) Order 2011 (SR 2011/230).
@@ -5862,7 +5864,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5874,7 +5876,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5902,6 +5904,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679012) (SR 2012/250)
 
 [Public Finance (Mixed Ownership Model) Amendment Act 2012](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538207) (2012 No 45)
 
