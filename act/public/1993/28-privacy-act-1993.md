@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 31 August 2012
 
 **Assent:** 17 May 1993
 
@@ -2171,7 +2171,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency**: substituted, on 15 November 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 **specified agency** paragraph (aa): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 **specified agency** paragraph (aa): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 97 **specified agency** paragraph (b): amended, on 1 July 2012, by [section 59(2)](../2011/21-auditor-regulation-act-2011.md#DLM3231496) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 97 **specified agency** paragraph (b): amended, on 1 July 2012, by [section 59(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367697) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 97 **specified agency** paragraph (ba): inserted, on 1 July 2006, by [section 8(1)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 **specified agency** paragraph (bb): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (bc): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -3207,8 +3207,9 @@ The income of the Commissioner shall be exempt from income tax.
 
 | **Enactment** | **Public register provision** |
 | --- | --- |
-| [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) | [Sections 18](../1999/93-animal-products-act-1999.md#DLM34340), [52](../1999/93-animal-products-act-1999.md#DLM34815), [73](../1999/93-animal-products-act-1999.md#DLM34895), and [112](../1999/93-animal-products-act-1999.md#DLM35711) |
-| [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) | [section 38](../2011/21-auditor-regulation-act-2011.md#DLM3231472) |
+| Agricultural Compounds and Veterinary Medicines Act 1997 | Section 44ZH |
+| [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) | [Sections 18](../1999/93-animal-products-act-1999.md#DLM34340), [52](../1999/93-animal-products-act-1999.md#DLM34815), [73](../1999/93-animal-products-act-1999.md#DLM34895), and [112S](../1999/93-animal-products-act-1999.md#DLM4716806) |
+| [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) | [Section 38](../2011/21-auditor-regulation-act-2011.md#DLM3231472) |
 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [Sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | [Sections 216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
 | Building Societies Act 1965 | [Section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
@@ -3245,7 +3246,7 @@ The income of the Commissioner shall be exempt from income tax.
 | [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) | [Sections 139](../1999/126-personal-property-securities-act-1999.md#DLM47156) and [171 to 174](../1999/126-personal-property-securities-act-1999.md#DLM47608) |
 | [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) | [Section 70](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397162) |
 | [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) | [Section 97](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594629) |
-| [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) | [Section 5](../1989/148-radiocommunications-act-1989.md#DLM196500), [6](../1989/148-radiocommunications-act-1989.md#DLM196502), and [28](../1989/148-radiocommunications-act-1989.md#DLM196559) |
+| [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) | [Sections 5](../1989/148-radiocommunications-act-1989.md#DLM196500), [6](../1989/148-radiocommunications-act-1989.md#DLM196502), and [28](../1989/148-radiocommunications-act-1989.md#DLM196559) |
 | [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) | [Section 7](../1998/69-rating-valuations-act-1998.md#DLM427608) |
 | [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) | [Sections 63 to 70](../2008/66-real-estate-agents-act-2008.md#DLM1152044) |
 | [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) | [Sections 18 to 23](../2005/38-registered-architects-act-2005.md#DLM344014) |
@@ -3256,12 +3257,14 @@ The income of the Commissioner shall be exempt from income tax.
 | [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) | [Part 7](../2003/17-social-workers-registration-act-2003.md#DLM190616) |
 | [Te Ture Whenua Maori Act 1993](4-te-ture-whenua-maori-act-1993.md#DLM289881) | [Section 263](4-te-ture-whenua-maori-act-1993.md#DLM292186) |
 | [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) | [Section 181](../2002/49-trade-marks-act-2002.md#DLM165221) |
-|  |  |
 | [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) | [Section 22](../2005/126-veterinarians-act-2005.md#DLM364257) |
-| [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) | [Sections 17](../2003/114-wine-act-2003.md#DLM222953), [47](../2003/114-wine-act-2003.md#DLM222989), and [73](../2003/114-wine-act-2003.md#DLM223223) |
+| [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) | [Sections 17](../2003/114-wine-act-2003.md#DLM222953), [47](../2003/114-wine-act-2003.md#DLM222989), and 82S |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 31 August 2012, by [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000) of the Wine Amendment Act 2012 (2012 No 70).
+- Schedule 2 Part 1: amended, on 31 August 2012, by [section 19](../2012/59-animal-products-amendment-act-2012.md#DLM4443803) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Schedule 2 Part 1: amended, on 31 August 2012, by [section 21](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Schedule 2 Part 1: amended, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Schedule 2 Part 1: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 2 Part 1: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -3505,8 +3508,8 @@ that information shall be destroyed by that agency as soon as practicable after 
 | --- | --- | --- |
 | Details of overseas hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice<br>Department of Corrections<br>Serious Fraud Office |
 | Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to—<br>- (a) obtaining information about parties to offences for the purpose of processing cases before a court:<br>- (b) updating Police records) |
-| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of—<br>- (a) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (b) research conducted by the department, and with the limitation that information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned)<br>Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md). the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned) |
-| Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |
+| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of—<br>- (a) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (b) research conducted by the department, and with the limitation that information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned)<br>Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned) |
+| Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal Justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |
 | Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients (within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) [subpart 2](../1998/110-land-transport-act-1998.md#DLM434591) of Part 4A of the Land Transport Act 1998; or<br>- (b) [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998<br>Department of Corrections<br>Ministry of Justice |
 | Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | New Zealand Transport Agency<br>Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
@@ -3559,6 +3562,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 - Schedule 5: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Schedule 5: amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Schedule 5: amended, on 1 October 2003, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 5: amended, on 19 December 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/73-privacy-amendment-act-2002.md) of the Privacy Amendment Act 2002 (2002 No 73).
 - Schedule 5: amended, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Schedule 5: amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Schedule 5: amended, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
@@ -3834,7 +3838,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3875,11 +3879,17 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Wine Amendment Act 2012 (2012 No 70): [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000)
+
+Animal Products Amendment Act 2012 (2012 No 59): [section 19](../2012/59-animal-products-amendment-act-2012.md#DLM4443803)
+
+Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58): [section 21](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087)
+
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
-Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 59](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367697)
+Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 59(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367697)
 
 [Privacy Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) (2011 No 44)
 
@@ -3963,7 +3973,7 @@ Privacy Amendment Act 2005 (2005 No 80)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): [section 74](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351721)
+Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): [sections 74](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351721), [75](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351722)
 
 Citizenship Amendment Act 2005 (2005 No 43): [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765)
 
@@ -4083,7 +4093,7 @@ Electoral Amendment Act (No 2) 1995 (1995 No 61): [section 96](../1995/61-electo
 
 Radio New Zealand Act (No 2) 1995 (1995 No 53): [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674)
 
-Births, Deaths and Marriages Registration Act 1995 (1995 No 16): [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+Births, Deaths, and Marriages Registration Act 1995 (1995 No 16): [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
 Health and Disability Commissioner Act 1994 (1994 No 88): [section 81(1)–(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334184)
 
