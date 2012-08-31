@@ -9,9 +9,9 @@ assent: "1975-04-24"
 
 # Statistics Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2011
+**Version as at:** 31 August 2012
 
 **Assent:** 24 April 1975
 
@@ -23,7 +23,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by Statistics New Zealand.
 
-An Act to consolidate and amend the Statistics Act 1955; and to make provision for official statistics; for a department having the name Statistics New Zealand and the office of Government Statistician; and for the independence of the statistician in the execution of his duties
+An Act to consolidate and amend the Statistics Act 1955; and to make provision for official statistics; for a department having the name Statistics New Zealand and the office of Government Statistician; and for the independence of the Statistician in the execution of his duties
 
 <details><summary>Amendment history</summary>
 
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 
 **statistical survey** means a survey of undertakings, or of the public of New Zealand, whereby information is collected from all persons in a field of inquiry or from a sample thereof, by a government department pursuant to the authority of this Act or any other Act, or without specific provision in any Act, wholly or primarily for the purpose of processing and summarising by appropriate statistical procedures and publishing the results of the survey in some statistical form
 
-**statistician** means the Government Statistician; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Government Statistician
+**Statistician** means the Government Statistician; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Government Statistician
 
 **undertaking** includes a government department, local authority, and any other form of organisation or body of persons or any part thereof.
 
@@ -150,11 +150,11 @@ Information may be required of any person in a position to provide it to enable 
 
 <a id="DLM430757"></a>
 
-#### 5 Necessity to inform statistician of details of official statistics
+#### 5 Necessity to inform Statistician of details of official statistics
 
-(1) As soon as practicable after the commencement of this Act, the chief executive of each government department shall inform the statistician of the official statistics for which that department is responsible. This information may, if the statistician requires, include details of the concepts, classifications, and schedules used, the statistical methods and procedures employed, the resources employed, the means of publishing the official statistics and all other such matters as the statistician may require so that he can exercise his duties under this Act; and thereafter an appropriate officer shall advise the statistician of these matters when any new official statistics or substantial alteration to existing official statistics is being proposed in relation to his department, or when any document which is being used or proposed to be used as the source of official statistics is being amended or drafted.
+(1) As soon as practicable after the commencement of this Act, the chief executive of each government department shall inform the Statistician of the official statistics for which that department is responsible. This information may, if the Statistician requires, include details of the concepts, classifications, and schedules used, the statistical methods and procedures employed, the resources employed, the means of publishing the official statistics and all other such matters as the Statistician may require so that he can exercise his duties under this Act; and thereafter an appropriate officer shall advise the Statistician of these matters when any new official statistics or substantial alteration to existing official statistics is being proposed in relation to his department, or when any document which is being used or proposed to be used as the source of official statistics is being amended or drafted.
 
-(2) The statistician, after discussion with an appropriate officer of the government department concerned, may in any specific or general case, waive or relax, in whole or in part, the duty under subsection (1) in respect of that government department.
+(2) The Statistician, after discussion with an appropriate officer of the government department concerned, may in any specific or general case, waive or relax, in whole or in part, the duty under subsection (1) in respect of that government department.
 
 (3) In the case of a disagreement between the parties in any discussion pursuant to subsection (2), the Minister shall decide the matter.
 
@@ -170,11 +170,11 @@ Information may be required of any person in a position to provide it to enable 
 
 (1) No government department shall commence or commission any statistical survey or make a substantial alteration to an already existing survey without the written approval of the Minister:
 
-provided that the Minister, after receiving a report from the statistician, made after consultation with an appropriate officer of the government department concerned, may, in any specific or general case, waive or relax the duty under this subsection in respect of that government department.
+provided that the Minister, after receiving a report from the Statistician, made after consultation with an appropriate officer of the government department concerned, may, in any specific or general case, waive or relax the duty under this subsection in respect of that government department.
 
 (2) All applications for approval to conduct a statistical survey or make substantial alteration to an existing one shall be made in terms of paragraph (g) or paragraph (h) of [section 14](#DLM430774).
 
-(3) Statistical surveys of the kind provided for by this Act that are being collected, compiled, analysed, abstracted, or published by or on behalf of the department or by any other government department at the commencement of this Act shall continue to be collected, compiled, analysed, abstracted, and published by the department or the other government department that was collecting, compiling, analysing, abstracting, or publishing them at the commencement of this Act as if they had been approved by the Minister in terms of this Act unless and until the Minister, after receiving a report from the statistician, made after consultation with an appropriate officer of the government department concerned, decides otherwise.
+(3) Statistical surveys of the kind provided for by this Act that are being collected, compiled, analysed, abstracted, or published by or on behalf of the department or by any other government department at the commencement of this Act shall continue to be collected, compiled, analysed, abstracted, and published by the department or the other government department that was collecting, compiling, analysing, abstracting, or publishing them at the commencement of this Act as if they had been approved by the Minister in terms of this Act unless and until the Minister, after receiving a report from the Statistician, made after consultation with an appropriate officer of the government department concerned, decides otherwise.
 
 <details><summary>Amendment history</summary>
 
@@ -186,9 +186,9 @@ provided that the Minister, after receiving a report from the statistician, made
 
 #### 7 Periodic reviews
 
-(1) The statistician shall from time to time review the collection, compilation, analysis, abstraction, and publication of official statistics prepared by his own department and by other government departments.
+(1) The Statistician shall from time to time review the collection, compilation, analysis, abstraction, and publication of official statistics prepared by his own department and by other government departments.
 
-(2) Any government department shall, within a reasonable time after receiving notification in writing from the statistician that a review as provided for in subsection (1) is to be made, provide such reasonable facilities as are necessary to facilitate completion of the review.
+(2) Any government department shall, within a reasonable time after receiving notification in writing from the Statistician that a review as provided for in subsection (1) is to be made, provide such reasonable facilities as are necessary to facilitate completion of the review.
 
 <a id="DLM430762"></a>
 
@@ -204,12 +204,12 @@ provided that the Minister, after receiving a report from the statistician, made
 
 #### 9 Joint collections
 
-(1) The statistician, after consultation with an appropriate officer of the other government department, local authority, or statutory body (whether corporate or unincorporated) concerned, may recommend to the Minister that an agreement be made by the statistician with any other government department, local authority, or statutory body (whether corporate or unincorporated) for information that they have authority to collect to be collected jointly by the department  and the other government department, local authority, or statutory body (whether corporate or unincorporated), and that this information be exchanged as between the agreeing parties to the agreement:
+(1) The Statistician, after consultation with an appropriate officer of the other government department, local authority, or statutory body (whether corporate or unincorporated) concerned, may recommend to the Minister that an agreement be made by the Statistician with any other government department, local authority, or statutory body (whether corporate or unincorporated) for information that they have authority to collect to be collected jointly by the department  and the other government department, local authority, or statutory body (whether corporate or unincorporated), and that this information be exchanged as between the agreeing parties to the agreement:
 
 provided that:
 
 - (a) the respondent shall, by notice in writing, be informed that the information is being collected jointly by the department  with or on behalf of a government department, local authority, or statutory body (whether corporate or unincorporated), which notice shall state the purposes to which the information will be put; and
-- (b) the authorisation shall be of no effect in relation to any respondent who gives notice in writing to the statistician that he objects to the sharing of information by the parties to the joint collection.
+- (b) the authorisation shall be of no effect in relation to any respondent who gives notice in writing to the Statistician that he objects to the sharing of information by the parties to the joint collection.
 
 (2) Any employee of any government department, local authority, or statutory body shall, if engaged in the joint collection of information or the processing of information collected in a joint collection, make a declaration of secrecy similar to the declaration of secrecy prescribed by [section 21](#DLM430789).
 
@@ -227,9 +227,9 @@ provided that:
 
 #### 10 Meetings of statisticians and users of statistics
 
-(1) The statistician shall, at least every 5 years, convene a meeting of users of official statistics to review user needs for such statistics.
+(1) The Statistician shall, at least every 5 years, convene a meeting of users of official statistics to review user needs for such statistics.
 
-(2) The statistician may also hold other meetings, and set up committees, of statisticians, suppliers or users of statistics, and other interested parties, either to further the provisions of this Act or for general educational purposes, at his own initiative or on sufficient request.
+(2) The Statistician may also hold other meetings, and set up committees, of statisticians, suppliers or users of statistics, and other interested parties, either to further the provisions of this Act or for general educational purposes, at his own initiative or on sufficient request.
 
 <a id="DLM430767"></a>
 
@@ -280,22 +280,22 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 #### 14 Duties of Government Statistician
 
-The duties of the statistician shall be:
+The duties of the Statistician shall be:
 
 - (a) to make such reports to the Minister as are required by this Act, which reports shall have regard to the needs of user departments; and, where consultations have been held, shall include the results of such consultations:
 - (b) to advise the Minister on statistical policy matters, and where appropriate to confer with appropriate officers of other government departments to that end:
-- (c) to keep the Minister informed of the statistical projects of all government departments, and to provide, where appropriate after consultation with an appropriate officer of any other government department concerned, any explanation required of the statistician by the Minister of the purpose, scheme, methodology, and usefulness of any existing or proposed official statistical project:
+- (c) to keep the Minister informed of the statistical projects of all government departments, and to provide, where appropriate after consultation with an appropriate officer of any other government department concerned, any explanation required of the Statistician by the Minister of the purpose, scheme, methodology, and usefulness of any existing or proposed official statistical project:
 - (d) to collect, with the written approval of the Minister, information concerning any or all of the matters specified in [section 4](#DLM430756):
 - (e) to compile, analyse, abstract, and publish, with or without comments, official statistics:
 - (f) to advise other government departments on the conception of statistical projects initiated or carried on by them, and to promote the observance of approved statistical standards by those government departments:
 - (g) to consult with appropriate officers of other government departments on the need for, and the scope, procedure, and form of any existing or proposed statistical survey being or to be carried out by the departments; and to make a report to the Minister on the necessity for and the scope of any such survey and the government department or departments to be responsible for the survey:
 - (h) to make, after consultation with an appropriate officer of any other government department concerned, a report to the Minister on the need for the continuance or discontinuance or the variation of any current collections of official statistics:
 - (i) to define, lay down, and promote standard concepts, procedures, definitions, and classifications for use in official statistics:
-- (j) to make or construct such estimates, forecasts, projections, and statistical models as the statistician may from time to time consider necessary:
+- (j) to make or construct such estimates, forecasts, projections, and statistical models as the Statistician may from time to time consider necessary:
 - (k) to take the census of population and dwellings of New Zealand as provided for in [Part 3](#DLM430795):
-- (l) to examine and comment, where the statistician considers necessary, on the interpretation and validity of any published unofficial statistics; and to publish any such statistics and comment thereon as the statistician considers necessary:
+- (l) to examine and comment, where the Statistician considers necessary, on the interpretation and validity of any published unofficial statistics; and to publish any such statistics and comment thereon as the Statistician considers necessary:
 - (m) to carry out such investigations, do all such things, and provide such certificates, as may be required of him by any other Act:
-- (n) to supply, where the statistician considers appropriate, specifications of the methods, procedures, and definitions used in the collection and preparation of the official statistics he produces, subject to [section 37](#DLM430919).
+- (n) to supply, where the Statistician considers appropriate, specifications of the methods, procedures, and definitions used in the collection and preparation of the official statistics he produces, subject to [section 37](#DLM430919).
 
 1955 No 45 ss 3, 4(2)
 
@@ -309,15 +309,15 @@ The duties of the statistician shall be:
 
 #### 15 Independence of Government Statistician
 
-(1) The statistician shall have the sole responsibility for deciding the procedures and methods employed in the provision of any statistics produced or to be produced by the statistician, and shall also have the sole responsibility for deciding the extent, form, and timing of publication of those statistics.
+(1) The Statistician shall have the sole responsibility for deciding the procedures and methods employed in the provision of any statistics produced or to be produced by the Statistician, and shall also have the sole responsibility for deciding the extent, form, and timing of publication of those statistics.
 
-(2) Notwithstanding the provisions of subsection (1), where at the direction of the Minister the statistician is required to collect or cease collection of statistics of any kind provided for by this Act and the statistician would not without such a requisition produce or cease production of those statistics, he shall carry out the direction of the Minister, but the statistician in such circumstances may make public without comment the fact that the statistics have been collected and published, or that collection and publication has ceased, at the direction of the Minister.
+(2) Notwithstanding the provisions of subsection (1), where at the direction of the Minister the Statistician is required to collect or cease collection of statistics of any kind provided for by this Act and the Statistician would not without such a requisition produce or cease production of those statistics, he shall carry out the direction of the Minister, but the Statistician in such circumstances may make public without comment the fact that the statistics have been collected and published, or that collection and publication has ceased, at the direction of the Minister.
 
 <a id="DLM430777"></a>
 
 #### 16 Annual report
 
-(1) The statistician shall, as soon as practicable after the close of each financial year, furnish to the Minister a report on the administration of this Act during the financial year.
+(1) The Statistician shall, as soon as practicable after the close of each financial year, furnish to the Minister a report on the administration of this Act during the financial year.
 
 (2) The report shall be laid by the Minister before Parliament as soon as practicable after its receipt by him.
 
@@ -329,11 +329,11 @@ The duties of the statistician shall be:
 
 (1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as many Deputy Government Statisticians as may be necessary for the effective and efficient carrying out of the functions and duties of the department.
 
-(2) Subject to the control of the statistician, each Deputy Government Statistician shall perform such general official duties (including the exercise of functions, duties, and powers of the statistician) as are for the time being assigned to him by the statistician.
+(2) Subject to the control of the Statistician, each Deputy Government Statistician shall perform such general official duties (including the exercise of functions, duties, and powers of the Statistician) as are for the time being assigned to him by the Statistician.
 
-(3) On the occurrence from any cause of a vacancy in the office of statistician (whether by reason of death, resignation, or otherwise) and in the case of absence from duty of the statistician (from whatever cause arising), and so long as any such vacancy or absence continues, a Deputy Government Statistician shall have and may exercise all the functions, duties, and powers of the statistician.
+(3) On the occurrence from any cause of a vacancy in the office of Statistician (whether by reason of death, resignation, or otherwise) and in the case of absence from duty of the Statistician (from whatever cause arising), and so long as any such vacancy or absence continues, a Deputy Government Statistician shall have and may exercise all the functions, duties, and powers of the Statistician.
 
-(4) The fact that a Deputy Government Statistician exercises any function, duty, or power of the statistician shall be conclusive evidence of the authority of that Deputy Government Statistician to do so.
+(4) The fact that a Deputy Government Statistician exercises any function, duty, or power of the Statistician shall be conclusive evidence of the authority of that Deputy Government Statistician to do so.
 
 <details><summary>Amendment history</summary>
 
@@ -360,12 +360,12 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 #### 19 Employment of persons for collection of statistics
 
-(1) The statistician may employ from time to time—
+(1) The Statistician may employ from time to time—
 
 - (a) such interviewers, agents, and other persons as may be necessary for the collection of such statistics and information as are authorised by this Act; and
 - (b) such census regional managers, census area managers, census district supervisors, census collectors, and other persons as may be necessary for the purposes of [Part 3](#DLM430795).
 
-(2) The duties of the persons appointed under subsection (1) shall be such as the statistician determines.
+(2) The duties of the persons appointed under subsection (1) shall be such as the Statistician determines.
 
 (3) No person shall be deemed by reason only of his employment under this section to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
@@ -382,19 +382,19 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 #### 20 Evidence of appointment
 
-Any document purporting to be signed by or on behalf of the statistician and giving notice that any employee of the department named therein is acting under the authority of the statistician or setting forth any instructions to any employee of the department named therein shall, unless the contrary is proved, be sufficient evidence of that authority or those instructions, as the case may be, and that the document was signed and addressed as it purports to be.
+Any document purporting to be signed by or on behalf of the Statistician and giving notice that any employee of the department named therein is acting under the authority of the Statistician or setting forth any instructions to any employee of the department named therein shall, unless the contrary is proved, be sufficient evidence of that authority or those instructions, as the case may be, and that the document was signed and addressed as it purports to be.
 
 1955 No 45 s 9
 
 <a id="DLM430787"></a>
 
-#### 20A Proof of signature of statistician and certain other persons
+#### 20A Proof of signature of Statistician and certain other persons
 
-(1) The stamped or printed signature of the statistician, or any employee of the department, may be used on any schedule, certificate, notice, or other document in relation to the exercise by that person of his powers, duties, and functions under this Act.
+(1) The stamped or printed signature of the Statistician, or any employee of the department, may be used on any schedule, certificate, notice, or other document in relation to the exercise by that person of his powers, duties, and functions under this Act.
 
-(2) Any schedule, certificate, notice, or other document purporting to bear the written, stamped, or printed signature of the statistician, or any employee of the department, shall until the contrary is proved, be deemed to have been duly signed by the person whose signature it purports to bear.
+(2) Any schedule, certificate, notice, or other document purporting to bear the written, stamped, or printed signature of the Statistician, or any employee of the department, shall until the contrary is proved, be deemed to have been duly signed by the person whose signature it purports to bear.
 
-(3) Judicial notice shall be taken of every such signature and of the fact that the person whose signature it purports to be, holds or has held the office of statistician, or is or has been an employee of the department, as the case may be.
+(3) Judicial notice shall be taken of every such signature and of the fact that the person whose signature it purports to be, holds or has held the office of Statistician, or is or has been an employee of the department, as the case may be.
 
 <details><summary>Amendment history</summary>
 
@@ -413,9 +413,9 @@ I, \[*name*\], solemnly and sincerely declare that I will faithfully and honestl
 - (a) during my employment in that department, be disclosed by me only in accordance with my official duty; and
 - (b) after I cease to be an employee of that department, be disclosed by me only with the authority of the department.”
 
-(2) Any employee of any government department, if engaged in the collection and processing of official statistics, and if the information so collected is primarily for statistical purposes and the respondent has been so informed shall, subject to agreement with an appropriate officer of the department concerned, if required to do so by the statistician, make a similar statutory declaration of secrecy, regardless of whether he has made a declaration of secrecy under any other Act.
+(2) Any employee of any government department, if engaged in the collection and processing of official statistics, and if the information so collected is primarily for statistical purposes and the respondent has been so informed shall, subject to agreement with an appropriate officer of the department concerned, if required to do so by the Statistician, make a similar statutory declaration of secrecy, regardless of whether he has made a declaration of secrecy under any other Act.
 
-(2A) An employee in the department responsible for the administration of the Public Records Act 2005 who has access to public records that are subject to the restriction of [section 37(2)](#DLM430919) must, if required to do so by the statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
+(2A) An employee in the department responsible for the administration of the Public Records Act 2005 who has access to public records that are subject to the restriction of [section 37(2)](#DLM430919) must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
 
 (3) An employee who has made a statutory declaration of secrecy under subsection (2) of this section or subsection (2)(b) of [section 37C](#DLM430928) shall be deemed to be an employee of the department for the purposes of—
 
@@ -424,16 +424,16 @@ I, \[*name*\], solemnly and sincerely declare that I will faithfully and honestl
 
 (3A) In respect of subsections (2) and (3) of [section 37](#DLM430919), subsection (3) of this section shall relate only to the statistical collections with which the employee is associated.
 
-(3B) Every independent contractor engaged by the department under any contract (other than a contract of employment), and every employee of any such independent contractor, who is likely, in the course of carrying out the terms of that contract, to have access to information collected under the authority of this Act shall, if required to do so by the statistician, make a statutory declaration of secrecy similar to the declaration of secrecy prescribed by subsection (1), regardless of whether that independent contractor or employee has made a declaration of secrecy under any other Act.
+(3B) Every independent contractor engaged by the department under any contract (other than a contract of employment), and every employee of any such independent contractor, who is likely, in the course of carrying out the terms of that contract, to have access to information collected under the authority of this Act shall, if required to do so by the Statistician, make a statutory declaration of secrecy similar to the declaration of secrecy prescribed by subsection (1), regardless of whether that independent contractor or employee has made a declaration of secrecy under any other Act.
 
 (3C) A person who has made a statutory declaration of secrecy under subsection (3B) shall be deemed to be an employee of the department for the purposes of—
 
 - (a) subsection (1) of this section; and
 - (b) subsections (2) and (3) of [section 37](#DLM430919).
 
-(4) A statutory declaration for the purposes of this section may be made before any person authorised for that purpose by or under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) or before any other person authorised for that purpose by the statistician; and the provisions of that Act shall apply in relation to any such declaration as if any person so authorised by the statistician were so authorised by that Act.
+(4) A statutory declaration for the purposes of this section may be made before any person authorised for that purpose by or under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) or before any other person authorised for that purpose by the Statistician; and the provisions of that Act shall apply in relation to any such declaration as if any person so authorised by the Statistician were so authorised by that Act.
 
-(5) Every statutory declaration that is made for the purposes of this section shall be returned and recorded in such manner as the statistician determines.
+(5) Every statutory declaration that is made for the purposes of this section shall be returned and recorded in such manner as the Statistician determines.
 
 <details><summary>Amendment history</summary>
 
@@ -468,13 +468,13 @@ The provisions of this Part shall apply with respect to the quinquennial census 
 
 (2) The day on which the census of population shall be taken and the time with reference to which the particulars shall relate shall be appointed by the Governor-General by Proclamation.
 
-(3) At a suitable time after the Proclamation made under subsection (2), the statistician must publish, in whichever newspapers and by whichever other means the statistician considers sufficient for notifying the public of New Zealand, the following information about the census:
+(3) At a suitable time after the Proclamation made under subsection (2), the Statistician must publish, in whichever newspapers and by whichever other means the Statistician considers sufficient for notifying the public of New Zealand, the following information about the census:
 
 - (a) the date of the census:
 - (b) details of where to seek advice and guidance related to the census:
 - (c) details of how to obtain a schedule if one has not been received.
 
-(4) Despite subsection (2), in the case of the 2013 census of population and dwellings, the statistician must, by notice given in the *Gazette* as soon as practicable after the commencement of this subsection, appoint the day on which the census must be taken and the time with reference to which the particulars must relate.
+(4) Despite subsection (2), in the case of the 2013 census of population and dwellings, the Statistician must, by notice given in the *Gazette* as soon as practicable after the commencement of this subsection, appoint the day on which the census must be taken and the time with reference to which the particulars must relate.
 
 (5) The notice given under subsection (4) must be treated for all purposes as a Proclamation made under subsection (2), and subsection (3) applies with the necessary modifications.
 
@@ -498,7 +498,7 @@ The provisions of this Part shall apply with respect to the quinquennial census 
 - (a) the name and address, sex, age, and ethnic origin of every occupant of the dwelling:
 - (b) particulars of the dwelling as to location, number of rooms, ownership, and number of occupants on census night.
 
-(2) At any census of population and dwellings the statistician may, if he considers it in the public interest so to do, obtain from every occupier or person in charge of a dwelling particulars relating to all or any of the following additional matters:
+(2) At any census of population and dwellings the Statistician may, if he considers it in the public interest so to do, obtain from every occupier or person in charge of a dwelling particulars relating to all or any of the following additional matters:
 
 - (a) the profession or occupation and industry in which employed, nationality and citizenship, health, marital condition, religion, birthplace, duration of residence in New Zealand, address where living at previous census or previous year, number of children, number of hours worked per week for wages or salary or financial reward, status in employment, name and address of employer, mode of transport to and from work, time taken to travel to work, income, address of usual residence, and service in the armed forces of every occupant of the dwelling:
 - (b) particulars of the dwelling as to type and tenure of dwelling and nature of materials of structure, household amenities, rent paid, and details of any livestock:
@@ -510,12 +510,12 @@ The provisions of this Part shall apply with respect to the quinquennial census 
 
 #### 25 Duty of persons to obtain census schedule
 
-(1) A person who for any reason has not received either a schedule relating to a census of population and dwellings, or a means to access an electronic schedule, must obtain either a schedule, or a means to access an electronic schedule, in accordance with the details published by the statistician of how to obtain a schedule.
+(1) A person who for any reason has not received either a schedule relating to a census of population and dwellings, or a means to access an electronic schedule, must obtain either a schedule, or a means to access an electronic schedule, in accordance with the details published by the Statistician of how to obtain a schedule.
 
 (2) A person who obtains a schedule, or a means to access an electronic schedule under subsection (1), must—
 
 - (a) retain the completed schedule until it is collected by a census collector; or
-- (b) return the completed schedule in accordance with any instructions received from the statistician when the schedule, or the means to access the electronic schedule, was obtained.
+- (b) return the completed schedule in accordance with any instructions received from the Statistician when the schedule, or the means to access the electronic schedule, was obtained.
 
 (3) The fact that neither a schedule, nor a means to access an electronic schedule, was delivered to a person is not a defence to a prosecution under this Act for failure to fill in a schedule.
 
@@ -546,7 +546,7 @@ The provisions of this Part shall apply with respect to the quinquennial census 
 (2B) If this subsection applies, the person in respect of whom particulars are required to be furnished under subsection (1) must—
 
 - (a) ask the occupier or person in charge of the dwelling to supply a paper schedule; or
-- (b) obtain a paper schedule in accordance with the details published by the statistician of how to obtain a schedule.
+- (b) obtain a paper schedule in accordance with the details published by the Statistician of how to obtain a schedule.
 
 (2C) An occupier or a person in charge of a dwelling who is asked under subsection (2B)(a) to supply a paper schedule to a person must make reasonable endeavours to do so.
 
@@ -558,7 +558,7 @@ The provisions of this Part shall apply with respect to the quinquennial census 
 (2E) A person who fills in a schedule pursuant to subsection (2D)(a) must,—
 
 - (a) in the case of a paper schedule,—
-  - (i) return the schedule in accordance with any instructions received from the statistician when the schedule was obtained; or
+  - (i) return the schedule in accordance with any instructions received from the Statistician when the schedule was obtained; or
   - (ii) hand the schedule to the occupier or person in charge of the dwelling:
 - (b) in the case of an electronic schedule, either—
   - (i) return the schedule himself or herself; or
@@ -599,7 +599,7 @@ provided that it shall not be an offence for a census collector to open the enve
 
 #### 27 Particulars of persons not abiding in any dwelling
 
-(1) The statistician shall obtain the required particulars in respect of persons not abiding in any dwelling on the night of the census of population and dwellings in such manner as he determines.
+(1) The Statistician shall obtain the required particulars in respect of persons not abiding in any dwelling on the night of the census of population and dwellings in such manner as he determines.
 
 (2) Every person who can be lawfully required to provide such information pursuant to this Part shall, on being required so to do, furnish to the best of his knowledge and belief the required particulars relating to persons who were not abiding in any dwelling on the night of the census of population and dwellings.
 
@@ -611,17 +611,17 @@ provided that it shall not be an offence for a census collector to open the enve
 
 <a id="DLM430906"></a>
 
-#### 28 Provisions to apply to collections made by statistician
+#### 28 Provisions to apply to collections made by Statistician
 
-Unless specifically stated to the contrary, the provisions of this Part shall apply only to the statistics collected pursuant to this Act by the statistician.
+Unless specifically stated to the contrary, the provisions of this Part shall apply only to the statistics collected pursuant to this Act by the Statistician.
 
 <a id="DLM430907"></a>
 
 #### 29 Forms
 
-(1) The statistician shall design and use such schedules as he sees fit for collecting the statistics authorised by this Act to be collected, and shall lay down for all such schedules the instructions and procedures necessary for the proper distribution, filling in, and return thereof.
+(1) The Statistician shall design and use such schedules as he sees fit for collecting the statistics authorised by this Act to be collected, and shall lay down for all such schedules the instructions and procedures necessary for the proper distribution, filling in, and return thereof.
 
-(2) Any document purporting to be a schedule authorised pursuant to this Act for use in the collection of statistics or related information, or to set forth any instructions relative thereto, which is produced by any employee of the department, or by any other person with authority delegated to him by or under any other Act mentioned in the schedule, as being such a schedule or as setting forth such instructions, shall be deemed to have been supplied by the statistician to the employee of the department or other such person so producing it, and shall, until the contrary is proved, be sufficient evidence that all instructions therein set forth have been duly issued by or on behalf of the statistician.
+(2) Any document purporting to be a schedule authorised pursuant to this Act for use in the collection of statistics or related information, or to set forth any instructions relative thereto, which is produced by any employee of the department, or by any other person with authority delegated to him by or under any other Act mentioned in the schedule, as being such a schedule or as setting forth such instructions, shall be deemed to have been supplied by the Statistician to the employee of the department or other such person so producing it, and shall, until the contrary is proved, be sufficient evidence that all instructions therein set forth have been duly issued by or on behalf of the Statistician.
 
 1955 No 45 s 10
 
@@ -684,13 +684,13 @@ Unless specifically stated to the contrary, the provisions of this Part shall ap
 - (a) is specifically named in the schedule; or
 - (b) is personally served with the schedule or the means to access an electronic schedule.
 
-(4) Where a respondent has been duly requested to provide information and maintains that he has done so and the statistician has no record of its receipt, the statistician may supply the respondent with a further copy of the relevant schedule or the means to access an electronic schedule and require him by a further written request to supply the information as originally requested, and the provisions of subsections (1), (2), and (3) shall apply as if this was an original request.
+(4) Where a respondent has been duly requested to provide information and maintains that he has done so and the Statistician has no record of its receipt, the Statistician may supply the respondent with a further copy of the relevant schedule or the means to access an electronic schedule and require him by a further written request to supply the information as originally requested, and the provisions of subsections (1), (2), and (3) shall apply as if this was an original request.
 
-(4A) Where a respondent has been duly requested to provide information in a schedule delivered to him and either has not supplied all the information required, or the information supplied is inadequate or the statistician requires the information supplied to be clarified or explained, the statistician may, by notice in writing delivered to the respondent, require the respondent to supply the information originally required or to clarify the information supplied, as the case may be.
+(4A) Where a respondent has been duly requested to provide information in a schedule delivered to him and either has not supplied all the information required, or the information supplied is inadequate or the Statistician requires the information supplied to be clarified or explained, the Statistician may, by notice in writing delivered to the respondent, require the respondent to supply the information originally required or to clarify the information supplied, as the case may be.
 
 (4B) The respondent to whom a notice under subsection (4A) is delivered shall supply the information or provide clarification of or such explanation with reference to the information supplied, as the case may be, in such manner as may be required by the notice.
 
-(5) If the statistician publishes by advertisement in the *Gazette*, and in such newspapers as may appear to the statistician to be sufficient for notifying the persons concerned, a list of any classes or descriptions of undertakings in relation to which returns will be required for the purposes of a particular census under this Act, it shall be the duty of the person in charge of each undertaking of any such class or description as aforesaid, who has not received a schedule or the means to access an electronic schedule under [section 30](#DLM430908), to inform the statistician within such period, being not less than 21 days after the date of publication of the advertisement, as may be specified therein, that such an undertaking as aforesaid exists, and to give the statistician such prescribed particulars of the undertaking as may be so specified.
+(5) If the Statistician publishes by advertisement in the *Gazette*, and in such newspapers as may appear to the Statistician to be sufficient for notifying the persons concerned, a list of any classes or descriptions of undertakings in relation to which returns will be required for the purposes of a particular census under this Act, it shall be the duty of the person in charge of each undertaking of any such class or description as aforesaid, who has not received a schedule or the means to access an electronic schedule under [section 30](#DLM430908), to inform the Statistician within such period, being not less than 21 days after the date of publication of the advertisement, as may be specified therein, that such an undertaking as aforesaid exists, and to give the Statistician such prescribed particulars of the undertaking as may be so specified.
 
 1955 No 45 s 16
 
@@ -712,15 +712,15 @@ Unless specifically stated to the contrary, the provisions of this Part shall ap
 
 #### 32 Furnishing of information required in schedules
 
-Every person from whom particulars for the purposes of any statistical inquiry may lawfully be required pursuant to this Act shall, to the best of his knowledge, when required so to do by the statistician, or by any employee of the department authorised in writing by or on behalf of the statistician, fill in and supply, in accordance with the instructions contained in or accompanying or having reference to any schedule, the particulars specified in that schedule, and, where the form of the schedule contains any certificate or declaration by the person filling in the schedule, shall complete and sign that certificate or declaration in accordance with those instructions.
+Every person from whom particulars for the purposes of any statistical inquiry may lawfully be required pursuant to this Act shall, to the best of his knowledge, when required so to do by the Statistician, or by any employee of the department authorised in writing by or on behalf of the Statistician, fill in and supply, in accordance with the instructions contained in or accompanying or having reference to any schedule, the particulars specified in that schedule, and, where the form of the schedule contains any certificate or declaration by the person filling in the schedule, shall complete and sign that certificate or declaration in accordance with those instructions.
 
 1955 No 45 s 12
 
 <a id="DLM430913"></a>
 
-#### 33 Questions asked by statistician to be answered
+#### 33 Questions asked by Statistician to be answered
 
-Every person who can be lawfully required to provide information pursuant to this Act shall, for the purpose of providing that information, to the best of his knowledge and belief, answer all questions asked him by the statistician, or by any employee of the department authorised in writing by or on behalf of the statistician.
+Every person who can be lawfully required to provide information pursuant to this Act shall, for the purpose of providing that information, to the best of his knowledge and belief, answer all questions asked him by the Statistician, or by any employee of the department authorised in writing by or on behalf of the Statistician.
 
 1955 No 45 s 13
 
@@ -736,17 +736,17 @@ The provisions of this Act relating to the filling in, signing, and returning to
 
 #### 35 Right of entry
 
-(1) Subject to subsections (2) and (3), for the purpose of making any inquiries or observations necessary for obtaining the statistics to be collected under the authority of this Act, the statistician, or any employee of the department authorised in writing by him, may—
+(1) Subject to subsections (2) and (3), for the purpose of making any inquiries or observations necessary for obtaining the statistics to be collected under the authority of this Act, the Statistician, or any employee of the department authorised in writing by him, may—
 
 - (a) at any reasonable time enter any factory, farm, mine, workshop, office, or place of business, whether carried on solely by the occupier or otherwise, and may inspect any part of the premises, any goods which are being stored or offered for sale, and any books of account, vouchers, documents, or other business records; and
 - (b) require any person who, by reason of his office, would normally be expected to have the custody of any books of account, vouchers, documents, or other business records to produce the same for inspection within 48 hours or such longer period as may be specified in the requisition at the time it is made.
 
-(2) The statistician and any employee of the department authorised in writing by him as aforesaid shall not exercise any of the powers conferred by subsection (1) unless—
+(2) The Statistician and any employee of the department authorised in writing by him as aforesaid shall not exercise any of the powers conferred by subsection (1) unless—
 
 - (a) the occupier of the factory, farm, mine, workshop, office, or place of business consents to the entry and inspection, or the person who, by reason of his office, would normally be expected to have the custody of any such books of account, vouchers, documents, or other business records, consents to their production; or
-- (b) the statistician or the employee of the department obtains a warrant authorising him to exercise those powers in accordance with subsection (3).
+- (b) the Statistician or the employee of the department obtains a warrant authorising him to exercise those powers in accordance with subsection (3).
 
-(3) Where any District Court Judge or Justice or Community Magistrate is satisfied, on application in writing made on oath, that there is reasonable ground for believing that it is necessary for the purpose of making any inquiries or observations necessary for obtaining the statistics to be collected under the authority of this Act for the statistician or any employee of the department authorised in writing by him to exercise, in relation to any factory, farm, mine, workshop, office, or place of business any of the powers conferred by subsection (1)(a) or in relation to any person any of the powers conferred by subsection (1)(b), he may, by warrant under his hand, authorise the statistician or any such employee of the department to exercise those powers in relation to that factory, farm, mine, workshop, office, or place of business or in relation to that person, as the case may require.
+(3) Where any District Court Judge or Justice or Community Magistrate is satisfied, on application in writing made on oath, that there is reasonable ground for believing that it is necessary for the purpose of making any inquiries or observations necessary for obtaining the statistics to be collected under the authority of this Act for the Statistician or any employee of the department authorised in writing by him to exercise, in relation to any factory, farm, mine, workshop, office, or place of business any of the powers conferred by subsection (1)(a) or in relation to any person any of the powers conferred by subsection (1)(b), he may, by warrant under his hand, authorise the Statistician or any such employee of the department to exercise those powers in relation to that factory, farm, mine, workshop, office, or place of business or in relation to that person, as the case may require.
 
 (4) Every warrant issued under subsection (3) shall authorise the person named in the warrant—
 
@@ -755,14 +755,14 @@ The provisions of this Act relating to the filling in, signing, and returning to
 
 (5) Every such warrant shall continue in force until the purpose for which it was granted has been satisfied.
 
-(6) The statistician or any employee of the department authorised in writing by the statistician to exercise any of the powers conferred by paragraphs (a) and (b) of subsection (1) shall—
+(6) The Statistician or any employee of the department authorised in writing by the Statistician to exercise any of the powers conferred by paragraphs (a) and (b) of subsection (1) shall—
 
 - (a) in the case of the exercise of the powers conferred by subsection (1)(a) (except where those powers are exercised pursuant to a warrant issued under subsection (3))—
-  - (i) give to the occupier thereof reasonable notice of his intention to enter the factory, farm, mine, workshop, office, or place of business, which notice shall include the purpose for which and the time at which it is proposed to enter and particulars of the statutory authority for the exercise by the statistician or the employee of the department of the right of entry and inspection; and
-  - (ii) at the time of entry and, if he is requested to do so, at any subsequent time, produce the authorisation in writing given to that employee by the statistician; and
+  - (i) give to the occupier thereof reasonable notice of his intention to enter the factory, farm, mine, workshop, office, or place of business, which notice shall include the purpose for which and the time at which it is proposed to enter and particulars of the statutory authority for the exercise by the Statistician or the employee of the department of the right of entry and inspection; and
+  - (ii) at the time of entry and, if he is requested to do so, at any subsequent time, produce the authorisation in writing given to that employee by the Statistician; and
 - (b) in the case of the exercise of the powers conferred by subsection (1)(b) (except where those powers are exercised pursuant to a warrant issued under subsection (3))—
   - (i) give to the person required to produce the books of account, vouchers, documents, or other business records particulars of the statutory authority for the exercise by him of that power; and
-  - (ii) at the time when that power is exercised, produce the authorisation in writing given to that employee by the statistician; and
+  - (ii) at the time when that power is exercised, produce the authorisation in writing given to that employee by the Statistician; and
 - (c) where those powers are exercised pursuant to a warrant issued under subsection (3), produce that warrant at the time of the exercise by him of those powers.
 
 (7) Where any person is prosecuted for failure to produce any books of account, vouchers, documents, or other business records when required to do so under paragraph (b) of subsection (1), it shall be a defence to prove that he did not have the custody of the same at the time of the requisition and did not subsequently acquire the custody thereof.
@@ -780,24 +780,24 @@ The provisions of this Act relating to the filling in, signing, and returning to
 
 #### 36 Test purchases
 
-Where necessary to determine precisely the specifications of goods the price or description of which is material to the exercise of his duties under this Act, the statistician may make test purchases of the goods.
+Where necessary to determine precisely the specifications of goods the price or description of which is material to the exercise of his duties under this Act, the Statistician may make test purchases of the goods.
 
 <a id="DLM430919"></a>
 
 #### 37 Security of information
 
-(1) Information furnished to the statistician under this Act shall only be used for statistical purposes.
+(1) Information furnished to the Statistician under this Act shall only be used for statistical purposes.
 
 (2) No person other than an employee of the department who has made the statutory declaration specified in [section 21](#DLM430789) shall be permitted to see any individual schedule or any answer to any question put under this Act except for the purposes of a prosecution or a proposed prosecution under this Act.
 
 (3) No information contained in any individual schedule and no answer to any question put for the purposes of this Act shall, except for the purposes of a prosecution or a proposed prosecution under this Act, be separately published or disclosed to any undertaking or to any person not being an employee of the department who has made the statutory declaration specified in [section 21](#DLM430789).
 
-(4) All statistical information published by the statistician shall be arranged in such a manner as to prevent any particulars published from being identifiable by any person (other than the person by whom those particulars were supplied) as particulars relating to any particular person or undertaking, unless—
+(4) All statistical information published by the Statistician shall be arranged in such a manner as to prevent any particulars published from being identifiable by any person (other than the person by whom those particulars were supplied) as particulars relating to any particular person or undertaking, unless—
 
 - (a) that person or the owner of that undertaking has consented to their publication in that manner, or has already permitted their publication in that manner; or
-- (b) their publication in that manner could not reasonably have been foreseen by the statistician or any employee of the department.
+- (b) their publication in that manner could not reasonably have been foreseen by the Statistician or any employee of the department.
 
-(5) For the purposes of subsection (4) the statistician shall make such office rules as he considers necessary.
+(5) For the purposes of subsection (4) the Statistician shall make such office rules as he considers necessary.
 
 (6) Subsections (2) and (3) apply notwithstanding any provision contained in the Customs and Excise Act 1996, the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or any other Act.
 
@@ -813,7 +813,7 @@ Where necessary to determine precisely the specifications of goods the price or 
 
 #### 37A Statistician authorised to disclose certain information
 
-Notwithstanding [section 37](#DLM430919), the statistician may disclose the following information—
+Notwithstanding [section 37](#DLM430919), the Statistician may disclose the following information—
 
 - (a) information supplied by a person or undertaking in respect of which disclosure is consented to in writing by the person, or a competent officer of the undertaking, who or which supplied it:
 - (b) information available to the public under any Act or public document:
@@ -842,23 +842,34 @@ Notwithstanding [section 37](#DLM430919), particulars of any information collect
 
 <a id="DLM430928"></a>
 
-#### 37C Disclosure of individual schedules to other government departments for bona fide research or statistical purposes
+#### 37C Disclosure of individual schedules for bona fide research or statistical purposes
 
-(1) Notwithstanding [section 37](#DLM430919), the statistician may disclose individual schedules to any officer of another government department solely for bona fide research or statistical purposes pursuant to the functions and duties of that government department.
+(1) Despite [section 37](#DLM430919), the Statistician may disclose individual schedules to any person if—
 
-(2) No individual schedule shall be disclosed pursuant to this section unless—
+- (a) the information contained in the schedules is to be used by that person solely for bona fide research or statistical purposes in relation to a matter of public interest; and
+- (b) the Statistician is satisfied that the person has the necessary research experience, knowledge, and skills to access and use the information contained in the schedules; and
+- (c) the disclosure is not prevented by subsection (2).
 
-- (a) the name and address of the person or undertaking by whom the schedule was supplied is deleted; and
-- (b) every person involved in the research or statistical project makes a statutory declaration similar to the declaration of secrecy prescribed by [section 21](#DLM430789); and
-- (c) the statistician is satisfied that the security of the schedules and any information contained in them will not be impaired.
+(2) An individual schedule must not be disclosed under this section unless—
 
-(3) The published results of any such research or statistical project shall not divulge any more information than the statistician could publish under this Part.
+- (a) the name and address of the person or undertaking by whom or by which the schedule was supplied are deleted; and
+- (b) every person involved in the research or statistical project has made a statutory declaration of secrecy (similar to that prescribed in [section 21](#DLM430789)) declaring that the schedule or any information contained in it will be used only for the purposes of that research or statistical project; and
+- (c) the Statistician is satisfied that the security of the schedule and any information contained in it will not be impaired.
 
-(4) Every officer of a government department to whom any individual schedule is disclosed pursuant to this section, and that government department, shall comply with any directions given by the statistician relating to the schedule and the information contained in it.
+(3) The published results of any such research or statistical project shall not divulge any more information than the Statistician could publish under this Part.
+
+(4) Every person to whom individual schedules are disclosed under this section must—
+
+- (a) use the schedules and the information contained in them only for the purposes of the research or statistical project; and
+- (b) comply with any directions given by the Statistician relating to the schedules and the information contained in them.
 
 <details><summary>Amendment history</summary>
 
 - Section 37C: replaced, on 14 August 1985, by section 7(1) of the Statistics Amendment Act 1985 (1985 No 119).
+- Section 37C heading: amended, on 31 August 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) of the Statistics Amendment Act 2012 (2012 No 67).
+- Section 37C(1): replaced, on 31 August 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) of the Statistics Amendment Act 2012 (2012 No 67).
+- Section 37C(2): replaced, on 31 August 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) of the Statistics Amendment Act 2012 (2012 No 67).
+- Section 37C(4): replaced, on 31 August 2012, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) of the Statistics Amendment Act 2012 (2012 No 67).
 
 </details>
 
@@ -866,7 +877,7 @@ Notwithstanding [section 37](#DLM430919), particulars of any information collect
 
 #### 37D Disclosure of historical documents
 
-Despite [section 37](#DLM430919), the statistician may authorise the disclosure, after 100 years, of individual schedules (whether provided under [Part 3](#DLM430795) or otherwise) that the statistician has classified as historical documents, after having regard to the advice of the Chief Archivist.
+Despite [section 37](#DLM430919), the Statistician may authorise the disclosure, after 100 years, of individual schedules (whether provided under [Part 3](#DLM430795) or otherwise) that the Statistician has classified as historical documents, after having regard to the advice of the Chief Archivist.
 
 <details><summary>Amendment history</summary>
 
@@ -878,14 +889,14 @@ Despite [section 37](#DLM430919), the statistician may authorise the disclosure,
 
 #### 37DA Disclosure of individual schedules for statistical purposes
 
-(1) Despite [sections 37](#DLM430919) and [37C](#DLM430928), on and from the date of the transfer under [section 22(3)(a)](../2005/40-public-records-act-2005.md#DLM345739) of the Public Records Act 2005 of individual schedules provided to the statistician under [Part 3](#DLM430795), the statistician must authorise, solely for statistical purposes, the disclosure of those individual schedules.
+(1) Despite [sections 37](#DLM430919) and [37C](#DLM430928), on and from the date of the transfer under [section 22(3)(a)](../2005/40-public-records-act-2005.md#DLM345739) of the Public Records Act 2005 of individual schedules provided to the Statistician under [Part 3](#DLM430795), the Statistician must authorise, solely for statistical purposes, the disclosure of those individual schedules.
 
 (2) An individual schedule must not be disclosed under this section unless—
 
 - (a) every person involved in the statistical project makes a statutory declaration similar to the declaration of secrecy prescribed by [section 21](#DLM430789); and
-- (b) the statistician is satisfied that the security of the individual schedules and any information contained in them will not be impaired.
+- (b) the Statistician is satisfied that the security of the individual schedules and any information contained in them will not be impaired.
 
-(3) The published results of a statistical project referred to in subsection (2) must not divulge more information than the statistician could publish under this Part.
+(3) The published results of a statistical project referred to in subsection (2) must not divulge more information than the Statistician could publish under this Part.
 
 <details><summary>Amendment history</summary>
 
@@ -897,7 +908,7 @@ Despite [section 37](#DLM430919), the statistician may authorise the disclosure,
 
 #### 37E Security of recorded information
 
-In respect of the statistical information which the statistician collects pursuant to this Act, where such information from individual schedules, worksheets, or any other confidential source is to be copied or recorded by means of cards, tapes, discs, wires, films, or any other method, whether using encoded or plain language symbols for the processing, storage, or reproduction of particulars, the statistician is hereby empowered to take and shall take such steps as are necessary to ensure that the security provisions in this Act are complied with.
+In respect of the statistical information which the Statistician collects pursuant to this Act, where such information from individual schedules, worksheets, or any other confidential source is to be copied or recorded by means of cards, tapes, discs, wires, films, or any other method, whether using encoded or plain language symbols for the processing, storage, or reproduction of particulars, the Statistician is hereby empowered to take and shall take such steps as are necessary to ensure that the security provisions in this Act are complied with.
 
 <details><summary>Amendment history</summary>
 
@@ -907,7 +918,7 @@ In respect of the statistical information which the statistician collects pursua
 
 <a id="DLM430937"></a>
 
-#### 37F Power of statistician to release information to New Zealand Meat Producers Board
+#### 37F Power of Statistician to release information to New Zealand Meat Producers Board
 
 (1) For the purposes of this section,—
 
@@ -917,7 +928,7 @@ In respect of the statistical information which the statistician collects pursua
 
 **wool grower**, at any time, means a grower (within the meaning of section 2 of the Wool Board Act 1997) who or that then owns (in New Zealand) 250 or more sheep.
 
-(2) Notwithstanding [section 37](#DLM430919), but subject to subsection (3), the statistician is authorised—
+(2) Notwithstanding [section 37](#DLM430919), but subject to subsection (3), the Statistician is authorised—
 
 - (a) to supply, from time to time, to the Meat Board an index or list of the names and addresses of farmers.
 - (b) *\[Repealed\]*
@@ -925,7 +936,7 @@ In respect of the statistical information which the statistician collects pursua
 (3) Disclosure, pursuant to subsection (2), of the name and address of any farmer or wool grower may take place only where—
 
 - (a) the schedule completed by that farmer or wool grower—
-  - (i) states that the statistician is authorised in accordance with this section to disclose the name and address of any person as a farmer or wool grower unless that person objects in the manner prescribed by the schedule or in writing to such disclosure; and
+  - (i) states that the Statistician is authorised in accordance with this section to disclose the name and address of any person as a farmer or wool grower unless that person objects in the manner prescribed by the schedule or in writing to such disclosure; and
   - (ii) states the purposes for which any information disclosed under this section may be used; and
 - (b) that farmer or wool grower does not object in the manner prescribed by the schedule or in writing to the disclosure of his name and address.
 
@@ -984,7 +995,7 @@ Every person employed in the execution of any duty or the exercise of any power 
 
 - (a) after having taken the prescribed statutory declaration, omits (without lawful excuse) to carry out his duty under this Act, or knowingly makes any false declaration, statement, or return touching any such matter; or
 - (b) in the pretended performance of his duties thereunder, obtains or seeks to obtain information which he is not duly authorised to obtain; or
-- (c) knowingly fails to keep inviolate the secrecy of the information gathered or entered on the schedules collected by the statistician pursuant to this Act and, except as allowed by this Act, divulges the contents of any schedule filled in or any information furnished to the statistician under this Act.
+- (c) knowingly fails to keep inviolate the secrecy of the information gathered or entered on the schedules collected by the Statistician pursuant to this Act and, except as allowed by this Act, divulges the contents of any schedule filled in or any information furnished to the Statistician under this Act.
 
 1955 No 45 s 27
 
@@ -992,7 +1003,7 @@ Every person employed in the execution of any duty or the exercise of any power 
 
 #### 41 Obstruction of employees of department
 
-Every person commits an offence who interferes with, hinders, or obstructs the statistician or any employee of the department in the exercise of any power conferred by this Act.
+Every person commits an offence who interferes with, hinders, or obstructs the Statistician or any employee of the department in the exercise of any power conferred by this Act.
 
 1955 No 45 s 28
 
@@ -1008,15 +1019,15 @@ Every person commits an offence who, not being an employee of the department, by
 
 #### 43 Neglect or refusal to supply particulars
 
-(1) Every person commits an offence who fails to produce any books of account, vouchers, documents, or other business records when lawfully required so to do, or who neglects or refuses to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or who neglects or refuses to answer any question or inquiry lawfully addressed to him by the statistician, or by an employee of the department authorised in writing by the statistician, and is liable on summary conviction to a fine not exceeding $500 or, in the case of a body corporate, to a fine not exceeding $2,000.
+(1) Every person commits an offence who fails to produce any books of account, vouchers, documents, or other business records when lawfully required so to do, or who neglects or refuses to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or who neglects or refuses to answer any question or inquiry lawfully addressed to him by the Statistician, or by an employee of the department authorised in writing by the Statistician, and is liable on summary conviction to a fine not exceeding $500 or, in the case of a body corporate, to a fine not exceeding $2,000.
 
 (2) The conviction of any person of an offence against subsection (1) or against this subsection in relation to his failure to produce any books of account, vouchers, documents, or other business records, or to his neglect or refusal to fill in and supply any particulars required in any such schedules or to answer any such question or inquiry, shall not relieve him of his obligation to supply such books of account, vouchers, documents, or other business records, or to fill in and supply the particulars or to answer the question or inquiry; and if, after the expiration of 14 days from the date of the conviction, he still has failed to produce the books of account, vouchers, documents, or other business records lawfully requested, or he continues to neglect or refuse to fill in and supply the particulars or to answer the question or inquiry, he commits a further offence and is liable on summary conviction in respect of each day after the expiration of those 14 days to a fine not exceeding $20 or, in the case of a body corporate, to a fine not exceeding $80.
 
-(2A) Any obligation imposed on any person to produce any books of account, vouchers, documents, or other business records when lawfully required to do so, or to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or to answer any question or inquiry lawfully addressed to him by the statistician, or by an employee of the department authorised in writing by the statistician, being an obligation required to be performed at or within a specified or particular time, shall be deemed to be a continuing obligation to produce such books of account, vouchers, documents, or other business records, or to fill in and supply any particulars required in any such schedule, or to answer any such question or inquiry, notwithstanding that the obligation has not been performed at or within that time.
+(2A) Any obligation imposed on any person to produce any books of account, vouchers, documents, or other business records when lawfully required to do so, or to fill in and supply the particulars required in any schedule lawfully left with or sent to him, or to answer any question or inquiry lawfully addressed to him by the Statistician, or by an employee of the department authorised in writing by the Statistician, being an obligation required to be performed at or within a specified or particular time, shall be deemed to be a continuing obligation to produce such books of account, vouchers, documents, or other business records, or to fill in and supply any particulars required in any such schedule, or to answer any such question or inquiry, notwithstanding that the obligation has not been performed at or within that time.
 
 (3) No person who objects to state the religious denomination or sect to which he belongs shall commit an offence by refusing to supply that information if he inserts or causes to be inserted in the space on the schedule provided for the information the word “object”.
 
-(4) Except with the prior approval of the statistician, a reference in the response to any schedule to any other document from which the required information can be obtained shall be deemed not be a compliance with the provisions of this section.
+(4) Except with the prior approval of the Statistician, a reference in the response to any schedule to any other document from which the required information can be obtained shall be deemed not be a compliance with the provisions of this section.
 
 1955 No 45 s 30
 
@@ -1046,6 +1057,23 @@ Every person commits an offence who, without lawful excuse, destroys, defaces, r
 
 1955 No 45 s 32
 
+<a id="DLM4719407"></a>
+
+#### 45A Offence to use information for unauthorised purpose or fail to comply with directions
+
+(1) Every person to whom individual schedules are disclosed under [section 37C](#DLM430928) commits an offence who knowingly contravenes—
+
+- (a) [section 37C(4)(a)](#DLM430928); or
+- (b) [section 37C(4)(b)](#DLM430928).
+
+(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $500 or, in the case of a body corporate, not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 31 August 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) of the Statistics Amendment Act 2012 (2012 No 67).
+
+</details>
+
 <a id="DLM430972"></a>
 
 #### 46 Other offences
@@ -1053,7 +1081,7 @@ Every person commits an offence who, without lawful excuse, destroys, defaces, r
 Every person commits an offence who—
 
 - (a) without lawful excuse, acts in contravention of or fails to comply in any respect with any provision of this Act or any requirement imposed under this Act; or
-- (b) wilfully deceives or attempts to deceive the statistician or any employee of the department in the exercise of any powers, duties, or functions under this Act.
+- (b) wilfully deceives or attempts to deceive the Statistician or any employee of the department in the exercise of any powers, duties, or functions under this Act.
 
 1955 No 45 s 33
 
@@ -1061,7 +1089,7 @@ Every person commits an offence who—
 
 #### 46A Evidence in proceedings for offences
 
-In any proceedings for an offence against any of the provisions of this Act, a certificate in writing signed by the statistician certifying—
+In any proceedings for an offence against any of the provisions of this Act, a certificate in writing signed by the Statistician certifying—
 
 - (a) that, pursuant to [section 6](#DLM430759), the Minister has approved the commencement or commissioning of any statistical survey, or the making of a substantial alteration to an already existing survey, or has waived or relaxed the duty under section 6(1)  in respect of a government department, as the case may be; or
 - (b) that, pursuant to [section 14(d)](#DLM430774), the Minister has approved the collection of information concerning any or all of the matters specified in [section 4](#DLM430756),—
@@ -1139,7 +1167,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 ### 1 General
 
-This is a reprint of the Statistics Act 1975. The reprint incorporates all the amendments to the Act as at 30 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Statistics Act 1975. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1179,6 +1207,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Statistics Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/67-statistics-amendment-act-2012.md) (2012 No 67)
 
 Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md)
 
