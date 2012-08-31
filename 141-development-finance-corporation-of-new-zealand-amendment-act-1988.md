@@ -9,11 +9,23 @@ assent: "1988-09-23"
 
 # Development Finance Corporation of New Zealand Amendment Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/141/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/141/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 August 2012
 
 **Assent:** 23 September 1988
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Development Finance Corporation of New Zealand Amendment Act 1988: repealed, on 31 August 2012, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to amend the [Development Finance Corporation of New Zealand Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/129-development-finance-corporation-of-new-zealand-act-1986.md) and certain other enactments
 
@@ -142,3 +154,19 @@ The principal object of this Act is to remove the prohibition contained in secti
 (6) Subsection [(1)](#DLM136728) of this section is hereby consequentially repealed.
 
 (7) Nothing in subsection [(6)](#DLM136728) of this section limits the effect of subsection [(1)](#DLM136728) of this section in relation to Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (as substituted by section [23(1)](../1987/8-official-information-amendment-act-1987.md#DLM101350) of the [Official Information Amendment Act 1987](../1987/8-official-information-amendment-act-1987.md#DLM101320)) with effect from the 1st day of April 1987.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Development Finance Corporation of New Zealand Amendment Act 1988. The eprint incorporates all the amendments to the Act as at 31 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
