@@ -9,9 +9,9 @@ assent: "1983-11-22"
 
 # Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/38/en/1991-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/38/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1991
+**Version as at:** 31 August 2012
 
 **Assent:** 22 November 1983
 
@@ -21,7 +21,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to grant to New Zealand Synthetic Fuels Corporation Limited the right to discharge plant effluent into natural water at Waitara and to cancel the right to discharge plant effluent at Motunui
 
@@ -188,7 +194,7 @@ For the purposes of the Town and Country Planning Act 1977 and of the district s
 
 ### 1 General
 
-This is a reprint of the Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983. The reprint incorporates all the amendments to the Act as at 1 October 1991, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -228,6 +234,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
 
 Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
