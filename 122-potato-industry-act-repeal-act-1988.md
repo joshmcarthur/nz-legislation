@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Potato Industry Act Repeal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/122-potato-industry-act-repeal-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/122-potato-industry-act-repeal-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/122-potato-industry-act-repeal-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/122/en/1988-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/122-potato-industry-act-repeal-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/122-potato-industry-act-repeal-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/122-potato-industry-act-repeal-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/122/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 1988
+**Version as at:** 31 August 2012
 
 **Assent:** 28 July 1988
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This act is administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Potato Industry Act Repeal Act 1988: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to repeal the Potato Industry Act 1977, and dissolve the New Zealand Potato Board established under it
 
@@ -118,7 +124,7 @@ Upon the dissolution of the Board, all debts owing to it shall become debts owin
 
 ### 1 General
 
-This is a reprint of the Potato Industry Act Repeal Act 1988. The reprint incorporates all the amendments to the Act as at 29 July 1988, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Potato Industry Act Repeal Act 1988. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -158,3 +164,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
