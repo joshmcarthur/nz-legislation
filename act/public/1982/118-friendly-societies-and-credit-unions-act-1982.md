@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 31 August 2012
 
 **Assent:** 1 December 1982
 
@@ -2277,7 +2277,7 @@ Credit Unions Act 1979 s 4 (UK)
 
 (2) Members need have no more than $10 in fully paid-up shares, although a credit union's rules may allow for a deposit of more or less than $10 in fully paid-up shares.
 
-(3) A member of a credit union shall not have or claim any interest in the shares of the credit union exceeding $250,000 or such other amount as the Governor-General may, from time to time, by Order in Council declare.
+(3) *\[Repealed\]*
 
 (4) A member of a credit union who ceases to fulfil the qualifications for admission to membership shall be entitled, subject to subsection (5), to retain his membership unless the rules of the credit union provide otherwise; and in this Act, the term **non-qualifying member**, in relation to a credit union, means a person who remains a member of the credit union by virtue of this subsection:
 
@@ -2287,7 +2287,7 @@ provided that, where the rules of the credit union so provide, a member shall no
 
 (6) Non-qualifying members of a credit union shall be left out of account in determining for any purpose whether a common bond exists between the members of the credit union.
 
-(7) A non-qualifying member of a credit union shall be entitled, except so far as the rules of the credit union may otherwise provide, to purchase shares and, subject to [section 110(6)](#DLM60811), to receive loans.
+(7) A non-qualifying member of a credit union shall be entitled, except so far as the rules of the credit union may otherwise provide, to purchase shares and to receive loans.
 
 (8) Subject to any provision in the rules of a credit union as to voting by a chairman who has a casting vote or to voting by delegates at any conference or meeting relating to credit unions, on every matter which is determined by a vote of members of a credit union every member shall be entitled to vote and shall have 1 vote only.
 
@@ -2297,7 +2297,8 @@ Credit Unions Act 1979 s 5 (UK)
 
 - Section 106(1): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 106(2): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 106(3): amended, on 24 August 2000, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/135-friendly-societies-and-credit-unions-limit-on-shareholdings-order-2000.md) of the Friendly Societies and Credit Unions (Limit on Shareholdings) Order 2000 (SR 2000/135).
+- Section 106(3): repealed, on 31 August 2012, by [section 4(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444313) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 106(7): amended, on 31 August 2012, by [section 4(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444313) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 </details>
 
@@ -2328,46 +2329,55 @@ Credit Unions Act 1979 s 7 (UK)
 
 </details>
 
+<a id="DLM4714643"></a>
+
+#### 107A Credit union may offer credit union securities
+
+(1) A credit union may, if authorised by and in accordance with its rules and trust deed, offer credit union securities to members for subscription.
+
+(2) Credit union securities—
+
+- (a) are transferable only between members; and
+- (b) confer no voting rights upon holders.
+
+(3) In the event of a credit union being wound up, claims for credit union securities must not be paid until all creditors' claims and claims relating to the shares referred to in [section 107](#DLM60804) have been paid.
+
+(4) In the event of a credit union incurring losses that exceed its retained earnings and reserves, the value of the credit union securities must be written down accordingly.
+
+(5) To avoid doubt,—
+
+- (a) an offer of securities under subsection (1) is an offer to the public and subject to the provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (b) credit union securities do not include shares under [section 107](#DLM60804).
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: inserted, on 31 August 2012, by [section 5](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444314) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
 <a id="DLM60806"></a>
 
 #### 108 General prohibition on taking deposits
 
-(1) Subject to [section 109](#DLM60808), a credit union shall not accept a deposit from any person, except by way of subscription for its shares.
+<details><summary>Amendment history</summary>
 
-(2) In this section, the term **deposit** means a sum of money paid on terms—
+- Section 108: repealed, on 31 August 2012, by [section 6](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444316) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
-- (a) under which it will be repaid, with or without interest or at a premium, and either on demand or at a time or in circumstances agreed by or on behalf of the person making the payment and the credit union; and
-- (b) which are not referable to the provision of property or services or to the giving of security.
+</details>
 
-(3) For the purposes of subsection (2)(b), money is paid on terms which are referable to the provision of property or services or to the giving of security only if—
-
-- (a) it is paid by way of advance or part-payment for the sale, hire, or other provision of property or services of any kind and is repayable only in the event that the property or services is or are not in fact sold, hired, or otherwise provided; or
-- (b) it is paid by way of security for payment for the provision of property or services of any kind provided or to be provided by the credit union; or
-- (c) it is paid by way of security for the delivery up or return of any property, whether in a particular state of repair or otherwise.
-
-(4) A deposit taken in contravention of this section shall not affect any civil liability arising in respect of the deposit or the money deposited.
-
-Credit Unions Act 1979 s 8 (UK)
+*\[Repealed\]*
 
 <a id="DLM60808"></a>
 
 #### 109 Power of credit union to borrow money
 
-(1) Except as provided in this Act and notwithstanding anything to the contrary in the rules of a credit union, no credit union shall be entitled to borrow money nor shall any person lend money to any credit union.
+A credit union may borrow money if the borrowing is authorised by, and in accordance with, its rules and trust deed.
 
-(2) Any bank carrying on business in New Zealand may grant, and any credit union may receive, accommodation by way of overdraft in aid of any account established with that bank by that credit union, and that account may be overdrawn accordingly for a term not exceeding 6 months at any one time unless a longer term or an extension of an existing term is authorised in writing by the Registrar.
+<details><summary>Amendment history</summary>
 
-(3) A credit union may also borrow money from another credit union or credit unions or an association of credit unions or, where the common bond for membership of the credit union is membership of a registered friendly society, that friendly society if its rules so provide, for any continuous period not exceeding 1 year at any one time unless a longer term or an extension of an existing term is authorised in writing by the Registrar.
+- Section 109: replaced, on 31 August 2012, by [section 7](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444317) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
-(4) Every credit union which has borrowed (for purposes other than for the provision of assets of a capital nature pursuant to [section 113](#DLM60817)) and not repaid any amount or amounts which at any time exceeds in the aggregate 30% of its paid-up capital or, in the case of an association of credit unions, its deposits, commits an offence against this Act.
-
-(5) A person dealing with a credit union shall not be obliged to satisfy himself or to inquire whether the limit on borrowing by that credit union imposed by subsection (4) has been or is being observed; but if a person who lends money to a credit union or takes security in connection with such a loan has, at the time when the loan is made or the security is given, actual notice of the fact that the limit has been or is being exceeded, the debt or security shall be unenforceable.
-
-(6) Subject to subsection (5), no transaction with a credit union shall be invalid or ineffectual solely by reason of the fact that the limit on borrowing by that credit union imposed by subsection (4) has been or is being exceeded.
-
-(7) Where money borrowed by a credit union is not repaid on written demand on the date on which repayment is due, the credit union shall not make any loans or permit the withdrawal of any shares (or, in the case of an association of credit unions, deposits) until the repayment is made; and every credit union which makes such loans or permits such withdrawals commits an offence against this Act.
-
-Credit Unions Act 1979 s 10 (UK)
+</details>
 
 <a id="DLM60809"></a>
 
@@ -2385,28 +2395,11 @@ Regardless of anything to the contrary in the rules of a credit union, a credit 
 
 #### 110 Credit union may make loans to members
 
-(1) Subject to this section, a credit union may make loans to members for such purposes and upon such security (or without security) and conditions as the rules of the credit union may provide either generally or specifically.
-
-(2) For the purposes of subsection (1), the rules of a credit union may contain provisions fixing the maximum amount by which the indebtedness of a member of the credit union may exceed the total amount of the member's paid-up share capital in the credit union.
-
-(3) The maximum indebtedness of a member in respect of an unsecured loan (whether wholly unsecured or, in the case of a loan which is partly secured and partly unsecured, that part which is unsecured) shall, at the time the loan is made, be an amount not exceeding 5% of the amount shown as the value of the assets of the credit union in the latest statement of financial position of the credit union lodged with the Registrar in accordance with this Act or, where a first statement of financial position has not yet been lodged, an amount which, in the opinion of the committee, fairly represents the value of the assets of the credit union.
-
-(4) The maximum indebtedness of a member in respect of a secured loan shall, at the time the loan is made, be an amount not exceeding 10% of the amount shown as the value of the assets of the credit union in the latest statement of financial position of the credit union lodged with the Registrar in accordance with this Act or, where a first statement of financial position has not yet been lodged, an amount which, in the opinion of the committee, fairly represents the value of the assets of the credit union.
-
-(5) A credit union shall not make a loan jointly to 2 or more members of the credit union if the amount of that loan would exceed an amount that would, if each of those members had applied individually for a loan, be the larger or largest of the amount of the loans which could have been made to any one of those members.
-
-(6) Subject to this section, a credit union shall not make a loan to a non-qualifying member if the making of the loan would cause that member's total liability (including contingent liability) to the credit union, whether as borrower, guarantor, or otherwise, to exceed his total paid up shareholding in the credit union at that time.
-
-(7) The maximum period within which a loan by a credit union must be repaid shall be 10 years in the case of a secured loan and 5 years in the case of an unsecured loan, or such other periods as may from time to time be approved by the Registrar upon application in respect of any particular credit union.
-
-(8) In subsection (1), the term **security** includes the giving of security by way of mortgage, guarantee, or promissory note or notes.
-
-Credit Union Act 1969 s 6 (NSW); Credit Unions Act 1979 s 11 (UK)
+A credit union may make loans to members for such purposes and upon such security (or without security) and conditions as the rules of the credit union may provide either generally or specifically.
 
 <details><summary>Amendment history</summary>
 
-- Section 110(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 110(4): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 110: replaced, on 31 August 2012, by [section 8](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444319) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 </details>
 
@@ -2414,9 +2407,13 @@ Credit Union Act 1969 s 6 (NSW); Credit Unions Act 1979 s 11 (UK)
 
 #### 111 Minister may fix maximum amount of loans to members
 
-(1) Notwithstanding [section 110](#DLM60811), the Minister may from time to time, by notice in the *Gazette*, fix in relation to credit unions generally, or in relation to a particular credit union, or credit unions of a particular class, the maximum amount of any loan, secured or unsecured, made by the credit union to a member, or the total amount that may be outstanding on loans to members.
+<details><summary>Amendment history</summary>
 
-(2) Every credit union that makes a loan in contravention of the terms of any notice given under subsection (1) commits an offence against this Act.
+- Section 111: repealed, on 31 August 2012, by [section 9](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444321) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM60815"></a>
 
@@ -2444,22 +2441,22 @@ Credit Union Act 1969 s 6 (NSW); Credit Unions Act 1979 s 11 (UK)
 
 <a id="DLM60817"></a>
 
-#### 113 Credit union may hold land for limited purposes
+#### 113 Credit union may hold land
 
-(1) A credit union may, in the name of its trustees, for the purpose of conducting its business thereon or therein but, subject to subsection (4), for no other purpose, purchase, hold, take on lease, or otherwise provide—
+(1) A credit union may, in the name of its trustees, if authorised by and in accordance with its rules and trust deed, purchase, hold, take on lease, or otherwise provide—
 
 - (a) any land, and may sell, exchange, mortgage, or lease any such land, and erect, equip, furnish, alter, and maintain, or pull down buildings on it:
 - (b) any building or part of a building, and equip, furnish, alter, and maintain, or pull down any such building.
 
 (2) A credit union shall have power to hold any interest in land so far as is necessary for the purpose of making loans to its members on the security of an interest in land and of enforcing any such security.
 
-(3) Where a credit union acquires an interest in land by the exercise of any right which it has as a creditor or under a security, it shall sell that interest as soon as may be practicable but in any case within 6 months after acquiring the interest or within such further period as may be allowed by the Registrar upon application in any particular case.
+(3) *\[Repealed\]*
 
-(4) Notwithstanding subsection (1), the Minister may authorise a credit union to erect buildings on land held by it to be used otherwise than for the purpose of conducting its business therein if the Minister is satisfied that such authority is necessary to enable the economic use of the land or to provide for the credit union's accommodation requirements in the future.
+(4) *\[Repealed\]*
 
-(5) Every credit union which holds land in contravention of this section commits an offence against this Act.
+(5) *\[Repealed\]*
 
-(6) Notwithstanding subsection (5), where, as at the commencement of this Act, any credit union holds any land or building that, except for this subsection, would otherwise be held in contravention of this section, the Minister may, subject to such conditions as he may impose, authorise the credit union to retain that land or building without thereby committing an offence against this Act.
+(6) *\[Repealed\]*
 
 (7) No purchaser, assignee, mortgagee, or tenant shall be bound to inquire as to the authority for any sale, exchange, mortgage, or lease by the trustees, and the receipt of the trustees shall be a discharge for all money arising from or in connection with the sale, exchange, mortgage, or lease.
 
@@ -2467,20 +2464,28 @@ Credit Union Act 1969 s 6 (NSW); Credit Unions Act 1979 s 11 (UK)
 
 Credit Unions Act 1979 s 12 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 113 heading: amended, on 31 August 2012, by [section 10(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 113(1): amended, on 31 August 2012, by [section 10(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 113(3): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 113(4): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 113(5): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 113(6): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
 <a id="DLM60818"></a>
 
 #### 114 Officers of credit union to give security
 
 (1) Before taking upon himself the execution of his office, every officer of a credit union having the receipt or charge of money shall, notwithstanding any rule of the credit union to the contrary, give security in accordance with subsection (2) for his rendering a just and true account of all sums of money received and paid by him on account of the credit union at such times as its rules appoint, or as the credit union or its trustees or committee require him to do, and for the payment by him of all sums due from him to the credit union.
 
-(2) Where an officer of a credit union is required to give security in accordance with subsection (1), he shall do so—
+(2) If an officer of a credit union is required to give security in accordance with subsection (1), the officer must do so by—
 
-- (a) by becoming bound with at least 1 sufficient surety in such form of bond as may from time to time be prescribed by the Registrar for the purpose; or
-- (b) by giving the security of a guarantee society—
-
-in such sum as the Registrar may from time to time recommend or, in the absence of such a recommendation, as the credit union directs; or
-
-- (c) with the approval of the Registrar and in such sum as he may agree, by including that sum within the risks insured by the policy of insurance required to be in force in respect of the credit union pursuant to [section 133](#DLM60863).
+- (a) becoming bound by 1 or more sureties in such sum as the credit union directs; or
+- (b) giving the security of a guarantee society in such sum as the credit union directs; or
+- (c) including a sum, agreed to by the credit union, within the risks insured by the insurance policy required under [section 133](#DLM60863).
 
 (3) In this section the term **guarantee society** means—
 
@@ -2490,7 +2495,14 @@ in such sum as the Registrar may from time to time recommend or, in the absence 
 
 (4) Where any registered friendly society makes provision by its rules in accordance with [clause 8](#DLM61325) of Schedule 1 for guaranteeing the performance of their duties by officers of the society or its branches and membership of that friendly society is the common bond for the membership of a credit union, then the society may resolve to extend the effect of the guarantee to cover officers of the credit union to the same extent as if they were officers of the society, and it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules as extended.
 
-(5) The Registrar may from time to time, either generally or specifically, review any security or bond given pursuant to this section and may require amendments to the sums secured or conditions applying or both.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 114(2): replaced, on 31 August 2012, by [section 11(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444323) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 114(5): repealed, on 31 August 2012, by [section 11(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444323) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
 
 <a id="DLM60820"></a>
 
@@ -2521,7 +2533,7 @@ The provisions of [section 36](#DLM59858) (which relates to the priority of clai
 
 (1) In this section **surplus funds**, in relation to a credit union, means funds not immediately required for its purposes.
 
-(2) The trustees of a credit union may invest its surplus funds in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(2) The trustees of a credit union may invest its surplus funds if the investment is authorised by, and in accordance with, its rules and trust deed.
 
 (3) The trustees of a credit union may also invest its surplus funds by depositing them with any association of credit unions of which it is a component member pursuant to [section 143](#DLM60887).
 
@@ -2534,7 +2546,7 @@ shall be kept by the credit union on current account with, or otherwise on loan 
 
 (5) Nothing in this section shall prevent a credit union from making a temporary loan to another credit union pursuant to [section 109](#DLM60808):
 
-provided that no association of credit unions shall lend money to another association without the prior approval of the Registrar.
+provided that no association of credit unions shall lend money to another association unless authorised by the rules of the credit union.
 
 (6) The provisions of [section 49](#DLM59884) (which relate to the duties of trustees in relation to investments) shall, as far as they are applicable and with any necessary modification, apply in respect of the trustees of a credit union as if they were the trustees of a society registered under [Part 2](#DLM59827).
 
@@ -2547,6 +2559,93 @@ Credit Unions Act 1979 s 13 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 117(2): substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 117(2): amended, on 31 August 2012, by [section 12(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444324) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 117(5) proviso: amended, on 31 August 2012, by [section 12(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444324) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
+### Distribution to members
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 13](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444300) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
+<a id="DLM4714624"></a>
+
+#### 117A Meaning of distribution
+
+(1) In [sections 117B to 117D](#DLM4714625), unless the context otherwise requires, **distribution**, in relation to a distribution by a credit union to a member, means—
+
+- (a) the direct or indirect transfer of money or property to or for the benefit of the member; or
+- (b) the incurring of a debt to or for the benefit of the member.
+
+(2) For the purposes of subsection (1),—
+
+- (a) the distribution must relate to credit union securities held by the member to whom the distribution is being made; and
+- (b) a transfer may be made, or a debt incurred, by means of a purchase of property, the redemption or other acquisition of credit union securities or shares, a distribution of indebtedness, or by some other means.
+
+1993 No 105 [s 2](../1993/105-companies-act-1993.md#DLM319576)
+
+<details><summary>Amendment history</summary>
+
+- Section 117A: inserted, on 31 August 2012, by [section 13](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444300) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
+<a id="DLM4714625"></a>
+
+#### 117B Distribution must be authorised
+
+A distribution must be authorised in writing by the committee, or committee of management, as the case may be, of the credit union.
+
+2008 No 1 [s 40](../2008/1-limited-partnerships-act-2008.md#DLM1139189)
+
+<details><summary>Amendment history</summary>
+
+- Section 117B: inserted, on 31 August 2012, by [section 13](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444300) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
+<a id="DLM4714626"></a>
+
+#### 117C Distribution must not be authorised unless credit union solvent
+
+The committee, or committee of management, as the case may be, of the credit union must not authorise a distribution unless the committee is satisfied on reasonable grounds that, immediately after the distribution is made, the credit union will be solvent.
+
+2008 No 1 [s 41](../2008/1-limited-partnerships-act-2008.md#DLM1139190)
+
+<details><summary>Amendment history</summary>
+
+- Section 117C: inserted, on 31 August 2012, by [section 13](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444300) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
+
+<a id="DLM4714627"></a>
+
+#### 117D Solvency test
+
+(1) A credit union is solvent for the purposes of the payment of a distribution if—
+
+- (a) the credit union is able to pay its debts as they become due in the normal course of business; and
+- (b) the value of the credit union’s assets is greater than its liabilities, including its contingent liabilities.
+
+(2) In determining whether the value of the credit union’s assets is greater than its liabilities, the committee, or committee of management, as the case may be, of the credit union—
+
+- (a) must have regard to all circumstances that the committee knows or ought to know affect, or may affect, the value of the credit union’s assets and the value of its liabilities, including its contingent liabilities; and
+- (b) may rely on valuations of assets or estimates of liabilities that are reasonable in the circumstances.
+
+(3) In determining, for the purposes of this section, the value of a contingent liability, account may be taken of—
+
+- (a) the likelihood of the contingency occurring; and
+- (b) any claim that the credit union is entitled to make and can reasonably expect to be met to reduce or extinguish a contingent liability.
+
+2008 No 1 [s 42](../2008/1-limited-partnerships-act-2008.md#DLM1139191)
+
+<details><summary>Amendment history</summary>
+
+- Section 117D: inserted, on 31 August 2012, by [section 13](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444300) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 </details>
 
@@ -2569,30 +2668,13 @@ For the purposes of this Part, the following provisions shall, as far as they ar
 
 #### 119 Credit union to maintain general reserves
 
-(1) In this section—
-
-**gross earnings** means the gross income received by a credit union from interest on loans and investments made or rent from land held
-
-**total assets** means the amount shown as the value of the assets of a credit union in the latest statement of financial position of the credit union lodged with the Registrar in accordance with this Part.
-
-(2) Every credit union shall out of its profits, from year to year, establish and maintain a general reserve which shall not be distributed until the credit union is being wound up or is dissolved, but may be applied for the following purposes:
-
-- (a) to offset realised losses arising from loans made by the credit union to members:
-- (b) to such persons of such amounts in such special circumstances as the Registrar, on application, may approve.
-
-(3) The general reserve shall be established and maintained as follows:
-
-- (a) at the end of the credit union's first financial year and then each year, an amount equivalent to 10% of the gross earnings of the credit union shall be transferred to the general reserve until the reserve reaches an amount equivalent to 7.5% of the total assets of the credit union:
-- (b) during the financial year immediately following the year that the reserve reached 7.5% of the total assets of the credit union and then each year, the amount to be transferred to the general reserve may be reduced to an amount equivalent to 5% of the gross earnings of the credit union until the reserve reaches an amount equivalent to at least 10% of the total assets of the credit union:
-- (c) after the general reserve reaches an amount equivalent to 10% of the total assets of the credit union, the amount to be transferred to the general reserve in each subsequent financial year shall be 10% of the gross earnings or such lesser amount as may be necessary to maintain the general reserve at at least the amount equivalent to 10% of the total assets.
-
-(4) Where a credit union has been trading or carrying on business for at least 4 years from the date of its registration and its total assets exceed $500,000 then, in respect of each financial year that the total assets exceed that amount, the amount to be transferred to the general reserve may be reduced to 5% of the gross earnings or such lesser amount as may be necessary to maintain the general reserve at at least the amount equivalent to 5% of the total assets.
-
 <details><summary>Amendment history</summary>
 
-- Section 119(1) **total assets**: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 119: repealed, on 31 August 2012, by [section 14](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444325) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60834"></a>
 
@@ -2910,24 +2992,28 @@ Credit Unions Act 1979 s 15 (UK)
 
 (1) Subject to this section, a credit union, or any 2 or more credit unions, or any association of credit unions on behalf of its constituent members may enter into arrangements with a person carrying on the business of insurance, for the purpose of making funds available—
 
-- (a) to assist any credit union that is a party to the arrangements and which, in the opinion of the Registrar, is in financial difficulties:
+- (a) to assist any credit union that is a party to the arrangements and which is in financial difficulties:
 - (b) to meet losses incurred by members of a credit union which is a party to the arrangements.
 
 (2) Any 2 or more credit unions together or any association of credit unions on behalf of its constituent members may enter into any other kind of arrangements for the purposes specified in subsection (1).
 
-(3) Subject to this section and notwithstanding anything to the contrary in this Act or a credit union's or association's rules, a credit union or association shall have power to make contributions, whether by instalments or not, under arrangements made in accordance with this section, but subject in all cases to the approval of the Registrar.
+(3) Subject to this section and notwithstanding anything to the contrary in this Act or a credit union's or association's rules, a credit union or association shall have power to make contributions, whether by instalments or not, under arrangements made in accordance with this section.
 
 (4) Arrangements under this section may provide for the vesting of a fund in trustees appointed under the arrangements.
 
-(5) Arrangements under this section may provide for the incorporation of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and a credit union or association shall have power to subscribe for or purchase shares in, or deposit money with, any company so incorporated whether by instalments or not, but subject in all cases to the approval of the Registrar.
+(5) Arrangements under this section may provide for the incorporation of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and a credit union or association shall have power to subscribe for or purchase shares in, or deposit money with, any company so incorporated whether by instalments or not.
 
-(6) Arrangements under this section shall not come into force, and no contribution, subscription, or deposit shall be made thereunder by a credit union or association, until the arrangements have been approved by the Registrar; and the Registrar shall not approve arrangements under this section unless they provide that any variation of their terms shall also require the approval of the Registrar.
+(6) *\[Repealed\]*
 
 Credit Unions Act 1979 s 16 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 134(1)(a): amended, on 31 August 2012, by [section 15(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 134(3): amended, on 31 August 2012, by [section 15(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 134(5): amended, on 31 August 2012, by [section 15(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 134(5): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 134(6): repealed, on 31 August 2012, by [section 15(4)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 </details>
 
@@ -3093,8 +3179,14 @@ Where a credit union is wound up pursuant to [section 138](#DLM60874), the liabi
 - (a) no person who ceased to be a member not less than 1 year before the beginning of the winding up shall be liable to contribute:
 - (b) no person shall be liable to contribute in respect of any debt or liability contracted after he ceased to be a member:
 - (c) no person who is not a member shall be liable to contribute unless it appears to the court that the contributions of the existing members are insufficient to satisfy the just demands on the credit union:
-- (d) no contribution shall be required from any person exceeding the amount, if any, unpaid on the shares in respect of which he is liable as a past or present member, together with any fees or charges or levies payable as such by a member to the credit union as specified in the rules and any money owing by the member to the credit union:
+- (d) no contribution shall be required from any person exceeding the amount, if any, unpaid on the shares and the credit union securities referred to in [section 107A](#DLM4714643) in respect of which he is liable as a past or present member, together with any fees or charges or levies payable as such by a member to the credit union as specified in the rules and any money owing by the member to the credit union:
 - (e) in the case of a withdrawable share which has been withdrawn, a person shall be taken to have ceased to be a member in respect of that share as from the date of the notice or application for withdrawal.
+
+<details><summary>Amendment history</summary>
+
+- Section 141(d): amended, on 31 August 2012, by [section 16](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444327) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
 
 ### Nomination of shares
 
@@ -3195,7 +3287,13 @@ the Registrar shall issue to that association an acknowledgment of registration 
 - (b) so much of [section 104(1)](#DLM60294) as relates to [section 12](#DLM59830) (except subsection (6)), [section 17](#DLM59835), and [section 23(3) and (4)](#DLM59842):
 - (c) [section 104(1)(a), (b), and (c), and (2)](#DLM60294):
 - (d) [section 106](#DLM60298) (except subsection (8)), and [sections 107](#DLM60804) and [108](#DLM60806):
-- (e) [section 119](#DLM60828), [section 124](#DLM60844), and [section 142](#DLM60885).
+- (e) [sections 124](#DLM60844) and [142](#DLM60885).
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3)(e): replaced, on 31 August 2012, by [section 17](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444328) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
+</details>
 
 <a id="DLM60893"></a>
 
@@ -3738,7 +3836,7 @@ Every application, investigation, proceeding, action, or other matter concerning
 
 ### 1 General
 
-This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3750,7 +3848,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3778,6 +3876,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this eprint (most recent first)
+
+[Friendly Societies and Credit Unions Amendment Act 2012](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444306) (2012 No 64)
 
 Auditor Regulation Act 2011 (2011 No 21): [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525)
 
@@ -3808,8 +3908,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 Crimes Amendment Act 2003 (2003 No 39): [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-[Friendly Societies and Credit Unions (Limit on Shareholdings) Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/135-friendly-societies-and-credit-unions-limit-on-shareholdings-order-2000.md) (SR 2000/135)
 
 Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
