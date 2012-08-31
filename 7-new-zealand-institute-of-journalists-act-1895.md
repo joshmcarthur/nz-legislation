@@ -9,9 +9,21 @@ assent: "1895-08-20"
 
 # New Zealand Institute of Journalists Act 1895
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/7/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 August 2012
 
 **Assent:** 20 August 1895
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Institute of Journalists Act 1895: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to provide for the Incorporation of the New Zealand Institute of Journalists.
 
@@ -19,9 +31,9 @@ An Act to provide for the Incorporation of the New Zealand Institute of Journali
 
 ## Preamble
 
-WHEREAS certain persons in the Colony of New Zealand have formed themselves into an association, under the name of **The New Zealand Institute of Journalists,** for the purpose of—
+Whereas certain persons in the Colony of New Zealand have formed themselves into an association, under the name of **The New Zealand Institute of Journalists**, for the purpose of—
 
-- (a) Devising measures for testing the qualifications of candidates for admission to professional membership of the Institute by examination in theory and in practice, or by any other actual and practical tests;
+- (a) devising measures for testing the qualifications of candidates for admission to professional membership of the Institute by examination in theory and in practice, or by any other actual and practical tests;
 - (b) the promotion of whatever may tend to the elevation of the status and the improvement of the qualifications of all members of the journalistic profession;
 - (c) the ascertainment of the law and practice relating to all things connected with the journalistic profession, and the exercise of supervision over its members when engaged in professional duties;
 - (d) the collection, collation, and publication of information of service or interest to members of the journalistic profession;
@@ -32,15 +44,13 @@ WHEREAS certain persons in the Colony of New Zealand have formed themselves into
 - (i) securing the advancement of journalism in all its branches, and obtaining for journalists formal and definite professional standing;
 - (j) the promotion by all reasonable means of the interests of journalists and journalism:
 
-And whereas it is expedient to incorporate the association, and to give to the same such powers as are hereinafter conferred:
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+and whereas it is expedient to incorporate the association, and to give to the same such powers as are hereinafter conferred:
 
 <a id="DLM134215"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The New Zealand Institute of Journalists Act 1895.
+The Short Title of this Act is the New Zealand Institute of Journalists Act 1895.
 
 <a id="DLM134216"></a>
 
@@ -60,13 +70,13 @@ The New Zealand Institute of Journalists, under the said name, shall have perpet
 
 The said Institute may at all times hereafter purchase, acquire, hold, possess, and enjoy, for any estate or term of years whatever, any real or personal estate of any nature or kind whatsoever; and may sell, convey, demise, exchange, mortgage, and dispose of such real or personal estate or any part thereof:
 
-Provided that the real estate to be so acquired shall not exceed a total area of ten acres.
+provided that the real estate to be so acquired shall not exceed a total area of 10 acres.
 
 <a id="DLM134219"></a>
 
 #### 5 Council and officers
 
-The affairs of the Institute shall be managed by a Council, consisting of President, three Vice-Presidents, Chairmen of branches, and such number of members as may be provided by the by-laws, which shall also determine the manner of election and the term of office of all officers and members of Council.
+The affairs of the Institute shall be managed by a Council, consisting of President, 3 Vice-Presidents, Chairmen of branches, and such number of members as may be provided by the by-laws, which shall also determine the manner of election and the term of office of all officers and members of Council.
 
 <a id="DLM134220"></a>
 
@@ -99,3 +109,19 @@ The said Institute may, from time to time, make all such rules, regulations, and
 #### 10 Any rule, regulation, or by-law may be declared invalid by the Governor in Council
 
 Every rule, regulation, or by-law made hereunder may be at any time declared invalid by the Governor in Council.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Institute of Journalists Act 1895. The eprint incorporates all the amendments to the Act as at 31 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
