@@ -9,9 +9,9 @@ assent: "1992-04-08"
 
 # Private Savings Banks (Transfer of Undertakings) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/21/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/21/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 31 August 2012
 
 **Assent:** 8 April 1992
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Private Savings Banks (Transfer of Undertakings) Act 1992: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to—
 
@@ -403,7 +409,7 @@ For the purposes of [section 4(1)](../1971/28-unclaimed-money-act-1971.md#DLM398
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366188) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Schedule 2: amended, on 1 August 2008, by [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -433,7 +439,7 @@ For the purposes of [section 4(1)](../1971/28-unclaimed-money-act-1971.md#DLM398
 
 ### 1 General
 
-This is a reprint of the Private Savings Banks (Transfer of Undertakings) Act 1992. The reprint incorporates all the amendments to the Act as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Private Savings Banks (Transfer of Undertakings) Act 1992. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -473,6 +479,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851)
 
