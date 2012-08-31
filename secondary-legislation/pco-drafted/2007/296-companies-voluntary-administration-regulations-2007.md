@@ -10,9 +10,9 @@ gazetted: "2007-09-27"
 
 # Companies (Voluntary Administration) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/296/en/2008-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/296/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2008
+**Version as at:** 31 August 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Companies (Voluntary Administration) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 395(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323281) of the Companies Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -252,11 +252,17 @@ A member of the creditors' committee may be removed by a resolution carried at a
 | --- |
 | \[*Name of company in administration*\]<br>I \[*name and address of deed administrator*\], as administrator of the deed of company arrangement executed on \[*date of execution of deed*\] certify that the deed has been performed. |
 
-(3) The deed automatically terminates under [section 239ADC(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321613) of the Companies Act 1993 when the deed administrator executes the notice.
+(3) The deed automatically terminates under [section 239ADC(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321613) of the Companies Act 1993 when the deed administrator executes the notice.
 
 (4) The deed administrator must lodge the deed with the Registrar of Companies within 20 working days after execution.
 
 (5) Nothing in this clause affects the deed administrator's obligations under [section 239ACZ](../../../act/public/1993/105-companies-act-1993.md#DLM321609) or [239ADT](../../../act/public/1993/105-companies-act-1993.md#DLM321632) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16(3): amended, on 31 August 2012, by [section 12(2)](../../../act/public/2012/60-companies-amendment-act-no-2-2012.md#DLM4443918) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM973478"></a>
 
@@ -271,9 +277,16 @@ A member of the creditors' committee may be removed by a resolution carried at a
   - (ii) any financial statements that the deed administrator thinks fit; and
   - (iii) a statement that—
     - (A) the deed administrator does not think it practicable or desirable to carry on the business of the company or to continue this deed; and
-    - (B) a resolution by the creditors that the company cease to carry on business or to terminate the deed has the effect of automatically terminating the deed under [section 239ADC(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321613) of the Companies Act 1993.
+    - (B) a resolution by the creditors that the company cease to carry on business or to terminate the deed has the effect of automatically terminating the deed under [section 239ADC(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321613) of the Companies Act 1993.
 
-(2) If the creditors at the meeting referred to in subclause (1) resolve either that the company cease to carry on business or that this deed terminate, this deed is automatically terminated under [section 239ADC(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321613) of the Companies Act 1993.
+(2) If the creditors at the meeting referred to in subclause (1) resolve either that the company cease to carry on business or that this deed terminate, this deed is automatically terminated under [section 239ADC(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321613) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17(1)(c)(iii)(B): amended, on 31 August 2012, by [section 12(3)](../../../act/public/2012/60-companies-amendment-act-no-2-2012.md#DLM4443918) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Schedule 1 clause 17(2): amended, on 31 August 2012, by [section 12(4)](../../../act/public/2012/60-companies-amendment-act-no-2-2012.md#DLM4443918) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM973479"></a>
 
@@ -337,25 +350,13 @@ Company number:
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1299100"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 November 2007. They do 2 things: first, they prescribe the provisions that are deemed to be contained in a deed of company arrangement; and second, prescribe a form for the administrator's 6-monthly accounts.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-Date of notification in *Gazette*: 27 September 2007.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Companies (Voluntary Administration) Regulations 2007. The reprint incorporates all the amendments to the Companies (Voluntary Administration) Regulations 2007 as at 1 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies (Voluntary Administration) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -365,7 +366,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -393,3 +394,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Companies Amendment Act (No 2) 2012 (2012 No 60): [section 12](../../../act/public/2012/60-companies-amendment-act-no-2-2012.md#DLM4443918)
