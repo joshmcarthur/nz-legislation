@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 31 August 2012
 
 **Assent:** 19 December 1989
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for the management of the radio frequency spectrum
 
@@ -1332,18 +1332,23 @@ is a transmission by the rightholder.
 
 #### 57 Modification or cancellation of spectrum licence by rightholder alone
 
-(1) Where a spectrum licence provides that the spectrum licence may be modified or cancelled by the rightholder alone and the rightholder wishes to modify any matter specified on the rightholder's spectrum licence or cancel the rightholder's spectrum licence, the rightholder may present to the Registrar for the purposes of registration a notice in the prescribed form.
+(1) Where a spectrum licence provides that the spectrum licence may be modified or cancelled by the rightholder alone and the rightholder wishes to modify any matter specified on the rightholder's spectrum licence or cancel the rightholder's spectrum licence, the rightholder may send to the Registrar, by electronic or other means and for the purposes of registration, a notice in the prescribed form.
 
-(2) Every notice presented under subsection (1) must be accompanied by a statutory declaration from or on behalf of the rightholder that the manager who has the management rights in relation to the frequency band or frequency bands within which it is permitted to transmit under the spectrum licence has been served with a copy of the notice.
+(2) *\[Repealed\]*
 
 (3) The notice must specify—
 
 - (a) the modification to the spectrum licence; and
 - (b) the date from which the modification or cancellation is to apply.
 
+(4) As soon as practicable after receiving a notice under subsection (1), the Registrar must ensure that the details specified in the notice are sent, by electronic or other means, to the manager who has the management rights in relation to the frequency band or frequency bands within which it is permitted to transmit under the spectrum licence.
+
 <details><summary>Amendment history</summary>
 
 - Section 57: substituted, on 12 October 2001, by [section 25](../2000/8-radiocommunications-amendment-act-2000.md#DLM54168) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 57(1): amended, on 31 August 2012, by [section 4(1)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444407) of the Radiocommunications Amendment Act 2012 (2012 No 65).
+- Section 57(2): repealed, on 31 August 2012, by [section 4(2)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444407) of the Radiocommunications Amendment Act 2012 (2012 No 65).
+- Section 57(4): inserted, on 31 August 2012, by [section 4(3)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444407) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 
 </details>
 
@@ -1351,18 +1356,23 @@ is a transmission by the rightholder.
 
 #### 57A Modification or cancellation of spectrum licence by manager alone
 
-(1) If a spectrum licence provides that the spectrum licence may be modified or cancelled by the manager alone and the manager in relation to that spectrum licence wishes to modify any matter specified on the spectrum licence or cancel the rightholder's spectrum licence, the manager may present to the Registrar for the purposes of registration a notice in the prescribed form.
+(1) If a spectrum licence provides that the spectrum licence may be modified or cancelled by the manager alone and the manager in relation to that spectrum licence wishes to modify any matter specified on the spectrum licence or cancel the rightholder's spectrum licence, the manager may send to the Registrar, by electronic or other means and for the purposes of registration, a notice in the prescribed form.
 
-(2) Every notice presented under subsection (1) must be accompanied by a statutory declaration from or on behalf of the manager that the rightholder in relation to that spectrum licence has been served with a copy of the notice.
+(2) *\[Repealed\]*
 
 (3) The notice must specify—
 
 - (a) the modification to the licence; and
 - (b) the date from which the modification or cancellation is to apply.
 
+(4) As soon as practicable after receiving a notice under subsection (1), the Registrar must ensure that the details specified in the notice are sent, by electronic or other means, to the rightholder.
+
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 12 October 2001, by [section 25](../2000/8-radiocommunications-amendment-act-2000.md#DLM54168) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 57A(1): amended, on 31 August 2012, by [section 5(1)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444408) of the Radiocommunications Amendment Act 2012 (2012 No 65).
+- Section 57A(2): repealed, on 31 August 2012, by [section 5(2)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444408) of the Radiocommunications Amendment Act 2012 (2012 No 65).
+- Section 57A(4): inserted, on 31 August 2012, by [section 5(3)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444408) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 
 </details>
 
@@ -3068,14 +3078,16 @@ United Nations Convention on the Law of the Sea, art 109
 (3) If a rightholder does not pay any fee relating to a spectrum licence in accordance with regulations made under this Act in full within 6 months of the date the fee is due,—
 
 - (a) the manager of the management rights to which the spectrum licence relates is jointly and severally liable with the rightholder for payment of the unpaid fees; and
-- (b) regardless of whether or not the spectrum licence may be cancelled by the manager alone, and independently of any right of the manager to cancel the licence in accordance with [section 57A](#DLM196965) or [57B](#DLM196967), the manager may cancel the licence to which the unpaid fees relate by presenting to the Registrar for the purposes of registration a notice in the prescribed form.
+- (b) regardless of whether or not the spectrum licence may be cancelled by the manager alone, and independently of any right of the manager to cancel the licence in accordance with [section 57A](#DLM196965) or [57B](#DLM196967), the manager may cancel the licence to which the unpaid fees relate by sending to the Registrar, by electronic or other means and for the purposes of registration, a notice in the prescribed form.
 
-(4) Every notice presented under subsection (3) must be accompanied by a statutory declaration from or on behalf of the manager that the rightholder has been served with a copy of the notice in relation to the spectrum licence.
+(4) *\[Repealed\]*
 
 (5) The notice must specify—
 
 - (a) that the spectrum licence is cancelled; and
 - (b) the date from which the cancellation is to apply.
+
+(6) As soon as practicable after receiving a notice under subsection (3)(b), the Registrar must ensure that the details specified in the notice are sent, by electronic or other means, to the rightholder.
 
 <details><summary>Amendment history</summary>
 
@@ -3083,8 +3095,10 @@ United Nations Convention on the Law of the Sea, art 109
 - Section 136(1): amended, on 12 October 2001, by [section 49(2)(a)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54336) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 136(2): amended, on 12 October 2001, by [section 49(2)(b)](../2000/8-radiocommunications-amendment-act-2000.md#DLM54336) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 136(3): added, on 31 October 2006, by [section 32](../2006/54-radiocommunications-amendment-act-2006.md#DLM385291) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 136(4): added, on 31 October 2006, by [section 32](../2006/54-radiocommunications-amendment-act-2006.md#DLM385291) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 136(3)(b): amended, on 31 August 2012, by [section 6(1)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444409) of the Radiocommunications Amendment Act 2012 (2012 No 65).
+- Section 136(4): repealed, on 31 August 2012, by [section 6(2)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444409) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 136(5): added, on 31 October 2006, by [section 32](../2006/54-radiocommunications-amendment-act-2006.md#DLM385291) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 136(6): inserted, on 31 August 2012, by [section 6(3)](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444409) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 
 </details>
 
@@ -4487,7 +4501,7 @@ If, before the commencement of this Act, a rightholder has given notice in accor
 
 ### 1 General
 
-This is a reprint of the Radiocommunications Act 1989. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radiocommunications Act 1989. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4527,6 +4541,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Radiocommunications Amendment Act 2012](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444400) (2012 No 65)
 
 [Radiocommunications Amendment Act 2010](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043700) (2010 No 80)
 
