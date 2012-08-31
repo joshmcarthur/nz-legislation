@@ -9,11 +9,23 @@ assent: "1885-09-22"
 
 # District Railways Purchasing Act 1885
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1885/52-district-railways-purchasing-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/52-district-railways-purchasing-act-1885.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1885/52-district-railways-purchasing-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1885/52-district-railways-purchasing-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/52-district-railways-purchasing-act-1885.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1885/52-district-railways-purchasing-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/52/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 August 2012
 
 **Assent:** 22 September 1885
 
-An Act to authorize Her Majesty to purchase certain Railways within the Dominion constructed under the District Railways Acts and the Railways Construction and Land Acts.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- District Railways Purchasing Act 1885: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
+
+An Act to authorize Her Majesty to purchase certain railways within the Dominion constructed under the District Railways Acts and the Railways Construction and Land Acts.
 
 <details><summary>Amendment history</summary>
 
@@ -25,17 +37,15 @@ An Act to authorize Her Majesty to purchase certain Railways within the Dominion
 
 ## Preamble
 
-WHEREAS on the thirtieth day of October, one thousand eight hundred and eighty-four, the House of Representatives resolved, “That the Government be requested to come to the best arrangements they can with the district railway companies with a view to the acquisition of the lines by the colony; such arrangements to be subject to the ratification of Parliament:”
+Whereas on 30 October 1884, the House of Representatives resolved, “That the Government be requested to come to the best arrangements they can with the district railway companies with a view to the acquisition of the lines by the colony; such arrangements to be subject to the ratification of Parliament:”
 
-And whereas the companies owners of the railways mentioned in the Schedule to this Act are desirous of selling their railways to the Government of New Zealand: And whereas it is expedient that the Governor should be empowered on behalf of Her Majesty to purchase the said railways in the manner provided by this Act, and on the terms contained in a certain provisional agreement and certain draft agreements setting forth the proposed conditions of sale and purchase, copies whereof have been presented to Parliament in its present session, and are included in a Parliamentary Paper lettered 1885, D No 5B.
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+And whereas the companies owners of the railways mentioned in the [Schedule](#DLM133403) are desirous of selling their railways to the Government of New Zealand: And whereas it is expedient that the Governor should be empowered on behalf of Her Majesty to purchase the said railways in the manner provided by this Act, and on the terms contained in a certain provisional agreement and certain draft agreements setting forth the proposed conditions of sale and purchase, copies whereof have been presented to Parliament in its present session, and are included in a Parliamentary Paper lettered 1885, D No 5B.
 
 <a id="DLM133052"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The District Railways Purchasing Act 1885.
+The Short Title of this Act is the District Railways Purchasing Act 1885.
 
 <a id="DLM133053"></a>
 
@@ -43,29 +53,29 @@ The Short Title of this Act is The District Railways Purchasing Act 1885.
 
 In this Act, if not inconsistent with the context,—
 
-**The District Railways Acts** means The District Railways Act 1877, together with all Acts passed in amendment thereof
+**the District Railways Acts** means the District Railways Act 1877, together with all Acts passed in amendment thereof
 
-**The Railways Construction and Land Acts** means The Railways Construction and Land Act 1881, together with all Acts passed in amendment thereof
+**the Railways Construction and Land Acts** means the Railways Construction and Land Act 1881, together with all Acts passed in amendment thereof
 
-**The said Acts** means the District Railways Acts and the Railways Construction and Land Acts as herein defined
+**the said Acts** means the District Railways Acts and the Railways Construction and Land Acts as herein defined
 
 **Railway** means a railway constructed under any of the said Acts, and includes the land upon which the railway is constructed, and any land or interest therein taken, purchased, agreed to be purchased, or acquired and used for the purposes of the railway, and all buildings and erections of every kind thereon, or used therewith, and all permanent works and buildings, rolling-stock, machinery, and plant of every kind used for the purposes of or in connection with such railway
 
-**Railway district** means a railway district declared to be such under any of the said Acts
+**railway district** means a railway district declared to be such under any of the said Acts
 
-**Company** means a company as defined by The District Railways Act 1877, being the owner of any railway mentioned in the Schedule hereto, and includes the Official Liquidator of any such company.
+**Company** means a company as defined by rhe District Railways Act 1877, being the owner of any railway mentioned in the [Schedule](#DLM133403) hereto, and includes the Official Liquidator of any such company.
 
 <a id="DLM133066"></a>
 
 #### 3 Governor may purchase district railways in terms of provisional agreements
 
-The Governor, in the name, and on behalf of Her Majesty the Queen, may enter into a contract with any company to purchase the railway of any such company, such railway being named in the [Schedule](#DLM133403) of this Act , upon the terms and conditions of the provisional agreement or draft agreements above mentioned.
+The Governor, in the name, and on behalf of Her Majesty the Queen, may enter into a contract with any company to purchase the railway of any such company, such railway being named in the [Schedule](#DLM133403) , upon the terms and conditions of the provisional agreement or draft agreements above mentioned.
 
 <a id="DLM133067"></a>
 
 #### 4 And may issue debenture bonds for amount of purchase money
 
-The Governor in Council may authorize the Minister of Finance from time to time to issue to the company, or the holders of the bonds of the company, debenture bonds for any sum not exceeding the total sum agreed to be paid, in terms of any contract entered into under the authority of the last-preceding section; or may authorize any one or more persons, either within or beyond the dominion, to be agents for the issue of such debenture bonds.
+The Governor in Council may authorize the Minister of Finance from time to time to issue to the company, or the holders of the bonds of the company, debenture bonds for any sum not exceeding the total sum agreed to be paid, in terms of any contract entered into under the authority of the last-preceding section; or may authorize any 1 or more persons, either within or beyond the dominion, to be agents for the issue of such debenture bonds.
 
 <details><summary>Amendment history</summary>
 
@@ -80,11 +90,11 @@ The Governor in Council may authorize the Minister of Finance from time to time 
 
 Every such debenture bond—
 
-(1) Shall be for a sum of not less than two hundred dollars, and shall bear interest at a rate not exceeding eight dollars per centum per annum;
+(1) Shall be for a sum of not less than $200, and shall bear interest at a rate not exceeding $8 per centum per annum;
 
-(2) Shall be payable at a date of not more than twenty years from the date of the issue thereof;
+(2) Shall be payable at a date of not more than 20 years from the date of the issue thereof;
 
-(3) Shall be numbered consecutively, so that no two bonds shall at any time bear the same number;
+(3) Shall be numbered consecutively, so that no 2 bonds shall at any time bear the same number;
 
 (4) Shall be payable, both as to principal and interest, at a place, within or without the dominion, named in the bond;
 
@@ -92,7 +102,7 @@ Every such debenture bond—
 
 <details><summary>Amendment history</summary>
 
-- The references to “two hundred dollars”, and “eight dollars” were substituted, as from 10 July 1967, for references to “one hundred pounds” and “four pounds” respectively, pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) and [(2)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The references to “two hundred dollars”, and “eight dollars” were substituted, as from 10 July 1967, for references to “one hundred pounds” and “four pounds” respectively, pursuant to [section 7(1) and (2)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 - The reference to “dominion” was substituted, as from 26 September 1907, for a reference to “colony” by proclamation. *See* Gazette 1907, p 2837.
 
 </details>
@@ -105,7 +115,7 @@ All such debenture bonds and the interest thereon shall be a charge upon and sha
 
 <details><summary>Amendment history</summary>
 
-- The words “Consolidated Revenue Account” were substituted for the words “Consolidated Fund”, as from 1 April 1964, pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46). Those words were in turn substituted, as from 1 April 1978, by the words “Consolidated Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). Those words were in turn substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- The words “Consolidated Revenue Account” were substituted for the words “Consolidated Fund”, as from 1 April 1964, pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46). Those words were in turn substituted, as from 1 April 1978, by the words “Consolidated Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). Those words were in turn substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -126,7 +136,7 @@ The Minister of Finance may, without further appropriation, pay out of the Crown
 
 #### 8 Minister of Finance to prepare annual account of receipts and payments on account of each railway
 
-Within six months after the thirty-first day of March in the year one thousand eight hundred and eighty-six, and within the same period in each succeeding year for nineteen years thereafter, the Minister of Finance shall cause an account to be prepared in respect of each railway constructed under the District Railways Acts and purchased under this Act, so far as the same is from time to time open for traffic, setting forth the total receipts and expenditure from and on account of the same during such year, including in such expenditure the cost of working and maintaining the railway and the annual interest payable, on the debenture bonds issued for the purchase of the same, and showing the deficiency, if any, of the receipts to meet such expenditure; and in case any such deficiency shall appear therein, the Minister of Finance shall send such account, when certified by the Controller and Auditor-General, to the Property-Tax Commissioner.
+Within 6 months after 31 March in the year 1886, and within the same period in each succeeding year for 19 years thereafter, the Minister of Finance shall cause an account to be prepared in respect of each railway constructed under the District Railways Acts and purchased under this Act, so far as the same is from time to time open for traffic, setting forth the total receipts and expenditure from and on account of the same during such year, including in such expenditure the cost of working and maintaining the railway and the annual interest payable, on the debenture bonds issued for the purchase of the same, and showing the deficiency, if any, of the receipts to meet such expenditure; and in case any such deficiency shall appear therein, the Minister of Finance shall send such account, when certified by the Controller and Auditor-General, to the Property-Tax Commissioner.
 
 <details><summary>Amendment history</summary>
 
@@ -139,11 +149,11 @@ Within six months after the thirty-first day of March in the year one thousand e
 
 #### 9 Property-Tax Commissioner to raise rate on railway district
 
-It shall be the duty of the Property-Tax Commissioner forthwith, upon the receipt of such account, to raise, by means of rates upon all rateable property within the railway district within which such railway lies, a sum equal to one-half of the amount of such deficiency, together with the amount of the estimated cost of making and collecting such rate: Provided that the amount so to be raised shall not in any case exceed two per centum on the amount of the debenture bonds issued for the purchase of such railway: And provided, further, that it shall not be incumbent on the Property-Tax Commissioner to collect rates of less than twenty cents in amount.
+It shall be the duty of the Property-Tax Commissioner forthwith, upon the receipt of such account, to raise, by means of rates upon all rateable property within the railway district within which such railway lies, a sum equal to one-half of the amount of such deficiency, together with the amount of the estimated cost of making and collecting such rate: Provided that the amount so to be raised shall not in any case exceed 2 per centum on the amount of the debenture bonds issued for the purchase of such railway: And provided, further, that it shall not be incumbent on the Property-Tax Commissioner to collect rates of less than $20 in amount.
 
 <details><summary>Amendment history</summary>
 
-- The expression “twenty cents” was substituted, as from 10 July 1967, for the expression “two shillings” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “twenty cents” was substituted, as from 10 July 1967, for the expression “two shillings” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -155,7 +165,7 @@ All rates so raised shall be paid into and shall form part of the Crown Bank Acc
 
 <details><summary>Amendment history</summary>
 
-- The words “Consolidated Revenue Account” were substituted for the words “Consolidated Fund”, as from 1 April 1964, pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46). Those words were in turn substituted, as from 1 April 1978, by the words “Consolidated Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). Those words were in turn substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- The words “Consolidated Revenue Account” were substituted for the words “Consolidated Fund”, as from 1 April 1964, pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46). Those words were in turn substituted, as from 1 April 1978, by the words “Consolidated Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). Those words were in turn substituted, as from 1 July 1989, by the words “Crown Bank Account” pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -163,7 +173,7 @@ All rates so raised shall be paid into and shall form part of the Crown Bank Acc
 
 #### 11 Property-Tax Commissioner to be a local body
 
-For the purpose of making and collecting any such rate, the Property-Tax Commissioner shall be deemed to be a local body within the meaning of The Rating Act 1882 and any Act amending the same or passed in substitution thereof, and the provisions of The Rating Act 1882 and of every other such Act shall apply to the making and collecting any such rate.
+For the purpose of making and collecting any such rate, the Property-Tax Commissioner shall be deemed to be a local body within the meaning of the Rating Act 1882 and any Act amending the same or passed in substitution thereof, and the provisions of the Rating Act 1882 and of every other such Act shall apply to the making and collecting any such rate.
 
 <a id="DLM133086"></a>
 
@@ -179,7 +189,7 @@ Each rate may be made payable in two equal instalments, at such dates respective
 
 <a id="DLM133088"></a>
 
-#### 14 Of properties lying in two districts
+#### 14 Of properties lying in 2 districts
 
 In any case in which a property lies partly within and partly without a railway district, the Property-Tax Commissioner shall determine the proportionate value of the part lying within such district and shall enter the same in the valuation-roll and rate-book, and shall collect the rate accordingly.
 
@@ -199,11 +209,11 @@ All acts and things necessary to be done by the Property-Tax-Commissioner for th
 
 #### 17 Classification of land
 
-The lands comprised in any railway district shall, unless reclassified as hereinafter provided, be deemed to be classified for the purposes of this Act according to the gazetted notice of the classification thereof, under section nine of the District Railways Act 1877, or under the fourth subsection of the second section of the District Railways Acts Amendment Act 1883, or under the seventy-seventh section of the Railways Construction and Land Act 1881, as the case may be.
+The lands comprised in any railway district shall, unless reclassified as hereinafter provided, be deemed to be classified for the purposes of this Act according to the gazetted notice of the classification thereof, under section 9 of the District Railways Act 1877, or under the fourth subsection of the second section of the District Railways Acts Amendment Act 1883, or under the seventy-seventh section of the Railways Construction and Land Act 1881, as the case may be.
 
 If a numerical majority of the ratepayers in the railway district apply to the Property-Tax Commissioner complaining that their land is not fairly classified the Governor may appoint an assessor or assessors to hear and determine upon the merits of such complaint, and to recommend such revision of the classification of the lands in the railway district as shall seem just.
 
-Upon the report of such assessor or assessors, the Governor may, by notice in the *Gazette*, reclassify any of such land or any part thereof, and may remove the same or any part thereof out of either of the classes in which the same is then classified, and place it in any other of such classes, or in any new class, or altogether omit it from any of the classes. But no such reclassification shall be made at intervals of less than five years.
+Upon the report of such assessor or assessors, the Governor may, by notice in the *Gazette*, reclassify any of such land or any part thereof, and may remove the same or any part thereof out of either of the classes in which the same is then classified, and place it in any other of such classes, or in any new class, or altogether omit it from any of the classes. But no such reclassification shall be made at intervals of less than 5 years.
 
 Every such reclassification of land shall, except as above provided, be final, and shall supersede any previous classification of the same. The separate rate-books in respect of the original classification of lands in the district shall be amended in accordance with such reclassification, and every ratepayer shall be liable in respect of any rate levied upon his land under such reclassification in the same way as he would have been liable for a rate levied upon such land under the previous classification.
 
@@ -217,7 +227,7 @@ When the lands in a railway district have been classified under the said Acts or
 
 #### 19 After purchase of railway, half rates remitted
 
-On completion of the contract for the purchase of any railway under this Act, one-half of all rates payable for the period prior to the thirty-first day of March, one thousand eight hundred and eighty-five, under any authority given by the Minister for Public Works for the levying of such rates, shall be remitted.
+On completion of the contract for the purchase of any railway under this Act, one-half of all rates payable for the period prior to 31 March 1885, under any authority given by the Minister for Public Works for the levying of such rates, shall be remitted.
 
 If any ratepayer has paid more than such one-half the company shall repay such excess to the ratepayer.
 
@@ -237,7 +247,7 @@ Every railway purchased by the Governor under this Act shall be deemed to be a r
 
 #### 21 Powers, &c, of company to vest in Governor
 
-All powers and authorities conferred by the said Acts upon any company mentioned in the Schedule hereto, in respect of the construction, maintenance, and working of such railway, and otherwise in connection therewith, shall, upon the purchase of such railway under this Act or otherwise, cease to be exercisable by such company, and shall vest in, and be exercisable by, the Governor.
+All powers and authorities conferred by the said Acts upon any company mentioned in the [Schedule](#DLM133403), in respect of the construction, maintenance, and working of such railway, and otherwise in connection therewith, shall, upon the purchase of such railway under this Act or otherwise, cease to be exercisable by such company, and shall vest in, and be exercisable by, the Governor.
 
 <a id="DLM133096"></a>
 
@@ -257,13 +267,13 @@ If upon the completion of the contract for the purchase of any railway any money
 
 #### 23 Debenture-bonds may be redeemed
 
-The Governor may, if he thinks fit, agree with any company to redeem the debenture-bonds issued to it under this Act, by payment in cash, at a price not exceeding one hundred and ninety-five dollars for each two hundred dollars, within two months after the thirty-first day of March, in the year one thousand eight hundred and eighty-seven.
+The Governor may, if he thinks fit, agree with any company to redeem the debenture-bonds issued to it under this Act, by payment in cash, at a price not exceeding $195 for each $200, within 2 months after 31 March, in the year 1887.
 
 This section shall not apply to debentures issued under the twenty-fourth section of this Act.
 
 <details><summary>Amendment history</summary>
 
-- The references to “one hundred and ninety-five dollars”, and “two hundred dollars” were substituted, as from 10 July 1967, for references to “ninety-seven pounds ten shillings”, and “hundred pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The references to “one hundred and ninety-five dollars”, and “two hundred dollars” were substituted, as from 10 July 1967, for references to “ninety-seven pounds ten shillings”, and “hundred pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -271,27 +281,27 @@ This section shall not apply to debentures issued under the twenty-fourth sectio
 
 #### 24 Sections 75 to 85 of District Railways Act 1877, inoperative
 
-After the passing of this Act sections seventy-five to eighty-five of The District Railways Act 1877, shall not apply to any railway authorized to be constructed under the District Railways Acts, or any of them, or under the Railways Construction and Land Acts, or any of them.
+After the passing of this Act sections 75 to 85 of the District Railways Act 1877, shall not apply to any railway authorized to be constructed under the District Railways Acts, or any of them, or under the Railways Construction and Land Acts, or any of them.
 
 <a id="DLM133400"></a>
 
-## Part Kaihu Valley Railway.
+## Part Kaihu Valley Railway
 
 <a id="DLM133401"></a>
 
 #### 25 Guarantee for $100,000 of debentures for Kaihu Railway
 
-On receiving from the company owner of the Kaihu Valley Railway such security as he shall think sufficient to insure repayment, the Governor by Order in Council may authorize the said company to issue debentures for any amount not exceeding one hundred thousand dollars, to be applied towards the continuation and completion of the said railway.
+On receiving from the company owner of the Kaihu Valley Railway such security as he shall think sufficient to insure repayment, the Governor by Order in Council may authorize the said company to issue debentures for any amount not exceeding $100,000, to be applied towards the continuation and completion of the said railway.
 
-The said debentures shall be secured by first mortgage on the railway and other works to cost between one hundred and seventy and one hundred and eighty thousand dollars, with such other security, if any, as the Governor in Council may consider necessary.
+The said debentures shall be secured by first mortgage on the railway and other works to cost between $170,000 and $180,000, with such other security, if any, as the Governor in Council may consider necessary.
 
-All such debentures shall be issued in such form, and be subject to such conditions and other provisions as the Governor in Council shall prescribe, but the currency of the debentures shall not exceed fifteen years, and shall, to any amount not exceeding the aforesaid sum of one hundred thousand dollars, be deemed to be guaranteed under this Act, together with interest thereon, until paid, at any rate not exceeding ten dollars per centum per annum.
+All such debentures shall be issued in such form, and be subject to such conditions and other provisions as the Governor in Council shall prescribe, but the currency of the debentures shall not exceed 15 years, and shall, to any amount not exceeding the aforesaid sum of $100,000, be deemed to be guaranteed under this Act, together with interest thereon, until paid, at any rate not exceeding $10 per centum per annum.
 
 All such debentures shall, both as to principal and interest, be made payable in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- The references to “100,000”, “one hundred thousand”, “one hundred and seventy and one hundred and eighty thousand dollars”, and “ten dollars” were substituted, as from 10 July 1967, for references to “50,000”, “fifty thousand pounds”, “eighty-five and ninety thousand pounds”, and “five pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) and [(2)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The references to “100,000”, “one hundred thousand”, “one hundred and seventy and one hundred and eighty thousand dollars”, and “ten dollars” were substituted, as from 10 July 1967, for references to “50,000”, “fifty thousand pounds”, “eighty-five and ninety thousand pounds”, and “five pounds” pursuant to [section 7(1) and (2)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -301,15 +311,34 @@ All such debentures shall, both as to principal and interest, be made payable in
 
 <a id="DLM133404"></a>
 
-###### Railways constructed under the District Railways Acts.
+###### Railways constructed under the District Railways Acts
 
-- The Rakaia and Ashburton Forks Railway.
-- The Waimate Railway.
-- The Duntroon and Hakateramea Railway (Official Liquidator of).
-- The Thames Valley and Rotorua Railway, from Morrinsville to Lichfield.
+The Rakaia and Ashburton Forks Railway.
+
+The Waimate Railway.
+
+The Duntroon and Hakateramea Railway (Official Liquidator of).
+
+The Thames Valley and Rotorua Railway, from Morrinsville to Lichfield.
 
 <a id="DLM133405"></a>
 
-###### Railways constructed under the Railways Construction and Land Acts.
+###### Railways constructed under the Railways Construction and Land Acts
 
-- The Thames Valley and Rotorua Railway, from Lichfield to Rotorua.
+The Thames Valley and Rotorua Railway, from Lichfield to Rotorua.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Railways Purchasing Act 1885. The eprint incorporates all the amendments to the Act as at 31 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
