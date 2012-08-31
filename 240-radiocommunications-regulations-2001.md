@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Radiocommunications Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2008
+**Version as at:** 31 August 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 115](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197344), [116](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197345), [134](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197395), and [135](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197912) of the Radiocommunications Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -2066,12 +2066,11 @@ If the authorities in the licence require the manager's or managers' approval of
 
 This notice must be accompanied by an acknowledgment of a mortgagee's consent if [section 26](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196554) of the Radiocommunications Act 1989 applies.
 
-This notice must be accompanied by a statutory declaration from, or on behalf of, a rightholder if [section 57](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196963) of the Radiocommunications Act 1989 applies or from, or on behalf of, a manager if [section 57A](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196965) of the Radiocommunications Act 1989 applies.
-
 This notice must be signed in duplicate.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 8: amended, on 31 August 2012, by [section 7(2)](../../../act/public/2012/65-radiocommunications-amendment-act-2012.md#DLM4444410) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Schedule 7 form 8: amended, on 1 July 2003, by [regulation 14(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -2156,10 +2155,9 @@ Full address:
 
 **Note:** This notice must be signed in duplicate.
 
-This notice must be accompanied by a statutory declaration from, or on behalf of, a rightholder if [section 57](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196963) of the Radiocommunications Act 1989 applies or from, or on behalf of, a manager if [section 57A](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196965) of the Radiocommunications Act 1989 applies.
-
 <details><summary>Amendment history</summary>
 
+- Schedule 7 form 10: amended, on 31 August 2012, by [section 7(3)](../../../act/public/2012/65-radiocommunications-amendment-act-2012.md#DLM4444410) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Schedule 7 form 10: amended, on 1 July 2003, by [regulation 14(2)](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194058) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
 
 </details>
@@ -3070,9 +3068,9 @@ Date of notification in *Gazette*: 23 June 2005.
 
 ### 1 General
 
-This is a reprint of the Radiocommunications Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 February 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radiocommunications Regulations 2001. The reprint incorporates all the amendments to the regulations as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3110,6 +3108,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Radiocommunications Amendment Act 2012 (2012 No 65): [section 7](../../../act/public/2012/65-radiocommunications-amendment-act-2012.md#DLM4444410)
 
 [Radiocommunications Amendment Regulations 2007](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213800) (SR 2007/366)
 
