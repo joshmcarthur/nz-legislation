@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2012-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2012
+**Version as at:** 31 August 2012
 
 **Assent:** 8 September 1999
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to reform and restate the law relating to the processing of animal material into products for use, trade, and export
 
@@ -267,6 +267,11 @@ and **homekill product** has a corresponding meaning
 
 **Ministry** means the Ministry of Agriculture and Forestry or such other Ministry as has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
 
+**notice of recognition** means, as applicable,—
+
+- (a) a notice of recognition given to a recognised agency or a recognised person in accordance with [section 112(1)(b)](#DLM35711); or
+- (b) a notification given to a recognised class in accordance with [section 112(1)(c)(i)](#DLM35711)
+
 **official assessor** means a person appointed as an official assessor under [section 79](#DLM35203)
 
 **official assurance** has the meaning given by [section 61(2)](#DLM34841)
@@ -274,6 +279,12 @@ and **homekill product** has a corresponding meaning
 **operator**, in relation to an animal product business, means the owner or other person in control of the business
 
 **parenterally** means administering a substance to a human or animal by a route other than orally or topically
+
+**permissible functions and activities** means verification functions and activities and other specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
+
+- (a) verification functions and activities in relation to risk management programmes:
+- (b) other verification functions and activities in relation to regulated control schemes and export requirements:
+- (c) the provision of independent evaluations of the validity of risk management programmes for the purposes of [section 20(2)(b)](#DLM34345)
 
 **place** includes any building, conveyance, craft, fishing vessel, or structure; and includes any land, water, or other area where animals or animal material are produced or may be present
 
@@ -312,13 +323,25 @@ but does not include hunters within the meaning of paragraph (b) of the definiti
 - (a) used in the context of primary production, means farm, raise, grow, or keep animals for reward or for the purposes of trade in those animals or in animal material or products derived or taken from those animals:
 - (b) where used in reference to animal product produced under a risk management programme or a regulated control scheme, refers to animal product that results from the application of any process or processes covered by the programme or scheme
 
-**recognised agency**, in relation to any function or activity, means a person or body recognised under [section 103](#DLM35263) for the purpose of performing that function or activity
+**public register** means the public register of recognised agencies, recognised persons, and recognised classes maintained by the Director-General in accordance with [section 112S](#DLM4716806)
 
-**recognised person**, in relation to any verification or other specialised function or activity, means a person recognised or accredited under [section 103](#DLM35263) to perform that function or activity
+**recognised agency** means—
 
-**recognised risk management programme verifier** means a person currently recognised or accredited under [section 103](#DLM35263) as a risk management programme verifier
+- (a) a person who is recognised by the Director-General under [section 101](#DLM35253) or [102](#DLM35259); and
+- (b) a group of persons who are recognised by the Director-General under [section 102](#DLM35259)
 
-**recognised risk management programme verifying agency** means a person or body currently recognised under [section 103](#DLM35263) as a risk management programme verifying agency
+**recognised class** means a class of natural persons that is recognised by the Director-General under [section 105](#DLM35273)
+
+**recognised person** means a natural person who—
+
+- (a) is recognised by the Director-General under [section 103](#DLM35263) or [104](#DLM35268); or
+- (b) is a member of a recognised class, but only—
+  - (i) to the extent that the person carries out the specified functions and activities for which the class is recognised; and
+  - (ii) while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with [section 112(1)(a)](#DLM35711)
+
+**recognised risk management programme verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to risk management programmes
+
+**recognised risk management programme verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities in relation to risk management programmes
 
 **recreational catch** means a wild animal that—
 
@@ -352,6 +375,12 @@ and **recreational catch product** has a corresponding meaning
 **sell** has the same meaning as trade; and **sale** has a corresponding meaning
 
 **shellfish** has the same meaning as in the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+
+**specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with [section 112(2)(a)](#DLM35711) as functions and activities that—
+
+- (a) a recognised agency is responsible for managing and carrying out; or
+- (b) a recognised person may carry out; or
+- (c) persons who are members of a recognised class may carry out
 
 **topically** means applying a substance externally to a part of the body of a human or animal
 
@@ -403,16 +432,22 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **Food Standards Code**: inserted, on 1 June 2005, by [section 5(4)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **game estate**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **milk**: inserted, on 1 June 2005, by [section 5(5)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **notice of recognition**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **permissible functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **primary processor** paragraph (b): substituted, on 26 September 2002, by [section 5(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **primary processor** paragraph (ca): inserted, on 1 June 2005, by [section 5(6)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **primary processor** paragraph (d): substituted, on 26 September 2002, by [section 5(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 4(1) **recognised person**: inserted, on 1 June 2005, by [section 5(7)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) **recognised risk management programme verifier**: inserted, on 1 June 2005, by [section 5(7)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) **recognised risk management programme verifying agency**: inserted, on 26 September 2002, by [section 5(5)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **public register**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **recognised agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **recognised class**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **recognised person**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **recognised risk management programme verifier**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **recognised risk management programme verifying agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised verifying agency**: repealed, on 26 September 2002, by [section 5(5)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **recreational catch** paragraph (a): amended, on 26 September 2002, by [section 5(6)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **rendering**: inserted, on 26 September 2002, by [section 5(7)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **risk factors**: amended, on 26 September 2002, by [section 5(8)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **specified functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **verification**: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **verification**: amended, on 26 September 2002, by [section 5(9)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **verification** paragraph (a): amended, on 7 July 2010, by [section 4](../2010/47-animal-products-amendment-act-2010.md#DLM3039705) of the Animal Products Amendment Act 2010 (2010 No 47).
@@ -659,12 +694,13 @@ hazards and other risk factors in relation to the production and processing of a
 - (b) to ensure that the risk management programme is consistent with the requirements of regulations and specifications in force from time to time under this Act:
 - (c) to adequately implement and resource all operations under the programme, including provision for the instruction, competency, and supervision of staff to ensure the delivery of animal product that is fit for intended purpose:
 - (d) to ensure that all operations under the programme are commensurate with the capability and the capacity of the premises or place, facilities, equipment, and staff to deliver animal product that is fit for intended purpose:
-- (e) to give relevant recognised persons such freedom and access as will allow them to carry out their functions and activities under this Act, including verification functions and activities.
+- (e) to give relevant recognised agencies and recognised persons such freedom and access as will allow them to carry out their functions and activities under this Act, including verification functions and activities.
 
 (2) The operator of a registered risk management programme also has the duty to notify the Director-General, in advance where practicable, and otherwise as soon as possible, of any change in the operator's recognised risk management programme verifying agency.
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(e): amended, on 31 August 2012, by [section 5](../2012/59-animal-products-amendment-act-2012.md#DLM4443730) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 16(1)(e): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 16(2): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
@@ -1210,27 +1246,23 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 </details>
 
-### Recognised agencies and risk management programme verifiers
+### References to recognised risk management programme verifying agency
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Heading: replaced, on 31 August 2012, by [section 6](../2012/59-animal-products-amendment-act-2012.md#DLM4443731) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
 <a id="DLM34383"></a>
 
-#### 35 Director-General to recognise agencies and persons to perform verification functions in respect of risk management programmes
+#### 35 References to recognised risk management programme verifying agency
 
-For the purposes of this Part, the Director-General must, in accordance with [Part 8](#DLM35246),—
-
-- (a) recognise persons and bodies as agencies who may be engaged to be responsible for the performance of verification functions and activities in relation to risk management programmes; and
-- (b) recognise individuals as persons who may undertake the performance of verification functions and activities in relation to risk management programmes.
+A reference in this Part to a recognised risk management programme verifying agency, in relation to a risk management programme, must be treated as if it were a reference to a recognised risk management programme verifier if a recognised person carries out the verification functions and activities for that programme without being employed or engaged by a recognised agency.
 
 <details><summary>Amendment history</summary>
 
-- Section 35 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 35(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 35: replaced, on 31 August 2012, by [section 7](../2012/59-animal-products-amendment-act-2012.md#DLM4443733) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
@@ -1238,15 +1270,13 @@ For the purposes of this Part, the Director-General must, in accordance with [Pa
 
 #### 36 Director-General may require notification by recognised agency of termination of contracts
 
-(1) The Director-General may, whether generally or in any particular case or class of case, by notice under [section 167](#DLM36133), require any recognised risk management programme verifying agency to notify the Director-General of the termination of any contractual arrangement with a client for the provision of verification functions and activities.
-
-(2) In any such case, the recognised agency must notify the Director-General in writing of any such termination as soon as practicable, and in no case later than 7 days after its occurrence.
-
 <details><summary>Amendment history</summary>
 
-- Section 36 heading: amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 36: repealed, on 31 August 2012, by [section 8](../2012/59-animal-products-amendment-act-2012.md#DLM4443735) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM34388"></a>
 
@@ -2416,7 +2446,7 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 #### 81 Director-General may give directions
 
-(1) The Director-General may, by notice in writing, give directions to any or all animal product officers, official assessors, recognised persons, or recognised agencies as to the exercise of their functions under this Act.
+(1) The Director-General may, by notice in writing, give directions to any or all animal product officers, official assessors, recognised persons, recognised agencies, or recognised classes as to the exercise of their functions under this Act.
 
 (2) The Director-General may, by notice in writing, give such directions to the following persons as may be appropriate and reasonable concerning the taking of preventative or corrective action in respect of animal material or product that the Director-General cannot be reasonably satisfied will meet the requirements of this Act in the absence of such action:
 
@@ -2426,9 +2456,13 @@ The Director-General may from time to time issue notices as specified in [sectio
 - (d) any exporter:
 - (e) any person in control of, or reasonably appearing to be in control of, any animal material or product.
 
+(3) A direction must be given to a recognised class by notifying the class in accordance with [section 112W](#DLM4716811).
+
 <details><summary>Amendment history</summary>
 
+- Section 81(1): amended, on 31 August 2012, by [section 9(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443736) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 81(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 81(3): inserted, on 31 August 2012, by [section 9(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443736) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
@@ -2884,404 +2918,990 @@ No animal product officer, official assessor, recognised person employed under t
 
 </details>
 
-<a id="DLM35246"></a>
+<a id="DLM4715459"></a>
 
-## Part 8 Recognised agencies and persons
-
-<details><summary>Amendment history</summary>
-
-- Part 8 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-
-</details>
-
-<a id="DLM35248"></a>
-
-#### 99 Object of this Part
-
-(1) The general object of this Part is to provide for the Director-General to—
-
-- (a) recognise agencies that manage and supply recognised persons to perform specialist functions and activities for the purposes of this Act, including verification functions and activities; and
-- (b) recognise individuals to carry out such specialist functions and activities, including verification functions and activities.
-
-(2) For the avoidance of doubt, nothing in this Part prevents a suitably qualified individual from applying to be both recognised as an agency and recognised as a person under this Part.
+## Part 8 Recognised agencies, persons, and classes of persons
 
 <details><summary>Amendment history</summary>
 
-- Section 99(1)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 99(1)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 99(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Part 8: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35252"></a>
+<a id="DLM4715460"></a>
 
-#### 100 Director-General may recognise agencies that may be responsible for verification and other specialist functions
+#### 99 Outline of this Part
 
-(1) The Director-General may, on the application of any person or body, recognise that person or body as an agency that may be responsible for the verification functions and activities or other specialist functions and activities for the purposes of this Act.
+This Part—
 
-(2) Before granting recognition, the Director-General must be satisfied that the applicant is a fit and proper person to manage and supply the particular functions and activities concerned, having regard to—
-
-- (a) the competencies and resources of the applicant to reliably meet and maintain the specified functions and activities for which the applicant is to be recognised under this section; and
-- (b) the character or reputation of the applicant, including where appropriate the character or reputation of the directors of the applicant or those responsible for its management or control; and
-- (c) the ability of the applicant to maintain an appropriate degree of impartiality and independence in relation to the relevant functions and activities; and
-- (d) the requirements of any regulations and specifications made under this Act.
-
-(3) Without limiting the generality of subsection (1), the functions and activities for which an agency may be recognised include—
-
-- (a) verification functions and activities in relation to risk management programmes:
-- (b) other verification functions and activities in relation to regulated control schemes and export requirements:
-- (c) the provision of independent evaluations of the validity of risk management programmes for the purposes of [section 20(2)(b)](#DLM34345):
-- (d) functions and activities in relation to the testing, sampling, and chemical or biological or other analysis of animal material or products:
-- (e) any other function or activity involving particular competencies that may be required for the purposes of this Act.
-
-(4) For the purposes of this Act, the Ministry, or any group of persons within the Ministry designated by the Director-General for the purpose, may be treated, without application being made, as a recognised agency, and this section and [sections 103 to 112](#DLM35263) apply accordingly with any necessary modifications.
-
-<a id="DLM35253"></a>
-
-#### 101 Director-General may recognise persons to carry out verification or other specialist functions
-
-(1) The Director-General may, on the application of any person who is an individual, recognise that person as suitable to carry out verification functions and activities or other specialist functions and activities for the purposes of this Act.
-
-(2) Before granting recognition, the Director-General must be satisfied that the applicant is a fit and proper person to carry out the particular functions and activities concerned, having regard to—
-
-- (a) the relevant competencies possessed by the person; and
-- (b) the person's character or reputation; and
-- (c) the person's ability to maintain an appropriate degree of impartiality and independence in carrying out the functions and activities for which he or she has applied to be recognised; and
-- (d) the requirements of any regulations and specifications made under this Act.
-
-(3) Without limiting the generality of subsection (1), the functions and activities for which a person may be recognised include—
-
-- (a) verification functions and activities in relation to risk management programmes:
-- (b) other verification functions and activities in relation to regulated control schemes and export requirements:
-- (c) the independent evaluation of the validity of risk management programmes for the purposes of [section 20(2)(b)](#DLM34345):
-- (d) functions and activities in relation to the testing, sampling, and chemical or biological or other analysis of animal material or products:
-- (e) any other function or activity involving particular competencies that may be required for the purposes of this Act.
-
-(4) For the purposes of this Act, the Director-General may, without application being made, grant recognition to any officer or employee of the Ministry to carry out functions and activities specified by the Director-General for which the person is qualified under subsection (2), and this section and [sections 103 to 112](#DLM35263) apply accordingly with any necessary modifications.
+- (a) establishes a procedure for the recognition of agencies (including recognised risk management programme verifying agencies) that are responsible for managing and carrying out specified functions and activities for the purposes of this Act; and
+- (b) establishes a procedure for the recognition of persons (including recognised risk management programme verifiers) or classes of persons who are to carry out specified functions and activities for the purposes of this Act; and
+- (c) sets out the duties of recognised agencies, recognised persons, and recognised classes, and when their recognition can be suspended or withdrawn; and
+- (d) provides for the establishment and maintenance of a public register of recognised agencies, recognised persons, and recognised classes, and for the public to access the register.
 
 <details><summary>Amendment history</summary>
 
-- Section 101 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 101(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 101(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 101(2)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 101(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 101(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 99: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35259"></a>
+<a id="DLM4715461"></a>
 
-#### 102 Applications for recognition
+#### 100 Interpretation
 
-(1) Every application for recognition under [section 100](#DLM35252) or [section 101](#DLM35253) must—
+In this Part,—
 
-- (a) be made in writing to the Director-General; and
-- (b) be in the appropriate form and manner provided or approved by the Director-General for that purpose; and
-- (c) be accompanied by the prescribed fee (if any).
+**requirements of this Act** means any requirements or procedures specified in—
 
-(2) For the purpose of assessing the matters specified in [section 100(2)](#DLM35252) or [section 101(2)](#DLM35253), the Director-General may require an applicant to supply information additional to that contained in the application.
+- (a) this Act; or
+- (b) regulations made under this Act; or
+- (c) a notice issued under [section 167](#DLM36133)
 
-(3) If the applicant fails to supply the information within 3 months after the request, or within such further time as the Director-General may allow, the application lapses.
+**specified conviction** means—
 
-(4) The Director-General may, by notice under [section 167](#DLM36133), issue specifications setting out requirements and procedures for the recognition of agencies and persons.
+- (a) a conviction for an offence against this Act; or
+- (b) a conviction (whether in New Zealand or in another country) for any offence relating to fraud or dishonesty; or
+- (c) a conviction (whether in New Zealand or in another country) for any offence relating to management control or business activities in respect of businesses of a kind (whether in New Zealand or in another country) that—
+  - (i) are regulated under this Act or any other Act administered by the Ministry; or
+  - (ii) are subject to an overseas regulatory regime similar to that set out in this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 102 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 102(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 102(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 100: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35263"></a>
-
-#### 103 Grant of recognition
-
-(1) Where the Director-General determines to grant an application for recognition as an agency or a person for the purposes of any functions and activities under this Act, the Director-General must supply to the successful applicant a notice of recognition that specifies—
-
-- (a) the functions and activities the successful applicant may undertake; and
-- (b) any conditions applying under [section 105](#DLM35273); and
-- (c) the duration of the recognition.
-
-(2) The Director-General may specify in any terms of recognition that the recognition is to have effect indefinitely or for a stated period or until a stated date.
-
-(3) Every grant of recognition—
-
-- (a) comes into force on the date specified in the notice of recognition; and
-- (b) continues in force until—
-  - (i) it is withdrawn under [section 109](#DLM35299); or
-  - (ii) it is surrendered under [section 110](#DLM35705); or
-  - (iii) in the case of recognition granted for a stated period or until a stated date, the expiry of that period or the passing of that date.
+### Recognition of agencies, persons, and classes of persons
 
 <details><summary>Amendment history</summary>
 
-- Section 103 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 103(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 103(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 103(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 103(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 103(3)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 103(3)(b)(iii): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35268"></a>
+<a id="DLM4715467"></a>
 
-#### 104 Refusal to grant recognition
+#### 101 Recognition of agencies
 
-(1) If the Director-General proposes to refuse to grant recognition for the functions and activities applied for, the Director-General must give the applicant—
+(1) The Director-General may, on the application of a person, recognise that person as an agency that is responsible for the management and carrying out of specified functions and activities.
 
-- (a) a notice containing such particulars as will clearly inform the applicant of the substance of the grounds on which the Director-General proposes to refuse to recognise the applicant; and
-- (b) a copy (or adequate summary) of any information on which the Director-General relies in proposing to refuse to grant recognition; and
-- (c) a reasonable opportunity to make written submissions or be heard in respect of the matter.
+(2) Before recognising an applicant, the Director-General must—
 
-(2) Where the Director-General finally determines to refuse to grant recognition, the Director-General must as soon as practicable notify that fact to the applicant in writing, giving reasons.
+- (a) consider whether to impose a condition under [section 111(1)](#DLM4715478) requiring the applicant to manage or supply recognised persons to carry out some or all of the permissible functions and activities for which recognition is sought; and
+- (b) be satisfied that the applicant is a fit and proper person to manage and carry out the permissible functions and activities for which recognition is sought.
 
-(3) If a person acting under the delegated authority of the Director-General refuses to grant recognition, the applicant may seek a review of that decision under [section 162](#DLM36111).
+(3) In determining whether an applicant is a fit and proper person, the Director-General—
+
+- (a) must take into account the following matters:
+  - (i) the competencies and resources of the applicant to manage and carry out the permissible functions and activities for which recognition is sought; and
+  - (ii) any specified conviction entered against the applicant or any director or manager of the applicant; and
+  - (iii) the applicant’s character and reputation, including, if appropriate, the character and reputation of the directors of the applicant or of those responsible for its management or control; and
+  - (iv) the applicant’s ability to maintain an appropriate degree of impartiality and independence in managing and carrying out the permissible functions and activities for which recognition is sought; and
+  - (v) any applicable requirements of this Act; and
+- (b) may take into account any other matters that the Director-General considers relevant.
 
 <details><summary>Amendment history</summary>
 
-- Section 104 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 104(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 104(1)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 104(1)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 104(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 104(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 101: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35273"></a>
+<a id="DLM4715468"></a>
 
-#### 105 Conditions of recognition
+#### 102 Recognition of certain agencies without application
 
-(1) A recognition under [section 103](#DLM35263) may be subject to such conditions as the Director-General thinks fit and specifies in the notice of recognition.
+(1) The Director-General may, without receiving an application under [section 101(1)](#DLM4715467), recognise any of the persons set out in subsection (2) as an agency that is responsible for the management and carrying out of specified functions and activities.
 
-(2) It is to be a condition of every recognition of an agency that, with the exception of administrative functions and related support matters, any verification activities of the agency that are specified in the terms of the recognition are to be carried out only by individuals who have themselves been recognised.
+(2) The persons are—
 
-(3) Conditions imposed under subsection (1) may include requirements as to the provision of such returns, records, and other information as the Director-General may reasonably require from time to time to ensure that the recognised agency or person is properly carrying out the functions and activities for which they were recognised.
+- (a) the Ministry:
+- (b) any group of persons within the Ministry that is designated by the Director-General for the purpose.
 
-(4) The Director-General may at any time, by written notice to a recognised agency or person, revoke, amend, or add to any conditions imposed under subsection (1).
-
-(5) Except where any variation to the conditions of recognition is made on the application of the recognised agency or person and in accordance with the terms of that application, the Director-General may not vary any condition of recognition imposed under this section without (to the extent practicable in the circumstances of the variation proposed) first giving the affected agency or person a reasonable opportunity to make written submissions to or be heard by the Director-General in relation to the matter.
+(3) [Section 101(2)](#DLM4715467) and (3) apply to subsection (1) accordingly, with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 105 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 105(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 105(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 105(2): amended, on 1 June 2005, by [section 21](../2005/26-animal-products-amendment-act-2005.md#DLM338085) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 105(3): amended, on 7 July 2010, by [section 8](../2010/47-animal-products-amendment-act-2010.md#DLM3039709) of the Animal Products Amendment Act 2010 (2010 No 47).
-- Section 105(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 105(4): amended, on 7 July 2010, by [section 8](../2010/47-animal-products-amendment-act-2010.md#DLM3039709) of the Animal Products Amendment Act 2010 (2010 No 47).
-- Section 105(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 105(5): amended, on 7 July 2010, by [section 8](../2010/47-animal-products-amendment-act-2010.md#DLM3039709) of the Animal Products Amendment Act 2010 (2010 No 47).
-- Section 105(5): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 102: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35281"></a>
+<a id="DLM4715469"></a>
 
-#### 106 Duties of recognised agencies
+#### 103 Recognition of persons
 
-In undertaking the specified functions and activities for which it is recognised, a recognised agency has the following duties:
+(1) The Director-General may, on the application of a natural person, recognise that person to carry out specified functions and activities.
 
-- (a) it must ensure that all recognised persons employed or engaged or used by it are not placed in positions or situations that compromise their impartiality and independence in relation to the performance of their functions and duties under this Act:
-- (b) it must ensure that it is adequately resourced and that systems are maintained to ensure that its functions and activities under this Act are carried out properly.
+(2) Before recognising an applicant, the Director-General must—
+
+- (a) consider whether to impose a condition under [section 111(1)](#DLM4715478) requiring the applicant to be managed, employed, or engaged by a recognised agency to carry out some or all of the permissible functions and activities for which recognition is sought; and
+- (b) be satisfied that the applicant is a fit and proper person to carry out the permissible functions and activities for which recognition is sought.
+
+(3) In determining whether an applicant is a fit and proper person, the Director-General—
+
+- (a) must take into account the following matters:
+  - (i) the competency of the applicant to carry out the permissible functions and activities for which recognition is sought; and
+  - (ii) any specified conviction entered against the applicant; and
+  - (iii) the applicant’s character and reputation; and
+  - (iv) the applicant’s ability to maintain an appropriate degree of impartiality and independence in carrying out the permissible functions and activities for which recognition is sought; and
+  - (v) any applicable requirements of this Act; and
+- (b) may take into account any other matters that the Director-General considers relevant.
 
 <details><summary>Amendment history</summary>
 
-- Section 106(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 103: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35283"></a>
+<a id="DLM4715470"></a>
 
-#### 107 Duties of recognised persons
+#### 104 Recognition of certain persons without application
 
-In carrying out the specified functions and activities for which he or she is recognised, a recognised person has the following duties:
+(1) The Director-General may, without receiving an application under [section 103(1)](#DLM4715469), recognise any of the following natural persons to carry out specified functions and activities:
 
-- (a) to undertake only those functions and activities as a recognised person under this Act that are conferred on them by the Director-General:
-- (b) to comply with the relevant requirements of any regulations or specifications in force from time to time under this Act, and any directions given by the Director-General under [section 81](#DLM35207):
-- (c) to maintain an appropriate degree of impartiality and independence in carrying out their functions and activities in accordance with the recognition conferred by the Director-General:
-- (d) to maintain appropriate confidentiality (particularly in relation to commercially sensitive matters) relating to operations and activities they come into contact with in the course of carrying out their functions and activities under this Act (except to the extent required to report under paragraph (e) or otherwise for the purposes of this Act), including matters relating to design, technology, systems, and practices:
-- (e) to report to an appropriate Ministry official, in accordance with the requirements imposed by or under this Act,—
-  - (i) any failure to comply with, or any inadequacy in, a risk management programme:
-  - (ii) any failure to comply with a regulated control scheme:
-  - (iii) any other matter which is required by or under this Act to be reported on by recognised persons of the relevant type:
-- (f) in the case of a recognised risk management programme verifier, to be under the management of a recognised risk management programme verifying agency.
+- (a) any officer or employee of the Ministry:
+- (b) any officer or employee of any department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+(2) [Section 103(2)](#DLM4715469) and (3) apply to subsection (1) accordingly, with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 107 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 107: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 107(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 107(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 107(e)(iii): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 107(f): substituted, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 107(f): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 104: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35291"></a>
+<a id="DLM4715471"></a>
 
-#### 108 Recognition fees
+#### 105 Recognition of classes of persons
 
-(1) Every recognised agency and every recognised person is liable to pay, either annually or at such greater interval as may be prescribed, such recognition fee as may be prescribed (if any) in respect of their continued recognition.
+(1) The Director-General may recognise a class of natural persons to carry out specified functions and activities.
 
-(2) Different fees may be prescribed in respect of—
+(2) The Director-General may recognise a class of natural persons—
 
-- (a) different classes of recognition; and
-- (b) different classes of agency or person who are recognised.
+- (a) on the application of any person who the Director-General is reasonably satisfied—
+  - (i) represents that class of persons; or
+  - (ii) is an appropriate person to make an application on behalf of that class of persons; or
+- (b) without receiving an application.
 
-(3) Any failure to pay the appropriate fee by the due date that persists for more than 30 days may result in withdrawal of recognition under [section 109](#DLM35299).
+(3) Before recognising a class of natural persons, the Director-General must—
+
+- (a) consult the members of the class and the applicant (if any) in accordance with [section 112X](#DLM4716812) about the application for recognition of the class; and
+- (b) be satisfied that the class is an appropriate class to carry out the permissible functions and activities for which the class is proposed to be recognised.
+
+(4) In determining whether a class is an appropriate class, the Director-General—
+
+- (a) must take into account the following matters:
+  - (i) whether the class can be defined with appropriate accuracy and specificity; and
+  - (ii) the degree to which members of the class share common characteristics (for example, qualifications, skills, and experience); and
+  - (iii) the degree to which the ordinary qualifications, skills, functions, and activities of members of the class correspond with, and demonstrate adequate competency to carry out, the permissible functions and activities for which the class is proposed to be recognised; and
+  - (iv) whether the class is supervised, regulated, governed, or controlled by or under a professional or regulatory body or system (for example, a disciplinary body or system), or an enactment; and
+  - (v) whether the class is subject to a code of ethics or standards of professional conduct to which members must adhere; and
+  - (vi) any applicable requirements of this Act; and
+- (b) may take into account any other matters that the Director-General considers relevant.
+
+(5) If the Director-General recognises a class of persons under this section, the Director-General may, if he or she considers on reasonable grounds that it is appropriate to do so, exclude 1 or more members of the class, or categories of members of the class, from the recognised class (*see* [section 110](#DLM4715477)).
 
 <details><summary>Amendment history</summary>
 
-- Section 108 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 108(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 108(2)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 108(2)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 108(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 105: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35297"></a>
+<a id="DLM4715472"></a>
 
-#### 108A Suspension of recognition
+#### 106 Interrelationship between sections 101 to 105
 
-(1) The Director-General may at any time, by notice in writing to a recognised agency or recognised person, suspend the recognition for a period not exceeding 3 months if the Director-General has reasonable grounds to believe that the performance of the agency or person is unsatisfactory having regard to the requirements of the position.
-
-(2) The Director-General may impose conditions or requirements that must be satisfied if the suspension is to be lifted.
-
-(3) If the Director-General considers that conditions or requirements have not been satisfied within the suspension period, the Director-General may, by notice in writing, extend the suspension for a further period not exceeding 3 months.
-
-(4) Where the Director-General suspends recognition under this section or extends a period of suspension, the notice of suspension or extension must specify—
-
-- (a) the reason for the suspension or extension:
-- (b) the period of the suspension or extension:
-- (c) the date and time the suspension or extension commences:
-- (d) the functions and activities that the suspension or extension relates to:
-- (e) any conditions or requirements to be met before or during the suspension.
-
-(5) The Director-General must notify—
-
-- (a) the relevant recognised agency of any suspension of recognition of a person for whom the agency is responsible:
-- (b) any relevant recognised person of the suspension of recognition of an agency with which the person is associated.
-
-(6) The Director-General may notify any suspension under this section in the *Gazette*.
-
-(7) A suspension under this section does not affect any other actions that the Director-General may take under this Act.
-
-(8) The Director-General may direct the agency or person the subject of a suspension under this section to take appropriate action to remedy the deficiency or failure that gave rise to the suspension.
-
-(9) If a person acting under the delegated authority of the Director-General suspends any recognition of a person or agency under this section, the person or agency concerned may seek a review of the decision under [section 162](#DLM36111).
+To avoid doubt, a natural person may be recognised under any 1 or more of [sections 101 to 105](#DLM4715467) despite already being recognised in another capacity under any 1 or more of those sections.
 
 <details><summary>Amendment history</summary>
 
-- Section 108A: inserted, on 1 June 2005, by [section 22](../2005/26-animal-products-amendment-act-2005.md#DLM338086) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 106: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35299"></a>
-
-#### 109 Withdrawal of recognition
-
-(1) The Director-General may at any time, by notice in writing to a recognised agency or recognised person, withdraw the recognition if satisfied—
-
-- (a) that the agency or person is not, or is no longer, a fit and proper person to undertake the functions or activities for which the recognition was granted; or
-- (b) that the agency or person has failed to comply with any term or condition of the recognition, or has failed to meet any performance criteria specified by the Director-General by notice under [section 167](#DLM36133); or
-- (c) that the agency or person has contravened, or failed to comply with, any requirement of this Act in any particular that in the opinion of the Director-General casts doubt on the agency's or person's fitness or competency to undertake the functions or activities for which the recognition was granted.
-
-(2) The Director-General may not withdraw recognition unless he or she has first given the agency or person concerned a reasonable opportunity to be heard.
-
-(3) Where recognition is withdrawn under this section, the person or body whose recognition is withdrawn must, as soon as practicable,—
-
-- (a) surrender to the Director-General their notice of recognition; and
-- (b) take all reasonable steps to notify the fact of the withdrawal of recognition to each person who was a client of the agency or person or body (in that agency's or person's or body's capacity as a recognised agency person) immediately before the withdrawal.
-
-(4) If a person acting under the delegated authority of the Director-General withdraws recognition, the agency or person concerned may seek a review of that decision under [section 162](#DLM36111).
+### Recognition process
 
 <details><summary>Amendment history</summary>
 
-- Section 109 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(1)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(1)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(3)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(3)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 109(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35705"></a>
+<a id="DLM4715474"></a>
 
-#### 110 Surrender of recognition
+#### 107 Application for recognition
 
-(1) A recognised agency or person may at any time surrender their recognition by notice in writing to that effect to the Director-General.
+An application for recognition under [section 101](#DLM4715467), [103](#DLM4715469), or [105](#DLM4715471) must—
 
-(2) A surrender takes effect on the expiry of 3 months after the date of the receipt of the notice by the Director-General, or on such earlier date as the Director-General may approve.
-
-(3) On or before the surrender takes effect, the recognised agency or person must send their notice of recognition to the Director-General.
+- (a) be in the appropriate form and manner provided or approved by the Director-General for that purpose; and
+- (b) be accompanied by the prescribed application fee (if any).
 
 <details><summary>Amendment history</summary>
 
-- Section 110 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 110(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 110(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 107: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35708"></a>
+<a id="DLM4715475"></a>
 
-#### 111 Substituted notice of recognition
+#### 108 Director-General may require further information
 
-The Director-General may, if he or she thinks fit, and on payment of the prescribed fee (if any), cancel an existing notice of recognition granted under [section 103](#DLM35263), and issue a new notice in substitution for it,—
+(1) The Director-General may require a person who applies for recognition to supply further information or material before determining whether to grant the recognition.
 
-- (a) if the terms or conditions of the recognition are to be or have been varied under [section 105](#DLM35273); or
-- (b) if the existing notice has become disfigured or dilapidated, or contains a mistake, or if the Director-General is satisfied that the existing notice has been lost or destroyed.
+(2) An application for recognition lapses if the additional information or other material is not supplied—
+
+- (a) within 3 months after the date of the requirement; or
+- (b) within any further time that the Director-General allows by notice in writing.
 
 <details><summary>Amendment history</summary>
 
-- Section 111 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 111: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 111(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 108: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
-<a id="DLM35711"></a>
+<a id="DLM4715476"></a>
 
-#### 112 Director-General to keep list of recognised agencies and persons
+#### 109 Proposal to refuse application to recognise agency, person, or class of persons
 
-(1) The Director-General must cause to be kept and maintained a list of every agency and person recognised under [section 103](#DLM35263).
+(1) If the Director-General proposes to refuse an application for recognition in whole or in part, the Director-General must consult the applicant in accordance with [section 112X](#DLM4716812) about the proposed refusal.
 
-(2) The purpose of the list is—
+(2) The notification given to the applicant in accordance with [section 112X(a)(i)](#DLM4716812) must—
 
-- (a) to enable members of the public, and particularly the operators of risk management programmes, to know who is recognised as competent to undertake particular functions and activities under the Act:
-- (b) to facilitate the compliance, audit, and other supporting and administrative functions of the Ministry under this Act.
+- (a) specify the grounds for proposing to refuse the application; and
+- (b) include a copy (or an adequate summary) of all material information the Director-General relies on in proposing to refuse the application.
 
-(3) The list of recognised agencies and persons must specify the functions and activities for which each recognition was granted.
+(3) If the Director-General finally determines to refuse the application (in whole or in part), the Director-General must, as soon as practicable, give the applicant written notice of—
 
-(4) The Director-General must—
+- (a) the decision and the Director-General's reasons for it; and
+- (b) if applicable, the applicant's right to seek a review of that decision under [section 162](#DLM36111).
 
-- (a) make the list available for public inspection, without fee, at reasonable hours at the head office of the Ministry; and
-- (b) supply to any person, on request and on payment of a reasonable charge, a copy of that list.
+<details><summary>Amendment history</summary>
 
-(5) The list may be kept in such manner as the Director-General thinks fit, including, either wholly or partly, by means of a device or facility—
+- Section 109: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715477"></a>
+
+#### 110 Proposal to exclude members, or categories of members, from recognition of class
+
+(1) If the Director-General proposes to exclude any members, or categories of members, from the recognition of a class, the Director-General must consult those members and the applicant (if any) in accordance with [section 112X](#DLM4716812) about the exclusion of the members.
+
+(2) The notification given to the members and the applicant (if any) in accordance with [section 112X(a)](#DLM4716812) must—
+
+- (a) specify the grounds for proposing to exclude the members; and
+- (b) include a copy (or an adequate summary) of all material information the Director-General relies on in proposing to exclude the members.
+
+(3) If the Director-General finally determines to exclude any members, or categories of members, from the recognition of a class, the Director-General must, as soon as practicable, give those members and the applicant (if any) written notice of—
+
+- (a) the decision and the Director-General's reasons for it; and
+- (b) if applicable, the members' and the applicant's right to seek a review of that decision under [section 162](#DLM36111).
+
+<details><summary>Amendment history</summary>
+
+- Section 110: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715478"></a>
+
+#### 111 Director-General may impose or vary conditions of recognition
+
+(1) The Director-General may impose any conditions the Director-General thinks fit when he or she recognises an agency, a person, or a class of persons under any of [sections 101 to 105](#DLM4715467).
+
+(2) The Director-General may vary any conditions by, as appropriate,—
+
+- (a) giving a recognised agency or a recognised person written notice of the variation; or
+- (b) notifying a recognised class of the variation in accordance with [section 112W](#DLM4716811).
+
+(3) However, before varying a condition the Director-General must consult the recognised agency, recognised person, or recognised class in accordance with [section 112X](#DLM4716812) about the proposed variation, unless the agency is, or is within, the Ministry or the person is within the Ministry.
+
+(4) If a person acting under the delegated authority of the Director-General varies a condition, the recognised agency, the recognised person, or a member of the recognised class to whom the condition applies may seek a review of the variation under [section 162](#DLM36111).
+
+(5) Subsections (3) and (4) do not apply if the variation is made on the application of the recognised agency, recognised person, or recognised class in accordance with the terms of that application.
+
+(6) In this section, **vary** means—
+
+- (a) to impose additional conditions; or
+- (b) to revoke or amend any conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 111: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715480"></a>
+
+#### 112 Grant of recognition
+
+(1) If the Director-General recognises an agency, a person, or a class of persons, the Director-General must, as soon as practicable,—
+
+- (a) enter the name of the recognised agency or recognised person, or a definition of the class that allows the class to be accurately and readily identified, in the public register; and
+- (b) for a recognised agency or a recognised person, give the agency or person a notice of recognition; and
+- (c) for a recognised class,—
+  - (i) notify the class in accordance with [section 112W](#DLM4716811) of its recognition; and
+  - (ii) if there was an applicant, give the applicant written notice of the recognition of the class.
+
+(2) A notice of recognition must specify—
+
+- (a) the permissible functions and activities for which the recognition is granted; and
+- (b) for a recognised class, any members or categories of members that are excluded from the recognised class in accordance with [section 105(5)](#DLM4715471); and
+- (c) any conditions of recognition imposed under [section 111(1)](#DLM4715478); and
+- (d) the duration of the recognition under [section 112B](#DLM4715482).
+
+<details><summary>Amendment history</summary>
+
+- Section 112: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715481"></a>
+
+#### 112A Scope, effect, and transfer of recognition
+
+(1) Recognition of a recognised agency or a recognised person applies only to the particular agency or particular person specified in the notice of recognition.
+
+(2) If a class of persons is recognised,—
+
+- (a) that recognition applies—
+  - (i) to the class as defined in the public register; and
+  - (ii) to each member of that class, but only—
+    - (A) to the extent that the member carries out the specified functions and activities for which the class is recognised; and
+    - (B) while the member continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with [section 112(1)(a)](#DLM4715480); and
+- (b) each member of the class—
+  - (i) is a recognised person; and
+  - (ii) is subject to the duties of recognised persons set out in [section 112H](#DLM4715490); and
+  - (iii) may independently carry out the specified functions and activities for which the class is recognised; and
+  - (iv) may have the recognition of the class of which he or she is a member suspended or withdrawn for him or her only; and
+- (c) all conditions of recognition imposed on the class under [section 111](#DLM4715478), and all directions or other requirements that apply to the class, also apply to, and must be complied with by, each member of the class individually; and
+- (d) a suspension or withdrawal of the recognition of the class, and any condition or corrective action imposed under [section 112J(3)](#DLM4715493) on the suspension of the class, also applies to each member of the class individually; and
+- (e) each member of the class who carries out the specified functions and activities for which the class is recognised—
+  - (i) does so on his or her own account; and
+  - (ii) is personally responsible for his or her own actions or omissions.
+
+(3) Further to subsection (2), this Part applies to a recognised person who is recognised by virtue of being a member of a recognised class, as far as applicable and with all necessary modifications, as if—
+
+- (a) a reference to a recognised person's specified functions and activities were a reference to the specified functions and activities of the recognised class of which he or she is a member; and
+- (b) a reference to a recognised person's recognition were a reference to the class's recognition; and
+- (c) a reference to a recognised person's notice of recognition were a reference to the class's notice of recognition.
+
+(4) Recognition may not be transferred to a different agency, person, or class of persons, and may not vest by operation of law in any person other than the agency, person, or class of persons specified in the notice of recognition.
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715482"></a>
+
+#### 112B Duration of recognition
+
+(1) Recognition has effect for—
+
+- (a) a specified period commencing and ending on the dates stated in a notice of recognition in accordance with [section 112(2)(d)](#DLM4715480); or
+- (b) if no period is specified, an indefinite period.
+
+(2) However,—
+
+- (a) recognition ends if it is withdrawn under [section 112N](#DLM4715499) or [112O](#DLM4716800) or surrendered under [section 112Q](#DLM4716803); and
+- (b) recognition has no effect while it is suspended under [section 112J](#DLM4715493) or [112K](#DLM4715494).
+
+<details><summary>Amendment history</summary>
+
+- Section 112B: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715483"></a>
+
+#### 112C Renewal of recognition before expiry
+
+(1) If an agency, a person, or a class of persons is recognised for a specified period, then no later than 1 month before the end of that period—
+
+- (a) the agency, the person, or an appropriate representative may apply to the Director-General for renewal of the recognition; or
+- (b) the Director-General may renew the recognition without application if the agency, person, or class was initially recognised by the Director-General without application.
+
+(2) In determining whether to renew the recognition of an agency, a person, or a class of persons, the Director-General must consider the matters set out in (as applicable) [section 101(2)](#DLM4715467) and (3), [103(2)](#DLM4715469) and (3), or [105(3)(b)](#DLM4715471) and (4) unless the Director-General is satisfied that—
+
+- (a) either—
+  - (i) the circumstances of the agency, person, or class have not changed; or
+  - (ii) if the circumstances of the agency, person, or class have changed, those changes do not adversely affect the current recognition; and
+- (b) the reasons why the Director-General recognised the agency, person, or class still apply; and
+- (c) the agency or person has, or a sufficient proportion of the members of the class have, complied with all applicable conditions of recognition imposed under [section 111](#DLM4715478) and requirements of this Act during the period of recognition.
+
+(3) If the Director-General proposes to vary any conditions of recognition imposed on the agency, person, or class of persons under [section 111](#DLM4715478) when the Director-General renews the recognition, the Director-General—
+
+- (a) must vary the conditions in accordance with [section 111(2)](#DLM4715478) to (6); and
+- (b) may, by notice in writing to the agency, person, or class, temporarily extend the specified period of the existing recognition in order to allow consultation in accordance with [section 111(3)](#DLM4715478) (if required) to be completed before the period of recognition ends.
+
+(4) [Sections 108 to 112B](#DLM4715475) apply with all necessary modifications to applications under this section.
+
+(5) An application under this section that is received by the Director-General after the deadline specified in subsection (1) must be treated as if it were a new application for recognition under [section 101](#DLM4715467), [103](#DLM4715469), or [105](#DLM4715471), as applicable.
+
+(6) In this section, **appropriate representative** means any person who the Director-General is reasonably satisfied—
+
+- (a) represents the recognised class; or
+- (b) is an appropriate person to make an application on behalf of the class.
+
+<details><summary>Amendment history</summary>
+
+- Section 112C: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715485"></a>
+
+#### 112D Application for renewal of recognition
+
+An application for renewal of recognition under [section 112C](#DLM4715483) must—
+
+- (a) be in the appropriate form and manner provided or approved by the Director-General for that purpose; and
+- (b) be accompanied by the prescribed application fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 112D: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715486"></a>
+
+#### 112E Substituted notice of recognition
+
+(1) A recognised agency or a recognised person may apply to the Director-General for a new notice of recognition to be issued in substitution for an existing notice of recognition if—
+
+- (a) any conditions of recognition imposed on the agency or person are varied under [section 111(2)](#DLM4715478); or
+- (b) the existing notice has become disfigured or dilapidated, or contains a mistake; or
+- (c) the existing notice has been lost or destroyed.
+
+(2) The Director-General must cancel the existing notice of recognition and give a new notice of recognition in substitution for it if—
+
+- (a) an application for a substituted notice of recognition is made to the Director-General in the appropriate form and manner provided or approved by the Director-General for that purpose; and
+- (b) the application is accompanied by the prescribed application fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 112E: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715487"></a>
+
+#### 112F Ongoing recognition fees, charges, or levies
+
+Recognised agencies and recognised persons must pay the prescribed fee, charge, or levy (if any) for ongoing recognition for the prescribed period on or before the date provided or approved by the Director-General for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 112F: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+### Performance of specified functions and activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715489"></a>
+
+#### 112G Duties of recognised agencies
+
+(1) When carrying out its specified functions and activities, a recognised agency must ensure that it—
+
+- (a) carries out only functions and activities that are within the scope of those specified; and
+- (b) is adequately resourced and its systems are maintained to a level that ensures it is able to carry out those functions and activities; and
+- (c) has documented policies and procedures to safeguard the confidentiality of the information obtained or created while carrying out those functions and activities; and
+- (d) has systems, processes, and procedures to manage appropriately any conflict of interest that might arise while carrying out those functions and activities; and
+- (e) complies with all conditions of recognition imposed under [section 111](#DLM4715478); and
+- (f) complies with all applicable directions given under [section 81](#DLM35207); and
+- (g) complies with all applicable requirements of this Act.
+
+(2) When carrying out its specified functions and activities, a recognised agency must also ensure that each recognised person that the agency manages and supplies (if any)—
+
+- (a) maintains all competency requirements applicable to his or her recognition; and
+- (b) is not placed in a position or a situation that compromises his or her impartiality and independence in carrying out his or her specified functions and activities.
+
+(3) The duties in [section 112H](#DLM4715490) apply to a recognised agency (in addition to the duties in subsection (1)), but only to the extent that the agency is recognised to carry out its specified functions and activities itself (instead of being recognised to manage or supply a recognised person to carry out its specified functions and activities).
+
+<details><summary>Amendment history</summary>
+
+- Section 112G: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715490"></a>
+
+#### 112H Duties of recognised persons
+
+When carrying out his or her specified functions and activities, a recognised person must ensure that he or she—
+
+- (a) carries out only functions and activities that are within the scope of those specified; and
+- (b) maintains all competency requirements applicable to his or her recognition; and
+- (c) maintains an appropriate degree of impartiality and independence; and
+- (d) maintains appropriate confidentiality (particularly in respect of commercially sensitive matters) relating to operations and activities the person comes into contact with in the course of carrying out those functions and activities (except to the extent that the person is required to report under paragraph (e) or otherwise for the purposes of this Act), including matters relating to design, technology, systems, personnel, and practices; and
+- (e) reports to the Ministry (or any other specified authority), in accordance with any applicable requirements of this Act,—
+  - (i) any matter that a recognised person is required to report; and
+  - (ii) for a recognised risk management programme verifier, any failure to comply with, or any inadequacy in, a risk management programme; and
+  - (iii) for a recognised person who carries out functions and activities in relation to a regulated control scheme, any failure to comply with the scheme; and
+- (f) complies with all conditions of recognition imposed under [section 111](#DLM4715478); and
+- (g) complies with all applicable directions given under [section 81](#DLM35207); and
+- (h) complies with all applicable requirements of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 112H: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715491"></a>
+
+#### 112I Recognised agency or person may act in other capacities
+
+Nothing in [section 112G](#DLM4715489) or [112H](#DLM4715490) prevents a recognised agency or a recognised person from carrying out functions and activities that are outside the scope of the agency's or person's specified functions and activities, provided that the agency or person does not do so—
+
+- (a) in the agency's or person's capacity as a recognised agency or a recognised person; or
+- (b) while purporting to act as a recognised agency or a recognised person.
+
+<details><summary>Amendment history</summary>
+
+- Section 112I: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+### Suspension of recognition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715493"></a>
+
+#### 112J Suspension of recognition of recognised agency, recognised person, or recognised class
+
+(1) The Director-General may suspend all or part of the recognition of a recognised agency, recognised person, or recognised class if the Director-General has reasonable grounds to believe that—
+
+- (a) the performance of the agency, person, or a significant proportion of the members of the class is unsatisfactory, taking into account the requirements of the recognition; or
+- (b) the agency, person, or a significant proportion of the members of the class no longer meets 1 or more of the criteria on which that agency, person, or class was recognised under whichever of [sections 101 to 105](#DLM4715467) applies; or
+- (c) the agency, person, or a significant proportion of the members of the class has failed to comply with [section 112G](#DLM4715489) or [112H](#DLM4715490) or any other applicable requirements of this Act, and that failure causes the Director-General to question the ability of the agency, person, or class to carry out the specified functions or activities of the agency, person, or class; or
+- (d) for an agency or a person, the agency or person has failed to pay an ongoing recognition fee, charge, or levy within 30 days after the date on which it was due and payable.
+
+(2) The maximum period of suspension is 3 months.
+
+(3) The Director-General may do either or both of the following:
+
+- (a) impose conditions that must be satisfied before the suspension is lifted:
+- (b) require a suspended agency, person, or class to take appropriate corrective action to remedy the deficiency or failure that resulted in the suspension.
+
+<details><summary>Amendment history</summary>
+
+- Section 112J: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715494"></a>
+
+#### 112K Director-General may extend suspension of recognition
+
+(1) The Director-General may extend the period of a suspension under [section 112J](#DLM4715493) if the Director-General has reasonable grounds to believe that—
+
+- (a) any conditions imposed under that section have not been satisfied within the suspension period; or
+- (b) any corrective actions imposed under that section have not been fulfilled within the suspension period.
+
+(2) The period of extension—
+
+- (a) may be for any further period that the Director-General notifies in writing to the agency or the person, or notifies to the class in accordance with [section 112W](#DLM4716811), before the expiry of the original suspension; but
+- (b) must not exceed a further 3 months.
+
+(3) The Director-General may (in addition to any conditions or requirements imposed under [section 112J(3)](#DLM4715493)) do either or both of the following:
+
+- (a) impose conditions that must be satisfied before the extended period of suspension is lifted:
+- (b) require a suspended agency, person, or class to take appropriate corrective action to remedy the deficiency or failure that resulted in the suspension.
+
+<details><summary>Amendment history</summary>
+
+- Section 112K: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715495"></a>
+
+#### 112L Method of suspension of recognition
+
+(1) The Director-General must, as soon as practicable after deciding to suspend, or extend the suspension of, a recognised agency, recognised person, or recognised class, notify—
+
+- (a) a recognised agency or recognised person of the suspension of the agency or person; and
+- (b) a recognised agency of the suspension of a recognised person for whom the agency is responsible; and
+- (c) a recognised person of the suspension of any recognised agency that is responsible for that person; and
+- (d) a recognised class of the suspension of the class.
+
+(2) A notice of suspension must—
+
+- (a) be given to a recognised agency or a recognised person by notice in writing; and
+- (b) be given to a recognised class by notifying the class in accordance with [section 112W](#DLM4716811); and
+- (c) specify—
+  - (i) the reason for the suspension; and
+  - (ii) the date and time the suspension starts; and
+  - (iii) the period of the suspension; and
+  - (iv) the specified functions and activities that the suspension relates to; and
+  - (v) any conditions or corrective actions imposed under [section 112J(3)](#DLM4715493) or [112K(3)](#DLM4715494); and
+- (d) if applicable, set out the right of the recognised agency, recognised person, or recognised class (under [section 162](#DLM36111)) to seek a review of the decision to suspend the recognition of the agency, person, or class.
+
+(3) The Director-General may notify any suspension of recognition in the *Gazette*.
+
+(4) In subsections (1) to (3), **suspension** includes an extension of a suspension.
+
+<details><summary>Amendment history</summary>
+
+- Section 112L: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715497"></a>
+
+#### 112M Suspension does not limit other actions
+
+A suspension under [section 112J](#DLM4715493) or an extension of a suspension under [section 112K](#DLM4715494) does not affect any other actions that the Director-General may take under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 112M: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+### Withdrawal of recognition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4715499"></a>
+
+#### 112N Withdrawal of recognition of recognised agency or recognised person
+
+(1) The Director-General may withdraw all or part of the recognition of a recognised agency or a recognised person if the Director-General has reasonable grounds to believe that—
+
+- (a) suspending all or part of the agency’s or person’s recognition under [section 112J](#DLM4715493) (or extending a suspension under [section 112K](#DLM4715494)) would be justified, but repeated suspensions in the past have been ineffective; or
+- (b) the agency or person is no longer a fit and proper person to carry out the agency's or person's specified functions and activities; or
+- (c) the agency or person has failed to comply with [section 112G](#DLM4715489) or [112H](#DLM4715490) or any other applicable requirements of this Act, and that failure causes the Director-General to question the agency’s or the person’s ability to carry out the agency's or person's specified functions or activities; or
+- (d) the agency or person has ceased to operate as a recognised agency or a recognised person; or
+- (e) the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in [section 112J(1)(d)](#DLM4715493); or
+- (f) the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
+- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+(2) However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with [section 112X](#DLM4716812) about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
+
+(3) The notification given to the agency or person in accordance with [section 112X(a)(i)](#DLM4716815) must—
+
+- (a) specify the grounds for the proposed withdrawal; and
+- (b) include a copy (or an adequate summary) of all material information the Director-General relies on in proposing to withdraw the recognition.
+
+<details><summary>Amendment history</summary>
+
+- Section 112N: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716800"></a>
+
+#### 112O Withdrawal of recognition of recognised class
+
+(1) The Director-General may withdraw all or part of the recognition of a recognised class if the Director-General has reasonable grounds to believe that a significant proportion of the members of the class—
+
+- (a) have ceased to hold a qualification or meet 1 or more other membership criteria according to which the class is defined in the public register in accordance with [section 112(1)(a)](#DLM4715480); or
+- (b) have failed to comply with [section 112H](#DLM4715490) or any other applicable requirements of this Act, and that failure causes the Director-General to question the class’s ability to carry out the class's specified functions or activities.
+
+(2) However, before withdrawing recognition on the ground set out in subsection (1)(b), the Director-General must consult the recognised class in accordance with [section 112X](#DLM4716812) about the proposed withdrawal of recognition.
+
+(3) The notification given to the recognised class in accordance with [section 112X(a)(ii)](#DLM4716812) must—
+
+- (a) specify the grounds for the proposed withdrawal; and
+- (b) include a copy (or an adequate summary) of all material information the Director-General relies on in proposing to withdraw the recognition.
+
+<details><summary>Amendment history</summary>
+
+- Section 112O: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716801"></a>
+
+#### 112P Method of withdrawal of recognition
+
+(1) The Director-General must, as soon as practicable after deciding to withdraw all or part of the recognition of a recognised agency, recognised person, or recognised class, notify—
+
+- (a) a recognised agency or recognised person of the withdrawal of recognition of the agency or person; and
+- (b) a recognised agency of the withdrawal of recognition of a person for whom the agency is responsible; and
+- (c) a recognised person of the withdrawal of recognition of any recognised agency that is responsible for that person; and
+- (d) a recognised class and, if there was an applicant on behalf of the class, the applicant of the withdrawal of recognition of the class.
+
+(2) A notice of withdrawal must—
+
+- (a) be given to a recognised agency, a recognised person, or an applicant by notice in writing; and
+- (b) be given to a recognised class by notifying the class in accordance with [section 112W](#DLM4716811); and
+- (c) specify—
+  - (i) the reason for the withdrawal; and
+  - (ii) the date and time the withdrawal takes effect; and
+  - (iii) the specified functions and activities that the withdrawal relates to; and
+- (d) if applicable, set out the right of the recognised agency, recognised person, or recognised class (under [section 162](#DLM36111)) to seek a review of the decision to withdraw the recognition.
+
+(3) The Director-General may notify any withdrawal of recognition in the *Gazette*.
+
+(4) An agency or a person who is recognised under any of [sections 101 to 104](#DLM4715467) and whose recognition is withdrawn must return the agency’s or person’s notice of recognition to the Director-General as soon as practicable after the withdrawal of recognition takes effect.
+
+(5) An agency or a person whose recognition is withdrawn must, as soon as practicable after the withdrawal of recognition takes effect, take reasonable steps to notify each person who was a client of the agency or person immediately before the withdrawal that the agency's or person’s recognition has been withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Section 112P: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+### Surrender of recognition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716803"></a>
+
+#### 112Q Surrender of recognition
+
+(1) A recognised agency or recognised person may—
+
+- (a) surrender his, her, or its recognition by written notice to the Director-General; and
+- (b) specify in the notice a future date on which the surrender is to take effect.
+
+(2) Before the date on which a surrender takes effect, the recognised agency or recognised person that is surrendering his, her, or its recognition must,—
+
+- (a) for a recognised agency, notify the surrender to any recognised persons for whom the agency is responsible; and
+- (b) for a recognised person, notify the surrender to any recognised agency that is responsible for that person; and
+- (c) take reasonable steps to notify each person who will be a client of the agency or person immediately before the surrender that the agency's or person’s recognition is surrendered.
+
+<details><summary>Amendment history</summary>
+
+- Section 112Q: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716804"></a>
+
+#### 112R Effective date of surrender of recognition
+
+A surrender takes effect on the later of—
+
+- (a) the date specified in the notice given in accordance with [section 112Q(1)](#DLM4716803); or
+- (b) the date on which the Director-General records the surrender in the public register in accordance with [section 112T(1)(b)(v)](#DLM4716807) or removes the agency or person from the public register in accordance with [section 112V(3)](#DLM4716809).
+
+<details><summary>Amendment history</summary>
+
+- Section 112R: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+### Public register of recognised agencies, recognised persons, and recognised classes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716806"></a>
+
+#### 112S Public register of recognised agencies, recognised persons, and recognised classes to be kept
+
+(1) The Director-General must keep and maintain a public register of each—
+
+- (a) recognised agency:
+- (b) recognised person:
+- (c) recognised class.
+
+(2) The public register may be kept in any manner the Director-General thinks fit, including, either wholly or partially, by means of a device or facility—
 
 - (a) that records or stores information electronically or by other means; and
 - (b) that permits the information so recorded to be readily inspected or reproduced in usable form; and
-- (c) that permits the information to be accessed by electronic means, including (without limitation) by means of remote logon access.
+- (c) that permits the information to be accessed by electronic means, including by means of remote log-on access.
+
+(3) The purpose of the public register is to—
+
+- (a) enable members of the public and persons operating industries regulated under this Act to know who is recognised to carry out particular functions and activities for the purposes of this Act; and
+- (b) facilitate the compliance, audit, and other supporting and administrative functions of the Ministry under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 112 heading: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 112(1): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 112(2)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 112(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 112S: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716807"></a>
+
+#### 112T Contents of public register
+
+(1) The public register must contain all of the following information:
+
+- (a) for each recognised agency and recognised person,—
+  - (i) the full name and the business or other contact address (including the electronic address, if available) of the agency or person; and
+  - (ii) any suspension of the agency's or person's recognition; and
+- (b) for each recognised class,—
+  - (i) a definition of the class that allows the class to be accurately and readily identified; and
+  - (ii) 1 or more of the following:
+    - (A) a list of the members of the class:
+    - (B) a statement specifying where a copy of a list of the members of the class may be obtained:
+    - (C) a statement specifying where information about the membership of the class may be obtained; and
+  - (iii) a list of any members, or a description of any categories of members, within the class that are excluded from the recognised class in accordance with [section 105(5)](#DLM4715471); and
+  - (iv) any suspension of the class's recognition; and
+  - (v) a list of any members of the class whose recognition has been suspended, withdrawn, or surrendered and the date on which the suspension, withdrawal, or surrender takes effect; and
+- (c) the specified functions and activities of each recognised agency, recognised person, and recognised class; and
+- (d) the date on which each agency, person, and class was recognised and the duration of that recognition; and
+- (e) any other particulars that are prescribed in regulations made under this Act.
+
+(2) A suspension of recognition that is recorded on the public register must specify—
+
+- (a) the date and time the suspension starts; and
+- (b) the period of the suspension; and
+- (c) the specified functions and activities that the suspension relates to.
+
+(3) If a person is recognised as both a recognised agency and a recognised person, the information referred to in subsection (1)(a)(i) and (c) to (e) must either—
+
+- (a) be recorded twice, once in the recognised person part of the register, and again in the recognised agency part of the register; or
+- (b) be recorded in one of those areas of the register and cross-referenced in the other area of the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 112T: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716808"></a>
+
+#### 112U Inspection of public register
+
+The Director-General must—
+
+- (a) make the public register available for public inspection, free of charge, at reasonable hours at the head office of the Ministry; and
+- (b) supply to any person, on request and on payment of a reasonable charge (if any), a copy of any entries on the public register.
+
+<details><summary>Amendment history</summary>
+
+- Section 112U: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716809"></a>
+
+#### 112V Removal from public register
+
+(1) The Director-General must, as soon as practicable, remove the name of a recognised agency, recognised person, or recognised class from the public register if the period for which the recognition is granted expires and is not extended under section 112C(3)(b) or renewed.
+
+(2) Subsection (3) applies if the recognition of a recognised agency, a person who is recognised under [section 103](#DLM4715469), or a recognised class is—
+
+- (a) withdrawn under [section 112N](#DLM4715499) or [112O](#DLM4716800); or
+- (b) surrendered under [section 112Q](#DLM4716803).
+
+(3) The Director-General must, as soon as practicable after withdrawing the recognition or being notified of the surrender,—
+
+- (a) record the withdrawal or surrender and the date on which it takes effect; and
+- (b) remove that agency, person, or class from the public register.
+
+<details><summary>Amendment history</summary>
+
+- Section 112V: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+### Miscellaneous matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716811"></a>
+
+#### 112W Notification to category or class of persons
+
+(1) If any matter is required to be notified to a category or class of persons or a recognised class under this Part, it must be notified in 1 or more of the following ways:
+
+- (a) by notice in the *Gazette*:
+- (b) by publication in all major metropolitan daily newspapers on at least 2 occasions:
+- (c) by notifying a person who the Director-General is reasonably satisfied represents the category or class or is an appropriate person to receive a notification on behalf of the category or class:
+- (d) if there was an applicant for the recognition of the class, by notifying that applicant:
+- (e) by publication, either temporarily or permanently, on the Ministry’s public Internet site:
+- (f) by mail or email to all members of the category or class:
+- (g) in any other manner that the Director-General is reasonably satisfied will ensure that the matter is sufficiently notified to the category or class.
+
+(2) In deciding which methods of notification are most appropriate in any particular case, the Director-General must consider—
+
+- (a) the nature and significance of the matter required to be notified; and
+- (b) the size and type of the category or class of persons and its characteristics, geographical spread, and degree of representation and organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 112W: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716812"></a>
+
+#### 112X Means of consultation
+
+If the Director-General is required to consult a person or a category or class of persons under this Part, the Director-General must—
+
+- (a) notify the person or persons of the matter to be consulted on (the **matter**) by, as applicable,—
+  - (i) giving the person written notice; or
+  - (ii) notifying the category or class of persons in accordance with [section 112W](#DLM4716811); and
+- (b) give all persons who are notified of the matter a reasonable opportunity to make a written submission on the matter; and
+- (c) if provided for in the notice (at the discretion of the Director-General), give all persons who are notified of the matter a reasonable opportunity to make an oral submission on the matter; and
+- (d) consider any submissions that he or she receives on the matter from any person who was notified of the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 112X: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716814"></a>
+
+#### 112Y Director-General may require notification of termination of contracts
+
+(1) The Director-General may, by notice under [section 167](#DLM36133), require any recognised risk management programme verifier or recognised risk management programme verifying agency to notify the Director-General of the termination of any contract with a client for managing or carrying out verification functions and activities.
+
+(2) The notice may apply generally or to any particular case or class of case.
+
+(3) The recognised risk management programme verifier or recognised risk management programme verifying agency must notify the Director-General in writing of the termination as soon as practicable, and in no case later than 7 days after it occurs.
+
+<details><summary>Amendment history</summary>
+
+- Section 112Y: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="DLM4716815"></a>
+
+#### 112Z Director-General must consider exemption, waiver, or refund of fees
+
+(1) The Director-General must consider whether an exemption, a waiver, or a refund of all or part of a prescribed fee, charge, or levy is appropriate if—
+
+- (a) an application is made under [section 107](#DLM4715474) by 1 person for more than 1 type of recognition (for example, if a person applies to be recognised as both a recognised agency and a recognised person); or
+- (b) an application is made under [section 112C](#DLM4715483) by 1 person to renew more than 1 type of recognition; or
+- (c) 1 person is liable under [section 112F](#DLM4715487) to pay a prescribed fee, charge, or levy for ongoing recognition under more than 1 of [sections 101 to 105](#DLM4715467).
+
+(2) However, subsection (1) only applies if regulations prescribing the relevant fee, charge, or levy authorise the Director-General to grant an exemption, waiver, or refund in these circumstances (*see* [section 121](#DLM35728)).
+
+<details><summary>Amendment history</summary>
+
+- Section 112Z: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
@@ -3560,7 +4180,7 @@ Regulation deemed revoked on close of 31 December 2012 unless confirmed prior to
 - (c) falsifies, removes, misuses, alters, misapplies, misrepresents, or fails to apply any identification, differentiation, or security system or device specified or approved or required under [section 158](#DLM35792); or
 - (d) misrepresents, substitutes in whole or in part, adulterates, or otherwise tampers with animal material or animal product to which this Act applies so that it no longer matches or complies with its identification, description, certificate, label, or official assurance; or
 - (e) falsifies, alters, or misapplies any certificate or declaration or other statutory form attached or relating to any animal material or animal product that is required or authorised to be used under this Act, or any official assurance, or tampers with any animal material or animal product that is subject to such a certificate, declaration, form, or assurance; or
-- (f) falsifies, removes, suppresses, or tampers with any samples, test procedures, test results, or evidence taken or seized by an animal product officer, official assessor, or other recognised or authorised person or body in the exercise of their functions or powers under this Act; or
+- (f) falsifies, removes, suppresses, or tampers with any samples, test procedures, test results, or evidence taken or seized by an animal product officer, official assessor, recognised agency, or other recognised or authorised person in the exercise of their functions or powers under this Act; or
 - (g) falsifies, removes, suppresses, or tampers with any samples, test procedures, or test results taken by or for an operator of a registered risk management programme for the purposes of that programme or this Act, or by or for a person subject to the requirements of a regulated control scheme for the purposes of that scheme or this Act; or
 - (h) aids, abets, incites, counsels, procures, or conspires with any other person to commit an offence under this section.
 
@@ -3573,6 +4193,8 @@ Regulation deemed revoked on close of 31 December 2012 unless confirmed prior to
 
 <details><summary>Amendment history</summary>
 
+- Section 127(1)(f): amended, on 31 August 2012, by [section 11(a)](../2012/59-animal-products-amendment-act-2012.md#DLM4443795) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 127(1)(f): amended, on 31 August 2012, by [section 11(b)](../2012/59-animal-products-amendment-act-2012.md#DLM4443795) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 127(1)(f): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 </details>
@@ -3728,8 +4350,8 @@ who is acting in the exercise or performance of a function, power, or duty under
 (1) A person commits an offence who, without reasonable excuse,—
 
 - (a) being the operator of a risk management programme, breaches or fails to carry out any of the duties specified in [section 16](#DLM34325); or
-- (b) being a recognised agency, breaches or fails to carry out any of the duties specified in [section 106](#DLM35281); or
-- (c) being a recognised person, breaches or fails to carry out any of the duties specified in [section 107](#DLM35283); or
+- (b) being a recognised agency, breaches or fails to carry out any of the duties specified in [section 112G](#DLM4715489); or
+- (c) being a recognised person, breaches or fails to carry out any of the duties specified in [section 112H](#DLM4715490); or
 - (d) being a registered exporter, breaches or fails to carry out any of the duties specified in [section 51](#DLM34811).
 
 (2) A person who commits an offence under subsection (1) is liable on summary conviction—
@@ -3746,20 +4368,25 @@ who is acting in the exercise or performance of a function, power, or duty under
 - (a) for operators of risk management programmes, the duties specified in—
   - (i) [section 16(1)(c)](#DLM34325) (ensuring operations under a programme are adequately implemented and resourced):
   - (ii) [section 16(1)(d)](#DLM34325) (ensuring operations under programme are commensurate with capability and capacity of premises or place, facilities, equipment, and staff, etc):
-  - (iii) [section 16(1)(e)](#DLM34325) (giving recognised persons appropriate freedom and access for their functions and activities):
+  - (iii) [section 16(1)(e)](#DLM34325) (giving recognised agencies and recognised persons appropriate freedom and access for their functions and activities):
 - (b) for recognised persons, the duties specified in—
-  - (i) [section 107(c)](#DLM35283) (maintaining impartiality and independence):
-  - (ii) [section 107(e)](#DLM35283) (reporting required matters to appropriate Ministry official):
-  - (iii) [section 107(f)](#DLM35283) (recognised risk management programme verifiers to be under management of recognised risk management programme verifying agency):
+  - (i) [section 112H(c)](#DLM4715490) (maintaining impartiality and independence):
+  - (ii) [section 112H(e)](#DLM4715490) (reporting required matters to Ministry):
+  - (iii) *\[Repealed\]*
 - (c) for exporters, the duties specified in [section 51(b)](#DLM34811) (export only material or products that meet relevant standards and specifications, and relevant overseas market access requirements).
 
 <details><summary>Amendment history</summary>
 
+- Section 134(1)(b): amended, on 31 August 2012, by [section 12(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 134(1)(c): amended, on 31 August 2012, by [section 12(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 134(3)(a)(iii): amended, on 31 August 2012, by [section 12(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(3)(a)(iii): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 134(3)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 134(3)(b)(iii): substituted, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 134(3)(b)(iii): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 134(3)(b)(i): amended, on 31 August 2012, by [section 12(4)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 134(3)(b)(ii): amended, on 31 August 2012, by [section 12(5)(a)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 134(3)(b)(ii): amended, on 31 August 2012, by [section 12(5)(b)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 134(3)(b)(iii): repealed, on 31 August 2012, by [section 12(6)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
@@ -3835,7 +4462,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
 - (b) a certificate purporting to be signed by any person authorised by this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to delegate to any person, or to persons of any kind or description, the exercise or performance of any power or function under this Act, stating that—
   - (i) the person has delegated the exercise or performance of the power or function specified in the certificate to the person specified in the certificate; or
   - (ii) the person has delegated the exercise of the power or function specified in the certificate to persons of a kind or description specified in the certificate, and that a named person specified in the certificate is a person of that kind or description:
-- (c) a certificate purporting to be signed by an analyst or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
+- (c) a certificate purporting to be signed by an analyst, a recognised agency, or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
 - (d) a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under [section 167](#DLM36133):
 - (e) a document purporting to be a copy of a registered risk management programme:
 - (f) a document purporting to be a copy of an official assurance or a statement given under [section 83](#DLM35217):
@@ -3843,7 +4470,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
 
 (2) The production of a certificate or document purporting to be a certificate or document to which subsection (1) applies is prima facie evidence that it is such a certificate or document, without proof of the signature of the person purporting to have signed it or of its nature.
 
-(3) No certificate of an analyst or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
+(3) No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
 (4) A certificate or document to which subsection (1) applies is not admissible in evidence unless—
 
@@ -3857,7 +4484,9 @@ In any proceedings for an offence against this Act relating to the sale of anima
 - Section 140(1)(a)(i): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(a)(i): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)(a)(iia): inserted, on 1 June 2005, by [section 23](../2005/26-animal-products-amendment-act-2005.md#DLM338088) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)(c): amended, on 31 August 2012, by [section 13(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(3): amended, on 31 August 2012, by [section 13(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 </details>
@@ -4231,15 +4860,22 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 #### 162 Right of review of certain decisions made under delegated authority
 
-(1) This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General, or by a person or organisation acting pursuant to an arrangement or contract with the Director-General:
+(1) This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General:
 
 - (a) a decision to refuse to register a risk management programme under [section 23](#DLM34356) or an amendment to a programme under [section 25](#DLM34359):
 - (b) a decision to suspend all or any operations under a risk management programme under [section 27](#DLM34363), or to deregister a programme under [section 28](#DLM34365), or to remove an animal product business or part-business from coverage of a programme under [section 28A](#DLM34368):
-- (c) a decision to refuse to recognise a person or body under [section 104](#DLM35268):
-- (d) a decision to suspend or withdraw recognition of a person or agency under [section 108A](#DLM35297) or [section 109](#DLM35299):
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) a decision to refuse to register a person as an exporter under [section 56](#DLM34823):
 - (f) a decision to deregister an exporter or to suspend export operations under [section 58](#DLM34825):
-- (g) a decision to refuse to list an operation as a game estate under [section 65I](#DLM34869), or to delist a game estate under [section 65J](#DLM34871).
+- (g) a decision to refuse to list an operation as a game estate under [section 65I](#DLM34869), or to delist a game estate under [section 65J](#DLM34871):
+- (h) a decision to refuse an application to recognise an agency under [section 101](#DLM4715467):
+- (i) a decision to refuse an application to recognise a person under [section 103](#DLM4715469):
+- (j) a decision to refuse an application to recognise a class under [section 105](#DLM4715471):
+- (k) a decision to exclude any members, or categories of members, from the recognition of a class under [section 105(5)](#DLM4715471):
+- (l) a decision to vary a condition of recognition under [section 111](#DLM4715478), unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
+- (m) a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under [section 112J](#DLM4715493) or [112K](#DLM4715494):
+- (n) a decision to withdraw recognition of an agency, a person, or a class under [section 112N](#DLM4715499) or [112O](#DLM4716800).
 
 (2) A person who is dissatisfied with any such decision may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in making the original decision.
 
@@ -4261,10 +4897,18 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 <details><summary>Amendment history</summary>
 
+- Section 162(1): amended, on 31 August 2012, by [section 14(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(b): substituted, on 26 September 2002, by [section 45(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148077) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 162(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 162(1)(d): substituted, on 1 June 2005, by [section 25](../2005/26-animal-products-amendment-act-2005.md#DLM338090) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 162(1)(c): repealed, on 31 August 2012, by [section 14(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(d): repealed, on 31 August 2012, by [section 14(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(g): added, on 26 September 2002, by [section 45(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148077) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 162(1)(h): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(i): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(j): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(k): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(l): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(m): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(n): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
@@ -4343,6 +4987,8 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (a) has functions for the purposes of the administration of this Act, whether as a recognised person, recognised agency, official assessor, or otherwise; and
 - (b) is a person or body who is not a Ministry employee or officer or group of Ministry employees or officers.
 
+(1A) However, [section 112W](#DLM4716811) overrides this section if the relevant person is a member of a recognised class.
+
 (2) Where the Director-General wishes to issue a notification to a relevant person, the Director-General may issue that notification—
 
 - (a) to the relevant person directly; or
@@ -4370,6 +5016,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 - Section 165A: inserted, on 26 September 2002, by [section 46](../2002/29-animal-products-amendment-act-2002.md#DLM148078) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 165A(1)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 165A(1A): inserted, on 31 August 2012, by [section 15](../2012/59-animal-products-amendment-act-2012.md#DLM4443799) of the Animal Products Amendment Act 2012 (2012 No 59).
 
 </details>
 
@@ -4385,13 +5032,22 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (b) prescribing requirements, criteria, specifications, and other related matters in respect of regulated control schemes in accordance with [section 38](#DLM34391):
 - (c) prescribing animal product standards, including criteria, specifications, and other related matters, in accordance with [section 44](#DLM34399):
 - (d) prescribing exemptions for any class of consignment, animal material or product, or person for the purposes of [section 50](#DLM34810), including prescribing conditions in respect of any such exemption and authorising the Director-General to exempt or impose conditions in relation to any consignment, animal material or product, or person of a prescribed class:
-- (e) prescribing procedures and requirements relating to the recognition of agencies and persons:
+- (e) prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under [Part 8](#DLM4715459):
+- (ea) prescribing competencies, qualifications, experience, or other requirements that must be met—
+  - (i) in order for a person to be recognised as a recognised agency or a recognised person under [Part 8](#DLM4715459):
+  - (ii) in order for a class of persons to be recognised as a recognised class under [Part 8](#DLM4715459):
+  - (iii) by a recognised agency, recognised person, or recognised class:
+  - (iv) by an official assessor:
+- (eb) prescribing performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person, a recognised class, or an official assessor when it is carrying out, its specified functions and activities:
+- (ec) prescribing any particulars that must be contained in the public register:
 - (f) prescribing procedures and requirements relating to the registration of exporters:
 - (g) prescribing procedures and requirements for applying for and obtaining official assurances, and otherwise prescribing matters in relation to official assurances:
 - (h) prescribing procedures and requirements relating to the use by persons of identification, differentiation, and security systems and devices approved or specified under [section 158](#DLM35792), including prohibitions, restrictions, and conditions on the use of such systems and devices:
-- (i) imposing and prescribing fees, charges, levies, and other cost recovery mechanisms for the purposes of [Part 9](#DLM35716), and generally for the purposes of this Act:
+- (i) prescribing fees, charges, or levies for the purposes of this Act in accordance with the requirements for regulations made under [section 117](#DLM35723) or [118](#DLM35725), including—
+  - (i) fees or charges for applications, renewals, or related matters under this Act (for example, for applications for registration under [Part 2](#DLM34308) or [5](#DLM34802) or for applications for recognition under [Part 8](#DLM4715459)):
+  - (ii) fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under [Part 2](#DLM34308) or [5](#DLM34802), for ongoing listing under [Part 6](#DLM34877), or for ongoing recognition under [Part 8](#DLM4715459)):
 - (j) prescribing records, returns, or information in relation to animal material or animal products or associated things which any person or class of persons may be required to keep or provide to the Director-General or any animal product officer or official assessor:
-- (k) prescribing performance standards, criteria, and specifications for recognised persons, recognised agencies, and official assessors, including requirements as to competencies, experience, and qualifications:
+- (k) *\[Repealed\]*
 - (ka) prescribing procedures and requirements for the listing of game estates:
 - (l) prescribing procedures and requirements for the listing of homekill and recreational catch service providers:
 - (m) prescribing for the purposes of [section 69](#DLM34886) classes of persons who may kill or process for reward homekill or recreational catch without requiring to be listed as homekill or recreational catch service providers:
@@ -4407,8 +5063,12 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 <details><summary>Amendment history</summary>
 
-- Section 166(1)(e): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 166(1)(k): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 166(1)(e): replaced, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(ea): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(eb): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(ec): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(i): replaced, on 31 August 2012, by [section 16(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(k): repealed, on 31 August 2012, by [section 16(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(ka): inserted, on 26 September 2002, by [section 47](../2002/29-animal-products-amendment-act-2002.md#DLM148081) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -4424,7 +5084,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (ba) specifying for the purposes of [section 24(3)](#DLM34357) the circumstances that will not be treated as involving a change in the operator of a registered risk management programme:
 - (c) specifying matters in relation to the amendment of risk management programmes under [section 25](#DLM34359), including specifying the kinds of changes that do not constitute an amendment requiring registration, and specifying the amount of notice of a future amendment that may be required:
 - (d) specifying matters in relation to the updating of risk management programmes under [section 26](#DLM34362):
-- (e) notifying requirements in relation to the termination of contracts with recognised risk management programme verifying agencies under [section 36](#DLM34386):
+- (e) notifying requirements in relation to the termination of contracts with recognised risk management programme verifiers or recognised risk management programme verifying agencies under [section 112Y](#DLM4716814):
 - (f) setting specifications for the purposes of, or imposing, a regulated control scheme for overseas market access purposes under [section 40(1)(b)](#DLM34394):
 - (g) setting specifications under a regulated control scheme in accordance with section 40:
 - (h) setting specifications and providing for matters of detail in relation to animal product standards in accordance with [section 45](#DLM34800):
@@ -4438,15 +5098,18 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (lb) specifying other particulars to be shown in the register of game estates kept under [section 65F](#DLM34863):
 - (lc) for the purposes of [sections 67(2)](#DLM34880), [68(2)](#DLM34884), and [69(3)](#DLM34886), imposing conditions in respect of the sale or disposal to renderers of any parts of a homekill or recreational catch product:
 - (ld) requiring the making of declarations under [section 81A](#DLM35209), and specifying matters in relation to the declarations:
-- (m) specifying the requirements and procedures for the recognition of agencies and persons under [section 102](#DLM35259):
+- (m) specifying requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under [Part 8](#DLM4715459):
+- (maa) specifying competencies, qualifications, experience, or other requirements that must be met—
+  - (i) in order for a person to be recognised as a recognised agency or a recognised person under [Part 8](#DLM4715459):
+  - (ii) in order for a class of persons to be recognised as a recognised class under [Part 8](#DLM4715459):
+  - (iii) by a recognised agency, recognised person, or recognised class:
+  - (iv) by an official assessor:
+- (maab) specifying performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person, a recognised class, or an official assessor when it is carrying out, its specified functions and activities:
 - (ma) specifying the value to be attributed to any component of a formula of a kind referred to in [section 117(4A)](#DLM35723) that determines fees or charges:
 - (n) notifying, and setting specifications in relation to, identification and differentiation systems and security devices specified or approved under [section 158](#DLM35792) for the purposes of this Act:
-- (o) specifying records and other information to be kept and returns to be made by any person for the purposes of [section 159](#DLM35796):
-- (p) specifying the competencies or qualifications or experience or other requirements to be met by—
-  - (i) recognised agencies, or persons or bodies wishing to become recognised agencies:
-  - (ii) recognised persons, or persons wishing to become recognised persons:
-  - (iii) official assessors:
-- (q) specifying performance standards and other matters in respect of the performance of their functions by recognised agencies, recognised persons, and official assessors.
+- (o) specifying records and other information to be kept and returns to be made by any person for the purposes of [section 159](#DLM35796).
+- (p) *\[Repealed\]*
+- (q) *\[Repealed\]*
 
 (2) Any notice under subsection (1) must be notified in accordance with [section 164](#DLM36119).
 
@@ -4458,7 +5121,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 <details><summary>Amendment history</summary>
 
 - Section 167(1)(ba): inserted, on 26 September 2002, by [section 48(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(e): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)(e): replaced, on 31 August 2012, by [section 17(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 167(1)(ja): inserted, on 26 September 2002, by [section 48(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 167(1)(ja): amended, on 20 September 2007, by [section 4](../2007/39-animal-products-amendment-act-2007.md#DLM968001) of the Animal Products Amendment Act 2007 (2007 No 39).
 - Section 167(1)(jb): inserted, on 1 June 2005, by [section 26](../2005/26-animal-products-amendment-act-2005.md#DLM338091) of the Animal Products Amendment Act 2005 (2005 No 26).
@@ -4466,10 +5129,12 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 167(1)(lb): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 167(1)(lc): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 167(1)(ld): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(m): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 167(1)(m): replaced, on 31 August 2012, by [section 17(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)(maa): inserted, on 31 August 2012, by [section 17(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)(maab): inserted, on 31 August 2012, by [section 17(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 167(1)(ma): inserted, on 26 September 2002, by [section 48(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(p)(ii): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 167(1)(q): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 167(1)(p): repealed, on 31 August 2012, by [section 17(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)(q): repealed, on 31 August 2012, by [section 17(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 167(3): added, on 26 September 2002, by [section 48(5)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -4569,11 +5234,33 @@ District Court Judge<br>(*or* Community Magistrate)<br>(*or* Justice of the Peac
 
 </details>
 
+**Animal Products Amendment Act 2012**
+
+2012-8-30
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Animal Products Amendment Act 2012](../2012/59-animal-products-amendment-act-2012.md#DLM4443702).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Animal Products Act 1999.
+
+#### 18 Transitional provision for agencies or persons recognised under principal Act
+
+An agency or a person that, immediately before the commencement of this Act, was recognised to carry out specified functions under Part 8 of the principal Act is deemed to have been recognised to carry out those specified functions under Part 8 of the principal Act, as amended by this Act, and anything evidencing the recognition is valid as a notice of recognition under Part 8 of the principal Act, as amended, until it expires or is suspended or revoked.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 21 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4585,7 +5272,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4613,6 +5300,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products Amendment Act 2012](../2012/59-animal-products-amendment-act-2012.md#DLM4443702) (2012 No 59)
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572)
 
