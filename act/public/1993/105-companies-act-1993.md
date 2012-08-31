@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 31 August 2012
 
 **Assent:** 28 September 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to reform the law relating to companies, and, in particular,—
 
@@ -1350,11 +1350,11 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 - (c) the consideration paid or payable for the shares acquired:
 - (d) if known to the company, the identity of the seller and, if the seller was not the beneficial owner, the beneficial owner.
 
-(2A) Within 3 months after the shares are acquired, the company must send to each shareholder a notice containing the particulars referred to in subsection (2).
+(2A) *\[Repealed\]*
 
 (2B) Acquisitions may be made under subsection (1) by any director or employee of the company who is authorised to do so by the resolution of the board under that subsection.
 
-(3) If a company fails to comply with subsection (2) or subsection (2A),—
+(3) If a company fails to comply with subsection (2),—
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
@@ -1362,9 +1362,9 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 <details><summary>Amendment history</summary>
 
 - Section 65(2): substituted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 65(2A): inserted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 65(2A): repealed, on 31 August 2012, by [section 4(1)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443908) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Section 65(2B): inserted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 65(3): amended, on 1 July 1994, by section 11(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 65(3): amended, on 31 August 2012, by [section 4(2)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443908) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
 
@@ -2506,13 +2506,18 @@ give a written notice to the company requiring the company to purchase those sha
 
 #### 112B Interest payable on outstanding payments
 
-(1) Interest is payable on any sum that must be paid under [section 112](#DLM320498) or [112A](#DLM1624955) that is outstanding after the date on which it falls due on the basis and at the rate that the arbitral tribunal thinks fit having regard to all of the circumstances.
+(1) Interest on any sum that must be paid under [section 112](#DLM320498) or [112A](#DLM1624955) that is outstanding after the date on which it falls due is payable,—
 
-(2) The sum on which interest is payable under subsection (1) includes any interest or damages for loss awarded under [section 112A](#DLM1624955).
+- (a) in the case of a share price determined under [section 112](#DLM320498), at the same rate of interest as the prescribed rate under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and
+- (b) in the case of a share price determined under [section 112A](#DLM1624955), on the basis and at the rate that the arbitral tribunal thinks fit having regard to all of the circumstances.
+
+(2) The sum on which interest is payable under subsection (1)(b) includes any interest or damages for loss awarded under [section 112A](#DLM1624955).
 
 <details><summary>Amendment history</summary>
 
 - Section 112B: inserted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Section 112B(1): replaced, on 31 August 2012, by [section 5(1)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443909) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Section 112B(2): amended, on 31 August 2012, by [section 5(2)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443909) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
 
@@ -7444,17 +7449,20 @@ Corporations Act 2001 s 445B (Aust)
 
 #### 239ADC Termination of deed
 
-A deed of company arrangement may be terminated—
+(1) A deed of company arrangement may be terminated—
 
 - (a) by the court under [section 239ADD](#DLM321614); or
 - (b) by a resolution of the creditors under [section 239ADE](#DLM321615); or
 - (c) automatically, if the deed specifies circumstances in which the deed will terminate, and those circumstances occur.
+
+(2) The deed administrator must give written notice to the Registrar of the fact that a deed has been terminated under subsection (1)(a) or (c).
 
 Corporations Act 2001 s 445C (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239ADC: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADC(2): inserted, on 31 August 2012, by [section 6](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443910) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
 
@@ -9763,7 +9771,7 @@ on the ground that the company is unable to pay its debts.
 - (e) paying money (including paying money in accordance with a judgment or an order of a court):
 - (f) anything done or omitted to be done for the purpose of entering into the transaction or giving effect to it.
 
-(4) In this section, **transaction** includes a transaction by a receiver, except a transaction that discharges, whether in part or in full, a liability for which the receiver is personally liable under [section 32(1)](122-receiverships-act-1993.md#DLM327758) of the Receiverships Act 1993 or otherwise personally liable under a contract entered into by the receiver.
+(4) In this section, **transaction** includes a transaction by a receiver, except a transaction that discharges, whether in part or in full, a liability for which the receiver is personally liable under [section 32(1) or (5)](#DLM320138) of the Receiverships Act 1993 or otherwise personally liable under a contract entered into by the receiver.
 
 (4A) A transaction that is entered into within the restricted period is presumed, unless the contrary is proved, to be entered into at a time when the company is unable to pay its due debts.
 
@@ -9806,6 +9814,7 @@ then—
 - Section 292(2): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(3): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(4): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(4): amended, on 31 August 2012, by [section 7](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443911) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Section 292(4A): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(4B): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(5): amended, on 1 November 2007, by [section 27(3)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
@@ -12790,11 +12799,19 @@ Insolvency Rules 1986 rule 4.230 (UK)
 
 #### 388 Service of other documents on companies
 
-A document, other than a document in any legal proceedings, may be served on a company as follows:
+(1) A document, other than a document in any legal proceedings, may be served on a company as follows:
 
 - (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 387](#DLM323270); or
 - (b) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange which the company is using at the time; or
 - (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the company's registered office or address for service or its head office or principal place of business.
+
+(2) Subsection (1) is subject to [section 391(3A) to (3C)](#DLM323276).
+
+<details><summary>Amendment history</summary>
+
+- Section 388(2): inserted, on 31 August 2012, by [section 8](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443912) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM323274"></a>
 
@@ -12814,11 +12831,19 @@ A document, other than a document in any legal proceedings, may be served on a c
 
 #### 390 Service of other documents on overseas companies
 
-A document, other than a document in any legal proceedings, may be served on an overseas company as follows:
+(1) A document, other than a document in any legal proceedings, may be served on an overseas company as follows:
 
 - (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 389](#DLM323274); or
 - (b) by posting it to the address of the overseas company's principal place of business in New Zealand or delivering it to a box at a document exchange which the overseas company is then using at the time; or
 - (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal place of business in New Zealand of the overseas company.
+
+(2) Subsection (1) is subject to [section 391(3A) to (3C)](#DLM323276).
+
+<details><summary>Amendment history</summary>
+
+- Section 390(2): inserted, on 31 August 2012, by [section 9](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443913) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM323276"></a>
 
@@ -12841,12 +12866,29 @@ A document, other than a document in any legal proceedings, may be served on an 
 - (e) posted to the address of the principal office of the body corporate or delivered to a box at a document exchange which the body corporate is using at the time; or
 - (f) sent by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal office or principal place of business of the body corporate.
 
+(3A) Despite subsections (1) to (3), a shareholder or creditor may notify the company—
+
+- (a) that the shareholder or creditor wishes to receive documents by electronic means; and
+- (b) of the electronic address to which documents are to be delivered.
+
+(3B) Notification in accordance with subsection (3A) may be made in respect of a particular notice, statement, report, set of accounts, or other document, or in respect of all documents to be served.
+
+(3C) If a shareholder or creditor notifies the company under subsection (3A), the company must send documents by electronic means in accordance with the notification, whether or not the documents are also sent by another method.
+
 (4) Where a liquidator sends documents—
 
 - (a) to the last known address of a shareholder or creditor who is a natural person; or
 - (b) to the address for service of a shareholder or creditor that is a company—
 
 and the documents are returned unclaimed 3 consecutive times, the liquidator need not send further documents to the shareholder or creditor until the shareholder or creditor gives notice to the company of its new address.
+
+<details><summary>Amendment history</summary>
+
+- Section 391(3A): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Section 391(3B): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Section 391(3C): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM323277"></a>
 
@@ -13015,10 +13057,17 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 #### 3 Methods of holding meetings
 
-A meeting of shareholders may be held either—
+A meeting of shareholders may be held by a quorum of the shareholders—
 
-- (a) by a number of shareholders, who constitute a quorum, being assembled together at the place, date, and time appointed for the meeting; or
-- (b) subject to the constitution of the company, by means of audio, or audio and visual, communication by which all shareholders participating and constituting a quorum, can simultaneously hear each other throughout the meeting.
+- (a) being assembled together at the time and place appointed for the meeting; or
+- (b) participating in the meeting by means of audio, audio and visual, or electronic communication; or
+- (c) by a combination of both of the methods described in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: replaced, on 31 August 2012, by [section 11(1)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM323293"></a>
 
@@ -13033,6 +13082,14 @@ A meeting of shareholders may be held either—
 - (a) in the case of a meeting called under [section 121(b)](#DLM320618), the meeting is dissolved:
 - (b) in the case of any other meeting, the meeting is adjourned to the same day in the following week at the same time and place, or to such other date, time, and place as the directors may appoint, and, subject to the constitution of the company, if, at the adjourned meeting, a quorum is not present within 30 minutes after the time appointed for the meeting, the shareholders or their proxies present are a quorum.
 
+(4) To avoid doubt, a shareholder participating in a meeting by means of audio, audio and visual, or electronic communication is present at the meeting and part of the quorum.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(4): inserted, on 31 August 2012, by [section 11(2)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
+
 <a id="DLM323294"></a>
 
 #### 5 Voting
@@ -13042,7 +13099,7 @@ A meeting of shareholders may be held either—
 - (a) voting by voice; or
 - (b) voting by show of hands.
 
-(2) In the case of a meeting of shareholders held under [clause 3(b)](#DLM323293), unless a poll is demanded, voting at the meeting shall be by the shareholders signifying individually their assent or dissent by voice.
+(2) In the case of a meeting of shareholders held under [clause 3(b)](#DLM323293) or (c), unless a poll is demanded, voting at the meeting shall be by any method permitted by the chairperson of the meeting.
 
 (3) A declaration by the chairperson of the meeting that a resolution is carried by the requisite majority is conclusive evidence of that fact unless a poll is demanded in accordance with subclause (4).
 
@@ -13063,6 +13120,7 @@ A meeting of shareholders may be held either—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 5(2): amended, on 31 August 2012, by [section 11(3)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Schedule 1 clause 5(4)(c): amended, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 - Schedule 1 clause 5(4)(d): added, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 
@@ -13076,7 +13134,9 @@ A meeting of shareholders may be held either—
 
 (2) A proxy for a shareholder is entitled to attend and be heard at a meeting of shareholders as if the proxy were the shareholder.
 
-(3) A proxy must be appointed by notice in writing signed by the shareholder and the notice must state whether the appointment is for a particular meeting or a specified term.
+(3) A proxy must be appointed by notice in writing signed by or, in the case of an electronic notice, sent by the shareholder and the notice must state whether the appointment is for a particular meeting or a specified term.
+
+(3A) A shareholder may appoint more than 1 proxy for a particular meeting, provided that more than 1 proxy is not appointed to exercise the rights attached to a particular share held by the shareholder.
 
 (4) No proxy is effective in relation to a meeting unless a copy of the notice of appointment is produced before the start of the meeting.
 
@@ -13084,7 +13144,9 @@ A meeting of shareholders may be held either—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 6(3): amended, on 31 August 2012, by [section 11(4)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Schedule 1 clause 6(3): amended, on 3 June 1998, by [section 20(2)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 1 clause 6(3A): inserted, on 31 August 2012, by [section 11(5)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
 
@@ -13093,6 +13155,8 @@ A meeting of shareholders may be held either—
 #### 7 Postal votes
 
 (1) Subject to the constitution of the company, a shareholder may exercise the right to vote at a meeting by casting a postal vote in accordance with the provisions of this clause.
+
+(1A) To avoid doubt, a postal vote may be cast using electronic means permitted by the board.
 
 (2) The notice of a meeting at which shareholders are entitled to cast a postal vote must state the name of the person authorised by the board to receive and count postal votes at that meeting.
 
@@ -13117,6 +13181,12 @@ A meeting of shareholders may be held either—
 (7) The chairperson of a meeting must call for a poll on a resolution on which he or she holds sufficient postal votes that he or she believes that if a poll is taken the result may differ from that obtained on a show of hands.
 
 (8) The chairperson of a meeting must ensure that a certificate of postal votes held by him or her is annexed to the minutes of the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(1A): inserted, on 31 August 2012, by [section 11(6)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM323500"></a>
 
@@ -13177,6 +13247,23 @@ Subject to the constitution of a company, if a sum due to a company in respect o
 #### 13 Other proceedings
 
 Except as provided in this schedule, and subject to the constitution of the company, a meeting of shareholders may regulate its own procedure.
+
+<a id="DLM4714920"></a>
+
+#### 14 Shareholder participation by electronic means
+
+(1) For the purposes of this schedule, a shareholder, or the shareholder's proxy or representative, may participate in a meeting by means of audio, audio and visual, or electronic communication if—
+
+- (a) the board approves those means; and
+- (b) the shareholder, proxy, or representative complies with any conditions imposed by the board in relation to the use of those means (including, for example, conditions relating to the identity of the shareholder, proxy, or representative and that person's approval or authentication (including electronic authentication) of the information communicated by electronic means).
+
+(2) To avoid doubt, participation in a meeting includes participation in any manner specified in this schedule or permitted by the constitution of the company.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 31 August 2012, by [section 11(7)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+
+</details>
 
 <a id="DLM323508"></a>
 
@@ -13334,7 +13421,7 @@ Except as provided in this schedule, the board may regulate its own procedure.
   - (iii) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was not required to file an annual return under the Companies Act 1955, since the date of incorporation under that Act; or
   - (iv) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was required to file an annual return under the Companies Act 1955, since the date of that return,—
 
-  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993:
+  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of section 2A of the Takeovers Act 1993:
 
 - (k) in the case of a company which has passed a resolution under [section 196(2)](#DLM320877) that no auditor be appointed, the text and date of the resolution:
 - (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed:
@@ -13350,15 +13437,13 @@ The information required by paragraph (f)(i) must show separately the number of 
 
 The information required under paragraph (i) need relate only to persons who have become shareholders or who have ceased to be shareholders since the date of an annual return filed under this Act for one of the 2 preceding years if that annual return contained the information required by that paragraph.
 
-For the purpose of paragraph (j), a statement whether or not a company was at any material time a code company within the meaning of [section 2](107-takeovers-act-1993.md#DLM325516) of the Takeovers Act 1993 does not have to be included in the annual return unless a takeovers code is in force under the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
-
 <details><summary>Amendment history</summary>
 
 - Schedule 4 paragraph (h): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule 4 paragraph (i): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule 4 paragraph (j): amended, on 31 August 2012, by [section 10(2)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012  (2012 No 68).
 - Schedule 4 paragraph (j): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Schedule 4 notes: amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Schedule 4 notes: amended, on 1 December 2002, by [section 38](../2002/45-takeovers-amendment-act-2002.md#DLM163049) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Schedule 4 notes: amended, on 31 August 2012, by [section 10(3)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012  (2012 No 68).
 
 </details>
 
@@ -13969,7 +14054,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14009,6 +14094,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Takeovers Amendment Act 2012 (2012 No 68): [section 10](../2012/68-takeovers-amendment-act-2012.md#DLM4444824)
+
+[Companies Amendment Act (No 2) 2012](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443900) (2012 No 60)
 
 [Companies Amendment Act 2012](../2012/7-companies-amendment-act-2012.md#DLM4013902) (2012 No 7)
 
