@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 31 August 2012
 
 **Assent:** 28 September 1993
 
@@ -53,11 +53,7 @@ Title
 
 (1) In this Act, unless the context otherwise requires,—
 
-**code company** means a company that—
-
-- (a) is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's securities market; or
-- (b) was within paragraph (a) at any time during a period specified in the takeovers code (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
-- (c) has 50 or more shareholders
+**code company** has the meaning given to it in [section 2A](#DLM4721602)
 
 **company** has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
@@ -120,7 +116,7 @@ and includes a security that is convertible, at the option of the security holde
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **code company**: inserted, on 7 July 2010, by [section 4(1)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 2(1) **code company**: replaced, on 31 August 2012, by [section 4](../2012/68-takeovers-amendment-act-2012.md#DLM4444807) of the Takeovers Amendment Act 2012 (2012 No 68).
 - Section 2(1) **company**: substituted, on 25 October 2006, by [section 4(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **court**: substituted, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **document**: substituted, on 1 December 2002, by [section 4(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
@@ -144,6 +140,26 @@ and includes a security that is convertible, at the option of the security holde
 - Section 2(1) **takeovers code**: added, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **voting right**: added, on 25 October 2006, by [section 4(3)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(2): substituted, on 25 October 2006, by [section 4(5)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
+
+</details>
+
+<a id="DLM4721602"></a>
+
+#### 2A Meaning of code company
+
+(1) **Code company** means a company that—
+
+- (a) is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's securities market; or
+- (b) was within paragraph (a) at any time during a period specified in the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
+- (c) has 50 or more shareholders and 50 or more share parcels.
+
+(2) However, if, as a result of a transaction or an event regulated under the code, a company that previously satisfied subsection (1)(c) ceases to have 50 or more shareholders and 50 or more share parcels, that company continues to be a code company for the purposes of [Part 7](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10548) of the code.
+
+(3) In this section, **shareholder** means a shareholder holding a security that confers a voting right.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 31 August 2012, by [section 5](../2012/68-takeovers-amendment-act-2012.md#DLM4444810) of the Takeovers Amendment Act 2012 (2012 No 68).
 
 </details>
 
@@ -307,12 +323,18 @@ The object of this Act is to—
 
 (2) A division of the Panel may exercise powers of the Panel under this Act even though another division of the Panel is exercising powers of the Panel at the same time.
 
+(3) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic communication) by all members of a division is as valid and effectual as if it had been passed at a meeting of that division duly called and constituted.
+
+(4) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
 <details><summary>Amendment history</summary>
 
 - Section 7C: inserted, on 1 June 2001, by [section 5(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91719) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 7C(1): amended, on 1 December 2002, by [section 10(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162682) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7C(1)(a): amended, on 1 December 2002, by [section 10(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162682) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 7C(1)(a): amended, on 1 December 2002, by [section 10(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162682) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 7C(3): inserted, on 31 August 2012, by [section 6](../2012/68-takeovers-amendment-act-2012.md#DLM4444814) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Section 7C(4): inserted, on 31 August 2012, by [section 6](../2012/68-takeovers-amendment-act-2012.md#DLM4444814) of the Takeovers Amendment Act 2012 (2012 No 68).
 
 </details>
 
@@ -2966,7 +2988,7 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 ### 1 General
 
-This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3006,6 +3028,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Takeovers Amendment Act 2012](../2012/68-takeovers-amendment-act-2012.md#DLM4444800) (2012 No 68)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [section 75](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651320)
 
