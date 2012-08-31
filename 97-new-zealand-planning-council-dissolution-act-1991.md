@@ -9,9 +9,9 @@ assent: "1991-08-08"
 
 # New Zealand Planning Council Dissolution Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/97/en/1991-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/97/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 1991
+**Version as at:** 31 August 2012
 
 **Assent:** 8 August 1991
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Planning Council Dissolution Act 1991: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to dissolve the New Zealand Planning Council, and to provide for matters incidental thereto
 
@@ -131,7 +137,7 @@ As from the commencement of this Act, the enactments specified in the [Schedule]
 
 ### 1 General
 
-This is a reprint of the New Zealand Planning Council Dissolution Act 1991. The reprint incorporates all the amendments to the Act as 1 December 1991, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Planning Council Dissolution Act 1991. The reprint incorporates all the amendments to the Act as 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -171,5 +177,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
 
 [New Zealand Planning Council Dissolution Act Commencement Order 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/228-new-zealand-planning-council-dissolution-act-commencement-order-1991.md) (SR 1991/228).
