@@ -9,9 +9,9 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 31 August 2012
 
 **Assent:** 25 October 1960
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for regulating the operations of unit trusts
 
@@ -306,22 +306,68 @@ No manager of a unit trust, and no person as agent of such a manager, shall issu
 
 </details>
 
-<a id="DLM325453"></a>
+<a id="DLM4722900"></a>
 
-#### 11 Manager to send audited accounts annually
+#### 11 Obligation to make specified information available to unit holders
 
-(1) Every manager of a unit trust, not being an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, shall cause to be sent annually, to every person who is a unit holder at the date of the statement, an audited statement of accounts in respect of the unit trust, together with a summary of any amendments of the trust deed that have been made since the date of the last statement.
+(1) The manager of a unit trust (other than a manager referred to in subsection (2)) must, annually, send to every unit holder—
 
-(2) Every manager of a unit trust that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 shall cause to be sent annually, to every person who is a unit holder at the balance date of the unit trust,—
+- (a) a copy of—
+  - (i) the audited statement of accounts in respect of the trust; and
+  - (ii) a statement summarising all amendments to the trust deed that have been made since the date of the last statement; or
+- (b) a notice containing the statements specified in subsection (3).
 
-- (a) a copy of the financial statements registered under that Act; and
-- (b) a copy of the auditor's report on those statements registered under that Act—
+(2) The manager of a unit trust that is an issuer (as defined in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) must, annually, send to every unit holder—
 
-in respect of the trust, together with a summary of any amendments of the trust deed that have been made since the last balance date of the unit trust.
+- (a) a copy of—
+  - (i) the financial statements registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) in respect of the trust; and
+  - (ii) the auditor's report on those statements; and
+  - (iii) a statement summarising all amendments to the trust deed that have been made since the date of the last statement; or
+- (b) a notice containing the statements specified in subsection (3).
+
+(3) The notice referred to in subsection (1)(b) or (2)(b), as the case may be, must contain—
+
+- (a) a statement to the effect that the unit holder has a right to receive from the manager, free of charge, a copy of the information specified in subsection (1)(a) or (2)(a) (the **specified information**) if the unit holder, within 15 working days of receiving the notice, makes a request to the manager to receive a copy of the specified information; and
+- (b) a statement to the effect that the unit holder may obtain a copy of the specified information by electronic means; and
+- (c) a statement as to how the unit holder may obtain a copy of the specified information by electronic means (for example, from a specified Internet site).
+
+(4) The notice may be accompanied by any additional information or documentation that the manager thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: replaced, on 1 October 1997, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/101-unit-trusts-amendment-act-1996.md) of the Unit Trusts Amendment Act 1996 (1996 No 101).
+- Section 11: replaced, on 31 August 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) of the Unit Trusts Amendment Act 2012 (2012 No 69).
+
+</details>
+
+<a id="DLM4722901"></a>
+
+#### 11A Manager must send copy of specified information on request
+
+(1) If the manager has sent a notice to a unit holder under [section 11(1)(b) or (2)(b)](#DLM4722900) and the unit holder, within 15 working days of receiving that notice, makes a request to the manager to receive a copy of the specified information, the manager must, as soon as practicable, send to the unit holder, free of charge, a copy of that specified information.
+
+(2) If a unit holder makes a request under subsection (1),—
+
+- (a) the request must be treated as a request for the manager to send to the unit holder each year a copy of the specified information under [section 11(1)(a) or (2)(a)](#DLM4722900); and
+- (b) the manager must send to the unit holder each year a copy of the specified information under [section 11(1)(a) or (2)(a)](#DLM4722900) until the unit holder revokes the request by notice to the manager.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 31 August 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) of the Unit Trusts Amendment Act 2012 (2012 No 69).
+
+</details>
+
+<a id="DLM4722902"></a>
+
+#### 11B Specified information made available by electronic means
+
+If the manager has sent a notice to a unit holder under [section 11(1)(b) or (2)(b)](#DLM4722900), the manager must ensure that—
+
+- (a) a copy of the specified information is available in the manner described in [section 11(3)(c)](#DLM4722900) at all reasonable times during the period beginning on the date the notice is sent and ending on the date the manager acts under [section 11(1) or 11(2)](#DLM4722900) in relation to the next accounting period; and
+- (b) the manner described in the notice under [section 11(3)(c)](#DLM4722900) allows a copy of the specified information to be readily accessible so as to be usable for subsequent reference.
+
+<details><summary>Amendment history</summary>
+
+- Section 11B: inserted, on 31 August 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) of the Unit Trusts Amendment Act 2012 (2012 No 69).
 
 </details>
 
@@ -599,7 +645,7 @@ provided that nothing in this subsection shall make it necessary to apply to the
 - (a) issues any interest in a unit trust or offers any such interest to the public for subscription or purchase, or invites the public to subscribe for or purchase such an interest, in contravention of any provision of this Act; or
 - (b) continues any activities related to any unit trust in contravention of subsection (3) of [section 19](#DLM325470).
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who fails to comply with any of the provisions of [sections 9](#DLM325450), [11](#DLM325453), [14](#DLM325462), and [20](#DLM325471).
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who fails to comply with any of the provisions of [sections 9](#DLM325450), [11](#DLM325453), [11A](#DLM4722901), [11B](#DLM4722902), [14](#DLM325462), and [20](#DLM325471).
 
 (3) Every person who has at any time, whether before or after the commencement of this Act, been convicted of a crime involving dishonesty within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000, if, after the commencement of this Act, without the consent of the FMA, proof whereof shall lie on the person alleging consent, he acts as a director, officer, or responsible employee of a company that is the manager of a unit trust.
 
@@ -607,6 +653,7 @@ provided that nothing in this subsection shall make it necessary to apply to the
 
 - Section 25(1): amended, on 15 April 2004, by [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(1)(b): amended, on 15 April 2004, by [section 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 25(2): amended, on 31 August 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) of the Unit Trusts Amendment Act 2012 (2012 No 69).
 - Section 25(2): amended, on 15 April 2004, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(2): amended, on 15 April 2004, by [section 5(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/34-unit-trusts-amendment-act-2004.md) of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 25(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -720,21 +767,15 @@ The terms of any trust created before the commencement of this Act in pursuance 
 
 see section 2
 
-<a id="DLM3751718"></a>
-
 #### 1 Title
 
 This Act is the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004).
-
-<a id="DLM3751719"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 May 2011.
 
 ## Part 1 Preliminary provisions
-
-<a id="DLM4318839"></a>
 
 #### 3 Purpose of this Act
 
@@ -748,8 +789,6 @@ The purpose of this Act is to—
 ## Part 4 Miscellaneous provisions
 
 ### Subpart 3 Amendments to other enactments
-
-<a id="DLM3752600"></a>
 
 #### 83 Transitional provisions relating to consequential amendments to Unit Trusts Act 1960
 
@@ -768,7 +807,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Unit Trusts Act 1960. The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unit Trusts Act 1960. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -780,7 +819,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -808,6 +847,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Unit Trusts Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/69-unit-trusts-amendment-act-2012.md) (2012 No 69)
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): [sections 78–84](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651325)
 
