@@ -9,9 +9,9 @@ assent: "1935-03-26"
 
 # Companies (Bondholders Incorporation) Act 1934-35
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/39/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/39/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 31 August 2012
 
 **Assent:** 26 March 1935
 
@@ -19,7 +19,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Commerce
+This Act is administered in the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Companies (Bondholders Incorporation) Act 1934-35: repealed, on 31 August 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md) of the Regulatory Reform (Repeals) Act 2012 (2012 No 71).
+
+</details>
 
 An Act to make provision for the incorporation of the holders of bonds issued by certain afforestation and other companies incorporated for the purpose of making or maintaining plantations, for facilitating the realisation of the land or produce affected by such bonds, and for matters incidental thereto
 
@@ -487,12 +493,16 @@ The Governor-General may from time to time, by Order in Council, make all such r
 
 ### 1 General
 
-This is an eprint of the Companies (Bondholders Incorporation) Act 1934-35. It incorporates all the amendments to the Companies (Bondholders Incorporation) Act 1934-35 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies (Bondholders Incorporation) Act 1934-35. It incorporates all the amendments to the Act as at 31 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Repeals) Act 2012 (2012 No 71): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/71-regulatory-reform-repeals-act-2012.md)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
