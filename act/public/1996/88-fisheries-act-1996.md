@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 31 August 2012
 
 **Assent:** 13 August 1996
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-Sections 56 and 57 of this Act are administered by the Overseas Investment Commission, the rest of the Act is administered by the Ministry of Fisheries.
+Sections 56 and 57 of this Act are administered by the Overseas Investment Office, the rest of the Act is administered by the Ministry for Primary Industries.
 
 An Act—
 
@@ -4859,19 +4859,18 @@ The High Seas Permit Register must contain all the particulars required by regul
 - (a) note the name of the notified user on the Fishing Vessel Register; and
 - (b) issue to the operator and the notified user a certificate of notification in respect of the notified user.
 
-(3) No person shall be a notified user in relation to—
-
-- (a) any foreign-owned New Zealand fishing vessel; or
-- (b) any vessel other than a vessel of a type or in a class specified by Order in Council under subsection (5).
+(3) No person may be a notified user in relation to a foreign-owned New Zealand fishing vessel.
 
 (4) No overseas person shall be a notified user in relation to a fishing vessel.
 
-(5) The Governor-General may from time to time, by Order in Council, specify types or classes of vessel for the purposes of subsection (3)(b).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 104(1)(b): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 104(2): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 104(3): replaced, on 31 August 2012, by [section 4(1)](../2012/63-fisheries-amendment-act-2012.md#DLM4444107) of the Fisheries Amendment Act 2012 (2012 No 63).
+- Section 104(5): repealed, on 31 August 2012, by [section 4(2)](../2012/63-fisheries-amendment-act-2012.md#DLM4444107) of the Fisheries Amendment Act 2012 (2012 No 63).
 
 </details>
 
@@ -12421,13 +12420,51 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 </details>
 
+<a id="DLM4711719"></a>
+
+#### 302A *Gazette* notices may be consolidated
+
+(1) The Minister may publish a notice in the *Gazette*—
+
+- (a) that revokes 1 or more notices that were given under this Act by the Minister and were required to be published in the *Gazette*; and
+- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
+
+(2) The chief executive may publish a notice in the *Gazette*—
+
+- (a) that revokes 1 or more notices that were given under this Act by the chief executive and were required to be published in the *Gazette*; and
+- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
+
+(3) Each part of the new notice that has the same effect as a part of a revoked notice that was given under a particular provision of this Act must be treated as having been given under that provision.
+
+(4) Any prerequisites for publication of the new notice must be treated as having been satisfied, but only to the extent that the prerequisites for publication of the revoked notices were satisfied when they were published.
+
+(5) A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
+
+(6) In this section, in any particular case,—
+
+**new notice** means—
+
+- (a) the notice published by the Minister under subsection (1) to replace the revoked notices; or
+- (b) the notice published by the chief executive under subsection (2) to replace the revoked notices
+
+**revoked notices** means—
+
+- (a) the 1 or more notices revoked by the Minister's new notice under subsection (1)(a); or
+- (b) the 1 or more notices revoked by the chief executive's new notice under subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 302A: inserted, on 31 August 2012, by [section 5](../2012/63-fisheries-amendment-act-2012.md#DLM4444108) of the Fisheries Amendment Act 2012 (2012 No 63).
+
+</details>
+
 <a id="DLM399927"></a>
 
 #### 303 Certain notices to have status of regulations
 
 (1) Subject to subsection (2), every notice given under this Act and required to be published in the *Gazette* is hereby deemed for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) to be a regulation.
 
-(2) Subsection (1) does not apply to any notice given under any of [sections 11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [16](#DLM395525), [20](#DLM395549), [60](#DLM396347), [175](#DLM397959), [186K](#DLM398308), [186Q](#DLM398320), [186ZE](#DLM398353), [188](#DLM398372), [265A](#DLM399341), [283](#DLM399380), [295](#DLM399399), [296P](#DLM399546), [307](#DLM399953), [341](#DLM400434), [350](#DLM400478), [368](#DLM400739), and [369](#DLM400746).
+(2) Subsection (1) does not apply to any notice given under any of [sections 11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [16](#DLM395525), [20](#DLM395549), [60](#DLM396347), [186K](#DLM398308), [186Q](#DLM398320), [186ZE](#DLM398353), [188](#DLM398372), [265A](#DLM399341), [283](#DLM399380), [295](#DLM399399), [296P](#DLM399546), [307](#DLM399953), [341](#DLM400434), [368](#DLM400739), and [369](#DLM400746).
 
 (3) Any notice given under [section 11(4)(b)(i)](#DLM395397) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
@@ -12437,6 +12474,7 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 - Section 303(1): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 - Section 303(2): substituted, on 1 October 2004, by [section 56](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310935) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 303(2): amended, on 31 August 2012, by [section 6](../2012/63-fisheries-amendment-act-2012.md#DLM4444114) of the Fisheries Amendment Act 2012 (2012 No 63).
 - Section 303(2): amended, on 27 March 2008, by [section 7(a)](../2008/11-fisheries-amendment-act-2008.md#DLM1209435) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 303(2): amended, on 27 March 2008, by [section 7(b)](../2008/11-fisheries-amendment-act-2008.md#DLM1209435) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 303(2): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
@@ -18488,11 +18526,35 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) The consultation is to be treated as complying with section 12 of the principal Act if, had it been undertaken after the commencement of this Act, it would have complied with section 12 of the principal Act.
 
+**Fisheries Amendment Act 2012**
+
+2012-08-31
+
+see section 2
+
+<a id="DLM4711708"></a>
+
+#### 1 Title
+
+This Act is the [Fisheries Amendment Act 2012](../2012/63-fisheries-amendment-act-2012.md#DLM4444100).
+
+<a id="DLM4711709"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM4711711"></a>
+
+#### 7 Validation of existing notified users
+
+Any recognition of a person as a notified user under section 104(2) of the principal Act before the commencement of this Act, to the extent that it did not satisfy the requirement in section 104(3)(b) of the principal Act, is validated and is to be treated as always having been lawful.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18532,6 +18594,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries Amendment Act 2012](../2012/63-fisheries-amendment-act-2012.md#DLM4444100) (2012 No 63)
 
 [Fisheries (Schedule 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362141) (SR 2012/53)
 
