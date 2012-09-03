@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2008-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2012-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2008
+**Version as at:** 3 September 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Building (Infringement Offences, Fees, and Forms) Regulations 2007 are administered by the Department of Building and Housing.
+This regulation is administered by the Department of Building and Housing.
 
 Pursuant to [section 402(1)(y) to (za)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -75,6 +75,9 @@ The fees specified in the third column of [Schedule 1](#DLM1107026) are the infr
 |  | *General building offences* |  |
 | [s 40](../../../act/public/2004/72-building-act-2004.md#DLM306376) | Failing to comply with the requirement that building work must be carried out in accordance with a building consent | 750 |
 | [s 42](../../../act/public/2004/72-building-act-2004.md#DLM306378) | Failing to apply for a certificate of acceptance for urgent building work as soon as practicable after completion of building work | 500 |
+| [s 85(1)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Person who is not licensed building practitioner carrying out restricted building work without supervision of licensed building practitioner with appropriate licence | 750 |
+| [s 85(2)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner carrying out restricted building work without appropriate licence | 500 |
+| [s 85(2)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner supervising restricted building work without appropriate licence | 500 |
 | [s 101](../../../act/public/2004/72-building-act-2004.md#DLM306862) | Failing to comply with the requirement to obtain a compliance schedule | 250 |
 | [s 108(5)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Failing to display a building warrant of fitness required to be displayed | 250 |
 | [s 108(5)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Displaying a false or misleading building warrant of fitness | 1,000 |
@@ -84,6 +87,7 @@ The fees specified in the third column of [Schedule 1](#DLM1107026) are the infr
 | [s 124](../../../act/public/2004/72-building-act-2004.md#DLM307300) | Failing to comply with a notice, within the time stated in the notice, requiring work to be carried out on a dangerous, earthquake-prone, or insanitary building | 1,000 |
 | [s 128](../../../act/public/2004/72-building-act-2004.md#DLM307304) | Using or occupying a building, or permitting another person to do so, contrary to a territorial authority's hoarding, fence, or notice | 2,000 |
 | [s 168](../../../act/public/2004/72-building-act-2004.md#DLM307362) | Failing to comply with a notice to fix | 1,000 |
+| [s 314(1)](../../../act/public/2004/72-building-act-2004.md#DLM308638) | Person holding himself or herself out as being licensed to do or supervise building work or building inspection work while not being so licensed | 500 |
 | [s 363](../../../act/public/2004/72-building-act-2004.md#DLM308699) | Using, or permitting use of building having no consent or code compliance certificate or certificate for public use for premises for public use | 1,500 |
 | [s 367](../../../act/public/2004/72-building-act-2004.md#DLM309012) | Wilfully obstructing, hindering, or resisting a person executing powers conferred under the Act or its regulations | 500 |
 | [s 368](../../../act/public/2004/72-building-act-2004.md#DLM309014) | Wilfully removing or defacing a notice published under the Act or inciting another person to do so | 500 |
@@ -96,6 +100,13 @@ The fees specified in the third column of [Schedule 1](#DLM1107026) are the infr
 | [s 150(4)(b)](../../../act/public/2004/72-building-act-2004.md#DLM307333) | Dam owner displaying a false or misleading dam compliance certificate | 1,000 |
 | [s 150(4)(c)](../../../act/public/2004/72-building-act-2004.md#DLM307333) | Dam owner displaying a dam compliance certificate other than in accordance with section 150 | 1,000 |
 | [s 154](../../../act/public/2004/72-building-act-2004.md#DLM307338) | Dam owner failing to comply with a notice, within the time stated in the notice, requiring work to be carried out on a dangerous dam | 2,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 3 September 2012, by [regulation 4(1)](../2012/153-building-infringement-offences-fees-and-forms-amendment-regulations-2012.md#DLM4530941) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2012 (SR 2012/153).
+- Schedule 1: amended, on 3 September 2012, by [regulation 4(2)](../2012/153-building-infringement-offences-fees-and-forms-amendment-regulations-2012.md#DLM4530941) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2012 (SR 2012/153).
+
+</details>
 
 <a id="DLM1107028"></a>
 
@@ -395,9 +406,9 @@ Date of notification in *Gazette*: 20 December 2007.
 
 ### 1 General
 
-This is a reprint of the Building (Infringement Offences, Fees, and Forms) Regulations 2007. The reprint incorporates all the amendments to the Building (Infringement Offences, Fees, and Forms) Regulations 2007 as at 13 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building (Infringement Offences, Fees, and Forms) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 3 September 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -407,7 +418,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -435,3 +446,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2012](../2012/153-building-infringement-offences-fees-and-forms-amendment-regulations-2012.md#DLM4530934) (SR 2012/153)
