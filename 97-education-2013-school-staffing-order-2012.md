@@ -10,7 +10,9 @@ gazetted: "2012-05-24"
 
 # Education (2013 School Staffing) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/97/en/2012-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/97/en/2012-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 September 2012
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 21st day of May 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This order is administered by the Ministry of Education.
 
 Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -180,9 +188,17 @@ In this order, unless the context otherwise requires,—
 - (b) having high needs:
 - (c) having very high needs
 
+**specialist instruction roll**, in relation to a school, means the number obtained by a calculation made in accordance with [clause 8A](#DLM4734800)
+
 **total roll**, in relation to a school, means the sum of a school’s primary roll (if any) and its secondary roll (if any)
 
 **weighted roll** means the number obtained by a calculation made in accordance with [clause 8](#DLM4477598).
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(1) **specialist instruction roll**: inserted, on 7 September 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477598"></a>
 
@@ -195,7 +211,35 @@ A school’s weighted roll at any time is the number obtained by adding any 1 or
 - (c) the product of 7 and the number of any year 9 and year 10 students then on its roll:
 - (d) the product of 9 and the number of any year 11 students then on its roll:
 - (e) the product of 15 and the number of any year 12 students then on its roll:
-- (f) the product of 16 and the number of any year 13 or above students then on its roll.
+- (f) the product of 16 and the number of any year 13 or above students then on its roll:
+- (g) the product of 0.5 and the number of any year 7 and year 8 students then on its specialist instruction roll.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(g): inserted, on 7 September 2012, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
+
+<a id="DLM4734800"></a>
+
+#### 8A Specialist instruction roll
+
+(1) In this clause,—
+
+**base students** are students of year 7 or 8 who are enrolled at one school (the **base school**) but usually attend a different school for instruction in technology or some other specialist subject
+
+**visiting students** are students of year 7 or 8 who are enrolled at a school other than the base school but usually attend a centre attached to the base school for instruction in technology or some other specialist subject.
+
+(2) A base school's specialist instruction roll is the number obtained by—
+
+- (a) adding the number of students of years 7 and 8 included in the base school's provisional or March rolls (as appropriate) to the number of visiting students; and
+- (b) subtracting from the resulting sum the number of base students.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted, on 7 September 2012, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 ### Proportions of FTTE
 
@@ -300,11 +344,18 @@ A board must not employ regular teachers to whom salary units have been allocate
   - (i) decrease it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increase it to the nearest higher whole number, if it ends in 0.5 or greater.
 
-(3) For Kelston Deaf Education Centre and van Asch Deaf Education Centre, the calculation in subclause (1) must be modified by adding the number of salary units specified opposite its name in the second column of [Schedule 5](#DLM4477713) to the resulting difference in subclause (1)(c).
+(3) For Kelston Deaf Education Centre and van Asch Deaf Education Centre, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: hearing determined by the Secretary under [clause 80(2)](#DLM4477701) to the school's formula-generated staffing allowance before subtracting 1.
 
-(4) For BLENNZ, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: vision determined by the Secretary under [clause 81](#DLM4477702) to the school's formula-generated staffing allowance before subtracting 1.
+(4) For BLENNZ, the calculation in subclause (1)(a) must be modified by adding the number of resource teachers: vision identified in [clause 81](#DLM4477702) to the school's formula-generated staffing allowance before subtracting 1.
 
 (5) For a school to which 2 or more of subclauses (2) to (4) apply, the modifications provided for in those subclauses are cumulative.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15(3): replaced, on 7 September 2012, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 15(4): amended, on 7 September 2012, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477610"></a>
 
@@ -404,12 +455,18 @@ The board of a high school or an area school must not employ a part-time teacher
 (2) The number referred to in subclause (1) is calculated by—
 
 - (a) subtracting 1 from the school's formula-generated staffing allowance; and
-- (b) multiplying the resulting difference by 0.5875; and
+- (b) multiplying the resulting difference by 0.6945; and
 - (c) adding 5 to the resulting product; and
 - (d) if the resulting sum is not a whole number,—
   - (i) decreasing it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increasing it to the nearest higher whole number, if it ends in 0.5 or greater; and
 - (e) adding the integer part of the quotient obtained by dividing the number of special education students on the school's special education list by 5 to the number obtained under paragraph (d).
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(2)(b): amended, on 7 September 2012, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477615"></a>
 
@@ -428,13 +485,21 @@ The board of a high school or an area school must not employ a part-time teacher
   - (i) decreasing it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increasing it to the nearest higher whole number, if it ends in 0.5 or greater.
 
-(3) For an area school that has a secondary roll greater than 56, the number resulting from the calculation in subclause (2) is added to the number calculated by—
+(3) For an area school that has a secondary roll greater than 59, the number resulting from the calculation in subclause (2) is added to the number calculated by—
 
-- (a) multiplying the school's secondary roll by 0.0061; and
-- (b) adding 1 to the resulting product; and
+- (a) multiplying the school's secondary roll by 0.011; and
+- (b) adding 2 to the resulting product; and
 - (c) if the resulting sum is not a whole number,—
   - (i) decreasing it to the nearest lower whole number, if it ends in less than 0.5; or
   - (ii) increasing it to the nearest higher whole number, if it ends in 0.5 or greater.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(3): amended, on 7 September 2012, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 21(3)(a): amended, on 7 September 2012, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 21(3)(b): amended, on 7 September 2012, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 ### Principals
 
@@ -561,10 +626,16 @@ A school’s total regular staffing allowance (in FTTEs) is the number obtained 
 
 (2) The special education staffing allowance for each of Kelston Deaf Education Centre, van Asch Deaf Education Centre, and BLENNZ is calculated by—
 
-- (a) adding the number of special education students on its special education list and the number of special education students allocated to each school by the Secretary; and
+- (a) adding the number of special education students on its special education list and the number of special education sensory students allocated to each school by the Secretary; and
 - (b) multiplying the resulting sum by the following FTTEs:
   - (i) 0.1 for each special education student with high needs:
   - (ii) 0.2 for each special education student with very high needs.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28(2)(a): amended, on 7 September 2012, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477627"></a>
 
@@ -770,7 +841,9 @@ A special school’s attached unit allowance, if any, is the number of FTTEs and
 
 **entitlement transfer agreement** means a written agreement between the boards of school A and school B to the effect that—
 
-- (a) school A will relinquish to school B a specified number of FTTEs, salary units, or both, of teacher entitlements (the **entitlements**); and
+- (a) school A will relinquish entitlements to school B, where the entitlements comprise either or both of the following:
+  - (i) a specified number of FTTEs, salary units, or both, of teacher entitlements:
+  - (ii) a specified number of middle management allowances, senior management allowances, or both (**management allowances**); and
 - (b) school B will use the entitlements to sustain the employment at school B of 1 or more teachers to teach 1 or more specified subjects to students enrolled at school A
 
 **school A** means the school relinquishing the entitlements
@@ -779,14 +852,31 @@ A special school’s attached unit allowance, if any, is the number of FTTEs and
 
 (2) If an entitlement transfer agreement under this clause is given to the Secretary before 1 January 2013,—
 
-- (a) he or she must deduct from the total regular staffing allowance of school A the number of FTTEs or salary units specified in the agreement; and
-- (b) he or she must add to the total regular staffing allowance of school B the number of FTTEs or salary units specified in the agreement.
+- (a) he or she must deduct from the total regular staffing allowance of school A the number of FTTEs or salary units, or the number of management allowances, specified in the agreement; and
+- (b) he or she must add to the total regular staffing allowance of school B the number of FTTEs or salary units, or the number of management allowances, specified in the agreement.
+
+(2A) A school must not enter into an entitlement transfer agreement relating to tuition in technology or another specialist subject.
 
 (3) A school may enter into an entitlement transfer agreement relating to instrumental or vocal music only with 1 of the secondary schools or high schools listed in the first column of [Schedule 4](#DLM4477711).
 
 (4) A school listed in the first column of [Schedule 4](#DLM4477711) must not, under entitlement transfer agreements entered into with 1 or more other schools for the 2013 school year, relinquish a total number of FTTEs of teacher entitlements relating to tuition in instrumental or vocal music that exceeds the number of FTTEs specified in the second column of that schedule opposite the name of the school.
 
+(4A) A school must not enter into an entitlement transfer agreement that would transfer middle management allowances to a primary school or a special school.
+
+(4B) A school must not enter into an entitlement transfer agreement that would transfer senior management allowances to a primary school, a special school, or an area school.
+
 (5) An agreement between 3 or more schools about the relinquishment and use of entitlements must be treated as a number of entitlement transfer agreements between various pairs of those schools.
+
+<details><summary>Amendment history</summary>
+
+- Clause 46(1) **entitlement transfer agreement** paragraph (a): replaced, on 7 September 2012, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 46(2)(a): amended, on 7 September 2012, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 46(2)(b): amended, on 7 September 2012, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 46(2A): inserted, on 7 September 2012, by [clause 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 46(4A): inserted, on 7 September 2012, by [clause 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 46(4B): inserted, on 7 September 2012, by [clause 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477656"></a>
 
@@ -818,28 +908,47 @@ A school’s formula-generated staffing allowance (in FTTEs) is the sum of—
   - (i) the number of any students in year 1 on its Māori-medium roll divided by 15; and
   - (ii) the number of any students in year 1 on its non-Māori-medium roll divided by 15; and
   - (iii) the number of any students in years 2 and 3 on its Māori-medium roll divided by 18; and
-  - (iv) the number of any students in years 2 and 3 on its non-Māori-medium roll divided by 27.5; and
-  - (v) the number of any students in years 4 to 6 on its Māori-medium roll divided by 18; and
-  - (vi) the number of any students in years 7 and 8 on its Māori-medium roll divided by 15.7; and
-  - (vii) the number of any students in years 4 to 8 on its non-Māori-medium roll divided by 27.5:
+  - (iv) the number of any students in years 2 and 3 on its non-Māori-medium roll divided by 23; and
+  - (v) the number of any students in years 4 to 8 on its Māori-medium roll divided by 18; and
+  - (vi) *\[Revoked\]*
+  - (vii) the number of any students in years 4 to 8 on its non-Māori-medium roll divided by 29:
 - (b) the sum of—
   - (i) the number of any students in years 9 and 10 on its Māori-medium roll divided by 20; and
-  - (ii) the number of any students in years 9 and 10 on its non-Māori-medium roll divided by 27.5; and
+  - (ii) the number of any students in years 9 and 10 on its non-Māori-medium roll divided by 23.5; and
   - (iii) the number of any year 11 students on its Māori-medium roll divided by 20; and
-  - (iv) the number of any year 11 students on its non-Māori-medium roll divided by 17.3; and
+  - (iv) the number of any year 11 students on its non-Māori-medium roll divided by 23; and
   - (v) the number of any year 12 students on its Māori-medium roll divided by 18; and
-  - (vi) the number of any year 12 students on its non-Māori-medium roll divided by 17.3; and
+  - (vi) the number of any year 12 students on its non-Māori-medium roll divided by 18; and
   - (vii) the number of any students of year 13 or above on its Māori-medium roll divided by 17; and
-  - (viii) the number of any students of year 13 or above on its non-Māori-medium roll divided by 17.3:
+  - (viii) the number of any students of year 13 or above on its non-Māori-medium roll divided by 17:
 - (c) if it has a secondary roll and that roll is 200 or less, the number obtained by—
   - (i) multiplying that roll by 0.0035; and
   - (ii) adding 0.5 to the resulting product; and
   - (iii) multiplying the resulting sum by the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
-- (d) if it has a secondary roll and that roll is greater than 200, the product of 1.2 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll.
+- (d) if it has a secondary roll and that roll is greater than 200, the product of 1.2 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
+- (e) the quotient obtained by dividing its specialist instruction roll (if any) by 120.
 
 (3) In this clause and [clause 52](#DLM4477663), **number of levels of full-time secondary students** means the number of years from years 9 to 13 at which the number of students enrolled in that year is greater than 0, where the roll for year 13 is taken as the sum of the rolls for years 13 to 15.
 
+(3A) For the purposes of subclause (2)(b)(iv) to (viii), a student who is enrolled in a secondary-tertiary programme must not be counted as being on school's Māori-medium or non-Māori-medium roll.
+
 (4) This clause is subject to [clause 50](#DLM4477661).
+
+<details><summary>Amendment history</summary>
+
+- Clause 49(2)(a)(iv): amended, on 7 September 2012, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(a)(v): amended, on 7 September 2012, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(a)(vi): revoked, on 7 September 2012, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(a)(vii): amended, on 7 September 2012, by [clause 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(b)(ii): amended, on 7 September 2012, by [clause 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(b)(iv): amended, on 7 September 2012, by [clause 12(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(b)(vi): amended, on 7 September 2012, by [clause 12(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(b)(viii): amended, on 7 September 2012, by [clause 12(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(d): amended, on 7 September 2012, by [clause 12(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(2)(e): inserted, on 7 September 2012, by [clause 12(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 49(3A): inserted, on 7 September 2012, by [clause 12(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477661"></a>
 
@@ -986,12 +1095,19 @@ As soon as practicable after 1 March 2013, the board of every school must give t
 
 <a id="DLM4477675"></a>
 
-#### 59 Certain students not counted
+#### 59 Certain international students not counted
 
-A foreign student must not be included in any roll or special education list for the purposes of this order unless he or she is a student—
+An international student must not be included in any roll or special education list for the purposes of this order unless he or she is a student—
 
 - (a) of a kind or description exempted (under a notice under [section 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act having effect in 2012) from the payment of all the amount required by [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be paid; or
 - (b) in respect of whom all the amount required by [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be paid has been or is to be paid by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Clause 59 heading: amended, on 7 September 2012, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 59: amended, on 7 September 2012, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477676"></a>
 
@@ -1055,9 +1171,15 @@ The Secretary may exempt a board, in respect of a school it administers, from th
 
 <a id="DLM4477686"></a>
 
-#### 66 School with commissioner
+#### 66 Schools subject to interventions
 
-The Secretary may exempt a commissioner appointed under [section 78N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, in respect of a school he or she administers, from the limitations imposed by this order if the Secretary is satisfied that the exemption is necessary in the circumstances.
+If the Minister or the Secretary has applied any of the interventions described in [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to a school, the Secretary may exempt the board or any commissioner of the school from any or all of the limitations imposed by this order, and may impose conditions on any exemption, if the Secretary is satisfied that the exemption and any conditions are necessary in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Clause 66: replaced, on 7 September 2012, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477687"></a>
 
@@ -1185,7 +1307,16 @@ The Secretary may exempt a board, in respect of a high school it administers, fr
 
 #### 80 Deaf and hearing-impaired students
 
-The Secretary may exempt the boards of Kelston Deaf Education Centre and van Asch Deaf Education Centre from the limitations relating to staffing entitlements and salary units imposed by this order to the extent specified in [Schedule 10](#DLM4477723).
+(1) The Secretary may exempt the boards of Kelston Deaf Education Centre and van Asch Deaf Education Centre from the limitations imposed by this order if the students at those schools have particular educational needs that can and should be met by the employment of not more than 107.5 resource teachers: hearing.
+
+(2) From the number of resource teachers: hearing identified in subclause (1), the Secretary must determine the number of those teachers to be allocated to each of Kelston Deaf Education Centre and van Asch Deaf Education Centre.
+
+<details><summary>Amendment history</summary>
+
+- Clause 80(1): amended, on 7 September 2012, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+- Clause 80(2): inserted, on 7 September 2012, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477702"></a>
 
@@ -1301,10 +1432,11 @@ The [Education (2011 School Staffing) Order 2010](https://github.com/joshmcarthu
 
 [cl 15(3)](#DLM4477609)
 
-| **School** | **Additional salary units** |
-| --- | --- |
-| Kelston Deaf Education Centre | 49 |
-| van Asch Deaf Education Centre | 43 |
+<details><summary>Amendment history</summary>
+
+- Schedule 5: revoked, on 7 September 2012, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 <a id="DLM4477715"></a>
 
@@ -1360,33 +1492,61 @@ The [Education (2011 School Staffing) Order 2010](https://github.com/joshmcarthu
 
 [cl 80](#DLM4477701)
 
-| **School** | **Additional staffing in FTTEs** | **Salary units** |
-| --- | --- | --- |
-| **Kelston and van Asch Deaf Education Centres** |  |  |
-| Deaf and hearing-impaired (includes regional co-ordinator positions) | 107.5 | 50 |
+<details><summary>Amendment history</summary>
+
+- Schedule 10: revoked, on 7 September 2012, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) of the Education (2013 School Staffing) Amendment Order 2012 (SR 2012/205).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM4477726"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 2 July 2012, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2013 school year.
-
-The changes, other than minor drafting changes, from the order relating to the 2012 school year (the **2012 order**) are as follows:
-
-- in *[clause 6](#DLM4477511)* of this order, the definition of beginning teacher is amended to reflect the criterion of provisional registration in place of completion of a recognised course of teacher training:
-- to accommodate changes in the way technology classes are staffed in 2013, the definition of specialist instruction roll is omitted from *[clause 7](#DLM4477570)* of this order and [clauses 8(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md), and [52(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) of the 2012 order are not carried over:
-- the following provisions of the 2012 order relating to Supplementary Learning Support are not carried over: [clauses 27(a)(iv) and (x)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) (total regular staffing allowance), [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) (supplementary learning support time allowance), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) (supplementary learning support teacher support allowance), and [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) (supplementary learning support teachers). In *[clause 74(2)(a)](#DLM4477695)* of this order (resource teachers (for which the corresponding provision of the 2012 order is [clause 78(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md)), the figure 750 is replaced by 633. These changes follow the decision to amalgamate Supplementary Learning Support with the Resource Teachers: Learning and Behaviour Service:
-- the staffing ratios in *[clause 49(2)](#DLM4477659)* of this order ([clause 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) in the 2012 order) are amended in some cases. The changes are found in *[clause 49(2)(a)(iv) to (vii)](#DLM4477659) and (b)(ii), (iv), (vi), and (viii)*:
-- the following provisions of the 2012 order relating to health camps are not carried over: [clause 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) (health camps) and [Schedule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) (entitlement staffing, etc, of special schools at children's health camps). These provisions are redundant since all health camps have now been closed:
-- [Schedule 2](#DLM4477707) (activity centre allowance) omits the reference in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) of the 2012 order to Hutt Valley High School and inserts a reference to Taita College:
-- [Schedule 7](#DLM4477717) (entitlement staffing, etc, of special schools for Child, Youth and Family Students (for which the corresponding schedule of the 2012 order is [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md))) omits the reference in the 2012 order to Thurston Place College as the establishment of that school is not going ahead.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 May 2012.
 
-This order is administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Education (2013 School Staffing) Order 2012. The reprint incorporates all the amendments to the order as at 7 September 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (2013 School Staffing) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) (SR 2012/205)
