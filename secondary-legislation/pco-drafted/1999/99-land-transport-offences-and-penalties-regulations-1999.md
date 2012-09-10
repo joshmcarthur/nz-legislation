@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2012
+**Version as at:** 10 September 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -317,6 +317,7 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [31(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving without appropriate current driver licence | — | — | 400 | — |
 | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | — | — | 400 | — |
 | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Failing to produce driver licence | — | — | 55 | — |
+| [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Person fails to produce zero alcohol licence | — | — | 400 | — |
 | [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | — | — | 600 | — |
 | [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | — | — | 200 | — |
 | [36A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434651) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | — | — | 600 | — |
@@ -330,6 +331,7 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [52(1)(c) or (d)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | — | — | 750 | — |
 | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | — | — | 1,000 | — |
 | [53(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434687) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | — | — | 370 | — |
+| [55A(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738716) | Person who tampers with, or attempts to tamper with, an alcohol interlock device, or uses an alcohol interlock device in contravention of an order made under [section 65A](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738730) of the Act | — | — | 1,000 | — |
 | [57(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath | — | — | 200 | — |
 | [57(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her blood contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
 | [79M](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failure to pay passenger service fares | — | — | 150 | — |
@@ -998,6 +1000,7 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(4)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
@@ -1296,11 +1299,13 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 | 1. The Land Transport Act 1998 |  | 16B(a) |  | Using in a motor vehicle equipment that interferes with operation of speed measuring device | 25 |
 |  |  | 16B(b) |  | Possessing in a motor vehicle equipment that is designed to interfere with operation of speed measuring device | 25 |
 |  | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |  |
+|  | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Person fails to produce zero alcohol licence | 25 |  |
 |  | [37(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434658) |  | Careless or inconsiderate use of motor vehicle | 35 |  |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to stop on request or signal of an enforcement officer, or on being followed by motor vehicle displaying flashing blue, or blue and red, lights or sounding a siren, as required by [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to remain stopped for an enforcement officer, as required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Driving or attempting to drive when forbidden by an enforcement officer under [section 121](../../../act/public/1998/110-land-transport-act-1998.md#DLM435116) of the Land Transport Act 1998 | 35 |
 |  |  | [57(1), (1A), (2), or (2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) |  | Person younger than 20 driving or attempting to drive with excessive breath alcohol or blood alcohol concentration | 50 |
+|  |  | [57AA(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719) |  | Holder of alcohol interlock licence or zero alcohol licence contravenes specified breath or blood alcohol limit | 50 |
 |  |  | [59(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434801) |  | Failure or refusal— |  |
 |  |  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
 |  |  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
@@ -1360,6 +1365,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 7 August 2011, by [section 100(1)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 1 May 2011, by [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
@@ -2185,7 +2191,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 25 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2197,7 +2203,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2230,7 +2236,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2011](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825817) (SR 2011/233)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(1), (3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(1), (2), (3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458)
 
