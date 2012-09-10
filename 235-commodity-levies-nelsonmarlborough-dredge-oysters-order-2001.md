@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Commodity Levies (Nelson–Marlborough Dredge Oysters) Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/235-commodity-levies-nelsonmarlborough-dredge-oysters-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/235-commodity-levies-nelsonmarlborough-dredge-oysters-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/235-commodity-levies-nelsonmarlborough-dredge-oysters-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/235/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/235-commodity-levies-nelsonmarlborough-dredge-oysters-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/235-commodity-levies-nelsonmarlborough-dredge-oysters-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/235-commodity-levies-nelsonmarlborough-dredge-oysters-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/235/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 10 September 2012
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Fisheries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Nelson–Marlborough Dredge Oysters) Order 2001: expired, on 10 September 2012, by [clause 2A](#DLM70380).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990 (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Fisheries, makes the following order.
 
@@ -380,7 +386,7 @@ Date of notification in *Gazette*: 13 September 2001.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Nelson–Marlborough Dredge Oysters) Order 2001. The reprint incorporates all the amendments to the order as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Nelson–Marlborough Dredge Oysters) Order 2001. The reprint incorporates all the amendments to the order as at 10 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -420,6 +426,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Commodity Levies (Nelson–Marlborough Dredge Oysters) Order 2001 (SR 2001/235): [clause 2A](#DLM70380)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
