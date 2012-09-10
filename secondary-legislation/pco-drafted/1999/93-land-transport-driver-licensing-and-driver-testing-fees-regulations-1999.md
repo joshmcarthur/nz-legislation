@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2012-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2012
+**Version as at:** 10 September 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -97,9 +97,15 @@ Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.
 (2) This regulation does not apply to—
 
 - (a) an application for an endorsement of a driver licence or a renewal of an endorsement:
-- (b) an application for the issue of a limited licence:
+- (b) an application for the issue of a alcohol interlock licence, zero alcohol licence, or limited licence:
 - (c) an application for the issue of a replacement licence in circumstances where [regulation 9(1)](#DLM279514) applies:
 - (d) an application for a New Zealand driver licence by the holder of an overseas driver licence in circumstances where [regulation 10](#DLM279515) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2)(b): amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM279506"></a>
 
@@ -158,13 +164,17 @@ An application for the issue of an endorsement of a driver licence must be accom
 
 <a id="DLM279512"></a>
 
-#### 7 Limited licence fee
+#### 7 Fees for alcohol interlock licence, zero alcohol licence, and limited licence
 
-If an order is made for the issue of a limited licence under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in [Part 7](#DLM279551) of the Schedule.
+(1) If an order is made that authorises a person to apply for an alcohol interlock licence under section 65A(2) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
+
+(2) If an order is made that authorises a person to apply for a zero alcohol licence under section 65B(2) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
+
+(3) If an order is made for the issue of a limited licence under section 105 of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 7: replaced, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -481,22 +491,31 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <a id="DLM279551"></a>
 
-### Part 7 Fees for limited licence, replacement licence, or driver identification card, and licence conversion of overseas licence
+### Part 7 Fees for alcohol interlock licence, zero alcohol licence, limited licence, replacement licence, or driver identification card, and licence conversion of overseas licence
 
 <details><summary>Amendment history</summary>
 
 - Schedule Part 7: substituted, on 1 July 2010, by [regulation 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/138-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2010 (SR 2010/138).
+- Schedule Part 7 heading: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
 | **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [7](#DLM279512) | Fee to obtain limited licence | 38.50 |
+| 1 | [7(1)](#DLM279512) | Fee to issue alcohol interlock licence | 200.00 |
+| 1A | [7(2)](#DLM279512) | Fee to issue zero alcohol licence | 66.40 |
 | 2 | [8](#DLM279513) | Fee for issue or renewal of driver identification card if applicant is also an applicant for the issue or renewal of an endorsement | 8.50 |
 | 3 | [8](#DLM279513) | Fee for issue or renewal of driver identification card if applicant is not also an applicant for the issue or renewal of an endorsement | 13.40 |
 | 4 | [9(1)](#DLM279514) | Fee to obtain replacement licence | 37.40 |
 | 5 | [9(2)](#DLM279514) | Fee to obtain replacement driver identification card | 13.40 |
 | 6 | [10](#DLM279515) | Fee to convert overseas licence into New Zealand licence | 51.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 7 item 1: replaced, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Schedule Part 7 item 1A: inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM279554"></a>
 
@@ -612,7 +631,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 5 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -655,7 +674,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2012/110)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(2), (3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/282-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2010/282)
 
