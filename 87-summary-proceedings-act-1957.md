@@ -9,23 +9,25 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 10 September 2012
 
 **Assent:** 24 October 1957
+
+**Commencement:** see section 1(2)
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Justice and the Department for Courts.
+This Act is administered by the Ministry of Justice and the Department for Courts.
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to summary criminal proceedings in District Courts
 
 <details><summary>Amendment history</summary>
 
-- In the Long Title the word “summary”: inserted by section 2 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Title: amended, on 1 May 1981, by section 2 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -90,7 +92,7 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 
 - (a) in respect of any charge where an information has not been laid, the person responsible for bringing the charge; and
 - (b) a person who files a notice of prosecution pursuant to [section 20A(2)](#DLM311328); and
-- (c) in relation to an infringement offence for which an infringement notice has been issued, the Department, local body, or other authority in or by which the officer or employee who issued the notice was employed
+- (c) in relation to an infringement offence for which an infringement notice has been issued, the department, local body, or other authority in or by which the officer or employee who issued the notice was employed
 
 **infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
 
@@ -137,17 +139,17 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 - Section 2(1) **bank**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 2(1) **benefit**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 2(1) **benefit** paragraph (b)(iv): replaced, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 2(1) **committal for trial**: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 2(1) **committal for trial**: inserted, on 1 May 1981, by section 3(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) **committal for trial**: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **Court nearest to the committing Court**: inserted, on 1 May 1981, by section 3(1) and (2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 2(1) **Court nearest to the committing Court**: inserted, on 1 May 1981, by section 3(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) **Crown organisation**: inserted, on 18 October 2002, by [section 29(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2(1) **defendant**: replaced, on 1 November 1980, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 2(1) **defendant**: replaced, on 1 November 1981, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
 - Section 2(1) **defendant** paragraph (c): replaced, on 1 November 1987, by [section 2(1)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) **defendant** paragraph (c): amended, on 18 October 2002, by [section 29(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) **defendant** paragraph (d): inserted, on 18 October 2002, by [section 29(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2(1) **informant**: replaced, on 1 November 1980, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
-- Section 2(1) **informant** paragraph (c): replaced, on 1 November 1987, by [section 2(1)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) **informant**: replaced, on 1 November 1981, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 2(1) **informant** paragraph (c): replaced, on 1 November 1987, by [section 2(2)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) **informant** paragraph (c): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2(1) **infringement fee**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) **infringement notice**: replaced, on 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) of the Dog Control Act 1996 (1996 No 13).
@@ -233,7 +235,6 @@ The summary criminal jurisdiction of a District Court must be exercised in accor
 
 <details><summary>Amendment history</summary>
 
-- Section 4: replaced, on 1 May 1981, by section 4 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 4: replaced, on 30 June 1998, by [section 2(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427934) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
@@ -331,9 +332,8 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(a): amended, by section 4(1)(a) ofthe of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(1)(a): amended, by section 4(1)(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 - Section 8(1)(c): replaced, on 1 May 1981, by section 6 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 8(1)(e): amended, on 1 April 1975, by section 110(3) of the Children and Young Persons Act 1974 (1974 No 72).
 - Section 8(1)(e): replaced, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Section 8(2): amended, by section 4(1)(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
@@ -441,7 +441,7 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 (1) Where a person who is charged with any summary offence to which [section 9C](#DLM311166) applies is found guilty of that offence by a Court presided over by a District Court Judge or pleads guilty to that offence, a Court presided over by 1 or more Community Magistrates—
 
 - (a) may, if that offence is an offence to which [section 80](../1998/110-land-transport-act-1998.md#DLM434886) of the Land Transport Act 1998 applies, make, under that section, an order disqualifying the person from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence:
-- (b) must, if that offence is a first or second offence to which [section 32](../1998/110-land-transport-act-1998.md#DLM434641) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act an order under section 32 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
+- (b) must, if that offence is a first or second offence to which [section 32](../1998/110-land-transport-act-1998.md#DLM434641) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 32 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
 - (c) must, if that offence is an offence to which [section 35](../1998/110-land-transport-act-1998.md#DLM434650) or [section 38](../1998/110-land-transport-act-1998.md#DLM434659) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 35 or section 38 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
 - (d) must, if that offence is a first or second offence to which [section 56](../1998/110-land-transport-act-1998.md#DLM434692) or [section 58](../1998/110-land-transport-act-1998.md#DLM434697) or [section 60](../1998/110-land-transport-act-1998.md#DLM434802) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 56 or section 58 or section 60 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
 - (e) must, if that offence is an offence to which [section 57](../1998/110-land-transport-act-1998.md#DLM434696) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 57 of that Act disqualifying the person from holding or obtaining a driver licence for 3 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
@@ -548,7 +548,7 @@ This Part shall apply to all proceedings where the defendant is proceeded agains
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, by section 7(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 12(1): amended, on 1 November 1981, by section 17(1) of the Transport Amendment Act 1980 (1980 No 96).
 
 </details>
 
@@ -645,9 +645,9 @@ Every information shall contain such particulars as will fairly inform the defen
 
 (1) As soon as practicable after an information is laid, it shall be filed by the informant in the office of the Court appointed for the exercise of criminal jurisdiction which is nearest by the most practicable route to the place where the offence was alleged to have been committed or where the informant believes that the defendant may be found:
 
-Provided that, if all the parties to the proceedings agree, the information may be filed in the office of another Court:
+provided that, if all the parties to the proceedings agree, the information may be filed in the office of another Court:
 
-Provided also that failure to comply with the provisions of this section shall not be deemed to invalidate any proceedings.
+provided also that failure to comply with the provisions of this section shall not be deemed to invalidate any proceedings.
 
 (2) Notwithstanding anything in subsection (1), where 2 or more informations to which this Part applies are laid against the same defendant, it shall be a sufficient compliance with the provisions of this section if the informations are filed in an office of the Court in which any one of the informations could be filed or has already been filed.
 
@@ -766,7 +766,7 @@ Provided also that failure to comply with the provisions of this section shall n
 
 - Section 20(1): amended, on 30 June 1998, by [section 5](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427937) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 20(1A): inserted, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Section 20(3): amended, on 20 May 1981, by section 7 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 20(3): amended, on 1 May 1981, by section 7 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 20(4): amended, on 1 September 1993, by [section 3](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302284) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Section 20(4A): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
 - Section 20(4B): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
@@ -849,7 +849,7 @@ Provided also that failure to comply with the provisions of this section shall n
 - Section 20A(10)(b): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 20A(13): replaced, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989.
+- Section 20A(13): replaced, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Section 20A(14): amended, on 17 December 1976, pursuant to [section 71(5)](#DLM311813).
 
 </details>
@@ -870,7 +870,7 @@ Provided also that failure to comply with the provisions of this section shall n
   - (i) the infringement fee for the offence has not been paid to the informant at the address specified in the notice; and
   - (ii) the informant has not received at that address a notice requesting a hearing in respect of the offence,—
 
-the informant may serve on the person or one of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
+the informant may serve on the person or 1 of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
 
 (2AA) The reminder notice referred to in subsection (2) and subsection (3C) must,—
 
@@ -943,7 +943,7 @@ then the court in which the reminder notice is deemed, by subsection (4C), to ha
 
 (6) A notice requesting a hearing in respect of an infringement offence must—
 
-- (a) be in writing signed by the person or one of the persons served with the infringement notice in respect of the offence, or a copy of the infringement notice; and
+- (a) be in writing signed by the person or 1 of the persons served with the infringement notice in respect of the offence, or a copy of the infringement notice; and
 - (b) be delivered to the informant at the address specified in the infringement notice before or within 28 days after service of a reminder notice in respect of the offence, or within such further time as the informant may allow.
 
 (7) A person giving notice requesting a hearing in respect of an infringement offence may, if the person thinks fit, in that notice—
@@ -980,7 +980,7 @@ then the court in which the reminder notice is deemed, by subsection (4C), to ha
 
 <details><summary>Amendment history</summary>
 
-- Section 21: inserted, on 1 November 1981, by section 16 of the Transport Amendment Act 1980 (1980 No 84).
+- Section 21: replaced, on 1 November 1987, by [section 5](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122226) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 21(1)(b): amended, on 1 March 2007, by [section 6(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372261) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): replaced, on 1 April 1985, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 21(2): amended, on 9 October 2006, by [section 5(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372260) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -1111,7 +1111,6 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 - Section 24(1) proviso: amended, on 30 June 1998, by [section 8](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427940) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 24(1A): inserted, on 18 October 2002, by [section 30](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157111) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 24(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 24(2): amended, on 1 January 2002, by [section 69](../2001/96-human-rights-amendment-act-2001.md#DLM122577) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 24(3): replaced, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
 - Section 24(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 
@@ -1196,9 +1195,8 @@ Every summons calling on any person to appear as a witness, and every other docu
 <details><summary>Amendment history</summary>
 
 - Section 29(1): amended, on 1 April 1996, by [section 2(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 29(1): amended, on 1 September 1993, by [section 6](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302287) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Section 29(1): amended, on 27 November 1970, by section 2(2) of the Summary Proceedings Amendment Act 1970 (1970 No 103).
-- Section 29(1A): inserted, on 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 29(1A): inserted, on 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 29(2): amended, by section 24 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
@@ -1207,9 +1205,15 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 #### 30 Translation of documents into Maori language
 
-Where a document is served on any person who is a Maori within the meaning of the Maori Affairs Act 1953, the provisions of the rules for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) relating to translations of documents served on Maoris in civil proceedings shall apply.
+Where a document is served on any person who is a Maori within the meaning of Te Ture Whenua Maori Act 1993, the provisions of the rules for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) relating to translations of documents served on Maoris in civil proceedings shall apply.
 
 1927 No 37 s 265; 1952 No 44 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
 
 ### Special provisions for taking evidence
 
@@ -1229,9 +1233,11 @@ Where a document is served on any person who is a Maori within the meaning of th
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1): amended, on 1 September 1993, by [section 7](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 31(1): amended, on 1 September 1993, by [section 7(1)(a)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 31(1): amended, on 1 September 1993, by [section 7(1)(b)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Section 31(1A): inserted, by section 2 of the Summary Proceedings Amendment Act 1964 (1964 No 22).
-- Section 31(1A): amended, by section 7 of the Land Transport Act 1993 (1993 No 88).
+- Section 31(1A): amended, on 1 September 1993, by [section 7(2)(a)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 31(1A): amended, on 1 September 1993, by [section 7(2)(b)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302289) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Section 31(2): amended, on 30 June 1998, by [section 9](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427941) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
@@ -1265,6 +1271,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 - Section 33: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 33: amended on 1 January 2001, by [section 4(1)](../2000/82-summary-proceedings-amendment-act-2000.md#DLM78374) of the Summary Proceedings Amendment Act 2000 (2000 No 82).
 - Section 33(b): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 33(b): amended on 1 January 2001, by [section 4(1)](../2000/82-summary-proceedings-amendment-act-2000.md#DLM78374) of the Summary Proceedings Amendment Act 2000 (2000 No 82).
 
 </details>
 
@@ -1315,7 +1322,7 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 (3) The withdrawal of an information shall not operate as a bar to any other proceedings in the same matter.
 
-1927 No 37 ss 65-67.
+1927 No 37 ss 65–67.
 
 <details><summary>Amendment history</summary>
 
@@ -1335,15 +1342,15 @@ Any statement taken under [section 164](#DLM313506) (which relates to statements
 
 (3) Where an information has been laid by a constable, any other constable may appear and conduct the proceedings on the informant's behalf.
 
-(4) Where an information has been laid by an officer or employee of a Department of State or of a local body, any other officer or employee of that Department or of that local body, as the case may be, may appear and conduct the proceedings on the informant's behalf.
+(4) Where an information has been laid by an officer or employee of a department of State or of a local body, any other officer or employee of that department or of that local body, as the case may be, may appear and conduct the proceedings on the informant's behalf.
 
-(5) Where proceedings have been commenced by the filing of a notice of hearing pursuant to [section 21](#DLM311346), any officer or employee of the Department, local body, or other authority that is the informant may appear and conduct the proceedings on the informant's behalf.
+(5) Where proceedings have been commenced by the filing of a notice of hearing pursuant to [section 21](#DLM311346), any officer or employee of the department, local body, or other authority that is the informant may appear and conduct the proceedings on the informant's behalf.
 
 <details><summary>Amendment history</summary>
 
-- Section 37(4): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 37(4): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 37(5): inserted, on 1 November 1987, by [section 8](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122229) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 37(5): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 37(5): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 
 </details>
 
@@ -1477,7 +1484,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 43A: inserted, on 15 December 1994, by section 3(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 43A: inserted, on 15 December 1994 (applying in respect of any information, whether laid before or after that date), by section 3(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -1496,7 +1503,7 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 44(2)(a): amended, on 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 44(2)(a): amended, on 1 April 1996, by [section 4](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371086) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 
 </details>
 
@@ -1560,9 +1567,9 @@ the Court may, subject to subsections (3) to (6), make such amendments to the in
 
 <details><summary>Amendment history</summary>
 
-- Section 45A: inserted, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 45A: inserted, on 15 August 1991, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
 - Section 45A(2): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 45A(4): inserted, on 1 April 1996, by [section 6(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371088) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 45A(4): inserted, on 1 April 1996, by [section 6(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371088) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 45A(4)(a): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
@@ -1866,7 +1873,7 @@ In any case where a summons has been served on the defendant a reasonable time b
 
 <details><summary>Amendment history</summary>
 
-- Section 61A: inserted, on 1 April 1996, by [section 10(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371096) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 61A: inserted, on 1 April 1996, by [section 10(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371096) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 61A(3): replaced, on 1 November 1998, by [section 9](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428851) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 61A(4): inserted, on 1 November 1998, by [section 9](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428851) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
@@ -1917,7 +1924,7 @@ provided that, if the defendant is not personally present, the Court may, if it 
 
 (2) Except in any case in which subsection (7) or [section 66A(1)](#DLM311795) applies, the Court shall, before the charge is gone into in respect of an offence to which this section applies, inform the defendant of the right conferred on him by subsection (1) by causing him to be addressed to the following effect:
 
-This case is one where you have a choice of being tried here in this Court or of being tried by a Judge and jury Do you wish to be tried by a jury or by this Court?
+This case is one where you have a choice of being tried here in this Court or of being tried by a Judge and jury. Do you wish to be tried by a jury or by this Court?
 
 .
 
@@ -1951,13 +1958,13 @@ provided that, if it thinks fit, the Court may, if the defendant is not personal
 <details><summary>Amendment history</summary>
 
 - Section 66(1A): inserted, on 1 November 1998, by [section 10(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 66(2): replaced, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words “in the High Court” (as amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979) were omitted by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 66(2): replaced, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words “in the High Court” (as amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979) were omitted by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): replaced, on 23 November 1973, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117)
 - Section 66(2): amended, on 1 November 1998, by [section 10(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428852) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66(2): amended, on 1 May 1981, by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 66(5A): inserted, on 26 June 2008, by [section 8](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(5B): inserted, on 26 June 2008, by [section 8](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379716) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(6): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 66(6): amended, on 20 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(6): amended, on 1 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 66(6): amended, by [section 20(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 66(6) proviso: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(6) proviso: amended, on 30 June 1998, by [section 17](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427953) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
@@ -2035,7 +2042,7 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 <details><summary>Amendment history</summary>
 
-- Section 67A: inserted, by section 2 of the Summary Proceedings Amendment Act 1982 (1982 No 47).
+- Section 67A: inserted, on 11 December 1982, by section 2 of the Summary Proceedings Amendment Act 1982 (1982 No 47).
 
 </details>
 
@@ -2055,7 +2062,7 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 <details><summary>Amendment history</summary>
 
-- Section 68(4): amended, by [section 71(5)](#DLM311813) of this Act.
+- Section 68(4): amended, on 17 December 1976, pursuant to [section 71(5)](#DLM311813).
 
 </details>
 
@@ -2081,11 +2088,9 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 (6) Nothing in this section limits [section 341](../1961/43-crimes-act-1961.md#DLM331431) of the Crimes Act 1961.
 
-1927 No 37 s 77
-
 <details><summary>Amendment history</summary>
 
-- Section 69: replaced, inserted, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 69: replaced, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -2105,7 +2110,7 @@ it shall not be necessary for the informant to prove any previous conviction to 
 (3) For the purpose of proving any previous conviction to which [section 69(2)(a)](#DLM311805) applies in any proceedings in which the defendant is dealt with summarily, the production of a certificate containing the substance of the conviction for the offence, purporting to be signed by the Registrar or other officer having the custody of the records of the Court by or before which the offender was convicted, shall—
 
 - (a) be sufficient evidence of the conviction without proof of the signature or official character of the person appearing to have signed the certificate; and
-- (b) in the absence of evidence to the contrary, if the name of the offender stated in the certificate is the name of the defendant, constitute *prima facie* evidence that the offender so stated is the defendant.
+- (b) in the absence of evidence to the contrary, if the name of the offender stated in the certificate is the name of the defendant, constitute prima facie evidence that the offender so stated is the defendant.
 
 (4) The mode of proving a previous conviction authorised by this section shall be in addition to, and not in exclusion of, any other mode authorised by law.
 
@@ -2251,14 +2256,14 @@ provided that, if any such District Court Judge or Justice or Community Magistra
 
 - Section 75(1): amended, on 30 June 1998, by [section 19(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 75(1) proviso: amended, on 30 June 1998, by [section 19(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(1AA): inserted, on 1 November 1998, by [section 13(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 75(1A): replaced, on 1 November 1981, by section 17(3) of the Transport Amendment Act 1980 (1980 No 96).
 - Section 75(1A): amended, on 1 November 1987, by [section 9](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122230) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 75(1A): amended, by section 4(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Section 75(1AA): inserted, on 1 November 1998, by [section 13(1)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 75(1A): amended, on 1 April 1985, by section 4(2)(a) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 75(1A): amended, on 1 April 1985, by section 4(2)(b) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 75(3): amended, on 1 November 1998, by [section 13(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428855) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 75(3): amended, on 30 June 1998, by [section 19(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427955) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 75(4): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 75(4): amended, by section 10 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
 - Section 75(4): amended, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 - Section 75(4): amended, by section 4(1)(e) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
@@ -2471,7 +2476,6 @@ be deemed to be a reference to the making of that order.
 <details><summary>Amendment history</summary>
 
 - Part 3: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Part 3 header: replaced, pursuant to 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 </details>
 
@@ -2729,6 +2733,8 @@ be deemed to be a reference to the making of that order.
 
 Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), every fine shall be paid within 28 days after the day on which it is imposed.
 
+1957 No 87 [s 84](#DLM312202)
+
 <details><summary>Amendment history</summary>
 
 - Section 80: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -2818,6 +2824,8 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 - (b) the defendant is before a District Court Judge.
 
 (4) Where a Court makes an order under subsection (1), or gives a direction under subsection (2), a record of the order or direction and the grounds on which it was made or given shall be entered in the Criminal Records required to be kept under [section 71](#DLM311813).
+
+1957 No 87 [s 85](#DLM312206)
 
 <details><summary>Amendment history</summary>
 
@@ -3228,6 +3236,7 @@ the Registrar may require the chief executive of the department for the time bei
 
 - Section 87AA: inserted, on 1 November 1998, by [section 21](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428863) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87AA(1): amended, on 13 February 2012, by [section 20(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 87AA(1)(a)(i): amended, on 13 February 2012, by [section 20(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1)(a)(ia): replaced, on 13 February 2012, by [section 20(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1)(a)(ii): amended, on 13 February 2012, by [section 20(3)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
@@ -3237,6 +3246,7 @@ the Registrar may require the chief executive of the department for the time bei
 - Section 87AA(2)(g): inserted, on 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87AA(2)(g): amended, on 13 February 2012, by [section 20(6)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(3): amended, on 13 February 2012, by [section 20(7)(a)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 87AA(3)(b): amended, on 13 February 2012, by [section 20(7)(b)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(3AA): inserted, on 13 February 2012, by [section 20(8)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(3A): inserted, on 9 October 2006, by [section 13(3)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -3326,8 +3336,8 @@ the Registrar may require the chief executive of the department for the time bei
 - Section 87B(1): replaced, on 13 February 2012, by [section 22](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556277) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(1A): inserted, on 13 February 2012, by [section 22](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556277) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(2)(b): replaced, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Secton 87B(2)(ba): inserted, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 87B(2A): inserted,on 9 October 2006, by [section 15(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(2)(ba): inserted, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(2A): inserted, on 9 October 2006, by [section 15(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87B(3): replaced, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(4): amended, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
@@ -3749,6 +3759,8 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 - (a) in the case of an offence that was punishable by a period of imprisonment of more than 3 months, the maximum term of imprisonment to which the defendant was liable on the conviction, or a period of 1 year, whichever is the lesser:
 - (b) in any other case, a period of 3 months.
 
+1957 No 87 [s 103](#DLM312591)
+
 <details><summary>Amendment history</summary>
 
 - Section 90: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -3786,6 +3798,8 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 #### 92 Effect of warrant of commitment
 
 A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 88AE(1)(b)](#DLM4290130) shall require that the defendant be imprisoned in some prison for such time as the District Court Judge considers appropriate (not exceeding the appropriate maximum period specified in [section 90](#DLM312513), or [section 28I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, or [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961, as the case may be) unless the fine or any lesser amount directed by the Judge under [section 88AE(1)(f)](#DLM4290130) is sooner paid.
+
+1957 No 87 [s 102](#DLM312582)
 
 <details><summary>Amendment history</summary>
 
@@ -4970,6 +4984,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 (2) *\[Repealed\]*
 
+1957 No 87 [s 95](#DLM312546)
+
 <details><summary>Amendment history</summary>
 
 - Section 103: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -4989,6 +5005,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 (2) *\[Repealed\]*
 
 (3) Every attachment order shall take effect when a copy of the order is served on the employer in accordance with [section 79A](#DLM4289162) or [79B](#DLM4289171).
+
+1980 No 94 [s 105](../1980/94-family-proceedings-act-1980.md#DLM41253)
 
 <details><summary>Amendment history</summary>
 
@@ -5103,6 +5121,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 (6) Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
 
+1980 No 94 [s 108](../1980/94-family-proceedings-act-1980.md#DLM41259)
+
 <details><summary>Amendment history</summary>
 
 - Section 106: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -5147,10 +5167,13 @@ Every employer commits an offence and is liable on summary conviction to a fine 
 
 (3) If the defendant liable to pay a fine is a servant of the Crown, an attachment order may be made against the Crown as employer.
 
+1980 No 94 [s 117](../1980/94-family-proceedings-act-1980.md#DLM41279)
+
 <details><summary>Amendment history</summary>
 
 - Section 106B: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 106B **employing department**: amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 106B **employing department** paragraph (b): replaced, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 106B(1) **employing department** paragraph (b)(i): amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 106B(3): replaced, on 13 February 2012, by [section 39](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557911) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
@@ -5160,6 +5183,8 @@ Every employer commits an offence and is liable on summary conviction to a fine 
 #### 106C Statement of salary or wages paid
 
 For the purpose of determining the means of any defendant for the purposes of this Part, a statutory declaration given by or on behalf of any person stating that the person paid a stated amount of salary or wages to the defendant or in respect of a stated period as the defendant's employer shall, in the absence of evidence to the contrary, be sufficient evidence of the facts stated in the declaration.
+
+1957 No 87 [s 90](#DLM312513)
 
 <details><summary>Amendment history</summary>
 
@@ -5277,6 +5302,8 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 - (b) is not liable for any fees and costs payable under an enactment in respect of the property.
 
 (6) On a review of a Registrar's decision to issue a warrant to seize property, the Judge may, subject to subsection (5)(b), make any order on any matter (including costs) that the Judge thinks just, having regard to all the circumstances of the case.
+
+1957 No 87 [s 98](#DLM312558)
 
 <details><summary>Amendment history</summary>
 
@@ -5466,7 +5493,6 @@ provided that, if the District Court refuses to grant leave to appeal to the Hig
 
 - Section 115(1): replaced, on 3 June 1998, by [section 2(1)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 - Section 115(2A): inserted, on 26 June 2008, by [section 9](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379717) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 115(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 - Section 115(4): replaced, on 3 June 1998, by [section 2(2)](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426862) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 
 </details>
@@ -5481,7 +5507,7 @@ provided that, if the District Court refuses to grant leave to appeal to the Hig
 
 (2) No appeal shall be brought under this section unless the consent of the Solicitor-General has first been obtained and is lodged with the notice of appeal:
 
-Provided that any document evidencing the Solicitor-General's consent may be signed on his behalf by a person purporting to be a Crown Counsel.
+provided that any document evidencing the Solicitor-General's consent may be signed on his behalf by a person purporting to be a Crown Counsel.
 
 (2A) If the defendant is the Crown Law Office,—
 
@@ -5530,7 +5556,7 @@ Any person against whom an order (other than an order to the effect only that a 
 
 <details><summary>Amendment history</summary>
 
-- Section 115C: inserted, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 115C: inserted, on 17 December 1985, by section 2(1) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 - Section 115C(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5593,17 +5619,17 @@ An informant may appeal to the High Court against an order for the payment of co
 
 (2) The Registrar receiving the notice shall forthwith deliver or post 1 copy to the respondent or his solicitor and notify the District Court Judge or Justice or Justices whose determination is appealed against of the appeal and of the grounds thereof.
 
-(3) In the case of any general appeal in respect of a determination in the Chatham Islands, subsection (1) shall be read as if for the words 28 days there were substituted the words “3 months”, and subsection (1A) shall be read as if for the words 3 days there were substituted the words 10 days.
+(3) In the case of any general appeal in respect of a determination in the Chatham Islands, subsection (1) shall be read as if for the words “28 days” there were substituted the words “3 months”, and subsection (1A) shall be read as if for the words “3 days” there were substituted the words “10 days”.
 
 1927 No 37 s 316; 1952 No 44 s 7
 
 <details><summary>Amendment history</summary>
 
-- Section 116(1): amended, by section 2(3) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(1): amended, on 17 December 1985, by section 2(3) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
+- Section 116(1A) inserted, on 17 December 1985, by section 2(4) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 - Section 116(1A): amended, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Section 116(1A): amended, by section 12 of the Summary Proceedings Amendment Act 1991 (1991 No 105).
-- Section 116(1A): inserted, by section 2(4) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
-- Section 116(3): amended, by section 2(5)of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(3) amended, on 17 December 1985, by section 2(5) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 - Section 116(3): amended, by [section 13(b)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442155) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 116(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 
@@ -5639,10 +5665,10 @@ unless otherwise directed by the presiding High Court Judge; but the Registrar s
 <details><summary>Amendment history</summary>
 
 - Section 117(2)(a): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
-- Section 117(2)(c): replaced, on 17 December 1976, pursuant to [section 71(5)](#DLM311813) of this Act.
-- Section 117(2)(d): amended, on 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 117(2)(g): amended, on 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 117(3): inserted, on 1 September 1993, by [section 21](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(c): amended, on 17 December 1976, pursuant to [section 71(5)](#DLM311813).
+- Section 117(2)(d): amended, on 1 September 1993, by [section 21(1)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(g): amended, on 1 September 1993, by [section 21(1)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(3): inserted, on 1 September 1993, by [section 21(2)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302505) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 
 </details>
 
@@ -5654,7 +5680,7 @@ When the Registrar of the High Court receives the documents referred to in [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 118: amended, by section 13 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
+- Section 118: amended, on 1 December 1991, by section 13 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
 - Section 118: amended, by section 14 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 
 </details>
@@ -5683,7 +5709,7 @@ provided that the High Court may in its discretion rehear the whole or any part 
 
 On the hearing of any general appeal no objection to any defect in the notice of appeal shall be allowed, unless the High Court is of opinion that the respondent has been substantially prejudiced thereby:
 
-Provided that, whether or not any objection is allowed, the Court may direct or allow the notice to be amended on such terms as to costs or otherwise as it thinks fit.
+provided that, whether or not any objection is allowed, the Court may direct or allow the notice to be amended on such terms as to costs or otherwise as it thinks fit.
 
 1927 No 37 ss 321, 322
 
@@ -5803,7 +5829,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 - Section 124(3A): replaced, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 124(3B): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 124(3C): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 124(3D): inserted, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
+- Section 124(3D): inserted, on 5 June 1989, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
 - Section 124(5): replaced, on 13 February 2012, by [section 42](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557915) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 124(6): inserted, on 13 February 2012, by [section 42](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557915) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 124(7): inserted, on 13 February 2012, by [section 42](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557915) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
@@ -6910,18 +6936,6 @@ If a person who is in custody has served or has received a notice of an intentio
 
 </details>
 
-<a id="DLM313533"></a>
-
-#### 168A Court to which defendant to be committed
-
-<details><summary>Amendment history</summary>
-
-- Section 168A: repealed, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-
-</details>
-
-*\[Repealed\]*
-
 <a id="DLM313538"></a>
 
 #### 168AA High Court Judge to determine Court of trial in certain cases
@@ -6941,6 +6955,18 @@ If a person who is in custody has served or has received a notice of an intentio
 <details><summary>Amendment history</summary>
 
 - Section 168AB: repealed, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM313533"></a>
+
+#### 168A Court to which defendant to be committed
+
+<details><summary>Amendment history</summary>
+
+- Section 168A: repealed, on 29 June 2009, by [section 12](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379721) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -8284,7 +8310,7 @@ If the person for whose protection a Court has required the defendant to find a 
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 20 May 2004, by [section 3](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294369) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Part 7 heading: replaced, on 20 May 2004, by [section 3](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294369) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
 </details>
 
@@ -8307,8 +8333,10 @@ If the person for whose protection a Court has required the defendant to find a 
 - Section 193(2): amended, on 9 October 2006, by [section 27](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372288) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 193(2): amended, on 20 May 2004, by [section 4(3)(a)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 - Section 193(2): amended, on 20 May 2004, by [section 4(3)(b)](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294370) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
-- Section 193(2): amended, on 30 June 1998, by [section 45(b)–(d)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 193(2): amended, by section 21 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 193(2): amended, on 30 June 1998, by [section 45(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 30 June 1998, by [section 45(c)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 30 June 1998, by [section 45(d)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427988) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 1 May 1981, by section 21 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -8357,7 +8385,7 @@ In any action brought against a Justice or Community Magistrate by a person clai
 
 - Section 196(1): amended, on 20 May 2004, by [section 7](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294373) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 - Section 196(1): amended, on 30 June 1998, by [section 48](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427991) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 196(1): amended, by section 22 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 196(1): amended, on 1 May 1981, by section 22 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 </details>
 
@@ -8381,7 +8409,7 @@ In any action brought against a Justice or Community Magistrate by a person clai
 
 (2) Where a claim against a Justice or Community Magistrate is settled by the payment by him of, or an agreement by him to pay, an agreed amount for damages or costs before action is commenced against him or before or during trial of the action, he shall be indemnified by the Crown to the full amount paid or agreed to be paid by him, on production of a certificate as aforesaid stating that in the opinion of the Judge the amount paid or agreed to be paid was fair and reasonable:
 
-Provided that, if he is not so satisfied, the Judge may issue the certificate in respect of such less sum as in his opinion would have been or would be adequate to settle the plaintiff's claim, and in that case the Justice or Community Magistrate shall be indemnified by the Crown to the amount specified in the certificate.
+provided that, if he is not so satisfied, the Judge may issue the certificate in respect of such less sum as in his opinion would have been or would be adequate to settle the plaintiff's claim, and in that case the Justice or Community Magistrate shall be indemnified by the Crown to the amount specified in the certificate.
 
 (3) Application for such a certificate may be made by the Justice or Community Magistrate at any time to a Judge in Chambers, and the Judge shall have power to grant the certificate after considering such evidence as may be given before him either orally or in the form of affidavits.
 
@@ -8474,7 +8502,7 @@ may issue a search warrant in the prescribed form.
 
 <details><summary>Amendment history</summary>
 
-- Section 198A: inserted, by section 2 of the Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
+- Section 198A: inserted, on 13 March 1985, by section 2 of the Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
 - Section 198A(1): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
@@ -8819,7 +8847,7 @@ An affidavit required for the purposes of this Act may be sworn or affirmed befo
 - Section 203(2)(h): amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 203(2)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 203(2)(j): inserted, by [section 18](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442160) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Section 203(2)(k): inserted, on 10 December 1988, by section 18(2) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
+- Section 203(2)(k): replaced, on 11 December 1988, by section 18(2) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
 - Section 203(2)(l): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 203(2)(m): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 203(2)(n): inserted, on 9 October 2006, by [section 28(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372289) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -8869,8 +8897,9 @@ any constable or officer of the Court, with or without the assistance of any oth
 <details><summary>Amendment history</summary>
 
 - Section 206: amended, on 30 June 1998, by [section 52](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427995) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 206: amended, by section 3(a) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
-- Section 206: amended, by section 3(b) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206: amended, on 13 January 1983, by section 3(a) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206: amended, on 13 January 1983, by section 3(b) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206(a): amended, on 30 June 1998, by [section 52](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427995) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 </details>
 
@@ -8961,7 +8990,7 @@ Except as expressly provided in the [Children, Young Persons, and Their Families
 
 <details><summary>Amendment history</summary>
 
-- Section 210: repealed, by section 311(1) of the Customs Act 1966 (1966 No 19).
+- Section 210: repealed, on 1 January 1967, by section 311(1) of the Customs Act 1966 (1966 No 19).
 
 </details>
 
@@ -9050,19 +9079,25 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 [s 6](#DLM311147)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
+
 <a id="DLM314308"></a>
 
 ### Part 1 Indictable offences under the Crimes Act 1961
 
 | **Section of Act** | **Offence** |
 | --- | --- |
-| *Part 5—Crimes Against Public Order* |  |
+| *Part 5—Crimes against public order* |  |
 | 78A | Wrongful communication, retention, or copying of official information |
 | 86 | Unlawful assembly |
 | 87 | Riot |
 | 91 | Forcible entry and detainer |
 | 98A | Participation in organised criminal group |
-| *Part 6—Crimes Affecting the Administration of Law and Justice* |  |
+| *Part 6—Crimes affecting the administration of law and justice* |  |
 | 107 | Contravention of statute |
 | 110, 111 | Making false oath or statement or declaration |
 | 114 | Use of purported affidavit or declaration |
@@ -9070,8 +9105,8 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | 119 | Breaking prison |
 | 120 | Escape from lawful custody |
 | 121 | Assisting escape from lawful custody |
-| 122 | Assisting escape of mentally disordered person under detention for offence |
-| *Part 7—Crimes Against Religion, Morality, and Public Welfare* |  |
+| 122 | Assisting escape of mentally defective person under detention for offence |
+| *Part 7—Crimes against religion, morality, and public welfare* |  |
 | 124 | Distribution or exhibition of indecent matter |
 | 125, 126 | Indecent acts |
 | 129A(2) | Inducing indecent act by threat |
@@ -9091,7 +9126,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | 145 | Criminal nuisance |
 | 146 | Keeping place of resort for homosexual acts |
 | 150 | Misconduct in respect of human remains |
-| *Part 8—Crimes Against the Person* |  |
+| *Part 8—Crimes against the person* |  |
 | 153 | Duty of employers to provide necessaries |
 | 154 | Abandoning child under 6 |
 | 181 | Concealing dead body of child |
@@ -9106,21 +9141,21 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | 195A | Failure to protect child or vulnerable adult |
 | 196 | Common assault |
 | 198A(2) | Using any firearm to resist arrest |
-| 198B | Commission of Crime with firearm |
+| 198B | Commission of crime with firearm |
 | 200(2) | Poisoning with intent to cause inconvenience or annoyance |
 | 202 | Setting traps, etc |
 | 202A | Possession of offensive weapons or disabling substances |
-| 202C | Assault with weapon. |
-| 203(2) | Endangering transport without intent to inure |
+| 202C | Assault with weapon |
+| 203(2) | Endangering transport without intent to injure |
 | 204A | Female genital mutilation |
 | 204B | Further offences relating to female genital mutilation |
 | 206 | Bigamy |
 | 207 | Feigned marriage |
 | 210 | Abduction |
-| *Part 9A—Crimes Against Personal Privacy* |  |
+| *Part 9A—Crimes against personal privacy* |  |
 | 216B | Prohibition on use of listening devices |
 | 216C | Prohibition on disclosure of private communications unlawfully intercepted |
-| 216D | Prohibition on dealing with listening device |
+| 216D | Prohibition on dealing with listening devices |
 | 216F | Unlawful disclosure |
 | 216H | Prohibition on making intimate visual recording |
 | 216I | Prohibition on possessing intimate visual recording in certain circumstances |
@@ -9164,7 +9199,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | 269(2) and (3) | Intentional damage |
 | 271 | Waste or diversion of electricity, gas, or water |
 | 272 | Providing explosive to commit crime |
-| *Part 11—Threatening, Conspiring, and Attempting to Commit Offences* |  |
+| *Part 11—Threatening, conspiring, and attempting to commit offences* |  |
 | 306 | Threatening to kill or do grievous bodily harm |
 | 307 | Threatening to destroy property |
 | 308 | Threatening acts |
@@ -9172,6 +9207,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: replaced, on 1 January 1962, by section 4(1)(h) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 - Schedule 1 Part 1: amended, on 19 March 2012, by [section 11(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Schedule 1 Part 1: amended, on 19 March 2012, by [section 11(3)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Schedule 1 Part 1: amended, on 30 October 2010, by [section 4(a)](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327109) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
@@ -9196,6 +9232,12 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 - Schedule 1 Part 1: amended, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 - Schedule 1 Part 1: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Schedule 1 Part 1: amended, on 28 June 2003, by [section 50(1)](../2003/28-prostitution-reform-act-2003.md#DLM198311) of the Prostitution Reform Act 2003 (2003 No 28).
+- Schedule 1 Part 1: amended, on 1 September 1995, by section 10(3) of the Crimes Amendment Act 1995 (1995 No 49).
+- Schedule 1 Part 1: amended, on 15 December 1994, by section 8 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Schedule 1 Part 1: amended, on 28 October 1986, by section 2 of the Summary Proceedings Amendment Act 1986 (1986 No 73).
+- Schedule 1 Part 1: amended, on 1 July 1983, by section 5 of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Schedule 1 Part 1: amended, on 1 February 1982, by [section 48(2)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Summary Offences Act 1981 (1981 No 113).
+- Schedule 1 Part 1: amended, on 6 August 1979, by section 6 of the Crimes Amendment Act 1979 (1979 No 5).
 
 </details>
 
@@ -9208,7 +9250,12 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Adoption Act 1955 |  | [27A](../1955/93-adoption-act-1955.md#DLM3955702) |  | Inducing consent to an adoption |
 | Animal Welfare Act 1999 |  | [28](../1999/142-animal-welfare-act-1999.md#DLM50429) |  | Wilful ill-treatment of animals |
 |  |  | [28A](../1999/142-animal-welfare-act-1999.md#DLM3094404) |  | Reckless ill-treatment of animals |
+| Animals Act 1967 |  | 21 |  | Introduction into New Zealand of any organism causing disease |
+|  |  | 38 |  | Wilfully communicating disease |
+|  |  | 88 |  | Wrongful alteration of brand or approved mark |
+|  |  | 102 |  | Making knowingly false declaration |
 | Antarctica (Environmental Protection) Act 1994 |  | [Part 2](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343242) |  | Mineral resource activities in Antarctica |
+| Area Health Boards Act 1983 |  | 51 |  | Offences in relation to health computer systems |
 | Arms Act 1983 |  | [44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |  | Selling or supplying pistol or restricted weapon to person who does not hold permit to import or to procure |
 |  |  | [45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |  | Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose |
 |  |  | [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |  | Carrying of imitation firearm, except for lawful, proper, and sufficient purpose |
@@ -9250,13 +9297,17 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | 461D |  | Fraudulently carrying on business, obtaining credit, or transferring property |
 | Companies Act 1993 |  | [304(6)](../1993/105-companies-act-1993.md#DLM322328) |  | Claims by unsecured creditors |
 |  |  | [305(11)](../1993/105-companies-act-1993.md#DLM322329) |  | Rights and duties of secured creditors |
+|  |  | [377](../1993/105-companies-act-1993.md#DLM323244) |  | False statements |
+|  |  | [378](../1993/105-companies-act-1993.md#DLM323245) |  | Fraudulent use or destruction of property |
+|  |  | [379](../1993/105-companies-act-1993.md#DLM323246) |  | Falsification of records |
 |  |  | [380](../1993/105-companies-act-1993.md#DLM323247) |  | Carrying on business fraudulently |
 |  |  | [382(4)](../1993/105-companies-act-1993.md#DLM323249) |  | Persons prohibited from managing companies |
 |  |  | [383(6)](../1993/105-companies-act-1993.md#DLM323252) |  | Court may disqualify directors |
-|  |  | [385(9)](../1993/105-companies-act-1993.md#DLM323259) |  | Registrar or Financial Markets Authority may prohibit persons from managing companies. |
+|  |  | [385(9)](../1993/105-companies-act-1993.md#DLM323259) |  | Registrar or Financial Markets Authority may prohibit persons from managing companies |
 | Companies Special Investigations Act 1958 |  | 28 |  | Destroying or altering records |
 | Compulsory Retirement Savings Scheme Referendum Act 1997 |  | [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) |  | Voting papers |
 | Copyright Act 1994 |  | [131](../1994/143-copyright-act-1994.md#DLM346602) |  | Offences relating to making or dealing with infringing objects |
+| Cornish Companies Management Act 1974 |  | 22 |  | Destroying or altering records |
 | Corporations (Investigation and Management) Act 1989 |  | [9](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144907) |  | Information offences |
 |  |  | [17](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144917) |  | Hindering inspection |
 |  |  | [20(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144921) |  | Hindering investigation |
@@ -9281,7 +9332,9 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | [209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |  | Offences relating to importation or exportation of objectionable publications |
 | Designs Act 1953 |  | [42](../1953/65-designs-act-1953.md#DLM281781) |  | Offences in respect of designs required to be kept secret |
 |  |  | [43](../1953/65-designs-act-1953.md#DLM281783) |  | Falsification of register of designs, etc |
-| Distillation Act 1971 |  | 86 |  | Stealing spirits from distillery, etc |
+| Distillation Act 1908 |  | 126 |  | Stealing spirits from distillery, etc |
+|  |  | 127 |  | Obstructing officer |
+|  |  | 128 |  | Assaulting or resisting officer |
 | District Courts Act 1947 |  | [116A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) |  | False statement of service of documents |
 | Domestic Violence Act 1995 |  | [49(2)](../1993/87-electoral-act-1993.md#DLM308521) |  | Contravening protection order |
 | Electoral Act 1993 |  | [204F](../1993/87-electoral-act-1993.md#DLM3486967) |  | Election advertisement to include promoter statement |
@@ -9299,10 +9352,12 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Films, Videos, and Publications Classification Act 1993 |  | [124(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) |  | Offences involving knowledge in relation to objectionable publications |
 |  |  | [127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) |  | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
 |  |  | [131A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) |  | Offences relating to possession of objectionable publications and involving knowledge |
-| Finance Act 1915 |  | 65 |  | Bribing officer of Customs, Officer accepting bribe or conniving at offence |
+| Finance Act 1915 |  | 65 |  | Bribing officer of Customs. Officer accepting bribe or conniving at offence |
 | Financial Advisers Act 2008 |  | [137E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |  | Contravening banning order |
 |  |  | [137J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |  | Breaching orders |
-| Financial Reporting Act 1993 |  | [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) |  | False statements. |
+| Financial Reporting Act 1993 |  | [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) |  | False statements |
+| Fire Services Act 1949 |  | 79(4) |  | Giving false information as to insurance on premises where fire occurs |
+| Fisheries Act 1908 |  | 63 |  | Removing boundary marks of oyster bed |
 | Fisheries Act 1996 |  | [231(1) and (2)](../1996/88-fisheries-act-1996.md#DLM398678) |  | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
 |  |  | [233(1)](../1996/88-fisheries-act-1996.md#DLM398681) |  | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
 |  |  | [296B(5)](../1996/88-fisheries-act-1996.md#DLM399509) |  | Approved service delivery organisation knowingly falsifying information |
@@ -9310,6 +9365,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Food Act 1981 |  | [11AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) |  | Contravention of Act, etc, knowing that will create risk to human health |
 | Friendly Societies Act 1909 |  | 75 |  | Wrongful supply of rules of society or branch |
 | Gambling Act 2003 |  | [353](../2003/51-gambling-act-2003.md#DLM210707) |  | Offences involving counterfeit chips |
+| Harbours Act 1950 |  | 247 |  | Wilful damage to works |
 | Health Act 1956 |  | [69ZZR(1)](../1956/65-health-act-1956.md#DLM1410338) |  | Offences against sections in [Part 2A](../1956/65-health-act-1956.md#DLM1409671) |
 |  |  | [69ZZT](../1956/65-health-act-1956.md#DLM1410340) |  | Offences involving deception |
 | Human Assisted Reproductive Technology Act 2004 |  | [8(1)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319310) |  | Taking an action described in [Schedule 1](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319832) |
@@ -9335,13 +9391,15 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Land Transfer Act 1952 |  | [225](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |  | Fraudulently procuring certificate of title, etc |
 |  |  | [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |  | Forging seal of Registrar, etc |
 |  |  | [228A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |  | Fraudulent removal of records |
-| Land Transport Act 1998 |  | [32(4)](../1998/110-land-transport-act-1998.md#DLM434641) |  | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
+| Land Transport Act 1998 |  | [32(4)](../1998/110-land-transport-act-1998.md#DLM434641) |  | Driving while disqualified or contrary to alcohol interlock licence, zero alcohol licence, or limited licence or while licence suspended or revoked |
 |  |  | [36(1)](../1998/110-land-transport-act-1998.md#DLM434651) |  | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
 |  |  | [36AA](../1998/110-land-transport-act-1998.md#DLM3820293) |  | Causing death of another person |
 |  |  | [36A(1) (a) and (2)](../1998/110-land-transport-act-1998.md#DLM434653) |  | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of [section 22A(1)](../1998/110-land-transport-act-1998.md#DLM434542), and by that act or omission causing an injury to or the death of another person |
 |  |  | [36A(1)(c) and (2)](../1998/110-land-transport-act-1998.md#DLM434653) |  | Without reasonable excuse, operating a motor vehicle in a manner that causes it to undergo sustained loss of traction in contravention of [section 22A(3)](../1998/110-land-transport-act-1998.md#DLM434542), and by that act or omission causing an injury to or the death of another person |
 |  |  | [39(1)](../1998/110-land-transport-act-1998.md#DLM434662) |  | Causing injury or death while carelessly using vehicle |
 |  |  | [56(4)](../1998/110-land-transport-act-1998.md#DLM434692) |  | Contravening specified breath or blood-alcohol limit |
+|  |  | [57AA(4)](../1998/110-land-transport-act-1998.md#DLM4738719) |  | Driving or attempting to drive a motor vehicle on a road while the proportion of alcohol exceeds specified micrograms of alcohol per litre of breath |
+|  |  | [57AA(5)](../1998/110-land-transport-act-1998.md#DLM4738719) |  | Driving or attempting to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood exceeds specified milligrams of alcohol per 100 millilitres of blood |
 |  |  | [58(3)](../1998/110-land-transport-act-1998.md#DLM434697) |  | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
 |  |  | [60(3)](../1998/110-land-transport-act-1998.md#DLM434802) |  | Failing or refusing to allow blood specimen to be taken |
 |  |  | [61(1)](../1998/110-land-transport-act-1998.md#DLM434807) |  | Causing bodily injury or death while in charge of a motor vehicle and having breath alcohol exceeding 400 micrograms of alcohol per litre of breath or blood alcohol exceeding 80 milligrams of alcohol per 100 millilitres of blood |
@@ -9352,21 +9410,22 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Local Electoral Act 2001 |  | [123](../2001/35-local-electoral-act-2001.md#DLM94787) and [124](../2001/35-local-electoral-act-2001.md#DLM94788) |  | Offences in respect of official documents and voting offences |
 | Local Government Act 2002 |  | [232(2)](../2002/84-local-government-act-2002.md#DLM174026) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
 | Marriage Act 1955 |  | [58](../1955/92-marriage-act-1955.md#DLM292617) |  | Unlawful solemnisation of marriage |
-|  |  | [59](../1955/92-marriage-act-1955.md#DLM292618) |  | Falsely pretending to be marriage celebrant |
+|  |  | [59](../1955/92-marriage-act-1955.md#DLM292618) |  | Falsely pretending to be officiating minister |
 |  |  | [60](../1955/92-marriage-act-1955.md#DLM292619) |  | False statements, etc |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | [114](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264205) |  | Neglect or ill-treatment of proposed patients and patients |
 | Merchandise Marks Act 1954 |  | 18 |  | Contravention of Act |
 | Misuse of Drugs Act 1975 |  | [6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |  | Dealing with controlled drugs, but only where the charge relates to a Class C controlled drug |
 |  |  | [9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264) |  | Cultivation of prohibited plants |
-|  |  | [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) |  | Aiding offences against corresponding law of another country, but only in a case to which subsection [(2)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) applies |
+|  |  | [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) |  | Aiding offences against corresponding law of another country, but only in a case to which subsection(2)(b) applies |
 |  |  | [11](../1975/116-misuse-of-drugs-act-1975.md#DLM436271) |  | Theft, etc, of controlled drugs |
 |  |  | [12](../1975/116-misuse-of-drugs-act-1975.md#DLM436276) |  | Use of premises or vehicle |
 |  |  | [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279) |  | Equipment, material, and substances used in production or cultivation of controlled drugs |
 |  |  | [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) |  | Offence to knowingly import or export precursor substances for unlawful use |
 |  |  | [12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) |  | Laundering proceeds of drug offences |
+| Motor-Vehicle Dealers Act 1958 |  | 24 |  | Offences in respect of money received as agent |
 | Naval and Victualling Stores Act 1908 |  | 4 |  | Destroying marks with intent to steal stores |
 |  |  | 5(1) |  | Knowingly receiving or selling marked stores |
-| New Zealand Security Intelligence Service Act 1969 |  | [12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) |  | Unauthorised disclosure of Information |
+| New Zealand Security Intelligence Service Act 1969 |  | [12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) |  | Unauthorised disclosure of information |
 | Passports Act 1992 |  | [29A](../1992/92-passports-act-1992.md#DLM278086) |  | Forged and false New Zealand travel documents |
 |  |  | [30](../1992/92-passports-act-1992.md#DLM278094) |  | Offences relating to passport information and material |
 |  |  | [30A](../1992/92-passports-act-1992.md#DLM278097) |  | Improper issue of New Zealand travel document |
@@ -9376,6 +9435,8 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Patents Act 1953 |  | [25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) |  | Breach of secrecy as to certain inventions |
 |  |  | [26(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) |  | Unlawful publication of information as to inventions relating to atomic energy |
 |  |  | [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) |  | Falsification of register of patents |
+| Police Offences Act 1927 |  | 32 |  | Conversion or attempted conversion of motor car, etc |
+|  |  | 53A |  | Unlawfully carrying offensive weapon in a public place |
 | Prostitution Reform Act 2003 |  | [23](../2003/28-prostitution-reform-act-2003.md#DLM197876) |  | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | Protection of Personal and Property Rights Act 1988 |  | [45(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) |  | False statement |
 | Public Service Investment Society Management Act (No 2) 1979 |  | [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) |  | Destroying or altering records |
@@ -9383,6 +9444,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 | Reserve Bank of New Zealand Act 1989 |  | [29](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200017) |  | Making or issuing of other bank notes or coins |
 |  |  | [176](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202416) |  | Offence against Act |
 | Residential Tenancies Act 1986 |  | [106](../1986/120-residential-tenancies-act-1986.md#DLM95929) |  | Giving false evidence |
+| Sales Tax Act 1932–33 |  | 46 |  | Making false declaration |
 | Secret Commissions Act 1910 |  | [3](../1910/40-secret-commissions-act-1910.md#DLM177655) |  | Gifts to agent without consent of principal an offence |
 |  |  | [4](../1910/40-secret-commissions-act-1910.md#DLM177657) |  | Acceptance of such gifts by agent an offence |
 |  |  | [5](../1910/40-secret-commissions-act-1910.md#DLM177658) |  | Duty of agent to disclose pecuniary interest in contract |
@@ -9405,6 +9467,23 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | [43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) |  | Offence of contravening order to preserve assets |
 | Serious Fraud Office Act 1990 |  | [45](../1990/51-serious-fraud-office-act-1990.md#DLM211487) |  | Offences as to obstructing investigation, etc |
 |  |  | [46](../1990/51-serious-fraud-office-act-1990.md#DLM211488) |  | Offence to destroy, alter, or conceal records, etc |
+| Shipping and Seamen Act 1952 |  | 63 |  | Offences as to discharge of seamen |
+|  |  | 115 |  | Fraudulently obtaining property of deceased seamen or seamen left abroad |
+|  |  | 118 |  | Forcing seamen ashore |
+|  |  | 119(3) |  | Contravention of provisions as to leaving seamen behind abroad |
+|  |  | 163 |  | Misconduct endangering ship or life |
+|  |  | 177(9) |  | Offences as to official log books |
+|  |  | 181(10) |  | Offences as to engine room log books |
+|  |  | 287(3) |  | Failure to observe collision regulations |
+|  |  | 289(2) |  | Failure to render assistance after collision |
+|  |  | 297(7) |  | Failure to assist craft or persons in distress at sea |
+|  |  | 298(12) |  | Misrepresenting the nature of dangerous goods |
+|  |  | 302(1), (2) |  | Sending unseaworthy ship on a voyage |
+|  |  | 354(1) |  | Offences in respect of wreck |
+|  |  | 368(7) |  | Forgery in salvage claims |
+|  |  | 494(4) |  | Offences as to documents produced in evidence |
+|  |  | 498(2) |  | Obstructing service of documents |
+|  |  | 503(1) |  | Forging and misusing documents, etc |
 | Soil Conservation and Rivers Control Act 1941 |  | [154](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232835) |  | Wilful damage to watercourse or works |
 | Summary Proceedings Act 1957 |  | [29(2)](#DLM311604) |  | False statement of service |
 |  |  | [181(5)](#DLM313708) |  | False statement of service |
@@ -9424,6 +9503,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1 Part 2: amended, on 17 August 2011, by [section 7(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314954) of the Adoption Amendment Act 2011 (2011 No 60).
 - Schedule 1 Part 2: amended, on 1 July 2011, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Schedule 1 Part 2: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -9487,74 +9567,55 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 - Schedule 1 Part 2: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Schedule 1 Part 2: amended, on 3 June 1998, by [section 5](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426865) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 - Schedule 1 Part 2: amended, on 12 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Schedule 1 Part 2: amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 - Schedule 1 Part 2: amended, on 23 January 1998, by [section 56(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
 - Schedule 1 Part 2: amended, on 26 November 1997, by [section 127(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417042) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Schedule 1 Part 2: amended, on 29 May 1997, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) of the Compulsory Retirement Savings Scheme Referendum Act 1997.
-- Schedule 1 Part 2: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27) for a reference to the Customs Act 1966.
-- Schedule 1 Part 2: amended, on 12 August 1996, by [section 82](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369871) of the Criminal Investigations (Blood Samples) Act 1995 (1995 No 55).
-- Schedule 1 Part 2: amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 2(c) of the Summary Proceedings Amendment Act 1996 (1996 No 66).
-- Schedule 1 Part 2: amended, on 2 July 1996, by [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) of that Act.
+- Schedule 1 Part 2: amended, on 29 May 1997, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) of the Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13).
+- Schedule 1 Part 2: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Schedule 1 Part 2: amended, on 12 August 1996, by [section 82](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369871) of the Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55).
+- Schedule 1 Part 2: amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 2(1)(b) of the Summary Proceedings Amendment Act 1996 (1996 No 66).
+- Schedule 1 Part 2: amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 2(1)(c) of the Summary Proceedings Amendment Act 1996 (1996 No 66).
+- Schedule 1 Part 2: amended, on 2 July 1996, by [section 28(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Schedule 1 Part 2: amended, on 2 July 1996, by [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) of the Intelligence and Security Committee Act 1996 (1996 No 46).
 - Schedule 1 Part 2: amended, on 1 July 1996, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Schedule 1 Part 2: amended, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Schedule 1 Part 2: amended, on 1 July 1996, by section 6 of the Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87).
-- Schedule 1 Part 2: amended, on 24 March 1995, by section 14 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Schedule 1 Part 2: amended, on 1 January 1995, by [section 236(2)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Schedule 1 Part 2: amended, on 1 July 1994, by section 64 of the Companies Amendment Act 1993 (1993 No 108).
 - Schedule 1 Part 2: amended, on 1 July 1994, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
-- Schedule 1 Part 2: amended, on 1 July 1994, by [section 396](../1993/105-companies-act-1993.md#DLM323284) of the Companies Act 1993.
+- Schedule 1 Part 2: amended, on 1 July 1994, by [section 396](../1993/105-companies-act-1993.md#DLM323284) of the Companies Act 1993 (1993 No 105).
 - Schedule 1 Part 2: amended, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
+- Schedule 1 Part 2: amended, on 1 July 1993, by section 32 of the Hospitals Amendment Act 1993 (1993 No 26).
+- Schedule 1 Part 2: amended, on 29 October 1992, by [section 88(3)](../1992/89-ship-registration-act-1992.md#DLM276674) of the Ship Registration Act 1992 (1992 No 89).
 - Schedule 1 Part 2: amended, on 12 August 1991, by section 13 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Schedule 1 Part 2: amended, on 3 July 1990, by [section 54](../1990/51-serious-fraud-office-act-1990.md#DLM211498) of the Serious Fraud Office Act 1990 (1990 No 51).
+- Schedule 1 Part 2: amended, on 16 June 1988, by [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 (1987 No 5).
+- Schedule 1 Part 2: amended, on 1 September 1987, by [section 41(3)](../1987/175-building-societies-amendment-act-1987.md#DLM124106) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Schedule 1 Part 2: amended, on 1 August 1987, by section 7 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Schedule 1 Part 2: amended, on 1 August 1987, by section 29(2) of the Shipping and Seamen Amendment Act 1987 (1987 No 184).
+- Schedule 1 Part 2: amended, on 1 February 1987, by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
+- Schedule 1 Part 2: amended, on 6 June 1986, by section 5(2) of the Area Health Boards Amendment Act 1986 (1986 No 16).
+- Schedule 1 Part 2: amended, on 1 June 1984, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
+- Schedule 1 Part 2: amended, on 1 September 1983, by section 75(3) of the Securities Act 1978 (1978 No 103).
+- Schedule 1 Part 2: amended, on 1 June 1982, by section 48(1)(i) of the Credit Contracts Act 1981 (1981 No 27).
+- Schedule 1 Part 2: amended, on 1 May 1981, by section 25(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Schedule 1 Part 2: amended, on 1 April 1980, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Schedule 1 Part 2: amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Schedule 1 Part 2: amended, at 9 pm on 28 June 1979, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) of the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9).
+- Schedule 1 Part 2: amended, on 16 November 1977, by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
+- Schedule 1 Part 2: amended, at 7:30 pm on 8 June 1977, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md) of the Chateau Companies Act 1977 (1977 No 4).
+- Schedule 1 Part 2: amended, on 7 December 1976, by section 23(2) of the Commerce Amendment Act 1976 (1976 No 67).
 - Schedule 1 Part 2: amended, at 7:30 pm on 14 August 1975, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) of the Trustee Companies Management Act 1975 (1975 No 25).
-- Schedule 1 Part 2: amended, on 1 April 1974, by section 62 of the Accident Compensation Amendment Act (No 2) 1973.
-- Schedule 1 Part 2: amended, on 1 April 1970, by section 129(3) of the Mental Health Act 1969 (1969 No 16).
-- Schedule 1 Part 2: amended, on 1 April 1969, for a reference to section 27 of the repealed Medical Practitioners Act 1950.
-- Schedule 1 Part 2: amended, on 1 December 1961,by [section 73(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961.
-- Schedule 1 Part 2: amended by section 108(2)(b) of that Act. This reference was impliedly repealed by [section 167(1)](../1993/95-biosecurity-act-1993.md#DLM316768) of the Biosecurity Act 1993 (1993 No 95).
-- Schedule 1 Part 2: amended by section 5(2) of the Area Health Boards Amendment Act 1986 (1986 No 16). This reference was impliedly repealed by [section 23(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295157) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Schedule 1 Part 2: amended, by a reference to the Arms Act 1983 (1983 No 44) by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of that Act.
-- Schedule 1 Part 2: amended, by [section 170(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Insolvency Act 1967 (1967 No 54).
-- Schedule 1 Part 2: amended by [section 134](../1965/22-building-societies-act-1965.md#DLM372502) of that Act, and amended [section 41(3)](../1987/175-building-societies-amendment-act-1987.md#DLM124106) of the Building Societies Amendment Act 1987 (1987 No 175).
-- The reference to the Burial and Cremation Act 1964 (1964 No 75): inserted by [section 56(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355877) of that Act.
-- The reference to the Casino Control Act 1990 (1990 No 62): inserted by section 119 of that Act.
-- The reference to the Chateau Companies Act 1977 (1977 No 4): inserted by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md) of that Act.
-- Schedule 1 Part 2: amended by section 133(1) of that Act) by section 23(2) of the Commerce Amendment Act 1976.
-- The reference to the Companies Special Investigations Act 1958: inserted by section 28(3) of that Act.
-- The reference to the Cornish Companies Management Act 1974 (1974 No 27): inserted by section 22(3) of that Act. This reference was impliedly repealed by [section 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) of the Cornish Companies Management Repeal Act 1994 (1994 No 25).
-- A reference to sections 238 and 246 of the Customs Act 1966,: replaced for a reference to sections 212 and 217 of the repealed Customs Act 1913.
-- Schedule 1 Part 2: amended by section 6(2) of the Dangerous Drugs Amendment Act 1960. This reference: repealed by section 5(7) of the Narcotics Act 1965.
-- The reference to section 86 Distillation Act 1971: replaced for a reference to section 126 of the repealed Distillation Act 1908. A reference to sections 127 and 128 of the Distillation Act 1908 has been omitted as there are no corresponding provisions in the 1971 Act.
-- Schedule 1 Part 2: amended, on \[date\]by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Schedule 1 Part 2: amended, by section 2(1)(b) of the Summary Proceedings Amendment Act 1996 (1996 No 66) with application on the 1997-98 income year.
-- Schedule 1 Part 2: amended by section 100(1) of the Fire Services Act 1972 (1972 No 42).
-- The reference to the Fisheries Act 1908 was impliedly repealed by section 7 of the Fisheries Amendment Act 1967.
-- The reference to the Harbours Act 1950 was impliedly repealed by [section 10](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23547) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Schedule 1 Part 2: amended, on \[date\], by [section 14(15)](../1961/128-reserves-and-other-lands-disposal-act-1961.md#DLM338443) of the Reserves and Other Lands Disposal Act 1961 (1961 No 128).
-- Schedule 1 Part 2: amended, by section 32 of the Hospitals Amendment Act 1993 (1993 No 26).
-- The reference to the Land Agents Act 1953 was impliedly repealed by [section 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976 (1976 No 9).
-- Schedule 1 Part 2: amended by section 301(1) of the Sale of Liquor Act 1962.
-- The reference to section 56(2) and (4) Local Elections and Polls Act 1966: replaced for a reference to section 53(1) and (2) of the repealed Local Elections and Polls Act 1953.
-- Schedule 1 Part 2: amended by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
-- The reference to the Magistrates' Courts Act 1947 (now the District Courts Act 1947) has been omitted, the amended entry being inserted in the appropriate alphabetical order.
-- Schedule 1 Part 2: amended by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
-- Schedule 1 Part 2: amended by section 25(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Schedule 1 Part 2: amended by section 48(1)(i) of the Credit Contracts Act 1981 (1981 No 27).
-- Schedule 1 Part 2: amended by section 149 of the Motor Vehicle Dealers Act 1975 (1975 No 127).
-- Schedule 1 Part 2: amended by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
-- Schedule 1 Part 2: amended by [section 28(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436492) of the Misuse of Drugs Act 1975 (1975 No 116).
-- Schedule 1 Part 2: amended by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
-- Schedule 1 Part 2: amended, by section 18(2) of of the Overseas Investment Act 1973 (1973 No 14).
-- Schedule 1 Part 2: amended by [section 39](../1992/92-passports-act-1992.md#DLM278336) of the Passports Act 1992 (1992 No 92).
-- Schedule 1 Part 2: amended by section 35(6) of that Act, and repealed by [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 (1987 No 5).
-- The reference to section 32 Police Offences Act 1927 was impliedly repealed by section 51(2) of the Summary Offences Act 1981 (1981 No 113).
-- Schedule 1 Part 2: amended, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
-- Schedule 1 Part 2: amended by [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 (1991 No 120).
-- The reference to the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9): replaced for the previous reference (as inserted by section 16(3) of the Public Service Investment Society Management Act 1979) by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) of the first-mentioned Act.
-- Schedule 1 Part 2: amended, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 1968.
-- The reference to the Residential Tenancies Act 1986 (1986 No 120: inserted by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of that Act.
-- Schedule 1 Part 2: amended for section 46 of the Sales Tax Act 1932-33.
-- The reference to the Serious Fraud Office Act 1990 (1990 No 51): inserted by [section 54](../1990/51-serious-fraud-office-act-1990.md#DLM211498) of that Act.
-- Schedule 1 Part 2: amended by section 29(2) of the Shipping and Seamen Amendment Act 1987 (1987 No 184), and parts omitted by (on 29 October 1992) [section 88(3)](../1992/89-ship-registration-act-1992.md#DLM276674) of the Ship Registration Act 1992 (1992 No 89).
+- Schedule 1 Part 2: amended, at 7:30 pm on 2 July 1974, by section 22(3) of the Cornish Companies Management Act 1974 (1974 No 27)
+- Schedule 1 Part 2: amended, on 16 November 1967, by section 108(2)(a) of the Animals Act 1967 (1967 No 50).
+- Schedule 1 Part 2: amended, on 16 November 1967, by section 108(2)(b) of the Animals Act 1967 (1967 No 50).
+- Schedule 1 Part 2: amended, on 1 January 1966, by [section 134](../1965/22-building-societies-act-1965.md#DLM372502) of the Building Societies Act 1965 (1965 No 44).
+- Schedule 1 Part 2: amended, on 1 April 1965, by [section 56(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355877) of the Burial and Cremation Act 1964 (1964 No 75).
+- Schedule 1 Part 2: amended, on 1 June 1963, by section 301(1) of the Sale of Liquor Act 1962 (1962 No 139).
+- Schedule 1 Part 2: amended, on 1 December 1961, by [section 73(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 (1961 No 131).
+- Schedule 1 Part 2: amended, on 1 December 1961, by [section 14(15)](../1961/128-reserves-and-other-lands-disposal-act-1961.md#DLM338443) of the Reserves and Other Lands Disposal Act 1961 (1961 No 128).
+- Schedule 1 Part 2: amended, on 1 January 1959, by section 24(2) of the Motor-Vehicle Dealers Act 1958 (1958 No 112).
+- Schedule 1 Part 2: amended, on 18 September 1958, by section 28(3) of the Companies Special Investigations Act 1958 (1958 No 23).
 
 </details>
 
@@ -9564,7 +9625,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Schedule 2: replaced, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
 </details>
 
@@ -9572,19 +9633,19 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 ### 1 Information or complaint where defendant is to be proceeded against summarily
 
-[S 15](#DLM311192)
+[s 15](#DLM311192)
 
 I, \[*full name*\], of \[*address, occupation*\], say on oath that (\*I have just cause to suspect, and do suspect, that) (\*within the previous (6) months, namely) on \[*date*\], at \[*place*\], \[*full name*\], of \[*address, occupation*\], \*who was born on \[*date*\], \[*here set out the substance of the offence or matter of complaint*\] (\*being an offence punishable summarily). \[*Here add section and statute applicable.*\]
 
 Signature:
 
-(Informant/Complainant\*)
+(Informant or complainant)
 
 Sworn before me at \[*place*\] this \[*date*\]
 
 Signature:
 
-District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not being a constable)\*)
+District Court Judge, Justice of the Peace, Community Magistrate,  Registrar (not being a constable).
 
 |  |
 | --- |
@@ -9602,7 +9663,7 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 
 [s 145(2)](#DLM313129)
 
-I, \[*full name*\], of \[*address, occupation*\], say on oath that (\*I have just cause to suspect, and do suspect, that at \[*place*\] on \[*full name*\], of \[*address, occupation*\], \*who was born on \[*date*\], \[*here set out the nature of the offence*\], being an indictable. \[*Here add section and statute applicable.*\]
+I, \[*full name*\], of \[*address, occupation*\], say on oath that I have just cause to suspect, and do suspect, that at \[*place*\] on \[*date*\] \[*full name*\], of \[*address, occupation*\], \*who was born on \[*date*\], \[*here set out the nature of the offence*\], being an indictable offence. \[*Here add section and statute applicable.*\]
 
 Signature:
 
@@ -9612,7 +9673,7 @@ Sworn before me at \[*place*\] this \[*date*\]
 
 Signature:
 
-District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not being a constable)\*)
+District Court Judge, Justice of the Peace, Community Magistrate,  Registrar (not being a constable).
 
 |  |
 | --- |
@@ -9630,6 +9691,12 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 
 [s 114A(3)](#DLM312668)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: inserted, on 30 June 1998, by [section 55](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427998) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+
+</details>
+
 <a id="DLM3484000"></a>
 
 #### [Section 107](#DLM312658)
@@ -9640,7 +9707,7 @@ By omitting subsection (1), and substituting the following subsection:
 
 By omitting from subsections (3) and (4) the words “District Court Judge or Justice or Justices” wherever they appear, and substituting in each case the words “Community Magistrate or Community Magistrates”.
 
-By omitting from subsection (5) the words “the District Court Judge or any Justice” and substituting the words “any Community Magistrate”.
+By omitting from subsection (5) the words “the District Court Judge or any Justice”, and substituting the words “any Community Magistrate”.
 
 By omitting subsections (6) and (7), and substituting the following subsections:
 
@@ -9738,7 +9805,7 @@ By omitting this section, and substituting the following section:
 
 > #### 115C Rights of appeal against decisions relating to publication of reports of proceedings or identifying particulars
 >
-> (1) Where a District Court presided over by 1 or more Community Magistrates makes a decision on an application for an order under paragraph (a) or paragraph (b) of section 138(2), or under section 140, of the Criminal Justice Act 1985 forbidding publication of any report of the proceedings or of any identifying particulars, the applicant for the order or the informant may appeal to a District Court presided over by a District Court Judge against the decision.
+> (1) Where a District Court presided over by 1 or more Community Magistrates makes a decision on an application for an order under section 200, 202, or 205 of the Criminal Procedure Act 2011 forbidding publication of any report of the proceedings or of any identifying particulars, the applicant for the order or the informant may appeal to a District Court presided over by a District Court Judge against the decision.
 >
 > (2) Where the decision of the District Court presided over by 1 or more Community Magistrates is to refuse to make the order sought, that District Court must, on being satisfied that an appeal against that decision is to be brought under this section, make an interim order to the effect sought by the applicant; and that interim order continues in force—
 >
@@ -9948,7 +10015,7 @@ By inserting in subsection (1), after the words “a District Court”, the word
 
 By omitting from subsection (1) the words “High Court”, and substituting the words “Court that determines the appeal”.
 
-By omitting from subsection (2); the words “the District Court has”, and substituting the words “a District Court presided over by a Community Magistrate or Community Magistrates has”.
+By omitting from subsection (2) the words “the District Court has”, and substituting the words “a District Court presided over by a Community Magistrate or Community Magistrates has”.
 
 By inserting in subsection (2), after the word “Justices”, the words “or Community Magistrate or Community Magistrates”.
 
@@ -9970,7 +10037,7 @@ By omitting this section.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A: inserted, on 30 June 1998, by [section 55](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427998) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Schedule 2A: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), pursuant to [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 2A: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Schedule 2A: amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Schedule 2A: amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
@@ -9982,6 +10049,58 @@ By omitting this section.
 ## Schedule 3 Enactments amended
 
 [s 213](#DLM314305)
+
+<a id="DLM4793030"></a>
+
+#### Child Welfare Amendment Act 1927 (1927 No 61) (Reprinted 1931, Vol 3, p 1121)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793031"></a>
+
+#### Criminal Appeal Act 1945 (1945 No 23)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793032"></a>
+
+#### Magistrates' Court Act 1947 (1947 No 16)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).*
+
+<a id="DLM4793033"></a>
+
+#### New Zealand Army Act 1950 (1950 No 39)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793034"></a>
+
+#### Police Offences Act 1927 (1927 No 35) (Reprinted 1955, Vol 2, p 1744)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793035"></a>
+
+#### Reformatory Institutions Act 1909 (1909 No 30) (Reprinted 1931, Vol 8, p 14)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793036"></a>
+
+#### Royal New Zealand Air Force Act 1950 (1950 No 40)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793037"></a>
+
+#### Shipping and Seamen Act 1952 (1952 No 49)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4793038"></a>
+
+#### Transport Act 1949 (1949 No 7) (Reprinted 1955, Vol 2, p 1841)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -10005,7 +10124,7 @@ By omitting this section.
 
 <a id="DLM3484035"></a>
 
-#### Crimes Act 1908 (1908 No 32) ( Reprinted 1931 Vol 2, p 81)
+#### Crimes Act 1908 (1908 No 32) (Reprinted 1931 Vol 2, p 81)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -10190,7 +10309,7 @@ By omitting this section.
 <details><summary>Amendment history</summary>
 
 - Schedule 4: amended, on 1 January 2011, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Limitation Act 2010 (2010 No 110).
-- Offenders Legal Aid Act 1954: omitted, on 1 February 1992, section 159(2) of the Legal Services Act 1991 (1991 No 71).
+- Schedule 4: amended, on 1 February 1992, by section 159(2) of the Legal Services Act 1991 (1991 No 71).
 
 </details>
 
@@ -10421,7 +10540,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 1 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. The eprint incorporates all the amendments to the Act as at 10 September 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -10443,7 +10562,7 @@ Adoption Amendment Act 2011 (2011 No 60): [section 7(2)](../2011/60-adoption-ame
 
 [Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941) (2011 No 32)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(2), (3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
@@ -10519,6 +10638,8 @@ Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.
 
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
+[Summary Proceedings Amendment Act 2006](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372252) (2006 No 13)
+
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
 Overseas Investment Act 2005 (2005 No 82): [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540)
@@ -10572,3 +10693,203 @@ Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): [sections 29–3
 Passports Amendment Act 2002 (2002 No 24): [section 12(1)](../2002/24-passports-amendment-act-2002.md#DLM146294)
 
 Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
+
+Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104): [section 14(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668)
+
+Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003)
+
+Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
+
+Summary Proceedings Amendment Act 2000 (2000 No 82): [section 4(1)](../2000/82-summary-proceedings-amendment-act-2000.md#DLM78374)
+
+Referenda (Postal Voting) Act 2000 (2000 No 48): [section 81](../2000/48-referenda-postal-voting-act-2000.md#DLM74677)
+
+Legal Services Act 2000 (2000 No 42): [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643)
+
+Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
+
+Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140): [section 77](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49614)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+Fisheries Act 1996 Amendment Act 1999 (1999 No 101): [section 87(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41012)
+
+Extradition Act 1999 (1999 No 55): [section 111](../1999/55-extradition-act-1999.md#DLM27330)
+
+Biosecurity Amendment Act 1999 (1999 No 29): [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933)
+
+[Summary Proceedings Amendment Act 1999](../1999/7-summary-proceedings-amendment-act-1999.md#DLM19373) (1999 No 7)
+
+Accident Insurance Act 1998 (1998 No 114): section 415(1)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
+
+[Summary Proceedings Amendment Act (No 3) 1998](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428838) (1998 No 91)
+
+[Summary Proceedings Amendment Act (No 2) 1998](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427928) (1998 No 77)
+
+[Summary Proceedings Amendment Act 1998](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426856) (1998 No 61)
+
+Misuse of Drugs Amendment Act 1998 (1998 No 14): [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330)
+
+Postal Services Act 1998 (1998 No 2): [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785)
+
+Harassment Act 1997 (1997 No 92): [section 44](../1997/92-harassment-act-1997.md#DLM417798)
+
+Biosecurity Amendment Act 1997 (1997 No 89): [section 127(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417042)
+
+Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+[Summary Proceedings Amendment Act (No 2) 1996](../1996/146-summary-proceedings-amendment-act-no-2-1996.md#DLM407200) (1996 No 146)
+
+Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
+
+Summary Proceedings Amendment Act 1996 (1996 No 66)
+
+Inspector-General of Intelligence and Security Act 1996 (1996 No 47): [section 28(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+
+Intelligence and Security Committee Act 1996 (1996 No 46): [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+
+Food Amendment Act 1996 (1996 No 41): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md)
+
+Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+Dog Control Act 1996 (1996 No 13): [section 79](../1996/13-dog-control-act-1996.md#DLM375484)
+
+Medical Practitioners Act 1995 (1995 No 95): section 143(1)
+
+Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87)
+
+[Summary Proceedings Amendment Act 1995](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371078) (1995 No 64)
+
+Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55): [section 82](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369871)
+
+Crimes Amendment Act 1995 (1995 No 49): section 10(3)
+
+Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271)
+
+Summary Proceedings Amendment Act 1994 (1994 No 161)
+
+Copyright Act 1994 (1994 No 143): [section 236(2)](../1994/143-copyright-act-1994.md#DLM347117)
+
+Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
+
+Companies Amendment Act 1993 (1993 No 108): section 64
+
+Financial Reporting Act 1993 (1993 No 106): [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+Companies Act 1993 (1993 No 105): [section 396](../1993/105-companies-act-1993.md#DLM323284)
+
+[Summary Proceedings Amendment Act 1993](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302276) (1993 No 47)
+
+Privacy Act 1993 (1993 No 28): [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+Hospitals Amendment Act 1993 (1993 No 26): section 32
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Ship Registration Act 1992 (1992 No 89): [section 88(3)](../1992/89-ship-registration-act-1992.md#DLM276674)
+
+Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105)
+
+Trade in Endangered Species Amendment Act 1991 (1991 No 100): section 13
+
+Legal Services Act 1991 (1991 No 71): section 159(2)
+
+Summary Proceedings Amendment Act 1991 (1991 No 62)
+
+Weights and Measures Amendment Act 1991 (1991 No 9): section 21
+
+Serious Fraud Office Act 1990 (1990 No 51): [section 54](../1990/51-serious-fraud-office-act-1990.md#DLM211498)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Children, Young Persons, and Their Families Act 1989 (1989 No 24): [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091)
+
+Summary Proceedings Amendment Act 1989 (1989 No 21)
+
+Transport Amendment Act (No 2) 1988 (1988 No 170): section 18
+
+Shipping and Seamen Amendment Act 1987 (1987 No 184): section 29(1), (2)
+
+Building Societies Amendment Act 1987 (1987 No 175): [section 41(3)](../1987/175-building-societies-amendment-act-1987.md#DLM124106)
+
+Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172)
+
+[Summary Proceedings Amendment Act 1987](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122216) (1987 No 165)
+
+Plant Variety Rights Act 1987 (1987 No 5): [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
+
+Residential Tenancies Act 1986 (1986 No 120): [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427)
+
+Summary Proceedings Amendment Act 1986 (1986 No 73)
+
+Area Health Boards Amendment Act 1986 (1986 No 16): section 5(2)
+
+Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191)
+
+Criminal Justice Act 1985 (1985 No 120): [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55)
+
+Summary Proceedings Amendment Act 1985 (1985 No 51)
+
+Arms Act 1983 (1983 No 44): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+
+Crimes Amendment Act (No 2) 1982 (1982 No 157): section 5
+
+Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131)
+
+Summary Proceedings Amendment Act 1982 (1982 No 47)
+
+Summary Offences Act 1981 (1981 No 113): [section 48(2)](../1981/113-summary-offences-act-1981.md#DLM53746)
+
+Credit Contracts Act 1981 (1981 No 27): section 48(1)(i)
+
+Transport Amendment Act 1980 (1980 No 96): sections 15(1), 17(1), (3)
+
+Summary Proceedings Amendment Act 1980 (1980 No 84)
+
+District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Local Government Amendment Act 1979 (1979 No 59): [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
+
+Public Service Investment Society Management Act (No 2) 1979 (1979 No 9): [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md)
+
+Crimes Amendment Act 1979 (1979 No 5): section 6
+
+Securities Act 1978 (1978 No 103): section 75(3)
+
+New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50): section 7(2)
+
+Chateau Companies Act 1977 (1977 No 4): [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md)
+
+Commerce Amendment Act 1976 (1976 No 67): section 23(2)
+
+Trustee Companies Management Act 1975 (1975 No 25): [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
+
+Cornish Companies Management Act 1974 (1974 No 27): section 22(3)
+
+Animals Act 1967 (1967 No 50): section 108(2)
+
+Customs Act 1966 (1966 No 19): section 311(1)
+
+Building Societies Act 1965 (1965 No 44): [section 134](../1965/22-building-societies-act-1965.md#DLM372502)
+
+Burial and Cremation Act 1964 (1964 No 75): [section 56(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355877)
+
+Sale of Liquor Act 1962 (1962 No 139): section 301(1)
+
+Counties Amendment Act 1961 (1961 No 131): [section 73(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md)
+
+Reserves and Other Lands Disposal Act 1961 (1961 No 128): [section 14(15)](../1961/128-reserves-and-other-lands-disposal-act-1961.md#DLM338443)
+
+Summary Proceedings Amendment Act 1961 (1961 No 44)
+
+Motor-Vehicle Dealers Act 1958 (1958 No 112): section 24(2)
+
+Companies Special Investigations Act 1958 (1958 No 23): section 28(3)
