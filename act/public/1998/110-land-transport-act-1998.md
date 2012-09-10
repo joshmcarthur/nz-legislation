@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 10 September 2012
 
 **Assent:** 8 December 1998
 
@@ -934,7 +934,7 @@ This Act binds the Crown.
 
 - (a) without an appropriate current driver licence; or
 - (b) in contravention of the conditions of the person's driver licence; or
-- (c) if the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to a limited licence.
+- (c) if the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to an alcohol interlock licence, a zero alcohol licence, or a limited licence.
 
 (2) A person may not hold or apply for a driver licence while he or she is disqualified under this Act or any other Act from holding or obtaining a driver licence.
 
@@ -957,6 +957,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1)(c): amended, on 10 September 2012, by [section 5](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231146) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 5(5)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1039,6 +1040,9 @@ A person may not drive or attempt to drive a motor vehicle while—
 - (c) if the person is younger than 20,—
   - (i) the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol; or
   - (ii) the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol; or
+- (d) if the person holds an alcohol interlock licence or a zero alcohol licence,—
+  - (i) the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol; or
+  - (ii) the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol.
 
 1962 No 135 [ss 55(2)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(a), (c), (f), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -1046,6 +1050,7 @@ A person may not drive or attempt to drive a motor vehicle while—
 
 - Section 11: amended, on 22 June 2005, by [section 9](../2005/77-land-transport-amendment-act-2005.md#DLM352368) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 11(c): substituted, on 7 August 2011, by [section 6(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231147) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 11(d): inserted, on 10 September 2012, by [section 6(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231147) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3084,12 +3089,12 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 (1) A person commits an offence if the person drives a motor vehicle on a road—
 
 - (a) while disqualified from holding or obtaining a driver licence; or
-- (b) contrary to a limited licence; or
+- (b) contrary to an alcohol interlock licence, a zero alcohol licence, or a limited licence; or
 - (c) while his or her driver licence is suspended or revoked.
 
 (2) Nothing in subsection (1) applies to any person—
 
-- (a) who has been ordered by a court to attend an approved driving improvement course under [section 92(1)](#DLM435016) or a programme approved by the Agency under [section 99A](#DLM435062) or to undergo any test or examination prescribed for a driver licence or endorsement; and
+- (a) who has been ordered by a court to attend an approved driving improvement course under [section 92(1)](#DLM435016) or a programme approved by the Agency under [section 99A](#DLM435062) or to undergo any test or examination approved by the Agency; and
 - (b) who, in the course of his or her attendance at that course or programme or while undergoing such a test or examination,—
   - (i) in the case of a motorcyclist, drives under the supervision of a person who holds a driving instructor or testing officer endorsement under [Part 5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281359) of the Land Transport (Driver Licensing) Rule 1999 that is relevant to a class of licence for a motorcycle:
   - (ii) in any other case, drives while accompanied by a person who holds a driving instructor or testing officer endorsement under [Part 5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281359) of the Land Transport (Driver Licensing) Rule 1999.
@@ -3112,6 +3117,8 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1)(b): amended, on 10 September 2012, by [section 18(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231178) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 32(2)(a): amended, on 10 September 2012, by [section 18(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231178) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 32(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(2)(a): amended, on 16 January 2006, by [section 21(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b): amended, on 16 January 2006, by [section 21(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -3507,9 +3514,19 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 48 Contravention of section 92(4)
 
-(1) A person commits an offence if the person, without reasonable excuse, fails to attend or pay the fee for a driving improvement course or dangerous goods course in accordance with [section 92(4)](#DLM435016), or neither attends nor pays the fee.
+(1) A person commits an offence if the person, without reasonable excuse, fails to—
+
+- (a) attend a driving improvement course or dangerous goods course in accordance with [section 92(4)](#DLM435016), or neither attends nor pays the fee; or
+- (b) complete a driving improvement course or dangerous goods course in accordance with [section 92(4)](#DLM435016), or neither attends nor pays the fee; or
+- (c) pay the fee for a driving improvement course or dangerous goods course in accordance with [section 92(4)](#DLM435016).
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): replaced, on 10 September 2012, by [section 23](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231184) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM434679"></a>
 
@@ -3636,6 +3653,30 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 1962 No 135 [s 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
+<a id="DLM4738716"></a>
+
+#### 55A Offences concerning alcohol interlock devices
+
+(1) This section applies if a person tampers with, or attempts to tamper with, an alcohol interlock device, or uses an alcohol interlock device in contravention of an order made by a court under [section 65A(2)](#DLM4738730).
+
+(2) If this section applies,—
+
+- (a) the person who holds the alcohol interlock licence to which the alcohol interlock device applies commits an offence; or
+- (b) the person who tampered with, or attempted to tamper with, the alcohol interlock device or used the alcohol interlock device in contravention of an order made under [section 65A(2)](#DLM4738730) commits an offence.
+
+(3) It is a defence to proceedings for an offence against subsection (2)(a) if the person who holds an alcohol interlock licence establishes that the person—
+
+- (a) did not tamper with, or attempt to tamper with, the alcohol interlock device or use the alcohol interlock device in contravention of an order made under [section 65A(2)](#DLM4738730); and
+- (b) was not involved in the commission of the offence against subsection (2)(b).
+
+(4) The maximum penalty on conviction for an offence against subsection (2)(a) or (b) is a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 55A: inserted, on 10 September 2012, by [section 24](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231185) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
 <a id="DLM434690"></a>
 
 ## Part 6 Driving offences involving drink or drugs, and penalties and procedures
@@ -3702,6 +3743,36 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - Section 57(1A): inserted, on 7 August 2011, by [section 25(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231187) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 57(2A): inserted, on 7 August 2011, by [section 25(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231187) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="DLM4738719"></a>
+
+#### 57AA Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence
+
+(1) A person who holds an alcohol interlock licence or a zero alcohol licence commits a summary offence if the person drives or attempts to drive a motor vehicle on a road while the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), contains alcohol but the proportion of alcohol does not exceed 400 micrograms of alcohol per litre of breath.
+
+(2) A person who holds an alcohol interlock licence or a zero alcohol licence commits a summary offence if the person drives or attempts to drive a motor vehicle on a road while the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), contains alcohol but the proportion of alcohol does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+
+(3) If a person is convicted of an offence against subsection (1) or (2),—
+
+- (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
+- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
+
+(4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an indictable offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath.
+
+(5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an indictable offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+
+(6) If a person is convicted of an offence against subsection (4) or (5),—
+
+- (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
+- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
+
+(7) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+
+<details><summary>Amendment history</summary>
+
+- Section 57AA: inserted, on 10 September 2012, by [section 26](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231188) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4064,6 +4135,67 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 65(3): amended, on 10 May 2011, by [section 29(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 65(4): substituted, on 16 January 2006, by [section 36](../2005/77-land-transport-amendment-act-2005.md#DLM352570) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 65(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+<a id="DLM4738730"></a>
+
+#### 65A Alcohol interlock requirements for repeat offences or certain first time offences involving use of alcohol
+
+(1) This section applies if—
+
+- (a) a court convicts a person of an offence involving the use of alcohol against any of [sections 56(1)](#DLM434692), 56(2), [57(1)](#DLM434696), 57(2), [58(1)(a)](#DLM434697), [60(1)(a) to (c)](#DLM434802), [61(1)](#DLM434807), 61(2), and [62(1)(a)](#DLM434811); and
+- (b) either—
+  - (i) the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court; or
+  - (ii) the offence for which the person is convicted under paragraph (a) involves either or both of the following:
+    - (A) the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), is 800 micrograms of alcohol per litre of breath or higher:
+    - (B) the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), is 160 milligrams of alcohol per 100 millilitres of blood or higher.
+
+(2) If this section applies, the court must, if the court imposes a sentence for an alcohol interlock licence disqualification,—
+
+- (a) disqualify the person from holding any driver licence for a period of 3 months; and
+- (b) make an order that—
+  - (i) authorises the person to apply for an alcohol interlock licence at the end of the 3-month disqualification period; and
+  - (ii) requires the person, while holding an alcohol interlock licence, to—
+    - (A) drive only a vehicle or vehicles to which an alcohol interlock device is fitted; and
+    - (B) apply for a zero alcohol licence, which the Agency may issue only on successful completion of the criteria specified in subparagraph (iv); and
+  - (iii) provides that the person may apply for any other driver licence (including, but not limited to, a limited licence) only if the person has obtained, and has satisfied the requirements of, the alcohol interlock licence; and
+  - (iv) provides that the alcohol interlock device in the person's vehicle may be removed only if the person—
+    - (A) has held the alcohol interlock licence for at least 12 months; and
+    - (B) has not violated any of the requirements of the alcohol interlock licence during the 6-month period preceding the date on which the alcohol interlock device is removed, or has completed an assessment and has not violated any of the requirements of the alcohol interlock licence during the 3-month period preceding the date on which the alcohol interlock device is removed; and
+  - (v) ends the person's disqualification under [section 65](#DLM434820), if the person was disqualified under section 65.
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+
+(4) A person who is subject to an order under subsection (2) and does not apply for an interlock licence is to be treated as a person with a licence of no effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 10 September 2012, by [section 30](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231193) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="DLM4738731"></a>
+
+#### 65B Mandatory zero alcohol requirements for repeat offences involving use of alcohol
+
+(1) This section applies if—
+
+- (a) a court convicts a person of an offence against any of [sections 56(1)](#DLM434692), 56(2), [57(1)](#DLM434696), 57(2), [57AA](#DLM4738719), [58(1)(a)](#DLM434697), [60(1)(a) to (c)](#DLM434802), [61(1)](#DLM434807), 61(2), and [62(1)(a)](#DLM434811); and
+- (b) the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court.
+
+(2) If this section applies, the court must make an order authorising the person to apply for a zero alcohol licence that has effect for a period of 3 years from the issue of the licence.
+
+(3) A person authorised under subsection (2) may apply for a zero alcohol licence,—
+
+- (a) in the case of a person who is subject to 1 or more orders of disqualification, no earlier than the day after the end of the last period of disqualification to which the person is subject; or
+- (b) in the case of a person who is subject to an order made under [section 65A(2)(b)](#DLM4738730), when the Agency makes an order under [section 100A(1)](#DLM4740418).
+
+(4) A person who is subject to an order under subsection (2) and does not apply for a zero alcohol licence is to be treated as a person with a licence of no effect under [section 29(1)](#DLM434565).
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted, on 10 September 2012, by [section 30](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231193) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -4565,7 +4697,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 - (a) the person who underwent the test is not advised by an enforcement officer, without delay after the result of the test is ascertained, that the test was positive and that, if the person does not request a blood test within 10 minutes,—
   - (i) in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, the test could of itself be conclusive evidence to lead to that person's conviction for an offence against this Act; or
-  - (ii) in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, be conclusive evidence to lead to that person's conviction for an offence against this Act; or
+  - (ii) in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, or holds an alcohol interlock licence or a zero alcohol licence, be conclusive evidence to lead to that person's conviction for an offence against this Act; or
 - (b) the person who underwent the test—
   - (i) advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph (a), that the person wishes to undergo a blood test; and
   - (ii) complies with [section 72(2)](#DLM434833).
@@ -4582,6 +4714,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 - Section 77(3)(a): amended, on 29 December 2001, by [section 9(1)(a)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 77(3)(a)(i): amended, on 29 December 2001, by [section 9(1)(b)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a)(ii): amended, on 10 September 2012, by [section 38](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231203) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 77(3)(a)(ii): amended, on 29 December 2001, by [section 9(1)(b)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 77(5): repealed, on 29 December 2001, by [section 9(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
@@ -5252,6 +5385,23 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 
 </details>
 
+<a id="DLM4740402"></a>
+
+#### 82C Application for reinstatement following expiry of alcohol interlock licence or zero alcohol licence
+
+(1) This section applies to a person whose alcohol interlock licence or zero alcohol licence (as the case may be) has expired.
+
+(2) If this section applies, a person’s driver licence remains of no effect when the alcohol interlock licence or zero alcohol licence expires until—
+
+- (a) the person applies to the Agency to have the licence reinstated; and
+- (b) the Agency reinstates, if permitted by the regulations or the rules, the person’s licence in accordance with the regulations and the rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 82C: inserted, on 10 September 2012, by [section 48(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231215) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
 <a id="DLM434889"></a>
 
 #### 83 Holder to undergo approved tests or courses if disqualified for more than 1 year
@@ -5342,16 +5492,26 @@ the court must order the person to be disqualified from holding or obtaining a d
 
 <a id="DLM434897"></a>
 
-#### 87 Particulars of court orders relating to disqualification to be sent to Agency and offender
+#### 87 Particulars of certain court orders to be sent to Agency and offender
 
-(1) If a court makes an order disqualifying a person from holding or obtaining a driver licence or an order under [section 99](#DLM435051) (removing a disqualification) or an order under [section 105](#DLM435080) (authorising the issue of a limited licence), the Registrar of the court must notify the Agency, and the offender in writing, of the particulars of the order.
+(1) This section applies to the following orders:
+
+- (a) an order disqualifying a person from holding or obtaining a driver licence:
+- (b) an order under [section 65A(2)(b)(i)](#DLM4738730) (authorising the person to apply for an alcohol interlock licence):
+- (c) an order under [section 65B(2)](#DLM4738731) (authorising the person to apply for a zero alcohol licence):
+- (d) an order under [section 99](#DLM435051) (reducing a disqualification):
+- (e) an order under [section 105](#DLM435080) (authorising the issue of a limited licence).
+
+(2) If a court makes an order to which this section applies, the Registrar of the court must notify the Agency and the offender in writing of the particulars of the order.
 
 (2) A failure to comply with the notification requirements in subsection (1) does not affect the validity of the order concerned.
 
 <details><summary>Amendment history</summary>
 
+- Section 87 heading: amended, on 10 September 2012, by [section 50(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 87 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 87(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87(1): replaced, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 87 first subsection (2): inserted, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -5650,7 +5810,16 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 (3) On the making of an order under subsection (1) or subsection (2), the Registrar of the court must notify the Agency of the particulars of the order and the conviction for which it is made.
 
-(4) A person who has been ordered under subsection (1) or subsection (2) to attend a course must attend the course and must, within 21 days after being required to do so, pay to the person in charge of the course the fee usually charged for that course.
+(4) A person who has been ordered under subsection (1) or (2) to attend a course must,—
+
+- (a) within 21 days after being required to do so, pay to the person in charge of the course the fee usually charged for that course; and
+- (b) within 90 days after being required to do so, complete the course; and
+- (c) if the person has successfully completed the course, provide the court with evidence that verifies that the person has successfully completed the course.
+
+(5) Despite subsection (4)(b), if a person is unable to complete an appropriate driving improvement course approved by the Agency owing to factors beyond the person's control, the court may—
+
+- (a) grant an extension as the court considers appropriate in the circumstances; or
+- (b) suspend or cancel the order requiring the person to complete the course.
 
 1962 No 135 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -5659,6 +5828,8 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 92(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 92(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 92(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(4): replaced, on 10 September 2012, by [section 55](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231227) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 92(5): inserted, on 10 September 2012, by [section 55](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231227) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -5852,6 +6023,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 - (a) the person was disqualified from holding or obtaining a driver licence authorising the person to drive that vehicle; or
 - (b) the person's driver licence is for the time being suspended or was revoked; or
+- (ba) in the case of a person who is the holder of an alcohol interlock licence, the person operated that vehicle contrary to the conditions of that licence; or
 - (c) in the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
 - (d) the person—
   - (i) had a—
@@ -5951,6 +6123,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 <details><summary>Amendment history</summary>
 
 - Section 96 heading: amended, on 2 May 2003, by [section 8(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1)(ba): inserted, on 10 September 2012, by [section 59(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231233) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 96(1)(c): amended, on 16 January 2006, by [section 50(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)(d): added, on 16 January 2006, by [section 50(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)(d)(ii): substituted, on 10 May 2011, by [section 59(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231233) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -6350,6 +6523,29 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 </details>
 
+<a id="DLM4740418"></a>
+
+#### 100A Agency to remove alcohol interlock requirements
+
+(1) If orders have been made under [section 65A(2)](#DLM4738730) in respect of a person (the **applicant**), the Agency must make an order removing the requirements imposed by those orders, if satisfied that the applicant is a fit person to hold a driver licence, having regard to—
+
+- (a) both of the following:
+  - (i) a report from a medical practitioner attached to an assessment centre that is made available to the Agency by the applicant or the assessment centre; and
+  - (ii) the applicant establishing to the satisfaction of the Agency that the applicant has complied with every requirement imposed by those orders, and by this Act or the rules or regulations made under this Act in relation to those orders, for a period of at least 3 months immediately before the applicant applied to have the requirements relating to the orders made under [section 65A(2)](#DLM4738730) removed; or
+- (b) the applicant establishing to the satisfaction of the Agency that the applicant has complied with every requirement imposed by those orders, and by this Act or the rules or regulations made under this Act in relation to those orders, for a period of at least 6 months immediately before the applicant applied to have the requirements relating to the orders made under [section 65A(2)](#DLM4738730) removed.
+
+(2) If the Agency makes an order under subsection (1), every order made under [section 65A(2)](#DLM4738730) that applies to the applicant concerned must be treated as having expired.
+
+(3) No order may be made under subsection (1) if the applicant’s alcohol interlock licence has been in force less than 12 months.
+
+(4) If the Agency decides not to remove the requirements imposed by the orders made under [section 65A(2)](#DLM4738730), the Agency must refer the applicant to the right of appeal under [section 106](#DLM435083).
+
+<details><summary>Amendment history</summary>
+
+- Section 100A: inserted, on 10 September 2012, by [section 63](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231238) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
 ### Removal of licence suspension and return of impounded vehicles
 
 <a id="DLM435069"></a>
@@ -6450,7 +6646,11 @@ the storage provider may apply to an enforcement officer authorised for the purp
   - (iii) for an offence against [section 33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
   - (iv) for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that corresponds to an offence specified in any of subparagraphs (i) to (iii)—
 
-  committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences).
+  committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences):
+
+- (e) a person who—
+  - (i) is subject to the requirements of an alcohol interlock licence; or
+  - (ii) is subject to an order under [section 65A](#DLM4738730) but is yet to obtain an alcohol interlock licence.
 
 1962 No 135 [s 38(1)–(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -6459,6 +6659,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 103(2)(d)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(d)(iv): added, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 103(2)(e): inserted, on 10 September 2012, by [section 64](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231240) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -11630,7 +11831,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 10 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
