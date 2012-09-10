@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 10 September 2012
 
 **Assent:** 5 May 2002
 
@@ -5229,6 +5229,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (h) [section 103](../1998/110-land-transport-act-1998.md#DLM435075) (persons who may apply to court for limited licence):
 - (i) [section 104](../1998/110-land-transport-act-1998.md#DLM435078) (issue of limited licence to be delayed or prohibited in certain cases):
 - (j) [section 105](../1998/110-land-transport-act-1998.md#DLM435080) (court may make order authorising grant of limited licence):
+- (ja) section 65A(2) (court may authorise person to apply for an alcohol interlock licence):
 - (k) [section 107](../1998/110-land-transport-act-1998.md#DLM435084) (appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification).
 
 1985 No 120 [s 83(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -5236,6 +5237,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 126(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 126(ja): inserted, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -5314,7 +5316,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 - (a) that a motor vehicle—
   - (i) was used to commit or facilitate the commission of the offence, whether or not the offender was the driver or person in charge; or
-  - (ii) in the case of an offence against any of the provisions of [sections 35(1)(a) and (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)(a)](../1998/110-land-transport-act-1998.md#DLM434651), [36A(1)(a) and (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(1)(aa) and (c)](../1998/110-land-transport-act-1998.md#DLM434682), and [56 to 62](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998, was being driven by, or in the charge of, the offender at the material time; or
+  - (ii) in the case of an offence against any of the provisions of [sections 35(1)(a) and (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)(a)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) and (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(1)(aa) and (c)](../1998/110-land-transport-act-1998.md#DLM434682), and [56 to 62](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998, was being driven by, or in the charge of, the offender at the material time; or
   - (iii) was used by the offender, whether or not the offender was the driver or person in charge, to facilitate the offender's flight or avoid his or her detection or arrest after the commission of the offence; and
 - (b) that, at the time of the conviction, the offender or a substitute for the offender owns the motor vehicle or has an interest in the motor vehicle.
 
@@ -5341,6 +5343,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 128(1)(b): amended, on 1 December 2009, by [section 6(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 128(1)(b): amended, on 2 May 2003, by [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 128(2): substituted, on 1 December 2009, by [section 6(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+- Section 128(2)(a)(ii): amended, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 128(3A): inserted, on 1 December 2009, by [section 6(3)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 128(5)(a): amended, on 1 December 2009, by [section 6(4)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 128(5)(c): amended, on 1 December 2009, by [section 6(5)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
@@ -5353,7 +5356,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) This section applies if,—
 
-- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1)](../1998/110-land-transport-act-1998.md#DLM434807), 61(2) or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
+- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1)](../1998/110-land-transport-act-1998.md#DLM434807), 61(2) or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
 - (b) within 4 years after the date of the commission of that offence, the person commits a further offence (the **second offence**) against any of those provisions of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) For the purpose of subsection (1), it does not matter whether or not the second offence is of the same kind as the first offence, but it must be an offence that arises from a different incident from the one that gave rise to the first offence.
@@ -5368,6 +5371,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
+- Section 129(1)(a): amended, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 129(1)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(a)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(b)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
@@ -7542,7 +7546,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 10 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7587,7 +7591,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-proc
 
 [Sentencing Amendment Act 2011](../2011/47-sentencing-amendment-act-2011.md#DLM3558554) (2011 No 47)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(2), (3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Sentencing Amendment Act (No 2) 2010](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044204) (2010 No 84)
 
