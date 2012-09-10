@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 10 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -1703,12 +1703,14 @@ A driver licence (other than a temporary driver licence) must have the following
   - (i) for a full driver licence, green:
   - (ii) for a restricted driver licence, yellow:
   - (iii) for a learner driver licence, blue:
-  - (iv) for a limited licence, such background colour as the Agency considers desirable to protect the integrity of the licence:
+  - (iv) for a a limited licence, an alcohol interlock licence, or a zero alcohol licence, such background colour as the Agency considers desirable to protect the integrity of the licence:
   - (v) for a driver licence if the holder holds licences to which 2 or more of paragraphs (i) to (iv) apply, such background colour as the Agency considers desirable to protect the integrity of the licence:
 - (c) the words “NEW ZEALAND DRIVER LICENCE”:
 - (d) the word “LEARNER”, if the driver licence is a learner licence:
 - (e) the words “LIMITED LICENCE”, if the driver licence is a limited licence issued under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act:
 - (f) the word “RESTRICTED”, if the driver licence is a restricted licence:
+- (fa) the words “ALCOHOL INTERLOCK”, if the driver licence is an alcohol interlock licence:
+- (fb) the words “ZERO ALCOHOL”, if the driver licence is a zero alcohol licence:
 - (g) an image of the New Zealand Flag:
 - (h) a one-dimensional bar code containing the driver licence number, driver licence card number, and a quality control number:
 - (i) 1 or more of the following:
@@ -1720,8 +1722,11 @@ A driver licence (other than a temporary driver licence) must have the following
 
 <details><summary>Amendment history</summary>
 
+- Clause 62(b)(iv): amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 62(b)(iv): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 62(b)(v): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 62(fa): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 62(fb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -1734,6 +1739,8 @@ A driver licence (other than a temporary driver licence) must have the following
 - (a) the word “LEARNER”, if the driver licence is a learner licence:
 - (b) the word “RESTRICTED”, if the driver licence is a restricted licence:
 - (c) either the word “LEARNER” or the word “RESTRICTED”, if the holder holds 2 or more of those driver licences:
+- (ca) the words “ALCOHOL INTERLOCK”, if the driver licence is an alcohol interlock licence:
+- (cb) the words “ZERO ALCOHOL”, if the driver licence is a zero alcohol licence:
 - (d) the word “LIMITED”, if the driver licence is a limited licence issued under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act:
 - (e) an image of the holder's signature:
 - (f) the original date on which the driver licence is issued:
@@ -1764,6 +1771,8 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 63: substituted, on 1 October 2011, by [clause 28](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956732) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 63(1)(ca): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 63(1)(cb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -1975,6 +1984,33 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 67B: inserted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="DLM4740205"></a>
+
+#### 67C Reinstatement of driver licence when there is no alcohol interlock licence or zero alcohol licence in force
+
+(1) The Agency may reinstate the licence of a person who—
+
+- (a) has been, but is no longer, the holder of or required to hold either of the following:
+  - (i) an alcohol interlock licence; or
+  - (ii) a zero alcohol licence; and
+- (b) has applied to have the person’s licence reinstated.
+
+(2) A person is entitled to apply to have his or her driver licence reinstated if the person has been, but is no longer, the holder of or required to hold an alcohol interlock licence or a zero alcohol licence.
+
+(3) To have the licence reinstated, the person must comply with [clauses 9](#DLM281324), [10](#DLM281326), [11](#DLM281336), and [14](#DLM281339).
+
+(4) A licence that is reinstated under subclause (3) will retain the expiry date of the licence being reinstated.
+
+(5) Despite subclause (4), if a licence being reinstated has expired or will expire within the following 12 months, the person must also comply with [clause 67](#DLM281590).
+
+(6) A licence that is reinstated under subclause (5) will be issued with an expiry date as if the person had applied to renew the licence under [clause 67](#DLM281590).
+
+<details><summary>Amendment history</summary>
+
+- Clause 67C: inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3484,7 +3520,7 @@ Date of notification in *Gazette*: 1 September 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 10 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3529,7 +3565,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Land Transport (Driver Licensing) Amendment Rule 2011](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956573) (SR 2011/306)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3), (4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(2), (3), (4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
