@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Biosecurity (Deer and Other Testing Costs) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/458/en/2005-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/458/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2005
+**Version as at:** 18 September 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 165](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -68,13 +68,19 @@ Pursuant to [section 165](../../../act/public/1993/95-biosecurity-act-1993.md#DL
 
 (1) Except as provided in subclause (2), the Board may recover the following costs:
 
-- (a) costs relating to the testing of deer under [section 121(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321) of the Act to ascertain the presence or absence of bovine tuberculosis, including the reading and interpretation of such testing:
+- (a) costs relating to the testing of deer under [section 121(1) to (1B)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321) of the Act to ascertain the presence or absence of bovine tuberculosis, including the reading and interpretation of such testing:
 - (b) costs relating to the taking of action under [section 121(4)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321) of the Act after an inspector or authorised person has required an animal to be submitted for the purpose of applying a test to ascertain the presence or absence of bovine tuberculosis, and the owner or person in control of the animal, or the occupier of the place in which the animal is present, fails to comply with a direction given under section 121(3) of the Act.
 
 (2) Costs may be recovered under subclause (1)(a) only where the person who is liable to pay costs—
 
 - (a) has been given an opportunity to arrange for the testing of the deer to ascertain the presence or absence of bovine tuberculosis; and
 - (b) has failed to carry out the testing within the time notified by or on behalf of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1)(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM271458"></a>
 
@@ -137,7 +143,7 @@ Date of notification in *Gazette*: 22 December 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Deer and Other Testing Costs) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 22 December 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Deer and Other Testing Costs) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -149,7 +155,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -177,5 +183,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 Veterinarians Act 2005 (2005 No 126): [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675)
