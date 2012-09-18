@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/457/en/2004-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/457/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2004
+**Version as at:** 18 September 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister for Food, Fibre, Biosecurity and Border Control, makes the following order.
 
@@ -83,7 +83,13 @@ Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 #### 3 Levy imposed
 
-There is imposed on all adult cattle slaughtered in licensed premises a levy payable to the Board for the purposes of partially funding the implementation of the National Bovine Tuberculosis Pest Management Strategy.
+There is imposed on all adult cattle slaughtered in licensed premises a levy payable to the Board for the purposes of partially funding the implementation of the National Bovine Tuberculosis Pest Management Plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM271415"></a>
 
@@ -220,7 +226,13 @@ As soon as practicable after fixing a rate of levy, the Board must notify the ra
 
 #### 16 Purpose for which levy money to be spent
 
-The only purposes for which the Board may spend levy money are disease control relating to cattle, vector control, and the payment of common costs (as these terms are defined in the [Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)).
+The only purposes for which the Board may spend levy money are disease control relating to cattle, vector control, and the payment of common costs (as these terms are defined in the [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM271429"></a>
 
@@ -260,7 +272,13 @@ Before the commencement of a financial year, the Board must consult with the fol
 
 #### 20 Remuneration of persons conducting compliance audit
 
-A person appointed as an auditor under [section 95B](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316016) of the Act must be remunerated by the Board at a rate determined by the Minister after consultation with the Board.
+A person appointed as an auditor under [section 100P](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758118) of the Act must be remunerated by the Board at a rate determined by the Minister after consultation with the Board.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 ### Arbitration in case of dispute
 
@@ -318,7 +336,7 @@ Date of notification in *Gazette*: 22 December 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998. The reprint incorporates all the amendments to the order as at 2 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -358,6 +376,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) (SR 2004/266)
 
