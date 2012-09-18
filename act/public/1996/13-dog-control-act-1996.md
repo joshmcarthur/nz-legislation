@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 August 2011
+**Version as at:** 18 September 2012
 
 **Assent:** 2 May 1996
 
@@ -133,7 +133,7 @@ but does not include any person who has seized or taken custody of the dog under
   - (i) kept by the Police or any constable, the New Zealand Customs Service, the Ministry of Agriculture and Forestry, the Ministry of Fisheries, or the Ministry of Defence, or any officer or employee of any such department of State solely or principally for the purposes of carrying out the functions, powers, and duties of the Police or the department of State or that constable, officer, or employee; or
   - (ii) kept solely or principally for the purposes of herding or driving stock; or
   - (iii) kept by the Department of Conservation or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
-  - (iv) kept solely or principally for the purposes of destroying pests or pest agents under any pest management strategy under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
+  - (iv) kept solely or principally for the purposes of destroying pests or pest agents under any pest management plan under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
   - (iva) kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
   - (ivb) kept by the Aviation Security Service established under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
   - (ivc) certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
@@ -159,6 +159,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 **working dog** paragraph (a): substituted, on 28 June 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **working dog** paragraph (b)(i): amended, on 1 March 1998, pursuant to [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 2 **working dog** paragraph (b)(i): amended, on 1 October 1996, pursuant to [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 **working dog** paragraph (b)(iv): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2 **working dog** paragraph (b)(iva): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **working dog** paragraph (b)(ivb): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **working dog** paragraph (b)(ivc): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
@@ -3023,7 +3024,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 18 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3035,7 +3036,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3063,6 +3064,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369): [clause 3](../../../secondary-legislation/pco-drafted/2010/369-dog-control-perro-de-presa-canario-order-2010.md#DLM3282506)
 
