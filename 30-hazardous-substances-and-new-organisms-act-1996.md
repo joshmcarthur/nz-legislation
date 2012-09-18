@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 August 2011
+**Version as at:** 18 September 2012
 
 **Assent:** 10 June 1996
 
@@ -2207,7 +2207,7 @@ The Authority may, for a deemed approval under [section 255](#DLM385736),—
 
 (1) For the purposes of [section 30(c)](#DLM383506) and [sections 47 to 49](#DLM383596), **emergency** means—
 
-- (a) an event involving the release of a new organism for which a national pest management strategy has been approved under [section 68](../1993/95-biosecurity-act-1993.md#DLM315704) of the Biosecurity Act 1993; or
+- (a) an event involving the release of a new organism for which a national pest management plan has been approved under [section 66](../1993/95-biosecurity-act-1993.md#DLM315701) of the Biosecurity Act 1993; or
 - (b) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
 - (c) an emergency as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
 - (d) an emergency declared under [Part 9](#DLM384992); or
@@ -2217,6 +2217,7 @@ The Authority may, for a deemed approval under [section 255](#DLM385736),—
 
 <details><summary>Amendment history</summary>
 
+- Section 46(1)(a): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 46(1)(b): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 
 </details>
@@ -9255,7 +9256,7 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances and New Organisms Act 1996. The reprint incorporates all the amendments to the Act as at 18 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances and New Organisms Act 1996. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9295,6 +9296,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867090) (SR 2011/255)
 
