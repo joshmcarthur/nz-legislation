@@ -1,5 +1,5 @@
 ---
-title: "Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998"
+title: "Biosecurity (National American Foulbrood Pest Management Plan) Order 1998"
 work: "secondary-legislation/pco-drafted/1998/260"
 number: "SR 1998/260"
 made: "1998-09-07"
@@ -8,11 +8,13 @@ gazetted: "1998-09-10"
 
 <a id="DLM258620"></a>
 
-# Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998
+# Biosecurity (National American Foulbrood Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/2003-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2003
+**Version as at:** 18 September 2012
+
+**Former title:** Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +28,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
 
@@ -36,9 +44,15 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 #### 1 Title and commencement
 
-(1) This order may be cited as the Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998.
+(1) This order may be cited as the Biosecurity (National American Foulbrood Pest Management Plan) Order 1998.
 
 (2) This order comes into force on 1 October 1998.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258625"></a>
 
@@ -54,7 +68,7 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **appliance** means any beehive, comb, extractor, or other object, that is being or has been used in connection with beekeeping
 
-**authorised person** means a person appointed under [section 103(1)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for the purposes of the strategy
+**authorised person** means a person appointed under [section 103(1)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for the purposes of the plan
 
 **bee product** means honey, honeydew honey, beeswax, venom propolis, pollen, or royal jelly; and includes any other product collected by honey bees, derived from honey bees, or derived from a bee product
 
@@ -82,30 +96,55 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 (2) Unless the context otherwise requires, terms and expressions used in this order have the same meaning as in the Act.
 
-### Strategy
+<details><summary>Amendment history</summary>
+
+- Clause 2(1) **authorised person**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+### Plan
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258661"></a>
 
-#### 3 National American Foulbrood Pest Management Strategy
+#### 3 National American Foulbrood Pest Management Plan
 
-This order makes the National American Foulbrood Pest Management Strategy.
+This order makes the National American Foulbrood Pest Management Plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 3: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258662"></a>
 
 #### 4 Pest
 
-The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the cause of the disease known as American foulbrood, is the pest to be managed in accordance with the strategy.
+The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the cause of the disease known as American foulbrood, is the pest to be managed in accordance with the plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258663"></a>
 
-#### 5 Objectives of strategy
+#### 5 Objectives of plan
 
-(1) The primary objective of the strategy is to manage American foulbrood to reduce the reported incidence of American foulbrood,—
+(1) The primary objective of the plan is to manage American foulbrood to reduce the reported incidence of American foulbrood,—
 
 - (a) during the 4 years beginning on 1 July 1999, by an average of 10% each year of the reported incidence of American foulbrood cases in the year beginning on 1 July 1999; and
 - (b) during the 5 years beginning on 1 July 2003, by an amount sufficient to ensure that the reported incidence of American foulbrood cases in the year beginning on 1 July 2007 is 0.1% or less.
 
-(2) The secondary objectives of the strategy are—
+(2) The secondary objectives of the plan are—
 
 - (a) to locate all places where beehives are situated and ensure that each honey bee colony is inspected at least once each year for American foulbrood; and
 - (b) to identify American foulbrood cases in beehives; and
@@ -113,31 +152,67 @@ The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the
 
 (3) For the purposes of this clause, **reported incidence** means, for each period of the 12 months beginning on 1 July in any year, the number of American foulbrood cases expressed as a percentage of the total number of honey bee colonies notified to the management agency.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 5(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 5(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
 <a id="DLM258665"></a>
 
 #### 6 Management agency
 
-The management agency responsible for implementing the strategy is the National Beekeepers' Association of New Zealand Incorporated.
+The management agency responsible for implementing the plan is the National Beekeepers' Association of New Zealand Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258666"></a>
 
-#### 7 Term of strategy
+#### 7 Term of plan
 
-The strategy remains in force until 30 September 2008.
+The plan remains in force until 30 September 2008.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 7: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258667"></a>
 
-#### 8 Powers used to implement strategy
+#### 8 Powers used to implement plan
 
-(1) The powers conferred on a management agency under [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345), [135](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316371), and [136](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316372) of the Act may be exercised to implement the strategy.
+(1) The powers conferred on a management agency under [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345), [135](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316371), and [136](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316372) of the Act may be exercised to implement the plan.
 
-(2) The powers conferred on an authorised person under [sections 106](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316077), [109](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316083), [119](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316319), [121](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321), [122](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316331), and [130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act may be exercised to implement the strategy.
+(2) The powers conferred on an authorised person under [sections 106](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316077), [109](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316083), [119](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316319), [121](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321), [122](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316331), and [130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act may be exercised to implement the plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 8(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 8(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258668"></a>
 
-#### 9 Strategy rules
+#### 9 Plan rules
 
-[Clauses 10 to 40](#DLM258670) contain the strategy rules.
+[Clauses 10 to 40](#DLM258670) contain the plan rules.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 9: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 ### General obligations
 
@@ -157,7 +232,13 @@ The strategy remains in force until 30 September 2008.
 
 (3) A person required to provide information in accordance with this clause must provide that information within the time specified by the authorised person.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258671"></a>
 
@@ -167,7 +248,13 @@ The strategy remains in force until 30 September 2008.
 
 (2) A person who keeps honey bees and who has an exemption in accordance with [clause 12](#DLM258672) is exempt from the obligation in subclause (1) of this clause if those honey bees are kept in accordance with the exemption.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258672"></a>
 
@@ -188,7 +275,13 @@ The strategy remains in force until 30 September 2008.
 
 (1) Every person in charge of the keeping of honey bees must ensure the normal access to honey bees, bee products, and appliances is kept free from vegetation that would impede or prevent inspection.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258674"></a>
 
@@ -198,11 +291,12 @@ The strategy remains in force until 30 September 2008.
 
 (2) The provisions of subclause (1) do not apply where a drug is used in accordance with an approval granted under section 25(2) of the Apiaries Act 1969, or with a standard or specification made under [Part 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34396) of the Animal Products Act 1999 or a regulated control scheme made under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of that Act.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(2): amended, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Clause 14(2): amended, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Clause 14(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -217,7 +311,13 @@ The strategy remains in force until 30 September 2008.
 - (a) the provisions of [clause 16](#DLM258678) apply; or
 - (b) that place has been notified as an apiary, in accordance with [clause 17](#DLM258679), by that beekeeper.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258678"></a>
 
@@ -230,7 +330,13 @@ The strategy remains in force until 30 September 2008.
 - (c) that beekeeper owned the beehives in that apiary on 1 October 1998 and continues to own those beehives; and
 - (d) where there is more than 1 beehive in that apiary, each beehive owned by the beekeeper is situated 200 metres or less from another beehive owned by the same beekeeper.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258679"></a>
 
@@ -276,7 +382,13 @@ The strategy remains in force until 30 September 2008.
 
 (3) The identification code must be marked on the beehive or the sign in such a manner that a person may, at any time, readily locate and read the identification code for that apiary.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258683"></a>
 
@@ -291,7 +403,13 @@ The strategy remains in force until 30 September 2008.
   - (i) the name and address of the transferee; and
   - (ii) the alteration or removal of the identification codes.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258684"></a>
 
@@ -302,7 +420,13 @@ The strategy remains in force until 30 September 2008.
 - (a) that mark is likely to be mistaken for, or confused with, an identification code; or
 - (b) that mark is an identification code, and that identification code was not allocated to the person marking or using the code.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 22(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258685"></a>
 
@@ -310,7 +434,13 @@ The strategy remains in force until 30 September 2008.
 
 (1) The management agency must keep a register of all apiaries notified to the management agency or registered under the Apiaries Act 1969, and may from time to time amend or delete any entry in the register.
 
-(2) The register must include all the information supplied to the management agency in accordance with [clause 17](#DLM258679) and all other relevant information supplied to the management agency or to an authorised person in accordance with the strategy rules.
+(2) The register must include all the information supplied to the management agency in accordance with [clause 17](#DLM258679) and all other relevant information supplied to the management agency or to an authorised person in accordance with the plan rules.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258686"></a>
 
@@ -322,7 +452,13 @@ The strategy remains in force until 30 September 2008.
 
 (3) When a place ceases to be an apiary, the beekeeper must notify the management agency in writing within 30 days.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258687"></a>
 
@@ -349,7 +485,13 @@ an authorised person may destroy the beehives and all honey bees, bee products, 
 
 (1) Where an American foulbrood case is discovered in a beehive, the person in charge of the keeping of the honey bees must, within 7 days of becoming aware of the case, notify the management agency and the beekeeper, in writing, of the American foulbrood case.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 26(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258689"></a>
 
@@ -364,7 +506,13 @@ an authorised person may destroy the beehives and all honey bees, bee products, 
 - (c) the dates on which the ownership of any beehives was transferred to or from the beekeeper and, in each case, the number of beehives transferred and the name and address of the transferee and transferor; and
 - (d) any change to the information supplied to the management agency in accordance with [clause 17](#DLM258679).
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 27(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258690"></a>
 
@@ -393,7 +541,13 @@ in a manner that allows honey bees access to that product or appliance.
 
 (3) The provisions of this clause do not apply to a person referred to in [clause 28(2)](#DLM258690).
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258692"></a>
 
@@ -425,7 +579,13 @@ in a manner that allows honey bees access to that product or appliance.
 
 (3) An authorised person may grant consent only if, in the opinion of that authorised person, there is unlikely to be any significant risk of exposure or spread of American foulbrood to any beehives or honey bee colonies caused by the actions authorised by the consent.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 31(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 ### Inspection
 
@@ -441,7 +601,13 @@ in a manner that allows honey bees access to that product or appliance.
 
 (4) The obligations in subclauses (1) and (3) do not apply to a beekeeper who holds a Certificate of Inspection Exemption from the management agency.
 
-(5) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(5) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 32(5): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258696"></a>
 
@@ -457,13 +623,25 @@ in a manner that allows honey bees access to that product or appliance.
 - (f) the location and number of American foulbrood cases (if any) and the dates on which those cases (if any) were found; and
 - (g) a record of the actions taken (if any) by the person inspecting, in respect of each American foulbrood case found.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 33(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258697"></a>
 
 #### 34 Obligation to notify beekeeper of American foulbrood case
 
-Where an authorised person, or person referred to in [clause 32(2)](#DLM258695), discovers an American foulbrood case during any inspection carried out under this strategy, the person who found that case must notify in writing the beekeeper who owns the beehive in which that case was found of the case.
+Where an authorised person, or person referred to in [clause 32(2)](#DLM258695), discovers an American foulbrood case during any inspection carried out under this plan, the person who found that case must notify in writing the beekeeper who owns the beehive in which that case was found of the case.
+
+<details><summary>Amendment history</summary>
+
+- Clause 34: amended, on 18 September 2012, pursuant to [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM258698"></a>
 
@@ -547,11 +725,11 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 
 (1) On or after 1 September each year and on or before 31 May of the following year, the management agency must—
 
-- (a) audit beekeepers' compliance with their obligations in accordance with the strategy to complete and send to the management agency Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
+- (a) audit beekeepers' compliance with their obligations in accordance with the plan to complete and send to the management agency Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
 - (b) audit the accuracy of the statements regarding American foulbrood made in Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
 - (c) audit beekeepers' compliance with the provisions of [clauses 28](#DLM258690), [29](#DLM258691), and [31](#DLM258693) and the obligations in any applicable Disease Elimination Conformity Agreements, and
 - (d) carry out surveillance of beehives to detect American foulbrood cases; and
-- (e) carry out work, other than the work specified in paragraphs (a), (b), (c), or (d), to enable the management agency to measure the success of the strategy in achieving its primary objective.
+- (e) carry out work, other than the work specified in paragraphs (a), (b), (c), or (d), to enable the management agency to measure the success of the plan in achieving its primary objective.
 
 (2) In carrying out the matters specified in subclause (1)(b) to (e), the management agency must ensure that a selection of honey bee colonies is inspected based on the results of the actions taken under subclause (3).
 
@@ -561,17 +739,26 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 - (b) carry out statistically significant sampling to verify the statements regarding American foulbrood made in Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
 - (c) analyse the Annual Disease Returns, Certificates of Inspection, notifications of American foulbrood cases, and the results of the spore testing conducted under paragraph (a).
 
+<details><summary>Amendment history</summary>
+
+- Clause 40(1)(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 40(1)(e): amended, on 18 September 2012, pursuant to [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
 ### Funding and compensation
 
 <a id="DLM258907"></a>
 
-#### 41 Funding of strategy
+#### 41 Funding of plan
 
-The strategy is to be funded by the National Beekeepers' Association of New Zealand Incorporated from the levy paid under the [Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003](../2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md#DLM219291).
+The plan is to be funded by the National Beekeepers' Association of New Zealand Incorporated from the levy paid under the [Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003](../2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md#DLM219291).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 41: amended, on 20 November 2003, by [clause 3](../2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md#DLM220165) of the Biosecurity (National American Foulbrood Pest Management Strategy) Amendment Order 2003 (SR 2003/284).
+- Clause 41 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 41: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 41: amended, on 20 November 2003, by [clause 3](../2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md#DLM220165) of the Biosecurity (National American Foulbrood Pest Management Strategy) Amendment Order 2003 (SR 2003/284).
 
 </details>
 
@@ -579,7 +766,13 @@ The strategy is to be funded by the National Beekeepers' Association of New Zeal
 
 #### 42 Compensation
 
-No compensation is payable by the management agency in respect of losses incurred as a direct result of the strategy.
+No compensation is payable by the management agency in respect of losses incurred as a direct result of the plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 42: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -591,9 +784,9 @@ Date of notification in *Gazette*: 10 September 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 20 November 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National American Foulbrood Pest Management Plan) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -631,6 +824,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Biosecurity (National American Foulbrood Pest Management Strategy) Amendment Order 2003](../2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md#DLM220158) (SR 2003/28)
 
