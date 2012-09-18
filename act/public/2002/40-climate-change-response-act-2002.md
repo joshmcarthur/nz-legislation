@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 18 September 2012
 
 **Assent:** 18 November 2002
 
@@ -4176,7 +4176,7 @@ Despite [section 86(1)(a)](#DLM1662648), if an eligible industrial activity is p
 
 (2) In all other respects, [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 applies, except that subsection (1) of that section applies as if paragraph (d) were repealed and the following paragraph substituted:
 
-> - (d) a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:
+> - (d) a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:ob
 
 .
 
@@ -7419,7 +7419,7 @@ Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (9) For the purposes of this section, **tree weed** means a tree that is defined or designated as—
 
-- (a) a pest in a pest management strategy under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
+- (a) a pest in a pest management plan under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
 - (b) a tree weed in regulations made under this Act.
 
 <details><summary>Amendment history</summary>
@@ -7443,6 +7443,7 @@ Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - Section 184(6): substituted, on 8 December 2009, by [section 62(9)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595565) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 184(8)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 184(9): substituted, on 8 December 2009, by [section 62(10)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595565) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(9)(a): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -7515,7 +7516,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 (4) A person may not be registered as a participant under [section 57](#DLM1662487) in respect of carrying out an activity listed in [Part 1](#DLM1662865) of Schedule 4 in respect of post-1989 forest land unless—
 
 - (a) any action taken by the person in respect of the post-1989 forest land since 1 January 2008 (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), including any plan under that Act, or the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) that was in force at the time the action was taken; and
-- (b) if the post-1989 forest land is subject to a pest management strategy under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) that imposes requirements in respect of any forest species on the land, the person—
+- (b) if the post-1989 forest land is subject to a pest management plan under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) that imposes requirements in respect of any forest species on the land, the person—
   - (i) has complied with the requirements; or
   - (ii) verified that any other person required to comply with the requirements has done so.
 
@@ -7525,6 +7526,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 - Section 187(2)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 187(3): amended, on 8 December 2009, by [section 63(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595567) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4): added, on 8 December 2009, by [section 63(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595567) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 187(4)(b): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -7538,7 +7540,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 - (b) must define the carbon accounting area or areas in respect of which the applicant wishes to be a participant; and
 - (c) must be accompanied by a declaration, in the prescribed form, that—
   - (i) any action taken by the applicant since 1 January 2008 in relation to the post-1989 forest land in respect of which the application is submitted (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), including any plan under that Act, or the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), that was in force at the time the action was taken; and
-  - (ii) if the post-1989 forest land is subject to a pest management strategy under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) that imposes requirements in respect of any forest species on the land, the applicant has—
+  - (ii) if the post-1989 forest land is subject to a pest management plan under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) that imposes requirements in respect of any forest species on the land, the applicant has—
     - (A) complied with the requirements; or
     - (B) verified that any other person required to comply with the requirements has done so; and
 - (d) must be accompanied by any information prescribed by regulations made under this Act.
@@ -7606,6 +7608,7 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 
 - Section 188: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 188(1)(c): substituted, on 8 December 2009, by [section 64(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595568) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(1)(c)(ii): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 188(2): substituted, on 8 December 2009, by [section 64(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595568) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(3)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -10326,13 +10329,9 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 see section 2
 
-<a id="DLM1665518"></a>
-
 #### 1 Title
 
 This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130900).
-
-<a id="DLM1665519"></a>
 
 #### 2 Commencement
 
@@ -10341,8 +10340,6 @@ This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008]
 (2) Sections 77 to 80 of this Act come into force on 1 January 2009.
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM1665523"></a>
 
 #### 51 Regulations upon which consultation has been undertaken before commencement of this section
 
@@ -10354,7 +10351,7 @@ This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008]
 
 ### 1 General
 
-This is a reprint of the Climate Change Response Act 2002. The reprint incorporates all the amendments to the Act as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change Response Act 2002. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10394,6 +10391,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Climate Change Response Amendment Act 2011](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718904) (2011 No 15)
 
