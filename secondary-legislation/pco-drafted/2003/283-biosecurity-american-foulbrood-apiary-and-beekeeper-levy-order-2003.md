@@ -10,9 +10,9 @@ gazetted: "2003-10-23"
 
 # Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2004-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/283/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2004
+**Version as at:** 18 September 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Biosecurity Act 1993, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -89,12 +89,19 @@ In this order, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who recommended the making of the 1998 Order
 
-**National American Foulbrood Pest Management Strategy** means the strategy made under the 1998 Order
+**National American Foulbrood Pest Management Plan** means the plan made under the 1998 Order
 
 **registered apiary**—
 
 - (a) means an apiary that is entered on the register of apiaries maintained by the management agency under [clause 23](../1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258685) of the 1998 Order; and
 - (b) includes an apiary that should be notified to the management agency under [clause 15(1)(b)](../1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md#DLM258677) of the 1998 Order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **National American Foulbrood Pest Management Plan**: inserted, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 3 **National American Foulbrood Pest Management Strategy**: revoked, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM220132"></a>
 
@@ -216,7 +223,13 @@ If any amount of the levy has not been paid by the close of the due date, the fo
 
 #### 15 Purposes for which levy must be spent
 
-The management agency must spend all levy money paid to it on the administration and operation of the National American Foulbrood Pest Management Strategy.
+The management agency must spend all levy money paid to it on the administration and operation of the National American Foulbrood Pest Management Plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM220146"></a>
 
@@ -256,7 +269,13 @@ The management agency must spend all levy money paid to it on the administration
 
 #### 19 Remuneration of Auditors
 
-A person appointed as an Auditor under [section 95B](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316016) of the Act must be remunerated by the management agency at a rate determined by the Minister after consultation with the management agency.
+A person appointed as an Auditor under [section 100P](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758118) of the Act must be remunerated by the management agency at a rate determined by the Minister after consultation with the management agency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 ### Arbitration in case of dispute
 
@@ -319,9 +338,9 @@ Date of notification in *Gazette*: 23 October 2003.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003. The reprint incorporates all the amendments to the order as at 22 December 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -359,5 +378,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 Subordinate Legislation (Confirmation and Validation) Act 2004 (2004 No 110): section 8(a)
