@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2012
+**Version as at:** 18 September 2012
 
 **Assent:** 5 May 2002
 
@@ -138,6 +138,8 @@ The purposes of this Act are—
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
+**prison officer** means an officer as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
+
 **probation area** means an area designated by the chief executive of the Department of Corrections for the administration of release conditions, community-based sentences, sentences of home detention, or orders
 
 **probation officer** means a person appointed to be, or designated as, a probation officer under [section 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and includes a person exercising only some of the functions or powers of a probation officer under that Act
@@ -216,6 +218,7 @@ The purposes of this Act are—
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **prison officer**: inserted, on 18 September 2012, by [section 4](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251040) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 4(1) **probation area**: substituted, on 1 October 2007, by [section 4(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **qualifying instrument forfeiture offence**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **sentence term**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -311,6 +314,8 @@ In sentencing or otherwise dealing with an offender the court—
 - (d) the extent of any loss, damage, or harm resulting from the offence:
 - (e) particular cruelty in the commission of the offence:
 - (f) that the offender was abusing a position of trust or authority in relation to the victim:
+- (fa) that the victim was a constable, or a prison officer, acting in the course of his or her duty:
+- (fb) that the victim was an emergency health or fire services provider acting in the course of his or her duty at the scene of an emergency:
 - (g) that the victim was particularly vulnerable because of his or her age or health or because of any other factor known to the offender:
 - (h) that the offender committed the offence partly or wholly because of hostility towards a group of persons who have an enduring common characteristic such as race, colour, nationality, religion, gender identity, sexual orientation, age, or disability; and
   - (i) the hostility is because of the common characteristic; and
@@ -339,12 +344,20 @@ In sentencing or otherwise dealing with an offender the court—
 - (a) prevents the court from taking into account any other aggravating or mitigating factor that the court thinks fit; or
 - (b) implies that a factor referred to in those subsections must be given greater weight than any other factor that the court might take into account.
 
+(4A) In subsection (1)(fb), **emergency health or fire services provider** means a person who has a legal duty (under any enactment, employment contract, other binding agreement or arrangement, or other source) to, at the scene of an emergency, provide services that are either or both—
+
+- (a) ambulance services, first aid, or medical or paramedical care:
+- (b) services provided by or on behalf of a fire brigade (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975) to save life or property.
+
 1985 No 120 [s 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(fa): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
+- Section 9(1)(fb): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(ha): inserted, on 31 October 2003, by [section 3](../2003/109-sentencing-amendment-act-2003.md#DLM220309) of the Sentencing Amendment Act 2003 (2003 No 109).
 - Section 9(1)(hb): inserted, on 1 December 2009, by [section 4](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491605) of the Sentencing Amendment Act (No 3) 2009 (2009 No 49).
+- Section 9(4A): inserted, on 18 September 2012, by [section 5(2)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 
 </details>
 
@@ -5229,7 +5242,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (h) [section 103](../1998/110-land-transport-act-1998.md#DLM435075) (persons who may apply to court for limited licence):
 - (i) [section 104](../1998/110-land-transport-act-1998.md#DLM435078) (issue of limited licence to be delayed or prohibited in certain cases):
 - (j) [section 105](../1998/110-land-transport-act-1998.md#DLM435080) (court may make order authorising grant of limited licence):
-- (ja) section 65A(2) (court may authorise person to apply for an alcohol interlock licence):
+- (ja) [section 65A(2)](../1998/110-land-transport-act-1998.md#DLM4738730) (court may authorise person to apply for an alcohol interlock licence):
 - (k) [section 107](../1998/110-land-transport-act-1998.md#DLM435084) (appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification).
 
 1985 No 120 [s 83(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -7546,7 +7559,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 10 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7586,6 +7599,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sentencing (Aggravating Factors) Amendment Act 2012](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251032) (2012 No 74)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
