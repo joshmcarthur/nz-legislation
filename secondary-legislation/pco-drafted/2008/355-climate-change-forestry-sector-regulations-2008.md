@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 18 September 2012
 
 Anand Satyanand, Governor-General
 
@@ -1341,14 +1341,16 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 
 (1) This regulation applies if any part of the pre-1990 forest land specified in the application is within an area for which there is—
 
-- (a) a pest management strategy, as defined in [section 2(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993; or
+- (a) a pest management plan, as defined in [section 2(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993; or
 - (b) a plan, policy, standard, or other document relating to the management of tree weeds prepared under any other enactment.
 
-(2) The application must include the name of the strategy, plan, policy, standard, or other document referred to in subclause (1).
+(2) The application must include the name of the plan, policy, standard, or other document referred to in subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 26(1)(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Regulation 26(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -2200,7 +2202,7 @@ Willow species (*Salix* spp):
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 October 2008.
 
@@ -2208,7 +2210,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2248,6 +2250,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
