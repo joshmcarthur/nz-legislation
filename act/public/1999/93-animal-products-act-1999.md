@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 18 September 2012
 
 **Assent:** 8 September 1999
 
@@ -4838,7 +4838,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (c) any recognised risk management programme verifier or recognised risk management programme verifying agency:
 - (d) any other person or body having functions or duties under this Act:
 - (e) any other person or body having an involvement in 1 or more risk management programmes or food safety programmes whose proper performance of their functions or duties depends on the supply of the relevant information:
-- (f) any management agency that is charged with the administration of pest management strategies under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
+- (f) any management agency that is charged with the administration of pest management plans or pathway management plans under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
 
 <details><summary>Amendment history</summary>
 
@@ -4851,6 +4851,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 161(5)(a)(xib): inserted, on 1 June 2005, by [section 24(d)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 161(5)(f): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -5260,7 +5261,7 @@ An agency or a person that, immediately before the commencement of this Act, was
 
 ### 1 General
 
-This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5300,6 +5301,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Animal Products Amendment Act 2012](../2012/59-animal-products-amendment-act-2012.md#DLM4443702) (2012 No 59)
 
