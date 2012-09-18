@@ -1,5 +1,5 @@
 ---
-title: "Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998"
+title: "Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998"
 work: "secondary-legislation/pco-drafted/1998/179"
 number: "SR 1998/179"
 made: "1998-06-29"
@@ -8,11 +8,13 @@ gazetted: "1998-06-30"
 
 <a id="DLM251983"></a>
 
-# Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
+# Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2012
+**Version as at:** 18 September 2012
+
+**Former title:** Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +28,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry of Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
 
@@ -36,9 +44,15 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 #### 1 Title and commencement
 
-(1) This order may be cited as the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998.
+(1) This order may be cited as the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998.
 
 (2) This order comes into force on 1 July 1998.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM251988"></a>
 
@@ -55,7 +69,7 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 - (a) in relation to a test for bovine tuberculosis, means approved by a chief technical officer:
 - (b) in relation to a diagnostic laboratory, means approved by a chief technical officer
 
-**authorised person** means a person, appointed under [section 103(1)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for the purposes of the strategy
+**authorised person** means a person, appointed under [section 103(1)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for the purposes of the plan
 
 **Board** means the Animal Health Board (Incorporated)
 
@@ -65,7 +79,7 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **chief technical officer** means a chief technical officer appointed under [section 101(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316050) of the Act
 
-**common costs** means the administrative costs of the strategy; and includes costs of information, education, research and development, and advice and assistance in relation to bovine tuberculosis
+**common costs** means the administrative costs of the plan; and includes costs of information, education, research and development, and advice and assistance in relation to bovine tuberculosis
 
 **disease control** means any action taken for the purpose of—
 
@@ -92,7 +106,7 @@ and, in respect of that herd, the information available from the subsequent test
 
 **person in charge**, in relation to an animal, includes a person who has the animal in his or her possession or custody, or under his or her care, control, or supervision
 
-**strategy** means the National Bovine Tuberculosis Pest Management Strategy made by this order
+**plan** means the National Bovine Tuberculosis Pest Management Plan made by this order
 
 **test** means a procedure to establish the presence or absence of bovine tuberculosis, carried out on—
 
@@ -118,12 +132,16 @@ and, in respect of that herd, the information available from the subsequent test
 
 <details><summary>Amendment history</summary>
 
+- Clause 2(1) **authorised person**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2(1) **breakdown**: inserted, on 30 September 2004, by [clause 3(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **cattle**: amended, on 26 May 2011, by [clause 4](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696907) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011 (SR 2011/151).
+- Clause 2(1) **common costs**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2(1) **herd**: substituted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **herd of origin**: inserted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **identification system**: inserted, on 1 July 2011, by [clause 4](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765120) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 - Clause 2(1) **person in charge**: inserted, on 30 September 2004, by [clause 3(3)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **plan**: inserted, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 2(1) **strategy**: revoked, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 2(1) **test**: inserted, on 30 September 2004, by [clause 3(4)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 
@@ -131,28 +149,41 @@ and, in respect of that herd, the information available from the subsequent test
 
 <a id="DLM252637"></a>
 
-#### 3 National Bovine Tuberculosis Pest Management Strategy
+#### 3 National Bovine Tuberculosis Pest Management Plan
 
-This order makes the National Bovine Tuberculosis Pest Management Strategy.
+This order makes the National Bovine Tuberculosis Pest Management Plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 3: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM252638"></a>
 
 #### 4 Pest
 
-The organism *Mycobacterium bovis*, the cause of the disease of bovine tuberculosis, is the pest to be managed in accordance with the strategy.
+The organism *Mycobacterium bovis*, the cause of the disease of bovine tuberculosis, is the pest to be managed in accordance with the plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM252639"></a>
 
-#### 5 Objectives of strategy
+#### 5 Objectives of plan
 
-(1) The strategy's primary objective is to establish the feasibility of eradicating endemic bovine tuberculosis from vectors across a representative range of New Zealand terrains by achieving the following during the strategy's term:
+(1) The plan's primary objective is to establish the feasibility of eradicating endemic bovine tuberculosis from vectors across a representative range of New Zealand terrains by achieving the following during the plan's term:
 
 - (a) the eradication of bovine tuberculosis from vectors over at least 2.5 million hectares of tuberculosis vector risk areas, including 2 extensive forest areas representing relatively difficult operational terrain:
 - (b) continued freedom from the infection of vectors with bovine tuberculosis in areas where bovine tuberculosis is considered to have been eradicated from vectors:
 - (c) eradication of, and continued freedom from, bovine tuberculosis enabling the classification of the areas described in paragraphs (a) and (b) as tuberculosis vector free areas:
 - (d) the prevention of bovine tuberculosis being established in possums in tuberculosis vector free areas.
 
-(2) The strategy's secondary objective, to be achieved while achieving the primary objective, is to keep at the lowest possible level, and at no greater than 0.4% throughout the term of the strategy, the national annual bovine tuberculosis infected herd period prevalence calculated as follows:
+(2) The plan's secondary objective, to be achieved while achieving the primary objective, is to keep at the lowest possible level, and at no greater than 0.4% throughout the term of the plan, the national annual bovine tuberculosis infected herd period prevalence calculated as follows:
 
 - (a) add the number of infected herds at the start of a financial year to the number of infected herds coming to notice during the financial year; and
 - (b) divide the sum by the total number of herds; and
@@ -161,14 +192,17 @@ The organism *Mycobacterium bovis*, the cause of the disease of bovine tuberculo
 <details><summary>Amendment history</summary>
 
 - Clause 5: substituted, on 1 July 2011, by [clause 5](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765124) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 5 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 5(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 5(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
 <a id="DLM252641"></a>
 
-#### 5A Principal measures to implement strategy
+#### 5A Principal measures to implement plan
 
-The principal measures to be taken to implement the strategy are—
+The principal measures to be taken to implement the plan are—
 
 - (a) the detection of bovine tuberculosis by testing herds and vectors for bovine tuberculosis:
 - (b) the slaughter of domestic animals suspected of being infected with bovine tuberculosis:
@@ -178,6 +212,8 @@ The principal measures to be taken to implement the strategy are—
 <details><summary>Amendment history</summary>
 
 - Clause 5A: inserted, on 30 September 2004, by [clause 5](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283074) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 5A heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 5A: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -185,46 +221,60 @@ The principal measures to be taken to implement the strategy are—
 
 #### 6 Management agency
 
-The management agency responsible for implementing the strategy is the Animal Health Board (Incorporated).
+The management agency responsible for implementing the plan is the Animal Health Board (Incorporated).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM252644"></a>
 
-#### 7 Term of strategy
+#### 7 Term of plan
 
-The strategy remains in force until 30 June 2026.
+The plan remains in force until 30 June 2026.
 
 <details><summary>Amendment history</summary>
 
 - Clause 7: substituted, on 30 September 2004, by [clause 6](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283076) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 7 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 7: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 7: amended, on 1 July 2011, by [clause 6](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765125) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 
 </details>
 
 <a id="DLM252646"></a>
 
-#### 8 Powers used to implement the strategy
+#### 8 Powers used to implement the plan
 
-(1) The powers conferred on an authorised person by [sections 106](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316077), [109](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316083), [111](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316300), [113](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316306), [114](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316307), [118](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316318), [119](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316319), [121](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321), [121A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316325), [122](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316331), [123](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316333), and [130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act may be used by an authorised person, appointed for the purposes of the strategy, to implement the strategy.
+(1) The powers conferred on an authorised person by [sections 106](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316077), [109](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316083), [111](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316300), [113](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316306), [114](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316307), [118](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316318), [119](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316319), [121](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321), [121A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316325), [122](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316331), [123](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316333), and [130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act may be used by an authorised person, appointed for the purposes of the plan, to implement the plan.
 
-(2) The powers conferred on a management agency by [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345) and [131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act may be used by the management agency to implement the strategy.
+(2) The powers conferred on a management agency by [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345) and [131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act may be used by the management agency to implement the plan.
 
-(3) The power in [section 114A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316309) of the Act may be used to implement the strategy.
+(3) The power in [section 114A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316309) of the Act may be used to implement the plan.
 
 <details><summary>Amendment history</summary>
 
+- Clause 8 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 8(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 8(1): amended, on 30 September 2004, by [clause 7](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283078) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 8(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 8(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
 <a id="DLM252648"></a>
 
-#### 9 Strategy rules
+#### 9 Plan rules
 
-[Clauses 10 to 17A](#DLM252650) contain the strategy rules.
+[Clauses 10 to 17A](#DLM252650) contain the plan rules.
 
 <details><summary>Amendment history</summary>
 
 - Clause 9: substituted, on 30 September 2004, by [clause 8](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283079) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 9 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 9: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -234,7 +284,13 @@ The strategy remains in force until 30 June 2026.
 
 (1) Every person who owns or is in charge of a herd must notify the Board or an authorised person of the place where the herd is, for the time being, kept.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM252651"></a>
 
@@ -242,7 +298,13 @@ The strategy remains in force until 30 June 2026.
 
 (1) Every person who owns or is in charge of a herd that is required to be tested for the presence or absence of bovine tuberculosis, must provide sufficient facilities and assistance for holding, handling, and restraint of the cattle or deer to enable the tests to be safely carried out and identification to be safely applied in accordance with [clause 12](#DLM252652).
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM252652"></a>
 
@@ -255,11 +317,12 @@ The strategy remains in force until 30 June 2026.
 - (a) an inspector or authorised person has given written permission for another person to do so; or
 - (b) an accredited person has given written confirmation that the animal has tested negative for bovine tuberculosis.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12: substituted, on 30 September 2004, by [clause 9](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283081) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -269,11 +332,12 @@ The strategy remains in force until 30 June 2026.
 
 (1) When directed to do so by an inspector or authorised person, the owner or person in charge of a herd must identify, in the manner directed, any member of that herd that is required to be tested.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12A: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12A(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -303,11 +367,12 @@ The strategy remains in force until 30 June 2026.
 - (b) the requirements of subclause (3) are complied with in relation to any animals that the person remains in charge of; and
 - (c) the requirements of subclause (3)(c) are complied with in relation to the animals that are transferred to the charge of another person.
 
-(6) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(6) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12B: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12B(6): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -340,11 +405,12 @@ The strategy remains in force until 30 June 2026.
 
 (2) Subclause (1)(c)(xv) does not apply if the animal is being moved directly to a place of slaughter.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12C: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12C(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -359,11 +425,12 @@ The strategy remains in force until 30 June 2026.
 - (a) 6 months from the date of receipt of the animal; or
 - (b) the period, if greater than 6 months, during which the person is in charge of the animal.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12D: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12D(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -379,11 +446,12 @@ The strategy remains in force until 30 June 2026.
 
 (2) A person who offers a cattle beast or deer for sale must make any declaration required for that animal under [clause 12B](#DLM252656) available for inspection by persons attending the place where the animal is being offered for sale.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 12E: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 12E(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -430,11 +498,12 @@ The strategy remains in force until 30 June 2026.
 - (b) a person who is being taught veterinary science at undergraduate level, when acting under the supervision of an authorised person or an accredited person; or
 - (c) a person conducting a test on any blood, serum, or tissue in an approved diagnostic laboratory.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: substituted, on 30 September 2004, by [clause 11](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283091) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 13(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -457,11 +526,12 @@ The strategy remains in force until 30 June 2026.
 
 (3) In this clause, the terms **deer slaughtering premises**, **packing house**, and **slaughterhouse** have the same meanings as in section 2(1) of the Meat Act 1981.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 14: substituted, on 30 September 2004, by [clause 12](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283093) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 14(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -485,11 +555,12 @@ The strategy remains in force until 30 June 2026.
 
 (3) In this clause, the terms **deer slaughtering premises**, **packing house**, and **slaughterhouse** have the same meanings as in section 2(1) of the Meat Act 1981.
 
-(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(4) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 14A: inserted, on 30 September 2004, by [clause 13](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283098) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 14A(4): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -502,11 +573,12 @@ The strategy remains in force until 30 June 2026.
 - (a) submit those specimens to an approved diagnostic laboratory in a manner that ensures the specimens are suitable for pathological and bacteriological investigation; and
 - (b) keep records of the specimens in a form approved by the Board.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 14B: inserted, on 30 September 2004, by [clause 13](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283098) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 14B(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -516,11 +588,12 @@ The strategy remains in force until 30 June 2026.
 
 (1) If a tissue specimen is sent to a laboratory in accordance with [clause 14](#DLM252669), [14A](#DLM252676), or [14B](#DLM252681), the laboratory must provide the Board with the results of the investigation and the name of the person who collected the sample.
 
-(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 15: substituted, on 30 September 2004, by [clause 14](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283604) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 15(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -561,11 +634,12 @@ The strategy remains in force until 30 June 2026.
 
 **slaughter** includes dressing and processing.
 
-(8) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(8) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 15A: inserted, on 1 February 2012, by [clause 7](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765101) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 15A(8): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -603,7 +677,7 @@ The strategy remains in force until 30 June 2026.
 
 (2C) The operator must provide the Board with the information that the Board specifies.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
@@ -615,6 +689,7 @@ The strategy remains in force until 30 June 2026.
 - Clause 16(2A): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 - Clause 16(2B): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 - Clause 16(2C): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 16(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -626,7 +701,13 @@ The strategy remains in force until 30 June 2026.
 
 (2) The obligation in subclause (1) does not apply if that person has reasonable grounds to believe that the Board is aware of the possible presence of bovine tuberculosis in that animal.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM252689"></a>
 
@@ -641,11 +722,12 @@ The strategy remains in force until 30 June 2026.
   - (ii) released on land that is administered under any of the Acts listed in [Schedule 1](../../../act/public/1987/65-conservation-act-1987.md#DLM107200) of the Conservation Act 1987; or
 - (b) is released by the Board for research purposes.
 
-(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+(3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 17A: inserted, on 30 September 2004, by [clause 16](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283607) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 17A(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -653,7 +735,7 @@ The strategy remains in force until 30 June 2026.
 
 #### 18 Compensation
 
-(1) Compensation under [section 86](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315785) of the Act and this strategy is payable only in respect of any head of cattle—
+(1) Compensation under [section 100I](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758108) of the Act and this plan is payable only in respect of any head of cattle—
 
 - (a) slaughtered in compliance with a direction given under the Act, after the animal has tested positive to an approved test for bovine tuberculosis:
 - (b) slaughtered, where slaughter is the only permitted or practicable option for that animal following the imposition of restrictions on the movement of its herd under [section 130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act.
@@ -669,29 +751,34 @@ whichever is the lesser.
 
 <details><summary>Amendment history</summary>
 
+- Clause 18(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 18(2)(b)(i): substituted, on 16 October 2001, by [section 165(5)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM110110) of the Dairy Industry Restructuring Act 2001 (2001 No 51).
 
 </details>
 
 <a id="DLM252693"></a>
 
-#### 19 Funding of strategies
+#### 19 Funding of plans
 
-The implementation of the strategy is to be funded by payments from the following sources:
+The implementation of the plan is to be funded by payments from the following sources:
 
-- (a) subject to [section 92](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315798) of the Act, by a levy under [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Act on all cattle beasts slaughtered where that cattle beast weighs more than 27 kilograms dressed weight:
+- (a) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under [section 100L(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act on all cattle beasts slaughtered where that cattle beast weighs more than 27 kilograms dressed weight:
 - (b) by payments made by Dairy Insight Incorporated in accordance with the funding agreement, dated 24 November 2003, between the Board and Dairy Insight Incorporated (or any agreement that replaces that agreement):
 - (c) by payments made by deer farmers in accordance with regulations made under the Act:
 - (d) by payments made by cattle farmers in accordance with regulations made under the Act:
 - (e) by payments made by the Game Industry Board (established under the Game Industry Board Regulations 1985) in accordance with the funding agreement, dated 15 December 2003, between the Board and the Game Industry Board (or any agreement that replaces that agreement):
 - (f) by a payment made at the discretion of the Crown:
 - (g) by a payment made at the discretion of each regional council:
-- (h) subject to [section 92](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315798) of the Act, by a levy under [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Act on persons within a region.
+- (h) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under [section 100L(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act on persons within a region.
 
 <details><summary>Amendment history</summary>
 
+- Clause 19 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 19: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 19(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 19(b): substituted, on 30 September 2004, by [clause 17(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 19(e): substituted, on 30 September 2004, by [clause 17(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 19(h): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -699,7 +786,7 @@ The implementation of the strategy is to be funded by payments from the followin
 
 #### 20 Application of funds
 
-The funds from the sources specified in [clause 19](#DLM252693) must be applied for the purposes of the strategy as follows:
+The funds from the sources specified in [clause 19](#DLM252693) must be applied for the purposes of the plan as follows:
 
 - (a) disease control activities relating to cattle may be funded by payments from the sources specified in [clause 19(a), (b), and (d)](#DLM252693):
 - (b) disease control activities relating to deer may be funded by payments from the sources specified in [clause 19(c) and (e)](#DLM252693):
@@ -708,6 +795,7 @@ The funds from the sources specified in [clause 19](#DLM252693) must be applied 
 
 <details><summary>Amendment history</summary>
 
+- Clause 20: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 20: amended, on 30 September 2004, by [clause 18](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283610) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 
 </details>
@@ -716,7 +804,13 @@ The funds from the sources specified in [clause 19](#DLM252693) must be applied 
 
 #### 21 Actions that may be taken by local authorities
 
-Every regional council may carry out vector control activities and may contribute funds towards the costs of vector control activities and the common costs of the strategy.
+Every regional council may carry out vector control activities and may contribute funds towards the costs of vector control activities and the common costs of the plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -728,7 +822,7 @@ Date of notification in the *Gazette*: 30 June 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 1 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -768,6 +862,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696900) (SR 2011/151)
 
