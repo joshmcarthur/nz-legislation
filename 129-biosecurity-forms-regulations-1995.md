@@ -10,9 +10,9 @@ gazetted: "1995-06-22"
 
 # Biosecurity (Forms) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/129/en/2010-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/129/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2010
+**Version as at:** 18 September 2012
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 165(x)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the Biosecurity Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -57,16 +57,16 @@ In [regulation 3](#DLM200582),—
 There are hereby prescribed—
 
 - (a) for the purposes of [section 110](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316094) of the principal Act, the form of warrant set out in the [Schedule](#DLM200586) as [form A](#DLM200587):
-- (b) for the purposes of [section 111](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316300) of the principal Act, the form of warrant set out in the [Schedule](#DLM200586) as [form B](#DLM200590):
+- (b) for the purposes of [section 111](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316300) of the principal Act, the form of warrant set out in the [Schedule](#DLM200586) as [form B](#DLM200590).
 - (c) *\[Revoked\]*
-- (d) for the purposes of [clause 5(2)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM317122) of Schedule 2 of the principal Act, the form of summons set out in the [Schedule](#DLM200586) as [form D](#DLM201102).
+- (d) *\[Revoked\]*
 - (e) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: amended, on 17 December 1998, by [regulation 2(a)](../1998/350-biosecurity-forms-amendment-regulations-1998.md#DLM264811) of the Biosecurity (Forms) Amendment Regulations 1998 (SR 1998/350).
 - Regulation 3(c): revoked, on 22 April 2010, by [regulation 4](../2010/66-biosecurity-forms-amendment-regulations-2010.md#DLM2828707) of the Biosecurity (Forms) Amendment Regulations 2010 (SR 2010/66).
-- Regulation 3(d) paragraph number: substituted, on 17 December 1998, by [regulation 2(b)](../1998/350-biosecurity-forms-amendment-regulations-1998.md#DLM264811) of the Biosecurity (Forms) Amendment Regulations 1998 (SR 1998/350).
+- Regulation 3(d): revoked, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Regulation 3(e): revoked, on 22 April 2010, by [regulation 4](../2010/66-biosecurity-forms-amendment-regulations-2010.md#DLM2828707) of the Biosecurity (Forms) Amendment Regulations 2010 (SR 2010/66).
 
 </details>
@@ -175,31 +175,11 @@ District Court Judge<br>(*or* Justice of the Peace)<br>(*or* Registrar (not bein
 
 ### D Witness summons
 
-**In the matter of**: the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)
+<details><summary>Amendment history</summary>
 
-**and**
+- Schedule form D: revoked, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
-**in the matter of**: an inquiry into the proposed \[*name of pest*\] National (*or*  Regional) Pest Management Strategy.
-
-**To**: \[*name, place of residence, occupation*\]
-
-You are required to attend at \[*place*\] on \[*date*\] at \[*time*\] am (*or* pm) and from day to day from then on until you are discharged from attendance, to give evidence relating to this inquiry.
-
-\*You are also required to bring with you and produce at the same time and place any papers, documents, records, or things in your possession or under your control that are relevant to this inquiry.
-
-Dated at: \[*place, date*\]
-
-Chairperson<br>(*or* Hearings Commissioner)
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Notes
-
-- (1) You are entitled to be paid witnesses' fees, allowances, and travelling expenses in accordance with the scales currently prescribed by regulations made under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742).
-- (2) An estimate of the allowances and travelling expenses to which you will be entitled must be paid or tendered to you either on the service of this summons or at some other reasonable time before the date on which you are required to attend.
-- (3) The address for service of the body or person holding the inquiry is \[*address*\].
+</details>
 
 <a id="DLM2223007"></a>
 
@@ -223,7 +203,7 @@ Date of notification in *Gazette*: 22 June 1995.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Forms) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 22 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Forms) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -235,7 +215,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -263,6 +243,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Biosecurity (Forms) Amendment Regulations 2010](../2010/66-biosecurity-forms-amendment-regulations-2010.md#DLM2828700) (SR 2010/66)
 
