@@ -10,9 +10,9 @@ gazetted: "1993-10-07"
 
 # Biosecurity (Small Scale Organism Management) Order 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/324/en/2009-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/324/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2009
+**Version as at:** 18 September 2012
 
 Catherine A Tizard, Governor-General
 
@@ -44,11 +44,12 @@ Pursuant to [section 100](../../../act/public/1993/95-biosecurity-act-1993.md#DL
 
 #### 2 Maximum amount prescribed
 
-The amount of $500,000 is prescribed for the purposes of [section 100(1)(c)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316044) of the Biosecurity Act 1993.
+The amount of $500,000 is prescribed for the purposes of [section 100V(2)(e)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758126) of the Biosecurity Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2: substituted, on 10 September 2009, by [clause 4](../2009/215-biosecurity-small-scale-organism-management-amendment-order-2009.md#DLM2258313) of the Biosecurity (Small Scale Organism Management) Amendment Order 2009 (SR 2009/215).
+- Clause 2: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -62,7 +63,7 @@ Date of notification in *Gazette*: 7 October 1993.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Small Scale Organism Management) Order 1993. It incorporates all the amendments to the order as at 10 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Small Scale Organism Management) Order 1993. It incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -102,5 +103,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
 [Biosecurity (Small Scale Organism Management) Amendment Order 2009](../2009/215-biosecurity-small-scale-organism-management-amendment-order-2009.md#DLM2258306) (SR 2009/215)
