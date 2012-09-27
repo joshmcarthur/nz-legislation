@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 27 September 2012
 
 **Assent:** 26 July 1989
 
@@ -5704,6 +5704,7 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 | Learning State Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| The Network for Learning Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Game Bird Habitat Trust Board |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
@@ -5722,6 +5723,7 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674103) of the Public Finance (The Network for Learning Limited) Order 2012 (SR 2012/222).
 - Schedule 4: amended, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679005) of the Public Finance (Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/250).
 - Schedule 4: amended, on 18 April 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414006) of the Public Finance (Southern Response Earthquake Services Limited) Order 2012 (SR 2012/70).
 - Schedule 4: amended, on 29 February 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104) of the Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15).
@@ -5781,23 +5783,17 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 
 see section 2
 
-<a id="DLM2753801"></a>
-
 #### 1 Title
 
 (1) This Act is the [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268).
 
 (2) In this Act, the Public Finance Act 1989 is called “the principal Act”.
 
-<a id="DLM2753802"></a>
-
 #### 2 Commencement
 
 This Act comes into force on 25 January 2005.
 
 ### Transitional provisions
-
-<a id="DLM2753806"></a>
 
 #### 32 Application of provisions relating to financial year
 
@@ -5819,8 +5815,6 @@ This Act comes into force on 25 January 2005.
 
 (4) In this section, **existing provisions of the principal Act** means the provisions of the principal Act that were in force immediately before the commencement of this Act.
 
-<a id="DLM2753807"></a>
-
 #### 33 Reporting obligations in respect of financial year
 
 (1) The reporting requirements and provisions that would have applied if this Act had not been enacted continue to apply, in respect of the financial year specified in subsection (3), to a department and an Office of Parliament, rather than the reporting requirements and provisions enacted by this Act or any other Act.
@@ -5836,8 +5830,6 @@ This Act comes into force on 25 January 2005.
 
 (5) Section 198 of the Crown Entities Act 2004 applies to an organisation named or described in Schedule 4.
 
-<a id="DLM2753808"></a>
-
 #### 34 Existing bank accounts, investments, borrowing, guarantees, and derivatives
 
 (1) This section applies to any bank account, investment, borrowing, guarantee, or derivative transaction of an organisation that is named or described in Schedule 4 of the principal Act at the date of commencement of this Act that the organisation would be restricted from acquiring, giving, or entering into under this Act.
@@ -5846,15 +5838,11 @@ This Act comes into force on 25 January 2005.
 
 (3) However, the terms of the investment, borrowing, guarantee, or derivative transaction may be amended, or any options resulting from the investment, borrowing, or derivative transaction, may be taken up, only if permitted by the Minister of Finance.
 
-<a id="DLM2753809"></a>
-
 #### 35 Regulations for transitional and savings purposes
 
 (1) The Governor-General may, by Order in Council, make regulations prescribing transitional or savings provisions relating to the coming into force of this Act.
 
 (2) Any transitional or savings provisions prescribed in regulations made under subsection (1) may be in addition to or in place of any of the provisions of sections 32 to 34.
-
-<a id="DLM2753810"></a>
 
 #### 36 References in trust deeds to section 25 of principal Act
 
@@ -5864,7 +5852,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 27 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5904,6 +5892,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Finance (The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674110) (SR 2012/222)
 
 [Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679012) (SR 2012/250)
 
