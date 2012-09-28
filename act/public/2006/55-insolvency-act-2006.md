@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 28 September 2012
 
 **Assent:** 7 November 2006
 
@@ -3946,6 +3946,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 <details><summary>Amendment history</summary>
 
+- Section 276(1): $20,340 is the maximum priority amount for the purposes of section 276(1), on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) of the Insolvency (Maximum Priority Amount) Order 2012 (SR 2012/253).
 - Section 276(1): amended, on 30 September 2009, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md) of the Insolvency (Maximum Priority Amount) Order 2009 (SR 2009/228).
 
 </details>
@@ -7333,7 +7334,7 @@ The principal Act applies to any debtor who is admitted to the no asset procedur
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7373,6 +7374,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Insolvency (Maximum Priority Amount) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) (SR 2012/253)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
