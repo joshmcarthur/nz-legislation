@@ -10,15 +10,15 @@ gazetted: "2008-07-31"
 
 # Securities Act (Venture Capital Schemes) Exemption Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/218/en/2012-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/218-securities-act-venture-capital-schemes-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/218/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2012
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -40,11 +40,17 @@ This notice comes into force on its notification in the *Gazette*.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 30 September 2017.
 
-2012-10-01
+2017-10-01
 
 [Securities Act (Venture Capital Schemes) Exemption Notice 2008](#DLM1458700)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1323116"></a>
 
@@ -57,7 +63,7 @@ This notice expires on the close of 30 September 2012.
 **code of practice** means a code of practice for the regulation of offers of specified equity securities and specified participatory securities (made under a venture capital scheme) that is—
 
 - (a) administered by a scheme administrator; and
-- (b) approved for the time being by the Commission
+- (b) approved for the time being by the FMA
 
 **eligible person** has the same meaning as in [section 5(2CC)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and, for that purpose, section 5(2CD) to (2CF) of the Act apply with all necessary modifications (subject to subclause (2))
 
@@ -69,7 +75,7 @@ This notice expires on the close of 30 September 2012.
 - (b) upon request to the scheme administrator (but subject to any reasonable fee that the scheme administrator may impose), a copy of the code of practice must promptly be sent to any person who requests a copy; and
 - (c) a copy of the code of practice must be published on an Internet site that is publicly accessible at all reasonable times
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 **scheme administrator** means a person named in the [Schedule](#DLM1458719)
 
@@ -99,11 +105,24 @@ This notice expires on the close of 30 September 2012.
 
 (3) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
 
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **code of practice** paragraph (b): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **Regulations**: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
+
 <a id="DLM1458715"></a>
 
 #### 5 Exemptions in respect of eligible persons
 
-Every scheme administrator and every specified issuer is exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)) in respect of the offer and allotment of specified equity securities or specified participatory securities to an eligible person.
+Every scheme administrator and every specified issuer is exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)) in respect of the offer and allotment of specified equity securities or specified participatory securities to an eligible person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1458716"></a>
 
@@ -118,7 +137,13 @@ The exemptions in [clause 5](#DLM1458715) are subject to the condition that, bef
 
 #### 7 Exemptions for specified equity securities
 
-Every scheme administrator and every specified issuer are exempted from [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any specified equity securities.
+Every scheme administrator and every specified issuer are exempted from [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations in respect of any specified equity securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1323138"></a>
 
@@ -151,14 +176,14 @@ Every scheme administrator and every specified issuer are exempted from [section
 
   Prospective investors are warned that the information provided about this offer may not be as comprehensive as that usually available for prospective investors to assess the nature and risk of an investment. There is no obligation to register a prospectus for this offer. \[*Name of scheme administrator*\] has reviewed the information contained in this form and considers it is neither inaccurate nor misleading, but has not necessarily undertaken any independent investigation or verification of the information and does not give a guarantee about this.
 
-  Prospective investors are further warned that neither \[*name of scheme administrator*\] nor the Securities Commission advise on the merits or risks of investments. Investment in new or expanding businesses is very speculative and carries high risks.
+  Prospective investors are further warned that neither \[*name of scheme administrator*\] nor the Financial Markets Authority advise on the merits or risks of investments. Investment in new or expanding businesses is very speculative and carries high risks.
 
   Prospective investors are strongly advised to verify all material facts and should consider seeking independent professional advice before deciding to invest.”:
 
 - (h) that no allotment of any specified equity securities is made if the date of allotment would be more than 9 months after the date of the statement of financial position or interim statement of financial position required to be given under paragraph (c) or (d), as the case may be:
 - (i) that the offer of specified equity securities is made in accordance with a code of practice for the venture capital scheme:
 - (j) that the code of practice referred to in paragraph (i) is publicly available for the period between the offer of specified equity securities and the allotment of those securities:
-- (k) that, in respect of specified equity securities offered after 31 March in a calendar year, the scheme administrator has sent to the Commission a written report on the operation of the venture capital scheme for the preceding calendar year (unless the venture capital scheme has not been in operation during that preceding calendar year):
+- (k) that, in respect of specified equity securities offered after 31 March in a calendar year, the scheme administrator has sent to the FMA a written report on the operation of the venture capital scheme for the preceding calendar year (unless the venture capital scheme has not been in operation during that preceding calendar year):
 - (l) that all advertisements distributed to the public by the specified issuer relating to the specified equity securities that are distributed before the offer is made must be distributed in accordance with [clauses 11](#DLM1323141) and [12](#DLM1323142) and the code of practice for the venture capital scheme.
 
 (2) If the specified issuer has not commenced business before the commencement of the offer under the venture capital scheme,—
@@ -176,6 +201,8 @@ Every scheme administrator and every specified issuer are exempted from [section
 <details><summary>Amendment history</summary>
 
 - Clause 8(1)(c)(ii): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Clause 8(1)(g): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 8(1)(k): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -183,7 +210,13 @@ Every scheme administrator and every specified issuer are exempted from [section
 
 #### 9 Exemptions for specified participatory securities
 
-Every scheme administrator and every specified issuer, not being a company, are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any specified participatory securities.
+Every scheme administrator and every specified issuer, not being a company, are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations in respect of any specified participatory securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1323140"></a>
 
@@ -216,14 +249,14 @@ Every scheme administrator and every specified issuer, not being a company, are 
 
   Prospective investors are warned that the information provided about this offer may not be as comprehensive as that usually available for prospective investors to assess the nature and risk of an investment. There is no obligation to register a prospectus for this offer. \[*Name of scheme administrator*\] has reviewed the information contained in this form and considers it is neither inaccurate nor misleading, but has not necessarily undertaken any independent investigation or verification of the information and does not give a guarantee about this.
 
-  Prospective investors are further warned that neither \[*name of scheme administrator*\] nor the Securities Commission advise on the merits or risks of investments. Investment in new or expanding businesses is very speculative and carries high risks.
+  Prospective investors are further warned that neither \[*name of scheme administrator*\] nor the Financial Markets Authority advise on the merits or risks of investments. Investment in new or expanding businesses is very speculative and carries high risks.
 
   Prospective investors are strongly advised to verify all material facts and should consider seeking independent professional advice before deciding to invest.”:
 
 - (h) that no allotment of any specified participatory securities is made if the date of allotment would be more than 9 months after the date of the statement of financial position or interim statement of financial position required to be given under paragraph (c) or (d), as the case may be:
 - (i) that the offer of specified participatory securities is made in accordance with a code of practice for the venture capital scheme:
 - (j) that the code of practice referred to in paragraph (i) is publicly available for the period between the offer of the specified participatory securities and the allotment of those securities:
-- (k) that, in respect of specified participatory securities offered after 31 March in a calendar year, the scheme administrator has sent to the Commission a written report on the operation of the venture capital scheme for the preceding calendar year (unless the venture capital scheme has not been in operation during that preceding calendar year):
+- (k) that, in respect of specified participatory securities offered after 31 March in a calendar year, the scheme administrator has sent to the FMA a written report on the operation of the venture capital scheme for the preceding calendar year (unless the venture capital scheme has not been in operation during that preceding calendar year):
 - (l) that all advertisements distributed to the public by the specified issuer relating to the specified participatory securities that are distributed before the offer is made must be distributed in accordance with [clauses 11](#DLM1323141) and [12](#DLM1323142) and the code of practice for the venture capital scheme.
 
 (2) If the participatory scheme has not commenced before the commencement of the offer under the venture capital scheme,—
@@ -244,6 +277,8 @@ Every scheme administrator and every specified issuer, not being a company, are 
 <details><summary>Amendment history</summary>
 
 - Clause 10(1)(c)(ii): amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Clause 10(1)(g): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 10(1)(k): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -251,13 +286,19 @@ Every scheme administrator and every specified issuer, not being a company, are 
 
 #### 11 Exemptions for equity securities and participatory securities
 
-Every specified issuer and every scheme administrator are exempted from [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and (3) of the Act and [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of the distribution of any document that contains all of the following:
+Every specified issuer and every scheme administrator are exempted from [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and (3) of the Act and [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations in respect of the distribution of any document that contains all of the following:
 
 - (a) a statement to the effect that a person or business entity is considering making an offer of securities to the public through a venture capital scheme and is seeking preliminary indications of interest from the public in subscribing for the securities:
 - (b) a statement to the effect that no money is currently being sought and that no applications for securities will be accepted or money received unless the subscriber has received a formal offer document completed and issued in accordance with a code of practice in respect of the venture capital scheme:
 - (c) a request that indications of interest be forwarded in writing to the scheme administrator:
 - (d) the name and contact details of the scheme administrator:
 - (e) a statement to the effect that no indication of interest will involve an obligation or commitment of any kind.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1323142"></a>
 
@@ -305,24 +346,11 @@ Canterbury Development Corporation
 
 EDANZ - The Economic Development Association of New Zealand Incorporated
 
-Enterprise Northland Trust (established by Deed of Trust dated 14 December 1998)
-
-Manukau Enterprise and Employment Trust
-
-Marlborough Regional Development Holdings Limited
-
 Powerhouse Ventures Limited
-
-Priority One - Western Bay of Plenty Incorporated
-
-Venture Southland (constituted on 9 June 2001 by Heads of Agreement between Invercargill City Council, Southland District Council, and Gore District Council)
-
-Waitakere Enterprise Trust Board
-
-Wanganui Incorporated
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 - Schedule: amended, on 15 June 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md) of the Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012 (SR 2012/146).
 
 </details>
@@ -341,7 +369,8 @@ C A N Beyer,<br>Member.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md)
+- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+- **[Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md)**
 
 This notice comes into force on its notification in the *Gazette* and expires on 30 September 2012. It replaces the [Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Notice 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) (the **former notice**).
 
@@ -366,7 +395,8 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-[Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md)
+- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+- **[Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md)**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -376,7 +406,7 @@ Date of notification in *Gazette*: 31 July 2008.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Venture Capital Schemes) Exemption Notice 2008. The reprint incorporates all the amendments to the notice as at 15 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Venture Capital Schemes) Exemption Notice 2008. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -416,6 +446,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
 
 [Securities Act (Venture Capital Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/146-securities-act-venture-capital-schemes-exemption-amendment-notice-2012.md) (SR 2012/146)
 
