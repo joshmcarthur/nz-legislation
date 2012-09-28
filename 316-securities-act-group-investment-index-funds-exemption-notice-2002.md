@@ -10,15 +10,15 @@ gazetted: "2002-09-30"
 
 # Securities Act (Group Investment Index Funds) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/316/en/2010-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/316-securities-act-group-investment-index-funds-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/316/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2010
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -40,15 +40,15 @@ This notice comes into force on 1 October 2002.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 30 September 2017.
 
-2012-10-01
+2017-10-01
 
 [Securities Act (Group Investment Index Funds) Exemption Notice 2002](#DLM162822)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: amended, on 28 September 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007 (SR 2007/301).
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -77,9 +77,9 @@ This notice expires on the close of 30 September 2012.
   - (i) is fully, or predominantly, automated; and
   - (ii) involves no discretion on the part of the persons referred to in [clause 5](#DLM162847)
 
-**NZX** means New Zealand Exchange Limited
+**NZX** means NZX Limited
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 **settlement system** means a settlement system that is declared to be a designated settlement system under [section 156N](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989
 
@@ -102,6 +102,8 @@ This notice expires on the close of 30 September 2012.
 - Clause 4(1) **fund**: substituted, on 3 September 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010 (SR 2010/301).
 - Clause 4(1) **lend**: inserted, on 3 September 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010 (SR 2010/301).
 - Clause 4(1) **NZX**: inserted, on 11 June 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/172-securities-act-group-investment-index-funds-exemption-amendment-notice-2004.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2004 (SR 2004/172).
+- Clause 4(1) **NZX**: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **Regulations**: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 - Clause 4(1) **settlement system**: inserted, on 3 September 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010 (SR 2010/301).
 
 </details>
@@ -114,22 +116,42 @@ Every trustee and manager in relation to a fund and every person acting on behal
 
 - (a) [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act; and
 - (b) [37A(1A)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act; and
-- (c) [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations; and
-- (d) [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations.
+- (c) [regulation 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations; and
+- (d) [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(c): replaced, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 5(d): replaced, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM162848"></a>
 
-#### 5A Exemption from regulation 23 of Regulations
+#### 5A Exemption from regulation 39 of Regulations
 
-(1) The trustee and manager and every person acting on behalf of either or both of them in respect of any fund for which NZX or any wholly-owned subsidiary of NZX is the manager are exempted from [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any specified participatory securities that are interests in that fund.
+(1) The trustee and manager and every person acting on behalf of either or both of them in respect of any fund for which NZX or any wholly-owned subsidiary of NZX is the manager are exempted from [regulation 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations in respect of any specified participatory securities that are interests in that fund.
 
-(2) The exemption in subclause (1) is subject to the condition that the registered prospectus or any advertisement relating to the specified participatory securities includes the following statement:
+(2) The exemption in subclause (1) is subject to the condition that the registered prospectus or any advertisement relating to the specified participatory securities must either—
 
-Units in the \[*name of fund*\] have been accepted for quotation by New Zealand Exchange Limited and will be quoted upon completion of allotment procedures.
+- (a) contain a statement about listing the securities or an application that is approved by the Special Division; or
+- (b) contain no statement nor otherwise imply that—
+  - (i) the securities are or will be listed on a securities market; or
+  - (ii) an application has been or will be made.
+
+(3) In subclause (2),—
+
+**application** means an application to list the specified participatory securities on a securities market
+
+**Special Division** means the division of the NZ Markets Disciplinary Tribunal known by that name that is constituted under rule 3.2.1 of the NZ Markets Disciplinary Tribunal Rules.
 
 <details><summary>Amendment history</summary>
 
 - Clause 5A: substituted, on 11 June 2004, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/172-securities-act-group-investment-index-funds-exemption-amendment-notice-2004.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2004 (SR 2004/172).
+- Clause 5A heading: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 5A(1): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 5A(2): replaced, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 5A(3): inserted, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -165,20 +187,22 @@ The exemption granted by [clause 5(b)](#DLM162847) is subject to the condition t
 
 <a id="DLM162853"></a>
 
-#### 8 Matters specified in Schedule 3A of Regulations
+#### 8 Matters specified in Schedule 4 of Regulations
 
-(1) The exemption granted by [clause 5(c)](#DLM162847) is subject to the condition that the registered prospectus contains all of the information, statements, certificates, and other matters specified in [Schedule 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations that are applicable as though—
+(1) The exemption granted by [clause 5(c)](#DLM162847) is subject to the condition that the registered prospectus contains all of the information, statements, certificates, and other matters specified in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations that are applicable as though—
 
 - (a) a reference to a unit is a reference to an interest in a fund; and
 - (b) a reference to a unit trust is a reference to a fund; and
 - (c) a reference to a unit trust holder is a reference to a holder of an interest in a fund; and
 - (d) a reference to a unit trustee is a reference to the trustee.
 
-(2) However, the registered prospectus does not have to contain the information specified in [clause 6(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 3A of the Regulations to the extent that the provision requires financial statements to distinguish between realised and unrealised net gains or losses on investments.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Clause 8(2): added, on 30 July 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/224-securities-act-group-investment-index-funds-exemption-amendment-notice-no-2-2004.md) of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice (No 2) 2004 (SR 2004/224).
+- Clause 8 heading: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 8(1): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 8(2): revoked, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -286,14 +310,17 @@ The terms relating to the use or distribution of any profits of the fund.
 
 </details>
 
-- AMP Investments' Tracker Fund, Group Investment Fund number 98 established by New Zealand Guardian Trust Company Limited
-- AMP Investments' World Index Fund, Group Investment Fund number 97 established by New Zealand Guardian Trust Company Limited
-- NZGT 30 Fund, Group Investment Fund number 59 established by New Zealand Guardian Trust Company Limited
 - NZX 10 Fund, Group Investment Fund number 2291 established by New Zealand Guardian Trust Company Limited
 - NZX 50 Portfolio Index Fund, Group Investment Fund number 2293 established by New Zealand Guardian Trust Company Limited
 - NZX Australian 20 Leaders Index Fund, Group Investment Fund number 41 established by Trustees Executors Limited
 - NZX Australian MidCap Index Fund, Group Investment Fund number 2292 established by New Zealand Guardian Trust Company Limited
 - NZX MidCap Index Fund, Group Investment Fund number 80 established by Trustees Executors Limited
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 Dated at Wellington this 27th day of September 2002.
 
@@ -311,7 +338,7 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Group Investment Index Funds) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 3 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Group Investment Index Funds) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -352,10 +379,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
+
 [Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2010.md) (SR 2010/301)
 
 [Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) (SR 2007/301)
-
-[Securities Act (Group Investment Index Funds) Exemption Amendment Notice (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/224-securities-act-group-investment-index-funds-exemption-amendment-notice-no-2-2004.md) (SR 2004/224).
 
 [Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/172-securities-act-group-investment-index-funds-exemption-amendment-notice-2004.md) (SR 2004/172)
