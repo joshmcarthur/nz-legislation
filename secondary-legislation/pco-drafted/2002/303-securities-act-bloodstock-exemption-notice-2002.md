@@ -10,15 +10,15 @@ gazetted: "2002-09-19"
 
 # Securities Act (Bloodstock) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/303-securities-act-bloodstock-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/303-securities-act-bloodstock-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/303-securities-act-bloodstock-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/303/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/303-securities-act-bloodstock-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/303-securities-act-bloodstock-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/303-securities-act-bloodstock-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/303/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -40,15 +40,15 @@ This notice comes into force on 1 October 2002.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 30 September 2017.
 
-2012-10-01
+2017-10-01
 
 [Securities Act (Bloodstock) Exemption Notice 2002](#DLM160688)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: amended, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -60,10 +60,10 @@ This notice expires on the close of 30 September 2012.
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**approved code of practice** means a code of practice for the regulation of offers of equity securities or specified participatory securities to the public for subscription that is—
+**bloodstock code of practice** means a code of practice for the regulation of offers of equity securities or specified participatory securities to the public for subscription that is—
 
 - (a) administered by a designated association; and
-- (b) approved by the Securities Commission
+- (b) approved for the time being by the FMA
 
 **designated association** means—
 
@@ -77,16 +77,16 @@ This notice expires on the close of 30 September 2012.
   - (ii) the New Zealand Rules of Harness Racing of Harness Racing New Zealand Incorporated; or
 - (b) recorded on a Foaling Return, Stud Book Certificate, Certificate of Export, or equivalent document and deposited with New Zealand Thoroughbred Racing Incorporated or Harness Racing New Zealand Incorporated
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 **specified issuer** means,—
 
 - (a) in relation to an offer of equity securities, any company—
-  - (i) that is bound by the rules of a designated association to comply with an approved code of practice relating to the making of offers of equity securities to the public for subscription; and
+  - (i) that is bound by the rules of a designated association to comply with a bloodstock code of practice relating to the making of offers of equity securities to the public for subscription; and
   - (ii) the business of which consists of—
     - (A) the ownership of any registered horse or horses or any interest or interests in a registered horse or horses that is or are used, or intended to be used, for the purpose of breeding or racing; or
     - (B) the ownership of any registered horse or horses or any interest or interests in a registered horse or horses that is or are used, or intended to be used, for the purpose of breeding or racing and any progeny of that horse or horses or any interest or interests in that progeny, being progeny that is eligible to be, but is not, registered:
-- (b) in relation to an offer of specified participatory securities, any person who is bound by the rules of a designated association to comply with an approved code of practice relating to the making of offers of specified participatory securities to the public for subscription
+- (b) in relation to an offer of specified participatory securities, any person who is bound by the rules of a designated association to comply with a bloodstock code of practice relating to the making of offers of specified participatory securities to the public for subscription
 
 **specified participatory security** means a participatory security relating exclusively to—
 
@@ -94,6 +94,16 @@ This notice expires on the close of 30 September 2012.
 - (b) any scheme in respect of the ownership of any registered horse or horses or any interest or interests in a registered horse or horses that is or are used, or intended to be used, for the purpose of breeding or racing and any progeny of that horse or horses or any interest or interests in that progeny, being progeny that is eligible to be, but is not, registered.
 
 (2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **approved code of practice**: revoked, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **bloodstock code of practice**: inserted, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **Regulations**: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **specified issuer** paragraph (a)(i): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **specified issuer** paragraph (b): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM161410"></a>
 
@@ -127,7 +137,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Bloodstock) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 21 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Bloodstock) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -168,4 +178,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
