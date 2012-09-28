@@ -10,9 +10,9 @@ gazetted: "2009-01-22"
 
 # Financial Reporting Act (Overseas Issuers) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/2/en/2011-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/2/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2011
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -40,11 +40,19 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 31 March 2013.
 
-2012-10-01
+2013-04-01
 
 [Financial Reporting Act (Overseas Issuers) Exemption Notice 2009](#DLM1799000)
+
+This will now expire on the close of 31 March 2013.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md) of the Financial Reporting Act (Extension of Term) Exemption Notice 2012 (SR 2012/296).
+
+</details>
 
 <a id="DLM1700056"></a>
 
@@ -182,6 +190,7 @@ K Dunstan,<br>Member.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **[Financial Reporting Act (Extension of Term) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md)**
 - **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/106-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2011.md)**
 - **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/386-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-3-2010.md)**
 - **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/248-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-2-2010.md)**
@@ -207,6 +216,7 @@ The Securities Commission considers it is appropriate to revoke the [Financial R
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **[Financial Reporting Act (Extension of Term) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md)**
 - **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/106-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2011.md)**
 - **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/386-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-3-2010.md)**
 - **[Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/248-financial-reporting-act-overseas-issuers-exemption-amendment-notice-no-2-2010.md)**
@@ -221,7 +231,7 @@ Date of notification in *Gazette*: 22 January 2009.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act (Overseas Issuers) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 22 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act (Overseas Issuers) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -261,6 +271,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Act (Extension of Term) Exemption Notice 2012 (SR 2012/296): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/296-financial-reporting-act-extension-of-term-exemption-notice-2012.md)
 
 [Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/106-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2011.md) (SR 2011/106)
 
