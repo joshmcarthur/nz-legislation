@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 28 September 2012
 
 **Assent:** 28 September 1993
 
@@ -13758,7 +13758,7 @@ A liquidator of a company has power to—
 
 #### 3 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $18,700 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $20,340 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
@@ -13780,7 +13780,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 3(1): amended, on 30 September 2009, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md) of the Companies (Maximum Priority Amount) Order 2009 (SR 2009/227).
+- Schedule 7 clause 3(1): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md) of the Companies (Maximum Priority Amount) Order 2012 (SR 2012/252).
 
 </details>
 
@@ -14054,7 +14054,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14095,6 +14095,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Companies (Maximum Priority Amount) Order 2012 (SR 2012/252): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md)
+
 Takeovers Amendment Act 2012 (2012 No 68): [section 10](../2012/68-takeovers-amendment-act-2012.md#DLM4444824)
 
 [Companies Amendment Act (No 2) 2012](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443900) (2012 No 60)
@@ -14124,8 +14126,6 @@ Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://gith
 Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 16–19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067)
-
-Companies (Maximum Priority Amount) Order 2009 (SR 2009/227): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md)
 
 [Companies (Minority Buy-out Rights) Amendment Act 2008](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036513) (2008 No 69)
 
