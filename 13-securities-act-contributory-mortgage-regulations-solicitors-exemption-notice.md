@@ -10,15 +10,15 @@ gazetted: "1996-02-15"
 
 # Securities Act (Contributory Mortgage) Regulations (Solicitors) Exemption Notice 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/13-securities-act-contributory-mortgage-regulations-solicitors-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/13-securities-act-contributory-mortgage-regulations-solicitors-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/13-securities-act-contributory-mortgage-regulations-solicitors-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/13/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/13-securities-act-contributory-mortgage-regulations-solicitors-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/13-securities-act-contributory-mortgage-regulations-solicitors-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/13-securities-act-contributory-mortgage-regulations-solicitors-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/13/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -36,15 +36,16 @@ Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 #### 1A Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 30 June 2013.
 
-2012-10-01
+2013-07-01
 
 [Securities Act (Contributory Mortgage) Regulations (Solicitors) Exemption Notice 1996](#DLM208409)
 
 <details><summary>Amendment history</summary>
 
 - Clause 1A: inserted, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+- Clause 1A: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -58,9 +59,15 @@ This notice expires on the close of 30 September 2012.
 
 **the Regulations** means the [Securities Act (Contributory Mortgage) Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md)
 
-**solicitor** means a person enrolled as a barrister and solicitor of the High Court under or by virtue of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) and practising as a solicitor, whether or not that person also practises as a barrister.
+**solicitor** means a person enrolled as a barrister and solicitor of the High Court under or by virtue of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) and practising as a solicitor, whether or not that person also practises as a barrister.
 
 (2) Any term or expression that is not defined in this notice, but that is defined in the Act or the Regulations, has the meaning given to it by the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1) **solicitor**: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM208421"></a>
 
@@ -68,10 +75,16 @@ This notice expires on the close of 30 September 2012.
 
 (1) Subject to subclause (2), every solicitor is exempted from compliance with the provisions of the Regulations in respect of any thing done or omitted to be done in his or her capacity as a solicitor.
 
-(2) The exemption granted by subclause (1) is subject to the condition that there are in force rules made by the Council of the New Zealand Law Society under—
+(2) The exemption is subject to the condition that there are in force—
 
-- (a) [section 17(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 regulating the keeping of trust accounts by solicitors; and
-- (b) [section 17(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of that Act regulating the formation, operation, management, and liquidation of solicitors’ nominee companies for the investment of money in contributory mortgages or other securities on behalf of clients.
+- (a) regulations made under [section 115](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366145) of the Lawyers and Conveyancers Act 2006 (relating to trust accounts); and
+- (b) rules made under [section 96](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366124) of that Act (practice rules in relation to nominee companies).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(2): replaced, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM208422"></a>
 
@@ -95,7 +108,7 @@ Date of notification in *Gazette*: 15 February 1996.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Contributory Mortgage) Regulations (Solicitors) Exemption Notice 1996. It incorporates all the amendments to the notice as at 21 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Contributory Mortgage) Regulations (Solicitors) Exemption Notice 1996. It incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -135,5 +148,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
 
 Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
