@@ -10,15 +10,15 @@ gazetted: "2003-03-27"
 
 # Securities Act (Charitable and Religious Purposes) Exemption Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/66-securities-act-charitable-and-religious-purposes-exemption-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/66-securities-act-charitable-and-religious-purposes-exemption-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/66-securities-act-charitable-and-religious-purposes-exemption-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/66/en/2009-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/66-securities-act-charitable-and-religious-purposes-exemption-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/66-securities-act-charitable-and-religious-purposes-exemption-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/66-securities-act-charitable-and-religious-purposes-exemption-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/66/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2009
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -40,15 +40,15 @@ This notice comes into force on 1 April 2003.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 November 2012.
+This notice expires on the close of 30 November 2013.
 
-2012-12-01
+2013-12-01
 
 [Securities Act (Charitable and Religious Purposes) Exemption Notice 2003](#DLM187720)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: amended, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -65,10 +65,10 @@ This notice expires on the close of 30 November 2012.
 **excluded security** means a debt security that—
 
 - (a) is exempted under [section 5(1) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act; or
-- (b) is exempted from the application of [sections 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act by virtue of an exemption notice given under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act (other than this notice or any corresponding previous notice); or
+- (b) is exempted from the application of [sections 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act by virtue of an exemption notice granted under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act (other than this notice or any corresponding previous notice); or
 - (c) has not been offered in an offer of securities to the public
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 **religious organisation** means a charitable organisation that exists for religious purposes, whether or not it also exists for other purposes
 
@@ -91,6 +91,8 @@ This notice expires on the close of 30 November 2012.
 <details><summary>Amendment history</summary>
 
 - Clause 4(1) **charitable organisation**: substituted, on 23 May 2003, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/109-securities-act-charitable-and-religious-purposes-exemption-amendment-notice-2003.md) of the Securities Act (Charitable and Religious Purposes) Exemption Amendment Notice 2003 (SR 2003/109).
+- Clause 4(1) **excluded security** paragraph (b): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 4(1) **Regulations**: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 - Clause 4(1) **school board of trustees**: added, on 13 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/94-securities-act-charitable-and-religious-purposes-exemption-amendment-notice-2007.md) of the Securities Act (Charitable and Religious Purposes) Exemption Amendment Notice 2007 (SR 2007/94).
 
 </details>
@@ -99,13 +101,14 @@ This notice expires on the close of 30 November 2012.
 
 #### 5 Exemption for debt securities
 
-(1) Subject to subclause (2), every charitable organisation and every person acting on its behalf are exempted from [sections 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any debt securities.
+(1) Subject to subclause (2), every charitable organisation and every person acting on its behalf are exempted from [sections 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations in respect of any debt securities.
 
 (2) The exemption in subclause (1) from [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act does not apply in respect of an issuer that offers debt securities for allotment to school boards of trustees on the basis of an approval granted by the Ministers of Education and Finance under the [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329630) that is conditional upon the charitable organisation complying with section 33(2) of the Act or otherwise having a trust deed and trustee under the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 5: substituted, on 13 April 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/94-securities-act-charitable-and-religious-purposes-exemption-amendment-notice-2007.md) of the Securities Act (Charitable and Religious Purposes) Exemption Amendment Notice 2007 (SR 2007/94).
+- Clause 5(1): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -123,7 +126,7 @@ The exemption in [clause 5](#DLM187744) is subject, in the case of debt securiti
 
 - (a) every subscriber for the security must receive, before subscribing for the security, an information document relating to the security that contains the information set out in [clause 8](#DLM187748); and
 - (b) at the time of the offer of those debt securities, the aggregate amount of the principal sums owing under outstanding debt securities (not being excluded securities or debt securities issued by a religious organisation exclusively for religious purposes) allotted by that organisation, and by any associated person of that organisation, must not exceed $2,000,000; and
-- (c) in the case of all issuers other than those named in the Schedule, no allotment of the debt securities is made if the aggregate amount of the principal sums that would be owing under outstanding debt securities (not being excluded securities or debt securities issued by a religious organisation exclusively for religious purposes) allotted by that organisation, and by any associated person of that organisation, during the 12-month period ending immediately after the proposed allotment would exceed $500,000.
+- (c) in the case of all issuers other than those named in the [Schedule](#DLM187753), no allotment of the debt securities is made if the aggregate amount of the principal sums that would be owing under outstanding debt securities (not being excluded securities or debt securities issued by a religious organisation exclusively for religious purposes) allotted by that organisation, and by any associated person of that organisation, during the 12-month period ending immediately after the proposed allotment would exceed $500,000.
 
 <a id="DLM187748"></a>
 
@@ -135,25 +138,32 @@ The information document referred to in [clauses 6](#DLM187746) and [7](#DLM1877
 
   “**Important Notice**
 
-  Prospective investors are advised that \[*name of specified body*\], in making this offer of securities, is not subject to the normal requirements to have a registered prospectus and an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md). This is because the Securities Commission has granted a general exemption from those requirements to all charitable organisations. The Securities Commission has not examined or approved this particular offer.
+  Prospective investors are advised that \[*name of specified body*\], in making this offer of securities, is not subject to the normal requirements to have a registered prospectus and an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md). This is because a general exemption from those requirements has been granted to all charitable organisations. The Financial Markets Authority has not examined or approved this particular offer.
 
   Accordingly, the risks associated with this investment may not be as fully disclosed in this document as they would be in an investment statement and registered prospectus.
 
-  The Securities Commission granted the general exemption on the basis that prospective investors in charitable organisations are not necessarily seeking a commercial return, but instead wish to support the \[*charitable/religious*\] purposes of the charitable organisation. The particular \[*charitable/religious*\] purposes of \[*name of specified body*\] are discussed in this document.
+  The general exemption was granted on the basis that prospective investors in charitable organisations are not necessarily seeking a commercial return, but instead wish to support the \[*charitable/religious*\] purposes of the charitable organisation. The particular \[*charitable/religious*\] purposes of \[*name of specified body*\] are discussed in this document.
 
   If the return sought is important to you, you should consider seeking investment advice.”; and
 
-- (b) the information required by [clauses 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 3D of the Regulations; and
+- (b) the information required by [clauses 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md),[9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of Schedule 13 of the Regulations; and
 - (c) a description of the charitable or religious purposes for which the money paid by subscribers will be used; and
 - (d) the terms and conditions of the offer of the security; and
 - (e) any other information that is material to the offer of the security; and
 - (f) a statement that it is a term of the offer of the debt securities that, on the request of the offeree, the charitable organisation must send, or cause to be sent, without fee and within 5 working days of receiving the request, to that offeree a copy of the most recent audited financial statements of the organisation that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
 
+<details><summary>Amendment history</summary>
+
+- Clause 8(a): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+- Clause 8(b): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
+
 <a id="DLM187749"></a>
 
 #### 9 Exemption for participatory securities
 
-(1) Every charitable organisation and every person acting on its behalf are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of any participatory securities of which that organisation is the issuer if, by the terms of the constitution, rules, or other document or instrument constituting or defining the constitution of that organisation or scheme, or governing the conduct of its affairs,—
+(1) Every charitable organisation and every person acting on its behalf are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations in respect of any participatory securities of which that organisation is the issuer if, by the terms of the constitution, rules, or other document or instrument constituting or defining the constitution of that organisation or scheme, or governing the conduct of its affairs,—
 
 - (a) the holders of those securities do not have any interest or right to participate in any capital, assets, earnings, royalties, or other property of that organisation or scheme other than the rights listed in subclause (2); and
 - (b) the liability of the holders of those securities to make any payments to, or on behalf of, that organisation or scheme is limited to the amount of the fees or subscriptions that may be approved by a majority of the holders of participatory securities of that organisation or scheme in general meeting.
@@ -163,6 +173,12 @@ The information document referred to in [clauses 6](#DLM187746) and [7](#DLM1877
 - (a) a right to share pro rata with all other holders of participatory securities in a distribution of any capital, assets, earnings, royalties, or other property of that organisation or scheme on a liquidation or winding up of that organisation:
 - (b) a right to use or enjoy any assets or other property of that organisation or scheme:
 - (c) a right to vote at any meeting of the holders of participatory securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(1): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM187750"></a>
 
@@ -219,9 +235,9 @@ Date of notification in *Gazette*: 27 March 2003.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Charitable and Religious Purposes) Exemption Notice 2003. The reprint incorporates all the amendments to the notice as at 19 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Charitable and Religious Purposes) Exemption Notice 2003. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -259,6 +275,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
 
 [Securities Act (Charitable and Religious Purposes) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/171-securities-act-charitable-and-religious-purposes-exemption-amendment-notice-2009.md) (SR 2009/171)
 
