@@ -10,15 +10,15 @@ gazetted: "2007-12-06"
 
 # Securities Act (Real Property Developments) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/378/en/2007-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/378/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2007
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Act (Real Property Developments) Exemption Notice 2007 is administered by the Securities Commission.
+This Act is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -40,11 +40,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 31 March 2013.
 
-2012-10-01
+2013-04-01
 
 [Securities Act (Real Property Developments) Exemption Notice 2007](#DLM1061396)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1061403"></a>
 
@@ -275,6 +281,10 @@ C A N Beyer,<br>Member.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+
 This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 30 September 2012, replaces the [Securities Act (Residential Property Developments) Exemption Notice 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/105-securities-act-residential-property-developments-exemption-notice-1999.md) (the **1999 notice**).
 
 This notice applies to participatory securities in the form of membership of an incorporated society, or a shareholding in a company, that owns, leases, licenses, maintains, administers, or operates communal facilities in a real property development.
@@ -293,6 +303,10 @@ The Securities Commission (the **Commission**) considers that it is appropriate 
 - this notice expands on the scope of the 1999 notice in that it accommodates certain arrangements for holding communal facilities not included under the 1999 notice and allows a wider range of communal facilities to be included. The Commission is of the view that the policy of this notice is consistent with the policy underlying the 1999 notice, but provides for greater flexibility:
 - the Commission has considered a number of individual exemption applications concerning property developments that are similar in purpose to those covered by the 1999 notice, but for which the arrangements for holding communal facilities or the nature of the communal facilities did not, for various reasons, fit within the terms of the 1999 notice. The exemptions provided and conditions imposed by this notice are generally consistent with these individual exemption notices.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 December 2007.
@@ -301,9 +315,9 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Real Property Developments) Exemption Notice 2007. The reprint incorporates all the amendments to the Securities Act (Real Property Developments) Exemption Notice 2007 as at 7 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Real Property Developments) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -313,7 +327,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -341,3 +355,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
