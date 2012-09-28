@@ -10,15 +10,15 @@ gazetted: "2002-09-30"
 
 # Securities Act (Building Societies) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/319-securities-act-building-societies-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/319-securities-act-building-societies-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/319-securities-act-building-societies-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/319/en/2010-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/319-securities-act-building-societies-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/319-securities-act-building-societies-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/319-securities-act-building-societies-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/319/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2010
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -40,15 +40,15 @@ This notice comes into force on 1 October 2002.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2012.
+This notice expires on the close of 31 March 2013.
 
-2012-10-01
+2013-04-01
 
 [Securities Act (Building Societies) Exemption Notice 2002](#DLM163346)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: amended, on 21 September 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) of the Securities Act (Building Societies) Exemption Amendment Notice 2007 (SR 2007/279).
+- Clause 3: amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -301,7 +301,7 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Building Societies) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 29 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Building Societies) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -341,6 +341,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
 
 [Securities Act (Building Societies) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/389-securities-act-building-societies-exemption-amendment-notice-2010.md) (SR 2010/389)
 
