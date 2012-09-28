@@ -10,15 +10,15 @@ gazetted: "2009-03-23"
 
 # Securities Act (Short Form Prospectus) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/50/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/50-securities-act-short-form-prospectus-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/50/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2012
+**Version as at:** 28 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -42,7 +42,7 @@ This notice comes into force on its notification in the *Gazette*.
 
 (1) [Clauses 5 to 10](#DLM1914324) and [11(1)](#DLM1914330) expire on the close of 31 December 2011.
 
-(2) The rest of this notice expires on 30 September 2012.
+(2) The rest of this notice expires on 30 September 2017.
 
 2012-01-01
 
@@ -50,13 +50,14 @@ This notice comes into force on its notification in the *Gazette*.
 
 Clauses 5 to 10 and 11(1)
 
-2012-09-30
+2017-09-30
 
 [Securities Act (Short Form Prospectus) Exemption Notice 2009](#DLM1914300)
 
 <details><summary>Amendment history</summary>
 
 - Clause 3: substituted, on 11 December 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) of the Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009 (SR 2009/382).
+- Clause 3(2): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -68,31 +69,15 @@ Clauses 5 to 10 and 11(1)
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**convertible securities** has the same meaning as in [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations
-
-**effective date** means, in relation to a borrowing group or an issuing group, the most recent balance date of the group or, if the issuer has been in existence for less than a year, its first balance date or any stated date that is not more than 4 months before the specified date
-
-**existing security holders** means,—
-
-- (a) in the case of an offer of debt securities, persons who, at the time when the offer is made, already hold equity securities, convertible securities, or debt securities of the issuer:
-- (b) in the case of an offer of equity securities or convertible securities, either or both of the following:
-  - (i) persons who, at the time when the offer is made, are holders of equity securities or convertible securities of the issuer (whether or not the offer is renounceable in favour of any other person); or
-  - (ii) persons in whose favour an offer to which subparagraph (i) applies has been renounced
-
-**group financial statements** has the same meaning as in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
-**NZ IAS 34** means the financial reporting standard known as the New Zealand Equivalent to International Accounting Standard 34 (Interim Financial Reporting) that has been approved under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
-
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
-
-**relevant financial statements** means,—
-
-- (a) in the case of an offer of debt securities, audited group financial statements of the borrowing group as at the effective date, and for the accounting period ending with the effective date, that comply with generally accepted accounting practice:
-- (b) in the case of an offer of equity securities, audited group financial statements of the issuing group as at the effective date, and for the accounting period ending with the effective date, that comply with generally accepted accounting practice:
-- (c) in the case of an offer of convertible securities guaranteed by guaranteeing subsidiaries of the issuer, both the audited group financial statements of the group comprising the issuer and all of its subsidiaries, and the group financial statements of the borrowing group, as at the effective date, and for the accounting period ending with the effective date, that comply with generally accepted accounting practice:
-- (d) in the case of an offer of other convertible securities, audited group financial statements of the group comprising the issuer and all of its subsidiaries as at the effective date, and for the accounting period ending with the effective date, that comply with generally accepted accounting practice.
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md).
 
 (2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1): replaced, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
+
+</details>
 
 <a id="DLM1914324"></a>
 
@@ -172,13 +157,14 @@ Clauses 5 to 10 and 11(1)
 
 (1) *\[Expired\]*
 
-(2) Every issuer and every person acting on its behalf are exempted from [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any registered prospectus issued under [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 that is distributed by or on behalf of that issuer.
+(2) Every issuer and every person acting on its behalf are exempted from [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any registered prospectus issued under [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations that is distributed by or on behalf of that issuer.
 
 <details><summary>Amendment history</summary>
 
 - Clause 11 heading: amended, on 11 December 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) of the Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009 (SR 2009/382).
 - Clause 11(1): expired, on 1 January 2012, by [clause 3(1)](#DLM1914306).
 - Clause 11(2): added, on 11 December 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) of the Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009 (SR 2009/382).
+- Clause 11(2): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md) of the Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294).
 
 </details>
 
@@ -206,6 +192,7 @@ J Diplock,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
 - **Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009.**
 
 This notice, which comes into force on its notification in the *Gazette*, replaces with amendments the [Securities Act (Short Form Prospectus) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/301-securities-act-short-form-prospectus-exemption-notice-2002.md) (the **2002 notice**). The new exemption notice retains the existing exemptions in the 2002 notice on the existing conditions. The principal differences between the 2002 notice and the new exemption notice are as follows:
@@ -223,6 +210,7 @@ The Securities Commission considers that it is appropriate to replace with amend
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
 - **Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009.**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -233,9 +221,9 @@ Date of notification in *Gazette*: 23 March 2009.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Short Form Prospectus) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 1 January 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Short Form Prospectus) Exemption Notice 2009. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -274,6 +262,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) (SR 2009/382)
+Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
 
-Securities Act (Short Form Prospectus) Exemption Notice 2009 (SR 2009/50): [clause 3(1)](#DLM1914306)
+[Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) (SR 2009/382)
