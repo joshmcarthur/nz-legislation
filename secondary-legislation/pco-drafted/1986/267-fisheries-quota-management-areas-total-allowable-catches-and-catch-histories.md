@@ -10,15 +10,15 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2011-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2012-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2011
+**Version as at:** 30 September 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Ministry of Agriculture and Forestry.
+This notice is administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, the Minister of Fisheries, acting after consultation with the Fishing Industry Board in the case of section 28B, and after allowing for the matters specified in section 28C, hereby gives the following notice.
 
@@ -164,13 +164,13 @@ The total allowable catch for each quota management area in respect of each spec
 |  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 300 |
 |  |  | E | Kermadec |  | 10 | 10 |
 | Ghost shark (*Hydrolagus novaezelandiae Hydrolagus* sp. *A*) |  | A | Auckland (East) |  | 1 | 22 |
-|  |  | B | Central (East) |  | 2 | 66 |
+|  |  | B | Central (East) |  | 2 |  |
 |  |  | C | South-East (Coast) |  | 3 | 1 185 |
 |  |  | D | South-East (Chatham Rise) |  | 4 | 370 |
 |  |  | E | Southland |  | 5 | 109 |
 |  |  | F | Sub-Antarctic |  | 6 | 95 |
 |  |  | G | Challenger/Central (Plateau) |  | 7 | 1 121 |
-|  |  | H | Central (Egmont) |  | 8 | 22 |
+|  |  | H | Central (Egmont) |  | 8 |  |
 |  |  | I | Auckland (West) |  | 9 | 22 |
 |  |  | J | Kermadec |  | 10 | 0 |
 | Pale ghost shark |  | A | Auckland (East), Central (East), South-East (Coast), South-East (Chatham Rise) and Kermadec |  | 1, 2, 3, 4, 10 | 1 150 |
@@ -355,6 +355,8 @@ The total allowable catch for each quota management area in respect of each spec
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2012 (applying on and from 1 October 2012), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/298-fisheries-total-allowable-commercial-catch-amendment-notice-2012.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2012 (SR 2012/298).
+- Schedule 1: amended, on 30 September 2012 (applying on and from 1 October 2012), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/298-fisheries-total-allowable-commercial-catch-amendment-notice-2012.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2012 (SR 2012/298).
 - Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(a)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
 - Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(a)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
 - Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
@@ -507,7 +509,7 @@ Date of notification in *Gazette*: 19 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. The reprint incorporates all the amendments to the notice as at 30 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. The reprint incorporates all the amendments to the notice as at 30 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -547,6 +549,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries (Total Allowable Commercial Catch) Amendment Notice 2012 (SR 2012/298): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/298-fisheries-total-allowable-commercial-catch-amendment-notice-2012.md)
 
 [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025223) (SR 2011/335)
 
