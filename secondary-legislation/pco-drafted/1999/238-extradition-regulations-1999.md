@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Extradition Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/238/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/238/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -704,79 +704,25 @@ A Solicitor of the High Court of New Zealand
 
 ### EA 13 Warrant to search for and seize evidence of extradition offence
 
-[Sections 83 to 85](../../../act/public/1999/55-extradition-act-1999.md#DLM26770), Extradition Act 1999
-
-\***To** every constable
-
-\***To** \[*insert class of constables*\]
-
-\***To** \[*full name*\], constable
-
-###### Paragraph to be used for Part 3 requests where no provisional warrant issued
-
-\*On \[*date*\] \[*name of extradition country*\] made a request under Part 3 of the Extradition Act 1999 for the surrender of \[*full name*\] of \[*address*\], \[*occupation*\], in respect of the following offence(s): \[*specify all offence(s) in relation to which the person is being surrendered*\].
-
-###### Paragraph to be used for Part 4 case where no provisional warrant issued
-
-\*On \[*date*\] a warrant from \[*name of extradition country*\] for the arrest of \[*full name*\] of \[*address*\], \[*occupation*\], was endorsed by \[*name of Judge*\], District Court Judge, under [section 41](../../../act/public/1999/55-extradition-act-1999.md#DLM26273) of the Extradition Act 1999 in respect of the following offence(s): \[*specify all offence(s) to which the warrant relates*\].
-
-###### Paragraph to be used where provisional warrant issued under either Part 3 or Part 4
-
-On \[*date*\] a provisional warrant for the arrest of \[*full name*\] of \[*address*\], \[*occupation*\], was issued by \[*name of Judge*\], District Court Judge, under [section \*20](../../../act/public/1999/55-extradition-act-1999.md#DLM26216) [\*42](../../../act/public/1999/55-extradition-act-1999.md#DLM26275) of the Extradition Act 1999, in respect of the following offence(s): \[*specify all offence(s) to which warrant relates*\].
-
-**I am satisfied** on application in writing made on oath by \[*full name*\], \[*occupation*\], that there are reasonable grounds for believing that there is \*in \*on \[*describe place or thing to be searched*\], the following thing: \[*describe the thing to be searched for*\] that may be evidence as to the commission of \*an extradition offence(s) for which surrender is sought, namely \[*specify relevant extradition offence(s)*\].
-
-**I authorise you**—
-
-- (a) to enter and search \[*describe place or thing to be searched*\] at any time by day or night from the date of this warrant until \[*specify duration of warrant*\]; and
-- (b) to use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (c) to use such force as is reasonable in the circumstances for the purpose of effecting entry, and for breaking open anything in or on the place searched; and
-- (d) to search for and seize \[*describe the thing to be searched for*\] that may be evidence as to the commission of \*an extradition offence(s) for which surrender is sought.
-
-\***This warrant** is subject to the following special conditions: \[*insert any special conditions*\].
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  \*19/\*20  \_\_\_\_
-
-\_\_\_\_ <br>District Court Judge
-
-|  |
-| --- |
-| \*Delete if inapplicable |
-
 <details><summary>Amendment history</summary>
 
-- Schedule form EA 13: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form EA 13: revoked, on 1 October 2012, by [regulation 4](../2012/235-extradition-amendment-regulations-2012.md#DLM4686599) of the Extradition Amendment Regulations 2012 (SR 2012/235).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM290102"></a>
 
 ### EA 14 Notice of execution of search warrant
 
-[Section 88](../../../act/public/1999/55-extradition-act-1999.md#DLM26775), Extradition Act 1999
-
-**To** \[*name of owner or occupier of place or thing searched*\], \[*address*\]
-
-\***And to** \[*enter details of every other person whom the constable has reason to believe may have an interest in the thing seized*\].
-
-**On**  \_\_\_\_  the  \_\_\_\_  day of  \_\_\_\_  \*19/\*20 \_\_\_\_  at  \_\_\_\_ am/pm, a warrant issued under [section 83](../../../act/public/1999/55-extradition-act-1999.md#DLM26770) of the Extradition Act 1999 was executed at \[*address searched*\] by \[*identity of constable who executed the warrant*\]; and
-
-The following things were seized under the warrant: \[*list thing(s) seized*\].
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  \*19/\*20  \_\_\_\_
-
-\[*Signature of constable who executed warrant*\]
-
-|  |
-| --- |
-| \*Delete if inapplicable |
-
 <details><summary>Amendment history</summary>
 
-- Schedule form EA 14: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule form EA 14: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form EA 14: revoked, on 1 October 2012, by [regulation 4](../2012/235-extradition-amendment-regulations-2012.md#DLM4686599) of the Extradition Amendment Regulations 2012 (SR 2012/235).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM290104"></a>
 
@@ -861,9 +807,9 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Extradition Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Extradition Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -901,6 +847,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Extradition Amendment Regulations 2012](../2012/235-extradition-amendment-regulations-2012.md#DLM4686592) (SR 2012/235)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(i), (ii), (iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
