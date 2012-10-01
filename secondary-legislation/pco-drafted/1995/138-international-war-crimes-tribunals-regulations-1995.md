@@ -10,9 +10,9 @@ gazetted: "1995-07-06"
 
 # International War Crimes Tribunals Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/138/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/138/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Department of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 60](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365948) of the International War Crimes Tribunals Act 1995, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -230,78 +230,25 @@ Judge of the High Court (*or* Registrar of the High Court):
 
 ### 5 Authorisation to apply for search warrant
 
-[Section 29](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365094), International War Crimes Tribunals Act 1995
-
-**To** \[*full name*\], constable.
-
-I have received a request from \[*specify Tribunal*\] under [section 4(1)](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365053) of the International War Crimes Tribunals Act 1995 to assist in obtaining \[*briefly describe the thing*\] by search and seizure.
-
-I am satisfied—
-
-- (a) that the request relates to a thing that is relevant to a Tribunal offence; and
-- (b) that there are reasonable grounds for believing that the thing is located in New Zealand.
-
-I hereby authorise you to apply to a District Court Judge for a search warrant in accordance with [section 48](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365929) of the International War Crimes Tribunals Act 1995 in respect of that thing.
-
-Dated at \[*place, date*\]
-
-Attorney-General:
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 5: revoked, on 1 October 2012, by [regulation 4](../2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md#DLM4679407) of the International War Crimes Tribunals Amendment Regulations 2012 (SR 2012/239).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM201613"></a>
 
 ### 6 Warrant to search and seize thing relevant to Tribunal offence
 
-[Section 48](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365929), International War Crimes Tribunals Act 1995
-
-**To** every constable:
-
-(*or* **To** \[*insert class of constables*\]:)
-
-(*or* **To** \[*full name*\], constable:)
-
-I am satisfied on application in writing made on oath by \[*full name*\], a constable authorised by the Attorney-General under [section 29](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365094) of the International War Crimes Tribunals Act 1995 to make that application, that there are reasonable grounds for believing that there is in (*or* on) \[*describe place or thing that may be searched pursuant to the warrant*\] the following thing \[*insert description of the thing to be searched for and seized*\], being a thing—
-
-- \* upon or in respect of which the offence of \[*specify Tribunal offence*\], being an offence under \[*specify article of statute of relevant Tribunal which lists the offence*\] has been (*or* is suspected of having been) committed
-
-***or***
-
-- \* which there are reasonable grounds for believing will be evidence of the commission of the offence of \[*specify Tribunal offence*\], being an offence under \[*specify article of statute of relevant Tribunal which lists the offence*\]
-
-This warrant authorises you, at any time by day or night within \[*specify the period during which the warrant may be executed, which may not exceed 7 days from the date of issue*\] days of the date of the issue of this warrant to enter and search the said \[*specify*\].
-
-In exercising the authority conferred by this warrant, you may—
-
-- (a) use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (b) use such force as is reasonable in the circumstances for the purposes of effecting entry, and for breaking open anything in or on the place searched; and
-- (c) search for and seize the thing described in this warrant.
-
-This warrant is subject to the following special conditions:
-
-\[*specify*\]
-
-When executing this warrant you are required to comply with [sections 51](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365936) and [52](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365937) of the International War Crimes Tribunals Act 1995.
-
-If you seize any thing pursuant to this warrant, you are required to comply with [section 55](../../../act/public/1995/27-international-war-crimes-tribunals-act-1995.md#DLM365942) of the International War Crimes Tribunals Act 1995.
-
-Dated at \[*place, date*\]
-
-High Court Judge:
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 6: revoked, on 1 October 2012, by [regulation 4](../2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md#DLM4679407) of the International War Crimes Tribunals Amendment Regulations 2012 (SR 2012/239).
 
 </details>
+
+*\[Revoked\]*
 
 Marie Shroff,<br>Clerk of the Executive Council
 
@@ -313,7 +260,7 @@ Date of notification in *Gazette*: 6 July 1995.
 
 ### 1 General
 
-This is a reprint of the International War Crimes Tribunals Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International War Crimes Tribunals Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -353,6 +300,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[International War Crimes Tribunals Amendment Regulations 2012](../2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md#DLM4679400) (SR 2012/239)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
