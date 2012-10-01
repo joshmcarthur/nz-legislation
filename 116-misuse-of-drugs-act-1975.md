@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 10 October 1975
 
@@ -1039,40 +1039,28 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 
 <a id="DLM436426"></a>
 
-#### 18 Search and seizure
+#### 18 Seizing and destroying prohibited plants and seeds
 
-(1) Where a search warrant is issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in respect of an offence which has been or is suspected to have been committed against this Act or which is believed to be intended to be so committed, any constable executing the warrant or any of his assistants may search any person found in or on the building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place which may be entered and searched under the authority of the warrant.
+(1) The following persons may take any or all of the actions described in subsection (2):
 
-(2) Where any constable has reasonable ground for believing that there is in or on any building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place any controlled drug specified or described in [Schedule 1](#DLM436576) or in [Part 1](#DLM436587) of Schedule 2 or in [Part 1](#DLM436724) of Schedule 3 or any precursor substance specified or described in [Part 3](#DLM436780) of Schedule 4 and that an offence against this Act has been or is suspected of having been committed in respect of that drug or precursor substance, he, and any assistants who accompany him, may enter and search the building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place and any person found therein or thereon as if authorised to do so by a search warrant issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 and by subsection (1).
+- (a) a constable:
+- (b) a Customs officer:
+- (c) an officer of the Ministry of Health:
+- (d) a Medical Officer of Health:
+- (e) an assistant thought to be necessary by any of the persons in paragraphs (a) to (d).
 
-(3) Where any constable has reasonable ground for believing that any person is in possession of any controlled drug specified or described in [Schedule 1](#DLM436576) or in [Part 1](#DLM436587) of Schedule 2 or in [Part 1](#DLM436724) of Schedule 3 or any precursor substance specified or described in [Part 3](#DLM436780) of Schedule 4 and that an offence against this Act has been or is suspected of having been committed in respect of that drug or precursor substance, he may search and detain that person for the purpose of search and may take possession of any controlled drug or precursor substance found. Nothing in this subsection shall limit the provisions of subsections (1) and (2) or authorise any constable to enter and search any building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place otherwise than in accordance with the provisions of those subsections.
+(2) The actions are to seize and destroy any of the following:
 
-(3A) If it is necessary for a constable to stop a vehicle for the purpose of exercising the power conferred by subsection (3) to search a person who is in the vehicle, [sections 314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are references to subsection (3).
-
-(4) Every constable exercising the power of entry and search conferred by subsection (2) or the power conferred by subsection (3) shall identify himself to every person searched, and also to any person in or on the building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place who questions his right to enter and search the same, and shall also tell those persons that the search is being made pursuant to the authority of that subsection. He shall also, if not in uniform and if so required, produce evidence that he is a constable.
-
-(5) Any officer of Customs, or any officer of the Ministry of Health, or any Medical Officer of Health, or any constable, with such assistants as he thinks necessary, may seize and destroy any prohibited plant except where it is being cultivated either in accordance with the conditions of a licence granted under this Act or in accordance with regulations made under this Act, and may also seize and destroy the seed of any prohibited plant except where that seed is in the possession of any person who is either authorised under this Act to cultivate the plant or who is permitted by regulations made under this Act to have the seed in his possession.
-
-(6) Where any constable exercises the power of entry and search conferred by subsection (2) or the power conferred by subsection (3), he shall, within 3 days after the day on which he exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
-
-1965 No 45 s 12
+- (a) a prohibited plant that is not being cultivated in accordance with—
+  - (i) the conditions of a licence granted under this Act; or
+  - (ii) regulations made under this Act:
+- (b) the seed of a prohibited plant that is not in the possession of a person—
+  - (i) authorised under this Act to cultivate the plant; or
+  - (ii) permitted by regulations made under this Act to have the seed in his or her possession.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18(2): amended, on 22 June 2005, by [section 14(1)(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356253) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 18(2): amended, on 22 June 2005, by [section 14(1)(b)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356253) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 18(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18(3): amended, on 22 June 2005, by [section 14(2)(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356253) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 18(3): amended, on 22 June 2005, by [section 14(2)(b)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356253) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 18(3): amended, on 22 June 2005, by [section 14(2)(c)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356253) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 18(3A): inserted, on 1 January 1998, by [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 18(3A): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18(5): amended, on 1 July 1993, pursuant to [section 38(3)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
-- Section 18(5): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 18(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 18: replaced, on 1 October 2012, by [section 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1080,30 +1068,13 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 
 #### 18A Internal search of person under arrest
 
-(1) Notwithstanding anything in [section 37](../2008/72-policing-act-2008.md#DLM1102237) of the Policing Act 2008 or any other enactment or rule of law to the contrary, no constable shall conduct an internal search of any part of the body of any person nor, except in accordance with subsection (2), shall he cause any other person to conduct such a search:
-
-provided that, with the consent of the person concerned, a constable may search that person’s mouth.
-
-(2) Where any person (in this section referred to as the **suspect**) is arrested for any offence against [section 6](#DLM436222) or [section 7](#DLM436239) or [section 11](#DLM436271), a constable who is of or above the level of position of inspector or constable who is of or above the level of position of sergeant but below the level of position of inspector who has reasonable ground for believing that the suspect has secreted within his body any property that may be evidence of the offence with which the suspect is charged, or any property the possession of which by the suspect constitutes any other offence against any of the said provisions, may require the suspect to permit a medical practitioner, nominated for the purpose by the constable, to conduct an internal examination of any part of the suspect’s body by means of an X-ray machine or other similar device, or by means of a manual or visual examination (whether or not facilitated by any instrument or device) through any body orifice.
-
-(3) Notwithstanding anything in subsection (2) or the terms of any requirement made under that section, no medical practitioner shall conduct any such internal examination if he considers that to do so may be prejudicial to the suspect’s health, or if he is satisfied that the suspect is not prepared to permit an internal examination to be conducted.
-
-(4) Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or this Act, where the suspect fails to permit an internal examination to be conducted under this section and subsequently applies for bail, the court may (without limiting its discretion to refuse bail) decline to consider the application until the expiry of 2 days after the day on which the requirement to do so was made or until the suspect sooner permits such an examination to be conducted, if the court is satisfied that the requirement was properly made on reasonable grounds; and, in any such case, the court may order that the suspect shall continue to be detained in Police custody until the expiry of that period or until the suspect sooner complies, as the case may be.
-
-(5) Nothing in this section shall limit or affect the provisions of [sections 13A to 13M](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978.
-
 <details><summary>Amendment history</summary>
 
-- Section 18A: inserted, on 12 December 1979, by section 2 of the Misuse of Drugs Amendment Act (No 2) 1979 (1979 No 132).
-- Section 18A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18A(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 18A(1) proviso: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18A(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18A(2): amended, on 1 October 2008, pursuant to [section 116(c)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18A(2): amended, on 13 January 1983, by section 4 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
-- Section 18A(5): added, on 1 October 1985, by section 3 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
+- Section 18A: repealed, on 1 October 2012, by [section 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM436439"></a>
 
@@ -1588,8 +1559,8 @@ Without prejudice to subsection (8) of [section 67](../1957/87-summary-proceedin
 
 - Section 32(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 32(4): added, on 7 January 1981, by section 4 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
-- Section 35(5): replaced, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
-- Section 35(6): inserted, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
+- Section 32(5): replaced, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
+- Section 32(6): inserted, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
 
 </details>
 
@@ -1738,7 +1709,7 @@ is sufficient evidence of that fact.
 
 #### 36 Application of Customs and Excise Act 1996
 
-(1) [Sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [143 to 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148 to 149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [165 to 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [225](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply in relation to the controlled drugs and precursor substances referred to in subsection (2) as if they were prohibited imports or exports under that Act.
+(1) [Sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [143 to 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148 to 149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [166A to 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [225](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply in relation to the controlled drugs and precursor substances referred to in subsection (2) as if they were prohibited imports or exports under that Act.
 
 (2) The controlled drugs and precursor substances are—
 
@@ -1748,6 +1719,7 @@ is sufficient evidence of that fact.
 <details><summary>Amendment history</summary>
 
 - Section 36: substituted, on 22 June 2005, by [section 19](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356258) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 36: amended, on 1 October 2012, by [section 333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2127,13 +2099,13 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 - Schedule 2 Part 2 clause 1: substituted, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 2 Part 2 clause 1 **Amphetamine**: repealed, on 9 September 2005, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 2 clause 1 **Ephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Schedule 2 Part 2 clause 1 **N-ethyl MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
-- Schedule 2 Part 2 clause 1 **N-hydroxy MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+- Schedule 2 Part 2 clause 1 **N-ethyl MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 2 Part 2 clause 1 **N-hydroxy MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 2 clause 1 **MDMA**: repealed, on 9 September 2005, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 2 clause 1 **Methamphetamine**: repealed, on 30 May 2003, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
-- Schedule 2 Part 2 clause 1 **4-methylaminorex**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+- Schedule 2 Part 2 clause 1 **4-methylaminorex**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 2 clause 1 **4-methylthioamphetamine**: inserted, on 30 May 2003, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
-- Schedule 2 Part 2 clause 1 **Norpseudoephedrine**: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+- Schedule 2 Part 2 clause 1 **Norpseudoephedrine**: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 2 clause 1 **Pseudoephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
@@ -2206,7 +2178,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Codoxime** (dihydrocodeinone-6-carboxymethyloxime)
 
-**Concentrate of poppy straw**—that is, the material arising when parts of any plant of the species*Papaver somniferum* have entered a process for the concentration of the alkaloids
+**Concentrate of poppy straw**—that is, the material arising when parts of any plant of the species *Papaver somniferum* have entered a process for the concentration of the alkaloids
 
 **Dextromoramide** ((+)-4-\[2-methyl-4-oxo-3,3-diphenyl-4-(1-pyrrolidinyl) butyl\] morpholine)
 
@@ -3179,17 +3151,17 @@ This Act may be cited as the [Misuse of Drugs Amendment Act 1978](../1978/65-mis
 
 **dealing in cannabis on a substantial scale** means—
 
-- (a) dealing (in any of the ways referred to in [section 6(1)](#DLM436222) of the principal Act) with a substantial amount of a controlled drug in respect of which a prescribed cannabis offence may be committed:
+- (a) dealing (in any of the ways referred to in section 6(1) of the principal Act) with a substantial amount of a controlled drug in respect of which a prescribed cannabis offence may be committed:
 - (b) cultivation of a prohibited plant (being a prohibited plant in respect of which a prescribed cannabis offence may be committed) on a substantial scale
 
 **drug dealing offence** means,—
 
-- (a) in [sections 30](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23690), [34](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24004), [38 to 41](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24018), [43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025), [46](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24042), and [47](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24045), any offence against [section 12C(1)(a)](#DLM436404) of the principal Act:
-- (b) any offence against [section 6](#DLM436222) of the principal Act—
+- (a) in sections 30, 34, 38 to 41, 43, 46, and 47, any offence against section 12C(1)(a) of the principal Act:
+- (b) any offence against section 6 of the principal Act—
 
 in relation to a Class A controlled drug or a Class B controlled drug
 
-**emergency permit** means a permit granted under [section 19](#DLM2014418) to intercept a private communication by means of an interception device
+**emergency permit** means a permit granted under section 19 to intercept a private communication by means of an interception device
 
 **facility** means an electronic address, phone number, or similar facility that enables private communications to—
 
@@ -3206,14 +3178,14 @@ in relation to a Class A controlled drug or a Class B controlled drug
 - (a) means any electronic, mechanical, or electromagnetic instrument, apparatus, equipment, or other device that is used or is capable of being used to intercept a private communication; but
 - (b) does not include a hearing aid or similar device used to correct subnormal hearing of the user to no better than normal hearing
 
-**interception warrant** means a warrant granted under [section 15](#DLM2013166) or [section 15B](#DLM2013193) to intercept a private communication by means of an interception device
+**interception warrant** means a warrant granted under section 15 or section 15B to intercept a private communication by means of an interception device
 
 **organised criminal enterprise** means a continuing association of 3 or more persons having as its object or as one of its objects the acquisition of substantial income or assets by means of a continuing course of criminal conduct
 
 **prescribed cannabis offence** means an offence against—
 
-- (a) [section 6](#DLM436222) of the principal Act in relation to a Class C controlled drug specified or described in [Part 1](#DLM436724) of Schedule 3 of the principal Act (other than catha edulis plant or coca leaf); or
-- (b) [section 9](#DLM436264) of the principal Act in relation to a prohibited plant of the genus *Cannabis*
+- (a) section 6 of the principal Act in relation to a Class C controlled drug specified or described in Part 1 of Schedule 3 of the principal Act (other than catha edulis plant or coca leaf); or
+- (b) section 9 of the principal Act in relation to a prohibited plant of the genus *Cannabis*
 
 **private communication**—
 
@@ -3227,9 +3199,9 @@ in relation to a Class A controlled drug or a Class B controlled drug
 - (a) any originator of the communication and any person intended by the originator to receive it; and
 - (b) a person who, with the express or implied consent of any originator of the communication or any person intended by the originator to receive it, intercepts the communication.
 
-(3) For the purposes of [section 12](#DLM1996463),—
+(3) For the purposes of section 12,—
 
-**craft**, **goods**, **package**, and **vehicle** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+**craft**, **goods**, **package**, and **vehicle** have the same meanings as in section 2(1) of the Customs and Excise Act 1996.
 
 <details><summary>Amendment history</summary>
 
@@ -3256,7 +3228,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 #### 11 Application of Part
 
-This Part shall apply notwithstanding anything in the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+This Part shall apply notwithstanding anything in the Postal Services Act 1998 or the Customs and Excise Act 1996.
 
 <details><summary>Amendment history</summary>
 
@@ -3271,15 +3243,17 @@ This Part shall apply notwithstanding anything in the [Postal Services Act 1998]
 
 #### 12 Allowing delivery of unlawfully imported drugs or precursor substances for purpose of detection, etc
 
-(1) Where any Customs officer acting in the course of his or her official duties believes on reasonable grounds that there is in or on any craft, package, mail, vehicle, or goods any controlled drug or precursor substance that has been imported into New Zealand in contravention of [section 6(1)(a)](#DLM436222) or [section 12AB](#DLM436281) of the principal Act, he or she may, for the purpose of his or her investigation of the matter, leave or replace that drug or precursor substance, or any portion of it, in or on the craft, package, mail, vehicle, or goods and may, in the same manner as if there had been delivery from Customs control,—
+(1) Where any Customs officer acting in the course of his or her official duties believes on reasonable grounds that there is in or on any craft, package, mail, vehicle, or goods any controlled drug or precursor substance that has been imported into New Zealand in contravention of section 6(1)(a) or section 12AB of the principal Act, he or she may, for the purpose of his or her investigation of the matter, leave or replace that drug or precursor substance, or any portion of it, in or on the craft, package, mail, vehicle, or goods and may, in the same manner as if there had been delivery from Customs control,—
 
 - (a) allow the craft or vehicle to leave; or
-- (b) allow the package or goods to be collected by or delivered to or on behalf of the consignee; or
-- (c) return the goods or mail to the appropriate carrier for delivery to the addressee—
+- (b) allow the package, goods, or mail to be collected by or delivered to or on behalf of the consignee; or
+- (ba) allow the package, goods, or mail to be delivered by a person who has agreed to co-operate with Customs; or
+- (bb) deliver the package, goods, or mail; or
+- (c) return the package, goods, or mail to the appropriate carrier for delivery to the addressee—
 
 as the case may require.
 
-(2) No Customs officer who exercises any power conferred by subsection (1), and no officer or employee of any carrier who, in the course of his or her duties, does anything in respect of any goods or mail returned to a carrier in accordance with that subsection (whether or not he or she knows that the goods or mail contains a controlled drug or precursor substance), is under any criminal or civil liability in respect of the exercise of that power or, as the case requires, the doing of that thing.
+(2) No Customs officer who exercises any power conferred by subsection (1), and no officer or employee of any carrier who, in the course of his or her duties, does anything in respect of any package, goods, or mail returned to a carrier in accordance with that subsection (whether or not he or she knows that the package, goods, or mail contains a controlled drug or precursor substance), is under any criminal or civil liability in respect of the exercise of that power or, as the case requires, the doing of that thing.
 
 <details><summary>Amendment history</summary>
 
@@ -3289,8 +3263,13 @@ as the case may require.
 - Section 12(1): amended, on 22 June 2005, by [section 24(2)(b)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12(1): amended, on 22 June 2005, by [section 24(2)(c)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12(1): amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 12(1)(b): amended, on 1 October 2012, by [section 334(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(1)(ba): inserted, on 1 October 2012, by [section 334(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(1)(bb): inserted, on 1 October 2012, by [section 334(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(1)(c): substituted, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 12(1)(c): amended, on 1 October 2012, by [section 334(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(2): substituted, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 12(2): amended, on 1 October 2012, by [section 334(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(2): amended, on 22 June 2005, by [section 24(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -3299,78 +3278,37 @@ as the case may require.
 
 #### 12A Searches relating to persons involved in delivery under section 12
 
-(1) If the circumstances in subsection (2) exist, a constable or a Customs officer may, during the course of a delivery in relation to which a Customs officer has exercised his or her powers under [section 12](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23443),—
-
-- (a) search any person involved in that delivery; and
-- (b) detain that person for the purpose of carrying out that search.
-
-(2) The circumstances are that the constable or the Customs officer believes on reasonable grounds that the person is in possession of any of the following:
-
-- (a) a controlled drug:
-- (b) a precursor substance:
-- (c) a package in relation to which the Customs officer has replaced all or a portion of any controlled drug or precursor substance:
-- (d) evidence of the commission of an offence under [section 6(1)(a)](#DLM436222) or [section 12AB](#DLM436281) of the principal Act.
-
-(3) Reasonable force may be used, if necessary, for either or both of the following purposes:
-
-- (a) to search a person under subsection (1):
-- (b) to detain a person under subsection (1).
-
-(4) A constable or a Customs officer may, without a search warrant issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, enter any building, craft, carriage, vehicle, premises, or place in order to carry out a search under subsection (1).
-
-(5) A constable or a Customs officer who undertakes a search under subsection (1) must, within 3 working days of the search, give a written report of the search, the circumstances in which the search was conducted, and the matters that gave rise to the reasonable grounds to believe required under subsection (2), to—
-
-- (a) in the case of a constable, the Commissioner of Police; and
-- (b) in the case of a Customs officer, the Chief Executive of the New Zealand Customs Service.
-
 <details><summary>Amendment history</summary>
 
-- Section 12A: inserted, on 22 June 2005, by [section 25](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356266) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 12A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 12A(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 12A(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 12A(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 12A(5)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 12A: repealed, on 1 October 2012, by [section 334(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2012904"></a>
 
 #### 12B Seizure of items found during search under section 12A
 
-(1) A constable or a Customs officer may seize any thing found on or about a person when carrying out a search under [section 12A(1)](#DLM2012902) that the constable or the Customs officer has reasonable cause to suspect is a thing described in any of paragraphs (a) to (d) of section 12A(2).
-
-(2) Reasonable force may be used, if necessary, to seize the thing.
-
 <details><summary>Amendment history</summary>
 
-- Section 12B: inserted, on 22 June 2005, by [section 25](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356266) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 12B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 12B: repealed, on 1 October 2012, by [section 334(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2012906"></a>
 
 #### 12C Obligations on constable or Customs officer conducting search under section 12A to identify self and power relied on
 
-(1) Every constable or Customs officer who exercises a power of search under [section 12A(1)](#DLM2012902) must—
-
-- (a) identify himself or herself to any person he or she intends to search; and
-- (b) advise that person that the search is being undertaken under the authority of [section 12A(1)](#DLM2012902).
-
-(2) Every constable or Customs officer who enters any building, craft, carriage, vehicle, premises, or place in order to carry out a search under [section 12A(1)](#DLM2012902) must—
-
-- (a) identify himself or herself to any person who questions his or her right to enter; and
-- (b) advise that person that the entry is being undertaken under the authority of [section 12A(1)](#DLM2012902).
-
 <details><summary>Amendment history</summary>
 
-- Section 12C: inserted, on 22 June 2005, by [section 25](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356266) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 12C heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 12C(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 12C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 12C: repealed, on 1 October 2012, by [section 334(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2012908"></a>
 
@@ -3380,14 +3318,14 @@ as the case may require.
 
 - (a) with the agreement of the relevant law enforcement agencies of the countries which it is to pass through or into; and
 - (b) with a view to identifying persons involved in the commission of an offence—
-  - (i) under [section 6(1)(a)](#DLM436222) or [section 12AB](#DLM436281) of the principal Act; or
+  - (i) under section 6(1)(a) or section 12AB of the principal Act; or
   - (ii) that would, if done or committed in New Zealand, be an offence under either of those sections.
 
-(2) Nothing in subsection (3) affects the liability of any person charged with an offence under [section 6(1)(a)](#DLM436222) or [section 12AB](#DLM436281) or [section 12AC](#DLM436283) of the principal Act.
+(2) Nothing in subsection (3) affects the liability of any person charged with an offence under section 6(1)(a) or section 12AB or section 12AC of the principal Act.
 
 (3) Any constable, Customs officer, or officer of a relevant law enforcement agency with which there is an agreement under subsection (1)(a) who is involved in an international controlled delivery—
 
-- (a) does not commit an offence under [section 6(1)(a)](#DLM436222), [12AB](#DLM436281), or [12AC](#DLM436283) of the principal Act by reason of taking part in that international controlled delivery; and
+- (a) does not commit an offence under section 6(1)(a), 12AB, or 12AC of the principal Act by reason of taking part in that international controlled delivery; and
 - (b) unless he or she is acting in bad faith, is not subject to any criminal or civil liability as a result of taking part in that international controlled delivery.
 
 <details><summary>Amendment history</summary>
@@ -3429,12 +3367,12 @@ as the case may require.
 
 #### 13B Duties of officer in ordering detention
 
-On causing any person to be detained under [section 13A](#DLM2012962), a constable or an officer of Customs shall as soon as possible, unless the detention sooner ceases in accordance with paragraph (a) or paragraph (b) or paragraph (c) of [section 13H](#DLM2012992),—
+On causing any person to be detained under section 13A, a constable or an officer of Customs shall as soon as possible, unless the detention sooner ceases in accordance with paragraph (a) or paragraph (b) or paragraph (c) of section 13H,—
 
 - (a) inform the detained person of the reason for the detention, in words sufficient to give the detained person notice of the true reason for the detention; and
-- (b) hand to the detained person a statement of rights in the form set out in [Schedule 2](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24056); and
-- (c) arrange for the attendance of a medical practitioner (who shall be nominated or approved for the purpose by the Commissioner of Police or the Chief Executive of the New Zealand Customs Service, either generally or in any particular case or class of case), and, in the presence of that medical practitioner, ask the detained person if he or she wishes to undergo an examination of 1 or more of the kinds specified in [section 13C(1)](#DLM2012968); and
-- (d) apply to a District Court Judge, in accordance with [section 13E](#DLM2012973), for a warrant authorising the continued detention of the detained person under [section 13A](#DLM2012962).
+- (b) hand to the detained person a statement of rights in the form set out in Schedule 2; and
+- (c) arrange for the attendance of a medical practitioner (who shall be nominated or approved for the purpose by the Commissioner of Police or the Chief Executive of the New Zealand Customs Service, either generally or in any particular case or class of case), and, in the presence of that medical practitioner, ask the detained person if he or she wishes to undergo an examination of 1 or more of the kinds specified in section 13C(1); and
+- (d) apply to a District Court Judge, in accordance with section 13E, for a warrant authorising the continued detention of the detained person under section 13A.
 
 <details><summary>Amendment history</summary>
 
@@ -3448,13 +3386,13 @@ On causing any person to be detained under [section 13A](#DLM2012962), a constab
 
 #### 13C Internal examination of detained person
 
-(1) The kinds of examination that a person who is detained under [section 13A](#DLM2012962) may undergo are as follows:
+(1) The kinds of examination that a person who is detained under section 13A may undergo are as follows:
 
 - (a) a physical examination (whether or not facilitated by an instrument or device) to be conducted by a medical practitioner nominated or approved for the purpose by the Commissioner of Police or the Chief Executive of the New Zealand Customs Service, either generally or in any particular case or class of case:
 - (b) an X-ray examination with or without a contrast agent:
 - (c) an ultrasound scan.
 
-(2) Except in a case where the detained person immediately makes it clear that he or she does not wish to undergo any examination, the medical practitioner called under [section 13B(c)](#DLM2012965) shall explain to the detained person what is involved in each kind of examination.
+(2) Except in a case where the detained person immediately makes it clear that he or she does not wish to undergo any examination, the medical practitioner called under section 13B(c) shall explain to the detained person what is involved in each kind of examination.
 
 (3) If the detained person wishes to undergo an examination of a kind described in subsection (1), the detained person shall sign a written statement to the effect that he or she consents to the examination, and the medical practitioner shall endorse on the written consent a certificate to the effect that the medical practitioner has advised the detained person of what is involved in the examination and is satisfied that the detained person, when giving consent, understood what is involved in that examination.
 
@@ -3480,7 +3418,7 @@ On causing any person to be detained under [section 13A](#DLM2012962), a constab
 
 #### 13D Certificate by person conducting examination
 
-(1) The medical practitioner or other person who conducts an examination of any person detained under [section 13A](#DLM2012962) shall, on concluding the examination, certify the results of the examination in whichever of the following forms is appropriate:
+(1) The medical practitioner or other person who conducts an examination of any person detained under section 13A shall, on concluding the examination, certify the results of the examination in whichever of the following forms is appropriate:
 
 - (a) that, in his or her professional judgment, the detained person has nothing secreted within that person’s body, or within that part of the body to which the examination related, that could be or contain a Class A controlled drug or a Class B controlled drug:
 - (b) that, in his or her professional judgment, the detained person has something secreted within that person’s body that could be or contain a Class A controlled drug or a Class B controlled drug:
@@ -3489,7 +3427,7 @@ On causing any person to be detained under [section 13A](#DLM2012962), a constab
 (2) A copy of every certificate given under subsection (1) shall be given to—
 
 - (a) the detained person; and
-- (b) the barrister or solicitor appointed under [section 13F](#DLM2012988); and
+- (b) the barrister or solicitor appointed under section 13F; and
 - (c) the medical practitioner appointed under that section.
 
 <details><summary>Amendment history</summary>
@@ -3502,13 +3440,13 @@ On causing any person to be detained under [section 13A](#DLM2012962), a constab
 
 #### 13E Detention warrant
 
-(1) Subject to subsection (2), every application for a warrant authorising the continued detention of any person under [section 13A](#DLM2012962) shall be made by a constable or an officer of Customs in writing and on oath, and shall set out, or be accompanied by, the following particulars:
+(1) Subject to subsection (2), every application for a warrant authorising the continued detention of any person under section 13A shall be made by a constable or an officer of Customs in writing and on oath, and shall set out, or be accompanied by, the following particulars:
 
 - (a) the facts relied upon to show that there is reasonable cause to believe that the detained person has any Class A controlled drug or Class B controlled drug secreted within that person’s body for any unlawful purpose:
-- (b) the time at which, the date on which, and the place at which the detention commenced under [section 13A](#DLM2012962):
+- (b) the time at which, the date on which, and the place at which the detention commenced under section 13A:
 - (c) the address, and a description of the nature, of the premises in which the detained person is being detained, and, if it is proposed that the detained person be moved to any other premises for the purposes of the detention, the address, and a description of the nature, of those other premises:
-- (d) the time or times at which, and the date or dates on which, the detained person was asked if he or she wished to undergo any examination of a kind described in [section 13C(1)](#DLM2012968), and the detained person’s response to any such question, including the reasons given by the detained person for any negative response:
-- (e) if any such examination has been conducted, the results of that examination as set out in the certificate given under [section 13D(1)](#DLM2012971).
+- (d) the time or times at which, and the date or dates on which, the detained person was asked if he or she wished to undergo any examination of a kind described in section 13C(1), and the detained person’s response to any such question, including the reasons given by the detained person for any negative response:
+- (e) if any such examination has been conducted, the results of that examination as set out in the certificate given under section 13D(1).
 
 (2) In any case where, because of the urgency of the matter or for any other sufficient cause, it seems proper to do so, a District Court Judge may permit an application under this section to be made on oath orally, but in that event the Judge shall make a note in writing of the particulars referred to in paragraphs (a) to (e) of subsection (1).
 
@@ -3516,16 +3454,16 @@ On causing any person to be detained under [section 13A](#DLM2012962), a constab
 
 (4) If, on an application made under this section, a Judge is satisfied—
 
-- (a) that there has been reasonable compliance with the requirements of [section 13B](#DLM2012965); and
+- (a) that there has been reasonable compliance with the requirements of section 13B; and
 - (b) that there is reasonable cause to believe that the detained person has secreted within that person’s body any Class A controlled drug or Class B controlled drug for any unlawful purpose; and
 - (c) that the premises in which the detained person is being detained, or any other premises in which it is proposed to detain that person, are suitable for the purpose,—
 
-the Judge may grant a detention warrant in the prescribed form authorising the continued detention of the person to whom it relates under [section 13A](#DLM2012962).
+the Judge may grant a detention warrant in the prescribed form authorising the continued detention of the person to whom it relates under section 13A.
 
 (5) A detention warrant issued under subsection (4) shall authorise the continued detention of the person named in it in the premises specified in it until—
 
-- (a) the expiry of the period of 7 days commencing with the date on which the detention under [section 13A](#DLM2012962) commenced, or such shorter period as the Judge may specify in the warrant; or
-- (b) the detention is sooner brought to an end in any of the circumstances described in [section 13H](#DLM2012992).
+- (a) the expiry of the period of 7 days commencing with the date on which the detention under section 13A commenced, or such shorter period as the Judge may specify in the warrant; or
+- (b) the detention is sooner brought to an end in any of the circumstances described in section 13H.
 
 (6) On granting a detention warrant under this section, a Judge—
 
@@ -3545,22 +3483,22 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 (1) If the circumstances in subsection (2) exist, a constable or a Customs officer may undertake any of the following in relation to a person (**person A**):
 
-- (a) a rub-down search (as defined in [section 13EB](#DLM2012978)):
-- (b) a strip search (as defined in [section 13EC](#DLM2012981)):
+- (a) a rub-down search (as defined in section 13EB):
+- (b) a strip search (as defined in section 13EC):
 - (c) both a rub-down search and a strip search.
 
 (2) The circumstances are that—
 
-- (a) a detention warrant has been issued under [section 13E](#DLM2012973) in relation to person A; and
+- (a) a detention warrant has been issued under section 13E in relation to person A; and
 - (b) the constable or the Customs officer has reasonable cause to suspect that person A has hidden on or about his or her person any Class A controlled drug or Class B controlled drug.
 
-(3) In deciding what type of search to undertake under subsection (1), a constable or a Customs officer must have regard to all of the relevant circumstances, including, without limitation, the matters referred to in [section 13ED(2)](#DLM2012984).
+(3) In deciding what type of search to undertake under subsection (1), a constable or a Customs officer must have regard to all of the relevant circumstances, including, without limitation, the matters referred to in section 13ED(2).
 
 (4) If, as a result of a search under subsection (1), a constable or a Customs officer finds any Class A controlled drug or Class B controlled drug, he or she may take possession of it.
 
 (5) Reasonable force may be used, if necessary, to undertake a search under subsection (1).
 
-(6) If a person who is undergoing a search under subsection (1) makes a request for an internal examination under [section 13C(4)](#DLM2012968), the constable or the Customs officer conducting the search may continue with and complete the search before arranging for the internal examination to take place.
+(6) If a person who is undergoing a search under subsection (1) makes a request for an internal examination under section 13C(4), the constable or the Customs officer conducting the search may continue with and complete the search before arranging for the internal examination to take place.
 
 <details><summary>Amendment history</summary>
 
@@ -3577,7 +3515,7 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 #### 13EB Definition of rub-down search
 
-(1) For the purposes of this section, [section 13EA](#DLM2012975) and [sections 13ED to 13M](#DLM2012984), a **rub-down search** means a search of a clothed person in which the person conducting the search may do all or any of the following:
+(1) For the purposes of this section, section 13EA and sections 13ED to 13M, a **rub-down search** means a search of a clothed person in which the person conducting the search may do all or any of the following:
 
 - (a) run or pat his or her hand over the body of the person being searched, whether outside or inside the clothing (other than any underclothing) of that person:
 - (b) insert his or her hand inside any pocket or pouch in the clothing (other than any underclothing) of the person being searched:
@@ -3610,7 +3548,7 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 #### 13EC Definition of strip search
 
-(1) For the purposes of this section, [section 13EA](#DLM2012975), and [sections 13ED to 13M](#DLM2012984), a **strip search** means a search where the person conducting the search may require the person being searched to remove, raise, lower, or open all or any of that latter person’s clothing.
+(1) For the purposes of this section, section 13EA, and sections 13ED to 13M, a **strip search** means a search where the person conducting the search may require the person being searched to remove, raise, lower, or open all or any of that latter person’s clothing.
 
 (2) For the purpose of facilitating a strip search, the person conducting the search may require the person being searched to do all or any of the following:
 
@@ -3657,7 +3595,7 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 #### 13EE Reporting search associated with detention warrant
 
-A constable or a Customs officer who undertakes a search under [section 13EA](#DLM2012975) must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,—
+A constable or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,—
 
 - (a) in the case of a constable, the Commissioner of Police; and
 - (b) in the case of a Customs officer, the Chief Executive of the New Zealand Customs Service.
@@ -3674,7 +3612,7 @@ A constable or a Customs officer who undertakes a search under [section 13EA](#D
 
 #### 13F On grant of warrant, Judge to appoint barrister or solicitor and medical practitioner
 
-(1) On granting a detention warrant under [section 13E](#DLM2012973), a District Court Judge shall appoint, or arrange for the appointment of, a barrister or solicitor and a medical practitioner to report to the court on the matters referred to in subsections (2) and (3).
+(1) On granting a detention warrant under section 13E, a District Court Judge shall appoint, or arrange for the appointment of, a barrister or solicitor and a medical practitioner to report to the court on the matters referred to in subsections (2) and (3).
 
 (2) The function of the barrister or solicitor appointed under this section shall be to satisfy himself or herself—
 
@@ -3707,12 +3645,12 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 
 #### 13G Rights of access to person in detention
 
-(1) The following persons shall at all times have the right of access to any person who is being detained under [section 13A](#DLM2012962):
+(1) The following persons shall at all times have the right of access to any person who is being detained under section 13A:
 
-- (a) the barrister or solicitor appointed under [section 13F](#DLM2012988):
+- (a) the barrister or solicitor appointed under section 13F:
 - (b) the medical practitioner appointed under that section.
 
-(2) The following persons shall at all reasonable times have the right of access to any person who is being detained under [section 13A](#DLM2012962):
+(2) The following persons shall at all reasonable times have the right of access to any person who is being detained under section 13A:
 
 - (a) any barrister or solicitor who is acting for the detained person:
 - (b) any medical practitioner who is attending the detained person as a patient:
@@ -3734,13 +3672,13 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 
 #### 13H Expiry of detention
 
-The detention of any person under [section 13A](#DLM2012962) shall cease in each of the following circumstances:
+The detention of any person under section 13A shall cease in each of the following circumstances:
 
 - (a) where the detained person is arrested:
-- (b) where a certificate is given under [section 13D](#DLM2012971), following an examination, to the effect that, in the professional judgment of the person conducting the examination, the detained person has nothing secreted within that person’s body that could be or contain a Class A controlled drug or a Class B controlled drug:
+- (b) where a certificate is given under section 13D, following an examination, to the effect that, in the professional judgment of the person conducting the examination, the detained person has nothing secreted within that person’s body that could be or contain a Class A controlled drug or a Class B controlled drug:
 - (c) where the constable or officer of Customs who is in charge of the case forms the view that there is no longer reasonable cause to believe that the detained person has any Class A controlled drug or Class B controlled drug secreted within that person’s body for any unlawful purpose:
 - (d) where an application to a District Court Judge for a detention warrant, or for the renewal of a detention warrant, in respect of the detained person is declined:
-- (e) where the warrant is cancelled on appeal under [section 13L](#DLM2013002).
+- (e) where the warrant is cancelled on appeal under section 13L.
 
 <details><summary>Amendment history</summary>
 
@@ -3758,16 +3696,16 @@ The detention of any person under [section 13A](#DLM2012962) shall cease in each
 (2) Every application for renewal of a detention warrant shall be made by a constable or an officer of Customs in writing and on oath, and shall set out, or be accompanied by, the following particulars:
 
 - (a) the facts relied upon to show that there is still reasonable cause to believe that the detained person has any Class A controlled drug or Class B controlled drug secreted within that person’s body for any unlawful purpose:
-- (b) the date or dates on which the detained person was asked to consent to undergo any examination of a kind described in [section 13C](#DLM2012968), and the detained person’s response to that request, including any reasons given by the detained person for any negative response:
-- (c) if any such examination has been conducted, the results of that examination as set out in the certificate given under [section 13D(1)](#DLM2012971):
-- (ca) the date or dates of any rub-down search or strip search undertaken under [section 13EA](#DLM2012975), the circumstances in which it was conducted, and the results of the search:
-- (d) any matters that the barrister or solicitor appointed under [section 13F](#DLM2012988) wishes to draw to the attention of the Judge who is to consider the application for renewal:
+- (b) the date or dates on which the detained person was asked to consent to undergo any examination of a kind described in section 13C, and the detained person’s response to that request, including any reasons given by the detained person for any negative response:
+- (c) if any such examination has been conducted, the results of that examination as set out in the certificate given under section 13D(1):
+- (ca) the date or dates of any rub-down search or strip search undertaken under section 13EA, the circumstances in which it was conducted, and the results of the search:
+- (d) any matters that the barrister or solicitor appointed under section 13F wishes to draw to the attention of the Judge who is to consider the application for renewal:
 - (e) any matters that the medical practitioner appointed under that section wishes to draw to the attention of that Judge:
 - (f) any matters that any barrister or solicitor who is acting for the detained person, or any medical practitioner who is attending the detained person as a patient, wishes to draw to the attention of that Judge.
 
 (3) Every such application shall be supported by such other information as the Judge may require.
 
-(4) Notice of every such application shall be given to the barrister or solicitor appointed under [section 13F](#DLM2012988) and to any barrister or solicitor who is acting for the detained person.
+(4) Notice of every such application shall be given to the barrister or solicitor appointed under section 13F and to any barrister or solicitor who is acting for the detained person.
 
 (5) Notwithstanding any of the preceding provisions of this section or any enactment or rule of law to the contrary, neither the detained person nor any person referred to in any of paragraphs (d) to (f) of subsection (2) shall be entitled to see or hear any evidence that was adduced in support of the original application for the grant of the detention warrant, or any evidence adduced in support of the application for the renewal of the warrant and relating to any matter other than one to which paragraph (b) or paragraph (c) or paragraph (ca) of that subsection applies; and for the purposes of this subsection, every such person shall be excluded from the hearing while any such evidence is being given.
 
@@ -3778,7 +3716,7 @@ The detention of any person under [section 13A](#DLM2012962) shall cease in each
 - (a) call for a report from the barrister or solicitor referred to in paragraph (d) of subsection (2), or from the medical practitioner referred to in paragraph (e) of that subsection, on any matter relating to the detention or to the application for the renewal of the detention warrant; and
 - (b) hear any person referred to in any of paragraphs (d) to (f) of that subsection in respect of the application.
 
-(8) A renewal of a detention warrant may be granted under this section if the Judge is satisfied that the circumstances described in [section 13A](#DLM2012962) still obtain.
+(8) A renewal of a detention warrant may be granted under this section if the Judge is satisfied that the circumstances described in section 13A still obtain.
 
 (9) Every renewal of a detention warrant shall be valid for a period of 7 days commencing with the date on which it is granted, or such shorter period as the Judge may specify in the renewal.
 
@@ -3786,7 +3724,7 @@ The detention of any person under [section 13A](#DLM2012962) shall cease in each
 
 (11) Nothing in this section shall prevent a Judge from granting a second or subsequent renewal of a detention warrant upon an application duly made under this section:
 
-provided that no detention under [section 13A](#DLM2012962) shall continue for longer than 21 days.
+provided that no detention under section 13A shall continue for longer than 21 days.
 
 (12) On granting a renewal of a detention warrant under this section, a Judge—
 
@@ -3806,7 +3744,7 @@ provided that no detention under [section 13A](#DLM2012962) shall continue for l
 
 #### 13J Powers of officers of Customs
 
-The powers conferred by [sections 13A to 13I](#DLM2012962) may be exercised by any officer of Customs only in respect of offences against the principal Act involving the importation into or the exportation from New Zealand of any Class A controlled drug or Class B controlled drug.
+The powers conferred by sections 13A to 13I may be exercised by any officer of Customs only in respect of offences against the principal Act involving the importation into or the exportation from New Zealand of any Class A controlled drug or Class B controlled drug.
 
 <details><summary>Amendment history</summary>
 
@@ -3818,7 +3756,7 @@ The powers conferred by [sections 13A to 13I](#DLM2012962) may be exercised by a
 
 #### 13K Inadmissibility of certain confessions or admissions by detained person
 
-(1) Where any person who is being detained under [section 13A](#DLM2012962) makes any confession or admission in respect of any offence other than a relevant offence, no evidence of that confession or admission, or of its substance, meaning, or purport, shall be given in any court.
+(1) Where any person who is being detained under section 13A makes any confession or admission in respect of any offence other than a relevant offence, no evidence of that confession or admission, or of its substance, meaning, or purport, shall be given in any court.
 
 (2) For the purposes of this section, a **relevant offence** is one with which the detained person may be liable to be charged by virtue of having any controlled drug secreted within that person’s body at any time during the detention.
 
@@ -3832,15 +3770,15 @@ The powers conferred by [sections 13A to 13I](#DLM2012962) may be exercised by a
 
 #### 13L Appeal against grant or renewal of detention warrant, etc
 
-(1) Where a District Court Judge grants a detention warrant under [section 13E](#DLM2012973), or grants a renewal of a detention warrant under [section 13I](#DLM2012994), or imposes any condition under either of those sections relating to the circumstances or conduct of the detention, the detained person may appeal to the High Court against that decision.
+(1) Where a District Court Judge grants a detention warrant under section 13E, or grants a renewal of a detention warrant under section 13I, or imposes any condition under either of those sections relating to the circumstances or conduct of the detention, the detained person may appeal to the High Court against that decision.
 
 (2) Where a notice of appeal is filed in the High Court under this section, the Registrar of the court in which the decision under appeal was made shall forward the court file to the High Court.
 
-(3) The fact that an appeal is lodged or is pending under this section shall not affect the detention, which, subject to [section 13H](#DLM2012992), shall continue pending the determination of the appeal.
+(3) The fact that an appeal is lodged or is pending under this section shall not affect the detention, which, subject to section 13H, shall continue pending the determination of the appeal.
 
 (4) The detained person shall not have the right to attend or be heard personally in respect of the appeal, but may be represented by counsel.
 
-(5) Notwithstanding any of the provisions of this section or any enactment or rule of law to the contrary, neither the detained person nor his or her counsel shall be entitled to see or hear any evidence that was adduced in support of the original application for the grant of the detention warrant, or any evidence adduced in opposition to the appeal and relating to any matter other than one referred to in paragraph (b) or paragraph (c) of [section 13I(2)](#DLM2012994); and for the purposes of this subsection, any counsel representing the detained person shall be excluded from the hearing while any such evidence is being given.
+(5) Notwithstanding any of the provisions of this section or any enactment or rule of law to the contrary, neither the detained person nor his or her counsel shall be entitled to see or hear any evidence that was adduced in support of the original application for the grant of the detention warrant, or any evidence adduced in opposition to the appeal and relating to any matter other than one referred to in paragraph (b) or paragraph (c) of section 13I(2); and for the purposes of this subsection, any counsel representing the detained person shall be excluded from the hearing while any such evidence is being given.
 
 (6) Every appeal under this section shall be by way of rehearing.
 
@@ -3848,7 +3786,7 @@ The powers conferred by [sections 13A to 13I](#DLM2012962) may be exercised by a
 
 (8) Without limiting subsection (7), before determining an appeal under this section, the court may—
 
-- (a) call for a report from the barrister or solicitor or the medical practitioner appointed under [section 13F](#DLM2012988) on any matter relating to the detention or to the appeal; and
+- (a) call for a report from the barrister or solicitor or the medical practitioner appointed under section 13F on any matter relating to the detention or to the appeal; and
 - (b) hear any such barrister or solicitor or medical practitioner, or any other medical practitioner who is attending the detained person as a patient.
 
 (9) On hearing any appeal under this section, the High Court may confirm, reverse, or modify the decision under appeal.
@@ -3867,14 +3805,14 @@ The powers conferred by [sections 13A to 13I](#DLM2012962) may be exercised by a
 
 #### 13M Commissioner of Police and Chief Executive of New Zealand Customs Service to report to Parliament
 
-The Commissioner of Police shall include in every annual report prepared by the Commissioner for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008, and the Chief Executive of the New Zealand Customs Service shall include in every annual report prepared by the Chief Executive for submission to Parliament, the following information in respect of the period under review:
+The Commissioner of Police shall include in every annual report prepared by the Commissioner for the purposes of section 101 of the Policing Act 2008, and the Chief Executive of the New Zealand Customs Service shall include in every annual report prepared by the Chief Executive for submission to Parliament, the following information in respect of the period under review:
 
-- (a) the number of applications for detention warrants made under [section 13E](#DLM2012973) by any constable or (as the case may require) any officer of Customs:
-- (b) the number of applications for renewals of detention warrants made under [section 13I](#DLM2012994) by any constable or (as the case may require) any officer of Customs:
+- (a) the number of applications for detention warrants made under section 13E by any constable or (as the case may require) any officer of Customs:
+- (b) the number of applications for renewals of detention warrants made under section 13I by any constable or (as the case may require) any officer of Customs:
 - (c) the number of such applications referred to in each of the preceding paragraphs of this section that were granted and the number that were refused:
 - (d) the average duration of the detention warrants (including renewals) granted on applications by constables or (as the case may require) officers of Customs:
 - (e) the number of prosecutions that have been instituted in which has been adduced evidence obtained directly during the detention of any persons pursuant to detention warrants granted on applications by constables or (as the case may require) officers of Customs, and the results of those prosecutions.
-- (f) the number of rub-down searches and strip searches undertaken by constables or Customs officers under [section 13EA](#DLM2012975).
+- (f) the number of rub-down searches and strip searches undertaken by constables or Customs officers under section 13EA.
 
 <details><summary>Amendment history</summary>
 
@@ -3931,7 +3869,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 #### 15 Matters on which Judge must be satisfied in respect of applications
 
-(1) On an application made to him in accordance with [section 14](#DLM2013162), the Judge may grant an interception warrant if he is satisfied that it would be in the best interests of the administration of justice to do so, and that—
+(1) On an application made to him in accordance with section 14, the Judge may grant an interception warrant if he is satisfied that it would be in the best interests of the administration of justice to do so, and that—
 
 - (a) there are reasonable grounds for believing that a person has committed, or is committing, or is about to commit a drug dealing offence; and
 - (b) there are reasonable grounds for believing that evidence relevant to the investigation of the offence will be obtained through the use of an interception device to intercept private communications; and
@@ -3939,7 +3877,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
   - (i) other investigative procedures and techniques have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case; or
   - (ii) other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case, or are likely to be too dangerous to adopt in the particular case; or
   - (iii) the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications; and
-- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and his client.
+- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of Part 3 of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and his client.
 
 (2) Without limiting subsection (1), in determining whether or not to issue an interception warrant under this section, the Judge must consider the extent to which the privacy of any person or persons would be likely to be interfered with by the interception, under the warrant, of private communications.
 
@@ -4008,7 +3946,7 @@ The Commissioner of Police shall include in every annual report prepared by the 
   - (i) other investigative procedures and techniques have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case; or
   - (ii) other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case or are likely to be too dangerous to adopt in the particular case; or
   - (iii) the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications; and
-- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client.
+- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of Part 3 of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client.
 
 (2) Without limiting subsection (1), in determining whether or not to issue an interception warrant under this section, the Judge must consider the extent to which the privacy of any person or persons would be likely to be interfered with by the interception, under the warrant, of private communications.
 
@@ -4035,8 +3973,8 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 - (a) state the offence in respect of which the warrant is granted; and
 - (b) state,—
-  - (i) in the case of a warrant granted under [section 15](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23623), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect’s name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any person involved in the drug dealing offence; or
-  - (ii) in the case of a warrant granted under [section 15B](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23631), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect’s name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
+  - (i) in the case of a warrant granted under section 15, the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect’s name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any person involved in the drug dealing offence; or
+  - (ii) in the case of a warrant granted under section 15B, the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect’s name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
 - (c) specify the constable who is of or above the level of position of inspector who (with any other Police employee or officer of Customs for the time being assisting him) may intercept the private communications; and
 - (d) where the Judge considers it necessary, contain express authority to enter (with force, where necessary) any craft, carriage, vehicle, or premises for the purpose of placing, servicing, or retrieving an interception device; and
 - (e) contain such additional terms and conditions as the Judge considers advisable in the public interest.
@@ -4077,14 +4015,14 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 (1) Any Judge of the High Court may from time to time grant a renewal of an interception warrant upon application made to him at any time before the warrant (or any current renewal thereof) has expired.
 
-(2) Every application for the renewal of an interception warrant shall be made in the manner provided by [section 14](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23619) or, as the case requires, [section 15A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23627), and shall give—
+(2) Every application for the renewal of an interception warrant shall be made in the manner provided by section 14 or, as the case requires, section 15A, and shall give—
 
 - (a) the reason and period for which the renewal is required; and
 - (b) full particulars, together with times and dates, of any interceptions made or attempted under the warrant, and an indication of the nature of the information that has been obtained by every such interception.
 
 (3) Every such application shall be supported by such other information as the Judge may require.
 
-(4) A renewal of an interception warrant may be granted under this section if the Judge is satisfied that the circumstances described in [section 15](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23623) or, as the case requires, [section 15B](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23631) still obtain.
+(4) A renewal of an interception warrant may be granted under this section if the Judge is satisfied that the circumstances described in section 15 or, as the case requires, section 15B still obtain.
 
 (5) Every renewal of an interception warrant shall be valid for such period, not exceeding 30 days, as the Judge shall specify in the renewal.
 
@@ -4104,25 +4042,25 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 #### 19 Emergency permits
 
-(1) In any case where a Judge is satisfied that circumstances exist that would justify the grant of an interception warrant under [section 15](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23623) or, as the case requires, [section 15B](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23631), but the urgency of the situation requires that the interception should begin before a warrant could with all practicable diligence be obtained, the Judge may, orally or in writing, grant an emergency permit for the interception of private communications in respect of particular premises or a particular place or a particular thing or a particular type of facility and in a particular manner.
+(1) In any case where a Judge is satisfied that circumstances exist that would justify the grant of an interception warrant under section 15 or, as the case requires, section 15B, but the urgency of the situation requires that the interception should begin before a warrant could with all practicable diligence be obtained, the Judge may, orally or in writing, grant an emergency permit for the interception of private communications in respect of particular premises or a particular place or a particular thing or a particular type of facility and in a particular manner.
 
 (2) *\[Repealed\]*
 
-(3) Any application for an emergency permit may be made orally, but otherwise every such application shall comply with the requirements of [section 14](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23619) or, as the case requires, [section 15A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23627).
+(3) Any application for an emergency permit may be made orally, but otherwise every such application shall comply with the requirements of section 14 or, as the case requires, section 15A.
 
-(4) Where the Judge grants the application for an emergency permit, he shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the High Court Registry nearest to where the application is made, and shall, for the purposes of [section 20(1)](#DLM2014425), be deemed to be a document relating to the application for the permit. The Judge shall also make a note of the terms of the permit.
+(4) Where the Judge grants the application for an emergency permit, he shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the High Court Registry nearest to where the application is made, and shall, for the purposes of section 20(1), be deemed to be a document relating to the application for the permit. The Judge shall also make a note of the terms of the permit.
 
-(5) The provisions of [section 16](#DLM2014404), so far as they are applicable and with the necessary modifications, shall apply to emergency permits in the same manner as they apply to interception warrants.
+(5) The provisions of section 16, so far as they are applicable and with the necessary modifications, shall apply to emergency permits in the same manner as they apply to interception warrants.
 
 (6) Every emergency permit shall remain valid for 48 hours from the time when it is given, and shall then expire.
 
-(7) On filing the report required by [section 28](#DLM2014455), the constable who applied for the emergency permit (or, if he is not the constable filing the report, then that constable) may apply to the Judge who granted the permit (or, if he is not the Judge receiving the report, then that Judge) for a certificate confirming the permit pursuant to subsection (9).
+(7) On filing the report required by section 28, the constable who applied for the emergency permit (or, if he is not the constable filing the report, then that constable) may apply to the Judge who granted the permit (or, if he is not the Judge receiving the report, then that Judge) for a certificate confirming the permit pursuant to subsection (9).
 
 (8) Where the Police, within the period of 48 hours during which the emergency permit is valid, apply for an interception warrant in place of the permit, the constable applying for the warrant may also apply for a certificate confirming the permit pursuant to subsection (9).
 
-(9) The Judge to whom an application is made pursuant to subsection (7) or subsection (8) shall issue a certificate confirming the permit if he is satisfied, having regard to the requirements of [section 15](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23623) or, as the case requires, [section 15B](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23631), that if the original application for the emergency permit had been an application for an interception warrant, he would have granted a warrant.
+(9) The Judge to whom an application is made pursuant to subsection (7) or subsection (8) shall issue a certificate confirming the permit if he is satisfied, having regard to the requirements of section 15 or, as the case requires, section 15B, that if the original application for the emergency permit had been an application for an interception warrant, he would have granted a warrant.
 
-(10) For the purposes of [section 25](#DLM2014437), an interception of a private communication pursuant to an emergency permit shall be deemed to have been made unlawfully unless the Judge to whom an application is made in accordance with subsection (7) or subsection (8) issues a certificate confirming the permit pursuant to subsection (9).
+(10) For the purposes of section 25, an interception of a private communication pursuant to an emergency permit shall be deemed to have been made unlawfully unless the Judge to whom an application is made in accordance with subsection (7) or subsection (8) issues a certificate confirming the permit pursuant to subsection (9).
 
 <details><summary>Amendment history</summary>
 
@@ -4181,7 +4119,7 @@ Every interception warrant shall have effect, according to its terms, to authori
 (1) Every person who intercepts a private communication in pursuance of an interception warrant or any emergency permit must, as soon as practicable after it has been made, destroy any record, whether written or otherwise, of the information obtained by that interception if none of the information directly or indirectly relates to—
 
 - (a) the commission of a drug dealing offence or a prescribed cannabis offence; or
-- (b) the commission of a specified offence or a serious violent offence (as those terms are defined in [section 312A](../1961/43-crimes-act-1961.md#DLM330902) of the Crimes Act 1961), or a conspiracy to commit such an offence.
+- (b) the commission of a specified offence or a serious violent offence (as those terms are defined in section 312A of the Crimes Act 1961), or a conspiracy to commit such an offence.
 
 (2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
 
@@ -4199,16 +4137,16 @@ Every interception warrant shall have effect, according to its terms, to authori
 (1) The Commissioner of Police must ensure that every record, whether written or otherwise, of the information obtained by the Police from the interception of a private communication in pursuance of an interception warrant or an emergency permit, being information that relates wholly or partly and directly or indirectly to—
 
 - (a) the commission of a drug dealing offence or a prescribed cannabis offence; or
-- (b) the commission of a specified offence or a serious violent offence (as those terms are defined in [section 312A](../1961/43-crimes-act-1961.md#DLM330902) of the Crimes Act 1961), or a conspiracy to commit such an offence,—
+- (b) the commission of a specified offence or a serious violent offence (as those terms are defined in section 312A of the Crimes Act 1961), or a conspiracy to commit such an offence,—
 
 is destroyed as soon as it appears that no proceedings, or no further proceedings, will be taken in which the information would be likely to be required to be produced in evidence.
 
 (2) Nothing in subsection (1) shall apply to—
 
 - (a) any record of any information adduced in proceedings in any court, or (in any case where the defendant pleads guilty) of any record of any information that, in the opinion of the Judge to whom the report referred to in subsection (3) is made, would have been adduced had the matter come to trial:
-- (b) any record of any information contained in any transcript or written statement given to any person in accordance with [section 24(a)](#DLM2014435).
+- (b) any record of any information contained in any transcript or written statement given to any person in accordance with section 24(a).
 
-(3) Every report made to a Judge in accordance with [section 28](#DLM2014455) shall state whether or not subsection (1) has yet been complied with, and, if it has not, the Judge shall give such directions relating to the eventual destruction of the record as he thinks necessary to ensure compliance with that subsection, including a requirement that he be advised when the record has been destroyed.
+(3) Every report made to a Judge in accordance with section 28 shall state whether or not subsection (1) has yet been complied with, and, if it has not, the Judge shall give such directions relating to the eventual destruction of the record as he thinks necessary to ensure compliance with that subsection, including a requirement that he be advised when the record has been destroyed.
 
 <details><summary>Amendment history</summary>
 
@@ -4296,7 +4234,7 @@ Particulars of a private communication intercepted pursuant to an interception w
 - (h) a prescribed cannabis offence; or
 - (i) offences of 2 or more of those kinds.
 
-(2) In subsection (1), **serious violent offence**, **specified offence**, and **terrorist offence** have the meanings given to those terms by [section 312A](../1961/43-crimes-act-1961.md#DLM330902) of the Crimes Act 1961.
+(2) In subsection (1), **serious violent offence**, **specified offence**, and **terrorist offence** have the meanings given to those terms by section 312A of the Crimes Act 1961.
 
 <details><summary>Amendment history</summary>
 
@@ -4310,7 +4248,7 @@ Particulars of a private communication intercepted pursuant to an interception w
 
 Where evidence obtained by the interception of a private communication would, but for the interception, have been privileged by virtue of—
 
-- (a) any of the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980; or
+- (a) any of the provisions of Part 3 of the Evidence Amendment Act (No 2) 1980; or
 - (b) any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and his client,—
 
 such evidence shall remain privileged and shall not be given in any court, except with the consent of the person entitled to waive that privilege.
@@ -4327,7 +4265,7 @@ such evidence shall remain privileged and shall not be given in any court, excep
 
 (1) As soon as practicable after an interception warrant or an emergency permit has expired, the constable who applied for it, or (if he is unable to act) another constable who is of or above the level of position of inspector, shall make a written report to the Judge who granted the warrant or permit, or (if he is unable to act) to another Judge, on the manner in which the power conferred by the warrant or permit has been exercised and the results obtained by the exercise of that power.
 
-(2) Notwithstanding anything in [section 20](#DLM2014425), the Judge who receives a report under subsection (1) shall be entitled to inspect any relevant document held under subsection (1) of that section.
+(2) Notwithstanding anything in section 20, the Judge who receives a report under subsection (1) shall be entitled to inspect any relevant document held under subsection (1) of that section.
 
 (3) Without limiting the generality of subsection (1), every report made for the purposes of that subsection shall contain the following information:
 
@@ -4335,10 +4273,10 @@ such evidence shall remain privileged and shall not be given in any court, excep
 - (b) the number of interceptions made by means of the interception device:
 - (c) whether any relevant evidence was obtained by means of the interception device:
 - (d) whether any relevant evidence has been, or is intended to be, used in any criminal proceedings:
-- (e) whether any records of a private communication intercepted pursuant to the warrant or permit have been destroyed in accordance with [section 21](#DLM2014428) or [section 22](#DLM2014431), and, if not, why they have not been destroyed:
+- (e) whether any records of a private communication intercepted pursuant to the warrant or permit have been destroyed in accordance with section 21 or section 22, and, if not, why they have not been destroyed:
 - (f) whether the interception device has been retrieved, and, if not, why it has not been retrieved.
 
-(4) On receiving a report under this section, the Judge may require such further information relating to the matter as he thinks fit, and (in addition to any directions he gives for the purposes of [section 22(3)](#DLM2014431)) he may give such directions as he thinks desirable, whether relating to the retrieval of the interception device, or otherwise.
+(4) On receiving a report under this section, the Judge may require such further information relating to the matter as he thinks fit, and (in addition to any directions he gives for the purposes of section 22(3)) he may give such directions as he thinks desirable, whether relating to the retrieval of the interception device, or otherwise.
 
 <details><summary>Amendment history</summary>
 
@@ -4356,21 +4294,21 @@ such evidence shall remain privileged and shall not be given in any court, excep
 
 #### 29 Commissioner of Police to give information to Parliament
 
-The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of [section 101](../2008/72-policing-act-2008.md#DLM1102339) of the Policing Act 2008 the following information in respect of the period under review:
+The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section 101 of the Policing Act 2008 the following information in respect of the period under review:
 
-- (a) the number of applications for warrants made under [section 14](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23619); and
-- (b) the number of applications for warrants made under [section 15A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23627); and
-- (c) the number of applications for renewals of warrants made under [section 18](#DLM2014414); and
-- (d) the number of applications for emergency permits made under [section 19](#DLM2014418); and
+- (a) the number of applications for warrants made under section 14; and
+- (b) the number of applications for warrants made under section 15A; and
+- (c) the number of applications for renewals of warrants made under section 18; and
+- (d) the number of applications for emergency permits made under section 19; and
 - (e) the number of applications referred to in each of paragraphs (a) to (d) that were granted, and the number that were refused; and
 - (f) in relation to each of the types of warrant referred to in paragraphs (a) and (b) that were issued,—
   - (i) the number of warrants that authorised the use of an interception device to intercept the private communications of a named individual:
   - (ii) the number of warrants that authorised the use of an interception device to intercept private communications at specified premises or a specified place:
   - (iii) the number of warrants that authorised entry onto private premises; and
-- (g) the number of occasions on which telephonic communications were intercepted under an emergency permit granted under [section 19](#DLM2014418); and
+- (g) the number of occasions on which telephonic communications were intercepted under an emergency permit granted under section 19; and
 - (h) the average duration of warrants (including renewals); and
 - (i) the number of prosecutions that have been instituted in which evidence obtained directly or indirectly from an interception carried out pursuant to a warrant or permit has been adduced, and the result of those prosecutions; and
-- (j) the number of prosecutions that have been instituted against constables (including former constables where the prosecution relates to behaviour occurring while they were constables) for offences against [section 23](#DLM2014434) (prohibition on disclosure of private communications lawfully intercepted).
+- (j) the number of prosecutions that have been instituted against constables (including former constables where the prosecution relates to behaviour occurring while they were constables) for offences against section 23 (prohibition on disclosure of private communications lawfully intercepted).
 
 <details><summary>Amendment history</summary>
 
@@ -4409,12 +4347,12 @@ the court may, having regard to the amount of such money or the value of such as
 
 #### 40 Court’s power not to be exercised in certain cases
 
-(1) The power conferred by [section 39(1)](#DLM2018805) shall not be exercised by any court—
+(1) The power conferred by section 39(1) shall not be exercised by any court—
 
 - (a) in respect of any conduct in relation to which the defendant has been charged with a drug dealing offence but acquitted of that charge:
 - (b) in respect of any money or assets in relation to which the power has been previously exercised by any court.
 
-(2) The powers conferred by [sections 38](#DLM2018804) and [39(1)](#DLM2018805) shall not be exercised by any District Court so as to impose a fine greater than the maximum prescribed by [section 6(3)](#DLM436222) of the principal Act.
+(2) The powers conferred by sections 38 and 39(1) shall not be exercised by any District Court so as to impose a fine greater than the maximum prescribed by section 6(3) of the principal Act.
 
 <details><summary>Amendment history</summary>
 
@@ -4426,15 +4364,15 @@ the court may, having regard to the amount of such money or the value of such as
 
 #### 41 Inability of offender to explain source of money or assets may be evidence
 
-(1) Where, in any case to which [section 38](#DLM2018804) applies, the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from the offence.
+(1) Where, in any case to which section 38 applies, the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from the offence.
 
-(2) Where, on any application for the exercise of the court’s power under [section 39](#DLM2018805), the court is satisfied in accordance with subsection (1)(a) of that section that the offender has committed any previous drug dealing offence, and the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from that previous drug dealing offence.
+(2) Where, on any application for the exercise of the court’s power under section 39, the court is satisfied in accordance with subsection (1)(a) of that section that the offender has committed any previous drug dealing offence, and the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from that previous drug dealing offence.
 
 <a id="DLM2018809"></a>
 
 #### 42 Court may treat alienated property as offender’s
 
-Where, in any case to which [section 38](#DLM2018804) or [section 39](#DLM2018805) applies, it appears to the court that any disposition of money or assets has been made, whether for value or not, by or on behalf of or by direction of or in the interests of the defendant to defeat the exercise of the court’s power under those sections, the court may, on the application of the prosecutor or of its own motion, treat the money or assets as belonging to the offender for the purposes of those sections.
+Where, in any case to which section 38 or section 39 applies, it appears to the court that any disposition of money or assets has been made, whether for value or not, by or on behalf of or by direction of or in the interests of the defendant to defeat the exercise of the court’s power under those sections, the court may, on the application of the prosecutor or of its own motion, treat the money or assets as belonging to the offender for the purposes of those sections.
 
 ### Enforcement of fines
 
@@ -4459,10 +4397,10 @@ Where, in any case to which [section 38](#DLM2018804) or [section 39](#DLM201880
   - (ii) for the issue of a writ of sale; or
   - (iii) for the immediate imprisonment of the offender; or
   - (iv) allowing time for payment or allowing payment by instalments:
-- (f) for the purposes of [sections 19E](../1961/43-crimes-act-1961.md#DLM328208) and [19F](../1961/43-crimes-act-1961.md#DLM328211) of the Crimes Act 1961, any order made by a Judge under paragraph (e) shall be deemed to have been made under [section 19D](../1961/43-crimes-act-1961.md#DLM328200) of that Act:
-- (g) any money or assets treated as the offender’s pursuant to [section 42](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24023) shall be deemed to be property of the offender and amenable as such to any order of the Judge under paragraph (e).
+- (f) for the purposes of sections 19E and 19F of the Crimes Act 1961, any order made by a Judge under paragraph (e) shall be deemed to have been made under section 19D of that Act:
+- (g) any money or assets treated as the offender’s pursuant to section 42 shall be deemed to be property of the offender and amenable as such to any order of the Judge under paragraph (e).
 
-(2) In this section and [section 46](#DLM2018840), **Registrar**—
+(2) In this section and section 46, **Registrar**—
 
 - (a) means any Registrar of the High Court or of the District Court; and
 - (b) includes any Deputy Registrar.
@@ -4485,9 +4423,9 @@ Where, in any case to which [section 38](#DLM2018804) or [section 39](#DLM201880
 
 Where any District Court sentences an offender on conviction of a drug dealing offence to pay a fine the following provisions shall apply:
 
-- (a) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 (with any necessary modifications):
-- (b) in addition to the powers conferred on the Registrar by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, the Registrar may issue a warrant for the production of any prisoner (other than the offender) of a prison whom he believes may be able to furnish him with any relevant information:
-- (c) any money or assets treated as the offender’s pursuant to [section 42](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24023) shall be deemed to be the property of the offender and amenable as such to any order of the court or the Registrar under any of the provisions of [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
+- (a) Part 3 of the Summary Proceedings Act 1957 (with any necessary modifications):
+- (b) in addition to the powers conferred on the Registrar by Part 3 of the Summary Proceedings Act 1957, the Registrar may issue a warrant for the production of any prisoner (other than the offender) of a prison whom he believes may be able to furnish him with any relevant information:
+- (c) any money or assets treated as the offender’s pursuant to section 42 shall be deemed to be the property of the offender and amenable as such to any order of the court or the Registrar under any of the provisions of Part 3 of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
@@ -4527,7 +4465,7 @@ Where any District Court sentences an offender on conviction of a drug dealing o
 
 has not been satisfied.
 
-(2) In exercising his powers under [section 43](#DLM2018823) or [sections 19 to 19E](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 or, as the case may require, under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, the Registrar may require any person who has in his possession or knows the whereabouts of any deposit book, receipt for money deposited, or other like document relating to the deposit or account of the offender to deliver that book, receipt, or document to the court or to disclose its whereabouts to the court, as the case may require; and for that purpose the Registrar may summon any such person to appear before him at such time and place as he may specify, or issue a warrant for the arrest of that person so that he may be brought before the Registrar.
+(2) In exercising his powers under section 43 or sections 19 to 19E of the Crimes Act 1961 or, as the case may require, under Part 3 of the Summary Proceedings Act 1957, the Registrar may require any person who has in his possession or knows the whereabouts of any deposit book, receipt for money deposited, or other like document relating to the deposit or account of the offender to deliver that book, receipt, or document to the court or to disclose its whereabouts to the court, as the case may require; and for that purpose the Registrar may summon any such person to appear before him at such time and place as he may specify, or issue a warrant for the arrest of that person so that he may be brought before the Registrar.
 
 (3) In this section the term **savings bank** includes the Post Office Savings Bank, a trustee savings bank established under the Trustee Savings Banks Act 1948, and a private savings bank established under the Private Savings Banks Act 1964.
 
@@ -4558,7 +4496,7 @@ This Part shall be administered by the Ministry of Justice.
 
 </details>
 
-You have been detained under [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978 because it is believed that you have secreted within your body any Class A controlled drugs or Class B controlled drugs for an unlawful purpose.
+You have been detained under section 13A of the Misuse of Drugs Amendment Act 1978 because it is believed that you have secreted within your body any Class A controlled drugs or Class B controlled drugs for an unlawful purpose.
 
 ##### **Read this notice carefully. It tells you what rights you have while the detention continues.**
 
@@ -4620,7 +4558,7 @@ You must be released if the Judge refuses to grant a detention warrant, or refus
 
 You must also be released if a medical examination shows that you do not have any Class A controlled drugs or Class B controlled drugs secreted within your body, or if the officers detaining you cease to believe that you have any such drugs secreted within your body.
 
-If you are arrested, your detention under [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978 will cease, and you will then be detained under arrest. From then on, you will have all the rights of an arrested person.
+If you are arrested, your detention under section 13A of the Misuse of Drugs Amendment Act 1978 will cease, and you will then be detained under arrest. From then on, you will have all the rights of an arrested person.
 
 <a id="DLM2019323"></a>
 
@@ -4636,7 +4574,7 @@ This is only a brief summary of your rights. If there is anything you do not und
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Schedule 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule 2: amended, on 22 June 2005, by [section 29](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356282) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -4659,39 +4597,39 @@ see section 1(2)
 
 #### 6 Transitional provisions
 
-(1) Notwithstanding the amendment, by [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211), of subsections (1), (2), and (2A) of [section 31](#DLM436508) of the principal Act,—
+(1) Notwithstanding the amendment, by section 5, of subsections (1), (2), and (2A) of section 31 of the principal Act,—
 
-- (a) [section 31(2)](#DLM436508) of the principal Act shall, after the commencement of this section, continue to apply, in respect of any certificate that is referred to in section 31(2) of the principal Act and that was given before the commencement of this section, as if [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) had not been passed:
-- (b) Subsection (2A) of [section 31](#DLM436508) of the principal Act (as that subsection existed immediately before the commencement of this section) shall, after the commencement of this section, continue to apply, in respect of the receipt of any substance, preparation, mixture, or article before the commencement of this section, as if [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) had not been passed.
+- (a) section 31(2) of the principal Act shall, after the commencement of this section, continue to apply, in respect of any certificate that is referred to in section 31(2) of the principal Act and that was given before the commencement of this section, as if section 5 had not been passed:
+- (b) Subsection (2A) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section) shall, after the commencement of this section, continue to apply, in respect of the receipt of any substance, preparation, mixture, or article before the commencement of this section, as if section 5 had not been passed.
 
-(2) Notwithstanding anything in [section 31](#DLM436508) of the principal Act, where,—
+(2) Notwithstanding anything in section 31 of the principal Act, where,—
 
-- (a) before the commencement of this section, any substance, preparation, mixture, or article has been delivered or posted to an analyst within the meaning of subsection (1) of [section 31](#DLM436508) of the principal Act (as that subsection existed immediately before the commencement of this section); and
+- (a) before the commencement of this section, any substance, preparation, mixture, or article has been delivered or posted to an analyst within the meaning of subsection (1) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section); and
 - (b) any 1 or more of the following circumstances apply in relation to that substance, preparation, mixture, or article, namely,—
   - (i) in the case of any substance, preparation, mixture, or article that was posted before the commencement of this section, that substance, preparation, mixture, or article was not received by the analyst until after the commencement of this section; or
-  - (ii) that substance, preparation, mixture, or article was not analysed by an analyst within the meaning of subsection (1) of [section 31](#DLM436508) of the principal Act (as that subsection existed immediately before the commencement of this section) before the commencement of this section; or
+  - (ii) that substance, preparation, mixture, or article was not analysed by an analyst within the meaning of subsection (1) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section) before the commencement of this section; or
   - (iii) analysis of that substance, preparation, mixture, or article was not completed by such an analyst before the commencement of this section; or
-  - (iv) analysis of that substance, preparation, mixture, or article was completed by such an analyst before the commencement of this section but a certificate of the kind referred to in [section 31(2)](#DLM436508) of the principal Act was not issued in respect of that substance, preparation, mixture, or article before the commencement of this section,—
+  - (iv) analysis of that substance, preparation, mixture, or article was completed by such an analyst before the commencement of this section but a certificate of the kind referred to in section 31(2) of the principal Act was not issued in respect of that substance, preparation, mixture, or article before the commencement of this section,—
 
 the following provisions shall apply:
 
-- (c) after the commencement of this section, the substance, preparation, mixture, or article may be analysed, or the analysis of that substance, preparation, mixture, or article may be completed, as the case requires, by any analyst within the meaning of subsection (1) of [section 31](#DLM436508) of the principal Act (as amended by [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211)):
-- (d) a certificate of the kind referred to in [section 31(2)](#DLM436508) of the principal Act may, after the commencement of this section, be issued in respect of that substance, preparation, mixture, or article by any such analyst:
+- (c) after the commencement of this section, the substance, preparation, mixture, or article may be analysed, or the analysis of that substance, preparation, mixture, or article may be completed, as the case requires, by any analyst within the meaning of subsection (1) of section 31 of the principal Act (as amended by section 5):
+- (d) a certificate of the kind referred to in section 31(2) of the principal Act may, after the commencement of this section, be issued in respect of that substance, preparation, mixture, or article by any such analyst:
 - (e) no such analysis, and no certificate so issued, shall be invalid on the ground—
-  - (i) that, in the case of any substance, preparation, mixture, or article to which paragraph (b)(i) applies, the person to whom the substance, preparation, mixture, or article was addressed was, before the commencement of this section, an analyst within the meaning of subsection (1) of [section 31](#DLM436508) of the principal Act (as that subsection existed immediately before the commencement of this section) and either ceased to be such an analyst on or before the commencement of this section or was, after the commencement of this section, an analyst within the meaning of that subsection (as amended by [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211)); or
-  - (ii) that the analysis was done or completed, or the certificate was issued, by an analyst who was not the analyst to whom the substance, preparation, mixture, or article was delivered or posted, pursuant to [section 31](#DLM436508) of the principal Act, before the commencement of this section; or
-  - (iii) that the person who carried out or completed the analysis or issued the certificate either was not, before the commencement of this section, an analyst within the meaning of subsection (1) of [section 31](#DLM436508) of the principal Act (as that subsection existed immediately before the commencement of this section), or was such an analyst before the commencement of this section and was, after the commencement of this section, an analyst within the meaning of that subsection (as amended by [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211)).
+  - (i) that, in the case of any substance, preparation, mixture, or article to which paragraph (b)(i) applies, the person to whom the substance, preparation, mixture, or article was addressed was, before the commencement of this section, an analyst within the meaning of subsection (1) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section) and either ceased to be such an analyst on or before the commencement of this section or was, after the commencement of this section, an analyst within the meaning of that subsection (as amended by section 5); or
+  - (ii) that the analysis was done or completed, or the certificate was issued, by an analyst who was not the analyst to whom the substance, preparation, mixture, or article was delivered or posted, pursuant to section 31 of the principal Act, before the commencement of this section; or
+  - (iii) that the person who carried out or completed the analysis or issued the certificate either was not, before the commencement of this section, an analyst within the meaning of subsection (1) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section), or was such an analyst before the commencement of this section and was, after the commencement of this section, an analyst within the meaning of that subsection (as amended by section 5).
 
-(3) Notwithstanding anything in [section 31](#DLM436508) of the principal Act, where, before the commencement of this section, any certificate of the kind referred to in subsection (2) of that section has been issued in respect of the analysis of any substance, preparation, mixture, or article, a certificate of that kind may, from time to time, after the commencement of this section, be issued by any analyst within the meaning of subsection (1) of that section (as amended by [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211)) in any case where that analyst has available to him or her such information as is necessary to enable that analyst to fully complete that certificate.
+(3) Notwithstanding anything in section 31 of the principal Act, where, before the commencement of this section, any certificate of the kind referred to in subsection (2) of that section has been issued in respect of the analysis of any substance, preparation, mixture, or article, a certificate of that kind may, from time to time, after the commencement of this section, be issued by any analyst within the meaning of subsection (1) of that section (as amended by section 5) in any case where that analyst has available to him or her such information as is necessary to enable that analyst to fully complete that certificate.
 
-(4) [Section 31(2)](#DLM436508) of the principal Act shall apply in respect of any certificate issued under the authority of subsection (3) of this section as if the certificate had been signed, before the commencement of this section, by an analyst who had personally received the substance, preparation, mixture, or article to which the certificate relates.
+(4) Section 31(2) of the principal Act shall apply in respect of any certificate issued under the authority of subsection (3) of this section as if the certificate had been signed, before the commencement of this section, by an analyst who had personally received the substance, preparation, mixture, or article to which the certificate relates.
 
-(5) Notwithstanding anything in [section 31](#DLM436508) of the principal Act, where, after the commencement of this section,—
+(5) Notwithstanding anything in section 31 of the principal Act, where, after the commencement of this section,—
 
 - (a) any substance, preparation, mixture, or article is posted by registered post in any package, parcel, or other container that is addressed to the Dominion Analyst or a Government Analyst; and
-- (b) that substance, preparation, mixture, or article is received by an analyst within the meaning of [section 31(1)](#DLM436508) of the principal Act (as amended by [section 5](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211)),—
+- (b) that substance, preparation, mixture, or article is received by an analyst within the meaning of section 31(1) of the principal Act (as amended by section 5),—
 
-[section 31](#DLM436508) of the principal Act shall apply in all respects as if that substance, preparation, mixture, or article had been delivered to that analyst in a package properly addressed to that analyst.
+section 31 of the principal Act shall apply in all respects as if that substance, preparation, mixture, or article had been delivered to that analyst in a package properly addressed to that analyst.
 
 **Misuse of Drugs Amendment Act 2005**
 
@@ -4707,7 +4645,7 @@ see section 2
 
 (2) In this Act, the Misuse of Drugs Act 1975 is called “the principal Act”.
 
-(3) In this Act, the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) is called “the amendment Act”.
+(3) In this Act, the Misuse of Drugs Amendment Act 1978 is called “the amendment Act”.
 
 <a id="DLM2019388"></a>
 
@@ -4721,7 +4659,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 30 Transitional provision relating to person detained under amendment Act on commencement of this Act
 
-If a person is detained under [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the amendment Act when this Act comes into force, the detained person may not be searched under [section 13EA](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23484) of the amendment Act during the course of that detention.
+If a person is detained under section 13A of the amendment Act when this Act comes into force, the detained person may not be searched under section 13EA of the amendment Act during the course of that detention.
 
 <a id="DLM2019396"></a>
 
@@ -4738,15 +4676,15 @@ In this Part, unless the context otherwise requires,—
 - (a) means any words, whether written, printed, or spoken, and any pictorial representation or design, used or appearing to be used to promote the sale of a substance (including, without limitation, any sign, publication, or leaflet); and
 - (b) includes any matter referred to in paragraph (a) that is represented in an electronic or digital medium
 
-**code of manufacturing practice** means a code of practice for the manufacturing of restricted substances issued or approved under [section 63](#DLM2019870)
+**code of manufacturing practice** means a code of practice for the manufacturing of restricted substances issued or approved under section 63
 
 **distributor** means a person engaged in the business of selling restricted substances, otherwise than at retail only
 
-**enforcement officer** means an officer appointed under [section 55](#DLM2019858)
+**enforcement officer** means an officer appointed under section 55
 
-**manufacturer** includes any company with which a manufacturer is associated within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)
+**manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)
 
-**restricted substance** means a substance specified or described in [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877) that is not in a preparation, concentration, form, or use exempted from being a restricted substance by regulations made under this Part
+**restricted substance** means a substance specified or described in Schedule 4 that is not in a preparation, concentration, form, or use exempted from being a restricted substance by regulations made under this Part
 
 **retailer** means a person engaged in any business that includes the sale of restricted substances, at retail
 
@@ -4761,14 +4699,14 @@ In this Part, unless the context otherwise requires,—
 
 - (a) means any mixture, preparation, or article that is manufactured for the primary purpose of being administered, ingested, inhaled, or injected in order to induce a psychoactive response; but
 - (b) does not include any—
-  - (i) agricultural compound or veterinary medicine (as defined in [section 2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the Agricultural Compounds and Veterinary Medicines Act 1997):
-  - (ii) controlled drug, controlled drug analogue, or precursor substance (as defined in [section 2(1)](#DLM436106) of the principal Act):
-  - (iii) dietary supplement (as defined in [regulation 2(1)](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102114) of the Dietary Supplements Regulations 1985 (SR 1985/208)):
-  - (iv) food (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981):
-  - (v) hazardous substance (as defined in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996):
-  - (vi) herbal remedy (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), medicine (as defined in [section 3](../1981/118-medicines-act-1981.md#DLM54687) of that Act), or related product (as defined in [section 94](../1981/118-medicines-act-1981.md#DLM56098) of that Act):
-  - (vii) liquor (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989):
-  - (viii) tobacco product or herbal smoking product (as defined in [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smoke-free Environments Act 1990)
+  - (i) agricultural compound or veterinary medicine (as defined in section 2(1) of the Agricultural Compounds and Veterinary Medicines Act 1997):
+  - (ii) controlled drug, controlled drug analogue, or precursor substance (as defined in section 2(1) of the principal Act):
+  - (iii) dietary supplement (as defined in regulation 2(1) of the Dietary Supplements Regulations 1985 (SR 1985/208)):
+  - (iv) food (as defined in section 2 of the Food Act 1981):
+  - (v) hazardous substance (as defined in section 2(1) of the Hazardous Substances and New Organisms Act 1996):
+  - (vi) herbal remedy (as defined in section 2(1) of the Medicines Act 1981), medicine (as defined in section 3 of that Act), or related product (as defined in section 94 of that Act):
+  - (vii) liquor (as defined in section 2 of the Sale of Liquor Act 1989):
+  - (viii) tobacco product or herbal smoking product (as defined in section 2(1) of the Smoke-free Environments Act 1990)
 
 **supply** means distribute or give, but does not include sell.
 
@@ -4784,10 +4722,10 @@ In this Part, unless the context otherwise requires,—
 
 #### 32 Functions of Expert Advisory Committee on Drugs under this Part
 
-The functions of the Expert Advisory Committee on Drugs (as established under [section 5AA](#DLM436213) of the principal Act) in relation to this Part are—
+The functions of the Expert Advisory Committee on Drugs (as established under section 5AA of the principal Act) in relation to this Part are—
 
 - (a) to carry out evaluations of substances to assess whether they should be restricted substances; and
-- (b) to make recommendations to the Minister, in accordance with [section 35(2)](#DLM2019824), about—
+- (b) to make recommendations to the Minister, in accordance with section 35(2), about—
   - (i) whether a substance should or should not be restricted; and
   - (ii) if in its view a substance should be a restricted substance, the kind of prescribed restrictions or requirements (if any) that it may be appropriate to attach to the substance; and
 - (c) to increase public awareness of the Committee’s work in relation to restricted substances, by (for instance) the timely release of papers, reports, and recommendations.
@@ -4800,19 +4738,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 #### 33 Amendment to Schedule 4
 
-(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877) by—
+(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule 4 by—
 
-- (a) adding the name or description of any substance to [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877), in order that it become a restricted substance; or
-- (b) removing the name or description of any substance from [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877), in order that it no longer be a restricted substance.
+- (a) adding the name or description of any substance to Schedule 4, in order that it become a restricted substance; or
+- (b) removing the name or description of any substance from Schedule 4, in order that it no longer be a restricted substance.
 
-(2) An Order in Council made under subsection (1) may not come into force except in accordance with a commencement order made under [section 34](#DLM2019823).
+(2) An Order in Council made under subsection (1) may not come into force except in accordance with a commencement order made under section 34.
 
-(3) [Sections 5 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 do not apply to an Order in Council made under subsection (1).
+(3) Sections 5 to 10 of the Regulations (Disallowance) Act 1989 do not apply to an Order in Council made under subsection (1).
 
 (4) The Governor-General may, by Order in Council,—
 
-- (a) amend the name or description of any restricted substance named or described in [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877), if the amendment is necessary for the purpose of making that name or description consistent with international scientific usage:
-- (b) update [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877), if the update is necessary for the purpose of clarifying content or correcting drafting errors.
+- (a) amend the name or description of any restricted substance named or described in Schedule 4, if the amendment is necessary for the purpose of making that name or description consistent with international scientific usage:
+- (b) update Schedule 4, if the update is necessary for the purpose of clarifying content or correcting drafting errors.
 
 1975 No 116 [s 4](#DLM436192)
 
@@ -4820,16 +4758,16 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 #### 34 Procedure for bringing Order in Council into force
 
-(1) Subject to subsection (2), the Governor-General may, by Order in Council, make a commencement order bringing any Order in Council made under [section 33(1)](#DLM2019822) into force.
+(1) Subject to subsection (2), the Governor-General may, by Order in Council, make a commencement order bringing any Order in Council made under section 33(1) into force.
 
-(2) The commencement order may be made only after the Order in Council made under [section 33(1)](#DLM2019822) has been approved by resolution of the House of Representatives.
+(2) The commencement order may be made only after the Order in Council made under section 33(1) has been approved by resolution of the House of Representatives.
 
-(3) A resolution of the House of Representatives approving an Order in Council made under [section 33(1)](#DLM2019822) may be made at any time after—
+(3) A resolution of the House of Representatives approving an Order in Council made under section 33(1) may be made at any time after—
 
 - (a) the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*; or
 - (b) if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
 
-(4) An Order in Council made under [section 33(1)](#DLM2019822) lapses if—
+(4) An Order in Council made under section 33(1) lapses if—
 
 - (a) a motion to approve the Order in Council is defeated; or
 - (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
@@ -4840,14 +4778,14 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 #### 35 Matters to which Minister must have regard before recommending Order in Council under section 33(1)
 
-(1) Before recommending to the Governor-General that an Order in Council be made under [section 33(1)](#DLM2019822), the Minister must, in respect of each substance referred to in the proposed Order in Council,—
+(1) Before recommending to the Governor-General that an Order in Council be made under section 33(1), the Minister must, in respect of each substance referred to in the proposed Order in Council,—
 
 - (a) consult with, and consider any recommendations made by, the Expert Advisory Committee on Drugs, about the substance; and
 - (b) have regard to the matters set out in subsection (2).
 
 (2) The matters that the Minister must have regard to, and on which the Expert Advisory Committee on Drugs must make recommendations, are—
 
-- (a) the matters set out in [section 4B(2)](#DLM436206) of the principal Act; and
+- (a) the matters set out in section 4B(2) of the principal Act; and
 - (b) the following matters:
   - (i) the purposes for which the substance is currently manufactured, advertised, imported, or sold (including, without limitation, whether it is being manufactured, advertised, imported, or sold as a psychoactive substance):
   - (ii) the practicalities of imposing restrictions or requirements on the substance and the ability to enforce those restrictions and requirements:
@@ -4856,7 +4794,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
   - (v) the risk of encouraging persons to use more dangerous substitutes in place of the substance:
   - (vi) whether alternatives to restrictions or requirements imposed on the substance are available and are likely to be effective in reducing the risks or harm resulting from abuse of the substance.
 
-(3) For the purposes of subsection (2), [section 4B(2)](#DLM436206) of the principal Act applies as if every reference to “drug” were a reference to a “substance” (as defined in this Part).
+(3) For the purposes of subsection (2), section 4B(2) of the principal Act applies as if every reference to “drug” were a reference to a “substance” (as defined in this Part).
 
 1975 No 116 [s 4B](#DLM436206)
 
@@ -4876,21 +4814,21 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 #### 37 Defence to charge of selling restricted substance to person under 18 years
 
-(1) It is a defence to a charge in respect of a contravention of [section 36(1)](#DLM2019826) if the person charged proves—
+(1) It is a defence to a charge in respect of a contravention of section 36(1) if the person charged proves—
 
 - (a) that the contravention occurred without his or her knowledge; and
 - (b) that he or she took reasonable precautions and exercised due diligence in order to prevent the contravention of that section.
 
 (2) A person has the defence in subsection (1) if he or she proves that he or she—
 
-- (a) sighted an evidence of age document (within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989) for the person to whom the restricted substance was sold, indicating that the person was of or over the age of 18 years; and
+- (a) sighted an evidence of age document (within the meaning of section 2A of the Sale of Liquor Act 1989) for the person to whom the restricted substance was sold, indicating that the person was of or over the age of 18 years; and
 - (b) reasonably believed that the evidence of age document—
   - (i) was valid; and
   - (ii) related to the person to whom the restricted substance was sold.
 
 (3) Subsection (2) does not affect the generality of subsection (1).
 
-(4) It is not a defence to a charge in respect of a contravention of [section 36(1)](#DLM2019826)—
+(4) It is not a defence to a charge in respect of a contravention of section 36(1)—
 
 - (a) that the person to whom the restricted substance was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years; or
 - (b) that the person charged believed on reasonable grounds that the person to whom the restricted substance concerned was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years.
@@ -4926,18 +4864,18 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 #### 40 Defence to charge of supplying restricted substance to person under 18 years
 
-(1) It is a defence to a charge in respect of a contravention of [section 39(1)](#DLM2019829) if the person charged proves that he or she had no reasonable grounds to suspect that the person to whom he or she supplied the restricted substance was under the age of 18 years.
+(1) It is a defence to a charge in respect of a contravention of section 39(1) if the person charged proves that he or she had no reasonable grounds to suspect that the person to whom he or she supplied the restricted substance was under the age of 18 years.
 
 (2) A person has the defence in subsection (1) if he or she proves that he or she—
 
-- (a) sighted an evidence of age document (within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989) for the person to whom the restricted substance was supplied, indicating that the person was of or over the age of 18 years; and
+- (a) sighted an evidence of age document (within the meaning of section 2A of the Sale of Liquor Act 1989) for the person to whom the restricted substance was supplied, indicating that the person was of or over the age of 18 years; and
 - (b) reasonably believed that the evidence of age document—
   - (i) was valid; and
   - (ii) related to the person to whom the restricted substance was supplied.
 
 (3) Subsection (2) does not affect the generality of subsection (1).
 
-(4) It is not a defence to a charge in respect of a contravention of [section 39(1)](#DLM2019829)—
+(4) It is not a defence to a charge in respect of a contravention of section 39(1)—
 
 - (a) that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years; or
 - (b) that the person charged believed on reasonable grounds that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years.
@@ -5207,7 +5145,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 (3) A person appointed under subsection (1) is not by virtue of that appointment alone—
 
 - (a) an officer or employee of the Public Service; or
-- (b) a person to whom the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies.
+- (b) a person to whom the State Sector Act 1988 or the Government Superannuation Fund Act 1956 applies.
 
 (4) The Director-General of Health must not appoint a person under subsection (1) unless the Director-General is satisfied that he or she is suitably qualified and trained and is a fit and proper person for appointment as an enforcement officer.
 
@@ -5243,7 +5181,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 - (a) find out whether this Part is being complied with in relation to that restricted substance:
 - (b) find out the extent to which this Part is not being complied with in relation to that restricted substance:
-- (c) exercise the powers given by [section 58](#DLM2019862).
+- (c) exercise the powers given by section 58.
 
 (2) Subsection (1) does not apply to a dwellinghouse or other residential accommodation.
 
@@ -5252,7 +5190,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 - (a) inspect the place:
 - (b) take photographs or videos of the place:
 - (c) copy any documents or records (of any kind) relating to a restricted substance:
-- (d) exercise the powers given by [section 58](#DLM2019862):
+- (d) exercise the powers given by section 58:
 - (e) inspect any article or material (for example, advertising material and display signage) in relation to which a restriction or requirement is imposed by or under this Part.
 
 (4) Nothing in subsection (2) prevents an enforcement officer or a constable from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection (3)—
@@ -5295,7 +5233,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 - (b) take photographs or videos of the place:
 - (c) seize any restricted substance, document or record (of any kind), or other article relating to a restricted substance (for example, any advertising or labelling material):
 - (d) copy any documents or records (of any kind) relating to the restricted substance:
-- (e) exercise the powers given by [section 58](#DLM2019862).
+- (e) exercise the powers given by section 58.
 
 (4) Nothing in subsection (2) prevents a constable from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection (3)—
 
@@ -5366,7 +5304,7 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 (1) An information in respect of an offence against this Part may be laid at any time within 1 year after the time the matter it relates to arose.
 
-(2) Subsection (1) overrides [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957.
+(2) Subsection (1) overrides section 14 of the Summary Proceedings Act 1957.
 
 1990 No 108 [s 41F(2), (3)](../1990/108-smoke-free-environments-act-1990.md#DLM224728)
 
@@ -5521,10 +5459,10 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 (3) The Acts are the—
 
-- (a) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (b) [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
-- (c) [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587):
-- (d) [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468).
+- (a) Customs and Excise Act 1996:
+- (b) Fair Trading Act 1986:
+- (c) Imports and Exports (Restrictions) Act 1988:
+- (d) Ozone Layer Protection Act 1996.
 
 <a id="DLM2019873"></a>
 
@@ -5532,19 +5470,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under [s
 
 The following enactments in the principal Act do not apply to restricted substances:
 
-- (a) the definition of **supply** in [section 2(1)](#DLM436106):
-- (b) [section 12](#DLM436276):
-- (c) [section 13(1)(a)](#DLM436407):
-- (d) [sections 14 to 16](#DLM436422):
-- (e) [section 18](#DLM436426):
-- (f) [sections 27](#DLM436491) and [28](#DLM436492):
-- (g) [sections 32](#DLM436521) and [33](#DLM436528).
+- (a) the definition of **supply** in section 2(1):
+- (b) section 12:
+- (c) section 13(1)(a):
+- (d) sections 14 to 16:
+- (e) section 18:
+- (f) sections 27 and 28:
+- (g) sections 32 and 33.
 
 <a id="DLM2019874"></a>
 
 #### 66 Application of section 31 of principal Act to this Part
 
-For the purposes of this Part, [section 31(2)](#DLM436508) of the principal Act applies as if there were inserted,—
+For the purposes of this Part, section 31(2) of the principal Act applies as if there were inserted,—
 
 - (a) after the words “officer of Customs”, the words “or enforcement officer”; and
 - (b) after the words “precursor substance”, the words “or restricted substance”.
@@ -5593,20 +5531,97 @@ This Act comes into force on 1 April 2008.
 
 #### 6 Amnesty in relation to use and possession for personal use of BZP
 
-(1) Despite [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of this Act and [section 7](#DLM436239) of the principal Act, it is not an offence for a person, in relation to any of the controlled drugs added by section 4 of this Act to [Part 1](#DLM436723) of Schedule 3 of the principal Act, to do either or both of the following before 1 October 2008:
+(1) Despite section 4 of this Act and section 7 of the principal Act, it is not an offence for a person, in relation to any of the controlled drugs added by section 4 of this Act to Part 1 of Schedule 3 of the principal Act, to do either or both of the following before 1 October 2008:
 
-- (a) to possess for his or her own use an amount of that controlled drug that is less than the amount, level, or quantity at and over which that controlled drug is presumed to be for supply, as specified in [Schedule 5](#DLM436784) of the principal Act (as amended by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of this Act):
+- (a) to possess for his or her own use an amount of that controlled drug that is less than the amount, level, or quantity at and over which that controlled drug is presumed to be for supply, as specified in Schedule 5 of the principal Act (as amended by section 5 of this Act):
 - (b) to use that controlled drug.
 
-(2) This section is subject to [section 6](#DLM436222) of the principal Act and to [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of this Act.
+(2) This section is subject to section 6 of the principal Act and to section 5 of this Act.
 
 (3) This section expires at the close of 30 September 2008.
+
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4844200"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4844201"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4844204"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4844205"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4844206"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4844207"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4844209"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5646,6 +5661,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133), [333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135)
 
 Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause 3](../../../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md#DLM3832914)
 
