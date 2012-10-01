@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2012
+**Version as at:** 1 October 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -342,9 +342,6 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | 128E(5) | Failure to release vehicle towed away, in certain circumstances | — | — | 280 | — |
 | *Land Transport Management Act 2003:* |  |  |  |  |  |
 | [54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) | Person fails or refuses to pay toll | — | — | 40 | 40 |
-| *Transport (Vehicle and Driver Registration and Licensing) Act 1986:* |  |  |  |  |  |
-| [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Using, etc, unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in the prescribed manner | — | — | 200 | — |
-| [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Unauthorised, deceptive, or obscured registration plates or unauthorised licence, etc | — | — | 200 | — |
 | *Heavy Motor Vehicle Regulations 1974:* |  |  |  |  |  |
 | [5(5)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44377) | Unlawful use of Class C road | — | — | 370 | — |
 | [8(3)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44396) | Failure to comply with conditions of permit to exceed minimum tyre pressure | — | — | 150 | — |
@@ -454,13 +451,10 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
 | *Land Transport (Driver Licensing) Rule 1999 (91001):* |  |  |  |  |  |
-| [16(1)(a)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives without being properly accompanied | — | — | 100 | — |
-| [16(1)(b)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for car | — | — | 100 | — |
-| [16(1)(c)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for moped | — | — | 100 | — |
-| [16(1)(c)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives between hours of 10 pm and 5 am | — | — | 100 | — |
-| [16(1)(d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Fails to display L plate as required for motorcycle | — | — | 100 | — |
-| [16(1)(d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives in breach of various specified conditions | — | — | 100 | — |
+| [16(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives in breach of various specified conditions | — | — | 100 | — |
 | [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353) | Drives in breach of various specified conditions | — | — | 100 | — |
+| 19H(3) | Drives in breach of conditions applying to stage 2 of accelerated licensing process | — | — | 100 | — |
+| 19K(3) | Drives in breach of conditions applying to stage 3 of accelerated licensing process | — | — | 100 | — |
 | [37(2)](100-land-transport-driver-licensing-rule-1999.md#DLM281510) | Person must surrender driver identification card as and when required under the Driver Licensing rule | 500 | — | — | — |
 | [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives in breach of automatic transmission condition | — | — | 100 | — |
 | [105](100-land-transport-driver-licensing-rule-1999.md#DLM282207) | Person must not deface, alter, or tamper with the characteristics, or features of, or information displayed on, a driver licence or driver identification card | 500 | — | — | — |
@@ -1000,6 +994,9 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2012, by [regulation 4(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
+- Schedule 1: amended, on 1 October 2012, by [regulation 4(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
+- Schedule 1: amended, on 1 October 2012, by [regulation 4](../2011/366-land-transport-offences-and-penalties-amendment-regulations-no-3-2011.md#DLM4066308) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2011 (SR 2011/366).
 - Schedule 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, at 5 am on 25 March 2012, by [regulation 5(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001157) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
@@ -1310,14 +1307,12 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
 |  |  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
 |  |  |  |  | - (c) to remain for evidential breath test or blood test | 50 |
-|  |  | [77(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434850) |  | Operating motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 20 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 1–5 omissions | 10 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 6–10 omissions | 20 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 11 or more omissions | 30 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person fails to produce logbook | 35 |
-| 1A. Land Transport (Driver Licensing) Rule 1999 (91001) |  | [16(1)(a), (c)(ii) or (iii), or (d)(ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) |  | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches clause 16(1)(a), (c)(ii) or (iii), or (d)(ii), 18, or 57 | 35 |
-|  | [16(1)(b), (c)(i), or (d)(i)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) |  | Failure to display L plate as required | 25 |  |
-| 1B. Transport (Vehicle and Driver Registration and Licensing) Act 1986 |  | [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) |  | Use of unauthorised, deceptive, or obscured plates | 25 |
+| 1A. [Land Transport (Driver Licensing) Rule 1999](100-land-transport-driver-licensing-rule-1999.md#DLM280561) (91001) |  | [16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) |  | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches [clause 16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | 35 |
+|  | [16(1)(b), (c)(i), or (d)(i)(B)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) |  | Failure to display L plate as required | 25 |  |
 | 2. Land Transport (Road User) Rule 2004 (61001) |  | [2.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to drive as near as practicable to the left of the roadway | 20 |
 |  | [2.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to allow impeded traffic to pass | 20 |  |
 |  |  | [2.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) |  | Unsafe passing | 35 |
@@ -1365,13 +1360,14 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 1 October 2012, by [regulation 5(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 2 Part 1 item 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 7 August 2011, by [section 100(1)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 1 May 2011, by [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 2 Part 1 item 1A: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Schedule 2 Part 1 item 1B: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Schedule 2 Part 1 item 1A: replaced, on 1 October 2012, by [regulation 5(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
+- Schedule 2 Part 1 item 1B: revoked, on 1 October 2012, by [regulation 5(4)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(4)(a)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
@@ -1758,6 +1754,7 @@ I am seizing and impounding, or seizing and authorising the impoundment of, the 
 - (\_\_(c) you did not hold a driver licence and you were previously forbidden to drive on \[*date*\] because you were unlicensed or your driver licence had expired.
 - (\_\_(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Land Transport Act 1998 (the **Act**) within the last 4 years.
 - (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
+- (\_\_(f) you drove contrary to the conditions of an alcohol interlock licence.
 
 ###### The vehicle driven by you is seized and impounded for 28 days.
 
@@ -1809,6 +1806,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
     - (iv) the driver—
       - (A) had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams per 100 millilitres of blood, or failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; and
       - (B) had been convicted of 2 or more offences against [section 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
+    - (v) the driver was driving contrary to the conditions of an alcohol interlock licence; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
   - (d) the registered person did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
   - (e) the registered person took all reasonable steps to prevent the driver from driving the vehicle; or
@@ -1861,6 +1859,8 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A form: amended, on 1 October 2012, by [regulation 6(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678909) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
+- Schedule 4A form: amended, on 1 October 2012, by [regulation 6(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678909) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 4A form: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -2175,11 +2175,15 @@ Every notice appealed against continues in force pending the determination of th
 | --- | --- |
 | **Provision** | **Brief description of offence** |
 | [Section 34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) of the Land Transport Act 1998 | Operating motor vehicle without displaying current evidence of vehicle inspection |
-| [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using or permitting on road unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in prescribed manner |
-| [Section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using or permitting on road motor vehicle that has unauthorised, deceptive, or obscured registration plates, or unauthorised licence |
 | [Clause 8.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) of Land Transport (Road User) Rule 2004 | Failure to display light on parked goods-service vehicle |
 | Clause 2.3(5) of Land Transport Rule: Tyres and Wheels 2001 | Using tyre with worn, damaged, or visible cords |
 | Clause 2.3(13) to (17) of Land Transport Rule: Tyres and Wheels 2001 | Using tyre without adequate tread pattern or depth |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 1 October 2012, by [regulation 7](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678910) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -2191,7 +2195,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2231,6 +2235,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2012](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678900) (SR 2012/228)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2011](../2011/366-land-transport-offences-and-penalties-amendment-regulations-no-3-2011.md#DLM4066314) (SR 2011/366)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001165) (SR 2011/324)
 
