@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2012-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 16 September 2008
 
@@ -702,60 +702,37 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 #### 37 General searches of people in custody
 
-(1) This section applies to any person who—
+<details><summary>Amendment history</summary>
 
-- (a) has been taken into lawful custody; and
-- (b) is—
-  - (i) at a Police station; or
-  - (ii) in other premises, or in a vehicle, being used for Police purposes; and
-- (c) is to be detained securely (whether pending a decision as to bail under [section 21](../2000/38-bail-act-2000.md#DLM68931) of the Bail Act 2000, or in any other circumstances).
+- Section 37: repealed, on 1 October 2012, by [section 336(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) A constable, or a searcher used in accordance with [section 38](#DLM1102238), may—
+</details>
 
-- (a) conduct a search of a person to whom subsection (1) applies; and
-- (b) take from him or her all money, and all or any property, found on him or her or in his or her possession.
-
-(3) In acting under subsection (2), a constable or searcher may use or cause to be used any reasonable force necessary to conduct a search or take any money or property.
-
-(4) Nothing in this section affects the right at common law of a constable to search any person on the person’s arrest.
-
-1958 No 109 [s 57A(1), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+*\[Repealed\]*
 
 <a id="DLM1102238"></a>
 
 #### 38 Searchers
 
-(1) The Police employee in charge of the place or vehicle in which a person is detained in custody may use a searcher to carry out a search of the person under [section 37](#DLM1102237) if—
+<details><summary>Amendment history</summary>
 
-- (a) the searcher’s use is necessary to enable the search to be carried out—
-  - (i) by someone of the same sex as the person; or
-  - (ii) within a reasonable time of the person’s being taken into custody; and
-- (b) the Police employee is satisfied that the searcher has received appropriate training.
+- Section 38: repealed, on 1 October 2012, by [section 336(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) The searcher must carry out the search as if he or she were a Police employee.
+</details>
 
-1958 No 109 [s 57B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+*\[Repealed\]*
 
 <a id="DLM1102239"></a>
 
 #### 39 Property taken from people in custody
 
-(1) All money and every item of property taken from a person under [section 37](#DLM1102237) must be returned to him or her when he or she is released from custody, except—
+<details><summary>Amendment history</summary>
 
-- (a) any money or property that, in the opinion of a constable, may need to be given in evidence in proceedings arising out of a charge brought against the person:
-- (b) any money or property whose possession by the person may, in the opinion of a constable, constitute an offence.
+- Section 39: repealed, on 1 October 2012, by [section 336(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) Despite subsection (1), where a person to whom [section 37(1)](#DLM1102237) applies is released from Police custody, all money and every item of property taken from him or her under section 37 (other than money or property of a kind described in subsection (1)(a) or (b)) must, where practicable, be delivered—
+</details>
 
-- (a) to the person into whose custody he or she is released; or
-- (b) if he or she is being released from Police custody in order to be held in custody in a facility, to the person in charge of the facility.
-
-(3) Subsection (1) is subject to an order of the Court made under—
-
-- (a) [section 40](#DLM1102240); or
-- (b) [section 404](../1961/43-crimes-act-1961.md#DLM332179) of the Crimes Act 1961.
-
-1958 No 109 [s 57A(1), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+*\[Repealed\]*
 
 <a id="DLM1102240"></a>
 
@@ -2090,9 +2067,17 @@ The Schedule 1C set out in [Schedule 3](#DLM1102407) of this Act is inserted aft
 
 A Police employee warranted as a Police jailer and escort has the following powers:
 
-- (a) the powers of a constable under [sections 32](#DLM1351201), [33](#DLM1351206), [36](#DLM1102233), and [37](#DLM1102237) of this Act:
+- (a) the powers of a constable under [sections 32](#DLM1351201), [33](#DLM1351206), and [36](#DLM1102233) of this Act:
+- (ab) the powers of a constable under [section 11](../2012/24-search-and-surveillance-act-2012.md#DLM2136643) of the Search and Surveillance Act 2012:
 - (b) the powers of a constable to search a person in the lawful custody of the Police:
 - (c) the powers of a constable to transport, or accompany during transport, a person in the lawful custody of the Police to or from any destination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(a): amended, on 1 October 2012, by [section 336(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
+- Schedule 1 clause 1(ab): inserted, on 1 October 2012, by [section 336(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1102387"></a>
 
@@ -2141,15 +2126,29 @@ A Police employee warranted as a Police specialist crime investigator has the fo
 - (b) the powers of a constable to execute any warrant, order, or other process of any court or of any Judge, Community Magistrate, or Justice:
 - (c) the powers of a constable to execute any unexecuted process for the arrest of any person without having the process in his or her possession:
 - (d) where authorised by a constable to arrest a person for an offence, the powers of a constable to arrest that person:
-- (e) the powers of a constable under [sections 32](#DLM1351201), [33](#DLM1351206), and [37](#DLM1102237) of this Act:
+- (e) the powers of a constable under sections [32](#DLM1351201) and [33](#DLM1351206) of this Act:
+- (ea) the powers of a constable under [section 11](../2012/24-search-and-surveillance-act-2012.md#DLM2136643) of the Search and Surveillance Act 2012:
 - (f) the powers of a constable to search a person in the lawful custody of the Police:
 - (g) the powers of a constable to transport, or accompany during transport, a person in the lawful custody of the Police to or from any destination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(e): amended, on 1 October 2012, by [section 336(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
+- Schedule 1 clause 4(ea): inserted, on 1 October 2012, by [section 336(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1102392"></a>
 
 #### 5
 
-The power in clause 4(b) does not include the power to stop a vehicle under [section 314B](../1961/43-crimes-act-1961.md#DLM331223) of the Crimes Act 1961.
+The power in clause 4(b) does not include the power to stop a vehicle under [section 121](../2012/24-search-and-surveillance-act-2012.md#DLM2136818) of the Search and Surveillance Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: amended, on 1 October 2012, by [section 336(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137147) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1102393"></a>
 
@@ -3087,11 +3086,88 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 #### [Police (United Nations) Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/124-police-united-nations-regulations-1964.md) (SR 1964/124)
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4852007"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4852008"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4852011"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4852012"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4852013"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4852014"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4852016"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Policing Act 2008. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3131,6 +3207,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 336](../2012/24-search-and-surveillance-act-2012.md#DLM2137147)
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289)
 
