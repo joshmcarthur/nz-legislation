@@ -10,9 +10,9 @@ gazetted: "1994-09-01"
 
 # Films, Videos, and Publications Classification Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/189/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations administered by the Ministry of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 149](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314419) and [176](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314473) of the Films, Videos, and Publications Classification Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -496,47 +496,52 @@ the labelling body shall seek the advice of the Classification Office, and shall
 
 </details>
 
-### Affixing of labels to films
+### Films labels
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 22 May 2005, by [regulation 9](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314921) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Heading: replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
 <a id="DLM194607"></a>
 
-#### 19 Affixing of labels
+#### 19 Displaying labels
 
-(1) Subject to [sections 7](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313426) and [8](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313427) of the Act, every film that is supplied to the public or offered for supply to the public shall have affixed to it, in the following manner, the label issued in respect of that film:
+(1) Except as provided in [sections 7](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313426) and [8](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313427) of the Act, every film that is supplied to the public or offered for supply to the public must have displayed on it, in the following manner, the label issued in respect of that film:
 
-- (a) 1 copy of the label shall be affixed securely to the front of the display case relating to that film; and
-- (b) 1 copy of the label shall be affixed securely,—
-  - (i) in the case of a film that is kept in a cassette, to the spine of the cassette or to the front face of the cassette:
-  - (ii) in the case of a film that is kept on a spool or other similar device, to the front face of that spool or device:
-  - (iii) in the case of a film that takes the form of a video disc or other similar device, on a suitable surface of that disk or device, unless the affixing of a label on any part of the film would prevent the viewing of the film.
+- (a) 1 copy of the label must be displayed,—
+  - (i) if there is a film slick inserted inside the sleeve of the display case relating to the film, on that film slick so as to be visible through the front face of the display case; or
+  - (ii) if there is no film slick inserted inside the sleeve of the display case relating to the film, on the front face of the display case; and
+- (b) 1 copy of the label must also be displayed,—
+  - (i) if the film is in a cassette, on the front face of the cassette or on the spine of the cassette; or
+  - (ii) if the film is on a spool or other similar device, on the front face of the spool or device.
 
-(2) Notwithstanding anything in paragraph (a) of subclause (1), where any film slick is affixed to, or inserted inside any sleeve of, any display case so as to be viewed through the display case, the label required by that paragraph to be affixed to the face of the display case through which that slick may be viewed shall, instead of being affixed to that face, be affixed to the film slick so as to be viewed through that face.
+(2) Every label required to be displayed, pursuant to this regulation, on any film must be of the following size:
 
-(3) Every label required to be affixed, pursuant to this regulation, to any film shall be of the following size:
+- (a) in the case of a label required to be displayed pursuant to subclause (1)(a), not less than 2.5 cm in height and not less than 5.5 cm in width:
+- (b) in the case of a label required to be displayed pursuant to subclause (1)(b), not less than 1.75 cm in height and not less than 4.5 cm in width.
 
-- (a) in the case of a label required to be affixed pursuant to paragraph (a) of subclause (1), not less than 2.5 cm in height nor less than 5.5 cm in width:
-- (b) in the case of a label required to be affixed pursuant to paragraph (b) of subclause (1), not less than 1.75 cm in height nor less than 4.5 cm in width.
+<details><summary>Amendment history</summary>
+
+- Regulation 19: replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM194608"></a>
 
-#### 20 Further requirements relating to affixing of labels
+#### 20 Further requirements relating to display of labels
 
-(1) Subject to subclauses (3) and (4), every label required to be affixed, pursuant to [regulation 19](#DLM194607), to any film shall be affixed in such a manner that it is fully visible at all times, and shall not be obscured by any other matter, or be altered or defaced in any way.
+(1) Subject to subclauses (3) and (4), every label required to be displayed, pursuant to [regulation 19](#DLM194607), on any film must be displayed in such a manner that it is fully visible at all times, and shall not be obscured by any other matter, or be altered or defaced in any way.
 
-(2) Where the face or spine of any display case, cassette, spool, device, or film, or any film slick, already has displayed on it any classification issued by an overseas classification authority, the label required to be affixed pursuant to [regulation 19](#DLM194607) to any such face, spine, or film, or any film slick, shall, where practicable, be so affixed that the other classification is so far as possible no longer visible.
+(2) Where the face or spine of any display case, cassette, spool, device, or film, or any film slick, already has displayed on it any classification issued by an overseas classification authority, the label required to be displayed, pursuant to [regulation 19](#DLM194607), on any such face, spine, or film, or any film slick, shall, where practicable, be displayed so that the other classification is so far as possible no longer visible.
 
 (3) Where—
 
-- (a) any label is affixed, pursuant to [regulation 19](#DLM194607), to any display case, cassette, spool, device, or film; and
+- (a) any label is displayed, pursuant to [regulation 19](#DLM194607), on any display case, cassette, spool, device, or film; and
 - (b) that label is deemed, under [section 36(5)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313473) of the Act, to be cancelled,—
 
-any new label affixed, pursuant to [regulation 19](#DLM194607), to that display case, cassette, spool, device, or film shall be so affixed that the cancelled label is no longer visible.
+any new label displayed, pursuant to [regulation 19](#DLM194607), on that display case, cassette, spool, device, or film must be displayed so that the cancelled label is no longer visible.
 
 (4) Where it is not possible to comply with subclause (3), the cancelled label shall be permanently obscured by some other means, or shall be removed.
 
@@ -547,26 +552,38 @@ any new label affixed, pursuant to [regulation 19](#DLM194607), to that display 
 - (c) that film has had assigned to it any rating specified in [regulation 12(1)](#DLM194188); and
 - (d) the Chief Censor considers that compliance with all or any of the requirements of subclauses (1) and (2) of [regulation 19](#DLM194607) would be impractical or unduly burdensome in respect of that film,—
 
-the label issued under the Act in respect of that film shall be affixed to that film by such alternative method approved by the Chief Censor as will ensure that the rating assigned to that film is brought to the attention of purchasers of that film.
+the label issued under the Act in respect of that film must be displayed on that film by such alternative method approved by the Chief Censor as will ensure that the rating assigned to that film is brought to the attention of purchasers of that film.
 
-### Affixing, etc, of labels for other publications that are classified as restricted publications
+<details><summary>Amendment history</summary>
+
+- Regulation 20 heading: amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20(1): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20(2): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20(3): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20(3)(a): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20(5): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+### Labels for other publications that are classified as restricted publications
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 22 May 2005, by [regulation 10](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314923) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Heading: amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
 <a id="DLM194611"></a>
 
-#### 20A Labels must be affixed, etc, in manner specified in relevant condition under section 27(4)(a) of Act
+#### 20A Labels must be displayed, etc, in manner specified in relevant condition under section 27(4)(a) of Act
 
 (1) A label issued in respect of a publication under [regulation 18A](#DLM194601) or [regulation 18B](#DLM194603) must, when the publication is on public display, be—
 
-- (a) affixed to the publication in the manner specified by the Classification Office or the Board of Review in the relevant condition imposed pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act; or
+- (a) displayed on the publication in the manner specified in the relevant condition imposed by the Classification Office or the Board of Review pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act; or
 - (b) brought in some other, more practical or convenient way to the attention of persons to whom the publication is displayed in the manner specified by the Classification Office or the Board of Review in the relevant condition imposed pursuant to [section 27(4)(a)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act.
 
-(2) Every label required to be affixed to a publication, or brought to the attention of persons to whom the publication is displayed, as provided in subclause (1), must be of the following size:
+(2) Every label required to be displayed on a publication, or brought to the attention of persons to whom the publication is displayed, as provided in subclause (1), must be of the following size:
 
 - (a) not less than 2.5 cm in height; and
 - (b) not less than 5.5 cm in width.
@@ -574,25 +591,27 @@ the label issued under the Act in respect of that film shall be affixed to that 
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 22 May 2005, by [regulation 10](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314923) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 20A heading: amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20A(1)(a): replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 20A(2): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
 <a id="DLM194613"></a>
 
-#### 20B Further requirements as to affixing, etc, of labels
+#### 20B Cancelled labels
 
-(1) This subclause applies when a label (the **cancelled label**)—
+(1) This regulation applies when a label issued in respect of a publication under [regulation 18A](#DLM194601) or [18B](#DLM194603) is deemed, under [section 36A(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313474) of the Act, to be cancelled.
 
-- (a) is affixed to a publication, or brought to the attention of persons to whom the publication is displayed, as provided in [regulation 20A](#DLM194611); and
-- (b) is deemed, under [section 36A(3)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313474) of the Act, to be cancelled.
+(2) The label must be—
 
-(2) When subclause (1) applies, a new label affixed to the publication, or brought to the attention of persons to whom the publication is displayed, as provided in [regulation 20A](#DLM194611), must be affixed to the publication, or brought to the attention of persons to whom the publication is displayed, in such a way that the cancelled label is no longer visible.
-
-(3) Where it is not possible to comply with subclause (2), the cancelled label must be permanently obscured by some other means, or must be removed.
+- (a) removed; or
+- (b) covered by the new label so as to no longer be visible; or
+- (c) permanently obscured by some other means.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20B: inserted, on 22 May 2005, by [regulation 10](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314923) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 20B: replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -808,7 +827,7 @@ the Classification Office shall give the person who submitted the film poster to
 
 #### 35 Register of Classification Decisions
 
-(1) The Register of Classification Decisions kept under [section 39](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313482) of the Act shall contain the following particulars with respect to each publication examined by the Classification Office or the Board of Review:
+(1) The Register of Classification Decisions established and maintained under [section 39](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313482) of the Act shall contain the following information with respect to each publication examined by the Classification Office or the Board of Review:
 
 - (a) the name of the person or court submitting or referring the publication to the Classification Office for examination or, as the case may be, to the Board of Review for review:
 - (b) where the publication is a film submitted to the Classification Office pursuant to [section 12](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act, the name of the person who applied to the labelling body for the issue of a label in respect of the film:
@@ -819,31 +838,33 @@ the Classification Office shall give the person who submitted the film poster to
   - (i) the main feature on the film; and
   - (ii) every trailer included on the film:
 - (g) in the case of a film, the film's format:
-- (h) the decision of the Classification Office or, as the case requires, the Board of Review in respect of the publication, and the date of the entry of the decision in the register:
+- (h) *\[Revoked\]*
 - (i) where the Act requires that the Classification Office or the Board of Review give its reasons for the decision, a summary of the reasons for the decision:
 - (j) where, pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act, the Classification Office or the Board of Review has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions:
-- (k) such other particulars as the Classification Office considers necessary or desirable.
+- (k) such other information as the Classification Office considers necessary or desirable.
 
-(2) The particulars required by subclause (1) to be entered in the register in respect of a publication are in addition to the matters required by paragraphs (a) and (b) of [section 39(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313482) of the Act to be entered in respect of that publication.
+(2) The information required by subclause (1) to be entered in the register in respect of a publication are in addition to the matters required by section 39(3)(a) to (c) of the Act to be entered in respect of that publication.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 35(1)(h): revoked, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 35(1)(k): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 35(2): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM194635"></a>
 
 #### 36 List of decisions
 
-Every list of decisions produced pursuant to [section 40](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313483) of the Act shall contain, in addition to the matters required to be included by subsection (2)(b) of that section, the following matters in respect of each publication listed in it:
+<details><summary>Amendment history</summary>
 
-- (a) the name of the person or court submitting or referring the publication to the Classification Office for examination or, as the case may be, to the Board of Review for review:
-- (b) where the publication is a film submitted to the Classification Office pursuant to [section 12](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313434) of the Act, the name of the person who applied to the labelling body for the issue of a label in respect of the film:
-- (c) the title of the publication and, in the case of a film, the title of every trailer included on the film:
-- (d) the name of the maker of the publication, and its country of origin:
-- (e) in the case of a film, the running time of—
-  - (i) the main feature on the film; and
-  - (ii) every trailer included on the film:
-- (f) in the case of a film, the film's format:
-- (g) the decision of the Classification Office or, as the case requires, the Board of Review in respect of the publication, and the date of the entry of the decision in the register:
-- (h) where the Act requires that the Classification Office or the Board of Review give its reasons for the decision, a summary of the reasons for the decision:
-- (i) where, pursuant to [section 27](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313459) of the Act, the Classification Office or the Board of Review has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions:
-- (j) such other particulars as the Classification Office considers necessary or desirable, being particulars that have been entered in the register in respect of the publication.
+- Regulation 36: revoked, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM194636"></a>
 
@@ -1002,11 +1023,19 @@ the provisions of those paragraphs shall, in addition to requiring the rating sy
 - (a) shall be in the form provided for that purpose by the Secretary; and
 - (b) shall include the following matters:
   - (i) particulars sufficient to identify the publication in respect of which a review by the Board of Review is sought; and
-  - (ii) the date of the decision of the Classification Office in respect of the publication, and the date of publication of the list produced in accordance with [section 40](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313483) of the Act in which that decision is recorded; and
+  - (ii) the date on which the Classification Office gave notice of its decision under [section 38(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313479) of the Act; and
+  - (iii) the date of entry of the decision in the register; and
 - (c) the applicant's interest in the publication; and
 - (d) the reasons why the applicant considers that the publication to which the application relates should be reviewed by the Board of Review.
 
 (2) As soon as practicable after receiving an application for leave under [section 47(2)(e)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Act, the Secretary shall decide whether or not to grant leave to the applicant, and shall notify the applicant in writing of his or her decision and, where leave is refused, of the reasons for that refusal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1)(b)(ii): replaced, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Regulation 43(1)(b)(iii): inserted, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM194646"></a>
 
@@ -1058,13 +1087,13 @@ The Classification Office may refuse to examine any publication whose condition 
 
 #### 47 Search warrants
 
-Every search warrant issued under [section 109](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) or [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) or [section 109B](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101) of the Act must be in [form 2](#DLM195111).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 47: amended, on 11 March 2005, by [regulation 11](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314927) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
+- Regulation 47: revoked, on 1 October 2012, by [regulation 4](../2012/236-films-videos-and-publications-classification-amendment-regulations-2012.md#DLM4680256) of the Films, Videos, and Publications Classification Amendment Regulations 2012 (SR 2012/236).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM194654"></a>
 
@@ -1319,8 +1348,14 @@ The table referred to in [regulation 61(4)](#DLM194671) is as follows:
 
 Where the labelling body issues a label in respect of a film to which this Part applies, and that film already has displayed on it a label issued under the Video Recordings Act 1987, [regulation 20](#DLM194608) shall be deemed—
 
-- (a) to require the new label to be so affixed to the film that the old label is so far as possible no longer visible; or
+- (a) to require the new label to be displayed on the film in such a way that the old label is so far as possible no longer visible; or
 - (b) where it is not possible to comply with the requirement specified in paragraph (a), to require the old label to be permanently obscured by some other means, or to be removed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62(a): amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 ### Film posters approved under Films Act 1983
 
@@ -1470,7 +1505,7 @@ Wellington
 
 - (1) Pursuant to [section 47](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Films, Videos, and Publications Classification Act 1993, I hereby apply for a review, by the Film and Literature Board of Review, of the publication specified in paragraph 2 of this application.
 - I am making this application pursuant to paragraph (a) (*or* (b) *or* (c) *or* (d) *or* (e)) of [section 47(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313496) of the Films, Videos, and Publications Classification Act 1993.
-- The decision of the Classification Office in respect of the publication was recorded in a list produced in accordance with [section 40](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313483) of that Act and published on \[*date*\].
+- The decision of the Classification Office in respect of the publication was entered in the register of classification decisions on \[*date*\].
 - (2) The particulars of the publication are: \[*insert particulars sufficient to identify the publication*\].
 - (3) My name and address are as follows:
 
@@ -1484,111 +1519,21 @@ Signature of applicant:
 
 Date:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 1 October 2012, by [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
 <a id="DLM195111"></a>
 
 ### 2 Search warrant
 
 [r 47](#DLM194652)
 
-[Section 109](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) or [109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) or [109B](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101), Films, Videos, and Publications Classification Act 1993
-
-No  \_\_\_\_ / 20 \_\_\_\_
-
-**To** every Inspector of Publications; and
-
-every constable
-
-I am satisfied on an application in writing made on oath under [section 109](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) (*or* [109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) *or* [109B](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101)) of the Films, Videos, and Publications Classification Act 1993 (the **Act**) by \[*full name*\], an Inspector of Publications (*or* a constable), that there are reasonable grounds for believing that there is in (*or* on) \[*describe place or thing that may be searched pursuant to the warrant*\] the following property \[*insert description of the kind of property to be searched for and seized*\], being—
-
-\***if search warrant issued by District Court Judge, Registrar, etc, under [section 109](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) of Act**
-
-\*An objectionable publication that there are reasonable grounds to believe is being kept for the purpose of being so dealt with as to constitute an offence against [section 123](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314143) (*or* [section 124](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) *or* [section 127](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) *or* [section 129](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314159)) of the Act.
-
-***or***
-
-\*A thing that there are reasonable grounds to believe will be evidence of the commission of an offence against [section 123](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314143) (*or* [section 124](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) *or* [section 127](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) *or* [section 129](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314159)) of the Act.
-
-***or***
-
-\*A thing that there are reasonable grounds to believe is intended to be used for the purpose of committing an offence against [section 123](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314143) (*or* [section 124](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) *or* [section 127](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) *or* [section 129](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155)) of the Act.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\***if search warrant issued by District Court Judge under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of Act**
-
-\*A publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against [section 126](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) (*or* [section 131A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171)) of the Act.
-
-***or***
-
-\*A thing that there are reasonable grounds to believe will be evidence of the commission of an offence against [section 126](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) (*or* [section 131A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171)) of the Act.
-
-\*I am, as required by [section 109A(1)(b)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act, also satisfied, on that application in writing made on oath, and after having had regard to the matters specified in paragraphs (a) to (c) of [section 109A(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act, that in all the circumstances it is reasonable to issue this warrant.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-**\*if search warrant issued by Registrar, etc, under [section 109B](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101) of Act**
-
-\*A publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against [section 126](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) (*or* [section 131A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171)) of the Act.
-
-***or***
-
-\*A thing that there are reasonable grounds to believe will be evidence of the commission of an offence against [section 126](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) (*or* [section 131A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171)) of the Act.
-
-\*I am, as required by [section 109B(a)(i) to (iii)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101) of the Act, also satisfied, on that application in writing made on oath, that, in the particular case,—
-
-- (i) that all reasonable efforts have been made to obtain a warrant under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act; and
-- (ii) that no District Court Judge is available to deal with an application under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act; and
-- (iii) that delaying a search until a warrant under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) could be obtained would create a real risk that the purpose of the search would be frustrated.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-This warrant authorises you, at any time by day or night within \[*specify the period during which the warrant may be executed, which may not exceed 14 days from the date of issue*\] days of the date of the issue of this warrant to enter and search the said  \_\_\_\_
-
-In exercising the authority conferred by this warrant, you may—
-
-- (a) use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (b) use such force as is reasonable in the circumstances for the purpose of effecting entry, and for breaking open anything in or on the place searched; and
-- (c) search for and seize the property described in this warrant.
-
-This warrant is subject to the following special conditions: \[*specify*\].
-
-The power to enter and search any place or thing pursuant to this warrant may be exercised on one occasion only.
-
-When executing this warrant you are required to comply with [sections 112](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314110) and [113(1)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314111) of the Act.
-
-If you seize any property pursuant to this warrant, you are required to comply with [section 113(2)](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314111) of the Act.
-
-Dated at: \[*place, date*\]
-
-\[*Signature*\]
-
-District Court Judge
-
-(*or* Justice of the Peace
-
-*or* Community Magistrate
-
-*or* Registrar (not being a constable)).
-
-###### Notes
-
-- (1) A District Court Judge, Justice, Community Magistrate, or Registrar may issue a warrant (for an offence against [section 123](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314143) or [section 124](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) or [section 127](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) or [section 129](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314159) of the Act) under [section 109](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) of the Act.
-- (2) Only a District Court Judge may issue a warrant (for an offence against [section 126](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) or [section 131A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of the Act) under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act.
-- (3) A Justice, Community Magistrate, or Registrar may issue a warrant (for an offence against [section 126](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) or [section 131A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of the Act) under [section 109B](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101) of the Act, but only if satisfied, on an application in writing made on oath, of the matters specified in section 109B(a) and (b) of the Act. Those matters include that, in the particular case,—
-  - (i) that all reasonable efforts have been made to obtain a warrant under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act; and
-  - (ii) that no District Court Judge is available to deal with an application under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) of the Act; and
-  - (iii) that delaying a search until a warrant under [section 109A](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) could be obtained would create a real risk that the purpose of the search would be frustrated.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 2: substituted, on 11 March 2005, by [regulation 15](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314937) of the Films, Videos, and Publications Classification Amendment Regulations 2005 (SR 2005/46).
-- Schedule 2 form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 form 2: revoked, on 1 October 2012, by [regulation 5](../2012/236-films-videos-and-publications-classification-amendment-regulations-2012.md#DLM4680257) of the Films, Videos, and Publications Classification Amendment Regulations 2012 (SR 2012/236).
 
 </details>
 
@@ -1665,7 +1610,7 @@ Date of notification in *Gazette*: 1 September 1994.
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Films, Videos, and Publications Classification Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1677,7 +1622,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1706,7 +1651,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62): [section 27](../../../act/public/2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444239)
+
+[Films, Videos, and Publications Classification Amendment Regulations 2012](../2012/236-films-videos-and-publications-classification-amendment-regulations-2012.md#DLM4680249) (SR 2012/236)
 
 [Films, Videos, and Publications Classification Amendment Regulations 2005](../2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md#DLM314794) (SR 2005/46)
 
