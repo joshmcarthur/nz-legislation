@@ -9,9 +9,9 @@ assent: "1987-07-01"
 
 # Telecommunications (Residual Provisions) Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/116-telecommunications-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/116-telecommunications-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/116/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/116-telecommunications-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/116-telecommunications-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/116/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 **Former title:** Telecommunications Act 1987
 
@@ -23,10 +23,11 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
+- Telecommunications (Residual Provisions) Act 1987: repealed, on 1 October 2012, by [section 341](../2012/24-search-and-surveillance-act-2012.md#DLM2137159) of the Search and Surveillance Act 2012 (2012 No 24).
 - Act title: amended, on 20 December 2001, by [section 159(3)](../2001/103-telecommunications-act-2001.md#DLM127741) of the Telecommunications Act 2001 (2001 No 103).
 
 </details>
@@ -1244,7 +1245,7 @@ Despite any enactment or rule of law, any requirements under Part 2 or regulatio
 
 ### 1 General
 
-This is a reprint of the Telecommunications (Residual Provisions) Act 1987. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications (Residual Provisions) Act 1987. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1284,6 +1285,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 341](../2012/24-search-and-surveillance-act-2012.md#DLM2137159)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
