@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 October 2012
 
 Michael Hardie Boys, Governor General
 
@@ -3857,13 +3857,13 @@ The chief executive may require and take securities under [section 156](https://
 
 #### 78 Search warrant
 
-Every search warrant issued pursuant to [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be in [form 11](#DLM221659).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 78: amended, on 9 January 2003, by [regulation 6](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166767) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Regulation 78: revoked, on 1 October 2012, by [regulation 4](../2012/233-customs-and-excise-amendment-regulations-2012.md#DLM4686829) of the Customs and Excise Amendment Regulations 2012 (SR 2012/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221284"></a>
 
@@ -3881,7 +3881,13 @@ Every search and viewing warrant issued under [section 38J](https://github.com/j
 
 #### 79 Report on emergency warrant
 
-A written report on the use of an emergency warrant under [section 171(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in [form 12](#DLM221666).
+<details><summary>Amendment history</summary>
+
+- Regulation 79: revoked, on 1 October 2012, by [regulation 4](../2012/233-customs-and-excise-amendment-regulations-2012.md#DLM4686829) of the Customs and Excise Amendment Regulations 2012 (SR 2012/233).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM221287"></a>
 
@@ -4897,44 +4903,9 @@ Wellington
 
 [r 78](#DLM221282)
 
-[Section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
-
-**To** every Customs officer (*or* \[*full name*\], Customs officer)
-
-I am satisfied on an application, in writing made on oath, that there are reasonable grounds to believe that there is in or on \[*specify place or thing*\] the following thing, namely:
-
-- (\*(a) any thing that there are reasonable grounds to believe may be evidence of—
-  - (i) the commission of an offence against \[*specify offence*\]; or
-  - (ii) the unlawful exportation or importation of \[*specify goods*\]; or
-- (\*(b) any thing that there are reasonable grounds to believe is intended to be used for the purpose of—
-  - (i) committing an offence against \[*specify offence*\]; or
-  - (ii) unlawfully exporting or importing \[*specify goods*\]; or
-- (\*(c) any thing that is liable to seizure under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-This is to authorise you—
-
-- (a) to enter and search the place or thing specified above on 1 occasion within 10 working days of the date of issue of this warrant at any time that is reasonable in the circumstances, subject to the following conditions (if any) \[*specify conditions*\]; and
-- (b) to use any assistance that is reasonable in the circumstances; and
-- (c) to use any force that is reasonable in the circumstances for making entry (whether by breaking open doors or otherwise) and for breaking open any thing and for preventing the removal from the premises of any thing; and
-- (d) to search for and seize any thing referred to in this warrant, and to seize any other thing that you have reasonable cause to suspect may be evidence of the commission of an offence in respect of which you could have obtained a warrant; and
-- (e) to detain a person who is at the specified place, or who arrives at that place while you are executing this warrant, until you are satisfied that the person is not connected with any thing referred to in this warrant; and
-- (f) to search a person who is at the specified place, or who arrives at that place while you are executing this warrant, if, while you are executing this warrant, you reasonably believe that the thing referred to in this warrant may be on the person's body.
-
-When executing this warrant, you are required to comply with [sections 168(3D) and (5) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
-
-If you seize any thing under this warrant, you are required to comply with [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
-
-Date:
-
-\[*Signature*\]<br>District Court Judge<br>(*or* Community Magistrate<br>*or* Justice of the Peace<br>*or* Registrar of a District Court)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 11: substituted, on 9 January 2003, by [regulation 7](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166768) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Schedule 2 form 11: revoked, on 1 October 2012, by [regulation 5](../2012/233-customs-and-excise-amendment-regulations-2012.md#DLM4686830) of the Customs and Excise Amendment Regulations 2012 (SR 2012/233).
 
 </details>
 
@@ -4985,29 +4956,11 @@ Signature of District Court Judge:
 
 [r 79](#DLM221286)
 
-[Section 171(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+<details><summary>Amendment history</summary>
 
-**To** \[*District Court Judge, Justice of the Peace, or Registrar of a District Court who granted emergency warrant*\]
+- Schedule 2 form 12: revoked, on 1 October 2012, by [regulation 5](../2012/233-customs-and-excise-amendment-regulations-2012.md#DLM4686830) of the Customs and Excise Amendment Regulations 2012 (SR 2012/233).
 
-**Report on execution and results of emergency warrant**
-
-- (1) Emergency warrant granted on:
-- (2) Customs officer to whom warrant issued:
-- (3) Date and time of entry:
-- (4) Type of premises, place, or thing:
-- (5) Time spent on premises:
-- (6) Number, type, and purpose of assistants to person specified in warrant:
-- (7) Force was (*or* was not) required to effect entry:
-- (8) Owner/occupier was (*or* was not) present:
-- (9) Results of warrant execution:
-
-Reporting officer: \[*Signature*\]
-
-Report number:
-
-Customs officer: \[*Signature*\]
-
-Date:
+</details>
 
 <a id="DLM221668"></a>
 
@@ -12530,19 +12483,13 @@ Pursuant to the Customs and Excise Act 1996, His Excellency the Governor-General
 
 **Regulations**
 
-<a id="DLM3988028"></a>
-
 #### 1 Title
 
 These regulations are the [Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922321).
 
-<a id="DLM3988029"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 1 September 2011.
-
-<a id="DLM3988030"></a>
 
 #### 13 Transitional provision
 
@@ -12572,19 +12519,13 @@ Pursuant to the Customs and Excise Act 1996, His Excellency the Governor-General
 
 **Regulations**
 
-<a id="DLM4447421"></a>
-
 #### 1 Title
 
 These regulations are the [Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921721).
 
-<a id="DLM4447422"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 30 April 2012.
-
-<a id="DLM4447424"></a>
 
 #### 7 Transitional provision
 
@@ -12611,19 +12552,13 @@ Pursuant to [section 286(1)(m)](https://github.com/joshmcarthur/nz-legislation/b
 
 **Regulations**
 
-<a id="DLM4592200"></a>
-
 #### 1 Title
 
 These regulations are the [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489000).
 
-<a id="DLM4592201"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 1 July 2012.
-
-<a id="DLM4592202"></a>
 
 #### 7 Transitional provision
 
@@ -12637,7 +12572,7 @@ Date of notification in *Gazette*: 21 June 2012.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12677,6 +12612,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise Amendment Regulations 2012](../2012/233-customs-and-excise-amendment-regulations-2012.md#DLM4686822) (SR 2012/233)
 
 [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489000) (SR 2012/148)
 
