@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 17 December 1980
 
@@ -1743,15 +1743,15 @@ Any local authority may from time to time make contributions out of its general 
 
 (1) Any ranger may seize any item found in the possession of any person in a park, if he has reasonable cause to believe that that person, in obtaining possession of the item, committed an offence against this Act.
 
-(2) Any such item shall be retained by the Director-General pending the trial of that person for the offence in respect of which it was seized.
+(2) *\[Repealed\]*
 
-(3) If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the information is dismissed, then,—
+(3) If, in any case to which paragraph (a) or (b) applies, no proceedings are taken in respect of that offence within 6 months after that seizure, or in proceedings taken within that period the information is dismissed, then, despite [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012,—
 
 - (a) in any case where the item seized is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be dealt with under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
 - (b) in any case where the item seized is a protected New Zealand object, it shall be dealt with as follows:
   - (i) where, under the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), it is the property of the Crown, it shall be delivered to the Secretary for Internal Affairs or, with his consent, kept in the custody of the Director-General:
-  - (ii) in any other case, it shall be delivered to the person who is entitled to its custody under the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115):
-- (c) in any other case, the item seized shall be returned to the person from whom it was seized.
+  - (ii) in any other case, it shall be delivered to the person who is entitled to its custody under the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115).
+- (c) *\[Repealed\]*
 
 (4) Where in proceedings taken within that period in respect of that offence against the person from whom the property was seized, the defendant is convicted of the offence in respect of which the property was seized, then—
 
@@ -1763,11 +1763,11 @@ Any local authority may from time to time make contributions out of its general 
 
 (5) All buildings, signs, hoardings, fences, or apparatus erected in any park without the written consent of the Minister shall be forfeited to the Crown.
 
-(6) Any chainsaw, firearm, trap, net, or other like item found in the unlawful possession of any person in any park, and any item found in the possession of any person in any park and used in committing an offence in the park, may be seized by any ranger, and shall be retained by the Director-General and dealt with under subsection (7) or subsection (8).
+(6) Any chainsaw, firearm, trap, net, or other like item found in the unlawful possession of any person in any park, and any item found in the possession of any person in any park and used in committing an offence in the park, may be seized by any ranger.
 
-(7) Where proceedings are not taken against the person from whom the item was seized within 6 months of the seizure of the item, it shall be returned to him at the expiration of that period.
+(7) Subject to subsection (3), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
 
-(8) Where proceedings are taken against the person from whom the item was seized within 6 months of the seizure of the item, it shall, when the proceedings are completed, be returned to that person, unless the court, if it enters a conviction, directs that the item shall be forfeited to the Crown.
+(8) *\[Repealed\]*
 
 (9) Every item that is forfeited to the Crown under this section shall be returned to the park or sold or otherwise disposed of in such manner as the Minister directs.
 
@@ -1777,13 +1777,21 @@ Any local authority may from time to time make contributions out of its general 
 
 <details><summary>Amendment history</summary>
 
+- Section 61(2): repealed, on 1 October 2012, by [section 285(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 October 2012, by [section 285(3)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 October 2012, by [section 285(3)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 October 2012, by [section 285(3)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(3)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 61(3)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(3)(b)(i): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(3)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)(c): repealed, on 1 October 2012, by [section 285(3)(d)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(4)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(4)(b)(i): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(4)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(6): amended, on 1 October 2012, by [section 285(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(7): replaced, on 1 October 2012, by [section 285(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(8): repealed, on 1 October 2012, by [section 285(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1856,14 +1864,14 @@ Every person commits an offence against this Act who—
   - (ii) that evidence relating to the offence will be found in the course of that search; and
 - (b) in the presence of the owner or other person in possession, open and search any parcel, package, case, bag, luggage, or other container in or on that vehicle, riding or pack animal, boat, aircraft, tent, caravan, hut, or bach.
 
-(2) When exercising any power conferred by this section, a ranger shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 1952 No 54 s 52A(d); 1977 No 82 s 7(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 65(1): amended, on 10 April 1990, by [section 125(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209419) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 65(2): inserted, on 10 April 1990, by [section 125(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209419) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 65(2): replaced, on 1 October 2012, by [section 285(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1877,9 +1885,9 @@ Every person commits an offence against this Act who—
 - (b) inspect, seize, and detain any specimens of plants or animals, rock, mineral, soil, or protected New Zealand objects on Board that he has good cause to believe have been taken from a park; and
 - (c) arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
 
-(2) Any authorised officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
 
-(3) When exercising any power conferred by subsection (1), an authorised officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+(3) *\[Repealed\]*
 
 (4) Every person commits an offence against this Act who in any way prevents or attempts to prevent any authorised officer or any assistant of any authorised officer from exercising any power conferred by this section.
 
@@ -1899,7 +1907,8 @@ Every person commits an offence against this Act who—
 
 - Section 66(1)(a): amended, on 10 April 1990, by [section 126(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209420) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 66(1)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 66(3): replaced, on 10 April 1990, by [section 126(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209420) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 66(2): replaced, on 1 October 2012, by [section 285(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 66(3): repealed, on 1 October 2012, by [section 285(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2347,11 +2356,88 @@ An Act to amend the National Parks Act 1980
 
 (2) Except as provided in section 17W of the Conservation Act 1987, section 49 of the principal Act (as so substituted) does not affect any lease, licence, permit, or easement granted before the commencement of that section, but that section shall apply to every renewal of such a lease, licence, permit, or easement.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4847542"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4847543"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4847546"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4847547"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4847548"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4847549"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4847551"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the National Parks Act 1980. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Parks Act 1980. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2391,6 +2477,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 285](../2012/24-search-and-surveillance-act-2012.md#DLM2137043)
 
 [National Parks Amendment Act 2010](../2010/73-national-parks-amendment-act-2010.md#DLM3043000) (2010 No 73)
 
