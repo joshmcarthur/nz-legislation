@@ -10,15 +10,21 @@ gazetted: "1984-12-19"
 
 # Securities Act (Sharebrokers) Exemption Notice 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/333/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/333/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 1 October 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Ministry of Economic Development.
+This notice is administered by the Ministry of Business, Innovation and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Sharebrokers) Exemption Notice 1984: expired, on 1 October 2012, by [clause 1A](#DLM1038100).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -94,7 +100,7 @@ Date of notification in *Gazette*: 19 December 1984.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Sharebrokers) Exemption Notice 1984. The reprint incorporates all the amendments to the notice as at 21 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Sharebrokers) Exemption Notice 1984. The reprint incorporates all the amendments to the notice as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -136,3 +142,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
+
+Securities Act (Sharebrokers) Exemption Notice 1984 (SR 1984/333): [clause 1A](#DLM1038100)
