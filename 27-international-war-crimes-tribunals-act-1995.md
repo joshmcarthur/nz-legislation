@@ -9,9 +9,9 @@ assent: "1995-06-09"
 
 # International War Crimes Tribunals Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/27/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/27/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 October 2012
 
 **Assent:** 9 June 1995
 
@@ -222,10 +222,11 @@ Where—
 - (a) a person is arrested under a warrant issued under [section 7](#DLM365058); and
 - (b) a constable who is of or above the level of position of inspector has reasonable grounds for believing that there is in or on any place or thing any thing that is relevant to the Tribunal offence in respect of which the warrant was issued,—
 
-the constable may apply to a Judge for the issue of a search warrant in accordance with [section 48](#DLM365929).
+the constable may apply to an issuing officer for the issue of a search warrant in accordance with [section 48](#DLM365929).
 
 <details><summary>Amendment history</summary>
 
+- Section 11: amended, on 1 October 2012, by [section 267(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 11: amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 11(b): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -508,10 +509,11 @@ Subject to [section 57](#DLM365945), where—
 - (a) a Tribunal makes a request to the Attorney-General to assist in obtaining by search and seizure any thing that is relevant to a Tribunal offence; and
 - (b) the Attorney-General is satisfied that there are reasonable grounds for believing that the thing is located in New Zealand,—
 
-the Attorney-General may, in writing, authorise a constable to apply to a Judge for the issue of a search warrant in accordance with [section 48](#DLM365929), and that constable may apply for the warrant accordingly.
+the Attorney-General may, in writing, authorise a constable to apply to an issuing officer for the issue of a search warrant in accordance with [section 48](#DLM365929), and that constable may apply for the warrant accordingly.
 
 <details><summary>Amendment history</summary>
 
+- Section 29: amended, on 1 October 2012, by [section 267(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -887,28 +889,30 @@ but nothing in this subsection shall be taken to require such a refusal.
 
 #### 48 Issue of search warrants
 
-(1) Any Judge who, on an application in writing made on oath by a constable who is of or above the level of position of inspector under [section 11](#DLM365065), is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+(1) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by a constable who is of or above the level of position of inspector under [section 11](#DLM365065), is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
 
 - (a) any thing upon or in respect of which a relevant Tribunal offence has been, or is suspected of having been, committed; or
 - (b) any thing which there are reasonable grounds for believing will be evidence as to the commission of any such offence—
 
 may issue a search warrant in respect of that thing.
 
-(2) Any Judge who, on application in writing made on oath under [section 29](#DLM365094) by a constable authorised under that section, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by a constable authorised under [section 29](#DLM365094), is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
 
 - (a) any thing upon or in respect of which any Tribunal offence has been, or is suspected of having been committed; or
 - (b) any thing which there are reasonable grounds for believing will be evidence as to the commission of such an offence—
 
 may issue a search warrant in respect of that thing.
 
-(3) A Judge shall not issue a warrant under this section unless the application contains, or the applicant otherwise supplies to the Judge, such information as the Judge requires concerning the grounds on which the warrant is sought.
+(3) The provisions of [subparts 1 to 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136771) and [7 to 10](../2012/24-search-and-surveillance-act-2012.md#DLM2136877) of Part 4, and [sections 161](../2012/24-search-and-surveillance-act-2012.md#DLM2136874) and [162](../2012/24-search-and-surveillance-act-2012.md#DLM2136875) of the Search and Surveillance Act 2012 apply.
 
 (4) In subsection (1), **relevant Tribunal offence** means a Tribunal offence in respect of which a person has been arrested under a warrant issued under [section 7](#DLM365058).
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 1 October 2012, by [section 267(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 48(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 48(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 48(2): amended, on 1 October 2012, by [section 267(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 48(3): replaced, on 1 October 2012, by [section 267(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -916,60 +920,37 @@ may issue a search warrant in respect of that thing.
 
 #### 49 Form and content of search warrant
 
-(1) Every warrant issued under [section 48](#DLM365929) shall be in the prescribed form.
-
-(2) Every warrant issued under [section 48](#DLM365929) shall be directed to any constable by name, or to any class of constables specified in the warrant, or generally to every constable.
-
-(3) Every warrant issued under [section 48](#DLM365929) shall be subject to such special conditions (if any) as the Judge may specify in the warrant.
-
-(4) Every warrant issued under [section 48](#DLM365929) shall contain the following particulars:
-
-- (a) the purpose for which it is issued, including the Tribunal offence to which the Tribunal's proceeding or investigation relates; and
-- (b) the place or thing that may be searched pursuant to the warrant; and
-- (c) a description of the things that are authorised to be seized; and
-- (d) the period for which the warrant remains in force, being a period not exceeding 7 days from the date of issue; and
-- (e) whether the warrant may be executed at any time or only during particular hours.
-
-1992 No 86 [s 45](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274459)
-
 <details><summary>Amendment history</summary>
 
-- Section 49(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 49: repealed, on 1 October 2012, by [section 267(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365932"></a>
 
 #### 50 Powers conferred by warrant
 
-(1) Subject to any special conditions specified in the warrant pursuant to [section 49(3)](#DLM365931), every warrant issued under [section 48](#DLM365929) shall authorise the constable executing the warrant—
-
-- (a) to enter and search the place or thing specified in the warrant at any time by day or night during the currency of the warrant; and
-- (b) to use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (c) to use such force as is reasonable in the circumstances for the purposes of effecting entry, and for breaking open anything in or on the place searched; and
-- (d) to search for and seize any thing referred to in [section 48](#DLM365929).
-
-(2) Every person called upon to assist any constable executing a warrant issued under [section 48](#DLM365929) shall have the powers prescribed in paragraphs (c) and (d) of subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 50(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 50(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 50: repealed, on 1 October 2012, by [section 267(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365933"></a>
 
 #### 50A Power to stop vehicles
 
-If it is necessary for a constable to stop a vehicle for the purpose of exercising a search power conferred by [section 50(1)](#DLM365932), [sections 314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are references to section 50(1).
-
 <details><summary>Amendment history</summary>
 
-- Section 50A: inserted, on 1 January 1998, by [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 50A: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 50A: repealed, on 1 October 2012, by [section 267(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 ### Execution of search warrants
 
@@ -977,37 +958,25 @@ If it is necessary for a constable to stop a vehicle for the purpose of exercisi
 
 #### 51 Person executing warrant to produce evidence of authority
 
-Every constable executing any warrant issued under [section 48](#DLM365929)—
-
-- (a) shall have that warrant with him or her; and
-- (b) shall produce it on initial entry and, if requested, at any subsequent time; and
-- (c) shall, if requested at the time of the execution of the warrant or at any subsequent time, provide a copy of the warrant within 7 days after the request is made.
-
-1992 No 86 [s 47](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274463)
-
 <details><summary>Amendment history</summary>
 
-- Section 51: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 51: repealed, on 1 October 2012, by [section 267(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365937"></a>
 
 #### 52 Notice to owner or occupier of execution of warrant
 
-Every constable who executes a warrant issued under [section 48](#DLM365929) shall, not later than 7 days after the seizure of any thing pursuant to that warrant, give to the owner or occupier of the place searched, and to every other person whom the constable has reason to believe may have an interest in the thing seized, a written notice specifying—
-
-- (a) the date and time of the execution of the warrant; and
-- (b) the identity of the person who executed the warrant; and
-- (c) the thing or things seized under the warrant.
-
-1992 No 86 [s 48](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274464)
-
 <details><summary>Amendment history</summary>
 
-- Section 52: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 52: repealed, on 1 October 2012, by [section 267(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365938"></a>
 
@@ -1018,7 +987,13 @@ Where—
 - (a) a warrant issued under [section 48](#DLM365929) is executed; and
 - (b) any thing is seized pursuant to the warrant,—
 
-the Attorney-General shall, where the Tribunal concerned requests, give to the Tribunal a certificate specifying the matters set out in paragraphs (a) to (c) of [section 52](#DLM365937).
+the Attorney-General shall, where the Tribunal concerned requests, give to the Tribunal a certificate specifying the date and time of execution of the warrant, the identity of the person who executed the warrant, and the thing or things seized under the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 1 October 2012, by [section 267(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Arrest
 
@@ -1062,14 +1037,14 @@ the constable may enter the premises, using such force as is necessary and reaso
 
 (4) Without limiting the directions that may be given under subsection (3), the Attorney-General may require the Commissioner of Police or designated constable to send the thing seized to the Tribunal concerned.
 
-(5) The Attorney-General shall direct the Commissioner of Police or designated constable to return the thing seized if—
+(5) Subject to [sections 154](../2012/24-search-and-surveillance-act-2012.md#DLM2136866) and [155](../2012/24-search-and-surveillance-act-2012.md#DLM2136867) of the Search and Surveillance Act 2012 (which apply with any necessary modifications), the Attorney-General shall direct the Commissioner of Police or designated constable to return the thing seized if—
 
 - (a) the reason for its seizure no longer exists; or
 - (b) it is decided that the thing is not to be used in evidence by the Tribunal concerned—
 
 unless the thing seized is the subject of a dispute as to who is entitled to it.
 
-(6) If no direction is given by the Attorney-General before the expiry of the period referred to in subsection (2)(b), the Commissioner of Police or designated constable shall arrange for the thing to be returned to the person from whose possession it was seized as soon as practicable after that period has expired unless the thing seized is the subject of a dispute as to who is entitled to it.
+(6) Subject to [sections 154](../2012/24-search-and-surveillance-act-2012.md#DLM2136866) and [155](../2012/24-search-and-surveillance-act-2012.md#DLM2136867) of the Search and Surveillance Act 2012 (which apply with any necessary modifications), if no direction is given by the Attorney-General before the expiry of the period referred to in subsection (2)(b), the Commissioner of Police or designated constable shall arrange for the thing to be returned to the person from whose possession it was seized as soon as practicable after that period has expired unless the thing seized is the subject of a dispute as to who is entitled to it.
 
 1992 No 86 [s 49(4)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274465)
 
@@ -1080,7 +1055,9 @@ unless the thing seized is the subject of a dispute as to who is entitled to it.
 - Section 55(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 55(3): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 55(4): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 55(5): amended, on 1 October 2012, by [section 267(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 55(5): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 55(6): amended, on 1 October 2012, by [section 267(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137011) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 55(6): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1770,11 +1747,88 @@ The working languages of the International Tribunal shall be English and French.
 
 The President of the International Tribunal for Rwanda shall submit an annual report of the International Tribunal for Rwanda to the Security Council and to the General Assembly.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4844539"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4844540"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4844543"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4844544"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4844545"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4844546"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4844548"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the International War Crimes Tribunals Act 1995. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International War Crimes Tribunals Act 1995. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1814,6 +1868,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 267](../2012/24-search-and-surveillance-act-2012.md#DLM2137011)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
