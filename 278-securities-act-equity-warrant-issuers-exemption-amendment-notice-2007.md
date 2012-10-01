@@ -10,9 +10,21 @@ gazetted: "2007-09-20"
 
 # Securities Act (Equity Warrant Issuers) Exemption Amendment Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/278-securities-act-equity-warrant-issuers-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/278-securities-act-equity-warrant-issuers-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/278-securities-act-equity-warrant-issuers-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/278/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/278-securities-act-equity-warrant-issuers-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/278-securities-act-equity-warrant-issuers-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/278-securities-act-equity-warrant-issuers-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/278/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Equity Warrant Issuers) Exemption Amendment Notice 2007: expired, on 1 October 2012, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/317-securities-act-equity-warrant-issuers-exemption-notice-2002.md) of the Securities Act (Equity Warrant Issuers) Exemption Notice 2002 (SR 2002/317).
+
+</details>
 
 Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -138,15 +150,31 @@ Chairperson.
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette*, amends the Securities Act (Equity Warrant Issuers) Exemption Notice 2002 (the **principal notice**) to—
 
-- • extend the term for 5 years; and
-- • omit references to section 37A(2) of the Securities Act 1978 (which has been repealed); and
-- • update references to the New Zealand Stock Exchange to refer to a securities market operated by New Zealand Exchange Limited.
+- extend the term for 5 years; and
+- omit references to section 37A(2) of the Securities Act 1978 (which has been repealed); and
+- update references to the New Zealand Stock Exchange to refer to a securities market operated by New Zealand Exchange Limited.
 
 The Securities Commission considers that the amendments are appropriate because—
 
-- • the principal notice is a class exemption that was introduced to reduce compliance costs for issuers of equity warrants and to address rigidities in the application of the law to those securities. The exemption has been in place for a number of years, and consultation by the Commission demonstrates support from market participants for the retention of the exemption:
-- • the amendments update the principal notice to reflect changes that have occurred since the class notice was granted.
+- the principal notice is a class exemption that was introduced to reduce compliance costs for issuers of equity warrants and to address rigidities in the application of the law to those securities. The exemption has been in place for a number of years, and consultation by the Commission demonstrates support from market participants for the retention of the exemption:
+- the amendments update the principal notice to reflect changes that have occurred since the class notice was granted.
 
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 20 September 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Equity Warrant Issuers) Exemption Amendment Notice 2007. The eprint incorporates all the amendments to the notice as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 20 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Equity Warrant Issuers) Exemption Notice 2002 (SR 2002/317): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/317-securities-act-equity-warrant-issuers-exemption-notice-2002.md)
