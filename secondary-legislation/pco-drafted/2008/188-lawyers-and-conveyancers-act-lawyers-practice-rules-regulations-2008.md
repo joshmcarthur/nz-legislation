@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 October 2012
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations were administered by the Ministry of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -50,11 +50,40 @@ These regulations come into force on 1 August 2008.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the Lawyers and Conveyancers Act 2006
+**Act** means the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
-**Law Society** means the New Zealand Law Society continued by [section 63](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365784) of the Act.
+**Law Society** means the New Zealand Law Society continued by [section 63](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365784) of the Act
+
+**legal experience** means all or any of the following:
+
+- (a) legal work for a lawyer in sole practice, a partnership of lawyers, or an incorporated law firm:
+- (b) legal work as a barrister sole in practice on his or her own account (in the case only of an application by a lawyer to, or for leave of the High Court to, commence practice on his or her own account as a barrister and solicitor):
+- (c) legal work as an employee of any of the State services (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+- (d) legal work as an employee of a local authority (as defined in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002):
+- (e) legal work as an employee of a company or other body (whether incorporated or unincorporated):
+- (f) work as a member of the legal academic staff (whether or not as an employee) of a university:
+- (g) work as a member of Parliament (within the meaning of [section 27](../../../act/public/1993/87-electoral-act-1993.md#DLM308182) of the Electoral Act 1993)
+
+**required minimum amount of recent legal experience**, for a lawyer, means legal experience of the lawyer that—
+
+- (a) occurs in at least 3 (successive or separated) years in the 5 years immediately before the date of his or her commencing practice on his or her own account; and
+- (b) counts only up to a maximum per week of 40 hours (and so excludes all his or her legal experience, if any, after the 40th hour in any week); and
+- (c) is, in total, 4830 hours
+
+**required subjects**, for a lawyer intending to practise on his or her own account in a particular way, means the subjects that (in the Law Society's view) he or she must know about to be able to do so in accordance with the requirements of—
+
+- (a) the Act (including, without limitation, [section 30](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739)); and
+- (b) all regulations, and all practice rules, made under the Act (including, without limitation, practice rules made under [section 94(i)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) (either alone or with [section 108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136)), and regulations made under [section 115(g)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366145)).
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the meaning given in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **legal experience**: inserted, on 1 October 2012, by [regulation 4](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537108) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+- Regulation 3(1) **required minimum amount of recent legal experience**: inserted, on 1 October 2012, by [regulation 4](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537108) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+- Regulation 3(1) **required subjects**: inserted, on 1 October 2012, by [regulation 4](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537108) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+
+</details>
 
 ### Practising certificates
 
@@ -101,10 +130,16 @@ These regulations come into force on 1 August 2008.
 
 - (a) the appropriate practising fee set by the Council of the Law Society under [section 73](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365796) of the Act:
 - (b) if the applicant is subject to [Part 10](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367367) of the Act, the contributions to the Lawyers' Fidelity Fund prescribed by the Council of the Law Society under [section 312](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367389) of the Act:
-- (c) any levy fixed by the Council of the Law Society under any of [sections 74(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365797), [277](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367339), or [314](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367391) of the Act and payable by the applicant:
+- (c) any levy imposed by the Council of the Law Society under any of [sections 74(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365797), [277](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367339), or [314](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367391) of the Act and payable by the applicant:
 - (d) any outstanding fees and costs for which the applicant is liable under the Lawyers and Conveyancers Act (Trust Account) Regulations 2008.
 
 (5) Despite subclause (4), the Law Society may, with respect to any person, waive or modify the requirement to pay all or any of the fees and other charges set out in paragraphs (a) to (d) of that subclause.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(4)(c): amended, on 1 October 2012, by [regulation 5](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537115) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+
+</details>
 
 <a id="DLM1385758"></a>
 
@@ -184,99 +219,122 @@ Every lawyer must advise the Law Society, as soon as practicable, if any of the 
 
 <a id="DLM1385720"></a>
 
-#### 12 Criteria for eligibility to practise on own account
+#### 12 Criteria to practise on own account
 
-(1) For the purposes of [section 30(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the requirements and other criteria that must be met before a lawyer may commence practice on his or her own account as a barrister and solicitor are—
+(1) For the purposes of [section 30(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, subclauses (3) to (6) set out the requirements and other criteria that must be met before a lawyer who applies to do so on or after 1 October 2012 may commence practice on his or her own account.
 
-- (a) that during the 5 years immediately before the date of commencing practice on his or her own account, the lawyer has had not less than 3 years' legal experience in New Zealand; and
-- (b) that the lawyer has received, during the 3 years immediately before the date of commencing practice on his or her own account, adequate (in the view of the Law Society) instruction and examination on the duties of lawyers under the Act, and any regulations and rules made under it, that relate to the receipt and handling of client money and the operation of lawyers' trust accounts; and
-- (c) that the lawyer has satisfied the Law Society that he or she is a suitable person to practise on his or her own account as a barrister and solicitor, having regard to—
-  - (i) the lawyer's legal experience; and
-  - (ii) how the lawyer intends to practise on his or her own account (for instance, in sole practice, as a partner in a firm, or otherwise); and
-  - (iii) the fields of law in which the lawyer intends to practise; and
-  - (iv) any other matters that the Law Society considers are relevant.
+(2) Those requirements and other criteria apply, without limitation, to a lawyer who before 1 October 2012 commenced practice on his or her own account as a barrister sole, and who on or after 1 October 2012 applies to practise on his or her own account as a barrister and solicitor.
 
-(2) For the purposes of [section 30(1)(a)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the requirements and other criteria that must be met before a lawyer may commence practice on his or her own account as a barrister sole are—
+(3) The lawyer must have had at least the required minimum amount of recent legal experience in New Zealand.
 
-- (a) that during the 5 years immediately before the date of commencing practice on his or her own account as a barrister sole, the lawyer has had not less than 3 years' legal experience in New Zealand; and
-- (b) that the lawyer has satisfied the Law Society that he or she is a suitable person to practise on his or her own account as a barrister sole, having regard to—
-  - (i) the lawyer's legal experience; and
-  - (ii) the fields of law in which the lawyer intends to practise; and
-  - (iii) any other matters that the Law Society considers are relevant.
+(4) During the 2 years immediately before the date of commencing practice on his or her own account, the lawyer must have completed, and passed all mandatory assessments in, a course that, when the lawyer began it, was approved by the Law Society as providing adequate instruction and assessment on the required subjects (which may be or include all or any of business management, professional conduct and client care, and trust account management and lawyers' or, as the case may require, incorporated firms', obligations in relation to trust accounts).
 
-(3) Despite subclauses (1)(a) and (2)(a), the Law Society may grant an application by a lawyer who does not meet the legal experience requirement set out in those subclauses to commence practice on his or her own account, if the lawyer satisfies the Law Society that special circumstances apply.
+(5) The lawyer must have satisfied the Law Society that he or she is a suitable person to practise on his or her own account as a barrister and solicitor or as a barrister sole (as the case may be), having regard to all relevant considerations, including, without limitation,—
+
+- (a) the nature and extent of his or her experience practising in law, whether in or outside New Zealand; and
+- (b) if he or she intends to practise as a barrister and solicitor, how (whether in sole practice, as a partner in a firm, or otherwise) he or she intends to practise on his or her own account; and
+- (c) if he or she intends to practise as a barrister, how (whether with or without other barristers, employees, or both, or otherwise) he or she intends to practise on his or her own account; and
+- (d) the areas of law in which he or she intends to practise.
+
+(6) The lawyer must have paid any levy imposed by the Council of the Law Society under [section 74(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365797) of the Act and payable by the lawyer under section 74(2) of the Act in respect of his or her intended practice on his or her own account.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1)(a): amended, on 1 July 2010, by [regulation 4(1)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
-- Regulation 12(1)(c): amended, on 1 July 2010, by [regulation 4(2)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
-- Regulation 12(1)(c)(iv): amended, on 1 July 2010, by [regulation 4(3)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
-- Regulation 12(2): substituted, on 1 July 2010, by [regulation 4(4)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
-- Regulation 12(3): added, on 1 July 2010, by [regulation 4(4)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940207) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 12: replaced, on 1 October 2012, by [regulation 6](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537116) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+
+</details>
+
+<a id="DLM4788248"></a>
+
+#### 12A Exception to legal experience requirement
+
+(1) This regulation applies to an application to commence practice on his or her own account made by a lawyer who does not meet the requirement in [regulation 12(3)](#DLM1385720).
+
+(2) If satisfied that special circumstances apply, the Law Society may treat the application as if the lawyer met that requirement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 1 October 2012, by [regulation 6](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537116) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
 
 </details>
 
 <a id="DLM1385723"></a>
 
-#### 13 Seeking leave of High Court to practise on own account
+#### 13 High Court's leave to practise on own account
 
-(1) For the purposes of [section 30(1)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the grounds on which the High Court may grant a lawyer leave to practise on his or her own account as a barrister and solicitor are—
+(1) For the purposes of [section 30(1)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, subclauses (3) to (6) set out the grounds on which the High Court may grant a lawyer who applies for it on or after 1 October 2012 leave to practise on his or her own account.
 
-- (a) that the lawyer has received, during the 3 years immediately before the date of commencing practice on his or her own account, adequate (in the view of the Law Society) instruction and examination on the duties of lawyers under the Act, and any regulations and rules made under it, that relate to the receipt and handling of client money and the operation of lawyers' trust accounts; and
-- (b) that either—
-  - (i) during the 5 years immediately before the date of commencing practice on his or her own account, the lawyer has had not less than 3 years' legal experience in New Zealand; or
-  - (ii) the Law Society is satisfied that the person is suitable to practise on his or her own account as a barrister and solicitor, having regard to the matters set out in [regulation 12(1)(c)](#DLM1385720); and
-- (c) that the High Court is satisfied that the lawyer is a suitable person to practise on his or her own account as a barrister and solicitor, having regard to—
-  - (i) the lawyer's legal experience; and
-  - (ii) how the lawyer intends to practise on his or her own account (for instance, in sole practice, as a partner in a firm, or otherwise); and
-  - (iii) the fields of law in which the lawyer intends to practise; and
-  - (iv) any other matters that the High Court considers are relevant.
+(2) Those grounds apply, without limitation, to a lawyer who before 1 October 2012 commenced practice on his or her own account as a barrister sole, and who on or after 1 October 2012 applies to the High Court for leave to practise on his or her own account as a barrister and solicitor.
 
-(2) For the purposes of [section 30(1)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, the grounds on which the High Court may grant a lawyer leave to practise on his or her own account as a barrister sole are—
+(3) The lawyer must either—
 
-- (a) that either—
-  - (i) during the 5 years immediately before the date of commencing practice on his or her own account as a barrister sole, the lawyer has had not less than 3 years' legal experience in New Zealand; or
-  - (ii) the Law Society is satisfied that the person is suitable to practise on his or her own account as a barrister sole, having regard to the matters set out in [regulation 12(2)(b)](#DLM1385720); and
-- (b) that the High Court is satisfied that the lawyer is a suitable person to practise on his or her own account as a barrister sole, having regard to—
-  - (i) the lawyer's legal experience; and
-  - (ii) the fields of law in which the lawyer intends to practise; and
-  - (iii) any other matters that the High Court considers are relevant.
+- (a) have had at least the required minimum amount of recent legal experience in New Zealand; or
+- (b) have satisfied the Law Society that he or she is a suitable person to practise on his or her own account as a barrister and solicitor or as a barrister sole (as the case may be), having regard to all relevant considerations, including, without limitation, those in [regulation 12(5)(a) to (d)](#DLM1385720).
 
-(3) If a lawyer applies to the High Court for leave to practise on his or her own account (whether as a barrister and solicitor or as a barrister sole), the application must be served on the Law Society and the Law Society is entitled to be heard on the application.
+(4) During the 2 years immediately before the date of commencing practice on his or her own account, the lawyer must have completed, and passed all mandatory assessments in, a course that, when the lawyer began it, was approved by the Law Society as providing adequate instruction and assessment on the required subjects (which may be or include all or any of business management, professional conduct and client care, and trust account management and lawyers' or, as the case may require, incorporated firms', obligations in relation to trust accounts).
 
-(4) If the High Court grants leave for a lawyer to practise on his or her own account, the court may impose any conditions on that leave as it thinks fit.
+(5) The lawyer must have satisfied the High Court that he or she is a suitable person to practise on his or her own account as a barrister and solicitor or as a barrister sole (as the case may be), having regard to all relevant considerations, including, without limitation,—
+
+- (a) the nature and extent of his or her experience practising in law, whether in or outside New Zealand; and
+- (b) if he or she intends to practise as a barrister and solicitor, how (whether in sole practice, as a partner in a firm, or otherwise) he or she intends to practise on his or her own account; and
+- (c) if he or she intends to practise as a barrister, how (whether with or without other barristers, employees, or both, or otherwise) he or she intends to practise on his or her own account; and
+- (d) the areas of law in which he or she intends to practise.
+
+(6) The lawyer must have paid any levy imposed by the Council of the Law Society under [section 74(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365797) of the Act and payable by the lawyer under section 74(2) of the Act in respect of his or her intended practice on his or her own account.
+
+(7) If a lawyer applies to the High Court for leave to practise on his or her own account (whether as a barrister and solicitor, or as a barrister sole),—
+
+- (a) a copy of the application must be served on the Law Society; and
+- (b) the Law Society is entitled to be heard on the application.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(1)(b)(i): amended, on 1 July 2010, by [regulation 5(1)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940208) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
-- Regulation 13(1)(b)(ii): amended, on 1 July 2010, by [regulation 5(2)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940208) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
-- Regulation 13(2): substituted, on 1 July 2010, by [regulation 5(3)](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940208) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010 (SR 2010/131).
+- Regulation 13: replaced, on 1 October 2012, by [regulation 6](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537116) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+
+</details>
+
+<a id="DLM4788249"></a>
+
+#### 13A High Court's power to impose conditions on leave
+
+These regulations do not limit or affect the High Court's power under [section 30(5)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739) of the Act, when granting a lawyer leave to practise on his or her own account, to impose such conditions (if any) as it thinks proper.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 1 October 2012, by [regulation 6](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537116) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
 
 </details>
 
 <a id="DLM1385764"></a>
 
-#### 14 Meaning of legal experience in regulations 12 and 13
+#### 14 Applications based on courses before 1 October 2012
 
-In [regulations 12](#DLM1385720) and [13](#DLM1385723), **legal experience** means experience in any 1 or more of the following:
+If the course referred to in [regulation 12(4)](#DLM1385720) or [13(4)](#DLM1385723) was begun by the lawyer before 1 October 2012,—
 
-- (a) legal work in the office of a lawyer in sole practice, a partnership of lawyers, or an incorporated law firm:
-- (b) legal work as a barrister sole:
-- (c) legal work in any State service (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
-- (d) legal work in the office of a local authority:
-- (e) legal work as an employee of a company or other body (whether incorporated or unincorporated):
-- (f) full-time law teaching in a university:
-- (g) experience as a member of the House of Representatives.
+- (a) it is approved for the purposes of that regulation if, when begun, it provided for the purposes of [regulation 12(1)(b)](#DLM1385720) (as in force before 1 October 2012) adequate (in the Law Society's view) instruction and examination on the duties of lawyers under the Act, and any regulations and rules made under it, that relate to the receipt and handling of client money and the operation of lawyers' trust accounts; and
+- (b) “2 years” in that regulation must be read as “3 years”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 1 October 2012, by [regulation 6](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537116) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+
+</details>
 
 <a id="DLM1385765"></a>
 
-#### 15 Special rules for Australian lawyers
+#### 15 Special rules for legal profession in Australia
 
-(1) Despite [regulation 12](#DLM1385720), a person is to be treated as satisfying the requirements and other criteria set out in that regulation if he or she satisfies the Council of the Law Society that he or she is entitled to practise as a lawyer, in 1 or more Australian jurisdictions, in a manner that is equivalent to, or materially the same as, practising on one's own account in New Zealand as a barrister and solicitor, or as a barrister sole, as the case may be.
+(1) Despite [regulation 12](#DLM1385720), a person is to be treated as satisfying the requirements and other criteria set out in that regulation if he or she satisfies the Council of the Law Society that he or she is entitled to practise as a member of the legal profession, in 1 or more Australian jurisdictions, in a manner that is equivalent to, or materially the same as, practising on one's own account in New Zealand as a barrister and solicitor, or as a barrister sole, as the case may be.
 
-(2) Despite [regulation 13(1)](#DLM1385723) and (2), the High Court may grant a lawyer leave to practise on his or her own account as a barrister and solicitor, or as a barrister sole, if the lawyer satisfies the court that he or she is entitled to practise as a lawyer, in 1 or more Australian jurisdictions, in a manner that is equivalent to, or materially the same as, practising on one's own account in New Zealand as a barrister and solicitor, or as a barrister sole, as the case may be.
+(2) Despite [regulation 13(1) to (3)](#DLM1385723), the High Court may grant a person leave to practise on his or her own account as a barrister and solicitor, or as a barrister sole, if the person satisfies the court that he or she is entitled to practise as a member of the legal profession, in 1 or more Australian jurisdictions, in a manner that is equivalent to, or materially the same as, practising on one's own account in New Zealand as a barrister and solicitor, or as a barrister sole, as the case may be.
 
-(3) Subclauses (3) and (4) of regulation 13 apply when an application is made to the High Court for leave to be granted in accordance with subclause (2) of this regulation.
+(3) However, subclauses (4) to (6) of [regulation 13](#DLM1385723) apply when an application is made to the High Court for leave to be granted in accordance with subclause (2) of this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: replaced, on 1 October 2012, by [regulation 6](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537116) of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012 (SR 2012/220).
+
+</details>
 
 ### Incorporated law firms
 
@@ -372,7 +430,7 @@ Before the changeover date,—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 July 2008.
 
@@ -380,7 +438,7 @@ Date of notification in *Gazette*: 3 July 2008.
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -392,7 +450,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -421,4 +479,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Lawyers and Conveyancers Act (Lawyers: Practice Rules) Amendment Regulations 2010](../2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md#DLM2940200) (SR 2010/131)
+[Lawyers and Conveyancers Act (Lawyers: Practice Rules) (Practice on Own Account) Amendment Regulations 2012](../2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md#DLM4537100) (SR 2012/220)
