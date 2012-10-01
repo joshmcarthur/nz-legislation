@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2012-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2012
+**Version as at:** 1 October 2012
 
 Anand Satyanand, Governor-General
 
@@ -5216,7 +5216,7 @@ SR 1992/109 [r 461ZZL](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Part 9A: inserted, on 1 September 2011, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011 (SR 2011/286).
+- Part 9A: revoked, on 1 October 2012, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012 (SR 2012/234).
 
 </details>
 
@@ -5224,13 +5224,13 @@ SR 1992/109 [r 461ZZL](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 9A.1 Form of search warrant
 
-A search warrant issued under [section 29](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231098) of the Financial Markets Authority Act 2011 must be in [form 34A](#DLM3988428).
-
 <details><summary>Amendment history</summary>
 
-- Rule 9A.1: inserted, on 1 September 2011, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011 (SR 2011/286).
+- Rule 9A.1: revoked, on 1 October 2012, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012 (SR 2012/234).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2300625"></a>
 
@@ -15227,148 +15227,9 @@ Signature:
 
 [r 9A.1](#DLM3988402)
 
-**To** \[*full name of person or persons authorised to execute the warrant*\]
-
-- (1) I am satisfied on application made by \[*full name of applicant*\] that there are reasonable grounds to—
-  - (a) suspect that \[*full name of person*\] has engaged in or is engaging in conduct that constitutes or may constitute a contravention of a provision or provisions of the financial markets legislation as defined in [section 4](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231760) of the Financial Markets Authority Act 2011, namely, \[*specify provision or provisions*\]; and
-  - (b) believe that a search of \[*address or description of place(s), vehicle(s), or thing(s) that may be entered and searched*\] will find evidential material in or on or part of that place/those places/that vehicle/those vehicles/that thing/those things\*.
-
-  |  |
-  | --- |
-  | \*Select those that apply. |
-
-- (2) This warrant authorises you, in accordance with [section 29](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231098) and [Schedule 2](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3232238) of the Financial Markets Authority Act 2011, to execute the warrant, and in particular—
-  - (a) to enter and search \[*address or description of place(s), vehicle(s), or thing(s)*\]:
-  - (b) to use any assistance that is reasonable in the circumstances in the execution of the warrant:
-  - (c) to use any force that is reasonable in the circumstances to enter or break open or access any area within that place/those places/that vehicle/those vehicles/that thing/those things\* or a thing found in the course of carrying out the search:
-  - (d) to seize \[*describe what may be seized*\].
-
-  |  |
-  | --- |
-  | \*Select those that apply. |
-
-- (3) *Omit this paragraph if it does not apply*
-
-  I am satisfied that \[*specify access information that identifies a thing to be searched remotely*\] is not located at a physical address that a person can enter and search, and I therefore authorise a remote access search of that thing.
-
-- (4) This warrant may be executed within \[*specify period in accordance with [clause 6(4)(h)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3232251) of Schedule 2 of the Financial Markets Authority Act 2011*\] days from the date of issue of the warrant.
-- (5) This warrant is subject to the following conditions: \[*specify any conditions*\].
-- (6) This warrant may be executed on 1 occasion/\[*number*\] occasions\*.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-Date:
-
-Signature:
-
-Name of issuing officer:
-
-(District Court Judge)
-
-###### Notes
-
-These notes set out an explanation of the availability of privileges recognised for the purposes of a search conducted under this warrant and an outline of how any of those privileges may be claimed.
-
-The notes provide general information relating to these matters. For further details relating to these matters, *see* [clauses 29 to 35](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3565392) of Schedule 2 of the Financial Markets Authority Act 2011 and sections [53](../../../act/public/2006/69-evidence-act-2006.md#DLM393658), [54](../../../act/public/2006/69-evidence-act-2006.md#DLM393659), [56 to 59](../../../act/public/2006/69-evidence-act-2006.md#DLM393663), [64](../../../act/public/2006/69-evidence-act-2006.md#DLM393676), and [68](../../../act/public/2006/69-evidence-act-2006.md#DLM393681) of the Evidence Act 2006. Those enactments contain in more detail provisions relating to the application of the privileges (including restrictions and limitations).
-
-**Important**: If you do not understand this information or if you want further advice about the availability of privileges and how any of those privileges may be claimed, you should consider getting legal advice on the matter immediately.
-
-###### Availability of privileges
-
-The following is an explanation of the privileges that are recognised for the purposes of a search conducted under this warrant.
-
-###### Legal professional privilege referred to in section 53(5) of Evidence Act 2006
-
-- (1) Legal professional privilege is recognised to the extent that (under [section 53(5)](../../../act/public/2006/69-evidence-act-2006.md#DLM393658) of the Evidence Act 2006) it forms part of the general law. Generally speaking, this privilege relates to confidential communications between a client and a client's legal adviser, and certain communications between a client or a legal adviser and third parties.
-
-###### Privilege for communications with legal advisers (as described in section 54 of Evidence Act 2006)
-
-- (2) A person who obtains professional legal services from a legal adviser has a privilege in respect of any communication between the person and the legal adviser if the communication was intended to be confidential and was made in the course of and for the purpose of—
-  - (a) the person obtaining professional legal services from the legal adviser; or
-  - (b) the legal adviser giving such services to the person.
-
-  This privilege is subject to [clause 29(3) and (4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3565392) of Schedule 2 of the Financial Markets Authority Act 2011 in the case of books of account or accounting records kept by a solicitor and certain nominee companies.
-
-###### Privilege for preparatory materials for proceedings (as described in section 56 of Evidence Act 2006)
-
-- (3) This privilege applies to a communication or information that is made, received, compiled, or prepared for the dominant purpose of preparing for a proceeding or apprehended proceeding. A person (the **party**) who is, or on reasonable grounds contemplates becoming, a party to the proceeding has the privilege in respect of—
-  - (a) a communication between the party and any other person:
-  - (b) a communication between the party's legal adviser and any other person:
-  - (c) information compiled or prepared by the party or the party's legal adviser:
-  - (d) information compiled or prepared at the request of the party, or the party's legal adviser, by any other person.
-
-###### Privilege for settlement negotiations or mediation (as described in section 57 of Evidence Act 2006)
-
-- (4) A person who is a party to, or a mediator in, a dispute of a kind for which relief may be given in a civil proceeding has a privilege in respect of any communication between that person and any other person who is a party to the dispute if the communication was intended to be confidential and was made in connection with an attempt to settle or mediate the dispute. In addition, a party to the dispute has a privilege in respect of a confidential document that the person has prepared, or caused to be prepared, in connection with an attempt to mediate the dispute or to negotiate a settlement of the dispute. However, [section 57(3)](../../../act/public/2006/69-evidence-act-2006.md#DLM393664) of the Evidence Act 2006 contains certain limitations on the application of the privilege.
-
-###### Privilege for communications with ministers of religion (as described in section 58 of Evidence Act 2006)
-
-- (5) A person has a privilege in respect of any communication between the person and a minister of religion if the communication was made in confidence to or by the minister in the minister’s capacity as a minister of religion and made for the purpose of the person obtaining or receiving from the minister religious or spiritual advice, benefit, or comfort.
-
-###### Privilege in criminal proceedings for information obtained by medical practitioners and clinical psychologists (as described in section 59 of Evidence Act 2006)
-
-- (6) A person who consults or is examined by a medical practitioner or a clinical psychologist for drug dependency or any other condition or behaviour that may manifest itself in criminal conduct (**relevant condition or behaviour**) has, in certain circumstances, a privilege in criminal proceedings in respect of communications to, or information obtained by, the practitioner or psychologist. For example, the person has the privilege in respect of—
-  - (a) a communication made by the person to the medical practitioner or clinical psychologist that the person believes is necessary to enable the practitioner or psychologist to examine, treat, or care for the person for drug dependency or any other relevant condition or behaviour:
-  - (b) information obtained by the medical practitioner or clinical psychologist as a result of consulting with or examining the person to enable the practitioner or psychologist to examine, treat, or care for the person for drug dependency or any other relevant condition or behaviour:
-  - (c) prescriptions, or notes of a prescription, for treatment prescribed by the medical practitioner or clinical psychologist as a result of such a consultation or examination.
-
-###### Privilege for informers (as described in section 64 of Evidence Act 2006)
-
-- (7) An informer (as defined in [section 64](../../../act/public/2006/69-evidence-act-2006.md#DLM393676) of the Evidence Act 2006) has a privilege in respect of information that would disclose, or is likely to disclose, the informer’s identity.
-
-###### Rights conferred on journalists under section 68 of Evidence Act 2006 to protect certain sources
-
-- (8) If a journalist has promised an informant not to disclose the informant’s identity, neither the journalist nor his or her employer is compellable in a civil or criminal proceeding to answer any question or produce any document that would disclose the identity of the informant or enable that identity to be discovered (unless a High Court Judge orders that the provision conferring the right does not apply).
-
-###### No privilege in case of dishonest purpose, etc
-
-No privilege applies in respect of any communication or information if there is a prima facie case that the communication or information is made or received, or compiled or prepared,—
-
-- (a) for a dishonest purpose; or
-- (b) to enable or aid any person to commit or plan to commit what the person claiming the privilege knew, or ought reasonably to have known, to be an offence.
-
-###### How privileges may be claimed
-
-The following is an explanation of how the privileges described above may be claimed.
-
-**Effect of privilege**
-
-- (1) A person who makes a claim of privilege in respect of any thing that is seized or sought to be seized has the right, in accordance with [clauses 31 to 35](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231707) of Schedule 2 of the Financial Markets Authority Act 2011,—
-  - (a) to prevent the search of any communication or information to which the privilege would apply if it were sought to be disclosed in a proceeding, pending determination of the claim to privilege, and subsequently if the claim to privilege is upheld:
-  - (b) to require the return of a copy of, or access to, any such communication or information to the person if it is seized or secured by a person exercising the search power, pending determination of the claim to privilege.
-
-**Search warrants that extend to lawyers' premises or material held by lawyers**
-
-- (2) If the execution of the search warrant authorises the search of materials held by a lawyer relating to a client, the warrant may not be executed unless the lawyer, or a representative of the lawyer, is present. If the person who is to execute the search warrant is unable to contact the lawyer or his or her representative, the person must instead contact the New Zealand Law Society (which may appoint a person to represent the interests of the clients of the lawyer). The lawyer, his or her representative, or the person appointed by that society must be given the opportunity to claim privilege on behalf of the lawyer's client or, if instructions have not been obtained, to make an interim claim of privilege.
-
-**Searches otherwise affecting privileged materials**
-
-- (3) If the person who is to execute the search warrant has reasonable grounds to believe that any thing discovered in the search may be the subject of a privilege, he or she—
-  - (a) must provide to any person who he or she believes may be able to claim a privilege a reasonable opportunity to claim it; and
-  - (b) may, if he or she is unable to identify or contact a person who may be able to claim a privilege, or that person's lawyer, within a reasonable period, apply to a District Court for a determination as to the status of the thing.
-
-**Interim steps pending resolution of privilege claim**
-
-- (4) If the person who is to execute the search warrant is unable, under [clause 30](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3565393), [31](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3565394), or [32](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3232276) of Schedule 2 of the Financial Markets Authority Act 2011, to search a thing (whether as a result of the requirements of any of those provisions, or because of a claim of privilege made in respect of the thing, or for any other reason), the person—
-  - (a) may secure the thing (including, if the thing is intangible, by making a forensic copy) and deliver the thing, or a copy of it, to the District Court to enable the determination of a claim to privilege; and
-  - (b) must supply to the lawyer or other person who may or does claim privilege a copy of, or access to, the secured thing; and
-  - (c) must not search the thing secured, unless no claim of privilege is made, or a claim of privilege is withdrawn, or the search is in accordance with the directions of the court determining the claim of privilege.
-
-**Claims for privilege for things seized or sought to be seized**
-
-- (5) A person who wishes to claim privilege in respect of any thing seized or sought to be seized by a person executing a search warrant—
-  - (a) must provide to the person responsible for executing the search warrant a particularised list of the things in respect of which the privilege is claimed, as soon as practicable after being provided with the opportunity to claim privilege or being advised that a search is to be, or is being, or has been conducted, as the case requires:
-  - (b) if the thing or things in respect of which the privilege is claimed cannot be adequately particularised in accordance with paragraph (a), may apply to a District Court for directions or relief (with a copy of the thing provided as referred to in clause 4(b)).
-
-**Admission of evidence**
-
-- (6) If a court upholds a claim to privilege in respect of any communication or information, the communication or information to which the privilege applies is not admissible in any proceedings arising from, or related to, the execution of the search warrant.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 34A: inserted, on 1 September 2011, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011 (SR 2011/286).
+- Schedule 1 form 34A: revoked, on 1 October 2012, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) of the District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012 (SR 2012/234).
 
 </details>
 
@@ -18827,7 +18688,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 14 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18867,6 +18728,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) (SR 2012/234)
 
 [District Courts (General) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) (SR 2012/85)
 
