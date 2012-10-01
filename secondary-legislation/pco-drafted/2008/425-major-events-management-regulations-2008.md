@@ -10,7 +10,9 @@ gazetted: "2008-11-06"
 
 # Major Events Management Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/425/en/2008-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/425/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2012
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 4th day of November 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 82](../../../act/public/2007/35-major-events-management-act-2007.md#DLM413254) of the Major Events Management Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -69,11 +77,23 @@ A formal warning issued under [section 46](../../../act/public/2007/35-major-eve
 
 ### Search warrants
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 October 2012, by [regulation 4](../2012/240-major-events-management-amendment-regulations-2012.md#DLM4687548) of the Major Events Management Amendment Regulations 2012 (SR 2012/240).
+
+</details>
+
 <a id="DLM1691613"></a>
 
 #### 7 Form of search warrant to enter and search place, vehicle, or thing
 
-A search warrant issued under [section 67](../../../act/public/2007/35-major-events-management-act-2007.md#DLM413238) of the Act must be in form 3 of the [Schedule](#DLM1691602).
+<details><summary>Amendment history</summary>
+
+- Regulation 7: revoked, on 1 October 2012, by [regulation 4](../2012/240-major-events-management-amendment-regulations-2012.md#DLM4687548) of the Major Events Management Amendment Regulations 2012 (SR 2012/240).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1691602"></a>
 
@@ -148,75 +168,63 @@ Enforcement officer
 
 ### 3 Search warrant to enter and search place, vehicle, or thing
 
-[Section 69](../../../act/public/2007/35-major-events-management-act-2007.md#DLM413240), Major Events Management Act 2007
+<details><summary>Amendment history</summary>
 
-Number of warrant:
+- Schedule form 3: revoked, on 1 October 2012, by [regulation 5](../2012/240-major-events-management-amendment-regulations-2012.md#DLM4687549) of the Major Events Management Amendment Regulations 2012 (SR 2012/240).
 
-###### To \[*name of enforcement officer*\]
+</details>
 
-*or*
-
-###### To every constable
-
-*or*
-
-###### To \[*name of constable*\]
-
-I am satisfied, on an application in writing made on oath, that, in relation to \[*address of place or description of vehicle or thing that may be searched*\], there are reasonable grounds for believing that there is at that place, vehicle, or thing some thing—
-
-- (\*(a) in respect of which an offence against \[*specify offence provision*\] of the [Major Events Management Act 2007](../../../act/public/2007/35-major-events-management-act-2007.md#DLM411986) has been or is being committed; or
-- (\*(b) that has been, is being, or is intended to be used by a person for the commission of an offence against \[*specify offence provision*\] of the [Major Events Management Act 2007](../../../act/public/2007/35-major-events-management-act-2007.md#DLM411986); or
-- (\*(c) that is evidence of the commission of an offence against \[*specify offence provision*\] of the [Major Events Management Act 2007](../../../act/public/2007/35-major-events-management-act-2007.md#DLM411986) by a person.
-
-|  |
-| --- |
-| \*Select the paragraphs that apply. |
-
-- (1) This warrant authorises you, on 1 occasion within 14 days of the date of issue of this warrant, to—
-  - (a) enter and search the place, vehicle, or thing specified at a time that is reasonable in the circumstances; and
-  - (b) use any assistance that is reasonable in the circumstances; and
-  - (c) use any force to gain entry and to break open any article or thing that is reasonable in the circumstances; and
-  - (d) search for and seize \[*describe the kind of property that is authorised to be searched for and seized*\]; and
-  - (e) search for and cover \[*describe the kind of property that is authorised to be searched for and covered*\]; and
-  - (f) if necessary, take copies of, or extracts from, \[*describe the kind of documents that are authorised to be copied*\]; and
-  - (g) if necessary, require a person to reproduce, or assist you to reproduce in usable form, information recorded or stored in a document.
-- (2) The power in paragraph 1 to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising that power, the enforcement officer is accompanied by a constable.
-- (3) A person assisting you also has the powers referred to in paragraph 1(c) to (f).
-- (4) This warrant is subject to the following reasonable conditions:
-
-  \[*set out any reasonable conditions, or state “None specified”*\].
-
-Issued at \[*place*\], \[*date*\].
-
-###### Signature:
-
-(High Court Judge *or*
-
-District Court Judge *or*
-
-Community Magistrate *or*
-
-Justice of the Peace *or*
-
-Registrar of a District Court)
+*\[Revoked\]*
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM1691634"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 7 November 2008,—
-
-- prescribe the form of the warrant of appointment of enforcement officers issued under [section 39](../../../act/public/2007/35-major-events-management-act-2007.md#DLM413202) of the Major Events Management Act 2007 (the **Act**):
-- prescribe the form of formal warnings issued under [section 46](../../../act/public/2007/35-major-events-management-act-2007.md#DLM413209) of the Act:
-- specify the manner in which formal warnings must be issued:
-- prescribe the form of search warrants to enter and search places, vehicles, or things for the purposes of [section 69(a)](../../../act/public/2007/35-major-events-management-act-2007.md#DLM413240) of the Act.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 November 2008.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Major Events Management Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Major Events Management Amendment Regulations 2012](../2012/240-major-events-management-amendment-regulations-2012.md#DLM4687541) (SR 2012/240)
