@@ -9,11 +9,19 @@ assent: "2011-04-18"
 
 # KiwiSaver Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/8-kiwisaver-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/8-kiwisaver-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/8-kiwisaver-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/8/en/2011-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/8-kiwisaver-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/8-kiwisaver-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/8-kiwisaver-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/8/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2012
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1235,60 +1243,37 @@ Each of the following KiwiSaver schemes is eligible, on its effective date, to b
 
 #### 63 Parties to trust deed may execute amendment to trust deed
 
-(1) This section applies—
-
-- (a) to a trust deed that, immediately before the commencement date, governs a KiwiSaver scheme; and
-- (b) to a new trust deed that replaces an existing trust deed under [section 64](#DLM3638474); and
-- (c) despite anything to the contrary in the trust deed or a relevant enactment, or in any other enactment, rule of law, or agreement, including anything relating to the consent of any person or organisation to the making of amendments to the trust deed.
-
-(2) The parties to the trust deed may, from time to time, until 30 September 2012, make any amendments to the trust deed that are necessary or desirable to ensure, or in connection with ensuring, that the trust deed complies with the relevant enactments as amended by this Act.
-
-(3) However, the parties must not amend the trust deed under this section without the prior written consent of the FMA.
-
-(4) An amendment to the trust deed made under this section must be treated for all purposes as if it were authorised to be made and were made in accordance with the provisions of the trust deed before the amendment was made.
-
-(5) This section expires, and is repealed, on the close of 30 September 2012.
-
 2012-10-01
 
 [KiwiSaver Amendment Act 2011](#DLM3638116)
 
 Note: once this section has been repealed, you will need to go into the principal Act, KiwiSaver Act 2006 and in the skeleton repealed this section as well, as per the comment above.
+
+<details><summary>Amendment history</summary>
+
+- Section 63: repealed, on 1 October 2012, by [section 63(5)](#DLM3638473).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3638474"></a>
 
 #### 64 Conversion of umbrella trusts to separate trusts
 
-(1) This section applies—
-
-- (a) to a trust deed (**existing trust deed**) that, immediately before the commencement date, governs a KiwiSaver scheme and a registered superannuation scheme under an umbrella trust; and
-- (b) despite anything to the contrary in the trust deed or a relevant enactment, or in any other enactment, rule of law, or agreement, including anything relating to the consent of any person or organisation to the making of amendments to the trust deed.
-
-(2) The parties to an existing trust deed may, until 30 September 2012, rescind the existing trust deed, provided that the existing trust deed is immediately replaced with a new trust deed in respect of each scheme governed by the existing trust deed.
-
-(3) However,—
-
-- (a) an existing trust deed must not be rescinded, and new trust deeds must not be executed, under this section without the prior written consent of the FMA; and
-- (b) the parties to, and provisions of, a new trust deed must differ from the parties to, and provisions of, the existing trust deed only to the extent that is necessary or desirable to ensure, or in connection with ensuring, that the new trust deed complies with the relevant enactments as amended by this Act.
-
-(4) On the replacement of an existing trust deed with new trust deeds under this section,—
-
-- (a) the KiwiSaver scheme and the registered superannuation scheme—
-  - (i) are governed by separate trusts rather than by an umbrella trust; and
-  - (ii) must be treated as separate persons for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
-- (b) no assets or liabilities are removed from the KiwiSaver scheme or the registered superannuation scheme; and
-- (c) no new settlement (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) occurs; and
-- (d) the KiwiSaver scheme must be treated as the same scheme; and
-- (e) the registered superannuation scheme must be treated as the same scheme; and
-- (f) the persons who were members of each scheme immediately before the replacement of the existing trust deed continue to be members of the same scheme.
-
-(5) This section expires, and is repealed, on the close of 30 September 2012.
-
 2012-10-01
 
 [KiwiSaver Amendment Act 2011](#DLM3638116)
 
 Note: once this section has been repealed, you will need to go into the principal Act, KiwiSaver Act 2006 and in the skeleton repealed this section as well, as per the comment above.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: repealed, on 1 October 2012, by [section 64(5)](#DLM3638474).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3638476"></a>
 
@@ -1579,12 +1564,49 @@ Definition of **administration manager** in [regulation 3](../../../secondary-le
 
 [Schedule 2](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418847): omit “in accordance with section 10 of the Superannuation Schemes Act 1989 (as applied by sections 120 and 130 of the Act)” and substitute “for the purposes of section 129B or 130 of the Act”.
 
-**Legislative history**
+**Notes**
 
-2011-04-05 Divided from Financial Markets (Regulators and KiwiSaver) Bill (Bill 211–2) by committee of the whole House as Bill 211–3D
+### 1 General
 
-2011-04-07 Third reading
+This is a reprint of the KiwiSaver Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-2011-04-18 Royal assent
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This Act is administered by the Ministry of Economic Development.
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+KiwiSaver Amendment Act 2011 (2011 No 8): [sections 63](#DLM3638473), [64](#DLM3638474)
