@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 31 October 1953
 
@@ -147,7 +147,7 @@ and **lessee** has a corresponding meaning
   - (ii) any document purporting to be a licence and purporting to grant an exclusive interest in land, and issued under this Act before the date of commencement of the said [section 2](../1996/2-wildlife-amendment-act-1996.md#DLM373345) or issued under any other enactment relating to wildlife that was passed before that date; and
   - (iii) any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under this Act before the commencement of the said [section 2](../1996/2-wildlife-amendment-act-1996.md#DLM373345);—
 
-  and **licensee** has a corresponding meaning
+and **licensee** has a corresponding meaning
 
 **licence** means any licence to hunt or kill game issued by a Fish and Game Council under regulations made under this Act
 
@@ -230,8 +230,8 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **game hunting guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **human-induced mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **lease**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) **licence**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) **licence**: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) **licence**  first definition: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) **licence** second definition: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) **marine species**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **marine wildlife**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -352,7 +352,7 @@ provided that nothing in this subsection shall authorise the hunting or killing 
 
 (1) The wildlife for the time being specified in [Schedule 4](#DLM278567) is hereby declared to be unprotected throughout New Zealand, except where that schedule otherwise provides:
 
-provided that, where the Minister considers that hunting by other persons is likely to interfere with studies and investigations of or campaigns against the wildlife specified in that Schedule carried out by the Department, he may from time to time in his discretion, by notification, declare that any wildlife for the time being specified in that Schedule may not be hunted or killed or had in possession in such area and during such period as are specified in the notification.
+provided that, where the Minister considers that hunting by other persons is likely to interfere with studies and investigations of or campaigns against the wildlife specified in that schedule carried out by the Department, he may from time to time in his discretion, by notification, declare that any wildlife for the time being specified in that schedule may not be hunted or killed or had in possession in such area and during such period as are specified in the notification.
 
 (2) Every person who in any area and during any period specified in any notification under subsection (1) hunts, kills, or has in his or her possession any wildlife to which the notification refers, commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189).
 
@@ -377,7 +377,7 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 <details><summary>Amendment history</summary>
 
-- Section 7A: inserted, on 10 May 1956, by section 2(1) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 7A: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(1) of the Wildlife Amendment Act 1956 (1956 No 5).
 
 </details>
 
@@ -453,8 +453,8 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 <details><summary>Amendment history</summary>
 
-- Section 8(3): amended, on 10 April 1990, by [section 66](../1990/31-conservation-law-reform-act-1990.md#DLM209107) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 8(3): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 8(3): amended, on 10 April 1990, by [section 66](../1990/31-conservation-law-reform-act-1990.md#DLM209107) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -471,7 +471,7 @@ provided that—
 - (a) no Proclamation issued under this subsection shall affect any land of the Crown unless it is issued on the joint recommendation of the Minister of Conservation and the Minister charged with the administration of the department of State having the control of the land:
 - (aa) no Proclamation issued under this subsection shall affect any waters of the sea or of any harbour within the meaning of the Harbours Act 1950 unless it is issued on the joint recommendation of the Minister of Conservation and the Minister of Transport:
 - (b) a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and any foreshore adjacent to any such area and required for a wildlife sanctuary shall be reserved as such pursuant to [section 18](../1987/65-conservation-act-1987.md#DLM104682) of that Act, and thereupon shall be subject to the provisions of this Act relating to sanctuaries, but otherwise shall be subject to that Act:
-- (c) land held for a public work other than a wildlife sanctuary that is required for a sanctuary may be declared to be a wildlife sanctuary only pursuant to section 37 of the Public Works Amendment Act 1948:
+- (c) land held for a public work other than a wildlife sanctuary that is required for a sanctuary may be declared to be a wildlife sanctuary only pursuant to section 37 of the Public Works Amendment Act 1948.
 - (d) *\[Repealed\]*
 
 (2) Without limiting the general power to prescribe conditions conferred by subsection (1), the Governor-General may from time to time, by Proclamation, impose conditions with respect to any wildlife sanctuary in relation to all or any of the following matters:
@@ -504,12 +504,12 @@ provided that—
 <details><summary>Amendment history</summary>
 
 - Section 9(1): amended, on 21 October 1959, by section 3(1) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 9(1)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1)(aa): inserted, on 21 October 1959, by section 3(2) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 9(1)(aa): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1)(aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
-- Section 9(1)(b): replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1)(d): repealed, on 1 April 1987, by [section 65 (1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (aa): inserted, on 21 October 1959, by section 3(2) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 9(1) proviso paragraph (aa): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 9(1) proviso paragraph (b): replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (d): repealed, on 1 April 1987, by [section 65 (1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 9(2)(n): replaced, on 19 September 1980, by section 4 of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 9(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 9(4): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
@@ -534,7 +534,7 @@ Subject to any provision to the contrary in any Proclamation under [section 9](#
 
 (4) All unbranded cattle, sheep, horses, mules, asses, pigs, or goats found in any wildlife sanctuary (not being animals belonging to the occupier of any land included in the sanctuary) may be seized by a ranger, and shall thereupon be deemed to be forfeited to the Crown, and any ranger may cause any such animals to be destroyed, sold, or otherwise disposed of if so authorised by the Director-General.
 
-(5) All branded cattle, sheep, horses, mules, asses, pigs, or goats found in any wildlife sanctuary (not being animals belonging to the occupier of any land included in the sanctuary) may be seized by a ranger authorised in writing by the Director-General to do so, either generally or in any specified case, and, on conviction of any person for causing or allowing the said animals to be in the sanctuary in breach of the provisions of this Act, may be adjudged by the Court to be forfeited to the Crown.
+(5) All branded cattle, sheep, horses, mules, asses, pigs, or goats found in any wildlife sanctuary (not being animals belonging to the occupier of any land included in the sanctuary) may be seized by a ranger authorised in writing by the Director-General to do so, either generally or in any specified case, and, on conviction of any person for causing or allowing the said animals to be in the sanctuary in breach of the provisions of this Act, may be adjudged by the court to be forfeited to the Crown.
 
 <details><summary>Amendment history</summary>
 
@@ -602,7 +602,7 @@ provided that nothing in any such prohibition or restriction shall derogate from
 - (d) to destroy any animals specified in [Schedule 2](#DLM278553) or [Schedule 5](#DLM278571) or [Schedule 6](#DLM278592) or any rabbits or hares on the land:
 - (e) to do any other acts necessary for the carrying on of the normal use of the land, subject to such conditions as may be prescribed in the Proclamation.
 
-(2A) Any officer of the Department of Conservation appointed as a ranger under subsection (1) of [section 38](#DLM277803) or any ranger appointed under paragraph (c) of subsection (2) of that section or any other person authorised in writing in that behalf by the Director-General, either generally or in any particular case, may bring firearms or explosives on to any wildlife refuge for the purpose of destroying any animal specified in [Schedule 2](#DLM278553) or [Schedule 5](#DLM278571) or [Schedule 6](#DLM278592) or any rabbit or hare, where that animal or rabbit or hare is a nuisance or is causing damage to that wildlife refuge or to any wildlife in that wildlife refuge:
+(2A) Any officer of the Department of Conservation appointed as a ranger under subsection (1) of [section 38](#DLM277803) or any ranger appointed under paragraph (c) of subsection (2) of that section or any other person authorised in writing in that behalf by the Director-General, either generally or in any particular case, may bring firearms or explosives on to any wildlife refuge for the purpose of destroying any animal specified in [Schedule 2](#DLM278553) or [Schedule 5](#DLM278571) or [Schedule 6](#DLM278592) or any rabbit or hare, where that animal or rabbit or hare is a nuisance or is causing damage to that wildlife refuge or to any wildlife in that wildlife refuge.
 
 (3) While any Proclamation or notice under subsection (1) remains in force, it shall not be lawful for any person, except as provided in subsection (2) or subsection (2A) or in subsection (2) of [section 5](#DLM277093) or pursuant to an authority granted under [section 53](#DLM277890) or [section 54](#DLM277897), to hunt or kill for any purpose, or molest, capture, disturb, harry, or worry any wildlife in the wildlife refuge, or to take, destroy, or disturb the nests, eggs, or spawn of any such wildlife, or for any person to bring onto the wildlife refuge or have in his possession or discharge in the wildlife refuge any firearm or explosive, or have in his possession or control in the wildlife refuge any dog or cat, or to do anything likely to cause any wildlife to leave the wildlife refuge.
 
@@ -620,7 +620,7 @@ provided that nothing in any such prohibition or restriction shall derogate from
 - Section 14(1) proviso paragraph (a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1) proviso paragraph (aa): inserted, on 21 October 1959, by section 4(1) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 14(1) proviso paragraph (aa): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 14(1) proviso paragraph (aa): amended, on 1 September 1972, by section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 14(1) proviso paragraph (aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 14(1) proviso paragraph (b): amended, on 6 December 1983, by section 3(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(1) proviso paragraph (c): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1) proviso paragraph (d): inserted, on 19 September 1980, by section 5 of the Wildlife Amendment Act 1980 (1980 No 17).
@@ -678,8 +678,9 @@ provided that—
 
 - Section 14A: inserted, on 19 September 1980, by section 6(1) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 14A(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 14A(1) proviso paragraph (a): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 14A(1) proviso paragraph (b): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(1) proviso paragraph (a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(1) proviso paragraph (b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(1) proviso paragraph (b): amended, on 6 December 1983, by section 3(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14A(1) proviso paragraph (c): replaced, on 10 April 1990, by [section 67](../1990/31-conservation-law-reform-act-1990.md#DLM209108) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 14A(1) proviso paragraph (d): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 14A(1) proviso paragraph (e): replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -757,7 +758,7 @@ Subject to this Act, the Department shall manage all wildlife sanctuaries, wildl
 
 (1) Every conservation management strategy shall establish objectives for the management of wildlife, including any species and any wildlife sanctuary, wildlife refuge, and wildlife management reserve in the area to which it relates.
 
-(2) No work (other than necessary work associated with the day to day administration and management of the wildlife sanctuary, wildlife refuge, or wildlife management reserve) shall be undertaken on any wildlife sanctuary, wildlife refuge, or wildlife management reserve before a conservation management strategy or conservation management plan for that area is approved.
+(2) No work (other than necessary work associated with the day-to-day administration and management of the wildlife sanctuary, wildlife refuge, or wildlife management reserve) shall be undertaken on any wildlife sanctuary, wildlife refuge, or wildlife management reserve before a conservation management strategy or conservation management plan for that area is approved.
 
 <details><summary>Amendment history</summary>
 
@@ -1033,7 +1034,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
   - (iii) any cylinder or mudhole or similar device in any lake, lagoon, pond, river, estuary, or other open water, whether natural or artificially constructed, unless the sides of the cylinder or mudhole or device project not less than 60 centimetres above the surface of the water; or
   - (iv) any aircraft, motor vehicle, or other vehicle propelled by mechanical power:
 
-  provided that nothing in this subparagraph shall be deemed to prevent any person from using any aircraft or vehicle for the purpose of travelling generally or to any place where he intends to hunt or kill game or of returning from any such place; or
+    provided that nothing in this subparagraph shall be deemed to prevent any person from using any aircraft or vehicle for the purpose of travelling generally or to any place where he intends to hunt or kill game or of returning from any such place; or
 
   - (v) on any lake, lagoon, pond, river, estuary, or other water (whether natural or artificially constructed), any vessel (other than a row boat) in driving, chasing, unduly disturbing, putting to flight, or stalking any game, whether by himself or by any other person:
 
@@ -1153,7 +1154,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 - (a) in the case of any reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the Director-General or, as the case may require, the administering body:
 - (b) in the case of any land actually and exclusively used by any Fish and Game Council for the purposes of this Act, that Fish and Game Council:
-- (c) in the case of any wildlife sanctuary, wildlife refuge, or wildlife management reserve, the Minister or Director-General, or, where authorised by the Director-General, the person or body having day to day control of the wildlife sanctuary, wildlife refuge, or wildlife management reserve:
+- (c) in the case of any wildlife sanctuary, wildlife refuge, or wildlife management reserve, the Minister or Director-General, or, where authorised by the Director-General, the person or body having day-to-day control of the wildlife sanctuary, wildlife refuge, or wildlife management reserve:
 - (d) in any other case, the occupier.
 
 <details><summary>Amendment history</summary>
@@ -1298,7 +1299,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 <a id="DLM277375"></a>
 
-#### 29 Rules of societies
+#### 29 Rules of acclimatisation societies
 
 <details><summary>Amendment history</summary>
 
@@ -1358,7 +1359,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 <a id="DLM277390"></a>
 
-#### 34 Annual reports and balance sheets of societies to be forwarded to the Minister
+#### 34 Annual reports and balance sheets of societies to be forwarded to Minister
 
 <details><summary>Amendment history</summary>
 
@@ -1411,7 +1412,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 <details><summary>Amendment history</summary>
 
-- Section 37: replaced, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 37: replaced, on 10 April 1990, by [section 75](../1990/31-conservation-law-reform-act-1990.md#DLM209122) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -1443,7 +1444,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 (9) Every person (not being a constable) who at the commencement of this Act holds an appointment as a ranger under section 35 of the Animals Protection and Game Act 1921–22 shall be deemed to have ceased to hold that appointment as from the commencement of this Act.
 
-1921–22 No 57 s 35; 1946 No 40 [s 5](../1946/40-statutes-amendment-act-1946.md#DLM242162).
+1921–22 No 57 s 35; 1946 No 40 [s 5](../1946/40-statutes-amendment-act-1946.md#DLM242162)
 
 <details><summary>Amendment history</summary>
 
@@ -1484,20 +1485,24 @@ Every fish and game ranger shall, by virtue of his or her office, be deemed to b
 - (c) seize any bag, container, or other article (including any coat or other similar article of clothing) that is being used for the purpose of carrying any animal or any part of any animal or any egg or nest thereof illegally taken or had in possession or that he reasonably believes is being so used:
 - (d) stop any vehicle, or any riding or pack animal, or any boat, launch, or other vessel, or any aircraft while on the ground or on the water, or any other device for carriage or transportation, or stop in transit any parcel, package, case, bag, luggage, or other container that is or that he reasonably believes to be in the possession of the owner or of any other person (including any carrier or forwarding agent, whether by land, sea, or air), if he has reason to believe or suspect that any breach of this Act or of any regulations under this Act has been committed by the owner or by the person in possession thereof or by any other person, and, in the presence of the owner or other person as aforesaid or of any servant of any of them, search any such vehicle, riding or pack animal, boat, launch, or other vessel, or aircraft, or other device for carriage or transportation, and in such presence as aforesaid open and search any such parcel, package, case, bag, luggage, or other container:
 - (e) while in lawful execution of his duty, call upon any male person, not being under the age of 18 years, to aid or assist him when reasonable necessity exists for calling that assistance, and every person aiding or assisting any ranger pursuant to any such call shall while doing so be deemed to be and shall have all the powers of a ranger duly appointed under this Act:
-- (f) at all times, without let or hindrance,—
+- (f) at all times, without let or hindrance—
   - (i) by any means whatever, enter upon, pass through, or remain on any land (other than a dwellinghouse or the enclosed garden or curtilage of any dwellinghouse) or any hut, tent, caravan, bach, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, or any other premises of any description, or into or upon any lake, river, pond, lagoon, or other water (whether natural or artificially constructed):
   - (ii) enter any vehicle, boat, launch, other vessel, or aircraft that is being used or is intended to be used or has been used in breach of this Act or that he reasonably believes is being or is intended to be or has been so used:
   - (iii) search any land or any hut, tent, caravan, bach, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, or other premises of any description, or any vehicle, boat, launch, other vessel, or aircraft referred to in subparagraph (ii), or any riding or pack animal, or other device for transportation or carriage found on the said land or on any such premises or on any such lake, river, pond, lagoon, or other water:
 
-  provided that any Justice or Community Magistrate who is satisfied on oath that there is probable cause to suspect that any breach of this Act or of any regulations under this Act has been or is being committed, or that preparation has been made to commit such a breach, within any of the hereinbefore excepted premises, may, by warrant under his hand, empower a ranger to enter those premises for the purpose of detecting that offence at such time or times in the day or night as are mentioned in the warrant, but no such warrant shall continue in force for more than 14 days from the date thereof.
+provided that any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied on reasonable grounds that any breach of this Act or of any regulations under this Act has been or is being committed, or that preparation has been made to commit such a breach, within any of the hereinbefore excepted premises, may, by warrant under his hand, empower a ranger to enter those premises for the purpose of detecting that offence.
 
 (2) The production by a ranger of his warrant of appointment shall be sufficient evidence of that appointment.
+
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 1921–22 No 57 s 36(1), (2)
 
 <details><summary>Amendment history</summary>
 
-- Section 39(1)(f) proviso: amended, on 30 June 1998, by [section 7](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427240) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 39(1)(f) proviso: amended, on 1 October 2012, by [section 309(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(1)(f) proviso: amended, on 1 October 2012, by [section 309(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(3): inserted, on 1 October 2012, by [section 309(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1514,8 +1519,8 @@ Every fish and game ranger shall, by virtue of his or her office, be deemed to b
 <details><summary>Amendment history</summary>
 
 - Section 40 heading: amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 40(1): amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 40(1): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 40(1): amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 40(2): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 
 </details>
@@ -1584,6 +1589,8 @@ Every fish and game ranger shall, by virtue of his or her office, be deemed to b
 
 Subject to the Tenancy Act 1955, the Minister may grant tenancies or occupancies of dwellings on land held by the Crown for the purposes of this Act to employees of the Department at such rent and upon such terms and conditions as may be approved by the State Services Commission, or to any Fish and Game Council or to any other person under such circumstances, at such rent, and upon such terms and conditions as the Minister determines.
 
+1921–1922 No 57 s 7(2)
+
 <details><summary>Amendment history</summary>
 
 - Section 43: amended, on 10 April 1990, by [section 78](../1990/31-conservation-law-reform-act-1990.md#DLM209126) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -1598,7 +1605,7 @@ Subject to the Tenancy Act 1955, the Minister may grant tenancies or occupancies
 
 (1) The Minister may from time to time delegate in writing to the Director-General or to any other officer of the Department any of his powers under this Act, including the power of delegation conferred by this section.
 
-(1A) The Minister may from time to time delegate in writing to any body or person such powers as he may have under or pursuant to this or any other Act relating to the day to day control and management of any wildlife sanctuary, or wildlife refuge, or wildlife management reserve.
+(1A) The Minister may from time to time delegate in writing to any body or person such powers as he may have under or pursuant to this or any other Act relating to the day-to-day control and management of any wildlife sanctuary, or wildlife refuge, or wildlife management reserve.
 
 (2) Subject to any general or special directions given or conditions attached by the Minister, the person to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 
@@ -2027,8 +2034,8 @@ and may in any such authority authorise the holder to have any such wildlife or 
 - Section 54(1): amended, on 10 April 1990, by [section 81(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209130) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 54(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 54(1): amended, on 17 November 1964, by section 8(2)(a) of the Wildlife Amendment Act 1964 (1964 No 63).
-- Section 54(1): amended, on 10 May 1956, by section 2(4)(a) of the Wildlife Amendment Act 1956 (1956 No 5).
-- Section 54(1): amended, on 10 May 1956, by section 2(4)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 54(1): amended (with effect on 1 April 1956), on 10 May 1956, by section 2(4)(a) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 54(1): amended (with effect on 1 April 1956), on 10 May 1956, by section 2(4)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 54(1A): inserted, on 17 November 1964, by section 8(1) of the Wildlife Amendment Act 1964 (1964 No 63).
 - Section 54(2): replaced, on 10 April 1990, by [section 81(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209130) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 54(3): inserted, on 10 April 1990, by [section 81(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209130) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -2067,7 +2074,7 @@ provided that no general authority under this section shall apply with respect t
 
 - (a) capture or attempt to capture or have in his possession for the purpose of liberating or turning at large any wildlife; or
 - (ab) liberate or turn at large, or allow to go at large any wildlife; or
-- (b) export from New Zealand any bat or any bird (not being a domestic bird) or any reptile or any amphibian or any terrestrial or freshwater invertebrate specified in [Schedule 7](#DLM278595) or any skin, feathers, egg, flesh, or other part of any such species; or
+- (b) export from New Zealand any bat or any bird (not being a domestic bird) or any reptile or any amphibian or any terrestrial or freshwater invertebrate specified in [Schedule 7](#DLM278595) or any skin, feathers, egg, flesh, or other part of any such species.
 - (c) *\[Repealed\]*
 
 (1A) The Director-General in his discretion may refuse to grant his authority to do any act referred to in subsection (1), or may grant his authority either unconditionally or subject to such conditions as he thinks fit to impose.
@@ -2094,7 +2101,7 @@ provided that no general authority under this section shall apply with respect t
 - Section 56(1)(a): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 56(1)(ab): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 56(1)(b): amended, on 6 December 1983, by section 11 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 56(1)(c): repealed, on 19 September 1975, by [section 24(a)](../1975/41-antiquities-act-1975.md#DLM432534) of the Protected Objects Act 1975 (1975 No 41).
+- Section 56(1)(c): repealed, on 1 April 1976, by [section 24(a)](../1975/41-antiquities-act-1975.md#DLM432534) of the Protected Objects Act 1975 (1975 No 41).
 - Section 56(1A): inserted, on 10 May 1956, by section 7(1) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 56(1A): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 56(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -2108,12 +2115,13 @@ provided that no general authority under this section shall apply with respect t
 
 #### 56A Application of Customs and Excise Act 1996
 
-[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply in relation to the exportation of any absolutely protected or partially protected wildlife or any item of absolutely protected or partially protected wildlife as if that wildlife or item of wildlife were a prohibited export within the meaning of that Act.
+[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply in relation to the exportation of any absolutely protected or partially protected wildlife or any item of absolutely protected or partially protected wildlife as if that wildlife or item of wildlife were a prohibited export within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 56A: inserted, on 15 October 2000, by [section 4](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73189) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 56A: amended, on 9 October 2002 (being the relevant time), by [section 47(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 56A: amended, on 1 October 2012, by [section 309(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 56A: amended (with effect on 9 October 2002, being the relevant time), on 2 July 2004, by [section 47(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
 
@@ -2195,10 +2203,10 @@ provided further that nothing in this subsection shall have effect so as to impo
 
 - Section 59(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 59(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 56(5): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 56(5A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 59(5): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 59(5A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 59(6): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 56(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 59(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
 
@@ -2446,7 +2454,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (fa) commits an offence against [section 63A](#DLM278144) (which relates to the taking of absolutely or partially protected marine wildlife) shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $250,000 and to a further fine not exceeding $10,000 for every item of marine wildlife (other than coral) in respect of which the offence was committed:
-- (fb) commits an offence against [section 63B](#DLM278147) (which relates to the reporting of accidental or incidental death of absolutely or partially protected wildlife) shall be liable to a fine not exceeding $10,000:
+- (fb) commits an offence against [section 63B](#DLM278147) (which relates to the reporting of accidental or incidental death of absolutely or partially protected wildlife) shall be liable to a fine not exceeding $10,000.
 - (g) *\[Repealed\]*
 
 (2) *\[Repealed\]*
@@ -2678,13 +2686,13 @@ A court may sentence any person who commits an offence against this Act to a sen
 
 (3) The court by which any person is convicted of any such offence may direct that any part, not exceeding half, of any fine recovered under this Act shall be paid to any person instrumental in securing the conviction in respect of which the fine is imposed (not being a person in the employment of the Crown acting in the course of his official duties), and that part of the fine shall be paid to that person by the Registrar of the court in which the conviction is recorded.
 
-(4) Any direction of the Court under subsection (3) shall not be entered in the conviction, but shall form the subject-matter of a separate order.
+(4) Any direction of the court under subsection (3) shall not be entered in the conviction, but shall form the subject matter of a separate order.
 
 1921–22 No 57 s 42
 
 <details><summary>Amendment history</summary>
 
-- Section 68(1): amended, on 14 December 1979, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 68(1): amended, on 1 April 1980, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 68(2): amended, on 25 November 1994, by section 6 of the Wildlife Amendment Act 1994 (1994 No 109).
 
 </details>
@@ -2703,7 +2711,7 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 
 <a id="DLM278502"></a>
 
-#### 68AB *Mens rea* and strict liability offences
+#### 68AB Mens rea and strict liability offences
 
 (1) In any prosecution for an offence under any of the provisions listed in subsection (5), the prosecution must prove that the defendant intended to commit the offence.
 
@@ -2726,7 +2734,7 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 - (d) [section 59(5A)](#DLM278125) (which relates to interfering with vehicles, animals, equipment, or supplies brought onto land):
 - (e) [section 59(6)](#DLM278125) (which relates to obstructing the Director-General or an authorised officer in the exercise of powers):
 - (f) [section 65(2)](#DLM278152) (which relates to receiving wildlife):
-- (g) [6section 6(2)](#DLM278161) (which relates to failing to give a name and address, or giving a false name and address).
+- (g) [section 66(2)](#DLM278161) (which relates to failing to give a name and address, or giving a false name and address).
 
 (6) [Sections 63A](#DLM278144) and [63B](#DLM278147) continue to apply as if this section had not been enacted.
 
@@ -2753,8 +2761,8 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 
 <details><summary>Amendment history</summary>
 
+- Section 68B: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 68B heading: amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 68B: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88). *See* clause 2 Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
 
 </details>
 
@@ -2770,7 +2778,8 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 
 - Section 69(1): amended, on 25 November 1994, by section 7(a) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 69(1): amended, on 25 November 1994, by section 7(b) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 69(1): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 69(1): amended, on 10 April 1990, by [section 84](../1990/31-conservation-law-reform-act-1990.md#DLM209133) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 69(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 69(1): amended, on 19 September 1980, by section 10 of the Wildlife Amendment Act 1980 (1980 No 17).
 
 </details>
@@ -2783,25 +2792,26 @@ Notwithstanding anything to the contrary in [section 14](../1957/87-summary-proc
 
 (2) It shall be the duty of every ranger or constable or other authorised person who has seized or otherwise obtained possession of any such animal or part of any animal or egg or nest of any such animal to forward immediate notification thereof to the Director-General (or, in the case of any such animal or part of any animal or egg or nest seized by a fish and game ranger, to the Director), who, on the conviction of any person for unlawfully catching, hunting, killing, or taking the same or having the same in his possession, or, if no such person can be traced within 6 months after the seizure or taking possession, shall, in order to give effect to the forfeiture as aforesaid, give such orders as he thinks fit for the disposal of the thing seized, and those orders shall immediately on receipt thereof be carried out by the person to whom they are given.
 
-(3) In the case of all other property lawfully seized or taken into possession under this Act, the property shall be retained by the Director-General or the Director, as the case may be, pending the trial of any person for the offence in respect of which the property was seized or taken into possession. If no such person can be traced within 6 months after the seizure or taking into possession, the property shall be deemed to be forfeited to the Crown, and shall be disposed of as the Director-General or the Director, as the case may be, directs. Where proceedings are taken against any person in respect of the offence, the property seized or taken into possession shall, when the proceedings are completed, be returned to the person last in possession of the property, unless the Court, where it enters a conviction, directs that the property or any part of it be forfeited to the Crown, in which case the property or part thereof, as the case may be, shall be deemed to be forfeited to the Crown accordingly, and shall be disposed of as the Director-General or the Director, as the case may be, directs.
+(3) In the case of all other property lawfully seized or taken into possession under this Act, the property shall be retained by the Director-General or the Director, as the case may be, pending the trial of any person for the offence in respect of which the property was seized or taken into possession. If no such person can be traced within 6 months after the seizure or taking into possession, the property shall be deemed to be forfeited to the Crown, and shall be disposed of as the Director-General or the Director, as the case may be, directs. Where proceedings are taken against any person in respect of the offence, the property seized or taken into possession shall, when the proceedings are completed, be returned to the person last in possession of the property, unless the court, where it enters a conviction, directs that the property or any part of it be forfeited to the Crown, in which case the property or part thereof, as the case may be, shall be deemed to be forfeited to the Crown accordingly, and shall be disposed of as the Director-General or the Director, as the case may be, directs.
 
-(4) Notwithstanding anything in the Public Finance Act 1977, the power conferred on the Director-General or the Director by subsection (3) to direct the disposal of any property forfeited to the Crown under that subsection shall, in any case where the prosecution was commenced on the information of an officer of a Fish and Game Council, include power to dispose of the property to that Council, without consideration, for the purposes of sale; and the property shall be sold by the Council and the proceeds of the sale shall be paid into its funds and applied for the purposes of the Council.
+(4) Notwithstanding anything in the Public Finance Act 1977, the power conferred on the Director-General or the Director by subsection (3) to direct the disposal of any property forfeited to the Crown under that subsection shall, in any case where the prosecution was commenced on the information of an officer of a Fish and Game Council, include power to dispose of the property to that Council, without consideration, for the purposes of sale; and the property shall be sold by the Council and the proceeds of sale shall be paid into its funds and applied for the purposes of the Council.
 
 1921–22 No 57 s 43(1)(z)
 
 <details><summary>Amendment history</summary>
 
 - Section 70(2): amended, on 25 November 1994, by section 8(a) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 70(2): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 70(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 70(2): amended, on 21 October 1959, by section 12 of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 70(3): amended, on 25 November 1994, by section 8(b) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 70(3): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 70(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 70(3): amended, on 21 October 1959, by section 12 of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 70(4): inserted, on 8 December 1971, by section 3 of the Wildlife Amendment Act 1971 (1971 No 140).
 - Section 70(4): amended, on 25 November 1994, by section 8(c) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 70(4): amended, on 10 April 1990, by [section 85(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209134) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 70(4): amended, on 10 April 1990, by [section 85(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209134) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 70(4): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 70(4): inserted, on 8 December 1971, by section 3 of the Wildlife Amendment Act 1971 (1971 No 140).
+- Section 70(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 70(4): amended, on 1 April 1978, pursuant to section 163(1) of the Public Finance Act 1977 (1977 No 65).
 
 </details>
 
@@ -2819,9 +2829,8 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 <details><summary>Amendment history</summary>
 
-- Section 71: amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 71: amended, on 6 December 1983, by section 2(2)(c) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 71: amended, on 19 September 1980, by section 3(2)(c) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 71 first proviso: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
 
@@ -2852,9 +2861,9 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - (c) providing for the revocation of licences to hunt or kill game, and licences to operate as game hunting guides, and for the refusal of the issue of licences in certain cases:
 - (d) providing for the control of wildlife refuges and closed game areas under this Act, for the protection and wellbeing of any wildlife in wildlife refuges and closed game areas, and, in particular, for the control of access to wildlife refuges and closed game areas and for the prohibition or restriction of the use in wildlife refuges and closed game areas of vehicles or vessels or boats of any description, whether propelled by mechanical power or not, or of aircraft:
 - (e) providing for the issue and regulating the use of marks of identification to be affixed to any preserved specimens of wildlife or any part thereof taken pursuant to a licence or other authority under this Act and retained for any purpose:
-- (f) regulating, restricting, or imposing conditions on the freezing or canning or otherwise preserving of any game and the keeping in any freezing chamber or cool store or the possession thereof when frozen, canned, or otherwise preserved; and providing for the inspection of any freezing chamber, refrigerating works, canneries, or public or privately owned canning plants, and any premises (not being a dwelling-house) where any game is frozen, canned or otherwise preserved, treated, dressed, or stored:
-- (g) regulating or prohibiting the sale of wildlife (other than game) or the eggs of any such wildlife, and prescribing the purposes for which money arising from any such sale may be used:
-- (h) providing for the licensing of taxidermists, which thereby authorises them to possess absolutely protected wildlife and prescribing books, registers, or forms to be kept, the particulars to be entered therein, and returns to be furnished by licensed taxidermists:
+- (f) regulating, restricting, or imposing conditions on the freezing or canning or otherwise preserving of any game and the keeping in any freezing chamber or cool store or the possession thereof when frozen, canned, or otherwise preserved; and providing for the inspection of any freezing chamber, refrigerating works, canneries, or public or privately owned canning plants, and any premises (not being a dwellinghouse) where any game is frozen, canned or otherwise preserved, treated, dressed, or stored:
+- (g) regulating or prohibiting the sale of wildlife (other than game) or the eggs of any such wildlife, and prescribing the purposes for which moneys arising from any such sale may be used:
+- (h) providing for the licensing of taxidermists which thereby authorises them to possess absolutely protected wildlife, and prescribing books, registers, or forms to be kept, the particulars to be entered therein, and returns to be furnished by licensed taxidermists:
 - (i) providing for the inspection of shops and other premises of bird dealers, and the inspection of any aviaries, pens, runs, cages, or other premises where animals are held or are being transported within New Zealand:
 - (j) appointing any specified ports, aerodromes, or other places in New Zealand to be the only ports, aerodromes, or places of export of animals or of the skins, feathers, eggs, flesh, or any other part of animals:
 - (k) regulating or prohibiting the sale, possession, or use of any toxic, poisonous, or narcotic substance or gas or of birdlime or other similar substance to hunt or kill or to catch alive any wildlife:
@@ -2906,9 +2915,9 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 <details><summary>Amendment history</summary>
 
-- Section 72(2)(a): amended, on 13 March 1996, by [section 10](../1996/2-wildlife-amendment-act-1996.md#DLM373371) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(b): amended, on 13 March 1996, by [section 10](../1996/2-wildlife-amendment-act-1996.md#DLM373371) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(c): amended, on 13 March 1996, by [section 10](../1996/2-wildlife-amendment-act-1996.md#DLM373371) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(a): amended, on 13 March 1996, by [section 9](../1996/2-wildlife-amendment-act-1996.md#DLM373370) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(b): amended, on 13 March 1996, by [section 9](../1996/2-wildlife-amendment-act-1996.md#DLM373370) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(c): amended, on 13 March 1996, by [section 9](../1996/2-wildlife-amendment-act-1996.md#DLM373370) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 72(2)(h): amended, on 6 December 1983, by section 14(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(2)(m): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
 - Section 72(2)(n): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
@@ -2917,19 +2926,20 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - Section 72(2)(q): repealed, on 10 April 1990, by [section 86(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209135) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(2)(r): repealed, on 10 April 1990, by [section 86(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209135) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(2)(s): repealed, on 10 April 1990, by [section 86(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209135) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 72(2)(v): repealed, on 10 April 1990, by section 2(5) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 72(2)(u): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 72(2)(v): repealed (with effect on 1 April 1956), on 10 May 1956, by section 2(5) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 72(2)(wa): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wb): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wc): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(x): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116). *See* section 3(2) of that Act.
+- Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116).
 - Section 72(2A)(b)(i): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 72(2A)(b)(ii): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 72(3A): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151). *See* [section 3](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407229) of that Act as to the validation of fees.
-- Section 72(3B): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151). *See* [section 3](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407229) of that Act as to the validation of fees.
+- Section 72(3A): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
+- Section 72(3B): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
 - Section 72(4): repealed, on 10 April 1990, by [section 86(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209135) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(5): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
@@ -2941,9 +2951,9 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 (1) The enactments specified in [Schedule 10](#DLM278718) are hereby repealed.
 
-(2) Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done:
+(2) Without limiting the provisions of the Interpretation Act 1999, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done:
 
-Provided that all warrants under section 3 or section 4 of the Animals Protection and Game Act 1921–22 shall be deemed to be revoked as from the commencement of this Act.
+provided that all warrants under section 3 or section 4 of the Animals Protection and Game Act 1921–22 shall be deemed to be revoked as from the commencement of this Act.
 
 (3) *\[Repealed\]*
 
@@ -2955,10 +2965,11 @@ Provided that all warrants under section 3 or section 4 of the Animals Protectio
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1): amended, on 6 December 1983, pursuant to section 2(2)(b) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 73(1): amended, on 6 December 1983, pursuant to section 2(2)(d) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 73(1): amended, on 6 December 1983, by section 2(2)(d) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 73(2): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 - Section 73(3): repealed, on 10 April 1990, by [section 87](../1990/31-conservation-law-reform-act-1990.md#DLM209136) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 73(5): repealed, on 27 November 1953, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 107).
+- Section 73(5): repealed, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
+- Section 73(6): repealed, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
 
 </details>
 
@@ -2968,43 +2979,31 @@ Provided that all warrants under section 3 or section 4 of the Animals Protectio
 
 [s 4](#DLM277092)
 
-Black swan (*Cygnus atratus*) (except on Chatham Islands)
-
-Chukar (*Alectoris chukar*): except on Chatham Islands
-
-Duck—
-
-- Australasian shoveler (*Anas rhynchotis*)
-- Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands)
-- Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands)
-- Paradise shelduck (*Tadorna variegata*)
-
-Partridge—
-
-- Grey partridge (*Perdix perdix*): except on Chatham Islands
-- Red-legged partridge (*Alectoris rufa rufa*): except on Chatham Islands
-
-Pheasant—
-
-- any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: except on Chatham Islands
-
-Pukeko (*Porphyrio melanotus*) (except on Chatham Islands)
-
-Quail—
-
-- Bobwhite quail (*Colinus virginianus*): except on Chatham Islands
-- Brown quail (*Coturnix ypsilophora*): except on Chatham Islands
-- California quail (*Callipepla californica*): except on Chatham Islands
+|  |  |
+| --- | --- |
+| Black swan (*Cygnus atratus*): except on Chatham Islands |  |
+| Chukar (*Alectoris chukar*): except on Chatham Islands |  |
+| Duck: |  |
+|  | Australasian shoveler (*Anas rhynchotis*) |
+|  | Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands) |
+|  | Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (except on Chatham Islands) |
+|  | Paradise shelduck (*Tadorna variegata*) |
+| Partridge: |  |
+|  | Grey partridge (*Perdix perdix*): except on Chatham Islands |
+|  | Red-legged partridge (*Alectoris rufa rufa*): except on Chatham Islands |
+| Pheasant: |  |
+|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: except on Chatham Islands |
+| Pukeko (*Porphyrio melanotus*): except on Chatham Islands |  |
+| Quail: |  |
+|  | Bobwhite quail (*Colinus virginianus*): except on Chatham Islands |
+|  | Brown quail (*Coturnix ypsilophora*): except on Chatham Islands |
+|  | California quail (*Callipepla californica*): except on Chatham Islands |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: amended, on 9 June 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506) of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 - Schedule 1: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 1: amended, on 13 February 1986, by regulation 3 of the Wildlife Order 1986 (SR 1986/7). This Schedule has been amended by adding a new item relating to red-legged partridge (Alectoris rufa rufa).
-- Schedule 1: amended, on 5 May 1973, pursuant to regulation 2 of the Wildlife (Canada Goose) Order 1973 (SR 1973/2). Canada goose: the words “in that portion of the North Canterbury Acclimatisation District that lies to the eastward of the South Island Main Trunk Railway line” have been omitted which deleted this bird from Schedule 3 below, and included it in this Schedule for all parts of New Zealand except as formerly specified here, to the intent that the bird be game throughout New Zealand.
-- Schedule 1: amended, on 5 November 1970, by [regulation 3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933) of the Wildlife Order (No 2) 1970 (SR 1970/208). Guinea fowl (Numida): An entry for this bird was omitted from this Schedule and included in Schedule 5. *See* regulation 2 of these regulations
-- Schedule 1: amended, on 8 December 1960, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/191-wildlife-partridge-order-1960.md) of the Wildlife (Patridge) Order 1960 (SR 1960/191). Partridge (Perdix perdix): This bird was included in this Schedule *See* [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/191-wildlife-partridge-order-1960.md) of SR 1960/191
-- Schedule 1: amended, on 8 December 1960, by section 3(b) of the Poultry Amendment Act 1975 (1975 No 55).
+- Schedule 1: amended, on 5 November 1970, by [clause 3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933) of the Wildlife Order (No 2) 1970 (SR 1970/208).
 
 </details>
 
@@ -3023,11 +3022,10 @@ Silvereye (*Zosterops lateralis*)
 <details><summary>Amendment history</summary>
 
 - Schedule 2: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 2: amended, on 27 November 1986, by regulation 2 of the Wildlife Order (No 2) 1986 (SR 1986/330).
-- Schedule 2: amended, on 13 February 1986, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md)of the Wildlife Order 1986 (SR 1986/7).
-- Schedule 2: amended, on 25 June 1970, by [regulation 3](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32576) of the Wildlife Order 1970 (SR 1970/124).
-- Schedule 2: amended, on 25 June 1970, by [regulation 4](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32577) of the Wildlife Order 1970 (SR 1970/124).
-- Schedule 2: amended, on 25 June 1970, by [regulation 5](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32578) of the Wildlife Order 1970 (SR 1970/124).
+- Schedule 2: amended, on 27 November 1986, by clause 3 of the Wildlife Order (No 2) 1986 (SR 1986/330).
+- Schedule 2: amended, on 25 June 1970, by [clause 3](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32576) of the Wildlife Order 1970 (SR 1970/124).
+- Schedule 2: amended, on 25 June 1970, by [clause 4](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32577) of the Wildlife Order 1970 (SR 1970/124).
+- Schedule 2: amended, on 25 June 1970, by [clause 5](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32578) of the Wildlife Order 1970 (SR 1970/124).
 
 </details>
 
@@ -3037,57 +3035,40 @@ Silvereye (*Zosterops lateralis*)
 
 [s 6](#DLM277094)
 
-Australasian harrier (harrier hawk) (*Circus approximans*)
-
-Black swan (*Cygnus atratus*) (on Chatham Islands only)
-
-Chukar (*Alectoris chukar*): on Chatham Islands only
-
-Duck—
-
-- Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only)
-- Grey teal (*Anas gracilis*)
-- Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only)
-
-Grey-faced petrel (northern mutton bird) (*Pterodroma macroptera*)
-
-Mute swan (*Cygnus olor*)
-
-Partridge—
-
-- Grey partridge (*Perdix perdix*): on Chatham Islands only
-- Red-legged partridge (*Alectoris rufa rufa*): on Chatham Islands only
-
-Pheasant—
-
-- any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: on Chatham Islands only
-
-Pukeko (*Porphyrio melanotus*) (on Chatham Islands only)
-
-Quail—
-
-- Bobwhite quail (*Colinus virginianus*): on Chatham Islands only
-- Brown quail (*Coturnix ypsilophora*): on Chatham Islands only
-- California quail (*Callipepla californica*): on Chatham Islands only
-
-Shag—
-
-- Black shag (*Phalacrocorax carbo novaehollandiae* )
-- Little shag (*Phalacrocorax melanoleucos brevirostris*)
-- Pied shag (*Phalacrocorax varius varius*)
-
-Sooty shearwater (mutton bird) (*Puffinus griseus*)
-
-Weka—
-
-- South Island weka (*Gallirallus*) (on Chatham Islands only)
-- Stewart Island weka (*Gallirallus*) (on islets off Stewart Island and in Foveaux Strait only)
+|  |  |
+| --- | --- |
+| Australasian harrier (harrier hawk) (*Circus approximans*) |  |
+| Black swan (*Cygnus atratus*): on Chatham Islands only |  |
+| Chukar (*Alectoris chukar*): on Chatham Islands only |  |
+| Duck— |  |
+|  | Grey duck (*Anas superciliosa*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only) |
+|  | Grey teal (*Anas gracilis*) |
+|  | Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only) |
+| Grey-faced petrel (northern mutton bird) (*Pterodroma macroptera*) |  |
+| Mute swan (*Cygnus olor*) |  |
+| Partridge— |  |
+|  | Grey partridge (*Perdix perdix*): on Chatham Islands only |
+|  | Red-legged partridge (*Alectoris rufa rufa*): on Chatham Islands only |
+| Pheasant— |  |
+|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: on Chatham Islands only |
+| Pukeko (*Porphyrio melanotus*): on Chatham Islands only |  |
+| Quail— |  |
+|  | Bobwhite quail (*Colinus virginianus*): on Chatham Islands only |
+|  | Brown quail (*Coturnix ypsilophora*): on Chatham Islands only |
+|  | California quail (*Callipepla californica*): on Chatham Islands only |
+| Shag— |  |
+|  | Black shag (*Phalacrocorax carbo novaehollandiae*) |
+|  | Little shag (*Phalacrocorax melanoleucos brevirostris*) |
+|  | Pied shag (*Phalacrocorax varius varius*) |
+| Sooty shearwater (mutton bird) (*Puffinus griseus*) |  |
+| Weka— |  |
+|  | South Island weka (*Gallirallus*): on Chatham Islands only |
+|  | Stewart Island weka (*Gallirallus*): on islets off Stewart Island and in Foveaux Strait only |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 3: amended, on 5 May 1973, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) of the Wildlife (Canada Goose) Order 1973 (SR 1973/2).
-- Schedule 3: amended, on 21 December 1960, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) of the Wildlife (Peafowl) Order 1960 (SR 1960/199).
+- Schedule 3: amended, on 5 May 1973, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) of the Wildlife (Canada Goose) Order 1973 (SR 1973/2).
 
 </details>
 
@@ -3099,10 +3080,9 @@ Weka—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: replaced, on 10 May 1956, by section 2(2)(a) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Schedule 4: replaced (with effect on 1 April 1956), on 10 May 1956, by section 2(2)(a) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Schedule 4: amended, on 10 May 1996, by [clause 2(1)](../../../secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md#DLM211055) of the Wildlife Order 1996 (SR 1996/95).
-- Schedule 4: amended, on 17 September 1981, by regulation 2(2) of the Wildlife Order (No 2) 1981 (SR 1981/239).
-- Schedule 4: amended, on 26 March 1959, by regulation 2 of the Wildlife (Canada Goose) Order 1959 (SR 1959/43).
+- Schedule 4: amended, on 24 March 1959, by clause 2 of the Wildlife (Canada Goose) Order 1959 (SR 1959/43).
 
 </details>
 
@@ -3112,87 +3092,81 @@ Weka—
 
 [s 7(3)](#DLM277096)
 
-Mammals—
-
-- Cat (*Felis*)
-- Cattle (*Bos*)
-- Dog (*Canis*)
-- Ferret (family Mustelidae).
-- Hedgehog (*Erinaceus europaeus*)
-- Horse (*Equus*)
-- Mouse (family Muridae)
-- Polecat (family Mustelidae)
-- Possum (family Phalangeridae)
-- Rat (family Muridae)
-- Sheep (*Ovis*)
-- Stoat (family Mustelidae)
-- Wallaby (family Macropodidae)
-- Weasel (family Mustelidae)
-
-Birds—
-
-- Blackbird (*Turdus merula*)
-- Bulbul: Red-vented bulbul (*Pycononotus cafer*)
-- Bunting—
-  - Cirl bunting (*Emberiza cirlus*)
-- Cape Barren goose (*Cereopsis novaehollandiae*)
-- Chicken (junglefowl)—
-  - any bird of the genus *Gallus*
-- Dove—
-  - all species of the genus *Streptopelia*
-- Finch—
-  - Chaffinch (*Fringilla coelebs*)
-  - Goldfinch (*Carduelis carduelis*)
-  - Greenfinch (*Carduelis chloris*)
-  - Lesser redpoll (*Carduelis cabaret*)
-- Goose—
-  - any bird of the genus *Anser*
-  - Canada goose (*Branta canadensis*)
-- Guineafowl (*Numida meleagris*)
-- Gull—
-  - Black-backed gull (*Larus dominicanus*)
-- Hawk—
-- Kookaburra—
-  - any bird of the genus *Dacelo*
-- Magpie (Australian)—
-  - Black backed magpie (*Gymnorhina tibecen*)
-  - White backed magpie (*Gymnorhina leuconota*)
-- Muscovy duck (*Cairina moschata*)
-- Mynah (*Acridotheres tristis*)
-- Parrot—
-  - Budgerigar (*Melopsittacus undulatus*)
-  - Crimson rosella (*Platycercus elegans*)
-  - Eastern rosella (*Platycercus eximius*)
-  - Galah (*Eolophus roseicapilla*)
-  - Rainbow lorikeet (*Trichoglossus haematodus*)
-  - Ring-necked parakeet (*Psittacula krameri*)
-  - White (or sulphur-crested) cockatoo (*Cacatua galerita*)
-- Peafowl (*Pavo cristatus*)
-- Pigeon—
-  - Rock pigeon (*Columba livia*)
-- Rook (*Corvus frugilegus*)
-- Skylark (*Alauda arvensis*)
-- Song thrush (*Turdus philomelos*)
-- Sparrow—
-  - Hedge sparrow (*Prunella modularis*)
-  - House sparrow (*Passer domesticus*)
-- Spur-winged plover (*Vanellus miles*)
-- Starling (*Sturnus vulgaris*)
-- Turkey—
-  - any bird of the genus *Meleagris*
-- Yellowhammer (*Emberiza citrinella*)
-
-Amphibians—
-
-- Green and golden bell frog (*Litoria aurea*)
-- Southern bell frog (*Litoria raniformis*)
-- Whistling frog (*Litoria ewingii*)
-
-Reptiles—
-
-- Lizards—
-  - Rainbow skink (*Lampropholis delicata*)
-- Red-eared slider turtle (*Trachemys scripta elegans*)
+|  |  |  |
+| --- | --- | --- |
+| Mammals— |  |  |
+|  | Cat (*Felis*) |  |
+|  | Cattle (*Bos*) |  |
+|  | Dog (*Canis*) |  |
+|  | Ferret (family Mustelidae) |  |
+|  | Hedgehog (*Erinaceus europaeus*) |  |
+|  | Horse (*Equus*) |  |
+|  | Mouse (family Muridae) |  |
+|  | Polecat (family Mustelidae) |  |
+|  | Possum (family Phalangeridae) |  |
+|  | Rat (family Muridae) |  |
+|  | Sheep (*Ovis*) |  |
+|  | Stoat (family Mustelidae) |  |
+|  | Wallaby (family Macropodidae) |  |
+|  | Weasel (family Mustelidae) |  |
+| Birds— |  |  |
+|  | Blackbird (*Turdus merula*) |  |
+|  | Bulbul: Red-vented bulbul (*Pycononotus cafer*) |  |
+|  | Bunting— |  |
+|  |  | Cirl bunting (*Emberiza cirlus*) |
+|  | Cape Barren goose (*Cereopsis novaehollandiae*) |  |
+|  | Chicken (junglefowl)— |  |
+|  |  | any bird of the genus *Gallus* |
+|  | Dove— |  |
+|  |  | all species of the genus *Streptopelia* |
+|  | Finch— |  |
+|  |  | Chaffinch (*Fringilla coelebs*) |
+|  |  | Goldfinch (*Carduelis carduelis*) |
+|  |  | Greenfinch (*Carduelis chloris*) |
+|  |  | Lesser redpoll (*Carduelis cabaret*) |
+|  | Goose— |  |
+|  |  | any bird of the genus *Anser* |
+|  |  | Canada goose (*Branta canadensis*) |
+|  | Guineafowl (*Numida meleagris*) |  |
+|  | Gull— |  |
+|  |  | Black-backed gull (*Larus dominicanus*) |
+|  | Kookaburra— |  |
+|  |  | any bird of the genus *Dacelo* |
+|  | Magpie (Australian)— |  |
+|  |  | Black backed magpie (*Gymnorhina tibecen*) |
+|  |  | White backed magpie (*Gymnorhina leuconota*) |
+|  | Muscovy duck (*Cairina moschata*) |  |
+|  | Mynah (*Acridotheres tristis*) |  |
+|  | Parrot— |  |
+|  |  | Budgerigar (*Melopsittacus undulatus*) |
+|  |  | Crimson rosella (*Platycercus elegans*) |
+|  |  | Eastern rosella (*Platycercus eximius*) |
+|  |  | Galah (*Eolophus roseicapilla*) |
+|  |  | Rainbow lorikeet (*Trichoglossus haematodus*) |
+|  |  | Ring-necked parakeet (*Psittacula krameri*) |
+|  |  | White (or sulphur-crested) cockatoo (*Cacatua galerita*) |
+|  | Peafowl (*Pavo cristatus*) |  |
+|  | Pigeon— |  |
+|  |  | Rock pigeon (*Columba livia*) |
+|  | Rook (*Corvus frugilegus*) |  |
+|  | Skylark (*Alauda arvensis*) |  |
+|  | Song thrush (*Turdus philomelos*) |  |
+|  | Sparrow— |  |
+|  |  | Hedge sparrow (*Prunella modularis*) |
+|  |  | House sparrow (*Passer domesticus*) |
+|  | Spur-winged plover (*Vanellus miles*) |  |
+|  | Starling (*Sturnus vulgaris*) |  |
+|  | Turkey— |  |
+|  |  | any bird of the genus *Meleagris* |
+|  | Yellowhammer (*Emberiza citrinella*) |  |
+| Amphibians— |  |  |
+|  | Green and golden bell frog (*Litoria aurea*) |  |
+|  | Southern bell frog (*Litoria raniformis*) |  |
+|  | Whistling frog (*Litoria ewingii*) |  |
+| Reptiles— |  |  |
+|  | Lizards— |  |
+|  |  | Rainbow skink (*Lampropholis delicata*) |
+|  | Red-eared slider turtle (*Trachemys scripta elegans*) |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3200,19 +3174,13 @@ Reptiles—
 - Schedule 5: amended, on 18 September 2012, by [section 91(4)(b)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388549) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Schedule 5: amended, on 9 June 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697507) of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 - Schedule 5: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 5: amended, on 1 October 2001, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/213-wildlife-rainbow-lorikeet-order-2001.md) of the Wildlife (Rainbow Lorikeet) Order 2001 (SR 2001/213).
 - Schedule 5: amended, on 17 October 1996, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/258-wildlife-order-no-2-1996.md) of the Wildlife Order (No 2) 1996 (SR 1996/258).
 - Schedule 5: amended, on 10 May 1996, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md#DLM211055) of the Wildlife Order 1996 (SR 1996/95).
-- Schedule 5: amended, on 13 February 1986, by regulation 3 of the Wildlife Order 1986 (SR 1986/7).
-- Schedule 5: amended, on 13 February 1986, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) of the Wildlife Order 1986 (SR 1986/7).
-- Schedule 5: amended, on 17 September 1981, by regulation 2(1) of the Wildlife Order (No 2) 1981 (SR 1981/239).
-- Schedule 5: amended, on 26 March 1981, by regulation 2 of the Wildlife Order 1981 (SR 1981/48).
-- Schedule 5: amended, on 24 August 1973, by [regulation 3](../../../secondary-legislation/pco-drafted/1973/210-wildlife-cape-barren-goose-order-1973.md#DLM39880) of the Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210).
-- Schedule 5: amended, on 5 November 1970 by [regulation 3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933) of the Wildlife Order (No 2) 1970 (SR 1970/208).
-- Schedule 5: amended, on 25 June 1970, by [regulation 4](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32577) of the Wildlife Order 1970 (SR 1970/124).
-- Schedule 5: amended, on 25 June 1970, by [regulation 5](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32578) of the Wildlife Order 1970 (SR 1970/124).
-- Schedule 5: amended, on 21 December 1960, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) of the Wildlife (Peafowl) Order 1960 (SR 1960/199).
-- Schedule 5: amended, on 15 March 1955, by (*Gazette*, 1955, Vol I, p 431).
+- Schedule 5: amended, on 13 February 1986, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) of the Wildlife Order 1986 (SR 1986/7).
+- Schedule 5: amended, on 24 August 1973, by [clause 3](../../../secondary-legislation/pco-drafted/1973/210-wildlife-cape-barren-goose-order-1973.md#DLM39880) of the Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210).
+- Schedule 5: amended, on 25 June 1970, by [clause 4](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32577) of the Wildlife Order 1970 (SR 1970/124).
+- Schedule 5: amended, on 25 June 1970, by [clause 5](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32578) of the Wildlife Order 1970 (SR 1970/124).
+- Schedule 5: amended, on 24 March 1955, by *Gazette* 1955, p 431.
 
 </details>
 
@@ -3224,33 +3192,33 @@ Reptiles—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: inserted, on 10 May 1956, by section 2(2)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Schedule 6: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(2)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
 
 </details>
 
-Mammals—
-
-- Deer—
-  - Axis deer (*Axis axis*)
-  - Chamois (*Rupicapra rupicapra*)
-  - Fallow deer (*Dama dama*)
-  - Japanese deer (*Sika nippon*)
-  - Javan rusa deer (*Cervus timoriensis*)
-  - Moose (*Alces americana*)
-  - Red deer (*Cervus elaphus*)
-  - Sambar deer (*Cervus unicolor*)
-  - Virginian deer (*Odocoileus virginianus*)
-  - Wapiti (*Cervus canadensis*)
-  - Any other member of the family Cervidae
-- Goat (*Capra*)
-- Himalayan tahr (*Hemitragus jemlahicus*)
-- Pig (*Sus*)
+|  |  |  |
+| --- | --- | --- |
+| Mammals— |  |  |
+|  | Deer— |  |
+|  |  | Axis deer (*Axis axis*) |
+|  |  | Fallow deer (*Dama dama*) |
+|  |  | Japanese deer (*Sika nippon*) |
+|  |  | Javan rusa deer (*Cervus timoriensis*) |
+|  |  | Moose (*Alces americana*) |
+|  |  | Red deer (*Cervus elaphus*) |
+|  |  | Sambar deer (*Cervus unicolor*) |
+|  |  | Virginian deer (*Odocoileus virginianus*) |
+|  |  | Wapiti (*Cervus canadensis*) |
+|  |  | Any other member of the family Cervidae |
+|  | Chamois (*Rupicapra rupicapra*) |  |
+|  | Goat (*Capra*) |  |
+|  | Himalayan tahr (*Hemitragus jemlahicus*) |  |
+|  | Pig (*Sus*) |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6: amended, on 18 September 2012, by [section 91(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388549) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Schedule 6: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 6: amended, on 23 December 1977, by section 44 of the Wild Animal Control Act 1977 (1977 No 111).which does not contain any reference to noxious animals. *See* however, the definition of wild animal in [section 2](../1977/111-wild-animal-control-act-1977.md#DLM16628) of that Act.
 
 </details>
 
@@ -3260,87 +3228,81 @@ Mammals—
 
 [ss 2](#DLM276819), [7B](#DLM277200)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7: inserted, on 19 September 1980, by section 3(3) of the Wildlife Amendment Act 1980 (1980 No 17).
+
+</details>
+
 <a id="DLM3109625"></a>
 
-### Arthropoda
+### ARTHROPODA
 
-<a id="DLM3963508"></a>
-
-###### Insecta (insects)
-
-Orthoptera:
-
-- Acrididae (grasshoppers)—
-  - *Brachaspis robustus* Bigelow 1967 (robust grasshopper)
-  - *Sigaus childi* Jamieson 1999
-- Anostostomatidae (giant, ground, tree, and tusked weta)—
-  - *Deinacrida* (giant weta)—
-    - all species
-  - *Hemideina ricta* (Hutton 1897) (Banks Peninsula tree weta)
-  - *Motuweta isolata* Johns 1997 (Mercury Islands tusked weta)
-
-Coleoptera:
-
-- Carabidae (ground or carab beetles)—
-  - *Mecodema laeviceps* Broun 1904 (Ida Valley carabid beetle)
-  - *Megadromus speciosis* Johns 2007 (Eastern Sounds ground beetle)
-- Cerambycidae (longhorn beetles)—
-  - *Xylotoles costatus* Pascoe 1875 (Pitt Island longhorn beetle)
-- Curculionidae (weevils)—
-  - *Anagotus fairburni* Brookes 1932 (flax weevil)
-  - *Anagotus stephenensis* Kuschel 1982 (Stephens Island weevil)
-  - *Anagotus turbotti* (Spiller 1942) (Turbott's weevil)
-  - *Hadramphus spinipennis* Broun 1911 (coxella weevil)
-  - *Hadramphus stilbocarpae* Kuschel 1971 (knobbled weevil)
-  - *Hadramphus tuberculatus* (Pascoe 1877) (Canterbury knobbled weevil)
-  - *Heterexis seticostatus* Brookes 1951 (Campbell Island ribbed weevil)
-  - *Lyperobius huttoni* Pascoe 1876 (speargrass weevil)
-  - *Lyperobius nesidiotes* Kuschel 1987 (Broughton Island weevil)
-  - *Megacolabus sculpturatus* Broun 1893 (Akaroa weevil)
-  - *Nothaldonis peacei* Broun 1880 (Peace's weevil)
-  - *Oclandius laeviusculus* Broun 1902
-- Elateridae (click beetles)—
-  - *Amychus candezei* Pascoe 1876 (Chatham Islands click beetle)
-  - *Amychus granulatus* Broun 1886 (Cook Strait click beetle)
-- Lucanidae (stag beetles)—
-  - *Geodorcus*—
-    - all species
-- Scarabaeidae (scarab beetles)—
-  - *Prodontria bicolorata* Given 1964 (Alexandra chafer beetle)
-  - *Prodontria lewisii* Broun 1904 (Cromwell chafer beetle)
-
-<a id="DLM3963509"></a>
-
-###### Arachnida
-
-Araneae (spiders)—
-
-- Gradungulidae—
-  - *Spelungula cavernicola* Forster 1987 (Nelson cave spider)
-- Theridiidae—
-  - *Latrodectus atritus* Urquhart 1890 (black katipo spider)
-  - *Latrodectus katipo* Powell 1871 (red katipo spider)
-
-<a id="DLM3109626"></a>
-
-### Mollusca
-
-Gastropoda (snails)—
-
-- *Cytora hirsutissima* (Powell 1951)
-- *Cytora tepakiensis* Gardner 1967
-- *Paryphanta* (kauri snails)—
-  - all species
-- *Placostylus* (flax snails)—
-  - all native New Zealand species
-- *Powelliphanta* (large land snails)—
-  - all species
-- *Rhytidarex buddlei* (Powell 1948)
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| INSECTA (INSECTS) |  |  |  |
+| Orthoptera: |  |  |  |
+|  | Acrididae (grasshoppers)— |  |  |
+|  |  | *Brachaspis robustus* Bigelow 1967 (robust grasshopper) |  |
+|  |  | *Sigaus childi* Jamieson 1999 |  |
+|  | Anostostomatidae (giant, ground, tree, and tusked weta)— |  |  |
+|  |  | *Deinacrida* (giant weta)— |  |
+|  |  |  | all species |
+|  |  | *Hemideina ricta* (Hutton 1897) (Banks Peninsula tree weta) |  |
+|  |  | *Motuweta isolata* Johns 1997 (Mercury Islands tusked weta) |  |
+| Coleoptera: |  |  |  |
+|  | Carabidae (ground or carab beetles)— |  |  |
+|  |  | *Mecodema laeviceps* Broun 1904 (Ida Valley carabid beetle) |  |
+|  |  | *Megadromus speciosis* Johns 2007 (Eastern Sounds ground beetle) |  |
+|  | Cerambycidae (longhorn beetles)— |  |  |
+|  |  | *Xylotoles costatus* Pascoe 1875 (Pitt Island longhorn beetle) |  |
+|  | Curculionidae (weevils)— |  |  |
+|  |  | *Anagotus fairburni* Brookes 1932 (flax weevil) |  |
+|  |  | *Anagotus stephenensis* Kuschel 1982 (Stephens Island weevil) |  |
+|  |  | *Anagotus turbotti* (Spiller 1942) (Turbott's weevil) |  |
+|  |  | *Hadramphus spinipennis* Broun 1911 (coxella weevil) |  |
+|  |  | *Hadramphus stilbocarpae* Kuschel 1971 (knobbled weevil) |  |
+|  |  | *Hadramphus tuberculatus* (Pascoe 1877) (Canterbury knobbled weevil) |  |
+|  |  | *Heterexis seticostatus* Brookes 1951 (Campbell Island ribbed weevil) |  |
+|  |  | *Lyperobius huttoni* Pascoe 1876 (speargrass weevil) |  |
+|  |  | *Lyperobius nesidiotes* Kuschel 1987 (Broughton Island weevil) |  |
+|  |  | *Megacolabus sculpturatus* Broun 1893 (Akaroa weevil) |  |
+|  |  | *Nothaldonis peacei* Broun 1880 (Peace's weevil) |  |
+|  |  | *Oclandius laeviusculus* Broun 1902 |  |
+|  | Elateridae (click beetles)— |  |  |
+|  |  | *Amychus candezei* Pascoe 1876 (Chatham Islands click beetle) |  |
+|  |  | *Amychus granulatus* Broun 1886 (Cook Strait click beetle) |  |
+|  | Lucanidae (stag beetles)— |  |  |
+|  |  | *Geodorcus*— |  |
+|  |  |  | all species |
+|  | Scarabaeidae (scarab beetles)— |  |  |
+|  |  | *Prodontria bicolorata* Given 1964 (Alexandra chafer beetle) |  |
+|  |  | *Prodontria lewisii* Broun 1904 (Cromwell chafer beetle) |  |
+|  |  |  |  |
+| ARACHNIDA |  |  |  |
+| Araneae (spiders)— |  |  |  |
+|  | Gradungulidae— |  |  |
+|  |  | *Spelungula cavernicola* Forster 1987 (Nelson cave spider) |  |
+|  | Theridiidae— |  |  |
+|  |  | *Latrodectus atritus* Urquhart 1890 (black katipo spider) |  |
+|  |  | *Latrodectus katipo* Powell 1871 (red katipo spider) |  |
+|  |  |  |  |
+| MOLLUSCA |  |  |  |
+| Gastropoda (snails)— |  |  |  |
+|  | *Cytora hirsutissima* (Powell 1951) |  |  |
+|  | *Cytora tepakiensis* Gardner 1967 |  |  |
+|  | *Paryphanta* (kauri snails)— |  |  |
+|  |  | all species |  |
+|  | *Placostylus* (flax snails)— |  |  |
+|  |  | all native New Zealand species |  |
+|  | *Powelliphanta* (large land snails)— |  |  |
+|  |  | all species |  |
+|  | *Rhytidarex buddlei* (Powell 1948) |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 7: amended, on 13 February 1986, by regulation 6 of the Wildlife Order 1986 (SR 1986/7).
 
 </details>
 
@@ -3350,54 +3312,51 @@ Gastropoda (snails)—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7A: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Schedule 7A: replaced, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 
 </details>
 
 <a id="DLM3109609"></a>
 
-### Cnidaria
+### CNIDARIA
 
-Anthozoa (corals and sea anemones)—
-
-- Black corals—
-  - all species in the order Antipatharia
-- Gorgonian corals—
-  - all species in the order Gorgonacea
-- Stony corals—
-  - all species in the order Scleractinia
-
-Hydrozoa (hydra-like animals)—
-
-- Hydrocorals—
-  - all species in the family Stylasteridae
+|  |  |  |
+| --- | --- | --- |
+| Anthozoa (corals and sea anemones)— |  |  |
+|  | Black corals— |  |
+|  |  | all species in the order Antipatharia |
+|  | Gorgonian corals— |  |
+|  |  | all species in the order Gorgonacea |
+|  | Stony corals— |  |
+|  |  | all species in the order Scleractinia |
+| Hydrozoa (hydra-like animals)— |  |  |
+|  | Hydrocorals— |  |
+|  |  | all species in the family Stylasteridae |
 
 <a id="DLM3109610"></a>
 
-### Chordata
+### CHORDATA
 
-Chondrichthyes (cartilaginous fishes)—
-
-- Lamniformes (mackerel sharks)—
-  - Basking shark (*Cetorhinus maximus*)
-  - Deepwater nurse shark (*Odontaspis ferox*)
-  - White pointer shark (*Carcharodon carcharias*)
-- Orectolobiformes (carpet sharks)—
-  - Whale shark (*Rhincodon typus*)
-- Rajiformes (skates and rays)—
-  - Manta ray (*Manta birostris*)
-  - Spinetail devil ray (spinetail mobula) (*Mobula japanica*)
-
-Osteichthyes (bony fishes)—
-
-- Perciformes (perch-like fishes)—
-  - Giant grouper (Queensland grouper) (*Epinephelus lanceolatus*)
-  - Spotted black grouper (*Epinephelus daemelii*)
+|  |  |  |
+| --- | --- | --- |
+| Chondrichthyes (cartilaginous fishes)— |  |  |
+|  | Lamniformes (mackerel sharks)— |  |
+|  |  | Basking shark (*Cetorhinus maximus*) |
+|  |  | Deepwater nurse shark (*Odontaspis ferox*) |
+|  |  | White pointer shark (*Carcharodon carcharias*) |
+|  | Orectolobiformes (carpet sharks)— |  |
+|  |  | Whale shark (*Rhincodon typus*) |
+|  | Rajiformes (skates and rays)— |  |
+|  |  | Manta ray (*Manta birostris*) |
+|  |  | Spinetail devil ray (spinetail mobula) (*Mobula japanica*) |
+| Osteichthyes (bony fishes)— |  |  |
+|  | Perciformes (perch-like fishes)— |  |
+|  |  | Giant grouper (Queensland grouper) (*Epinephelus lanceolatus*) |
+|  |  | Spotted black grouper (*Epinephelus daemelii*) |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7A: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011) of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
-- Schedule 7A: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 
 </details>
 
@@ -3421,17 +3380,17 @@ Stoat (family Mustelidae)
 
 Weasel (family Mustelidae)
 
-<details><summary>Amendment history</summary>
-
-- SCHEDULES 8 AND 9 REFER: section 2(2)(a) and (b) of 1983 No 48. These Schedules formally renumbered as Schedules 9 and 10 respectively.
-
-</details>
-
 <a id="DLM278704"></a>
 
 ## Schedule 9 Acts not affected by this Act
 
 [s 71](#DLM278521)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 schedule number: replaced, on 6 December 1983, by section 2(2)(a) of the Wildlife Amendment Act 1983 (1983 No 48).
+
+</details>
 
 <a id="DLM3963510"></a>
 
@@ -3443,23 +3402,23 @@ Weasel (family Mustelidae)
 
 <a id="DLM3963512"></a>
 
-#### [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) (1977 No 52)
+#### Forest and Rural Fires Act 1977 (1977 No 52)
 
 <a id="DLM3963513"></a>
 
-#### Government Railways Act 1949 (Reprinted 1973, Vol 2, p 1403)
-
-<a id="DLM3963514"></a>
-
-#### [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) (1989 No 75)
+#### Government Railways Act 1949 (1949 No 40) (Reprinted 1973, Vol 2, p 1403)
 
 <a id="DLM3963515"></a>
 
-#### Mining Act 1971 (1971 No 25)
+#### Government Roading Powers Act 1989 (1989 No 75)
 
 <a id="DLM3963516"></a>
 
-#### [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (1980 No 66)
+#### Mining Act 1971 (1971 No 25)
+
+<a id="DLM3963514"></a>
+
+#### National Parks Act 1980 (1980 No 66)
 
 <a id="DLM3963517"></a>
 
@@ -3467,23 +3426,23 @@ Weasel (family Mustelidae)
 
 <a id="DLM3963518"></a>
 
-#### Petroleum Act 1937 (Reprinted 1976, Vol 5, p 4249)
-
-<a id="DLM3963519"></a>
-
-#### Public Works Act 1928 (Reprinted 1975, Vol 3, p 2283)
+#### Petroleum Act 1937 (1937 No 27) (Reprinted 1976, Vol 5, p 4249)
 
 <a id="DLM3963520"></a>
 
-#### Rabbits Act 1955 (1955 No 28)
+#### Public Works Act 1928 (Reprinted 1975, Vol 3, p 2283)
 
 <a id="DLM3963521"></a>
 
-#### [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (1977 No 66)
+#### Rabbits Act 1955 (1955 No 28)
+
+<a id="DLM3963519"></a>
+
+#### Reserves Act 1977 (1977 No 66)
 
 <a id="DLM3963522"></a>
 
-#### [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (Reprinted 1969, Vol 4, p 3063)
+#### Soil Conservation and Rivers Control Act 1941 (1941 No 12) (Reprinted 1969, Vol 4, p 3063)
 
 <a id="DLM3963523"></a>
 
@@ -3491,27 +3450,23 @@ Weasel (family Mustelidae)
 
 <a id="DLM3963524"></a>
 
-#### [Waitangi Endowment Act 1932–33](../1932/44-waitangi-endowment-act-193233.md#DLM213292) (1932–33 No 44)
+#### Waitangi Endowment Act 1932–33 (1932–33 No 44)
 
 <a id="DLM3963525"></a>
 
-#### [Waitangi National Trust Board Act 1932](../1932/28-waitangi-national-trust-board-act-1932.md#DLM213209) (1932 No 28)
+#### Waitangi National Trust Board Act 1932 (1932 No 28)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 9: amended, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
 - Schedule 9: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Schedule 9: amended, on 17 December 1980, pursuant to section 80(2) of the National Parks Act 1980 (1980 No 66).
-- Schedule 9: amended, on 19 September 1980, by section 3(2)(a) of the Wildlife Amendment Act 1980 (1980 No 17).
-- Schedule 9: amended, on 1 October 1979, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
-- Schedule 9: amended, on 23 December 1977, pursuant to section 125(1) of the Reserves Act 1977 (1977 No 66).
-- Schedule 9: amended, on 21 November 1977, pursuant to section 70(a) of the Forest and Rural Fires Act 1977 (1977 No 52).
-- Schedule 9: amended, on 25 September 1971, pursuant to section 247(1) of the Mining Act 1971 (1971 No 25).
-- Schedule 9: amended, on 24 November 1967, pursuant to section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Schedule 9: amended, on 1 April 1981, pursuant to [section 80(2)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
+- Schedule 9: amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
+- Schedule 9: amended, on 1 April 1978, pursuant to [section 125(1)](../1977/66-reserves-act-1977.md#DLM445092) of the Reserves Act 1977 (1977 No 66).
+- Schedule 9: amended, on 1 April 1979, pursuant to [section 70(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977 (1977 No 52).
+- Schedule 9: amended, on 1 April 1973, pursuant to section 247(1) of the Mining Act 1971 (1971 No 25).
 - Schedule 9: amended, on 17 October 1955, pursuant to section 118(1) of the Rabbits Act 1955 (1955 No 28).
-- Schedule 9: amended, on 27 November 1953, pursuant to section 43(1) of the National Roads Act 1953 (1953 No 118).
-- Schedule 9: amended, on 26 November 1953, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
+- Schedule 9: amended, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
 
 </details>
 
@@ -3521,13 +3476,19 @@ Weasel (family Mustelidae)
 
 [s 73](#DLM278542)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 10 schedule number: replaced, on 6 December 1983, by section 2(2)(b) of the Wildlife Amendment Act 1983 (1983 No 48).
+
+</details>
+
 <a id="DLM3963526"></a>
 
-#### Animals Protection and Game Act 1921–22 (1921–22 No 57) (1931 Reprint, Vol I, p 183)
+#### Animals Protection and Game Act 1921–22 (1921–22 No 57) (Reprint of Statutes, Vol I, p 183)
 
 <a id="DLM3963527"></a>
 
-#### Injurious Birds Act 1908 (1908 No 87) (1931 Reprint, Vol I, p 234)
+#### Injurious Birds Act 1908 (1908 No 87) (Reprint of Statutes, Vol I, p 234)
 
 <a id="DLM3963528"></a>
 
@@ -3537,7 +3498,7 @@ Weasel (family Mustelidae)
 
 <a id="DLM3963529"></a>
 
-#### Reserves and Other Lands Disposal and Public Bodies Empowering Act 1923 (1923 No 35)
+#### Reserves and oher Lands Disposal and Public Bodies Empowering Act 1923 (1923 No 35)
 
 *Amendment(s) incorporated in the [Act(s)](../1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md#DLM197562)*.
 
@@ -3559,11 +3520,119 @@ Weasel (family Mustelidae)
 
 *Amendment(s) incorporated in the [Act(s)](../1946/40-statutes-amendment-act-1946.md#DLM242153)*.
 
+**Wildlife Amendment Act 1983**
+
+1983-12-06
+
+6 December 1983
+
+#### 1 Short Title
+
+This Act may be cited as the Wildlife Amendment Act 1983, and shall be read together with and deemed part of the Wildlife Act 1953 (hereinafter referred to as “the principal Act”).
+
+#### 13 Increase in penalties for offences
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Any proceedings commenced (whether before or after the commencement of this Act) for an offence against the principal Act or any regulations made under it arising out of any act done or omitted before the passing of this Act shall be heard and determined as if subsection (1) had not been passed.
+
+(3) *Amendment(s) incorporated in the Act(s)*.
+
+**Conservation Law Reform Act 1990**
+
+1990-04-10
+
+see section 1
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Conservation Law Reform Act 1990](../1990/31-conservation-law-reform-act-1990.md#DLM207911).
+
+(2) Except as provided in subsection (3), this Act shall come into force on the day on which it receives the Royal assent.
+
+(3) Sections 6A and 6L of the Conservation Act 1987 (as inserted by section 5 of this Act), sections 26B and 26P of that Act (as inserted by section 17 of this Act ), and sections 36, 38, 41, 42, 74, 112, and 114 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 10: amended, on 19 September 1980, by section 3(2)(b) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 1(3): section 112 brought into force, on 25 May 1990, by the [Conservation Law Reform Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/116-conservation-law-reform-act-commencement-order-1990.md#DLM138153) (SR 1990/116).
+- Section 1(3): section 74 brought into force, on 31 May 1990, by the [Conservation Law Reform Act Commencement Order (No 2) 1990](../../../secondary-legislation/pco-drafted/1990/125-conservation-law-reform-act-commencement-order-no-2-1990.md#DLM138161) (SR 1990/125).
+- Section 1(3): sections 36, 38, 41, 42, and 114 brought into force, on 19 July 1990, by the [Conservation Law Reform Act Commencement Order (No 3) 1990](../../../secondary-legislation/pco-drafted/1990/170-conservation-law-reform-act-commencement-order-no-3-1990.md#DLM139400) (SR 1990/170).
 
 </details>
+
+## Part 3 Amendments to Wildlife Act 1953
+
+#### 64 Part to be read with Wildlife Act 1953
+
+This Part shall be read together with and deemed part of the Wildlife Act 1953 (in this Part referred to as “the principal Act”).
+
+#### 89 Assets and liabilities of acclimatisation societies
+
+(1) Notwithstanding section 74 of this Act, the following provisions shall apply with respect to acclimatisation societies in existence and registered or deemed to be registered under the Wildlife Act 1953 immediately before the commencement of that section, and to those assets of any former acclimatisation society that are being held in trust or otherwise held at the commencement of this Act:
+
+- (a) by 31 August 1990, each society shall forward to the Minister of Conservation—
+  - (i) a report of its operations since the end of the previous financial year; and
+  - (ii) an audited statement of accounts showing in detail its receipts and expenditure since the end of the previous financial year; and
+  - (iii) such other information relating to its assets and liabilities as the Minister may require:
+- (b) the Minister shall identify the assets and liabilities of each society and transfer those assets and liabilities (including all real and personal property, money, contracts, and engagements) to the Transitional New Zealand Fish and Game Council and Transitional Fish and Game Councils, as the Minister considers appropriate; and those assets and liabilities shall vest in the Transitional Councils to which they are so transferred:
+- (c) the Minister may transfer to an appropriate Transitional Council any assets of a former acclimatisation society that are being held in trust at the commencement of this Act:
+- (d) on the disestablishment of Transitional Councils, the Minister shall transfer their assets and liabilities to the New Zealand Fish and Game Council and Fish and Game Councils, as the Minister considers appropriate; and those assets and liabilities shall vest in the Councils to which they are so transferred:
+- (e) all proceedings pending by or against any society may be carried on, completed, and enforced by or against the Fish and Game Council for the area in which that society formerly operated before the commencement of this Act:
+- (f) district Land Registrars are hereby directed and empowered to do all such things as are reasonably necessary to give effect to the transfer of any land under this subsection.
+
+(2) Subject to subsection (3) of this section, any person who, immediately before the commencement of section 74 of this Act, was an employee of any acclimatisation society, shall be offered employment by the Transitional Fish and Game Council established for the area in which that society operated for a period of not less than 6 months commencing from the date of the commencement of this Act, on terms and conditions of employment no less favourable than the terms and conditions of employment applying immediately before the commencement of that section to that person's employment with that society.
+
+(3) Any person who, immediately before the commencement of section 74 of this Act, was an employee of either the Council of North Island Acclimatisation Societies or the Council of South Island Acclimatisation Societies, shall be offered employment by the Transitional New Zealand Fish and Game Council for a period of not less than 6 months commencing from the date of the commencement of this Act, on terms and conditions of employment no less favourable than the terms and conditions of employment applying immediately before the commencement of that section to that person's employment with that Council.
+
+(4) Every person who accepts employment under subsection (2) shall, if so requested in writing by the Minister, provide the Minister with such assistance as the Minister may reasonably require for the purposes of paragraphs (b) and (c) of subsection (1).
+
+(5) Notwithstanding section 74 of this Act, all fish and game licences issued under any enactment by acclimatisation societies or conservancy councils, and District Anglers Notices issued by acclimatisation societies under the Fisheries Act 1983, shall continue in force according to their tenor until revoked or cancelled or replaced.
+
+(6) Notwithstanding anything in subsection (1), the Minister may transfer to the New Zealand Fish and Game Council or any Fish and Game Council all or any of the following:
+
+- (a) the assets of the Council of North Island Acclimatisation Societies:
+- (b) the assets of the Council of South Island Acclimatisation Societies:
+- (c) the assets of the National Executive of Acclimatisation Societies:
+- (d) the assets vested in or held by the Minister or any department of State in his or her or its capacity as the person having control of an acclimatisation district under the Wildlife Act 1953;—
+
+and, upon such transfer, the following provisions apply:
+
+- (e) the assets so transferred shall vest in the New Zealand Fish and Game Council or the Fish and Game Council, as the case may be:
+- (f) nothing in the Public Works Act 1981 or in Part 4A of the Conservation Act 1987 shall apply in respect of any such transfer of assets:
+- (g) all proceedings pending by or against the Council or Executive whose assets are so transferred, or by or against the Minister or a department of State in his or her or its capacity as the person having control of such a district, may be carried on, completed, and enforced by or against the body to whom the assets are so transferred:
+- (h) District Land Registrars are hereby directed and empowered to do all such things as are reasonably necessary to give effect to the transfer of any land under this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 89(6): inserted, on 13 March 1996, by [section 10](../1996/2-wildlife-amendment-act-1996.md#DLM373371) of the Wildlife Amendment Act 1996 (1996 No 2).
+
+</details>
+
+**Wildlife Amendment Act 1996**
+
+1996-03-13
+
+see section 1
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Wildlife Amendment Act 1996](../1996/2-wildlife-amendment-act-1996.md#DLM373339), and shall be read together with and deemed part of the Wildlife Act 1953 (hereinafter referred to as “the principal Act”).
+
+(2) Sections 2(1), 3, and 8 shall come into force on 1 July 1996.
+
+(3) Section 6 shall come into force on a date to be fixed by the Governor-General by Order in Council.
+
+(4) Except as provided in subsections (2) and (3), this Act shall come into force on the day on which it receives the Royal assent.
+
+#### 3 Granting of concessions in wildlife sanctuaries, wildlife refuges, and wildlife management reserves
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Where any person lawfully occupied any wildlife sanctuary, wildlife refuge, or wildlife management reserve at the commencement of this Act in accordance with any right lawfully granted on or before 1 April 1987 under any Act or any contract made on or before 1 April 1987 then, notwithstanding sections 17U or 17W of the Conservation Act 1987, as inserted by section 7 of the Conservation Amendment Act 1996, the Minister may grant a concession to that occupant for the area lawfully occupied by the occupant, but the extent of the activities authorised by any such concession shall be no greater than was lawfully exercised by the occupant.
+
+(3) Where any concession is granted under subsection (2) to the occupant, any prior right given to the occupant to occupy the land shall be void and of no effect.
+
+(4) The provisions of section 17T(4) and (5) of the Conservation Act 1987 (as so inserted) shall not apply to any concession granted under subsection (2) of this section.
 
 **Biosecurity Law Reform Act 2012**
 
@@ -3620,7 +3689,7 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 ### 1 General
 
-This is a reprint of the Wildlife Act 1953. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wildlife Act 1953. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3663,7 +3732,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 91](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388549)
 
-Wildlife (Canada Goose) Order 2011 (SR 2011/128): [clauses 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506), [4](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697507)
+Search and Surveillance Act 2012 (2012 No 24): [section 309](../2012/24-search-and-surveillance-act-2012.md#DLM2137090)
+
+Wildlife (Canada Goose) Order 2011 (SR 2011/128): [clauses 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506),[4](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697507)
 
 Wildlife (Basking Shark) Order 2010 (SR 2010/411): [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011)
 
@@ -3671,101 +3742,85 @@ Wildlife Order 2010 (SR 2010/159): [clause 3](../../../secondary-legislation/pco
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
-Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
-Wildlife Amendment Act 2003 (2003 No 103)
+Customs and Excise Amendment Act 2004 (2004 No 55): [section 47(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md)
 
-Local Government Act 2002 (2002 No 84): section 262
+[Wildlife Amendment Act 2003](../2003/103-wildlife-amendment-act-2003.md#DLM218870) (2003 No 103)
 
-Sentencing Act 2002 (2002 No 9): section 186
+Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
 
-Local Government (Rating) Act 2002 (2002 No 6): section 138(1)
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
-Wildlife (Rainbow Lorikeet) Order 2001 (SR 2001/213)
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
-Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
+[Wildlife (Penalties and Related Matters) Amendment Act 2000](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73182) (2000 No 43)
 
-Public Audit Act 2001 (2001 No 10): section 53
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
-Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43): sections 4-8
+Wildlife Order (No 2) 1996 (SR 1996/258): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/258-wildlife-order-no-2-1996.md)
 
-District Courts Amendment Act 1998 (1998 No 76): section 7
+[Wildlife Amendment Act (No 2) 1996](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407222) (1996 No 151)
 
-Wildlife Order (No 2) 1996 (SR 1996/258)
+Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
-Wildlife Amendment Act (No 2) 1996 (1996 No 151)
-
-Fisheries Act 1996 (1996 No 88): section 316(1)
-
-Wildlife Order 1996 (SR 1996/95)
+Wildlife Order 1996 (SR 1996/95): [clause 2](../../../secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md#DLM211055)
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 8
 
-Wildlife Amendment Act 1996 (1996 No 2)
+[Wildlife Amendment Act 1996](../1996/2-wildlife-amendment-act-1996.md#DLM373339) (1996 No 2)
 
 Wildlife Amendment Act 1994 (1994 No 109)
 
-Biosecurity Act 1993 (1993 No 95): section 168(1)
+Biosecurity Act 1993 (1993 No 95): [section 168(1)](../1993/95-biosecurity-act-1993.md#DLM316769)
 
 Wildlife Amendment Act 1993 (1993 No 39)
 
-Conservation Law Reform Act 1990 (1990 No 31): sections 65–89
+Conservation Law Reform Act 1990 (1990 No 31): [Part 3](../1990/31-conservation-law-reform-act-1990.md#DLM208798)
 
-Regulations (Disallowance) Act 1989 (1989 No 143): section 11
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
 
-Transit New Zealand Act 1989 (1989 No 75): section 116(4)
+Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
-Public Finance Act 1989 (1989 No 44): section 83(7)
+State Sector Act 1988 (1988 No 20): [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-State Sector Act 1988 (1988 No 20): section 88(1)
+Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
-Conservation Act 1987 (1987 No 65): section 65(1)
+Wildlife Order (No 2) 1986 (SR 1986/330): clause 3
 
-Wildlife Order (No 2) 1986 (SR 1986/330)
-
-Wildlife Order 1986 (SR 1986/7)
+Wildlife Order 1986 (SR 1986/7): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md)
 
 Wildlife Amendment Act 1983 (1983 No 48)
 
-Harbours Amendment Act 1981 (1981 No 72): section 2
+Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
 
-Wildlife Order (No 2) 1981 (SR 1981/239)
-
-Public Works Act 1981 (1981 No 35): section 248(1)
-
-Wildlife Order 1981 (SR 1981/48)
-
-National Parks Act 1980 (1980 No 66): section 80(2)
+National Parks Act 1980 (1980 No 66): [section 80(2)](../1980/66-national-parks-act-1980.md#DLM38526)
 
 Wildlife Amendment Act 1980 (1980 No 17)
 
-District Courts Amendment Act 1979 (1979 No 125): section 8(2)
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Coal Mines Act 1979 (1979 No 21): section 268(2)
 
 Fencing Act 1978 (1978 No 50): [section 28(1)](../1978/50-fencing-act-1978.md#DLM21887)
 
-Wild Animal Control Act 1977 (1977 No 111): section 44
+Reserves Act 1977 (1977 No 66): [section 125(1)](../1977/66-reserves-act-1977.md#DLM445092)
 
-Reserves Act 1977 (1977 No 66): section 125(1)
+Public Finance Act 1977 (1977 No 65): section 163(1)
 
-Public Finance Act 1977 (1977 No 65): section 114(6)
+Forest and Rural Fires Act 1977 (1977 No 52): [section 70(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
 
-Forest and Rural Fires Act 1977 (1977 No 52): section 70(a)
-
-Government Superannuation Fund Amendment Act 1976 (1976 No 30)
-
-Poultry Amendment Act 1975 (1975 No 55): section 3(b)
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001)
 
 Protected Objects Act 1975 (1975 No 41): [section 24(a)](../1975/41-antiquities-act-1975.md#DLM432534)
 
-Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210)
-
 Wildlife Amendment Act 1973 (1973 No 99)
 
-Wildlife (Canada Goose) Order 1973 (SR 1973/2)
+Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210): [clause 3](../../../secondary-legislation/pco-drafted/1973/210-wildlife-cape-barren-goose-order-1973.md#DLM39880)
+
+Wildlife (Canada Goose) Order 1973 (SR 1973/2): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md)
 
 Wildlife Amendment Act 1972 (1972 No 116)
 
@@ -3775,36 +3830,28 @@ Wildlife Amendment Act 1971 (1971 No 140)
 
 Mining Act 1971 (1971 No 25): section 247(1)
 
-Wildlife Order (No 2) 1970 (SR 1970/208)
+Wildlife Order (No 2) 1970 (SR 1970/208): [clause 3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933)
 
-Wildlife Order 1970 (SR 1970/124)
+Wildlife Order 1970 (SR 1970/124): [clauses 3–5](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32576)
 
 Wildlife Amendment Act 1968 (1968 No 120)
-
-Agricultural Pests Destruction Act 1967 (1967 No 147): section 126(1)
 
 Wildlife Amendment Act 1964 (1964 No 63)
 
 State Services Act 1962 (1962 No 132): section 3(10)
 
-Wildlife (Peafowl) Order 1960 (SR 1960/199)
-
-Wildlife (Patridge) Order 1960 (SR 1960/191)
-
 Animals Protection Act 1960 (1960 No 30): section 21(1)
 
 Wildlife Amendment Act 1959 (1959 No 49)
 
-Wildlife (Canada Goose) Order 1959 (SR 1959/43)
-
-Public Revenues Amendment Act 1958 (1958 No 88)
+Wildlife (Canada Goose) Order 1959 (SR 1959/43): clause 2
 
 Wildlife Amendment Act 1956 (1956 No 5)
 
-Tenancy Act 1955 (1955 No 50): section 59
+Tenancy Act 1955 (1955 No 50): section 59(1)
 
 Rabbits Act 1955 (1955 No 28): section 118(1)
 
-National Roads Act 1953 (1953 No 118): section 43(1)
+*Gazette* 1955, p 431
 
-Reserves and Domains Act 1953 (1953 No 107): section 107(1)
+Reserves and Domains Act 1953 (1953 No 69): section 107(1)
