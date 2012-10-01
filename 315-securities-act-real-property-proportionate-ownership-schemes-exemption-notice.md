@@ -10,15 +10,21 @@ gazetted: "2002-09-30"
 
 # Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/315/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/315/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 October 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002: expired, on 1 October 2012, by [clause 3](#DLM162339).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -850,11 +856,49 @@ The Common Seal of the Securities Commission was affixed in the presence of:
 
 Date of notification in *Gazette*: 1 November 2007.
 
+**Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012**
+
+Pursuant to sections 70B and 70D of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+#### 1 Title
+
+This notice is the [Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md).
+
+#### 2 Commencement
+
+This notice comes into force on the day after the date of its notification in the *Gazette*.
+
+#### 4 Transitional provision relating to real property proportionate ownership schemes
+
+(1) If, before the close of 30 September 2012, an offeror offered specified participatory securities in reliance on the 2002 notice, or the 1997 notice, using an offeror's written statement that was dated on or before 30 September 2012, the offeror and every person acting on its behalf may continue to rely on the 2002 notice in respect of specified participatory securities offered using that offeror's written statement (as if the 2002 notice continued in force after 30 September 2012).
+
+(2) However, this clause does not permit specified participatory securities to be offered in reliance on the 2002 notice after the date that is 2 months after the date of the offeror's written statement.
+
+(3) In this clause,—
+
+**1997 notice** means the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 1997
+
+**2002 notice** means the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002
+
+**offeror** has the same meaning as in the 2002 notice
+
+**offeror's written statement** means the statement referred to in clause 5(2)(e) of the 2002 notice or clause 3(2)(e) of the 1997 notice (as the case may be)
+
+**specified participatory security** has the same meaning as in the 2002 notice.
+
+Dated at Wellington this 24th day of September 2012.
+
+Sue Brown,<br>Head of Primary Regulatory Operations.
+
+Date of notification in *Gazette*: 27 September 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -866,7 +910,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -904,3 +948,5 @@ Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Inf
 [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) (SR 2007/289)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
+
+Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 (SR 2002/315): [clause 3](#DLM162339)
