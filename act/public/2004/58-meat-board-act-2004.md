@@ -9,9 +9,9 @@ assent: "2004-07-01"
 
 # Meat Board Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 **Assent:** 1 July 2004
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry of Primary Industries.
 
 <a id="DLM301710"></a>
 
@@ -858,29 +858,29 @@ Unless it is sooner revoked, a mechanism that immediately before the commencemen
 
 (4) An auditor must not under subsection (2) enter any place that is not a place of business without a warrant issued under subsection (5).
 
-(5) A District Court Judge or a Court Registrar (not being a constable), who on an application in writing made on oath is satisfied that, as a consequence of the inspection under subsection (2) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
+(4A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [subpart 8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) apply to entry and inspection under subsection (2).
+
+(5) An issuing officer (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/24-commodity-levies-kiwifruit-order-2012.md) of the Search and Surveillance Act 2012) who, on an application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, is satisfied that, as a consequence of the inspection under subsection (2) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
 
 - (a) any meat product; or
 - (b) any document relating to any meat product,—
 
-may issue a warrant in [form 1](#DLM302471) of Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
+may issue a warrant authorising the person named in the warrant to enter and inspect the other place.
 
 (6) A warrant must be directed to the auditor by name, or to a constable by name or to every constable, but, in any of these cases, the warrant may be executed by any constable.
 
-(7) The warrant may be issued unconditionally or subject to conditions.
+(7) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply in respect of the exercise of any power under subsection (5).
 
-(8) An auditor or constable entering any place under this section—
-
-- (a) must identify himself or herself to the occupier; and
-- (b) if asked by an occupier to do so, must produce evidence of identity; and
-- (c) if entering under a warrant issued under subsection (5), must comply with [section 63](#DLM302058); and
-- (d) in any case, must comply with [section 64](#DLM302059).
+(8) Despite subsection (7), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
 <details><summary>Amendment history</summary>
 
-- Section 42(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 42(4A): inserted, on 1 October 2012, by [section 282(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2137038) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 42(5): amended, on 1 October 2012, by [section 282(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137038) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 42(5): amended, on 1 October 2012, by [section 282(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137038) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 42(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 42(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 42(7): replaced, on 1 October 2012, by [section 282(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137038) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 42(8): replaced, on 1 October 2012, by [section 282(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137038) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1148,26 +1148,29 @@ call and hold a special meeting of livestock farmers.
 
 #### 62 Warrant to inspect place other than place of business
 
-(1) A District Court Judge or a Court Registrar (not being a constable) who, on an application in writing made on oath, is satisfied that there are reasonable grounds to believe that—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, is satisfied that there are reasonable grounds to believe that—
 
 - (a) a person has taken or is intending to take an action of a kind described in [section 34(1)(a) or (b)](#DLM302015); and
 - (b) there is or is likely to be in some place that is not a place of business any meat product, or any document relating to any meat product,—
 
-may issue a warrant in [form 2](#DLM302473) of Schedule 3 authorising the person named in the warrant to enter and inspect the place.
+may issue a warrant authorising the person named in the warrant to enter and inspect the place.
 
-(2) A District Court Judge or a Court Registrar (not being a constable) who, on an application in writing made on oath, is satisfied that, as a consequence of the inspection under [section 61](#DLM302056) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business any meat product, or any document relating to any meat product, may issue a warrant in [form 3](#DLM302475) of Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
+(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, is satisfied that, as a consequence of the inspection under [section 61](#DLM302056) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business any meat product, or any document relating to any meat product, may issue a warrant authorising the person named in the warrant to enter and inspect the other place.
 
-(3) A warrant issued under subsection (1) or subsection (2) may be issued unconditionally or subject to conditions.
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
-(4) A warrant under this section must be directed to the authorised person by name, or to a constable by name or to every constable, but, in any of these cases, the warrant may be executed by any constable.
+(4) Despite subsection (3), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
 1997 No 105 s 72
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 62(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 62(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 62(1): amended, on 1 October 2012, by[section 283(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 62(1): amended, on 1 October 2012, by[section 283(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 62(2): amended, on 1 October 2012, by[section 283(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 62(2): amended, on 1 October 2012, by[section 283(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 62(3): replaced, on 1 October 2012, by [section 283(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 62(4): replaced, on 1 October 2012, by [section 283(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1175,42 +1178,25 @@ may issue a warrant in [form 2](#DLM302473) of Schedule 3 authorising the person
 
 #### 63 Duties of persons executing warrants
 
-A person executing a warrant issued under [section 62](#DLM302057), or under [section 42](#DLM302032), in respect of any place—
+<details><summary>Amendment history</summary>
 
-- (a) must produce the warrant on initial entry and, if asked by an occupier, at any time afterwards; and
-- (b) if an occupier is present on initial entry, must identify himself or herself to that occupier; and
-- (c) if asked by an occupier to do so, must produce evidence of identity.
+- Section 63: repealed, on 1 October 2012, by [section 283(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
 
-1997 No 105 s 73
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM302059"></a>
 
 #### 64 Other duties of persons carrying out inspections
 
-(1) A person who carries out an inspection under [section 61](#DLM302056), or under [section 42](#DLM302032), when no occupier of the place inspected was present must, on completing the inspection, leave prominently in the place a notice stating—
+<details><summary>Amendment history</summary>
 
-- (a) the day and time when the inspection was carried out; and
-- (b) the person's name.
+- Section 64: repealed, on 1 October 2012, by [section 283(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) If the person who carries out the inspection takes a document, article, or thing from the place inspected, the person must, on completing the inspection, leave prominently in the place a schedule of documents, articles, and things taken.
+</details>
 
-(3) If it is not practicable to prepare the schedule on completing the inspection, or if an occupier of the place inspected consents, the person who carries out the inspection may,—
-
-- (a) instead of leaving the schedule, leave a notice that—
-  - (i) a document, article, or thing has been taken; and
-  - (ii) within 7 days of the inspection the schedule will be delivered to, left for, or posted to an occupier; and
-- (b) within 7 days of the inspection,—
-  - (i) deliver the schedule to an occupier; or
-  - (ii) leave the schedule prominently in the place; or
-  - (iii) post the schedule by registered mail to an occupier.
-
-(4) The schedule must specify—
-
-- (a) the documents, articles, and things taken; and
-- (b) the place or places where they are being held; or
-- (c) if more than 1 place is specified, the documents, articles, and things held in each.
-
-1997 No 105 s 74
+*\[Repealed\]*
 
 <a id="DLM302060"></a>
 
@@ -2172,93 +2158,94 @@ the director is personally liable to the Board for the cost of effecting the ins
 
 [ss 42(5)](#DLM302032), [62](#DLM302057)
 
-<a id="DLM302471"></a>
-
-### 1 Warrant under section 42(5) of Meat Board Act 2004 to conduct search in relation to quota compliance audit
-
-To: \[*person conducting quota compliance audit or constable*\]
-
-Being satisfied on an application in writing made on oath that, as a consequence of the inspection under [section 42](#DLM302032) of the Meat Board Act 2004 of a place of business, there are reasonable grounds to believe that there is or is likely to be in \[*describe place*\] (being a place that is not a place of business)—
-
-- (a) any meat product; or
-- (b) any document relating to any meat product; or
-- (c) both,—
-
-by this warrant I authorise you, on one occasion within 30 days of the issue of this warrant, to enter that place and inspect any documents relating to meat products, and any meat product.
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_
-
-Conditions (if any) subject to which warrant issued:
-
-\_\_\_\_ <br>District Court Judge (*or*<br> Court Registrar (not<br>being a constable)).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 3: repealed, on 1 October 2012, by [section 283(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137039) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
-<a id="DLM302473"></a>
+**Search and Surveillance Act 2012**
 
-### 2 Warrant under section 62(1) of Meat Board Act 2004 to conduct search, in relation to quota markets, where certain actions suspected
+2012-04-05
 
-To: \[*authorised person or constable*\]
+see section 2
 
-Being satisfied on an application in writing made on oath that there are reasonable grounds to believe that—
+<a id="DLM4848752"></a>
 
-- (a) a person has taken an action of a kind described in paragraph (a) or paragraph (b) of [section 34(1)](#DLM302015) of the Meat Board Act 2004, or is intending to take such an action; and
-- (b) there is or is likely to be in \[*describe place*\] (being a place that is not a place of business)—
-  - (i) any meat product; or
-  - (ii) any document relating to any meat product; or
-  - (iii) both,—
+#### 1 Title
 
-  that is evidence that such an action has been taken or is intended to be taken,—
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
 
-by this warrant I authorise you, on one occasion within 30 days of the issue of this warrant, to enter that place and inspect any documents relating to meat products, and any meat product.
+<a id="DLM4848753"></a>
 
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_
+#### 2 Commencement
 
-Conditions (if any) subject to which warrant issued:
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
 
-\_\_\_\_ <br>District Court Judge (*or*<br> Court Registrar (not<br> being a constable)).
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
 
-<details><summary>Amendment history</summary>
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
 
-- Schedule 3 form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-
-</details>
-
-<a id="DLM302475"></a>
-
-### 3 Warrant under section 62(2) of Meat Board Act 2004 to conduct, in relation to quota markets, search arising out of search of business premises
-
-To: \[*authorised person or constable*\]
-
-Being satisfied on an application in writing made on oath that, as a consequence of the inspection under [section 61](#DLM302056) of the Meat Board Act 2004 of a place of business, there are reasonable grounds to believe that there is or is likely to be in \[*describe place*\] (being a place that is not a place of business)—
-
-- (a) any meat product; or
-- (b) any document relating to any meat product; or
-- (c) both,—
-
-by this warrant I authorise you, on one occasion within 30 days of the issue of this warrant, to enter that place and inspect any documents relating to meat products, and any meat product.
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_
-
-Conditions (if any) subject to which warrant issued:
-
-\_\_\_\_ <br>District Court Judge (*or*<br>Court Registrar (not<br>being a constable)).
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
 
 </details>
+
+<a id="DLM4848756"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4848757"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4848758"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4848759"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4848761"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Meat Board Act 2004. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Meat Board Act 2004. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2298,6 +2285,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 282](../2012/24-search-and-surveillance-act-2012.md#DLM2137038), [283](../2012/24-search-and-surveillance-act-2012.md#DLM2137039)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
