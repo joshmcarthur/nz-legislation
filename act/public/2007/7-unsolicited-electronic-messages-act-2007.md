@@ -9,9 +9,9 @@ assent: "2007-03-05"
 
 # Unsolicited Electronic Messages Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2011-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 5 March 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM405137"></a>
 
@@ -903,138 +903,91 @@ Spam Act 2003 ss 26(2), 28(4), 29(3) (Aust)
 
 #### 51 Search warrant
 
-(1) An enforcement officer may apply for a search warrant to search a place or thing.
+(1) An enforcement officer may apply in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012 for a search warrant to search a place or thing.
 
-(2) An enforcement officer who applies for a search warrant must, having made reasonable inquiries, disclose on the application—
+(2) *\[Repealed\]*
 
-- (a) details of any other applications that the enforcement officer knows have been made within the previous 90 days in respect of the place or thing specified in the application in respect of the same or a similar matter; and
-- (b) the result of those applications.
+(3) The application must be made to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012).
 
-(3) The application must be made in writing and on oath to the District Court.
-
-(4) The District Court may issue a search warrant if there are reasonable grounds for believing that—
+(4) The issuing officer may issue a search warrant if there are reasonable grounds for believing that—
 
 - (a) a civil liability event has been, or is being, committed at the place or involving the thing; or
 - (b) there is in, on, over, or under the place or thing, anything that is evidence of a civil liability event.
 
-(5) The District Court may issue the warrant to—
+(5) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
-- (a) the enforcement officer; or
-- (b) any member of the Police; or
-- (c) a member of the Police by name.
+(6) Despite subsection (5), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 October 2012, by [section 304(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(2): repealed, on 1 October 2012, by [section 304(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(3): amended, on 1 October 2012, by [section 304(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(4): amended, on 1 October 2012, by [section 304(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(5): replaced, on 1 October 2012, by [section 304(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(6): inserted, on 1 October 2012, by [section 304(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM405264"></a>
 
 #### 52 Form and content of search warrant
 
-(1) A search warrant must not be executed later than 14 days after the day on which it was issued.
+<details><summary>Amendment history</summary>
 
-(2) A search warrant must be in the prescribed form and must contain all of the following information:
+- Section 52: repealed, on 1 October 2012, by [section 304(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) the place or thing that may be searched; and
-- (b) the civil liability event or events in respect of which the warrant is issued; and
-- (c) a description of the kind of property or thing that may be seized; and
-- (d) the period during which the warrant may be executed; and
-- (e) any special conditions on which the warrant is issued.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM405265"></a>
 
 #### 53 Powers conferred by search warrant
 
-(1) A search warrant may be executed by the person to whom it was issued or, if it was issued to the Police in general, any member of the Police.
+<details><summary>Amendment history</summary>
 
-(2) Subject to any special conditions specified in the warrant, a search warrant may authorise the person executing the warrant to—
+- Section 53: repealed, on 1 October 2012, by [section 304(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) enter and search the place or thing specified in the warrant at any time by day or night; and
-- (b) use the assistance that is necessary in the circumstances to enter and search the place or thing; and
-- (c) use the force that is necessary in the circumstances to gain entry and to break open anything in, on, over, or under the place or thing searched; and
-- (d) search any person found in or at the place or thing or who arrives at the place or thing while the warrant is being executed if, at any time while executing the warrant, the person executing the warrant reasonably believes that any property or thing referred to in the warrant may be on that person's body; and
-- (e) search for and seize any property or thing referred to in [section 52(2)(c)](#DLM405264); and
-- (f) take copies of documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant.
+</details>
 
-(3) A person who is called to assist to execute a search warrant may exercise the powers described in subsection (2)(c), (e), and (f).
-
-(4) The power to enter and search a place or thing under a search warrant may be exercised only once.
-
-(5) In this section, **document** means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
-
-- (a) any writing on any material:
-- (b) any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
-- (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
-- (d) any book, map, plan, graph, or drawing:
-- (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced.
-
-1986 No 5 [s 2(1)](../1986/5-commerce-act-1986.md#DLM87631)
+*\[Repealed\]*
 
 <a id="DLM405267"></a>
 
 #### 54 Person with knowledge of computer or computer network to assist access
 
-(1) A person executing a search warrant may require a specified person to provide information or assistance that is reasonable and necessary to allow the person to access data held in, or accessible from, a computer that is in or at the place or thing named in the warrant.
+<details><summary>Amendment history</summary>
 
-(2) A **specified person** is a person who—
+- Section 54: repealed, on 1 October 2012, by [section 304(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) is the owner or lessee of the computer, or is in possession or control of the computer, or is an employee of any of the above; and
-- (b) has relevant knowledge of—
-  - (i) the computer or a computer network of which the computer forms a part; or
-  - (ii) measures applied to protect data held in, or accessible from, the computer.
+</details>
 
-(3) A specified person may not be required under subsection (1) to give any information tending to incriminate himself or herself.
-
-(4) Subsection (3) does not prevent a person executing the search warrant from requiring a specified person to provide information that—
-
-- (a) is reasonable and necessary to allow the person executing the search warrant to access data held in, or accessible from, a computer that—
-  - (i) is in or at the place or thing named in the warrant; and
-  - (ii) contains or may contain information tending to incriminate the specified person; but
-- (b) does not itself tend to incriminate the specified person.
-
-(5) Subsection (3) does not prevent a person executing the search warrant from requiring a specified person to provide assistance that is reasonable and necessary to allow the person executing the search warrant to access data held in, or accessible from, a computer that—
-
-- (a) is in or at the place or thing named in the warrant; and
-- (b) contains or may contain information tending to incriminate the specified person.
-
-(6) Every person commits an offence and is liable on summary conviction to a term of imprisonment not exceeding 3 months or a fine not exceeding $2,000 who fails to assist a person executing a search warrant when requested to do so under subsection (1).
-
-1957 No 87 [s 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016)
+*\[Repealed\]*
 
 <a id="DLM405269"></a>
 
 #### 55 Requirements when executing search warrant
 
-(1) The person who executes the warrant (**person A**) must carry the warrant with him or her, and produce it for inspection, with evidence of person A's identity,—
+<details><summary>Amendment history</summary>
 
-- (a) when person A first enters the place or thing specified in the warrant, to the person who appears to be in charge of that place or thing; and
-- (b) whenever person A is subsequently required to do so at the place or thing specified in the warrant, by any other person who appears to be in charge of that place or thing or any part of it.
+- Section 55: repealed, on 1 October 2012, by [section 304(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) If the owner or occupier of the place or thing is not present at the time person A executes the search warrant, person A must leave at the place or thing, in a prominent location, a written statement that includes the following information:
+</details>
 
-- (a) the time and date of the search; and
-- (b) person A's name; and
-- (c) the address of the office of the enforcement department or (if person A is a member of the Police) the Police station to which inquiries should be made.
-
-(3) If any property or thing is seized in the execution of a search warrant, person A must leave in a prominent location at the place or thing, or deliver or send by registered mail to the owner or occupier within 10 working days after the search, a written inventory of all property or things seized.
+*\[Repealed\]*
 
 <a id="DLM405270"></a>
 
 #### 56 Disposal of property or thing seized under search warrant
 
-(1) If any property or thing is seized under [section 53](#DLM405265), it must be retained under the custody of the person who executed the warrant, except while it is being used in evidence or is in the custody of a court, until it is disposed of under this section.
+<details><summary>Amendment history</summary>
 
-(2) In any proceeding for a civil liability event relating to any property or thing seized under a warrant issued under this Act, the court may order, either at the trial or hearing or on application, that—
+- Section 56: repealed, on 1 October 2012, by [section 304(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) the property or thing must be delivered to the person who, in the court's view, appears to be entitled to it; or
-- (b) the property or thing must otherwise be disposed of as the court thinks appropriate.
+</details>
 
-(3) The enforcement officer or a member of the Police may, at any time, unless an order has been made under subsection (2), return the property or thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
-
-(4) On an application under subsection (3), the District Court Judge may make any order that the District Court may make under subsection (2).
-
-(5) Any person claiming to be entitled to the property or thing may apply to a District Court Judge for an order that it be delivered to that person.
-
-(6) On an application under subsection (5), the District Court Judge may—
-
-- (a) adjourn the application, on any terms that he or she thinks are appropriate, for proceedings to be brought; or
-- (b) make any order that the District Court may make under subsection (2).
+*\[Repealed\]*
 
 <a id="DLM405271"></a>
 
@@ -1069,11 +1022,17 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (i) the grounds on which an objection to a civil infringement notice may be made; and
   - (ii) the information that must be contained in an objection; and
   - (iii) the time within which, and the manner in which, an objection must be made:
-- (j) prescribing the form of search warrants under [section 52(2)](#DLM405264):
+- (j) *\[Repealed\]*
 - (k) authorising the enforcement department to enter into agreements or arrangements with overseas enforcement agencies concerning international enforcement of anti-spam legislation, sharing of information between national enforcement agencies, and the pursuit of cross-border complaints concerning spam:
 - (l) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 Spam Act 2003 ss 45, 47 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(j): repealed, on 1 October 2012, by [section 304(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137086) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM405274"></a>
 
@@ -1108,11 +1067,88 @@ In this Schedule, **voice call** means, whether or not a recipient responds by w
 - (b) a call that involves a recorded or synthetic voice; or
 - (c) a call that is equivalent to a call covered by either paragraph (a) or (b) if a call covered by either of those paragraphs is not practical for a particular recipient with a disability (for example, because the recipient has a hearing impairment).
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4849130"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4849131"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4849134"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4849135"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4849136"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4849137"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4849139"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Unsolicited Electronic Messages Act 2007. The reprint incorporates all the amendments to the Act as at 21 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unsolicited Electronic Messages Act 2007. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1152,5 +1188,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 304](../2012/24-search-and-surveillance-act-2012.md#DLM2137086)
 
 [Unsolicited Electronic Messages Order 2011](../../../secondary-legislation/pco-drafted/2011/326-unsolicited-electronic-messages-order-2011.md#DLM3996500) (SR 2011/326)
