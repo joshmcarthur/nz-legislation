@@ -10,9 +10,9 @@ gazetted: "1999-11-11"
 
 # Animal Welfare (Forms) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/391/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/391/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 183](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51943) of the Animal Welfare Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -48,7 +48,13 @@ These regulations come into force on 1 January 2000.
 
 #### 3 Search warrant
 
-Every search warrant issued under [section 131](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51264) of the Animal Welfare Act 1999 must be in [form 1](#DLM1037) of the Schedule of these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 3: revoked, on 1 October 2012, by [regulation 4](../2012/230-animal-welfare-forms-amendment-regulations-2012.md#DLM4686862) of the Animal Welfare (Forms) Amendment Regulations 2012 (SR 2012/230).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1035"></a>
 
@@ -66,81 +72,9 @@ Every infringement notice issued under [section 162](../../../act/public/1999/14
 
 [r 3](#DLM1034)
 
-[Section 131](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51264), Animal Welfare Act 1999
-
-**To** \[*full name*\], a constable
-
-***or***
-
-**To** \[*full name*\], an inspector appointed under the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)
-
-***or***
-
-**To** any constable
-
-***or***
-
-**To** any inspector appointed under the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)
-
-I am satisfied on an application in writing made on oath by \[*full name*\], a constable (*or* an inspector appointed under the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)), that there are reasonable grounds for believing that in or on \[*here give particulars of the land, premises, or place or the vehicle, aircraft, or ship that may be searched under the warrant*\]—
-
-- (\*) an offence against the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663) or any regulations made under that Act has been, or is being, committed, namely: \[*here give particulars of the offence, including the relevant section or regulation*\].
-
-***or***
-
-- (\*) the suffering of an animal can be prevented or mitigated \[*here set out details of the suffering*\].
-
-***or***
-
-- (\*) there is anything that is evidence of an offence committed against the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663) or any regulations made under that Act, namely: \[*here give particulars of the offence, including the relevant section or regulation creating the offence, and a description of the things or types of things that are to be seized from the land, premises, place or the vehicle, aircraft, or ship*\].
-
-***or***
-
-- (\*) there is anything which there are reasonable grounds to believe may be evidence of the commission of any offence against the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663) or any regulations made under that Act, namely: \[*here set out the section or regulation creating the offence and a description of the thing or types of things that are to be seized from the land, premises, or place or the vehicle, aircraft, or ship*\].
-
-|  |
-| --- |
-| \**Delete if inapplicable* |
-
-This warrant authorises you, within 14 days from the date of the issue of this warrant,—
-
-- (\*(a) to stop and enter and search the vehicle, aircraft, or ship specified above on 1 occasion at a time that is reasonable in the circumstances:
-
-***or***
-
-- (\*(a) to enter and search the land, premises, or place specified above on 1 occasion at a time that is reasonable in the circumstances:
-- (b) to use such assistants as may be reasonable in the circumstances for the purpose of the stopping, entry, and search of the vehicle, aircraft, or ship (*or* for the purposes of the entry and search of the land, premises, or place):
-- (c) to use such force as is reasonable in the circumstances for the purposes of effecting entry, and for breaking open anything in or on the vehicle, aircraft, or ship (*or* the land, premises, or place):
-- (d) to search for and seize—
-  - (i) anything found in or on the vehicle, aircraft, or ship (*or* the land, premises, or place) that is, or is a thing of a kind or description, specified above; or
-  - (ii) anything that you believe on reasonable grounds to be a thing in respect of which a person could have obtained a search warrant under [section 131](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51264) of the Animal Welfare Act 1999.
-
-|  |
-| --- |
-| \**Delete if inapplicable* |
-
-This warrant is issued subject to the following special conditions:
-
-\[*here set out any special conditions specified by the person issuing this warrant. If no special conditions have been specified, show “None specified”*\].
-
-When executing this warrant, you are required to comply with [sections 131(2)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51264), [134](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51267), and [135](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51268) of the Animal Welfare Act 1999.
-
-If you seize an animal under this warrant, you may exercise the powers conferred on you by [section 133 (2) and (3)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51266) of the Animal Welfare Act 1999.
-
-If in executing this warrant you are satisfied that an animal is suffering unreasonable or unnecessary pain or distress because—
-
-- (a) the physical, health, and behavioural needs of the animal are not being met; or
-- (b) for any other reason,—
-
-you may, under [section 133 (4)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51266) of the Animal Welfare Act 1999, take any steps that the inspector considers are necessary or desirable to prevent or mitigate the suffering of the animal.
-
-Issued at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20  \_\_\_\_ .
-
-District Court Judge<br>(*or* Justice<br>*or* Community Magistrate<br>*or* Registrar (not being a constable))
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 1: revoked, on 1 October 2012, by [regulation 5](../2012/230-animal-welfare-forms-amendment-regulations-2012.md#DLM4686863) of the Animal Welfare (Forms) Amendment Regulations 2012 (SR 2012/230).
 
 </details>
 
@@ -291,7 +225,7 @@ Date of notification in *Gazette*: 11 November 1999.
 
 ### 1 General
 
-This is a reprint of the Animal Welfare (Forms) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Welfare (Forms) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -332,6 +266,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+[Animal Welfare (Forms) Amendment Regulations 2012](../2012/230-animal-welfare-forms-amendment-regulations-2012.md#DLM4686854) (SR 2012/230)
 
 [Animal Welfare (Forms) Amendment Regulations 2006](../2006/232-animal-welfare-forms-amendment-regulations-2006.md#DLM404371) (SR 2006/232)
