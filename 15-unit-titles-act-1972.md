@@ -9,9 +9,9 @@ assent: "1972-09-21"
 
 # Unit Titles Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/15-unit-titles-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/15-unit-titles-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/15/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/15-unit-titles-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/15-unit-titles-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/15/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 21 September 1972
 
@@ -23,6 +23,7 @@ This Act is administered in the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
+- Unit Titles Act 1972: repealed, on 1 October 2012, by [section 218](../2010/22-unit-titles-act-2010.md#DLM1160858) of the Unit Titles Act 2010 (2010 No 22).
 - Unit Titles Act 1972: repealed (with section 37 and schedules 2 and 3 continued in force until 1 October 2012), on 20 June 2011, by [section 218](../2010/22-unit-titles-act-2010.md#DLM1160858) of the Unit Titles Act 2010 (2010 No 22).
 
 </details>
@@ -2044,7 +2045,7 @@ Schedule 3 continues in force until 1 October 2012. See section 218 and 220 of t
 
 ### 1 General
 
-This is an eprint of the Unit Titles Act 1972. The eprint incorporates all the amendments to the Act as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Unit Titles Act 1972. The eprint incorporates all the amendments to the Act as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -2054,6 +2055,6 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-[Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) (2010 No 22)
+Unit Titles Act 2010 (2010 No 22): [section 218](../2010/22-unit-titles-act-2010.md#DLM1160858)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
