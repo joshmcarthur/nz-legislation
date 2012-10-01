@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Food Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 14 October 1981
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act to consolidate and amend the law relating to the sale of food
 
@@ -2625,6 +2625,8 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 - (j) seize and detain any advertising material or labelling material that contravenes or does not comply with the requirements of this Act or any regulations or food standards made under this Act relating to advertisements or labels:
 - (k) take photographs of any premises or vehicle, or any article to which this section applies, or any other thing, where or by means of or in relation to which the officer reasonably believes an offence against this Act or against any regulations made under this Act has been committed.
 
+(2A) Subject to [sections 14](#DLM50772) and [16](#DLM50781), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), [125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) apply in respect of any seizure and detention under subsection (2)(i) or (j).
+
 (3) On demand by any person in any premises or vehicle, or claiming any interest in any article, in or in respect of which any power is exercised under this section, the officer exercising the power shall identify himself and produce evidence that he is an officer.
 
 (4) *\[Repealed\]*
@@ -2635,6 +2637,7 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 
 - Section 12(2)(g): amended, on 1 July 1996, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 12(2)(j): amended, on 1 July 1996, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 12(2A): inserted, on 1 October 2012, by [section 253(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136989) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(4): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -2651,6 +2654,8 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 - (d) seize and detain any food or appliance by means of or in relation to which the inspector reasonably believes an offence against any of paragraphs (a) to (d) of [section 9(4)](#DLM50168) or against [section 11Q](#DLM50721) or against any regulations made under this Act has been committed:
 - (e) take photographs of any premises or vehicle, or any article to which [section 12](#DLM50764) applies, or any other thing, where or by means of or in relation to which the inspector reasonably believes any such offence has been committed.
 
+(1A) Subject to [sections 14](#DLM50772) and [16](#DLM50781), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), [125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) apply in respect of any seizure and detention under subsection (1)(d).
+
 (2) [Section 12(3)](#DLM50764), with all necessary modifications, shall apply in respect of the exercise by a local authority inspector of any powers under this section.
 
 (3) Every local authority—
@@ -2663,6 +2668,7 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(d): amended, on 1 July 1996, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 13(1A): inserted, on 1 October 2012, by [section 253(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136989) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(2): amended, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 13(3): substituted, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 
@@ -2689,7 +2695,7 @@ it may, at the option of the officer or local authority inspector concerned, be 
 
 (4) If, within the time limited by [section 16(1)](#DLM50781), the seized article has not been released and no application for disallowance of that seizure has been made under that section or any such application has been dismissed, the article shall,—
 
-- (a) in the case of a seizure by an officer employed by the Ministry, become the property of the Crown; or
+- (a) in the case of a seizure by an officer, become the property of the Crown; or
 - (aa) *\[Repealed\]*
 - (b) in the case of a seizure by a local authority inspector, become the property of the corporation of the local authority in whose district he was employed at the time of the seizure;—
 
@@ -2704,8 +2710,8 @@ and, in either case, the owner of the article at the time of the seizure shall b
 <details><summary>Amendment history</summary>
 
 - Section 14(3)(a): amended, on 1 July 1996, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 14(4)(a): amended, on 1 October 2012, by [section 253(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136989) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(4)(a): amended, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
-- Section 14(4)(a): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Section 14(4)(aa): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
 </details>
@@ -2722,11 +2728,15 @@ Notwithstanding [sections 12 to 14](#DLM50764), an officer or a local authority 
 
 #### 15A Power to issue search warrant even though offence not imprisonable
 
-A search warrant may be issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in respect of an offence which has been or is suspected to have been committed against [section 9](#DLM50168) or [section 10](#DLM50170) or [section 11](#DLM50172) or [section 11Q](#DLM50721) or [section 11ZE](#DLM50761) or which is believed to be intended to be so committed, even though the offence is not punishable by imprisonment.
+(1) A search warrant may be issued under [section 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136635) of the Search and Surveillance Act 2012 in respect of an offence which has been or is suspected to have been committed against [section 9](#DLM50168) or [section 10](#DLM50170) or [section 11](#DLM50172) or [section 11Q](#DLM50721) or [section 11ZE](#DLM50761) or which is believed to be intended to be so committed, even though the offence is not punishable by imprisonment.
+
+(2) An officer who is authorised in writing by the Director-General to apply for search warrants in relation to the offences referred to in subsection (1) may apply for such a warrant under [section 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136635) of the Search and Surveillance Act 2012 as if that officer were a constable.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 1 July 1996, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 15A(1): amended, on 1 October 2012, by [section 253(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136989) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 15A(2): inserted, on 1 October 2012, by [section 253(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136989) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -3424,11 +3434,88 @@ in respect of different classes of persons, foods, or other matters.
 
 </details>
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4842468"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4842469"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4842472"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4842473"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4842474"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4842475"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4842477"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Food Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Food Act 1981. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3468,6 +3555,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 253](../2012/24-search-and-surveillance-act-2012.md#DLM2136989)
 
 Environmental Protection Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
