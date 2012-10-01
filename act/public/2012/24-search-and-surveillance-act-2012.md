@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2012-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 5 April 2012
 
@@ -54,6 +54,12 @@ OIC SR 2012/229 2013-06-30
 [Search and Surveillance Act 2012](#DLM2136500)
 
 section 201(3) to (9) and the item in the Schedule relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
 
 <a id="DLM2136541"></a>
 
@@ -3070,11 +3076,9 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 [Sections 183 to 186](#DLM2136904) amend the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136904"></a>
 
@@ -3154,11 +3158,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 190 to 193](#DLM2136910) amend the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136910"></a>
 
@@ -3277,11 +3279,9 @@ The following section is inserted after [section 91](../1999/93-animal-products-
 
 [Sections 195 to 198](#DLM2136917) amend the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136917"></a>
 
@@ -3407,11 +3407,9 @@ The following section is inserted after [section 136](../1999/142-animal-welfare
 
 > (6) The provisions of Part 4 of the Search and Surveillance Act 2012 (except for subparts 3 and 8) apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Antarctic Marine Living Resources Act 1981](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52828)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Antarctica (Environmental Protection) Act 1994
 
@@ -3436,11 +3434,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (5) [Section 44](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343605) is amended by omitting “any of sections 41 to 43” and substituting “section 41”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Antarctica (Environmental Protection) Act 1994](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342782)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
@@ -3472,11 +3468,15 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (9) [Sections 119 to 122](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141021), [125 to 128](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141027), and [129](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141032) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
+Except subsections (3) to (9)
+
+OIC SR 2012/229 2013-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
 ### Amendments to Aviation Crimes Act 1972
 
@@ -3492,11 +3492,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (4) The provisions of Part 4 of the Search and Surveillance Act 2012 (except for subpart 3) apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Biosecurity Act 1993
 
@@ -3530,11 +3528,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (3) The provisions of subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendment to Boxing and Wrestling Act 1981
 
@@ -3544,11 +3540,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Section 205](#DLM2136932) amends the [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136932"></a>
 
@@ -3570,11 +3564,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 207 to 209](#DLM2136936) amend the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136936"></a>
 
@@ -3623,11 +3615,9 @@ The following section is inserted after [section 445C](../1989/24-children-young
 >
 > (5A) Despite subsection (5), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Commodity Levies Act 1990
 
@@ -3650,11 +3640,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 20 to 22](../1990/127-commodity-levies-act-1990.md#DLM227350) and the [Schedule](../1990/127-commodity-levies-act-1990.md#DLM227360) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Conservation Act 1987
 
@@ -3672,11 +3660,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Section 46](../1987/65-conservation-act-1987.md#DLM106681) is amended by repealing subsections (1), (2), (3), and (4).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Criminal Proceeds (Recovery) Act 2009
 
@@ -3686,11 +3672,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 214 to 219](#DLM4355908) amend the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM4355908"></a>
 
@@ -3772,11 +3756,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 Sections 221 to 229 amend the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136947"></a>
 
@@ -3964,11 +3946,9 @@ The following section is inserted after [section 175C](https://github.com/joshmc
 
 (8) [Schedule 5D](../2001/51-dairy-industry-restructuring-act-2001.md#DLM1125426) is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Dog Control Act 1996
 
@@ -3978,11 +3958,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 232](#DLM2136961) and [233](#DLM2136962) amend the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136961"></a>
 
@@ -4036,11 +4014,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 235 to 238](#DLM2136965) amend the [Driftnet Prohibition Act 1991](../1991/18-driftnet-prohibition-act-1991.md#DLM228931).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Driftnet Prohibition Act 1991](../1991/18-driftnet-prohibition-act-1991.md#DLM228931)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136965"></a>
 
@@ -4084,11 +4060,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (3) The provisions of Part 4 of the Search and Surveillance Act 2012 (except for sections 118 and 119) apply, with any necessary modifications.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Extradition Act 1999
 
@@ -4110,11 +4084,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (5) [Sections 84 to 88](../1999/55-extradition-act-1999.md#DLM26771) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Films, Videos, and Publications Classification Act 1993
 
@@ -4124,11 +4096,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 242 to 244](#DLM2136976) amend [Part 7](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313892) of the Films, Videos, and Publications Classification Act 1993.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2136976"></a>
 
@@ -4185,11 +4155,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (8) Schedule 2 is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Financial Transactions Reporting Act 1996
 
@@ -4207,11 +4175,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 45 to 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Fisheries Act 1996
 
@@ -4225,13 +4191,13 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-Applies to amendments by sections, 248 and 251(3) only.
+Applies to amendments by sections 247, 248, and 251(3) only.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
+Applies to amendments by sections 249, 250, 251(1), (2) & (4) and 252.
 
 <a id="DLM4356307"></a>
 
@@ -4360,11 +4326,9 @@ The following section is inserted after section 199A:
 
 > (2) An officer who is authorised in writing by the Director-General to apply for search warrants in relation to the offences referred to in subsection (1) may apply for such a warrant under section 6 of the Search and Surveillance Act 2012 as if that officer were a constable.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Gambling Act 2003
 
@@ -4406,11 +4370,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (12) [Section 369(d)](../2003/51-gambling-act-2003.md#DLM210730) is amended by omitting “331, and a search warrant under section 341” and substituting “331”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Hazardous Substances and New Organisms Act 1996
 
@@ -4433,11 +4395,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Section 120](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384933) is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Health Practitioners Competence Assurance Act 2003
 
@@ -4462,11 +4422,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 - (a) omitting “section 199 of the Summary Proceedings Act 1957” and substituting “subpart 6 of Part 4 of the Search and Surveillance Act 2012”; and
 - (b) omitting from paragraph (a) “section 199 of that Act” and substituting “subpart 6 of Part 4 of that Act”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Human Assisted Reproductive Technology Act 2004
 
@@ -4495,11 +4453,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 - (a) omitting “Section 199 of the Summary Proceedings Act 1957” and substituting “Subpart 6 of Part 4 of the Search and Surveillance Act 2012”; and
 - (b) repealing paragraphs (a) to (c).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Human Tissue Act 2008
 
@@ -4532,11 +4488,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (9) [Section 79](../2008/28-human-tissue-act-2008.md#DLM1182003) is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendment to Immigration Act 2009
 
@@ -4552,11 +4506,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 >
 > An immigration officer may, in carrying out the immigration officer’s functions under this Act, apply for a search warrant under section 198 of the Summary Proceedings Act 1957.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Immigration Advisers Licensing Act 2007
 
@@ -4566,11 +4518,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 261 to 264](#DLM2137004) amend the [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137004"></a>
 
@@ -4660,11 +4610,9 @@ The following section is inserted after [section 61](../2007/15-immigration-advi
 
 (5) [Schedule 2](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478627) is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to International Crimes and International Criminal Court Act 2000
 
@@ -4699,11 +4647,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (11) [Section 108(5)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64909) is amended by inserting “, but subject to section 154 of the Search and Surveillance Act 2012 (which applies with any necessary modifications)” after “subsection (4)”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to International War Crimes Tribunals Act 1995
 
@@ -4733,11 +4679,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (10) [Section 55(6)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365942) is amended by omitting “If” and substituting “Subject to sections 154 and 155 of the Search and Surveillance Act 2012 (which apply with any necessary modifications), if”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Land Transport Act 1998
 
@@ -4767,11 +4711,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (6) The provisions of Part 4 of the Search and Surveillance Act 2012 apply in respect of the powers in subsections (3) and (5) (except for subpart 3 of that Part in relation to subsection (3)).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Local Government Act 2002
 
@@ -4781,11 +4723,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 270](#DLM2137016) and [271](#DLM2137017) amend the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137016"></a>
 
@@ -4870,11 +4810,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (8) [Sections 69 to 76](../2007/35-major-events-management-act-2007.md#DLM413240) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Major Events Management Act 2007](../2007/35-major-events-management-act-2007.md#DLM411986)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Marine Mammals Protection Act 1978
 
@@ -4884,11 +4822,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 274](#DLM4356800) and [275](#DLM2137023) amend the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM4356800"></a>
 
@@ -4935,11 +4871,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 18B to 18F](../1971/15-marine-reserves-act-1971.md#DLM398173) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Maritime Security Act 2004
 
@@ -4965,11 +4899,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 >   - (i) an offence against this Act has been, is being, or will be committed, whether by that person or any other person; and
 >   - (ii) a search of the person refusing to consent will disclose evidential material relating to that offence.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Maritime Transport Act 1994
 
@@ -4979,11 +4911,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 279](#DLM2137031) and [280](#DLM2137032) amend the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137031"></a>
 
@@ -5033,11 +4963,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 282](#DLM2137038) and [283](#DLM2137039) amend the [Meat Board Act 2004](../2004/58-meat-board-act-2004.md#DLM301706).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Meat Board Act 2004](../2004/58-meat-board-act-2004.md#DLM301706)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137038"></a>
 
@@ -5100,11 +5028,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 131 to 140](../2003/12-motor-vehicle-sales-act-2003.md#DLM188925) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to National Parks Act 1980
 
@@ -5137,11 +5063,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (2) The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Overseas Investment Act 2005
 
@@ -5163,11 +5087,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (6) [Sections 57 to 60](../2005/82-overseas-investment-act-2005.md#DLM358079) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Ozone Layer Protection Act 1996
 
@@ -5177,11 +5099,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 288 to 290](#DLM2137048) amend the [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137048"></a>
 
@@ -5228,11 +5148,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 >   - (i) deeming all designated persons, or any designated persons of a specified class, to be enforcement officers for the purposes of that Act:
 >   - (ii) authorising all designated persons, or any designated persons of a specified class, to apply for a warrant under section 6 of that Act as if such designated persons were constables.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Pork Industry Board Act 1997
 
@@ -5256,11 +5174,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (6) [Sections 46](../1997/106-pork-industry-board-act-1997.md#DLM422433) and [47](../1997/106-pork-industry-board-act-1997.md#DLM422434) and [Schedule 3](../1997/106-pork-industry-board-act-1997.md#DLM422480) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Prostitution Reform Act 2003
 
@@ -5278,11 +5194,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 31 to 33](../2003/28-prostitution-reform-act-2003.md#DLM197886) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Radiation Protection Act 1965
 
@@ -5304,11 +5218,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 >
 > (4) Despite subsection (3), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Radiocommunications Act 1989
 
@@ -5329,11 +5241,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 121 to 127](../1989/148-radiocommunications-act-1989.md#DLM197360) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Reserve Bank of New Zealand Act 1989
 
@@ -5343,11 +5253,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 297](#DLM2137064) and [298](#DLM2137065) amend the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137064"></a>
 
@@ -5421,11 +5329,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (2) The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of any entry, search, or seizure conducted under this section.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Resource Management Act 1991
 
@@ -5452,11 +5358,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (6) [Sections 336](../1991/69-resource-management-act-1991.md#DLM239034) and [337](../1991/69-resource-management-act-1991.md#DLM239036) and the heading above section 336 are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Sale of Liquor Act 1989
 
@@ -5475,11 +5379,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (2) The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Tax Administration Act 1994
 
@@ -5530,11 +5432,11 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (11) [Section 20B(1)](../1994/166-tax-administration-act-1994.md#DLM350419) is amended by omitting “A person” and substituting “Despite anything in the Search and Surveillance Act 2012, a person”.
 
-2014-04-01
+OIC 2014-04-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
+If brought into force earlier by OIC, add the SR details to it.
 
 ### Amendments to Trade in Endangered Species Act 1989
 
@@ -5561,11 +5463,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (6) [Section 38A](../1989/18-trade-in-endangered-species-act-1989.md#DLM146595) is amended by omitting “149C(1) and (2), 149D”, and substituting “149C(1) to (3)”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Unsolicited Electronic Messages Act 2007
 
@@ -5591,11 +5491,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (7) [Sections 52 to 56](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405264) and [58(j)](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405273) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Unsolicited Electronic Messages Act 2007](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405133)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Waste Minimisation Act 2008
 
@@ -5605,11 +5503,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 306](#DLM4356909) and [307](#DLM4356910) amend the [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM4356909"></a>
 
@@ -5709,11 +5605,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (3) The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Wildlife Act 1953
 
@@ -5734,11 +5628,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Section 56A](../1953/31-wildlife-act-1953.md#DLM278115) is amended by omitting “149C(1) and (2), 149D”, and substituting “149C(1) to (3)”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Wine Act 2003
 
@@ -5789,11 +5681,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (13) [Schedule 1](../2003/114-wine-act-2003.md#DLM223804) is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137093"></a>
 
@@ -5815,11 +5705,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (4) The provisions of subparts 1, 3, 4, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Anti-Personnel Mines Prohibition Act 1998](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17800)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Chemical Weapons (Prohibition) Act 1996
 
@@ -5840,11 +5728,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 24](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388308) and [25](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388309) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Commerce Act 1986
 
@@ -5866,11 +5752,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (6) [Section 98G](../1986/5-commerce-act-1986.md#DLM89932) is amended by omitting “to 98F” and substituting “and 98A”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendment to Credit Contracts and Consumer Finance Act 2003
 
@@ -5882,11 +5766,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (2) [Section 113(d)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213500) is amended by omitting “98A to 98G” and substituting “98A and 98G”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Electricity Act 1992
 
@@ -5904,11 +5786,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (5) Subparts 1, 3, 5, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)(e).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Fair Trading Act 1986
 
@@ -5929,11 +5809,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (4) [Sections 47A to 47E](../1986/121-fair-trading-act-1986.md#DLM97325) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Forests Act 1949
 
@@ -5965,11 +5843,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 >
 > (4) Despite subsection (3), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Gas Act 1992
 
@@ -5995,11 +5871,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (1A) Subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)(e).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to International Energy Agreement Act 1976
 
@@ -6009,11 +5883,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 320](#DLM4356912) and [321](#DLM4356913) amend the [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM4356912"></a>
 
@@ -6052,11 +5924,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (7) The provisions of subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137114"></a>
 
@@ -6072,11 +5942,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (2) The heading above section 60 and [sections 60 to 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) are repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Corrections Act 2004
 
@@ -6104,11 +5972,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 - (a) omitting “or section 18A”; and
 - (b) adding “or section 23 of the Search and Surveillance Act 2012”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Crimes Act 1961
 
@@ -6165,13 +6031,13 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
-Except for section 325(4) and (6)
+Sections 325(1) to (3), (5), and (7) to (13)
 
-2014-04-01
+2012-10-01
 
 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
+Sections 325(4) and (6)
 
 ### Amendments to Crimes Amendment Act (No 4) 2011
 
@@ -6183,11 +6049,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (2) The items relating to sections 312I(2), 312K(2), 314D(1), 317AB(1), and 317B(7) of the principal Act in the [Schedule](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057910) are omitted.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Crimes Amendment Act (No 4) 2011](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057903)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Criminal Procedure Act 2011
 
@@ -6215,11 +6079,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 - (n) the items relating to the Telecommunications (Residual Provisions) Act 1987; and
 - (o) the item relating to section 54(6) of the Unsolicited Electronic Messages Act 2007.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendment to District Courts Act 1947
 
@@ -6229,11 +6091,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Section 329](#DLM2137125) amends the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137125"></a>
 
@@ -6257,11 +6117,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 > (5) Sections 128, 129, and 177 of the Search and Surveillance Act 2012, with any necessary modifications, apply to the powers conferred by subsection (2)(c).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Health Act 1956](../1956/65-health-act-1956.md#DLM305839)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Misuse of Drugs Act 1975
 
@@ -6271,11 +6129,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Sections 332](#DLM2137133) and [333](#DLM2137135) amend the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137133"></a>
 
@@ -6337,13 +6193,11 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069)
 
-Only section 334(1), (7). Subsections (2)–(6) if not brought into force by OIC comes into force on 1 April 2014.
-
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069)
 
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
+Affects sections 334(2) to (6) only
 
 ### Amendment to Mutual Assistance in Criminal Matters Act 1992
 
@@ -6365,11 +6219,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (6) [Section 46A](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274461) is amended by omitting “314B to 314D of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are” and substituting “121, 128, 129, and 177 of the Search and Surveillance Act 2012 apply with any necessary modifications as if references in those sections to a power to stop or search a vehicle conferred under that Act were”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Policing Act 2008
 
@@ -6399,11 +6251,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (7) [Clause 5 of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “314B of the Crimes Act 1961” and substituting “121 of the Search and Surveillance Act 2012”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendments to Summary Proceedings Act 1957
 
@@ -6432,11 +6282,11 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 Applies to section 337(4) only
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-Section 337, if brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it. (this does not apply to section 337(4).
+Applies to sections 337(1) to (3) and (5)
 
 ### Amendments to Summary Proceedings Amendment Act (No 2) 2011
 
@@ -6448,11 +6298,9 @@ Section 337, if brought into force earlier by OIC, add authority before the date
 
 (2) The items relating to sections 198B(6) and 199(4)(a) of the principal Act in the [Schedule](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059021) are omitted.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Summary Proceedings Amendment Act (No 2) 2011](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059011)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendment to Telecommunications Act 2001
 
@@ -6464,11 +6312,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 (2) [Section 15(g)](../2001/103-telecommunications-act-2001.md#DLM128629) is amended by omitting “to 98G” and substituting “and 98G”.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Amendment to Telecommunications (Interception Capability) Act 2004
 
@@ -6488,11 +6334,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 .
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Telecommunications (Interception Capability) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 ### Repeal of Telecommunications (Residual Provisions) Act 1987
 
@@ -6502,11 +6346,9 @@ If brought into force earlier by OIC, add authority before the date tag and add 
 
 The [Telecommunications (Residual Provisions) Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) (1987 No 116) is repealed.
 
-2014-04-01
+OIC SR 2012/229 2012-10-01
 
 [Telecommunications (Residual Provisions) Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)
-
-If brought into force earlier by OIC, add authority before the date tag and add the OIC and the SR details to it.
 
 <a id="DLM2137160"></a>
 
@@ -6596,7 +6438,7 @@ In the period commencing on the date of commencement of [section 98(3)(a)](#DLM2
 
 [Search and Surveillance Act 2012](#DLM2136500)
 
-Section 348 expires
+Section 348 expires.
 
 <a id="DLM4356929"></a>
 
@@ -6900,17 +6742,11 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [65(1)](../2003/114-wine-act-2003.md#DLM223212) | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [68](../2003/114-wine-act-2003.md#DLM223215) | Property seized under search warrant issued under [section 65](../2003/114-wine-act-2003.md#DLM223212) of Wine Act 2003 may be disposed of | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 
-<details><summary>Amendment history</summary>
-
-- Schedule: during the transitional period, [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 is, for the purposes of section 51(a)(i) of this Act, deemed to be an enactment specified in column 2, on 18 May 2012, pursuant to [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/87-search-and-surveillance-transitional-provision-regulations-2012.md) of the Search and Surveillance (Transitional Provision) Regulations 2012 (SR 2012/87).
-
-</details>
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 18 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6922,7 +6758,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6951,4 +6787,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Search and Surveillance (Transitional Provision) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/87-search-and-surveillance-transitional-provision-regulations-2012.md) (SR 2012/87)
+[Search and Surveillance Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686441) (SR 2012/229)
