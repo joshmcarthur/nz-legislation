@@ -10,9 +10,9 @@ gazetted: "2007-09-13"
 
 # Unsolicited Electronic Messages Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/271/en/2007-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/271/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2007
+**Version as at:** 1 October 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Unsolicited Electronic Messages Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 58](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md#DLM405273) of the Unsolicited Electronic Messages Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -108,11 +108,23 @@ The maximum penalty that may be required under a civil infringement notice for e
 
 ### Search warrants
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 October 2012, by [regulation 4](../2012/245-unsolicited-electronic-messages-amendment-regulations-2012.md#DLM4687028) of the Unsolicited Electronic Messages Amendment Regulations 2012 (SR 2012/245).
+
+</details>
+
 <a id="DLM972922"></a>
 
 #### 9 Form of search warrant to enter and search place or thing
 
-A search warrant issued under [section 51](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md#DLM405263) of the Act must be in [form 3](#DLM972928) of the Schedule.
+<details><summary>Amendment history</summary>
+
+- Regulation 9: revoked, on 1 October 2012, by [regulation 4](../2012/245-unsolicited-electronic-messages-amendment-regulations-2012.md#DLM4687028) of the Unsolicited Electronic Messages Amendment Regulations 2012 (SR 2012/245).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM972923"></a>
 
@@ -185,66 +197,15 @@ Please note that issuing this formal warning notice to you does not affect the e
 
 ### 3 Search warrant to enter and search place or thing
 
-[Section 51](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md#DLM405263), Unsolicited Electronic Messages Act 2007
+<details><summary>Amendment history</summary>
 
-Number of warrant:
+- Schedule form 3: revoked, on 1 October 2012, by [regulation 5](../2012/245-unsolicited-electronic-messages-amendment-regulations-2012.md#DLM4687029) of the Unsolicited Electronic Messages Amendment Regulations 2012 (SR 2012/245).
 
-**To** \[*name of enforcement officer*\]
+</details>
 
-***or***
-
-**To** every member of the Police
-
-***or***
-
-**To** \[*name of member of the Police*\]
-
-I am satisfied, on an application made in writing and on oath, that there are reasonable grounds for believing that—
-
-- \*a civil liability event involving \[*description of the civil liability event concerned*\] has been, or is being, committed \[at \[*description of the place that may be searched*\*\]\]/\[involving \[*description of the thing that may be searched*\*\]\]; or
-- \*there is in, on, over, or under \[*description of the place or thing that may be searched*\] \[*description of the kind of property or thing that is evidence*\] that is evidence of a civil liability event involving \[*description of the civil liability event concerned*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-This warrant authorises you, at any time, by day or night, before \[*date that is 15 days after the date of issue*\] to—
-
-- enter and search the following place or thing at any time by day or night \[*description of the place or thing that may be searched*\]:
-- use the assistance that is necessary in the circumstances to enter and search the place or thing:
-- use the force that is necessary in the circumstances to gain entry and to break open anything in, on, over, or under the place or thing searched:
-- search any person found in or at the place or thing or who arrives at the place or thing while this warrant is being executed if, at any time while executing this warrant, you reasonably believe that any property or thing referred to in this warrant may be on that person's body:
-- search for and seize the following property or thing, or kind of property or thing \[*description of the property or thing that may be seized*\]:
-- take copies of documents (including information stored on a computer or other device), or extracts from documents, that you believe on reasonable grounds may be relevant.
-
-The power to enter and search the place or thing under this search warrant may be exercised only once.
-
-This warrant is issued subject to the following special condition(s):
-
-\[*set out conditions (if any)*\].
-
-Date:
-
-|  |
-| --- |
-| Signature<br>District Court Judge |
+*\[Revoked\]*
 
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM1350400"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after their notification in the *Gazette*,—
-
-- prescribe the form of the warrant of appointment of enforcement officers issued under section 22 of the Unsolicited Electronic Messages Act 2007 (the Act):
-- prescribe the form of formal warnings issued under section 23 of the Act:
-- specify the manner in which formal warnings must be issued:
-- prescribe a maximum of $200 per civil liability event as the amount of the penalty payable by an individual, and a maximum of $500 per civil liability event as the amount of the penalty payable by an organisation, served with a civil infringement notice under section 24 of the Act:
-- prescribe the time within which, and manner in which, an objection to a civil infringement notice must be made, and the information to be included in the objection:
-- prescribe the form of search warrants to enter and search places or things.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -254,9 +215,9 @@ Date of notification in *Gazette*: 13 September 2007.
 
 ### 1 General
 
-This is a reprint of the Unsolicited Electronic Messages Regulations 2007. The reprint incorporates all the amendments to the Unsolicited Electronic Messages Regulations 2007 as at 14 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unsolicited Electronic Messages Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -266,7 +227,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -294,3 +255,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Unsolicited Electronic Messages Amendment Regulations 2012](../2012/245-unsolicited-electronic-messages-amendment-regulations-2012.md#DLM4687021) (SR 2012/245)
