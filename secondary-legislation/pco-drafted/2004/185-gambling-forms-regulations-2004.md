@@ -10,9 +10,9 @@ gazetted: "2004-06-24"
 
 # Gambling (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/185/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/185/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Dame Sian Elias, Administrator of the Government
 
@@ -66,7 +66,13 @@ A warrant of appointment issued to a gambling inspector under [section 331](../.
 
 #### 6 Form of search warrant
 
-A search warrant issued under [section 340](../../../act/public/2003/51-gambling-act-2003.md#DLM210290) of the Act must be in [form 3](#DLM268779) of the Schedule.
+<details><summary>Amendment history</summary>
+
+- Regulation 6: revoked, on 1 October 2012, by [regulation 4](../2012/237-gambling-forms-amendment-regulations-2012.md#DLM4686570) of the Gambling (Forms) Amendment Regulations 2012 (SR 2012/237).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM268772"></a>
 
@@ -140,46 +146,13 @@ This is to certify that the person whose name, photograph, and signature appear 
 
 ### Form 3 Search warrant to enter and search places or things
 
-[Section 340](../../../act/public/2003/51-gambling-act-2003.md#DLM210290), Gambling Act 2003
-
-\*To every gambling inspector
-
-**and**
-
-\*To every constable
-
-I am satisfied, on an application made in writing and on oath, that there are reasonable grounds for believing that there is at, in, over, or under \[*insert description of the place or thing that may be searched*\] the following property or thing, which may be seized, in respect of which—
-
-- an offence against the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496) or a crime involving dishonesty that involves or relates to gambling has been, or is being, committed; or
-- there is evidence of an offence against the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), or a crime involving dishonesty that involves or relates to gambling.
-
-\[*Insert description of the property or thing and a reference to the offence concerned.*\]
-
-This warrant authorises you, at any time within \[*insert period not exceeding 14 days*\] from its date of issue,—
-
-- to enter and search the place or thing specified in this warrant at any time by day or night; and
-- to use the assistance that is reasonable in the circumstances to enter and search the place or thing; and
-- to use the force that is reasonable in the circumstances to gain entry and to break open any thing in, on, over, or under the place or thing being searched; and
-- to search any person found in, or at, the place; and
-- to search for and seize any property or thing described above.
-
-The power to enter and search the place or thing under this search warrant may be exercised only once.
-
-This warrant is issued subject to the following special condition(s):
-
-\[*set out conditions (if any)*\]
-
-Dated at \[*insert date*\]
-
-\_\_\_\_
-
-District Court Judge or Justice or Community Magistrate or Registrar (not being a constable)
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 3: amended, on 1 October 2008, by [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 3: revoked, on 1 October 2012, by [regulation 5](../2012/237-gambling-forms-amendment-regulations-2012.md#DLM4686571) of the Gambling (Forms) Amendment Regulations 2012 (SR 2012/237).
 
 </details>
+
+*\[Revoked\]*
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -191,7 +164,7 @@ Date of notification in *Gazette*: 24 June 2004.
 
 ### 1 General
 
-This is a reprint of the Gambling (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -232,4 +205,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+[Gambling (Forms) Amendment Regulations 2012](../2012/237-gambling-forms-amendment-regulations-2012.md#DLM4686563) (SR 2012/237)
