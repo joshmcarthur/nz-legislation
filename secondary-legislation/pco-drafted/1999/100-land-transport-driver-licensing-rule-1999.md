@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2012
+**Version as at:** 1 October 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -64,6 +64,11 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 **ambulance** means a motor vehicle designed and used principally for the carriage of sick or injured persons
 
 **approved course** means a course approved under [clause 96](#DLM281995)
+
+**approved motorcycle** means the make and model of any motorcycle that—
+
+- (a) has an engine capacity of 250 cc or less, unless the Agency has prohibited the use of that make and model of motorcycle by notice published on the Agency's Internet site; or
+- (b) has an engine capacity of more than 250 cc but not more than 660 cc and a power-to-weight ratio of not more than 150 kilowatts per tonne and is approved for use by the Agency by notice published on the Agency's Internet site
 
 **articulated bus** means a bus consisting of 2 or more rigid sections that—
 
@@ -267,6 +272,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **accurate English translation**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **ambulance**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 2(1) **approved motorcycle**: inserted, on 1 October 2012, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **Authority**: substituted, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Clause 2(1) **Authority**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **combination vehicle**: amended, on 4 October 1999, by [clause 2(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
@@ -547,7 +553,7 @@ When applying to obtain or renew a driver licence or an endorsement, a person mu
 
 #### 14 Fees
 
-When applying to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card or any application under Part 4A a person must pay the appropriate fee or fees (if any) specified in or assessed in accordance with regulations made under the Act.
+When applying to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card or any application under [Part 4A](#DLM4786438) a person must pay the appropriate fee or fees (if any) specified in or assessed in accordance with regulations made under the Act.
 
 <details><summary>Amendment history</summary>
 
@@ -609,12 +615,13 @@ A person is entitled to be issued with a learner licence of the class specified 
   - (ii) must not drive between the hours of 10 pm and 5 am; and
   - (iii) must not carry another person on the moped or in a sidecar attached to the moped:
 - (d) in the case of a Class 6L licence, where the holder is riding a motorcycle, the holder—
-  - (i) must display on the vehicle an “L” plate as specified in [clause 66](#DLM281586); and—
+  - (i) must—
+    - (A) ride an approved motorcycle; and
+    - (B) display on the vehicle an “L” plate as specified in [clause 66](#DLM281586); and
   - (ii) must not—
     - (A) ride between the hours of 10 pm and 5 am; or
-    - (B) ride a motorcycle that has a total piston displacement exceeding 250 cm<sup>3</sup>; or
-    - (C) use the motorcycle to tow another vehicle; or
-    - (D) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
+    - (B) use the motorcycle to tow another vehicle; or
+    - (C) carry another person on the motorcycle or in a sidecar attached to the motorcycle.
 
 (2) The conditions imposed under this clause are in addition to any conditions imposed on the licence holder under [Part 9](#DLM281563).
 
@@ -625,7 +632,7 @@ A person is entitled to be issued with a learner licence of the class specified 
 - Clause 16(1)(c): substituted, on 1 June 2006, by [clause 9](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375694) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 16(1)(c)(ii): amended, on 16 June 2008, by [clause 7(1)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 - Clause 16(1)(c)(iii): added, on 16 June 2008, by [clause 7(2)](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317910) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
-- Clause 16(1)(d): substituted, on 7 October 2011, by [clause 5(1)](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4064302) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+- Clause 16(1)(d): replaced, on 1 October 2012, by[clause 5(2)](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4064302) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
 
 </details>
 
@@ -640,16 +647,15 @@ A person is entitled to be issued with a restricted licence of the class specifi
 - (a) has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10 to 14](#DLM281326); and
 - (b) has satisfied the requirements set out in column 2 of the table in relation to that class of licence.
 
-**Table to clause 17**
-
-| **Class of licence** | **Requirements to be satisfied by applicant** |
-| --- | --- |
-| Class 1R | - (a) is 16 years and 6 months of age or over on the date of application and has held for at least 6 months, a Class 1L licence<br>- (b) passes the restricted licence test under [clause 48](#DLM281540)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 6R | - (a) is 16 years and 6 months of age or over on the date of application and has held for at least 6 months, a Class 6L licence<br>- (b) passes the restricted licence test under [clause 48](#DLM281540)<br>- (c) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| **Class of licence** |  | **Requirements to be satisfied by applicant** |
+| --- | --- | --- |
+| Class 1R |  | - (a) is 16 years and 6 months of age or over on the date of application, and holds and has held for at least 6 months, a Class 1L licence<br>- (b) passes the restricted licence test under clause 48<br>- (c) if 75 years of age or over or if renewing a licence under [clause 67(5)(a)](#DLM281590), produces a medical certificate in accordance with clause 44 |
+| Class 6R | **either** | - (a) is 16 years and 6 months of age or over on the date of application, and holds and has held for at least 6 months, a Class 6L licence<br>- (b) passes the restricted licence test under clause 48<br>- (c) if 75 years of age or over or if renewing a licence under [clause 67(5)(a)](#DLM281590), produces a medical certificate in accordance with clause 44 |
+|  | **or** | - (a) is 16 years and 6 months of age or over on the date of application and holds a Class 6L licence<br>- (b) provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(d)](#DLM281990)<br>- (c) if 75 years of age or over or if renewing a licence under [clause 67(5)(a)](#DLM281590), produces a medical certificate in accordance with clause 44 |
 
 <details><summary>Amendment history</summary>
 
-- Clause 17 table: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 17 table: replaced, on 1 October 2012, by [clause 11](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956505) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
 
@@ -662,11 +668,12 @@ A person is entitled to be issued with a restricted licence of the class specifi
 - (a) in the case of a Class 1R licence, the holder—
   - (i) must not carry any passenger, other than the holder's spouse, partner, parent, guardian, or dependant, unless the holder is accompanied by a person described in subclause (2); and
   - (ii) must not drive between the hours of 10 pm and 5 am unless the holder is accompanied by a person described in subclause (2); and
-- (b) in the case of a Class 6R licence, where the holder is riding a motorcycle, the holder must not—
-  - (i) ride between the hours of 10 pm and 5 am; or
-  - (ii) ride a motorcycle that has a total piston displacement exceeding 250 cm<sup>3</sup>; or
-  - (iii) use the motorcycle to tow another vehicle; or
-  - (iv) carry another person on the motorcycle or in a sidecar attached to the motorcycle:
+- (b) in the case of a Class 6R licence, where the holder is riding a motorcycle, the holder—
+  - (i) must ride an approved motorcycle; and
+  - (ii) must not—
+    - (A) ride between the hours of 10 pm and 5 am; or
+    - (B) use the motorcycle to tow another vehicle; or
+    - (C) carry another person on the motorcycle or in a sidecar attached to the motorcycle; and
 - (c) in the case of a Class 6R licence, where the holder is riding a moped, the holder must not—
   - (i) ride between the hours of 10 pm and 5 am; or
   - (ii) carry another person on the moped or in a sidecar attached to the moped.
@@ -684,7 +691,7 @@ A person is entitled to be issued with a restricted licence of the class specifi
 <details><summary>Amendment history</summary>
 
 - Clause 18(1)(a)(i): amended, on 1 October 2011, by [clause 12(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 18(1)(b): substituted, on 7 October 2011, by [clause 6(1)](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4064304) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+- Clause 18(1)(b): replaced, on 1 October 2012, by [clause 6(2)](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4064304) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
 - Clause 18(1)(c): added, on 1 October 2011, by [clause 12(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 18(2): substituted, on 1 October 2011, by [clause 12(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956507) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -701,25 +708,335 @@ A person is entitled to be issued with a full licence of the class specified in 
 - (a) has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10 to 14](#DLM281326); and
 - (b) has satisfied the requirements set out in column 2 of the table in relation to that class of licence.
 
-**Table to clause 19**
-
-| **Class of licence** | **Requirements to be satisfied by applicant** |  |
+| **Class of licence** |  | **Requirements to be satisfied by applicant** |
 | --- | --- | --- |
-| Class 1 | - (a) if under 25 years of age,—<br>- (i) is 18 years of age or over and holds, and has held for at least 18 months, a Class 1R licence; or<br>- (ii) is 17 years and 6 months of age or over and holds, and has held for at least 12 months, a Class 1R licence, if the person provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(a)](#DLM281990) that was undertaken at least 6 months after the person's restricted licence was issued<br>- (b) if 25 years of age or over, holds and has held a Class 1R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |  |
-| Class 2 | **either** | - (a) holds, and has held for at least 6 months, a Class 2L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-|  | **or** | - (a) holds a Class 2L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 2 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 3 | **either** | - (a) holds, and has held for at least 6 months, a Class 3L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-|  | **or** | - (a) holds a Class 3L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 3 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 4 | **either** | - (a) holds, and has held for at least 6 months, a Class 4L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-|  | **or** | - (a) holds a Class 4L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 4 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 5 | **either** | - (a) holds, and has held for at least 6 months, a Class 5L licence<br>- (b) passes the licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-|  | **or** | - (a) holds a Class 5L licence<br>- (b) provides a certificate showing successful completion by applicant of an approved course of a type specified in [clause 93(c)](#DLM281990) in motor vehicle for which a Class 5 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
-| Class 6 | - (a) if under 25 years of age,—<br>- (i) is 18 years of age or over and holds, and has held for at least 18 months, a Class 6R licence; or<br>- (ii) is 17 years and 6 months of age or over and holds, and has held for at least 12 months, a Class 6R licence, if the person provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(a)](#DLM281990) that was undertaken at least 6 months after the person's restricted licence was issued<br>- (b) if 25 years of age or over, holds and has held a Class 6R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the applicant provides a certificate showing successful completion by the applicant of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test required under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over, produces a medical certificate in accordance with [clause 44](#DLM281522) |  |
+| Class 1 |  | - (a) if under 25 years of age,—<br>- (i) is 18 years of age or over on the date of application and holds, and has held for at least 18 months, a Class 1R licence; or<br>- (ii) is 17 years and 6 months of age or over on the date of application and holds, and has held for at least 12 months, a Class 1R licence, if the person provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (b) if 25 years of age or over, holds and has held a Class 1R licence for either—<br>- (i) at least 6 months; or<br>- (ii) at least 3 months if the person provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(a)](#DLM281990)<br>- (c) passes the full licence test under [clause 48](#DLM281540)<br>- (d) if 75 years of age or over or if renewing a licence under [clause 67(5)(a)](#DLM281590), produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 2 | **either** | - (a) holds, and has held for at least 6 months, a Class 2L licence<br>- (b) passes the full licence test under [clause 48](#DLM281540)<br>- (c) produces a medical certificate in accordance with clause 44 |
+|  | **or** | - (a) holds a Class 2L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in clause 93(c) in a motor vehicle for which a Class 2 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 3 | **either** | - (a) holds, and has held for at least 6 months, a Class 3L licence<br>- (b) passes the full licence test under clause 48<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+|  | **or** | - (a) holds a Class 3L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in clause 93(c) in a motor vehicle for which a Class 3 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 4 | **either** | - (a) holds, and has held for at least 6 months, a Class 4L licence<br>- (b) passes the full licence test under clause 48<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+|  | **or** | - (a) holds a Class 4L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(c)](#DLM281990) in a motor vehicle for which a Class 4 licence is required<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+|  | **or** | - (a) if under 25 years of age,—<br>- (i) holds and has held a Class 1 licence for at least 2 years; and<br>- (ii) holds a Class 2 licence<br>- (b) if 25 years of age or over,—<br>- (i) holds and has held a Class 1 licence for at least 12 months; and<br>- (ii) holds a Class 2 licence<br>- (c) provides a certificate showing successful completion of an approved course of a type specified under [clause 93(k)](#DLM281990) in a motor vehicle requiring a class 4 licence<br>- (d) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+| Class 5 | **either** | - (a) holds, and has held for at least 6 months, a Class 5L licence<br>- (b) passes the full licence test under clause 48<br>- (c) produces a medical certificate in accordance with [clause 44](#DLM281522) |
+|  | **or** | - (a) holds a Class 5L licence<br>- (b) provides a certificate showing successful completion by the person of an approved course of a type specified in clause 93(c) in a motor vehicle for which a Class 5 licence is required<br>- (c) produces a medical certificate in accordance with clause 44 |
+|  | **or** | - (a) if under 25 years of age,—<br>- (i) holds and has held a Class 1 licence for at least 2 years; and<br>- (ii) holds a Class 2 licence<br>- (b) if 25 years of age or over,—<br>- (i) holds and has held a Class 1 licence for at least 12 months; and<br>- (ii) holds a Class 2 licence<br>- (c) provides a certificate showing successful completion of an approved course of a type specified under [clause 93(k)](#DLM281990) in a motor vehicle requiring a Class 5 licence<br>- (d) produces a medical certificate in accordance with [clause 44](#DLM281522)<br>- (e) passes the theory test for a Class 5 licence under [clause 45(1)](#DLM281531) |
+| Class 6 |  | - (a) if 18 years of age or over on the date of application,—<br>- (i) holds, and has held for at least 18 months, a Class 6R licence; and<br>- (ii) passes the full licence test under clause 48<br>- (b) if 17 years and 6 months of age or over on the date of application,—<br>- (i) holds, and has held for at least 12 months, a Class 6R licence; and<br>- (ii) provides a certificate showing successful completion by the person of an approved course of a type specified in [clause 93(e)](#DLM281990)<br>- (c) if 75 years of age or over or if renewing a licence under clause 67(5)(a), produces a medical certificate in accordance with [clause 44](#DLM281522) |
 
 <details><summary>Amendment history</summary>
 
-- Clause 19 table: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 19 table: amended, on 1 June 2006, by [clause 10](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375695) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 19 table: replaced, on 1 October 2012, by [clause 13](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956509) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786438"></a>
+
+## Part 4A Accelerated licensing process
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786439"></a>
+
+#### 19A Interpretation
+
+In this Part,—
+
+**application** means an application to take part in the accelerated licensing process under this Part
+
+**approved employer** means a transport service operator approved by the Agency under [clause 19D](#DLM4786448)
+
+**hours of darkness** has the same meaning as in [clause 1.6](../2004/427-land-transport-road-user-rule-2004.md#DLM302197) of the Land Transport (Road User) Rule 2004.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19A: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786446"></a>
+
+#### 19B Accelerated licensing process: who may apply
+
+(1) A person may apply to the Agency under this Part to take part as a driver in the accelerated licensing process to obtain a Class 4 licence or a Class 5 licence (as the case may be), if the person—
+
+- (a) holds, and has held a Class 1 licence for—
+  - (i) at least 2 years, if under 25 years of age; or
+  - (ii) at least 12 months, if 25 years of age or over; and
+- (b) holds a Class 2 licence.
+
+(2) A transport service operator may apply to the Agency under this Part to take part as an approved employer in the accelerated licensing process if the operator has—
+
+- (a) an operator safety rating of 4 stars or more as specified in clause 2.1(2) of Land Transport Rule: Operator Safety Rating 2008, if a rating has been assigned; and
+- (b) a reporting and control system that is—
+  - (i) approved by the Agency in writing; and
+  - (ii) designed to provide appropriate supervision of a driver participating in the accelerated licensing process.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19B: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786447"></a>
+
+#### 19C Form of application
+
+(1) An application to take part in the accelerated licensing process must be made on an application form approved by the Agency.
+
+(2) The application must include the following information:
+
+- (a) the applicant's full name and address:
+- (b) the applicant's driver licence number:
+- (c) if the application is to take part as a driver, the name of the applicant's employer during the accelerated licensing process and the employer's transport service licence number:
+- (d) the licence class to which the application relates:
+- (e) details of any traffic offences committed by the applicant.
+
+(3) If the application is to take part as a driver, the applicant must produce to the Agency a medical certificate in accordance with [clause 44](#DLM281522).
+
+<details><summary>Amendment history</summary>
+
+- Clause 19C: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786448"></a>
+
+#### 19D Approval to take part in accelerated licensing process
+
+The Agency may approve an application to take part in the accelerated licensing process as a driver or an employer if the Agency considers that the applicant is—
+
+- (a) a suitable candidate for the process; and
+- (b) likely to comply with the requirements of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19D: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786449"></a>
+
+#### 19E Revocation of approval
+
+The Agency may revoke an approval of a driver or an employer under [clause 19D](#DLM4786448) if—
+
+- (a) the driver does not comply with any of the conditions specified in [clause 19H(3)](#DLM4786454) or [19K(3)](#DLM4786458); or
+- (b) the employer is assigned an operator safety rating of 1, 2, or 3 stars under clause 2.1(2) of Land Transport Rule: Operator Safety Rating 2008, if a rating has been assigned; or
+- (c) the Agency considers that the employer's reporting and control system does not provide appropriate supervision of the driver.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19E: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+### Stage 1: Preliminary assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786451"></a>
+
+#### 19F Notice of approval to commence stage 1
+
+(1) On approving an application under [clause 19D](#DLM4786448), the Agency must provide the driver with a written notice of approval to commence stage 1.
+
+(2) The notice of approval must state—
+
+- (a) the applicant's name and driver licence number; and
+- (b) whether the approval is in respect of a Class 4 or Class 5 licence.
+
+(3) The Agency must specify an expiry date on the notice of approval after which date the approval is no longer valid for the purpose of commencing stage 1.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19F: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786452"></a>
+
+#### 19G Stage 1: preliminary assessment
+
+A driver whose application has been approved by the Agency must successfully complete a preliminary assessment to determine the driver's suitability to drive a vehicle for which either a Class 4 or Class 5 licence is required in accordance with the conditions set out in [clause 19H(3)](#DLM4786454).
+
+<details><summary>Amendment history</summary>
+
+- Clause 19G: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+### Stage 2: Supervised driving with conditions and assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786454"></a>
+
+#### 19H Stage 2: supervised driving with conditions
+
+(1) A driver who has successfully completed the stage 1 assessment under [clause 19G](#DLM4786452) may be issued with a written notice of approval by the Agency to drive a motor vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
+
+(2) The notice of approval must state the conditions with which the driver must comply.
+
+(3) The conditions are that the driver—
+
+- (a) must carry the notice of approval at all times when driving a vehicle to which the approval relates:
+- (b) must produce the notice of approval for inspection without delay after being required to do so by an enforcement officer:
+- (c) may only be employed by the approved employer specified under [clause 19C(2)(c)](#DLM4786447) while driving a vehicle for which either a Class 4 or Class 5 licence is required:
+- (d) must maintain a logbook in a format specified in clause 8.1(6) of Land Transport Rule: Work Time and Logbooks 2007:
+- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Agency (including an alternative fatigue management scheme):
+- (f) must not drive the vehicle for more than 8 hours in a cumulative work day:
+- (g) must not undertake any other work time duties, except those specified in the notice of approval:
+- (h) must not drive the vehicle during the hours of darkness:
+- (i) must not drive the vehicle unless accompanied by a supervisor.
+
+(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Agency has approved the change for the purposes of this Part.
+
+(5) The driver must not drive a vehicle to which the approval relates unless accompanied by a supervisor who—
+
+- (a) holds, and has held for at least 2 years, a New Zealand full licence of a class that authorises the person to drive that vehicle; and
+- (b) is in charge of the vehicle; and
+- (c) is seated next to the driver at all times.
+
+(6) The Agency must specify an expiry date on the notice of approval after which date the approval is no longer valid.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19H: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786455"></a>
+
+#### 19I Application to undertake stage 2 assessment
+
+(1) A driver who has completed at least 60 hours of supervised driving in a vehicle for which a Class 4 or Class 5 licence is required may apply to the Agency to undertake a stage 2 assessment.
+
+(2) The application must be in a form approved by the Agency and be accompanied by a signed statement from the driver and the applicant's approved employer that the conditions set out in [clause 19H(3)](#DLM4786454) have been complied with.
+
+(3) The Agency may approve an application to take part in a stage 2 assessment if the Agency considers that the applicant is a suitable candidate for the process and has completed the requirements set out in [clause 19G](#DLM4786452).
+
+<details><summary>Amendment history</summary>
+
+- Clause 19I: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786456"></a>
+
+#### 19J Stage 2 assessment
+
+(1) A driver whose application has been approved under [clause 19I(3)](#DLM4786455) must successfully complete a course specified in [clause 93(j)](#DLM281990) to determine the driver's suitability for an approval to drive a vehicle for which either a Class 4 or Class 5 licence is required in accordance with the conditions set out in [clause 19K(3)](#DLM4786458).
+
+(2) The course provider must issue a driver who successfully completes the course with a certificate of completion.
+
+(3) The certificate must show the licence class for which the assessment was taken.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19J: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+### Stage 3: Unsupervised driving with conditions and assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786458"></a>
+
+#### 19K Stage 3: unsupervised driving with conditions
+
+(1) A driver who has successfully completed the requirements of a course specified in [clause 93(j)](#DLM281990) may be issued with a written notice of approval by the Agency to drive a vehicle for which either a Class 4 or Class 5 licence would otherwise be required.
+
+(2) A notice of approval must state the conditions with which the driver must comply.
+
+(3) The conditions are that the driver—
+
+- (a) must carry the notice of approval at all times when driving a vehicle to which the approval relates:
+- (b) must produce the notice of approval for inspection without delay if required to do so by an enforcement officer:
+- (c) may only be employed by the approved employer specified under [clause 19C(2)(c)](#DLM4786447) while driving a vehicle for which either a Class 4 or Class 5 licence is required:
+- (d) must maintain a logbook in a format specified in clause 8.1(6) of Land Transport Rule: Work Time and Logbooks 2007:
+- (e) must comply with the rest breaks requirements specified in clause 2.1(1) of Land Transport Rule: Work Time and Logbooks 2007 or in any variation of those requirements that are approved by the Agency (including an alternative fatigue management scheme):
+- (f) may only drive for more than 8 hours in each cumulative work day when 140 hours or more of unsupervised driving of the vehicle have been completed:
+- (g) must not undertake any other work time duties, except those specified in the notice of approval:
+- (h) may only drive during the hours of darkness when 60 hours or more of unsupervised driving of the vehicle have been completed.
+
+(4) Despite subclause (3)(c), a driver who changes employment may continue to take part in the accelerated licensing process only if the driver's new employer is an approved employer and the Agency has approved the change for the purposes of this Part.
+
+(5) The Agency must state an expiry date on the notice of approval after which date the approval is no longer valid.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19K: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+### Exit assessment and obtaining Class 4 or Class 5 licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786460"></a>
+
+#### 19L Application to undertake exit assessment
+
+(1) A driver who has completed at least 200 hours of unsupervised driving may apply to the Agency for an approval to undertake a course assessing the driver's driving skills specified in [clause 93(k)](#DLM281990).
+
+(2) The application must be in a form approved by the Agency and be accompanied by a signed statement from the driver and the driver's employer that the conditions specified in [clause 19K(3)](#DLM4786458) have been complied with.
+
+(3) To avoid doubt, the hours of unsupervised driving accumulated for the purposes of an exit assessment are in addition to the hours of supervised driving specified in [clause 19I(1)](#DLM4786455).
+
+(4) An applicant under this clause must have completed at least 20 hours of unsupervised driving during the hours of darkness.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19L: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786461"></a>
+
+#### 19M Exit assessment
+
+(1) A driver whose application has been approved under clause 19L must successfully complete an exit assessment specified in [clause 93(k)](#DLM281990) to determine the driver's suitability to hold a Class 4 or Class 5 licence.
+
+(2) The course provider must issue a driver who successfully completes the exit assessment with a certificate of completion.
+
+(3) The certificate must show the licence class for which the assessment was taken.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19M: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
+
+<a id="DLM4786462"></a>
+
+#### 19N Obtaining Class 4 or Class 5 licence
+
+On successful completion of an exit assessment, a person is entitled to apply for and to be issued with a Class 4 or Class 5 licence (as the case may be) if the person complies with the requirements of [clause 19](#DLM281356) in relation to a Class 4 or Class 5 licence.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19N: inserted, on 1 October 2012, by [clause 14](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956511) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
 
@@ -748,7 +1065,13 @@ A person who drives a motor vehicle that is transporting dangerous goods must ho
 A person is entitled to obtain a dangerous goods endorsement on that person's driver licence if the person—
 
 - (a) has made an application in accordance with [clause 9](#DLM281324) and complied with the requirements of [clauses 10](#DLM281326), [11](#DLM281336), [13](#DLM281338), and [14](#DLM281339); and
-- (b) provides evidence of his or her successful completion of an approved course of a type specified in [clause 93(b)(iii)](#DLM281990).
+- (b) provides a certificate of his or her successful completion of an approved course of a type specified in [clause 93(b)(iii)](#DLM281990) that is issued within 60 days of the date of the application.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(b): replaced, on 1 October 2012, by [clause 16](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956513) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+
+</details>
 
 ### Driving instructor (I) endorsement
 
@@ -1652,21 +1975,22 @@ A condition under [clause 57](#DLM281566) does not apply if the person is drivin
 
 (1) A driver licence that is obtained or renewed under this rule may be issued for a period of 10 years except that,—
 
-- (a) if the person is at least 64 years of age but younger than 75 years of age at the date of the issue of the licence, the expiry date specified on the licence must be the date of the person's seventy-fifth birthday:
-- (b) if the person is at least 75 years of age but younger than 80 years of age at the date of the issue of the licence, the expiry date specified on the licence must be the date of the person's eightieth birthday:
+- (a) if the person is at least 64 years of age but younger than 75 years of age at the date of the issue of the licence, the expiry date specified on the licence must be the date of the person's 75th birthday:
+- (b) if the person is at least 75 years of age but younger than 80 years of age at the date of the issue of the licence, the expiry date specified on the licence must be the date of the person's 80th birthday:
 - (c) if the person is 80 years of age or over at the date of the issue of the licence, the expiry date specified on the licence must be the next birthday of the applicant that is a whole multiple of 2:
 - (d) if a renewed licence is issued under [clause 67(5)](#DLM281590) with an expiry date that is more than 10 years after the date of the issue of the licence, the licence expires on the date specified on the licence.
 
-(2) A driver licence that is replaced under this rule must be issued with an expiry date that is the same as the expiry date of the licence being replaced, except that if a replacement licence is issued under [clause 74(4)](#DLM281927) with an expiry date that is more than 10 years after the date of the issue of the licence, the licence expires on the date specified on the licence.
+(2) A driver licence that is replaced under this rule must be issued with an expiry date that is the same as the expiry date of the licence being replaced.
 
-(2A) Despite subclause (1), the Agency may extend the period of validity of a driver licence by not more than 1 year.
+(3) Despite subclause (1), the Agency may extend the period of validity of a driver licence for a period not exceeding 1 year.
 
-(3) The period of validity of a driver licence is not affected by the holder obtaining a driver licence or endorsement of any other class or type.
+(4) The period of validity of a driver licence is not affected by the holder obtaining a driver licence or endorsement of any other class or type.
+
+(5) Despite subclause (4), if a person who holds a driver licence obtains an additional licence class or endorsement, the person's existing licence may be reissued with an expiry date in accordance with subclause (1) from the date of issue, but only if the minimum requirements of that application also satisfy the minimum requirements for renewal of the person's existing licence class or classes under [clause 67](#DLM281590).
 
 <details><summary>Amendment history</summary>
 
-- Clause 60(2A): inserted, on 1 June 2006, by [clause 22](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376115) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 60(2A): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 60: replaced, on 1 October 2012, by [clause 26](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956515) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
 
@@ -1707,7 +2031,7 @@ A driver licence (other than a temporary driver licence) must have the following
   - (v) for a driver licence if the holder holds licences to which 2 or more of paragraphs (i) to (iv) apply, such background colour as the Agency considers desirable to protect the integrity of the licence:
 - (c) the words “NEW ZEALAND DRIVER LICENCE”:
 - (d) the word “LEARNER”, if the driver licence is a learner licence:
-- (e) the words “LIMITED LICENCE”, if the driver licence is a limited licence issued under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act:
+- (e) the word “LIMITED”, if the driver licence is a limited licence issued under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act:
 - (f) the word “RESTRICTED”, if the driver licence is a restricted licence:
 - (fa) the words “ALCOHOL INTERLOCK”, if the driver licence is an alcohol interlock licence:
 - (fb) the words “ZERO ALCOHOL”, if the driver licence is a zero alcohol licence:
@@ -1725,6 +2049,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - Clause 62(b)(iv): amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 62(b)(iv): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 62(b)(v): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 62(e): amended, on 1 October 2012, by [clause 27](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956517) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 62(fa): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 62(fb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -2690,14 +3015,14 @@ The Agency may approve the following courses:
 - (f) driving improvement courses for the purposes of [section 92(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
 - (g) dangerous goods courses for the purposes of [section 92(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
 - (h) courses assessing the driving experience, knowledge, and skills of a person 25 years of age or over and holding a Class 2, 3, or 4 driver licence, for the purpose of waiving the requirement for that person to hold the licence for at least 3 months:
-- (i) work time and fatigue management courses for the purposes of Part 4B of the Act:
-- (j) courses assessing the driving experience, knowledge, and skills of the holder of a Class 2 licence for the purpose of an approval to drive a vehicle for which a Class 4 or Class 5 licence is required under the conditions specified in clause 19H:
-- (k) courses assessing advanced driving skills for the purpose of enabling a person to apply for a Class 4 or Class 5 licence on completion of the accelerated licensing process set out in Part 4A.
+- (i) work time and fatigue management courses for the purposes of [Part 4B](../../../act/public/1998/110-land-transport-act-1998.md#DLM434620) of the Act:
+- (j) courses assessing the driving experience, knowledge, and skills of the holder of a Class 2 licence for the purpose of an approval to drive a vehicle for which a Class 4 or Class 5 licence is required under the conditions specified in [clause 19H](#DLM4786454):
+- (k) courses assessing advanced driving skills for the purpose of enabling a person to apply for a Class 4 or Class 5 licence on completion of the accelerated licensing process set out in [Part 4A](#DLM4786438).
 
 <details><summary>Amendment history</summary>
 
 - Clause 93: substituted, on 1 October 2011, by [clause 39](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956519) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 93(d), (e), (j) and (k): not yet in force.
+- Clause 93(d), (e), (j), and (k): brought into force, on 1 October 2012, by [clause 2(1)(j)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956578) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
 
@@ -2726,7 +3051,7 @@ The Agency may approve the following courses:
 
 (6) To be approved, a course for a purpose specified in [clause 93(i)](#DLM281990) must be designed so that a person who has completed the course will be able to demonstrate knowledge of work time and logbook requirements, and to describe causes and symptoms of fatigue and its effect on driving performance.
 
-(7) To be approved, a course for a purpose specified in [clause 93(j) or (k)](#DLM281990) must be designed so that a person who has completed the course will have demonstrated the experience, knowledge, and skills to operate safely and proficiently a vehicle for which a Class 4 or Class 5 licence is required under the accelerated licensing process set out in Part 4A.
+(7) To be approved, a course for a purpose specified in [clause 93(j) or (k)](#DLM281990) must be designed so that a person who has completed the course will have demonstrated the experience, knowledge, and skills to operate safely and proficiently a vehicle for which a Class 4 or Class 5 licence is required under the accelerated licensing process set out in [Part 4A](#DLM4786438).
 
 <details><summary>Amendment history</summary>
 
@@ -3520,7 +3845,7 @@ Date of notification in *Gazette*: 1 September 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 10 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
