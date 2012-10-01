@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 4 June 1996
 
@@ -4824,11 +4824,17 @@ A Customs officer or other person in charge of any craft employed in the service
 
 (4) No charge shall be levied against the Customs for the carriage of a Customs officer who is stationed on board a craft or for his or her accommodation and board.
 
+(5) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power conferred by subsection (1)(d).
+
+(6) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379911) of this Act.
+
 1966 No 19 s 205(1), (2); 1983 No 41 s 12
 
 <details><summary>Amendment history</summary>
 
 - Section 139(1): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 139(5): inserted, on 1 October 2012, by [section 221(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136947) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 139(6): inserted, on 1 October 2012, by [section 221(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136947) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -4847,7 +4853,11 @@ A Customs officer or other person in charge of any craft employed in the service
 
 for the purpose of performing any function or exercising any power that the officer may be required, authorised, or empowered to perform or exercise under this Act.
 
-(2) In the exercise of the power conferred by subsection (1), any Customs officer may, using such force as in the circumstances is reasonable, enter every part of the craft and open any package, locker, or other place, and may examine all goods found on the craft.
+(2) In the exercise of the power conferred by subsection (1)(a) to (c), any Customs officer may, using such force as in the circumstances is reasonable, enter every part of the craft and open any package, locker, or other place, and may examine all goods found on the craft.
+
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power conferred by subsection (1)(d).
+
+(4) Despite subsection (3), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379911) of this Act.
 
 1966 No 19 s 206; 1983 No 41 s 13
 
@@ -4855,7 +4865,10 @@ for the purpose of performing any function or exercising any power that the offi
 
 - Section 140(1): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 140(1)(d): amended, on 1 October 1996, by section 4 of the Customs and Excise Amendment Act 1996 (1996 No 80).
+- Section 140(2): amended, on 1 October 2012, by [section 221(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136947) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 140(2): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 140(3): inserted, on 1 October 2012, by [section 221(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136947) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 140(4): inserted, on 1 October 2012, by [section 221(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136947) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -4863,7 +4876,7 @@ for the purpose of performing any function or exercising any power that the offi
 
 #### 141 Securing goods on craft
 
-For the purpose of performing any function or exercising any power that the Customs is required, authorised, or empowered to perform or exercise under this Act, a Customs officer may at any time while boarding or searching any craft under [section 139](#DLM378948) or [section 140](#DLM378949),—
+For the purpose of performing any function or exercising any power that the Customs is required, authorised, or empowered to perform or exercise under this Act, a Customs officer may at any time while boarding or searching any craft under [section 139(1)(a) to (c)](#DLM378948) or [140(1)(a) to (c)](#DLM378949),—
 
 - (a) secure, by appropriate means, goods on board that craft; or
 - (b) remove goods on board that craft to a secure place.
@@ -4872,6 +4885,7 @@ For the purpose of performing any function or exercising any power that the Cust
 
 <details><summary>Amendment history</summary>
 
+- Section 141: amended, on 1 October 2012, by [section 221(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136947) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 141: amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -4949,6 +4963,10 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 (5) Powers given by any other subsection of this section apply even if the vehicle need not be stopped because it is not moving, and whether or not it is attended, and include the power to use reasonable force, if necessary, to stop, detain, enter in or on, and search the vehicle (or for any of those purposes) as authorised by that other subsection.
 
+(6) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of a search undertaken under this section.
+
+(7) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379911) of this Act.
+
 1966 No 19 s 215
 
 <details><summary>Amendment history</summary>
@@ -4960,6 +4978,8 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 - Section 144(4): added, on 2 July 2004, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(4): amended, on 8 December 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 144(5): added, on 8 December 2009, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 144(6): inserted, on 1 October 2012, by [section 222](../2012/24-search-and-surveillance-act-2012.md#DLM2136948) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 144(7): inserted, on 1 October 2012, by [section 222](../2012/24-search-and-surveillance-act-2012.md#DLM2136948) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -5351,7 +5371,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - (a) involves little or no physical contact between the person conducting the search and the person being searched; and
 - (b) is conducted by using an aid or aids such as a Customs dog, or a chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device, or other similar aid, but not by any more invasive means.
 
-(3) If, after a preliminary search under subsection (1), a Customs officer or constable has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), [sections 149B to 149D](#DLM379205) apply.
+(3) If, after a preliminary search under subsection (1), a Customs officer or constable has reasonable cause to suspect that a person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), [sections 149B to 149C](#DLM379205) apply.
 
 <details><summary>Amendment history</summary>
 
@@ -5359,6 +5379,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - Section 149A(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149A(2)(b): amended, on 6 April 2012, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 149A(2)(b): amended, on 2 July 2004, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149A(3): amended, on 1 October 2012, by [section 223(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 149A(3): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -5386,16 +5407,17 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - (b) is in a Customs place; and
 - (c) has hidden on or about his or her person any thing described in subsection (1)(a), (b), or (c).
 
-(4) Reasonable force may be used if it is necessary for either or both of the following purposes:
+(4) *\[Repealed\]*
 
-- (a) to detain the person:
-- (b) to search the person.
+(5) *\[Repealed\]*
 
-(5) If a person is detained under subsection (1) or subsection (2) or subsection (3), and there is no suitable searcher available at the place where the search is to take place, the person detained may be taken to another place to be searched.
-
-(6) Any Customs officer or constable who searches a person under this section may require any person that the officer or constable thinks necessary to assist him or her.
+(6) *\[Repealed\]*
 
 (7) A search of a person may be conducted under this section whether or not that person has earlier been the subject of a preliminary search under [section 149A](#DLM379201).
+
+(8) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the powers conferred by this section.
+
+(9) Despite subsection (8), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5403,7 +5425,11 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - Section 149B(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149B(2): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149B(3): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 149B(6): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149B(4): repealed, on 1 October 2012, by [section 223(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(5): repealed, on 1 October 2012, by [section 223(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(6): repealed, on 1 October 2012, by [section 223(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(8): inserted, on 1 October 2012, by [section 223(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(9): inserted, on 1 October 2012, by [section 223(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -5411,7 +5437,7 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 #### 149BA Searching of persons for dangerous items
 
-(1) A Customs officer or constable may immediately detain and search a person to whom this section applies if, and only if, the Customs officer or constable has reasonable grounds to believe that—
+(1) A Customs officer or constable may immediately detain and search a person to whom this section applies if, and only if, the Customs officer or constable has reasonable grounds to suspect that—
 
 - (a) the person has a dangerous item hidden or in clear view on or about his or her person; and
 - (b) the item poses a threat to the safety of the officer or constable, or any other person; and
@@ -5420,28 +5446,25 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 (2) *\[Repealed\]*
 
-(3) If necessary, reasonable force may be used for either or both of the following purposes:
-
-- (a) to detain the person:
-- (b) to search the person.
+(3) *\[Repealed\]*
 
 (4) To avoid doubt, a search may be conducted under this section whether or not the person has earlier been the subject of a search under [section 149A](#DLM379201) or [section 149B(1)](#DLM379205).
 
-(5) A Customs officer or constable who undertakes a search under this section must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1) to,—
+(5) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the powers conferred by this section.
 
-- (a) in the case of a Customs officer, the chief executive; and
-- (b) in the case of a constable, the Commissioner of Police.
+(6) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 149BA: inserted, on 2 July 2004, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 149BA(1): amended, on 1 October 2012, by [section 223(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 149BA(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149BA(1)(b): amended, on 8 December 2009, pursuant to [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149BA(1)(d): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149BA(2): repealed, on 6 March 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 149BA(5): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 149BA(5)(a): amended, on 6 March 2007, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 149BA(5)(b): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149BA(3): repealed, on 1 October 2012, by [section 223(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149BA(5): replaced, on 1 October 2012, by [section 223(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149BA(6): inserted, on 1 October 2012, by [section 223(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -5459,7 +5482,9 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - (a) a dangerous item; or
 - (b) a thing described in [section 149B(1)(a), (b), or (c)](#DLM379205).
 
-(2) Reasonable force may be used if it is necessary to seize the thing.
+(2) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply in respect of the powers conferred by this section.
+
+(3) Despite subsection (2), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5468,6 +5493,8 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 - Section 149C(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149C(1A): inserted, on 2 July 2004, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 149C(1A): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149C(2): replaced, on 1 October 2012, by [section 223(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149C(3): inserted, on 1 October 2012, by [section 223(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -5475,25 +5502,13 @@ and the officer has reasonable cause to suspect that an offence has been, is bei
 
 #### 149D Rights of persons detained under section 149B
 
-(1) A person detained under [section 149B(1), (2), or (3)](#DLM379205) must be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the chief executive, or before a Justice of the Peace or Community Magistrate (a **reviewer**).
-
-(2) If a person detained under [section 149B(1), (2), or (3)](#DLM379205) asks to be taken before a reviewer, in accordance with subsection (1), the Customs officer, or constable, as the case may be, must immediately take the person before the reviewer.
-
-(3) The reviewer before whom the person is taken may,—
-
-- (a) in the case of a person detained under [section 149B(1)](#DLM379205),—
-  - (i) if it appears to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be searched; or
-  - (ii) if it does not appear to the reviewer that there is reasonable cause to suspect that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be released; or
-- (b) in the case of a person detained under [section 149B(2) or (3)](#DLM379205),—
-  - (i) if it appears to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be searched; or
-  - (ii) if it does not appear to the reviewer that there is reasonable cause to believe that the person has hidden on or about his or her person any thing described in [section 149B(1)(a), (b), or (c)](#DLM379205), direct that the person be released.
-
 <details><summary>Amendment history</summary>
 
-- Section 149D: inserted, on 9 October 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 149D(2): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149D: repealed, on 1 October 2012, by [section 223(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2136949) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379217"></a>
 
@@ -5555,6 +5570,10 @@ Subject to [section 173](#DLM379278), the Customs may, at any time of the day or
 
 (3) A Customs officer may exercise in respect of the goods all the powers given by [section 151](#DLM379218).
 
+(3A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the powers conferred by this section.
+
+(3B) Despite subsection (3A), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
+
 (4) A Customs officer may take and retain possession of goods produced under subsection (2) for the purposes of exercising the powers given by subsection (3), and may retain possession of the goods until the completion of the investigation into the grounds for suspecting that the goods—
 
 - (a) are goods in respect of which an offence against this Act has been committed; or
@@ -5565,6 +5584,8 @@ Subject to [section 173](#DLM379278), the Customs may, at any time of the day or
 <details><summary>Amendment history</summary>
 
 - Section 152: substituted, on 9 October 2002, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 152(3A): inserted, on 1 October 2012, by [section 224](../2012/24-search-and-surveillance-act-2012.md#DLM2136950) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 152(3B): inserted, on 1 October 2012, by [section 224](../2012/24-search-and-surveillance-act-2012.md#DLM2136950) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -5777,9 +5798,9 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 <a id="DLM379243"></a>
 
-#### 165 Copying of documents obtained during search
+#### 165 Copying of documents obtained during inspection
 
-(1) Where a Customs officer carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that documents coming into his or her possession during such search, inspection, audit, or examination are evidence of the commission of an offence against this Act, he or she may remove the documents for the purpose of making copies.
+(1) Where a Customs officer carries out any lawful inspection, audit, or examination under this Act, and has reasonable cause to believe that documents coming into his or her possession during such inspection, audit, or examination are evidence of the commission of an offence against this Act, he or she may remove the documents for the purpose of making copies.
 
 (2) Subject to [section 166](#DLM379244), the documents must, as soon as practicable after copies of the documents have been taken, be returned to the person otherwise entitled to them.
 
@@ -5789,15 +5810,17 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 <details><summary>Amendment history</summary>
 
+- Section 165 heading: amended, on 1 October 2012, by [section 225(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 165(1): amended, on 1 October 2012, by [section 225(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 165(1): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
 
 <a id="DLM379244"></a>
 
-#### 166 Retention of documents and goods obtained during search
+#### 166 Retention of documents and goods obtained during inspection
 
-(1) Where a Customs officer carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any documents or goods coming into his or her possession during such search, inspection, audit, or examination are evidence of the commission of an offence against this Act, or are intended to be used for the purpose of committing any offence against this Act, the officer may, subject to subsection (4), take possession of and retain the documents or goods.
+(1) Where a Customs officer carries out any lawful inspection, audit, or examination under this Act, and has reasonable cause to believe that any documents or goods coming into his or her possession during such inspection, audit, or examination are evidence of the commission of an offence against this Act, or are intended to be used for the purpose of committing any offence against this Act, the officer may, subject to subsection (4), take possession of and retain the documents or goods.
 
 (2) Where a Customs officer takes possession of a document under subsection (1), he or she shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the chief executive under the seal of the Customs as a true copy.
 
@@ -5823,6 +5846,8 @@ Where a document in a foreign language is presented to a Customs officer in rela
 
 <details><summary>Amendment history</summary>
 
+- Section 166 heading: amended, on 1 October 2012, by [section 225(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 166(1): amended, on 1 October 2012, by [section 225(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 166(1): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(2): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(4): amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -5986,7 +6011,7 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 167 Search warrants
 
-(1) A District Court Judge, Justice of the Peace, Community Magistrate, or Registrar (not being a constable) may issue a search warrant in the prescribed form if he or she is satisfied, on an application by a Customs officer in writing made on oath, that there are reasonable grounds to believe that there is, in or on any place or thing,—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant if he or she is satisfied, on an application by a Customs officer made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, that there are reasonable grounds to believe that there is, in or on any place or thing,—
 
 - (a) any thing that there are reasonable grounds to believe may be evidence of—
   - (i) the commission of an offence against this Act or regulations made under this Act; or
@@ -5996,18 +6021,19 @@ A Customs officer may, without warrant, seize and detain goods if—
   - (ii) unlawfully exporting or importing goods; or
 - (c) any thing that is liable to seizure under this Act.
 
-(2) The Customs officer, when applying for a warrant must, having made reasonable enquiries, disclose on the application details of any other applications that the Customs officer knows have been made within the previous 20 working days in respect of the place or thing specified, the offence or offences alleged, and the result of such application or applications.
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
-(3) Every search warrant shall be—
+(3) Despite subsection (2), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
-- (a) directed to and executed by a designated Customs officer; or
-- (b) directed to Customs officers generally and be executed by a Customs officer or Customs officers.
-
-(4) Any warrant may be issued subject to such reasonable conditions as the issuer specifies in the warrant.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 167(1): substituted, on 8 January 2003, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 167(1): amended, on 1 October 2012, by [section 225(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 167(2): replaced, on 1 October 2012, by [section 225(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 167(3): replaced, on 1 October 2012, by [section 225(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 167(4): repealed, on 1 October 2012, by [section 225(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136951) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -6015,193 +6041,91 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 168 Entry and search under warrant
 
-(1) Every search warrant shall authorise the Customs officer executing the warrant—
-
-- (a) to enter and search the place or thing on 1 occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the issuer under [section 167(4)](#DLM379259); and
-- (b) to use such assistance as is reasonable in the circumstances; and
-- (c) to use such force for making entry (whether by breaking open doors or otherwise) and for breaking open any thing as is reasonable in the circumstances and for preventing the removal from the premises of any thing as is reasonable in the circumstances.
-
-(2) Every search warrant authorises the officer executing the warrant to search for and seize any thing referred to in [section 167(1)](#DLM379259) and, while on the premises in accordance with the warrant, to seize either or both of the following:
-
-- (a) any other thing that the officer finds and has reasonable cause to suspect may be evidence of the commission of an offence in respect of which that officer could have obtained a warrant under [section 167(1)](#DLM379259); or
-- (b) any dangerous item in the circumstances described in [section 168A(2)](#DLM379268).
-
-(3) Every search warrant authorises the officer executing it—
-
-- (a) to detain a person who is at the place referred to in the warrant when the officer arrives at that place, or who arrives at that place when the officer is executing the warrant, until the officer is satisfied that the person is not connected with the thing referred to in the warrant; and
-- (b) to search a person who is at the place referred to in the warrant when the officer arrives at that place, or who arrives at that place while the officer is executing the warrant if, at any time while executing the warrant, the officer reasonably believes that the thing referred to in the warrant may be on the person's body.
-
-(3A) A person who is at the place referred to in the warrant when the officer executing the warrant arrives at that place, or who arrives at that place while the officer is executing the warrant, must remain at that place until the earlier of the following events:
-
-- (a) the search of that place is completed; or
-- (b) the officer, being satisfied that the person is not connected with the thing referred to in the warrant, permits the person to leave.
-
-(3B) A person who is being searched under subsection (3)(b) must remain at the place where he or she is being searched until the search is completed.
-
-(3C) A Customs officer or constable who has reasonable cause to suspect that a person has by failing to comply with subsection (3A) or (3B) committed an offence against [section 188A](#DLM379527) may under [section 174(1) or (2)](#DLM379279) arrest that person without warrant while that cause to suspect continues and before the end of the seventh day after the date on which it arose.
-
-(3D) No person may be detained under subsection (3)(a) or (b) for a period of time that is unreasonable.
-
-(4) Reasonable force may be used if it is necessary for either or both of the following purposes:
-
-- (a) to detain a person under subsection (3)(a):
-- (b) to search a person under subsection (3)(b).
-
-(5) A person to be searched shall be informed of his or her right to be taken, before being searched, before an officer nominated for that purpose by the chief executive, or before a Justice of the Peace or Community Magistrate.
-
-(6) Where a person to be searched asks to be taken before a nominated officer or a Justice of the Peace or Community Magistrate in accordance with subsection (5), the Customs officer or constable, as the case may be, must take the person forthwith before a nominated officer, or before a Justice of the Peace or Community Magistrate, as the case may be.
-
-(7) The nominated officer or Justice of the Peace or Community Magistrate before whom the person is taken may,—
-
-- (a) if it appears to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person be searched; or
-- (b) if it does not appear to that nominated officer or Justice of the Peace or Community Magistrate that there is reasonable cause to believe that the thing referred to in the warrant may be on that person's body, direct that the person not be searched.
-
-(8) Where there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
-
-(9) A Customs officer or constable may seize any thing found in carrying out the search of the person that the Customs officer or constable has reasonable cause to believe is a thing referred to in the warrant, and reasonable force may be used to seize the thing.
-
-(10) Every person called upon to assist the officer executing the warrant has, for that purpose, the powers referred to in subsections (1)(c) and (2).
-
-1966 No 19 s 217; 1983 No 41 s 16
-
 <details><summary>Amendment history</summary>
 
-- Section 168(2): substituted, on 6 March 2007, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 168(3): substituted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 168(3A): inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 168(3B): inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 168(3C): substituted, on 8 December 2009, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 168(3D): inserted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 168(4): substituted, on 8 January 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 168(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 168(6): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 168(6): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 168(7): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 168(7)(a): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 168(7)(b): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 168(9): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 168: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379268"></a>
 
 #### 168A Searching of persons for dangerous items when executing search warrant
 
-(1) This section applies to any person who is at the place referred to in the search warrant when the Customs officer arrives at that place, or who arrives at that place when the officer is executing the warrant.
-
-(2) A Customs officer may immediately detain and search a person to whom this section applies for dangerous items, and may seize such items under [section 168(2)](#DLM379262) if, and only if, the officer has reasonable grounds to believe that—
-
-- (a) the person has a dangerous item hidden or in clear view on or about his or her person; and
-- (b) the item poses a threat to the safety of the officer or any other person; and
-- (c) there is a need to act immediately in order to address that threat.
-
-(3) If necessary, reasonable force may be used for any or all of the following purposes:
-
-- (a) to detain the person:
-- (b) to search the person:
-- (c) to seize any dangerous item found in carrying out a search under subsection (2).
-
-(4) To avoid doubt, a search may be conducted under this section whether or not the person has earlier been the subject of a search under [section 168](#DLM379262).
-
-(5) A Customs officer who undertakes a search under this section must, within 3 working days of the search, give the chief executive a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (2).
-
 <details><summary>Amendment history</summary>
 
-- Section 168A: inserted, on 6 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168A: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379270"></a>
 
 #### 168B Detention of dangerous items
 
-(1) A Customs officer may detain goods that he or she seizes in the course of exercising a power of search under [section 168](#DLM379262) or [168A(2)](#DLM379268), if he or she believes on reasonable grounds that the goods are dangerous items as defined in [section 2(1)](#DLM377342).
-
-(2) If a Customs officer detains goods under subsection (1), he or she must—
-
-- (a) as soon as practicable, deliver those goods into the custody of the Police; or
-- (b) comply with [section 170](#DLM379273) and retain those goods if the goods may be required for a proceeding under this Act.
-
-(3) Once goods have been delivered under subsection (2), responsibility for them passes from the Customs to the Police.
-
-(4) [Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies with any necessary modifications to goods detained under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 168B: inserted, on 6 March 2007, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 168B: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379272"></a>
 
 #### 169 Search warrant to be produced
 
-(1) Every Customs officer executing a search warrant must produce it for inspection upon initial entry and in response to any reasonable request thereafter and, when requested by or on behalf of the owner or occupier, must provide a copy of the warrant no later than 7 days after the making of the request.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subsection (3), if the owner or occupier of the place being searched or the owner of the thing being searched, as the case may be, is not present at the time of the search, the Customs officer executing the warrant must leave in a prominent position at the place being searched or attached to the thing searched, as the case may be, a written notice stating the date and time of the execution of the warrant and the name of the officer in charge of the search.
+- Section 169: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(3) Where the officer executing the warrant believes that a notice under subsection (2) would unduly prejudice subsequent investigations, that officer may refrain from leaving such notice and, in that event, must, within 7 days, apply to a Judge for confirmation of his or her decision.
+</details>
 
-(4) If the Judge refuses to confirm the decision, the officer who executed the warrant must forthwith notify, or cause to be notified, the owner or occupier of the place searched or the owner of the thing searched, as the case may be, of the particulars referred to in subsection (2).
+*\[Repealed\]*
 
 <a id="DLM379273"></a>
 
 #### 170 Duty to inform owner where thing seized
 
-(1) Except in any case to which [section 169(3)](#DLM379272) applies and continues to apply following a ruling under section 169(3) or unless a Judge because of exceptional circumstances otherwise orders, the person executing the warrant must, within 7 days after the seizure of any thing, inform the owner or occupier of the place searched or the owner of the thing searched of the fact that any thing has been seized and of the place from where it was seized.
+<details><summary>Amendment history</summary>
 
-(2) The person executing the warrant must inform the owner or occupier by—
+- Section 170: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
-- (a) delivering to him or her a written notice containing such information; or
-- (b) leaving such a notice in a prominent position at the place searched or attached to the thing searched, as the case may be; or
-- (c) by sending such a notice to the owner or occupier by registered mail; or
-- (d) in such other manner as a Judge may direct in any particular case.
+</details>
 
-(3) A person affected by the execution of a search warrant may apply to a Judge for an order for the disclosure of the application for the warrant, and any documents submitted in support of the application, and the Judge may, if satisfied that the disclosure of the information will not prejudice the prevention, investigation, or detection of offences, or endanger the safety of any person, order the disclosure of the whole or any part of the application and supporting documents.
+*\[Repealed\]*
 
 <a id="DLM379274"></a>
 
 #### 171 Emergency warrants
 
-(1) In any case where a District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) is satisfied, on an application made by a Customs officer, that circumstances exist that would justify the grant of a search warrant under [section 167](#DLM379259), but the urgency of the situation requires that the search should begin before a warrant under that section could with all practicable diligence be obtained, the District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) may, orally or in writing, grant an emergency warrant to the Customs officer making the application to search for and seize the thing that is believed to be in or on a particular place, premises, or thing.
-
-(2) Any application for an emergency warrant may be made orally, but otherwise every such application shall comply with the requirements of [section 167](#DLM379259).
-
-(3) The Customs officer making the application shall, at the time of making the application, make a note in writing of the particulars of the application.
-
-(4) Where the District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) grants the application for an emergency warrant, he or she shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the District Court Registry nearest to where the application is made, and shall, for the purposes of [section 167(1)](#DLM379259), be deemed to be an application under that section. The District Court Judge or Justice or Community Magistrate, or any Registrar (not being a constable) shall also make a note of the terms under which the emergency warrant is issued.
-
-(5) Every Customs officer executing an emergency warrant must produce the note made in accordance with subsection (3) for inspection upon initial entry and in response to any reasonable request thereafter and, when requested, must provide a copy of the note no later than 7 days after the making of the request.
-
-(6) The provisions of [sections 168](#DLM379262), [169(2) to (4)](#DLM379272) and [170](#DLM379273), so far as they are applicable and with the necessary modifications, shall apply to emergency warrants in the same manner as they apply to search warrants.
-
-(7) Every emergency warrant shall remain valid for 6 hours from the time when the authorisation is given, and shall then expire.
-
-(8) As soon as practicable after an emergency warrant has expired, the Customs officer who applied for it, or, if that officer is not able to do so, another Customs officer, shall provide a written report, in the prescribed form, to the Judge or Justice or Community Magistrate or Registrar who granted the emergency warrant setting out the manner in which the emergency warrant has been executed and the results obtained by the execution of the warrant.
-
 <details><summary>Amendment history</summary>
 
-- Section 171(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 171(4): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 171(8): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 171: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379276"></a>
 
 #### 172 Use of aids by Customs officer
 
-(1) In exercising any power of boarding, entry, or search conferred by this Act, a Customs officer or any constable may have with him or her, and use for the purposes of searching, a Customs dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
+(1) In exercising any power of boarding, entry, or search conferred by this Act (other than a power of search to which [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 applies), a Customs officer or any constable may have with him or her, and use for the purposes of searching, a Customs dog, a chemical substance, x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
 
-(2) Nothing in this section applies to a search carried out on residential premises except pursuant to a warrant issued under [section 167](#DLM379259) or [171](#DLM379274).
+(2) Nothing in this section applies to a search carried out on residential premises except pursuant to a warrant issued under [section 167](#DLM379259).
 
 1966 No 19 s 217A; 1974 No 142 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 172(1): amended, on 1 October 2012, by [section 226(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 172(1): amended, on 6 April 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 172(1): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 172(1): amended, on 2 July 2004, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 172(2): amended, on 1 October 2012, by [section 226(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -6209,14 +6133,13 @@ A Customs officer may, without warrant, seize and detain goods if—
 
 #### 173 Conditions applying to entry of buildings
 
-Notwithstanding anything in this Act, every provision of this Act that confers on a Customs officer the power to enter any building, whether under the authority of a warrant or otherwise, is subject to the following conditions:
+<details><summary>Amendment history</summary>
 
-- (a) reasonable notice of the intention to enter must be given, except where it would frustrate the purpose of the entry:
-- (b) entry must be made at a time that is reasonable in the particular circumstances except where it would frustrate the purpose of the entry:
-- (c) identification must be produced on initial entry and, if requested, at any subsequent time:
-- (d) the authority for the entry and the purpose of the entry must be clearly stated to the owner or occupier of the building if he or she is present.
+- Section 173: repealed, on 1 October 2012, by [section 226(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136952) of the Search and Surveillance Act 2012 (2012 No 24).
 
-1966 No 19 s 215A; 1983 No 41 s 15
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379279"></a>
 
@@ -6333,9 +6256,9 @@ Neither the Crown nor a Customs officer, constable, a member of the Armed Forces
 
 <a id="DLM379504"></a>
 
-#### 175C Seizure and detention of goods suspected to be certain risk goods or evidence of commission of certain offences
+#### 175C Seizure and detention of goods or documents suspected to be certain risk goods or evidence of commission of certain offences
 
-(1) A Customs officer may seize and detain goods or documents that are presented or located in the course of exercising any power of inspection, search, or examination under this Act, if he or she has cause to suspect on reasonable grounds that the goods—
+(1) A Customs officer may seize and detain goods or documents that are presented or located in the course of exercising any power of inspection, search, or examination under this Act, if he or she has cause to suspect on reasonable grounds that the goods or documents—
 
 - (a) are risk goods (within the meaning of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)) for which no biosecurity clearance has been given under that Act; or
 - (b) are evidence of the commission of 1 or more offences under 1 or more of the following enactments:
@@ -6346,22 +6269,61 @@ Neither the Crown nor a Customs officer, constable, a member of the Armed Forces
   - (v) [section 37](../1981/118-medicines-act-1981.md#DLM55445) or [43](../1981/118-medicines-act-1981.md#DLM55462) of the Medicines Act 1981:
   - (vi) [section 29A](../1992/92-passports-act-1992.md#DLM278086), [30](../1992/92-passports-act-1992.md#DLM278094), or [31](../1992/92-passports-act-1992.md#DLM278099) of the Passports Act 1992.
 
-(2) A Customs officer who detains goods under subsection (1) must, as soon as practicable, deliver those goods into the custody of the appropriate person specified in subsection (4).
+(2) A Customs officer who detains goods or documents under subsection (1) must, as soon as practicable, deliver those goods or documents into the custody of the appropriate person specified in subsection (4).
 
-(3) Once goods have been delivered to a person under subsection (2), responsibility for those goods passes to that person.
+(3) Once goods or documents have been delivered to a person under subsection (2), responsibility for those goods or documents passes to that person.
 
 (4) The appropriate person referred to in subsection (2) is—
 
-- (a) if the Customs officer believes that subsection (1)(b)(ii), (iv), or (vi) applies to the goods, a constable; and
-- (b) if the Customs officer believes that another provision of subsection (1) applies to the goods, an appropriately authorised officer who holds office under the Act specified in that provision or is employed by the department of State that administers the Act.
+- (a) if the Customs officer believes that subsection (1)(b)(ii), (iv), or (vi) applies to the goods or documents, a constable; and
+- (b) if the Customs officer believes that another provision of subsection (1) applies to the goods or documents, an appropriately authorised officer who holds office under the Act specified in that provision or is employed by the department of State that administers the Act.
 
-(5) [Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies with any necessary modifications to goods detained under subsection (1).
+(5) [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) applies with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 175C: inserted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175C heading: amended, on 1 October 2012, by [section 227(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 175C(1): amended, on 1 October 2012, by [section 227(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 175C(1)(b)(iv): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 175C(2): amended, on 1 October 2012, by [section 227(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 175C(3): amended, on 1 October 2012, by [section 227(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 175C(4)(a): amended, on 1 October 2012, by [section 227(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 175C(4)(a): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 175C(4)(b): amended, on 1 October 2012, by [section 227(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 175C(5): replaced, on 1 October 2012, by [section 227(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136953) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="DLM4838193"></a>
+
+#### 175D Seizure and detention of certain drugs and objectionable publications
+
+(1) A Customs officer may seize and detain goods or documents that are presented or located in the course of exercising any power of inspection, search, or examination under this Act, if he or she has cause to suspect on reasonable grounds that the goods or documents are evidence of the commission of 1 or more offences under 1 or more of the following enactments:
+
+- (a) [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), [7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239), [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407), or [22](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975:
+- (b) [section 123](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314143), [124](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148), [131](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163), or [131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of the Films, Videos, and Publications Classification Act 1993.
+
+(2) A Customs officer who detains goods or documents under subsection (1) may, if the appropriate person specified in subsection (3) agrees, do any of the following:
+
+- (a) deliver the goods or documents into the custody of that person:
+- (b) retain the goods or documents pending further investigation:
+- (c) treat the goods or documents as forfeited within the meaning of this Act.
+
+(3) The appropriate person referred to in subsection (2) is,—
+
+- (a) if the Customs officer believes that subsection (1)(a) applies, a constable; or
+- (b) if the Customs officer believes that subsection (1)(b) applies, an Inspector of Publications within the meaning of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894).
+
+(4) Once goods or documents have been delivered to a person under subsection (2)(a), responsibility for those goods or documents passes to that person.
+
+(5) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply in respect of the powers conferred by this section.
+
+(6) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012 do not apply to any forfeited goods (within the meaning of this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 175D: inserted, on 1 October 2012, by [section 228](../2012/24-search-and-surveillance-act-2012.md#DLM2136954) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -9567,7 +9529,7 @@ Without limiting any other obligation imposed on the chief executive to give not
 - (xa) prescribing, for the purposes of [section 135(1)(d)](#DLM378942), 1 or more other grounds on which a registered user may be considered unfit to continue to be a registered user:
 - (y) prescribing the period for which records of transmissions to or from a Customs computerised entry processing system shall be kept by the Customs:
 - (z) prescribing the documents that a Customs officer may require and the form of declaration to be completed under [section 147(2)](#DLM378967):
-- (aa) prescribing the form and content of the written report required by [section 171(8)](#DLM379274):
+- (aa) *\[Repealed\]*
 - (bb) prescribing the procedure to be followed in the making of applications to Customs Appeal Authorities and in the conduct of appeals by Customs Appeal Authorities:
 - (cc) making any provision which may be necessary or desirable to enable Customs Appeal Authorities to publish their decisions:
 - (dd) prescribing the manner by which the chief executive may exercise any power to sell goods under this Act, and the manner (including the order of priority) in which the proceeds of sale shall be dispersed:
@@ -9599,6 +9561,7 @@ Without limiting any other obligation imposed on the chief executive to give not
 - Section 286(1)(o): amended, on 9 October 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 286(1)(pa): inserted, on 1 October 2004, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(xa): inserted, on 2 July 2004, by [section 44(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(aa): repealed, on 1 October 2012, by [section 229(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136956) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 286(1A): inserted, on 24 September 2009, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 
 </details>
@@ -10036,7 +9999,7 @@ Not later than 40 working days after the commencement of this Act the owner or o
 
 #### 305A Transitional provisions relating to investigations of offences under Customs Act 1966
 
-(1) A person who may exercise a power under any of [sections 146](#DLM378965), [152](#DLM379222), [160](#DLM379234), [161](#DLM379235), [165](#DLM379243), [166](#DLM379244), [167](#DLM379259), and [171](#DLM379274) for the purpose of investigating offences suspected of having been committed against this Act may also exercise that power in accordance with this Act for the purpose of investigating offences suspected of having been committed against the Customs Act 1966.
+(1) A person who may exercise a power under any of [sections 146](#DLM378965), [152](#DLM379222), [160](#DLM379234), [161](#DLM379235), [165](#DLM379243), [166](#DLM379244), and [167](#DLM379259) for the purpose of investigating offences suspected of having been committed against this Act may also exercise that power in accordance with this Act for the purpose of investigating offences suspected of having been committed against the Customs Act 1966.
 
 (2) For the purposes of subsection (1), a reference to this Act—
 
@@ -10053,6 +10016,7 @@ is taken to include a reference to the Customs Act 1966.
 <details><summary>Amendment history</summary>
 
 - Section 305A: inserted, on 3 June 1998, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 305A(1): amended, on 1 October 2012, by [section 229(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136956) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 305A(4): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 
 </details>
@@ -11715,11 +11679,88 @@ Until the close of 30 June 2009, section 68A(2)(d) of the principal Act, as inse
 
 Sections 231 to 235 of the principal Act, as in force before the commencement of section 16 of this Act, continue to apply in respect of goods seized, under section 226 of the principal Act, before the commencement of section 16 of this Act.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4835006"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4835007"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4835052"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4835361"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4835401"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4835995"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4836013"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11761,6 +11802,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Customs and Excise Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) (2012 No 25)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 221–229](../2012/24-search-and-surveillance-act-2012.md#DLM2136947)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
