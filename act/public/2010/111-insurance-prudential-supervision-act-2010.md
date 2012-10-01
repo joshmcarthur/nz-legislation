@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 7 September 2010
 
@@ -2454,13 +2454,20 @@ Every auditor or actuary must, before disclosing any information to the Bank und
 - (a) the occupier of the place consents; or
 - (b) the investigator obtains a warrant under this section.
 
-(2) A Judge of the High Court or a District Court Judge who is satisfied, on the application of the investigator, that there are reasonable grounds for believing that 1 or more of the following applies may issue a warrant to the investigator:
+(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application made by an investigator in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, is satisfied that there are reasonable grounds for believing that 1 or more of the following applies may issue a warrant to the investigator:
 
 - (a) that it is reasonably necessary for the purpose of determining whether to exercise any powers conferred on the Bank under this Act that an investigation of the affairs of a licensed insurer or an associated person should be carried out:
 - (b) that a licensed insurer or another person has failed to comply with any requirement to supply information, data, or forecasts under this Part, or any information, data, or forecasts supplied by the insurer or other person under this Part are false or misleading in a material particular:
 - (c) that a licensed insurer has failed, is failing, or is likely to fail to comply with any direction, condition, or other requirement imposed by or under this Act or the regulations.
 
-(3) [Schedule 2](#DLM2478627) applies for the purposes of this section.
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except for [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): amended, on 1 October 2012, by [section 265(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356321) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 132(3): replaced, on 1 October 2012, by [section 265(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4356321) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM2478473"></a>
 
@@ -3960,7 +3967,13 @@ A person commits an offence if the person fails to comply with an order under [s
 
 (2) No person to whom this section applies is liable for an act done or omitted to be done in the performance or exercise in good faith of the person's functions, duties, or powers under this Act.
 
-(3) This section and [section 231](#DLM2478604) are subject to [clauses 29](#DLM1758287) and [30](#DLM1758288) of Schedule 2 (which provide for immunities in relation to the exercise of entry and search powers).
+(3) This section and [section 231](#DLM2478604) are subject to [subpart 7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877) of Part 4 of the Search and Surveillance Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 230(3): replaced, on 1 October 2012, by [section 265(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4356321) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM2478604"></a>
 
@@ -4500,550 +4513,11 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 [s 132](#DLM2478472)
 
-### Search warrants
+<details><summary>Amendment history</summary>
 
-<a id="DLM1758201"></a>
+- Schedule 2: repealed, on 1 October 2012, by [section 265(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4356321) of the Search and Surveillance Act 2012 (2012 No 24).
 
-#### 1 Interpretation
-
-In this schedule, unless the context otherwise requires,—
-
-**applicant** means an investigator
-
-**evidential material**, in relation to an investigation by an investigator, means evidence or any other item, tangible or intangible, of relevance to the investigation
-
-**issuing officer** means a Judge of the High Court or a District Court Judge
-
-**thing** includes an intangible thing (for example, an email address or access information to an Internet data storage facility).
-
-<a id="DLM1758207"></a>
-
-#### 2 Application for search warrant
-
-(1) An application for a search warrant must contain, in reasonable detail, the following particulars:
-
-- (a) the name of the applicant:
-- (b) the provision authorising the making of the application:
-- (c) the grounds on which the application is made (including the reasons why the legal requirements for issuing the warrant are believed by the applicant to be satisfied):
-- (d) the address or other description of the place proposed to be entered and searched:
-- (e) a description of the item or items or other evidential material believed to be in or on or part of the place that is or are sought by the applicant:
-- (f) the period for which the warrant is sought:
-- (g) if the applicant wants to be able to execute the warrant on more than 1 occasion, the grounds on which execution on more than 1 occasion is believed to be necessary.
-
-(2) The issuing officer may require the applicant to supply further information concerning the grounds on which the search warrant is sought.
-
-(3) The applicant must disclose in the application—
-
-- (a) details of any other application for a search warrant that the applicant knows to have been made within the previous 3 months in respect of the place proposed to be searched; and
-- (b) the result of that application or those applications.
-
-(4) The applicant must, before making an application for a search warrant, make reasonable inquiries within the Bank, for the purpose of complying with subclause (3).
-
-(5) The issuing officer may authorise the search warrant to be executed on more than 1 occasion during the period in which the warrant is in force if he or she is satisfied that this is required for the purposes for which the warrant is being issued.
-
-(6) An application for a search warrant must contain or be accompanied by a statement by the applicant confirming the truth and accuracy of the contents of the application.
-
-<a id="DLM1758209"></a>
-
-#### 3 Mode of application for search warrant
-
-(1) An application for a search warrant—
-
-- (a) must be in writing, unless subclause (3) applies; and
-- (b) may be transmitted to the issuing officer electronically.
-
-(2) The applicant must appear in person before, or communicate orally with, the issuing officer, unless subclause (4) applies.
-
-(3) An issuing officer may allow an application for a search warrant to be made orally (for example, by telephone call) or by personal appearance and excuse the applicant from putting all or any part of the application (including any required material) in writing if—
-
-- (a) the issuing officer is satisfied that the delay that would be caused by requiring an applicant to put all or any part of the application (including any required material) in writing would compromise the effectiveness of the search; and
-- (b) the issuing officer is satisfied that the question of whether the warrant should be issued can properly be determined on the basis of an oral communication or a personal appearance (together with the material described in paragraph (c)); and
-- (c) the information required by [clause 2(1) to (3)](#DLM1758207) is supplied (whether orally, or partly orally and partly in writing) to the issuing officer.
-
-(4) An issuing officer may allow an application for a search warrant to be made without either an appearance in person or an oral communication with the issuing officer if—
-
-- (a) the issuing officer is satisfied that the question of whether the search warrant should be issued can properly be determined on the basis of any written communication by the applicant (including the material described in paragraph (b)); and
-- (b) the information required by [clause 2(1) to (3)](#DLM1758207) has been supplied to the issuing officer; and
-- (c) the issuing officer is satisfied that there is no need to ask any questions of, or seek any further information from, the applicant.
-
-(5) An issuing officer who allows an application for a search warrant to be made under subclause (3) must record the grounds for the application as soon as practicable.
-
-<a id="DLM1758210"></a>
-
-#### 4 Retention of documents
-
-(1) A copy (whether in electronic form or otherwise) of every written application for a search warrant, or (in the case of an oral application) the record of the application made by the issuing officer, must be retained under the control of the Registrar of the District Court at which, or under the control of the Registrar of the District Court that is closest to the place at which, the application was made, until,—
-
-- (a) in a case where a search warrant is issued, the completion of any proceedings in respect of which the validity of the warrant may be in issue; and
-- (b) in any other case, the expiry of 2 years after the records were first retained under the control of the Registrar of a District Court.
-
-(2) An applicant to whom a search warrant is issued must retain (whether in electronic form or otherwise) the warrant, a copy of the application (if made in written form), and all documents tendered by the applicant in support of the application, until,—
-
-- (a) in the case of a warrant that is executed, the completion of any proceedings in respect of which the validity of the warrant may be in issue; and
-- (b) in any other case, the destruction or transfer of the warrant and other documents is required by the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or any other enactment or rule of law.
-
-<a id="DLM1758212"></a>
-
-#### 5 Restrictions on issue of search warrant
-
-An issuing officer must not issue a warrant to seize any thing held by a lawyer that is a communication of a kind to which legal professional privilege normally applies unless the issuing officer is satisfied that the information provided by the applicant indicates that the thing was made, received, completed, or prepared—
-
-- (a) for a dishonest purpose; or
-- (b) for the purpose of planning or committing an offence.
-
-<a id="DLM1758213"></a>
-
-#### 6 Form and content of search warrant
-
-(1) Every search warrant issued must be directed to every person who has authority to execute the warrant.
-
-(2) A search warrant may be—
-
-- (a) executed by any or all of the persons to whom it is directed:
-- (b) subject to any conditions specified in the warrant that the issuing officer considers reasonable, including (without limitation)—
-  - (i) any restriction on the time of execution that is reasonable:
-  - (ii) a condition that the occupier or person in charge of a place must provide reasonable assistance to a person executing the warrant if, in the absence of such assistance, it would not be practical to execute the warrant without undue delay:
-- (c) executed only once, unless execution on more than 1 occasion has been authorised.
-
-(3) Every search warrant must contain, in reasonable detail, the following particulars:
-
-- (a) the name of the issuing officer and the date of issue:
-- (b) the provisions authorising the issue of the warrant (including, where relevant, the suspected offence or offences):
-- (c) that the person executing the warrant may use any assistance that is reasonable in the circumstances:
-- (d) that any person authorised to do so may execute the warrant:
-- (e) that the person executing the warrant may use any force that is reasonable in the circumstances to enter or break open or access any area within the place being searched, or the thing found:
-- (f) the address or description of the place that may be searched:
-- (g) a description of what may be seized:
-- (h) the period during which the warrant may be executed, being—
-  - (i) a period specified by the issuing officer not exceeding 14 days from the date of issue; or
-  - (ii) if the issuing officer is satisfied that a period of longer than 14 days is necessary for execution, a period specified by the issuing officer not exceeding 30 days from the date of issue:
-- (i) any conditions specified by the issuing officer under subclause (2)(b):
-- (j) if the warrant may be executed on more than 1 occasion, the number of times that the warrant may be executed:
-- (k) if the warrant is intended to authorise the remote access and search of things such as Internet data storage facilities that are not situated at a physical location that can be searched, the access information that identifies the thing to be searched remotely:
-- (l) an explanation of the availability of relevant privileges and an outline of how any of those privileges may be claimed.
-
-(4) A person is not required, as a consequence of a condition imposed under subclause (2)(b)(ii), to give any information tending to incriminate the person.
-
-<a id="DLM1758215"></a>
-
-#### 7 Transmission of search warrant
-
-If it is not possible or practicable for the person charged with executing the warrant to have it in his or her possession at the time of execution, one of the following documents (which is deemed for all legal purposes to constitute the warrant) may be executed:
-
-- (a) a facsimile, or a print-out of an electronically generated copy, of a warrant issued by the issuing officer:
-- (b) a copy made by the person to whom the warrant is directed, at the direction of the issuing officer and endorsed to that effect.
-
-<a id="DLM1758216"></a>
-
-#### 8 When search warrant executed
-
-A search warrant is executed when the person executing the warrant and any person assisting in the execution of the warrant—
-
-- (a) has seized all the items specified in the warrant; or
-- (b) leaves the place being searched and does not return within 4 hours.
-
-<a id="DLM1931100"></a>
-
-#### 9 When search warrant invalid
-
-(1) A search warrant is invalid—
-
-- (a) if, having regard to the information contained in the application, the grounds or conditions for lawful issue of a warrant set out in [section 132](#DLM2478472) were not satisfied at the time the search warrant was issued:
-- (b) if the warrant contains a defect, irregularity, omission, or want of form that is likely to mislead anyone executing or affected by the warrant as to its purpose or scope.
-
-(2) If a warrant is invalid under this section, [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078) of the Summary Proceedings Act 1957 does not apply to that warrant.
-
-### Carrying out inspection and search powers
-
-<a id="DLM1758219"></a>
-
-#### 10 Application
-
-For the purposes of this schedule, **search power** means—
-
-- (a) every search warrant issued under this Act; and
-- (b) every power conferred under this Act to enter and search (without warrant) any place.
-
-<a id="DLM1758221"></a>
-
-#### 11 Search powers
-
-Every search power authorises the person exercising it—
-
-- (a) to enter and search the place that the person is authorised to enter and search, and any item or items found in that place, at any time that is reasonable in the circumstances:
-- (b) to request any person to assist with the entry and search (including, without limitation, a member of a hapu or an iwi if the place to be entered is of cultural or spiritual significance to that hapu or iwi):
-- (c) to use any force that is reasonable for the purposes of the entry and search and the seizure of any item authorised by the search power to be seized:
-- (d) to seize any thing authorised to be seized:
-- (e) to bring and use in or on the place searched any equipment, to use any equipment found on the place, and to extract any electricity from the place to operate the equipment that it is reasonable to use in the circumstances, for the purposes of carrying out the entry and search:
-- (f) to copy any document, or part of a document, that may lawfully be seized:
-- (g) to access and copy intangible material from computers and other data storage devices located at or accessible from the place searched (including copying by means of previewing, cloning, or other forensic methods either before or after removal for examination):
-- (h) to use any reasonable measures to—
-  - (i) gain access to any computer or other data storage device that is at the place to be searched, or that can be accessed from a computer or other data storage device that is at that place; and
-  - (ii) create a forensic copy of any material in such a computer or other data storage device:
-- (i) to take photographs, sound and video recordings, and drawings of the place searched, and of any thing found in that place, if the person exercising the power has reasonable grounds to believe that the photographs or sound or video recordings or drawings may be relevant in any proceedings related to the entry and search.
-
-<a id="DLM1758222"></a>
-
-#### 12 Items of uncertain status may be seized
-
-If a person exercising a search power is uncertain whether any item found may lawfully be seized, and it is not reasonably practicable to determine whether that item can be seized at the place where the search takes place, the person exercising the search power may remove the item for the purpose of examination or analysis to determine whether it may be lawfully seized.
-
-<a id="DLM1758223"></a>
-
-#### 13 Powers of persons called to assist
-
-(1) Every person called on to assist a person exercising a search power is subject to the control of the person with overall responsibility for exercising that power.
-
-(2) Every person called on to assist a person exercising a search power may—
-
-- (a) enter the place to be searched:
-- (b) while under the direction of the person exercising the power, use reasonable force in respect of any property for the purposes of carrying out the entry and search and any lawful seizure:
-- (c) search areas within the place that the person exercising the power has determined may lawfully be searched:
-- (d) seize any thing that may lawfully be seized:
-- (e) take photographs, sound and video recordings, and drawings of the place, and things found in the place, if the person exercising the power has determined that those things may be lawfully taken:
-- (f) bring into or onto the place and use any equipment, make use of any equipment found on the place, or extract electricity from the place for the purposes of operating the equipment that the person exercising the power has determined may be lawfully used:
-- (g) access and copy intangible material from computers and other data storage devices located at or accessible from the place searched (including copying by means of previewing, cloning, or other forensic methods either before or after removal for examination):
-- (h) copy any document, or part of a document, that the person exercising the power has determined may be lawfully copied:
-- (i) use any reasonable measures to—
-  - (i) gain access to any computer or other data storage device that is at the place to be searched, or that can be accessed from a computer or other data storage device that is at that place; and
-  - (ii) create a forensic copy of any material in such a computer or other storage device.
-
-(3) If a constable is assisting another person exercising the search power, the constable may, without any direction or supervision by the person he or she is assisting, exercise any power ordinarily exercisable by the constable.
-
-(4) The person exercising the search power must—
-
-- (a) accompany any assistant on the first occasion when the assistant enters the place to be searched; and
-- (b) provide such other supervision of any assistant as is reasonable in the circumstances.
-
-(5) Subclause (4) does not apply if the assistant is a constable.
-
-<a id="DLM1758224"></a>
-
-#### 14 Limitation on exercise of powers
-
-The powers conferred by [clauses 11 to 13](#DLM1758221) are subject to—
-
-- (a) any conditions imposed under [clause 6(2)(b)](#DLM1758213) by an issuing officer who issues a search warrant:
-- (b) [clauses 22 to 26](#DLM2478635) (which relate to privileges).
-
-<a id="DLM1758226"></a>
-
-#### 15 Securing place to be searched
-
-(1) The person carrying out a search may, in a manner and for a duration that is reasonable for the purposes of carrying out the search,—
-
-- (a) secure the place searched, any area within that place, or any thing found within that place:
-- (b) exclude any person from the place searched, or from any area within the place, or give any other reasonable direction to such a person, if the person carrying out the search has reasonable grounds to believe that the person will obstruct or hinder the exercise of the power.
-
-(2) A person who exercises any power under subclause (1) must on the request of any person affected by the exercise of the power—
-
-- (a) identify himself or herself; and
-- (b) advise the person affected of the reason and authority for the exercise of the power.
-
-<a id="DLM2182102"></a>
-
-#### 16 Seizure of items in plain view
-
-(1) A person who exercises a search power or who is lawfully in any place as part of his or her duties may seize any item or items that he or she, or any person assisting him or her, finds in the course of carrying out the search or as a result of observations at that place, if the person has reasonable grounds to believe that he or she could have seized the item or items under—
-
-- (a) any search warrant that could have been obtained by him or her under this Act or any other enactment; or
-- (b) any other search power exercisable by him or her under this Act or any other enactment.
-
-(2) If a person seizes any item or items under subclause (1) in circumstances where he or she is not already exercising a search power, the person may exercise any applicable power conferred by [clause 11](#DLM1758221) in relation to the seizure of the item or items.
-
-<a id="DLM1758248"></a>
-
-#### 17 Duty of persons with knowledge of computer or computer network or other data storage devices to assist access
-
-(1) A person exercising a search power at any place may require a specified person to provide access information and other information or assistance that is reasonable and necessary to allow the person exercising the search power to access data held in, or accessible from,—
-
-- (a) a computer that is at the place being searched:
-- (b) any other data storage device that is at the place being searched.
-
-(2) In this clause,—
-
-**access information** includes access codes, passwords, and encryption keys, and any related information that enables access to a computer or other data storage device
-
-**specified person** is a person who—
-
-- (a) is the owner or lessee of the computer or other data storage device, or is in possession or control of the computer or other data storage device, an employee of any of the above, or any service provider who provides service to the above and holds access information; and
-- (b) has relevant knowledge of—
-  - (i) the computer or a computer network of which the computer or other data storage device forms a part; or
-  - (ii) measures applied to protect data held in, or accessible from, the computer or other data storage device.
-
-(3) A specified person may not be required under subclause (1) to give any information tending to incriminate the person.
-
-(4) Subclause (3) does not prevent a person exercising a search power from requiring a specified person to provide information that—
-
-- (a) is reasonable and necessary to allow the person exercising the search power to access data held in, or accessible from, a computer or other data storage device that—
-  - (i) is at or in the place to be searched; and
-  - (ii) contains or may contain information tending to incriminate the specified person; but
-- (b) does not itself tend to incriminate the specified person.
-
-(5) Subclause (3) does not prevent a person exercising a search power from requiring a specified person to provide assistance that is reasonable and necessary to allow the person exercising the search power to access data held in, or accessible from, a computer or other data storage device that—
-
-- (a) is at or in the place concerned; and
-- (b) contains or may contain information tending to incriminate the specified person.
-
-(6) Subclauses (1), (4), and (5) are subject to [clauses 22 to 26](#DLM2478635) (which relate to privileges).
-
-<a id="DLM1758254"></a>
-
-#### 18 Identification and notice requirements for person exercising search power
-
-(1) A person exercising a search power must,—
-
-- (a) before initial entry into or onto the place to be searched,—
-  - (i) announce his or her intention to enter and search the place under a statutory power:
-  - (ii) identify himself or herself; and
-- (b) before or on initial entry into or onto the place to be searched,—
-  - (i) give the occupier (if present) of the place a copy of the search warrant or advice about the enactment (the **authority**) that authorises him or her to conduct the entry and search; and
-  - (ii) produce to the occupier of the place evidence of his or her identity (which may include details of a unique identifier instead of a name).
-
-(2) The person exercising the search is not required to comply with subclause (1)(a) if he or she has reasonable grounds to believe that—
-
-- (a) no person is lawfully present in or on the place to be searched; or
-- (b) compliance with subclause (1)(a) would—
-  - (i) endanger the safety of any person; or
-  - (ii) prejudice the successful exercise of the entry and search power; or
-  - (iii) prejudice ongoing investigations.
-
-(3) The person exercising the search power may use reasonable force in order to effect entry into or onto the place if—
-
-- (a) subclause (2) applies; or
-- (b) following a request, the person present refuses entry or does not allow entry within a reasonable time.
-
-(4) If the occupier of a place is not present at any time during the search, the person carrying out the search must,—
-
-- (a) on completion of the search, leave a copy of the authority referred to in subclause (1)(b)(i) and the notice referred to in subclause (5) in a prominent position at the place; or
-- (b) if this is not reasonably practicable, provide the copy of the authority referred to in subclause (1)(b)(i) and the notice referred to in subclause (5) to the occupier of the place no later than 7 days after the exercise of the power.
-
-(5) The notice required by subclause (4) is a written notice containing the following particulars:
-
-- (a) the date and time of the commencement and completion of the search:
-- (b) the name or unique identifier of the person who had overall responsibility for that search:
-- (c) the address of the office to which inquiries should be made:
-- (d) if nothing is seized, the fact that nothing was seized:
-- (e) if anything was seized, the fact that seizure occurred and (if an inventory is not provided at the same time under [clauses 19 to 21](#DLM1758256)) that an inventory of the things seized will be provided to the occupier of the place no later than 7 days after the seizure.
-
-(6) For the purposes of this clause and [clauses 19 to 21](#DLM1758256),—
-
-- (a) the following persons may not be treated as the occupier of the place:
-  - (i) any person who is under 14 years of age:
-  - (ii) any person who the person executing the warrant has reasonable grounds to believe is not the occupier of the place:
-- (b) every reference to a copy of the authority referred to in subclause (1)(b)(i) means, in a case where a search is undertaken without a search warrant, written advice about the enactment that authorises the search.
-
-(7) Subclauses (4) and (5) are subject to [clauses 20](#DLM1758257) and [21](#DLM1758258).
-
-<a id="DLM1758256"></a>
-
-#### 19 Inventory of items seized
-
-(1) The person who carries out a search must, at the time he or she seizes any thing, or as soon as practicable after the seizure of any thing, and in any case not later than 7 days after that seizure, provide to the occupier of the place from where the seizure took place, and to every other person who the person who carried out the search has reason to believe is the owner of the thing that was seized,—
-
-- (a) written notice specifying what was seized; and
-- (b) a copy of the authority referred to in [clause 18(1)(b)(i)](#DLM1758254).
-
-(2) A written notice referred to in subclause (1)(a)—
-
-- (a) must contain information about the extent to which a person from whom a thing was seized or the owner of the thing has a right to apply—
-  - (i) to have access to the thing; or
-  - (ii) to have access to any document relating to the application for a search warrant or the exercise of any other search power that led to the seizure; and
-- (b) must contain information about the right to bring a claim that any privileged or confidential information has been seized; but
-- (c) need not be provided to the occupier of the place from which the seizure took place, if the person who carries out the search is satisfied that none of the items seized are owned by that person.
-
-(3) If the occupier is not present at the time of seizure, a written notice referred to in subclause (1)(a) and a copy of the authority referred to in [clause 18(1)(b)(i)](#DLM1758254) may be provided to that person by leaving the notice in a prominent position at the place.
-
-(4) Subclause (1) is subject to subclauses (2) and (3).
-
-(5) This clause is subject to [clauses 20](#DLM1758257) and [21](#DLM1758258).
-
-<a id="DLM1758257"></a>
-
-#### 20 Compliance with certain provisions may be deferred in certain circumstances
-
-(1) A person exercising a search power may apply to a District Court Judge for a postponement of the obligation to comply with [clause 18(4) or (5)](#DLM1758254) or [19](#DLM1758256) on the grounds that compliance would—
-
-- (a) endanger the safety of any person; or
-- (b) prejudice ongoing investigations.
-
-(2) An application may be made under subclause (1),—
-
-- (a) in the case of an entry and search power that is a search warrant, at the time of the initial application or until the expiry of 7 days after the warrant is finally executed; and
-- (b) in the case of any other entry and search power, until the expiry of 7 days after the search power is exercised.
-
-(3) On an application under subclause (1), the District Court Judge may postpone for a specified period not exceeding 12 months the obligation to comply with [clause 18(4) or (5)](#DLM1758254) or [19](#DLM1758256), if the Judge is satisfied there are reasonable grounds for believing that compliance would—
-
-- (a) endanger the safety of any person; or
-- (b) prejudice ongoing investigations.
-
-<a id="DLM1758258"></a>
-
-#### 21 Further postponement of, or dispensation from, obligation to comply with certain provisions
-
-(1) A person who has obtained an order under clause 20(3) may, before the expiry of that order, apply to a District Court Judge for a further postponement of, or dispensation from, the obligation to comply with [clause 18(4) or (5)](#DLM1758254) or [19](#DLM1758256) on the grounds that compliance would—
-
-- (a) endanger the safety of any person; or
-- (b) prejudice ongoing investigations.
-
-(2) An application for a further postponement may be made on only 1 occasion.
-
-(3) On an application under subclause (1), the District Court Judge may postpone for a further specified period not exceeding 12 months, or order a permanent dispensation from, the obligation to comply with [clause 18(4) or (5)](#DLM1758254) or [19](#DLM1758256) if the Judge is satisfied that compliance would—
-
-- (a) endanger the safety of any person; or
-- (b) prejudice ongoing investigations.
-
-(4) A District Court Judge may not grant, under subclause (3), any postponement of, or dispensation from, an obligation in respect of any thing that has been seized, unless the thing seized is—
-
-- (a) a copy or clone of any information taken or made; or
-- (b) a thing the possession of which by the person from whom it was seized is unlawful under New Zealand law.
-
-### Privileges
-
-<a id="DLM2478635"></a>
-
-#### 22 Privileges
-
-(1) If a person could, in a criminal proceeding, assert a privilege under [sections 54 to 57](../2006/69-evidence-act-2006.md#DLM393659) of the Evidence Act 2006 in respect of any communication or information, the person is taken to have the same privilege for the purposes of a search warrant or exercise of any other search power under this schedule.
-
-(2) Subclause (3) applies to documents that are books of account or accounting records kept—
-
-- (a) by a solicitor in relation to any trust account money that is subject to [section 112](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366142) of the Lawyers and Conveyancers Act 2006; or
-- (b) by a nominee company that—
-  - (i) is subject to practice rules made by the Council of the New Zealand Law Society pursuant to [section 96](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the Lawyers and Conveyancers Act 2006; and
-  - (ii) is operated by a barrister and solicitor or an incorporated law firm as a nominee in respect of securities and documents of title held for clients.
-
-(3) The application by subclause (1) of [section 54](../2006/69-evidence-act-2006.md#DLM393659) of the Evidence Act 2006 (which relates to the privilege for communications with legal advisers) does not prevent, limit, or affect—
-
-- (a) the issuing of a search warrant or exercise of any other search power in respect of a document to which this subclause applies; or
-- (b) the obligation to comply with that search warrant or other search power in respect of a document to which this subclause applies; or
-- (c) the admissibility, in a criminal proceeding for an offence described in the search warrant, or for an offence in respect of which any other search power was exercised, of any evidence that relates to the contents of a document obtained under the search warrant or as the result of the exercise of any other search power.
-
-(4) A person who has a privilege under this clause has the right—
-
-- (a) to prevent the search under this Act of any communication or information to which the privilege would apply if it were sought to be disclosed in a proceeding:
-- (b) to require the return of any such communication or information to the person if it is seized or secured by a person exercising a search power pending determination of the claim to privilege.
-
-(5) [Section 65](../2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this clause.
-
-(6) Nothing in this clause affects the application of [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006 (which relates to the privilege against self-incrimination).
-
-<a id="DLM1931101"></a>
-
-#### 23 Searches affecting privileged materials
-
-(1) This clause applies if—
-
-- (a) a person executes a search warrant; or
-- (b) a person exercising a search power has reasonable grounds to believe that any thing discovered in the search may be the subject of a privilege referred to in [clause 22(1)](#DLM2478635).
-
-(2) If this clause applies, the person responsible for executing the search warrant or other person exercising the search power—
-
-- (a) must provide to any person who he or she believes may be able to claim a privilege referred to in [clause 22(1)](#DLM2478635) a reasonable opportunity to claim it; and
-- (b) may, if the person executing the search warrant or exercising the other search power is unable to identify or contact a person who may be able to claim a privilege, or that person's lawyer, within a reasonable period,—
-  - (i) apply to a District Court for a determination as to the status of the thing; and
-  - (ii) do any thing necessary to enable that court to make that determination.
-
-<a id="DLM1931102"></a>
-
-#### 24 Interim steps pending resolution of privilege claim
-
-If a person executing a search warrant or exercising a search power is prohibited under [clause 22](#DLM2478635) or [23](#DLM1931101) from searching any thing, the person—
-
-- (a) may—
-  - (i) secure the thing; and
-  - (ii) if the thing is intangible (for example, computer data), secure the thing by making a forensic copy; and
-  - (iii) deliver the thing, or a copy of it, to the District Court, to enable the determination of a claim to privilege; and
-- (b) must supply to the lawyer or other person who may or does claim privilege a copy of, or access to, the secured thing; and
-- (c) must not search the thing secured, unless no claim of privilege is made, or a claim of privilege is withdrawn, or the search is in accordance with the directions of the court determining the claim of privilege.
-
-<a id="DLM1931103"></a>
-
-#### 25 Claims for privilege for things sought to be seized or seized
-
-Any person who wishes to claim privilege in respect of any thing sought to be seized or seized by a person executing a search warrant or exercising a search power—
-
-- (a) must provide to the person responsible for executing the search warrant or exercising the other search power a particularised list of the things in respect of which the privilege is claimed, as soon as practicable after being provided with the opportunity to claim privilege or being advised that a search is to be, or is being, or has been conducted, as the case requires:
-- (b) if the thing or things in respect of which the privilege is claimed cannot be adequately particularised in accordance with paragraph (a), may apply to a District Court for directions or relief (with a copy of the thing provided under [clause 24(b)](#DLM1931102)).
-
-<a id="DLM1931105"></a>
-
-#### 26 Admission of evidence
-
-(1) If a District Court upholds a claim to privilege under [clauses 22 to 25](#DLM2478635) in respect of any communication or information, the communication or information to which the privilege applies is not admissible in any proceedings arising from, or related to, the execution of the search warrant or exercise of the other search power, as the case requires.
-
-(2) Subject to subclause (1), this schedule does not limit or affect the admissibility of any evidence, or the discretion of any court to admit or refuse to admit any evidence, in any proceedings.
-
-### Disposal of things seized
-
-<a id="DLM2478637"></a>
-
-#### 27 Disposal of things seized
-
-(1) In any proceedings relating to any thing seized under a search warrant or the exercise of any other search power under this schedule, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
-
-(2) The Bank or an investigator may, at any time, unless an order has been made under subclause (1), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
-
-(3) On any such application, the District Court Judge may make any order that a court may make under subclause (1).
-
-(4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiry of that period, apply to a District Court Judge for an order that it be delivered to him or her.
-
-(5) On any such application, the District Court Judge may—
-
-- (a) adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-- (b) make any order that a court may make under subclause (1).
-
-<a id="DLM2478638"></a>
-
-#### 28 Court order for disposal of things seized to be suspended on conviction
-
-(1) If any person is convicted in any proceedings for an offence relating to anything for which a search warrant has been issued, and any order is made under [clause 27](#DLM2478637), the operation of the order is suspended,—
-
-- (a) in any case, until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for the filing of a notice of appeal or an application for leave to appeal; and
-- (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
-- (c) if application for leave to appeal is filed within the time so prescribed, until the application is determined, and, if leave to appeal is granted, until the determination of the appeal.
-
-(2) If the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
-
-### Immunities
-
-<a id="DLM1758287"></a>
-
-#### 29 Immunities in relation to exercise of entry or search powers
-
-(1) Every person is immune from civil or criminal liability—
-
-- (a) for any act done in good faith in order to obtain a search warrant:
-- (b) for any act done in good faith in relation to the execution of a search warrant, if the execution is carried out in a reasonable manner.
-
-(2) Every person is immune from civil and criminal liability for any act done in good faith in order to exercise an entry power or search power if—
-
-- (a) the power is exercised by that person in a reasonable manner; and
-- (b) the person believes on reasonable grounds that the preconditions for the exercise of that power have been satisfied.
-
-(3) Every person is immune from civil and criminal liability for any act done in good faith and in a reasonable manner in order to assist a person to exercise an entry power or a search power or in order to examine or analyse any thing that is seized.
-
-(4) In any civil proceeding in which a person asserts that he or she has an immunity under this clause, the onus is on that person to prove those facts necessary to establish the basis of the claim.
-
-<a id="DLM1758288"></a>
-
-#### 30 Immunity of Bank
-
-If any person is immune from civil liability under [clause 29](#DLM1758287) in respect of anything done or omitted to be done, the Bank is also immune from civil liability in tort in respect of that person's conduct.
-
-### Offences
-
-<a id="DLM1758289"></a>
-
-#### 31 False application for search warrant
-
-Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year, who makes an application for a search warrant that contains any assertion or other statement known by the person to be false.
-
-<a id="DLM1758292"></a>
-
-#### 32 Offence of failing to carry out obligations in relation to computer search
-
-Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months, who fails, without reasonable excuse, to assist a person exercising a search power when requested to do so under [clause 17](#DLM1758248).
+</details>
 
 <a id="DLM2478641"></a>
 
@@ -5407,11 +4881,88 @@ Item relating to the Life Insurance Act 1908 in [Part 2](../1957/87-summary-proc
 
 [Clause 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of Schedule 5: omit “actuarial” and substitute “appointed actuary's”.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4844304"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4844305"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4844308"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4844309"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4844310"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4844311"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4844313"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Insurance (Prudential Supervision) Act 2010. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insurance (Prudential Supervision) Act 2010. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5451,6 +5002,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 265](../2012/24-search-and-surveillance-act-2012.md#DLM4356321)
 
 [Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md#DLM3380900) (SR 2010/446)
 
