@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 17 October 2011
 
@@ -7091,8 +7091,6 @@ The enactments set out in [Schedule 3](#DLM3360935) are amended in the manner se
 
 [Section 130(3)](../1999/142-animal-welfare-act-1999.md#DLM51262): omit “summary”.
 
-[Section 137(2)](../1999/142-animal-welfare-act-1999.md#DLM51271): omit “information” and substitute “charge”.
-
 [Section 152(2)](../1999/142-animal-welfare-act-1999.md#DLM51293): omit “summary”.
 
 [Section 157(4)](../1999/142-animal-welfare-act-1999.md#DLM51903): omit “summary”.
@@ -7330,8 +7328,6 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 [Section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “summary”.
 
 [Section 59(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “summary”.
-
-[Section 61(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “indictable offence” and substitute “category 3 offence punishable by imprisonment for life or by more than 3 years' imprisonment or a category 4 offence”.
 
 [Section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “by way of case stated for the opinion of that Court”.
 
@@ -8242,8 +8238,6 @@ New section 100A: insert after section 100:
 
 > (2) Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
-[Section 46(4)](../1987/65-conservation-act-1987.md#DLM106681): omit “information” and substitute “charge”.
-
 [Section 46(7A)](../1987/65-conservation-act-1987.md#DLM106681): omit “on the information of” and substitute “by”.
 
 <a id="DLM3361015"></a>
@@ -8820,15 +8814,7 @@ Section 124I(2)(a): omit “summary”.
 
 > - (b) if the person so delivered into custody is issued with a summons pursuant to sections 28 to 30 of the Criminal Procedure Act 2011, the duties under section 31 of that Act are the duties of an enforcement officer and not of a constable.
 
-[Section 16(1)(a)](../1991/18-driftnet-prohibition-act-1991.md#DLM228984): omit “lay any information or” and substitute “file any”.
-
-[Section 16(1)(b)](../1991/18-driftnet-prohibition-act-1991.md#DLM228984): omit “or information is laid” and substitute “is filed”.
-
 [Section 16(2)](../1991/18-driftnet-prohibition-act-1991.md#DLM228984): omit “lay any information or” and substitute “file any”.
-
-[Section 20](../1991/18-driftnet-prohibition-act-1991.md#DLM228988): omit “information or charge has been laid” and substitute “charging document has been filed”.
-
-[Section 21(a)](../1991/18-driftnet-prohibition-act-1991.md#DLM228989): omit “lay an information or” and substitute “file a”.
 
 [Section 26(2)](../1991/18-driftnet-prohibition-act-1991.md#DLM228995): repeal.
 
@@ -9378,8 +9364,6 @@ Section 238C(1): omit “summary”.
 
 [Section 117(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314115): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
-[Section 118(5)(a)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314116): omit “Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961” and substitute “Criminal Procedure Act 2011”.
-
 [Section 120(5)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314123): insert “on conviction” after “liable”.
 
 [Section 121(2)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314124): insert “on conviction” after “liable”.
@@ -9599,8 +9583,6 @@ Section 238C(1): omit “summary”.
 
 [Section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): insert “on conviction” after “liable”.
 
-[Section 51(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): omit “Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961” and substitute “Criminal Procedure Act 2011”.
-
 [Section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal.
 
 <a id="DLM3361127"></a>
@@ -9673,18 +9655,6 @@ Section 238C(1): omit “summary”.
 [Section 203(5)(b)](../1996/88-fisheries-act-1996.md#DLM398616): repeal and substitute:
 
 > - (b) if the person so delivered into custody is issued with a summons pursuant to sections 28 and 30 of the Criminal Procedure Act 2011, the duties under section 31 of that Act must be carried out by a fishery officer and not a constable.
-
-[Section 207(4)](../1996/88-fisheries-act-1996.md#DLM398625): omit “lay any information or charge” and substitute “file any charging document”.
-
-[Section 208(1)](../1996/88-fisheries-act-1996.md#DLM398627): omit “an information or charge is laid” and substitute “a charging document is filed”.
-
-[Section 209(a)](../1996/88-fisheries-act-1996.md#DLM398629): omit “lay any information or charge” and substitute “file any charging document”.
-
-[Section 209(b)](../1996/88-fisheries-act-1996.md#DLM398629): omit “charge or information is laid” and substitute “charging document is filed”.
-
-[Section 210(1)(a)](../1996/88-fisheries-act-1996.md#DLM398630): omit “lay an information or charge” and substitute “file a charging document”.
-
-[Section 210(2)](../1996/88-fisheries-act-1996.md#DLM398630): omit “information or charge has been laid” and substitute “charging document has been filed”.
 
 [Section 213(2)](../1996/88-fisheries-act-1996.md#DLM398633): omit “lay an information or charge” and substitute “file a charging document”.
 
@@ -9821,14 +9791,6 @@ Section 62: Repeal and substitute:
 [Section 54](../1949/19-forests-act-1949.md#DLM256429): omit “summary”.
 
 [Section 61](../1949/19-forests-act-1949.md#DLM256444): omit “summary”.
-
-[Section 67S(3)](../1949/19-forests-act-1949.md#DLM256682): omit “information” and substitute “charge”.
-
-[Section 67S(4)](../1949/19-forests-act-1949.md#DLM256682): omit “an information or charge is laid” and substitute “a charging document is filed”.
-
-[Section 67S(6)](../1949/19-forests-act-1949.md#DLM256682): omit “information or charge has been laid” and substitute “charging document has been filed”.
-
-[Section 67S(7)](../1949/19-forests-act-1949.md#DLM256682): omit “lay any information or charge” and substitute “file any charging document”.
 
 [Section 67U(1) and (2)](../1949/19-forests-act-1949.md#DLM256689): omit “summary”.
 
@@ -10912,10 +10874,6 @@ Section 112A(3)(a) and (b): omit “summary”.
 
 [Section 228](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478599): omit “summary”.
 
-[Schedule 2](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478627), clause 31: omit “summary”.
-
-[Schedule 2](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478627), clause 32: omit “summary”.
-
 <a id="DLM3361202"></a>
 
 #### [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) (2003 No 116)
@@ -11772,23 +11730,7 @@ Definition of **unauthorised weapon** in [section 212](../2002/84-local-governme
 
 #### [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) (1971 No 15)
 
-[Section 18A(3)](../1971/15-marine-reserves-act-1971.md#DLM398171): omit “lay any information or charge” and substitute “file a charging document”.
-
 [Section 18A(4)](../1971/15-marine-reserves-act-1971.md#DLM398171): omit “lay an information or charge” and substitute “file a charging document”.
-
-[Section 18B(1)](../1971/15-marine-reserves-act-1971.md#DLM398173): omit “an information or charge is laid” and substitute “a charging document is filed”.
-
-[Section 18C(a)](../1971/15-marine-reserves-act-1971.md#DLM398175): omit “lay any information or charge” and substitute “file a charging document”.
-
-[Section 18C(b)](../1971/15-marine-reserves-act-1971.md#DLM398175): omit “charge or information is laid” and substitute “charging document is filed”.
-
-[Section 18D(1)(a)](../1971/15-marine-reserves-act-1971.md#DLM398177): repeal and substitute:
-
-> - (a) if a decision is made not to file a charging document, or on the withdrawal or dismissal of a charge; or
-
-.
-
-[Section 18D(2)](../1971/15-marine-reserves-act-1971.md#DLM398177): omit “any information or charge has been laid” and substitute “a charging document has been filed”.
 
 [Section 20](../1971/15-marine-reserves-act-1971.md#DLM398406): repeal and substitute:
 
@@ -12139,8 +12081,6 @@ Insert after [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285):
 
 [Section 15](../1975/116-misuse-of-drugs-act-1975.md#DLM436423): insert “on conviction” after “liable”.
 
-[Section 18A(4)](../1975/116-misuse-of-drugs-act-1975.md#DLM436435): omit “Summary Proceedings Act 1957” and substitute “Bail Act 2000, the Criminal Procedure Act 2011,”.
-
 [Section 22(4) and (5)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453): insert “on conviction” after “liable”.
 
 [Section 23(6)](../1975/116-misuse-of-drugs-act-1975.md#DLM436458): insert “on conviction” after “liable”.
@@ -12171,10 +12111,6 @@ Definition of **served** in section 31(5): omit “sections 24 to 29 of the Summ
 <a id="DLM3361287"></a>
 
 #### [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) (1978 No 65)
-
-[Section 21(2)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23657): omit “summary”.
-
-[Section 23(2)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23663): omit “summary”.
 
 [Section 43(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025): omit “section 28I of the District Courts Act 1947” and substitute “Part 3 of the Summary Proceedings Act 1957”.
 
@@ -12245,8 +12181,6 @@ Definition of **served** in section 31(5): omit “sections 24 to 29 of the Summ
 > - (a) be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
 .
-
-[Section 140(1)(a)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188934): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
 [Section 142(5)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188939): omit “For the purposes of the Summary Proceedings Act 1957, an” and substitute “An”.
 
@@ -14130,14 +14064,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 155L(1)](../2001/103-telecommunications-act-2001.md#DLM3874955): omit “summary”.
 
-<a id="DLM3361443"></a>
-
-#### [Telecommunications (Residual Provisions) Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) (1987 No 116)
-
-[Section 10E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md): omit “summary”.
-
-[Section 10H(2) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md): omit “summary”.
-
 <a id="DLM3361444"></a>
 
 #### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
@@ -14374,8 +14300,6 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 22(5)](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405226): omit “summary”.
 
-[Section 54(6)](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405267): omit “summary”.
-
 <a id="DLM3361470"></a>
 
 #### [Unsolicited Goods and Services Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) (1975 No 46)
@@ -14608,6 +14532,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 1: amended, on 1 October 2012, by [section 327](../2012/24-search-and-surveillance-act-2012.md#DLM4356919) of the Search and Surveillance Act 2012 (2012 No 24).
 - Schedule 3 Part 1: amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -16158,7 +16083,7 @@ Schedule, paragraph 2: omit “An information \[*or* charge\] has been laid” a
 
 ### 1 General
 
-This is a reprint of the Criminal Procedure Act 2011. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Procedure Act 2011. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -16200,5 +16125,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 327](../2012/24-search-and-surveillance-act-2012.md#DLM4356919)
 
 [Criminal Procedure Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md#DLM4153826) (SR 2011/413)
