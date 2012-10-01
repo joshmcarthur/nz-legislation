@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 24 December 2002
 
@@ -2197,11 +2197,11 @@ A summary of the information contained in a statement of proposal must—
 
 #### 99 Audit of information in annual report and summary
 
-(1) In addition to the information required by [Part 3](#DLM3419233) of Schedule 10, the annual report must contain the auditor's report on—
+(1) In addition to the information required by [Part 3 of Schedule 10](#DLM3419233), the annual report must contain the auditor's report on—
 
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
 - (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235)of Schedule 10; and
-- (c) the funding impact statement referred to in [clause 3](#DLM3419241)0 of Schedule 10; and
+- (c) the funding impact statement referred to in [clause 30](#DLM3419241)of Schedule 10; and
 - (d) the local authority's compliance with the requirements of [Schedule 10](#DLM3418900) that are applicable to the annual report.
 
 (2) In addition to the information required by [section 98(5)](#DLM172354), the summary required by section 98(4)(b) must contain the auditor's report on whether the summary represents, fairly and consistently, the information regarding the major matters dealt with in the annual report.
@@ -3704,54 +3704,46 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 
 #### 165 Seizure of property from private land
 
-(1) A judicial officer may issue a warrant authorising an enforcement officer to enter private property involved in the commission of an offence, and seize and impound property.
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a warrant authorising an enforcement officer to enter private property involved in the commission of an offence, and seize and impound property.
 
 (2) A warrant may be issued only if—
 
-- (a) the application for it is made in writing and on oath; and
-- (b) the judicial officer is satisfied that—
+- (a) the application for it is made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012; and
+- (b) the issuing officer is satisfied that—
   - (i) the property is materially involved in the commission of an offence; and
   - (ii) it is reasonable in the circumstances for the property to be seized; and
   - (iii) the enforcement officer has directed the person committing the offence to stop committing the offence and has advised the person that, if he or she fails to do so, the enforcement officer intends to apply for a warrant; and
   - (iv) the enforcement officer has given the person committing the offence a reasonable opportunity to stop committing the offence.
 
-(3) A warrant—
+(3) None of the following persons may act as an issuing officer under this section:
 
-- (a) may be issued subject to any terms and conditions imposed by the judicial officer issuing the warrant; and
-- (b) authorises an enforcement officer, subject to any terms and conditions imposed under paragraph (a), to—
-  - (i) use any assistance that is necessary in the circumstances; and
-  - (ii) use any force that is reasonably necessary to enter the land and seize and impound the property concerned.
+- (a) the mayor or any elected member of the local authority:
+- (b) any employee of the local authority.
 
-(4) In this section, **judicial officer** means—
+(4) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply as if a warrant issued under subsection (1) were a search warrant.
 
-- (a) a District Court Judge, duly authorised Justice of the Peace, Community Magistrate, or Registrar of a District Court; but
-- (b) does not include a Justice of the Peace who is the mayor, an elected member, or an employee, of the local authority.
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 1 October 2012, by [section 270(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2137016) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 165(2)(a): amended, on 1 October 2012, by [section 270(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137016) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 165(2)(b): amended, on 1 October 2012, by [section 270(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137016) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 165(3): replaced, on 1 October 2012, by [section 270(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137016) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 165(4): replaced, on 1 October 2012, by [section 270(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137016) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM173429"></a>
 
 #### 166 Conditions for exercise of warrant to seize property on private land
 
-(1) An enforcement officer executing a warrant issued under [section 165(1)](#DLM173427) must—
+(1) An enforcement officer executing a warrant issued under [section 165(1)](#DLM173427) must be accompanied by a constable.
 
-- (a) be accompanied by a constable; and
-- (b) when entering the land and when reasonably requested to do so afterwards, produce for inspection by any person occupying the land at the time—
-  - (i) the warrant; and
-  - (ii) evidence of the officer's identity; and
-- (c) if requested, whether at the time or later, provide a copy of the warrant within 7 days after receiving the request.
-
-(2) If no person is present and occupying the land when an enforcement officer executes the warrant, the enforcement officer must—
-
-- (a) leave a copy of the warrant—
-  - (i) affixed to a building or fixture on the land; or
-  - (ii) in a prominent place on the land; and
-- (b) on a copy of the warrant, endorse—
-  - (i) the date and time of the execution of the warrant; and
-  - (ii) the name of the enforcement officer executing the warrant; and
-  - (iii) a description of any property seized and impounded in sufficient detail to enable the property to be identified.
+(2) Subsection (1) overrides [section 165(4)](#DLM173427).
 
 <details><summary>Amendment history</summary>
 
-- Section 166(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 166(1): replaced, on 1 October 2012, by [section 271(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 166(2): replaced, on 1 October 2012, by [section 271(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -3759,7 +3751,7 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 
 #### 167 Return of property seized and impounded
 
-(1) The owner of property that has been seized and impounded under [section 164](#DLM173426) or [section 165](#DLM173427), or the person from whom the property was seized, may request the local authority concerned to return the property.
+(1) The owner of property that has been seized and impounded under [section 164](#DLM173426), or the person from whom the property was seized, may request the local authority concerned to return the property.
 
 (2) The local authority must return the property if—
 
@@ -3773,11 +3765,17 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 - (a) confirm the local authority's decision; or
 - (b) order that the property be returned.
 
+<details><summary>Amendment history</summary>
+
+- Section 167(1): amended, on 1 October 2012, by [section 271(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 <a id="DLM173431"></a>
 
 #### 168 Power to dispose of property seized and impounded
 
-(1) A local authority may dispose of property that has not been returned within 6 months after it was seized and impounded.
+(1) A local authority may dispose of property seized and impounded under [section 164](#DLM173426) that has not been returned within 6 months after it was seized and impounded.
 
 (2) A local authority must not dispose of property before giving the owner of the property and the person it was seized from not less than 14 working days' notice of the authority's intention to do so.
 
@@ -3788,6 +3786,12 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 - (a) first, the costs incurred in seizing, impounding, transporting, and storing the property:
 - (b) second, the costs of disposing of the property:
 - (c) third, any surplus to the owner of the property or the person from whom it was seized.
+
+<details><summary>Amendment history</summary>
+
+- Section 168(1): amended, on 1 October 2012, by [section 271(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Powers of arrest, search, and seizure in relation to liquor
 
@@ -3872,17 +3876,9 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 
 (1) For the purpose of doing anything that the local authority is empowered to do under this Act or any other Act, a local authority may enter any land or building other than a dwellinghouse.
 
-(2) If a local authority exercises the power under subsection (1) to enter occupied land or occupied buildings, it must give reasonable notice of its intention to enter—
+(2) *\[Repealed\]*
 
-- (a) to the occupier, which notice must be given not less than 24 hours in advance; and
-- (b) to the owner, if the occupier is not also the owner,—
-  - (i) as early as reasonably practicable before entry; or
-  - (ii) as soon as reasonably practicable after entry has been made.
-
-(3) In determining how to exercise the power of entry under subsection (2) and what notice is reasonable in the circumstances, the local authority must have regard to—
-
-- (a) the interests and convenience of persons who may be affected; and
-- (b) the requirements of any business utilising the land or buildings.
+(3) *\[Repealed\]*
 
 (4) If a local authority exercises the power under subsection (1) to enter unoccupied land or unoccupied buildings, the local authority must notify the owner—
 
@@ -3890,6 +3886,13 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 - (b) as early as reasonably practicable, whether before or after entry has been made.
 
 (5) This section does not limit [section 172](#DLM173447) or [section 173](#DLM173448).
+
+<details><summary>Amendment history</summary>
+
+- Section 171(2): repealed, on 1 October 2012, by [section 271(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 171(3): repealed, on 1 October 2012, by [section 271(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM173447"></a>
 
@@ -3901,17 +3904,19 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 
 (3) The power in subsection (1) to enter a dwellinghouse must not be exercised unless—
 
-- (a) the entry is authorised by a warrant given by a District Court Judge on written application on oath; and
+- (a) the entry is authorised by a warrant given by an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act; and
 - (b) when exercising the power, the enforcement officer is accompanied by a constable.
 
-(4) Before exercising the power in subsection (1), the officer must produce evidence of his or her identity and authority to exercise the power,—
+(4) Subject to subsections (3)(b) and (5), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
-- (a) if practicable, on first entering the land or premises; and
-- (b) whenever subsequently reasonably requested to do so.
+(5) Despite subsection (4), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
 <details><summary>Amendment history</summary>
 
+- Section 172(3)(a): amended, on 1 October 2012, by [section 271(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 172(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 172(4): replaced, on 1 October 2012, by [section 271(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 172(5): inserted, on 1 October 2012, by [section 271(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -3927,9 +3932,15 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
   - (iii) damage to the environment; or
 - (b) there is danger to any works or adjoining property.
 
-(2) If a local authority exercises the power in subsection (1), it must, as soon as practicable after doing so, inform the occupier and, if the occupier is not the owner, the owner of the land or building.
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 1974 No 66 [s 708A(3)](../1974/66-local-government-act-1974.md#DLM425087)
+
+<details><summary>Amendment history</summary>
+
+- Section 173(2): replaced, on 1 October 2012, by [section 271(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM173449"></a>
 
@@ -15614,11 +15625,88 @@ This Act amends the Building Act 2004.
 - (c) the Department of Conservation:
 - (d) any employee or agent of the Department of Conservation.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4845914"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4845915"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4845918"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4845919"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4845920"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4845921"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4845923"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -15658,6 +15746,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 270](../2012/24-search-and-surveillance-act-2012.md#DLM2137016), [271](../2012/24-search-and-surveillance-act-2012.md#DLM2137017)
 
 Building Amendment Act 2012 (2012 No 23): [section 91](../2012/23-building-amendment-act-2012.md#DLM4330820)
 
