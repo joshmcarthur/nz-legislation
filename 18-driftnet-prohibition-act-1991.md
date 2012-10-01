@@ -9,9 +9,9 @@ assent: "1991-04-14"
 
 # Driftnet Prohibition Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/18-driftnet-prohibition-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/18-driftnet-prohibition-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/18-driftnet-prohibition-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/18/en/2000-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/18-driftnet-prohibition-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/18-driftnet-prohibition-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/18-driftnet-prohibition-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/18/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2000
+**Version as at:** 1 October 2012
 
 **Assent:** 14 April 1991
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Fisheries.
+This Act is administered by the Ministry of Primary Industries.
 
 An Act to prohibit driftnet fishing activities and to implement the Convention for the Prohibition of Fishing with Long Driftnets in the South Pacific
 
@@ -233,7 +233,15 @@ unless the direction is withdrawn by the Director-General under subsection (3)(c
 
 (3) Nothing in subsection (1)(b)(iv) or subsection (2)(b) requires a person to answer any question where to do so would tend to incriminate that person.
 
+(3A) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
+
 (4) An enforcement officer may, for the purpose of exercising any power under this section to take copies of any record or document, take possession of and remove from the place where it is kept, for such period of time as is reasonable in the circumstances, any such record or document.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3A): inserted, on 1 October 2012, by [section 235](../2012/24-search-and-surveillance-act-2012.md#DLM2136965) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM228982"></a>
 
@@ -255,45 +263,43 @@ the enforcement officer may arrest that person.
 
 #### 15 Powers of seizure
 
-An enforcement officer may seize—
+(1) An enforcement officer may seize—
 
 - (a) any fish or marine life that the officer believes on reasonable grounds is being taken or has been taken, transported, transhipped, landed, or processed in contravention of this Act:
 - (b) any vessel, vehicle, fishing gear, implement, appliance, material, container, goods, or equipment that the officer believes on reasonable grounds is being or has been or is intended to be used in the commission of an offence against any of [sections 4 to 10](#DLM228971):
 - (c) any goods that the officer believes on reasonable grounds have been acquired or are to be supplied in contravention of [section 11](#DLM228978).
 
+(2) Subject to [section 18](#DLM228986), [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply in respect of any property seized under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): inserted, on 1 October 2012, by [section 236](../2012/24-search-and-surveillance-act-2012.md#DLM4356300) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 <a id="DLM228984"></a>
 
 #### 16 Custody of property seized
 
-(1) All property seized pursuant to [section 15](#DLM228983), including the proceeds from the sale of any such property pursuant to [section 18](#DLM228986), shall be held in the custody of the Crown until—
+<details><summary>Amendment history</summary>
 
-- (a) a decision is made not to lay any information or charge in respect of the alleged offence for which the property was seized; or
-- (b) where such a charge or information is laid, upon the completion of proceedings in respect of the alleged offence for which the property was seized, or such sooner time as the court may determine.
+- Section 16: repealed, on 1 October 2012, by [section 237](../2012/24-search-and-surveillance-act-2012.md#DLM4356301) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) The decision whether or not to lay any information or charge in respect of an alleged offence for which any property is seized pursuant to [section 15](#DLM228983) shall be made as soon as reasonably practicable after the property is seized.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM228985"></a>
 
 #### 17 Release of property by Director-General
 
-(1) The Director-General may, at any time until the completion of proceedings in respect of the alleged offence for which the property was seized pursuant to [section 15](#DLM228983), on application by—
+<details><summary>Amendment history</summary>
 
-- (a) the person from whom the property was seized; or
-- (b) the owner or person entitled to the possession of the property seized,—
+- Section 17: repealed, on 1 October 2012, by [section 237](../2012/24-search-and-surveillance-act-2012.md#DLM4356301) of the Search and Surveillance Act 2012 (2012 No 24).
 
-release the property to any such person under bond in such sum and under such sureties and conditions (if any) as the Director-General may specify.
+</details>
 
-(2) Where any person to whom property is released under subsection (1) fails to comply with the conditions of any bond or with any condition specified by the Director-General,—
-
-- (a) the property may be reseized at any time at the direction of the Director-General; and
-- (b) the provisions of [sections 16 to 21](#DLM228984) shall thereupon apply to the property as if it had been seized pursuant to [section 15](#DLM228983); and
-- (c) the Director-General may, in the case of failure to comply with the conditions of any bond, apply to a court presided over by a District Court Judge for an order for estreat of the bond.
-
-(3) Where the Director-General applies for an order for estreat of bond the Registrar shall fix a time and place for the hearing of the application, and shall, not less than 7 days before the time fixed, cause to be served on every person bound by the bond a notice of the time and place so fixed.
-
-(4) If on the hearing of any such application it is proved to the satisfaction of the court that any condition of the bond has not been kept, the court may make an order to estreat the bond to such an amount as it thinks fit to any person bound thereby on whom notice is proved to have been served in accordance with this subsection.
-
-(5) Any penalty payable under subsection (4) shall be recoverable as if it were a fine.
+*\[Repealed\]*
 
 <a id="DLM228986"></a>
 
@@ -307,35 +313,49 @@ release the property to any such person under bond in such sum and under such su
 
 #### 19 Disposal of property where ownership cannot be ascertained
 
-Where the ownership of any property cannot at the time of seizure be ascertained, the property seized shall be forfeit to the Crown and shall be disposed of as directed by the Director-General after 90 days from the date of seizure if, within that time, it has not been possible to establish the ownership of the property.
+<details><summary>Amendment history</summary>
+
+- Section 19: repealed, on 1 October 2012, by [section 237](../2012/24-search-and-surveillance-act-2012.md#DLM4356301) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM228988"></a>
 
 #### 20 Release of property by court
 
-Where any information or charge has been laid in respect of the alleged offence for which property was seized pursuant to [section 15](#DLM228983), and that property remains in the custody of the Crown, the court may at any time, on application by—
+<details><summary>Amendment history</summary>
 
-- (a) the person from whom the property was seized; or
-- (b) the owner or person entitled to the possession of the property seized,—
+- Section 20: repealed, on 1 October 2012, by [section 237](../2012/24-search-and-surveillance-act-2012.md#DLM4356301) of the Search and Surveillance Act 2012 (2012 No 24).
 
-release the property to any such person, and any such release may be subject to such sureties and conditions as the court may specify.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM228989"></a>
 
 #### 21 Final release of seized property
 
-Any property that has been seized under [section 15](#DLM228983) (including the proceeds from the sale of any property pursuant to [section 18](#DLM228986)) shall,—
+<details><summary>Amendment history</summary>
 
-- (a) on a decision being made not to lay an information or charge; or
-- (b) on the acquittal of the person charged with the offence for which the property is subject to forfeiture,—
+- Section 21: repealed, on 1 October 2012, by [section 237](../2012/24-search-and-surveillance-act-2012.md#DLM4356301) of the Search and Surveillance Act 2012 (2012 No 24).
 
-forthwith be released from the custody of the Crown.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM228990"></a>
 
 #### 22 Persons assisting enforcement officer
 
-An enforcement officer exercising any of the powers conferred on the officer by this Act may call upon any constable or upon any person in the vicinity for assistance, and every person so called upon is authorised to render such assistance.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 1 October 2012, by [section 237](../2012/24-search-and-surveillance-act-2012.md#DLM4356301) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM228991"></a>
 
@@ -349,10 +369,13 @@ An enforcement officer exercising any of the powers conferred on the officer by 
 
 #### 24 Enforcement officer to produce evidence of authority to act
 
-Every enforcement officer exercising any power conferred by [section 13](#DLM228981) or [section 14](#DLM228982) or [section 15](#DLM228983) shall, at the time of exercising that power, and thereafter on reasonable request, produce—
+<details><summary>Amendment history</summary>
 
-- (a) evidence that that person is an enforcement officer; and
-- (b) evidence of that person's identity.
+- Section 24: repealed, on 1 October 2012, by [section 238](../2012/24-search-and-surveillance-act-2012.md#DLM2136969) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 ### Proceedings for offences, etc
 
@@ -493,11 +516,88 @@ The following regulations are hereby revoked:
 - (a) the Exclusive Economic Zone (Driftnet) Regulations 1989 (SR 1989/197):
 - (b) the Fisheries (Driftnet) Regulations 1989 (SR 1989/198).
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4842538"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4842539"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4842542"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4842543"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4842544"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4842545"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4842547"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Driftnet Prohibition Act 1991. The reprint incorporates all the amendments to the Act as at 15 November 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Driftnet Prohibition Act 1991. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -538,8 +638,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Search and Surveillance Act 2012 (2012 No 24): [sections 235–238](../2012/24-search-and-surveillance-act-2012.md#DLM2136965)
+
 [Driftnet Prohibition Amendment Act 2000](../2000/60-driftnet-prohibition-amendment-act-2000.md#DLM76221) (2000 No 60)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
-Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)(a)
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
