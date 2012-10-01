@@ -10,9 +10,9 @@ gazetted: "2004-04-01"
 
 # International Criminal Court Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/80/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/80/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Silvia Cartwright, Governor-General
 
@@ -693,82 +693,25 @@ DATED at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 ### ICC 13 Warrant for search and seizure
 
-[Section 103](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64904), International Crimes and International Criminal Court Act 2000
-
-\***To** every constable
-
-\***To** \[*insert class of constables*\]
-
-\***To** \[*full name*\], constable
-
-\*On \[*date*\], the International Criminal Court made a request under the Rome Statute of the International Criminal Court for search and seizure.
-
-I am satisfied on application in writing made on oath by \[*full name*\], a constable authorised by the Attorney-General under [section 101(3)](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64902) of the International Crimes and International Criminal Court Act 2000 to make that application, that there are reasonable grounds for believing that there is \*in \*on \[*describe place or thing to be searched under the warrant*\]:
-
-- (\*(a) any thing on or in respect of which the international crime of \[*specify crime(s)*\] has been or is suspected of having been committed, namely:
-
-  \[*describe the thing to be searched for*\]
-
-- (\*(b) any thing that may be evidence as to the commission of the international crime of \[*specify crime(s)*\].
-
-**I authorise you**—
-
-- (a) to enter and search \[*describe place or thing to be searched*\] at any time by day or night from the date of this warrant until \[*specify duration of warrant*\]; and
-- (b) to use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (c) to use such force as is reasonable in the circumstances for the purpose of effecting entry, and for breaking open any thing in or on the place searched; and
-- (d) to search for and seize the \*thing \*evidence described in this warrant.
-
-\*This warrant is subject to the following special conditions:
-
-\[*insert any special conditions.*\]
-
-When executing this warrant you are required to comply with [section 106](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64907) of the International Crimes and International Criminal Court Act 2000.
-
-If you seize any article or thing pursuant to this warrant, you are required to comply with [section 107](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64908) of the International Crimes and International Criminal Court Act 2000.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-DATED at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
-
-\_\_\_\_ <br>District Court Judge
-
 <details><summary>Amendment history</summary>
 
-- Schedule form ICC 13: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form ICC 13: revoked, on 1 October 2012, by [regulation 4](../2012/238-international-criminal-court-amendment-regulations-2012.md#DLM4686541) of the International Criminal Court Amendment Regulations 2012 (SR 2012/238).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM252091"></a>
 
 ### ICC 14 Notice of execution of search warrant
 
-[Section 107](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64908), International Crimes and International Criminal Court Act 2000
-
-**To** \[*name of owner or occupier of place or thing searched*\], \[*address*\]
-
-\***and**
-
-**To** \[*details of any other person whom the constable has reason to believe may have an interest in the thing seized*\].
-
-On  \_\_\_\_  the  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ , at  \_\_\_\_  am/pm, a warrant issued under [section 102](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64903) of the International Crimes and International Criminal Court Act 2000 was executed at \[*address searched*\] by \[*identity of constable who executed the warrant*\].
-
-The following things were seized under the warrant: \[*list thing(s) seized*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-DATED at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
-
-\_\_\_\_ <br>\[*Constable who executed warrant*\]
-
 <details><summary>Amendment history</summary>
 
-- Schedule form ICC 14: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form ICC 14: revoked, on 1 October 2012, by [regulation 4](../2012/238-international-criminal-court-amendment-regulations-2012.md#DLM4686541) of the International Criminal Court Amendment Regulations 2012 (SR 2012/238).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM252093"></a>
 
@@ -886,9 +829,9 @@ Date of notification in *Gazette*: 1 April 2004.
 
 ### 1 General
 
-This is a reprint of the International Criminal Court Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International Criminal Court Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -898,7 +841,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -926,6 +869,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[International Criminal Court Amendment Regulations 2012](../2012/238-international-criminal-court-amendment-regulations-2012.md#DLM4686534) (SR 2012/238)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
