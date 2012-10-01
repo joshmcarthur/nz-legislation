@@ -9,11 +9,19 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2012
 
 **Assent:** 25 September 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -78,7 +86,7 @@ This Act binds the Crown.
 
 **infringement offence** means an offence prescribed as an infringement offence under [section 59(a)](#DLM1154636)
 
-**judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a member of the police)
+**judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable)
 
 **levy** means the levy imposed by [section 26](#DLM1154593)
 
@@ -166,6 +174,12 @@ This Act binds the Crown.
 
 - (a) **benefits** expected from implementing regulations, or from reduction, reuse, recycling, recovery, or treatment of a product, include both monetary and non-monetary benefits:
 - (b) **costs** expected from implementing regulations include both monetary and non-monetary costs.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **judicial officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM1166800"></a>
 
@@ -1150,13 +1164,20 @@ The Governor-General may, by Order in Council, make regulations for the followin
 
 - (a) a person who intentionally prevents an enforcement officer or auditor from carrying out his or her statutory functions or duties; or
 - (b) a person who—
-  - (i) refuses to give information when required to do so by an enforcement officer acting under [section 78](#DLM1154665) or an enforcement officer or auditor acting under [section 79](#DLM1154666); or
-  - (ii) intentionally supplies false or misleading information to an enforcement officer acting under section 78 or an enforcement officer or an auditor acting under section 79; or
+  - (i) refuses to give information when required to do so by an enforcement officer or auditor acting under [section 79](#DLM1154666); or
+  - (ii) intentionally supplies false or misleading information to an enforcement officer or an auditor acting under [section 79](#DLM1154666); or
 - (c) a person who incites any other person to do an act referred to in paragraph (a) or (b).
 
 (4) A territorial authority convicted of an offence under subsection (2) is liable, in addition to the penalty for the offence, for any reasonable costs incurred by the Medical Officer of Health in collecting and disposing of the waste to which the offence relates.
 
 (5) Costs under subsection (4) must be assessed by the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3)(b)(i): amended, on 1 October 2012, by [section 306(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 65(3)(b)(ii): amended, on 1 October 2012, by [section 306(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1154646"></a>
 
@@ -1337,20 +1358,25 @@ A territorial authority may retain the infringement fees received by it for any 
 
 #### 77 Exercise of powers
 
-(1) An enforcement officer may exercise the powers under this Act, in accordance with his or her warrant, only for the purposes for which he or she was appointed.
+<details><summary>Amendment history</summary>
 
-(2) An enforcement officer exercising a power under this Act must have with him or her, and must produce if required to do so, his or her warrant and evidence of his or her identity.
+- Section 77: repealed, on 1 October 2012, by [section 306(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(3) An enforcement officer exercising the power of entry under [section 79(1)(a)](#DLM1154666) must produce his or her warrant and evidence of identity to the occupier of the land, building, or place concerned,—
+</details>
 
-- (a) if practicable, on first entering the land, building, or place; and
-- (b) whenever subsequently reasonably required to do so by the occupier.
+*\[Repealed\]*
 
 <a id="DLM1154665"></a>
 
 #### 78 Power to require certain information
 
-An enforcement officer may require a person to give his or her full name and residential address, if the officer believes on reasonable grounds that the person is committing or has committed an offence against this Act or a bylaw made under [section 56](#DLM1154633).
+<details><summary>Amendment history</summary>
+
+- Section 78: repealed, on 1 October 2012, by [section 306(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1154666"></a>
 
@@ -1364,7 +1390,15 @@ An enforcement officer may require a person to give his or her full name and res
 
 (2) Before exercising the power in subsection (1)(a), the officer must, if practicable, give reasonable notice to the occupier of the land, building, or place of the intention to exercise the power, unless the giving of notice would defeat the purpose of the entry.
 
+(2A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
 (3) This section is subject to [section 80](#DLM1154667).
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2A): inserted, on 1 October 2012, by [section 306(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1154667"></a>
 
@@ -1375,16 +1409,18 @@ An enforcement officer may require a person to give his or her full name and res
 - (a) except with the consent of the occupier of the dwellinghouse or marae; or
 - (b) unless—
   - (i) authorised to do so by a warrant issued under subsection (2); and
-  - (ii) when exercising the power, the enforcement officer is accompanied by a member of the police.
+  - (ii) when exercising the power, the enforcement officer is accompanied by a constable.
 
-(2) A judicial officer may, on the written application of an enforcement officer made on oath, issue a warrant authorising the enforcement officer to enter the dwellinghouse or marae specified in the application.
+(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on the application of an enforcement officer made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a warrant authorising the enforcement officer to enter the dwellinghouse or marae specified in the application.
 
-(3) The judicial officer may issue a warrant under subsection (2)—
+(3) The issuing officer may issue a warrant under subsection (2)—
 
 - (a) only if he or she is satisfied that—
   - (i) the proposed entry is necessary for the purposes of [section 79(1)(a)](#DLM1154666); and
-  - (ii) the enforcement officer has taken all reasonable steps to obtain the consent of the occupier to the proposed entry; and
-- (b) subject to any conditions that he or she thinks fit.
+  - (ii) the enforcement officer has taken all reasonable steps to obtain the consent of the occupier to the proposed entry.
+- (b) *\[Repealed\]*
+
+(3A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply as if a warrant issued under subsection (2) were a search warrant.
 
 (4) In this section,—
 
@@ -1397,6 +1433,17 @@ An enforcement officer may require a person to give his or her full name and res
 
 - (a) the buildings associated with a marae, for example, the wharenui (meeting house), the wharekai (dining room), and ablution blocks; and
 - (b) the land on which the buildings are situated.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 80(2): replaced, on 1 October 2012, by [section 306(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 80(3): amended, on 1 October 2012, by [section 306(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 80(3)(a)(ii): amended, on 1 October 2012, by [section 306(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 80(3)(b): repealed, on 1 October 2012, by [section 306(7)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 80(3A): inserted, on 1 October 2012, by [section 306(8)](../2012/24-search-and-surveillance-act-2012.md#DLM4356909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1154672"></a>
 
@@ -1435,12 +1482,12 @@ An enforcement officer may require a person to give his or her full name and res
 
 #### 82 Seizure of property from private land
 
-(1) A judicial officer may issue a warrant authorising an enforcement officer to enter private land and seize and impound property materially involved in the commission of an offence.
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a warrant authorising an enforcement officer to enter private land and seize and impound property materially involved in the commission of an offence.
 
 (2) A warrant may be issued only if—
 
-- (a) the application for it is made in writing and on oath; and
-- (b) the judicial officer is satisfied that—
+- (a) the application for it is made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012; and
+- (b) the issuing officer is satisfied that—
   - (i) the property is materially involved in the commission of an offence; and
   - (ii) it is reasonable in the circumstances for the property to be seized; and
   - (iii) the enforcement officer has—
@@ -1448,40 +1495,37 @@ An enforcement officer may require a person to give his or her full name and res
     - (B) advised the person that, if he or she fails to do so, the officer intends to apply for a warrant; and
     - (C) given the person committing the offence a reasonable opportunity to stop committing the offence.
 
-(3) A warrant—
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply as if a warrant issued under subsection (1) were a search warrant.
 
-- (a) may be issued subject to any terms and conditions imposed by the judicial officer issuing the warrant; and
-- (b) authorises an enforcement officer, subject to any terms and conditions imposed under paragraph (a), to—
-  - (i) use any assistance that is necessary in the circumstances; and
-  - (ii) use any force that is reasonably necessary to enter the land and seize and impound the property concerned.
+(4) An enforcement officer executing a warrant issued under this section must be accompanied by a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 82(1): amended, on 1 October 2012, by [section 307(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(2)(a): amended, on 1 October 2012, by [section 307(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(2)(b): amended, on 1 October 2012, by [section 307(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(3): replaced, on 1 October 2012, by [section 307(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(4): inserted, on 1 October 2012, by [section 307(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1154674"></a>
 
 #### 83 Conditions for exercise of warrant to seize property on private land
 
-(1) An enforcement officer executing a warrant issued under [section 80](#DLM1154667) must—
+<details><summary>Amendment history</summary>
 
-- (a) be accompanied by a member of the police; and
-- (b) when entering the land and when reasonably requested to do so afterwards, produce for inspection by any person occupying the land at the time—
-  - (i) the warrant; and
-  - (ii) evidence of the officer's identity; and
-- (c) if requested, whether at the time or later, provide a copy of the warrant within 7 days after receiving the request.
+- Section 83: repealed, on 1 October 2012, by [section 307(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) If no person is present and occupying the land when an enforcement officer executes the warrant, the enforcement officer must—
+</details>
 
-- (a) leave a copy of the warrant—
-  - (i) affixed to a building or fixture on the land; or
-  - (ii) in a prominent place on the land; and
-- (b) on a copy of the warrant, endorse—
-  - (i) the date and time of the execution of the warrant; and
-  - (ii) the name of the enforcement officer executing the warrant; and
-  - (iii) a description of any property seized and impounded in sufficient detail to enable the property to be identified.
+*\[Repealed\]*
 
 <a id="DLM1154675"></a>
 
 #### 84 Return of property seized and impounded
 
-(1) The owner of property that has been seized and impounded under [section 81](#DLM1154672) or [82](#DLM1154673), or the person from whom the property was seized, may request the Secretary or the territorial authority concerned, as the case may be, to return the property.
+(1) The owner of property that has been seized and impounded under [section 81](#DLM1154672), or the person from whom the property was seized, may request the Secretary or the territorial authority concerned, as the case may be, to return the property.
 
 (2) The Secretary or the territorial authority must return the property if—
 
@@ -1495,11 +1539,17 @@ An enforcement officer may require a person to give his or her full name and res
 - (a) confirm the Secretary's or the territorial authority's decision; or
 - (b) order that the property be returned.
 
+<details><summary>Amendment history</summary>
+
+- Section 84(1): amended, on 1 October 2012, by [section 307(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 <a id="DLM1154676"></a>
 
-#### 85 Power to dispose of property seized and impounded
+#### 85 Power to dispose of property seized and impounded under section 81
 
-(1) The Secretary or a territorial authority, as the case may be, may dispose of property that has not been returned within 6 months after it was seized and impounded.
+(1) The Secretary or a territorial authority, as the case may be, may dispose of property seized or impounded under [section 81](#DLM1154672) that has not been returned within 6 months after it was seized and impounded.
 
 (2) The Secretary or the territorial authority must not dispose of property before giving the owner of the property and the person it was seized from not less than 14 working days' notice of his, her, or its intention to do so.
 
@@ -1510,6 +1560,13 @@ An enforcement officer may require a person to give his or her full name and res
 - (a) first, the costs incurred in seizing, impounding, transporting, and storing the property:
 - (b) secondly, the costs of disposing of the property:
 - (c) thirdly, any surplus to the owner of the property or the person from whom it was seized.
+
+<details><summary>Amendment history</summary>
+
+- Section 85 heading: amended, on 1 October 2012, by [section 307(7)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 85(1): amended, on 1 October 2012, by [section 307(8)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1154677"></a>
 
@@ -1732,24 +1789,128 @@ The Board may regulate its own proceedings, subject to the provisions of this Pa
 
 (2) For the purposes of this Act, the process must be treated as complying with [section 93](#DLM1154688).
 
-**Legislative history**
+**Search and Surveillance Act 2012**
 
-2006-05-04 Introduction (Bill 43–1)
+2012-04-05
 
-2006-06-14 First reading and referral to Local Government and Environment Committee
+see section 2
 
-2008-04-07 Reported from Local Government and Environment Committee (Bill 43–2)
+<a id="DLM4848659"></a>
 
-2008-06-18 Second Reading
+#### 1 Title
 
-2008-07-30 Committee of the whole House
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
 
-2008-08-27 Committee of the whole House
+<a id="DLM4848660"></a>
 
-2008-09-10 Reported from committee of the whole House (Bill 43–3)
+#### 2 Commencement
 
-2008-09-11 Third reading
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
 
-2008-09-25 Royal assent
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
 
-This Act is administered by the Ministry for the Environment.
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4848663"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4848664"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4848665"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4848666"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4848668"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Waste Minimisation Act 2008. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 306](../2012/24-search-and-surveillance-act-2012.md#DLM4356909), [307](../2012/24-search-and-surveillance-act-2012.md#DLM4356910)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349)
