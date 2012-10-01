@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 21 April 2009
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Criminal Proceeds (Recovery) Act 2009 is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1050,9 +1050,15 @@ An application for a profit forfeiture order must—
 
 (2) Without limiting the generality of subsection (1)(b), if a Court makes a civil forfeiture order against any property the title to which is passed by registration on a register maintained under any New Zealand enactment, the Court may direct an officer of the Court to do anything reasonably necessary to obtain possession of any document required to effect the transfer of the property and for that purpose may, by warrant, authorise an officer to enter and search any place or thing and seize any document.
 
-(3) [Sections 115 to 122](#DLM1451313), so far as applicable and with all necessary modifications, apply in relation to a warrant issued under subsection (2) as if it were a warrant issued under [section 101](#DLM1451289) to a member of the police.
+(3) [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860)), so far as applicable and with all necessary modifications, applies in relation to a warrant issued under subsection (2) as if it were a warrant issued under [section 101](#DLM1451289) to a member of the police.
 
 1991 No 120[s 15(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(3): amended, on 1 October 2012, by [section 214(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4355908) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451197"></a>
 
@@ -1191,9 +1197,15 @@ A High Court that grants relief from a civil forfeiture order under [section 66 
 
 (2) Without limiting the generality of subsection (1)(b), if a court makes an instrument forfeiture order against any property the title to which is passed by registration on a register maintained under any New Zealand enactment, the court may direct an officer of the court to do anything reasonably necessary to obtain possession of any document required to effect the transfer of the property and for that purpose may, by warrant, authorise an officer to enter and search any place or thing and seize any document.
 
-(3) [Sections 115 to 122](#DLM1451313), so far as applicable and with all necessary modifications, apply in relation to a warrant issued under subsection (2) as if it were a warrant issued under [section 101](#DLM1451289) to a member of the police.
+(3) [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860)), so far as applicable and with all necessary modifications, applies in relation to a warrant issued under subsection (2) as if it were a warrant issued under [section 101](#DLM1451289) to a member of the police.
 
 1991 No 120 [s 15(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(3): amended, on 1 October 2012, by [section 214(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4355908) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451212"></a>
 
@@ -1743,7 +1755,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 101 Police may obtain warrant to search for and seize evidence and property
 
-(1) Any Judge may issue a warrant to search any place or thing, if the Judge is satisfied, on an application in writing made on oath, that there are reasonable grounds for believing that property or evidence of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force.
+(1) Any Judge may issue a warrant to search any place or thing, if the Judge is satisfied, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, that there are reasonable grounds for believing that property or evidence of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force.
 
 (2) The property or evidence in respect of which a search warrant may be issued under subsection (1) is—
 
@@ -1761,13 +1773,19 @@ In this subpart, unless the context otherwise requires,—
 
 1991 No 120 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 101(1): amended, on 1 October 2012, by [section 215(1)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 ### Commissioner's powers
 
 <a id="DLM1451292"></a>
 
 #### 102 Commissioner may obtain warrant to search for and seize evidence and property
 
-(1) Any Judge may issue a warrant to search any place or thing if, on an application in writing made on oath, the Judge is satisfied that there are reasonable grounds for believing property or evidence of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force.
+(1) Any Judge may issue a warrant to search any place or thing if, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, the Judge is satisfied that there are reasonable grounds for believing property or evidence of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force.
 
 (2) The property or evidence in respect of which a warrant may be issued under subsection (1) is—
 
@@ -1783,6 +1801,12 @@ In this subpart, unless the context otherwise requires,—
 - (c) whether or not the Commissioner has exercised any power under [section 105](#DLM1451299) or [107](#DLM1451302).
 
 (4) A warrant may not be issued under subsection (1) in respect of any evidence or property solely because it is believed to relate to, or be, an instrument of crime.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): amended, on 1 October 2012, by [section 215(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451293"></a>
 
@@ -1800,13 +1824,25 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 (1) The Commissioner may apply to a Judge for a production order under [section 105](#DLM1451299) if the Commissioner has reason to believe that a person has possession or control of documents that are relevant to an investigation by the Commissioner under this Act or to any proceedings under this Act.
 
-(2) Every application under this section must be made in writing and on oath, and must contain the following particulars:
+(2) Every application under this section must be made in the manner provided in relation to a search warrant in [sections 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) and [100](../2012/24-search-and-surveillance-act-2012.md#DLM2136791) of the Search and Surveillance Act 2012, and must contain the following particulars:
 
 - (a) the grounds on which the application is made:
 - (b) a description of the document or documents production of which is sought:
 - (c) a description of the property or other thing or type of property or other thing to which the document or documents are believed to relate.
 
+(3) Every person commits an offence who makes an application for a production order that contains any assertion or other statement known by the person to be false.
+
+(4) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 1 year.
+
 1991 No 120 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): amended, on 1 October 2012, by [section 215(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 104(3): inserted, on 1 October 2012, by [section 215(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 104(4): inserted, on 1 October 2012, by [section 215(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451299"></a>
 
@@ -1862,11 +1898,23 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 - (b) to supply any information with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
 - (c) to produce for inspection any documents that the Commissioner has reason to believe are in the person's possession or control or may be relevant to the investigation or to any proceedings under this Act.
 
-(2) Every application under this section must be made in writing and on oath, and must contain the following particulars:
+(2) Every application under this section must be made in the manner provided in relation to a search warrant in [sections 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) and [100](../2012/24-search-and-surveillance-act-2012.md#DLM2136791) of the Search and Surveillance Act 2012, and must contain the following particulars:
 
 - (a) the grounds on which the application is made:
 - (b) a description of the information that is sought:
 - (c) a description of the document or documents production of which is sought.
+
+(3) Every person commits an offence who makes an application for an examination order that contains any assertion or other statement known by the person to be false.
+
+(4) Every person who commits an offence against subsection (3) is liable on conviction to imprisonment for a term not exceeding 1 year.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): amended, on 1 October 2012, by [section 215(5)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 106(3): inserted, on 1 October 2012, by [section 215(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 106(4): inserted, on 1 October 2012, by [section 215(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Examination order
 
@@ -1924,9 +1972,9 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 #### 108 Power to obtain search warrant for non-compliance with production order or examination order
 
-(1) The Commissioner may, on application in writing made on oath, apply to any Judge for a warrant to search any thing or place specified in the application.
+(1) The Commissioner may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, apply to any Judge for a warrant to search any thing or place specified in the application.
 
-(2) Any Judge may issue a warrant in the prescribed form if the Judge is satisfied—
+(2) Any Judge may issue a warrant if the Judge is satisfied—
 
 - (a) that there are reasonable grounds for believing that—
   - (i) a person has failed to produce all of the documents specified in a production order made under [section 105](#DLM1451299) or an examination order made under [section 107](#DLM1451302); or
@@ -1938,6 +1986,13 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
   - (ii) if paragraph (a)(iv) applies, any document or information that could have been sought under [section 105](#DLM1451299) or [107](#DLM1451302).
 
 1990 No 51 [s 6](../1990/51-serious-fraud-office-act-1990.md#DLM211430)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(1): amended, on 1 October 2012, by [section 215(7)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 108(2): amended, on 1 October 2012, by [section 215(8)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451305"></a>
 
@@ -1957,7 +2012,7 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 
 #### 110 Official Assignee may apply for warrant to search for and seize property
 
-(1) Any Judge may issue a warrant to search any place or thing if, on an application in writing made on oath, the Judge is satisfied—
+(1) Any Judge may issue a warrant to search any place or thing if, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, the Judge is satisfied—
 
 - (a) that there are reasonable grounds for believing that property of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force; and
 - (b) in the case of property referred to in subsection (2)(a), that the Official Assignee has complied with subsection (4).
@@ -1979,6 +2034,12 @@ If any property is seized pursuant to a warrant issued under [section 101](#DLM1
 - (b) the Official Assignee has reasonable grounds to believe that any property of that kind is at risk of damage, alteration, removal, or being treated in any other way to diminish its value.
 
 1991 No 120 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1): amended, on 1 October 2012, by [section 215(9)](../2012/24-search-and-surveillance-act-2012.md#DLM4355909) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451308"></a>
 
@@ -2018,174 +2079,113 @@ If property is seized pursuant to a warrant issued under [section 110](#DLM14513
 
 <a id="DLM1451312"></a>
 
-#### 114 Application of sections 115 to 122
+#### 114 Application of Part 4 of Search and Surveillance Act 2012
 
-The provisions of [sections 115 to 122](#DLM1451313) apply in respect of every search warrant applied for, or issued, under this Act.
+(1) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860)) apply in respect of every search warrant applied for, or issued, under this Act.
+
+(2) The provisions of [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of that Act apply to evidence seized under [sections 101(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136792), and [102(2)(b) and (c)](../2012/24-search-and-surveillance-act-2012.md#DLM2136794).
+
+<details><summary>Amendment history</summary>
+
+- Section 114: replaced, on 1 October 2012, by [section 216](../2012/24-search-and-surveillance-act-2012.md#DLM4355910) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451313"></a>
 
 #### 115 Application for search warrant
 
-(1) An application for a search warrant must contain, in reasonable detail, the following particulars:
+<details><summary>Amendment history</summary>
 
-- (a) the name of the applicant:
-- (b) the grounds on which the application is made:
-- (c) the address or other description of the place or thing proposed to be searched:
-- (d) a description of the item or items believed to be in or on the place or thing that are sought by the applicant.
+- Section 115: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) The Judge may require the applicant to supply further information concerning the grounds on which the search warrant is sought.
+</details>
 
-(3) The applicant must disclose in the application—
-
-- (a) details of any other applications for a search warrant under this Act that the applicant knows to have been made within the previous 3 months in respect of the place or thing proposed to be searched:
-- (b) the result of that application or those applications.
-
-(4) The applicant must, before making an application for a search warrant, make reasonable inquiries for the purpose of complying with subsection (3).
-
-(5) The Judge may authorise the search warrant to be executed on more than one occasion if he or she is satisfied that this is required for the purposes for which the warrant is being issued.
+*\[Repealed\]*
 
 <a id="DLM1451314"></a>
 
 #### 116 Form and content of search warrant
 
-(1) Every search warrant issued must be in the prescribed form.
-
-(2) Every search warrant issued must be directed to,—
-
-- (a) in the case of a warrant issued under [section 101](#DLM1451289), every member of the police:
-- (b) in the case of a warrant issued under [section 102](#DLM1451292) or [108](#DLM1451304), the Commissioner:
-- (c) in the case of a warrant issued under [section 110](#DLM1451307), the Official Assignee and every delegate of the Official Assignee.
-
-(3) A search warrant issued—
-
-- (a) may be executed by all or any of the persons to whom it is directed:
-- (b) may be subject to any conditions specified in the warrant that the Judge considers reasonable:
-- (c) may be executed only once, unless execution on more than one occasion has been authorised.
-
-(4) Every search warrant must contain, in reasonable detail, the following particulars:
-
-- (a) the place or thing that may be searched:
-- (b) the provision authorising the issue of the warrant:
-- (c) a description of what may be seized:
-- (d) the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
-- (e) any conditions specified by the Judge under subsection (3)(b):
-- (f) if the warrant may be executed on more than one occasion, the number of times or the period of time over which the warrant may be executed.
-
 <details><summary>Amendment history</summary>
 
-- Section 116(2)(b): amended, on 25 February 2012, by [section 14](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014321) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 116: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1451315"></a>
 
 #### 117 When search warrant is executed
 
-A search warrant is executed when the person executing the warrant—
+<details><summary>Amendment history</summary>
 
-- (a) has seized all the items specified in the warrant; or
-- (b) leaves the place or thing being searched and does not return within 4 hours.
+- Section 117: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1451316"></a>
 
 #### 118 Powers conferred by search warrant
 
-(1) Every search warrant issued under this Act authorises the person executing it—
+<details><summary>Amendment history</summary>
 
-- (a) to enter and search the place or thing specified in the warrant, and any item or items found in that place or thing, at any time that is reasonable in the circumstances:
-- (b) to request any person to assist in the execution of the warrant:
-- (c) to use any force that is reasonable for the purposes of executing the warrant:
-- (d) to seize any thing authorised by the warrant:
-- (e) to bring and use in or on the place or thing searched any equipment, to use any equipment found on the place or thing, and to extract any electricity from the place or thing to operate the equipment that is reasonable to use in the circumstances, for the purposes of executing the warrant:
-- (f) to copy any document, or part of a document, that may be seized under the warrant:
-- (g) to require any person to reproduce, or to assist the person executing the warrant to reproduce, in usable form, any information recorded or stored in any document that may be seized under the warrant:
-- (h) to take photographs or video recordings of the place or thing searched, and of any thing found in that place, if the person executing the warrant has reasonable grounds to believe that the photographs or video recordings may be relevant in any proceedings arising from the execution of the warrant.
+- Section 118: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) The person executing the search warrant may seize any item or items that he or she, or any person assisting him or her, finds in the course of executing the warrant if the person executing the warrant has reasonable grounds to believe that he or she or any other person who can apply for a search warrant under this Act could obtain a warrant to seize it under this Act or any other enactment.
+</details>
 
-(3) The person executing a search warrant may, in a manner and for the duration that is reasonable for the purposes of executing the warrant,—
-
-- (a) secure the place or thing searched, any area within that place or thing, or any thing found within that place or thing:
-- (b) exclude any person from the place or thing searched, or any area within the place or thing if the person executing the warrant has reasonable grounds to believe that the person to be excluded will obstruct or hinder the execution of the warrant.
-
-(4) The powers conferred by this section are subject to any conditions imposed under [section 116(3)(b)](#DLM1451314).
-
-(5) [Section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016) of the Summary Proceedings Act 1957 applies in respect of every search warrant as if for each reference to a constable there were substituted a reference to a person authorised to execute the search warrant.
+*\[Repealed\]*
 
 <a id="DLM1451317"></a>
 
 #### 119 Powers of persons called to assist
 
-(1) Every person called on to assist a person executing a search warrant may—
+<details><summary>Amendment history</summary>
 
-- (a) enter the place or thing to be searched:
-- (b) while in the company and under the direction of the person executing the warrant, use reasonable force in respect of any property for the purposes of executing the warrant:
-- (c) search areas within the place or thing that the person executing the warrant has determined may lawfully be searched:
-- (d) seize any thing that the person executing the warrant has determined may lawfully be seized:
-- (e) take photographs and video recordings of the place or thing and things found in the place or thing if the person executing the warrant has determined that those things may be lawfully taken:
-- (f) bring onto the place and use any equipment, make use of any equipment found on the place or thing, or extract electricity from the place or thing for the purposes of operating the equipment that the person executing the warrant has determined may be lawfully used or extracted:
-- (g) copy any document, or part of a document, that the person executing the warrant has determined may be lawfully copied.
+- Section 119: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) If a member of the police is assisting another person executing a search warrant, that member of the police may exercise any power ordinarily exercisable by him or her in executing a search warrant.
+</details>
 
-(3) The person executing a search warrant must—
-
-- (a) accompany any assistant on the first occasion when the assistant enters the place or thing to be searched; and
-- (b) provide such other supervision of any assistant as is reasonable in the circumstances.
-
-(4) The powers conferred by this section are subject to any conditions imposed under [section 116(3)(b)](#DLM1451314).
+*\[Repealed\]*
 
 <a id="DLM1451318"></a>
 
 #### 120 Person executing warrant to produce evidence of authority
 
-(1) Before or on initial entry in or on the place or thing the search warrant authorises to be searched, the person executing the search warrant must—
+<details><summary>Amendment history</summary>
 
-- (a) announce his or her intention to enter and search the place or thing pursuant to a search warrant:
-- (b) identify himself or herself:
-- (c) give the occupier of the place or thing a copy of the warrant that he or she may keep, except where this is not reasonably practicable.
+- Section 120: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) The person executing the search warrant is not required to comply with subsection (1) if he or she believes on reasonable grounds that no person is lawfully present in or on the place or thing to be searched.
+</details>
 
-(3) The person executing the search warrant may use reasonable force in order to effect entry in or on the place or thing—
-
-- (a) if subsection (2) applies; or
-- (b) if, following a request, the person present refuses entry or does not allow entry within a reasonable time.
-
-(4) On completion of the execution of the search warrant, the person executing it must provide written notice containing the following particulars:
-
-- (a) the date and time of the commencement and completion of execution of the warrant:
-- (b) the name of the person executing the warrant who had overall responsibility for that execution:
-- (c) the address of the police station or other office to which enquiries should be made:
-- (d) if nothing is seized, the fact that nothing was seized:
-- (e) if anything was seized, the fact that seizure occurred and that an inventory of the things seized will be provided to the occupier no later than 7 days after the seizure.
-
-(5) If the occupier is not present at any time during the execution of the warrant, or if it is not reasonably practicable to comply with subsection (1)(c), the person executing the warrant must on completion of execution leave a copy of the warrant and the notice required by subsection (4) in a prominent position on the place or thing, except where this is not reasonably practicable.
-
-(6) This section is subject to [section 122](#DLM1451320).
+*\[Repealed\]*
 
 <a id="DLM1451319"></a>
 
 #### 121 Inventory of items seized
 
-(1) The person who executed the search warrant must, not later than 7 days after the seizure of any property or evidence, provide to the occupier, and to every other person who the person who executed the search warrant has reason to believe may have an interest in what was seized,—
+<details><summary>Amendment history</summary>
 
-- (a) written notice specifying what was seized; and
-- (b) a copy of the warrant and the written notice required by [section 120(4)](#DLM1451318).
+- Section 121: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) A person who executes a search warrant must make reasonable enquiries for the purposes of complying with subsection (1).
+</details>
 
-(3) This section is subject to [section 122](#DLM1451320).
+*\[Repealed\]*
 
 <a id="DLM1451320"></a>
 
 #### 122 Compliance with certain provisions unnecessary in some circumstances
 
-A person executing a search warrant is not required to comply with [section 120(1), (4), and (5)](#DLM1451318) or [section 121](#DLM1451319) if the person has reasonable grounds to believe that—
+<details><summary>Amendment history</summary>
 
-- (a) compliance would endanger the safety of any person; or
-- (b) compliance would prejudice the successful execution of the warrant; or
-- (c) compliance would prejudice ongoing investigations under this Act or executions of the warrant on subsequent occasions.
+- Section 122: repealed, on 1 October 2012, by [section 217](../2012/24-search-and-surveillance-act-2012.md#DLM4355912) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 ### Orders
 
@@ -2239,16 +2239,13 @@ A person executing a search warrant is not required to comply with [section 120(
 
 #### 127 Provisions associated with foreign restraining orders and foreign forfeiture orders
 
-The following provisions apply, with any necessary modifications, to an application for a warrant made under any of [sections 124 to 126](#DLM1451324):
+[Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860)) applies, with any necessary modifications, to an application for a warrant made under any of [sections 124 to 126](../2012/24-search-and-surveillance-act-2012.md#DLM4355801).
 
-- (a) [section 115](#DLM1451313) (application for search warrant):
-- (b) [section 116](#DLM1451314) (form and content of search warrant):
-- (c) [section 117](#DLM1451315) (when search warrant is executed):
-- (d) [section 118](#DLM1451316) (powers conferred by search warrant):
-- (e) [section 119](#DLM1451317) (powers of persons called to assist):
-- (f) [section 120](#DLM1451318) (person executing warrant to produce evidence of authority):
-- (g) [section 121](#DLM1451319) (inventory of items seized):
-- (h) [section 122](#DLM1451320) (compliance with certain provisions unnecessary in some circumstances).
+<details><summary>Amendment history</summary>
+
+- Section 127: replaced, on 1 October 2012, by [section 218](../2012/24-search-and-surveillance-act-2012.md#DLM4355913) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451328"></a>
 
@@ -2530,9 +2527,15 @@ The effect of registering a foreign forfeiture order in New Zealand under [secti
 
 (2) Without limiting the generality of subsection (1)(b), if a Court registers a foreign forfeiture order in New Zealand against any property the title to which is passed by registration on a register maintained under any New Zealand enactment, the Court may direct an officer of the Court to do anything reasonably necessary to obtain possession of any document required to effect the transfer of the property and for that purpose may, by warrant, authorise an officer to enter and search any place or thing and seize any document.
 
-(3) [Sections 115 to 122](#DLM1451313), so far as applicable and with all necessary modifications, apply in relation to a warrant issued under subsection (2) as if it were a warrant issued under [section 101](#DLM1451289) to a member of the police.
+(3) [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860)), so far as applicable and with all necessary modifications, applies in relation to a warrant issued under subsection (2) as if it were a warrant issued under [section 101](#DLM1451289) to a member of the police.
 
 1991 No 120 [s 15(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3): amended, on 1 October 2012, by [section 219](../2012/24-search-and-surveillance-act-2012.md#DLM4355915) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM1451355"></a>
 
@@ -3519,11 +3522,88 @@ Rule 19.2(r) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob
 
 [Section 81](../2002/34-terrorism-suppression-act-2002.md#DLM153379) is repealed.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4840356"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4840357"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4840360"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4840361"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4840362"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4840363"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4840365"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Proceeds (Recovery) Act 2009. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3535,7 +3615,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3563,6 +3643,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 214–219](../2012/24-search-and-surveillance-act-2012.md#DLM4355908)
 
 [Criminal Proceeds (Recovery) Amendment Act 2012](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014300) (2012 No 9)
 
