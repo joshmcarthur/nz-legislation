@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 26 August 1993
 
@@ -158,7 +158,7 @@ whether self-contained or not
 
 **rating** means the description of the audience for which a film is suitable (as determined in accordance with regulations made under this Act) assigned to a film under this Act
 
-**Register** means the Register of Classification Decisions kept under [section 39](#DLM313482)
+**register** means the register of classification decisions established and maintained under [section 39](#DLM313482)
 
 **restricted publication** means a publication that is classified under [section 23(2)(c)](#DLM313453)
 
@@ -207,6 +207,7 @@ and **public supply** has a corresponding meaning
 - Section 2 **printed matter**: substituted, on 27 April 1995, by [section 4(1)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 **publication** paragraph (c): substituted, on 22 February 2005, by [section 3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **publication** paragraph (d): added, on 22 February 2005, by [section 3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 **register**: amended, on 1 October 2012, by [section 4](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444207) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 2 **search warrant**: amended, on 22 February 2005, by [section 23(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
 </details>
@@ -368,14 +369,21 @@ This Act binds the Crown.
 (1) Subject to [sections 7](#DLM313426) and [8](#DLM313427), a film must not be supplied to the public or offered for supply to the public unless—
 
 - (a) a label has been issued in respect of that film; and
-- (b) the requirements of this Act with respect to the affixing of that label are complied with.
+- (b) the requirements of this Act and of any regulations made under this Act with respect to the display of that label are complied with.
 
 (2) Subject to [sections 7](#DLM313426) and [8](#DLM313427), a film must not be exhibited to the public unless—
 
 - (a) a label has been issued in respect of that film; and
-- (b) the requirements of this Act with respect to the display and advertisement of the contents of that label are complied with.
+- (b) the requirements of this Act and of any regulations made under this Act with respect to the display and advertising of the contents of that label are complied with.
 
 1983 No 130 ss 7, 8; 1987 No 85 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(b): replaced, on 1 October 2012, by [section 5(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444209) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 6(2)(b): replaced, on 1 October 2012, by [section 5(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444209) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM313426"></a>
 
@@ -751,7 +759,7 @@ For the purposes of this Act, the classification given to a publication under [s
 
 - (a) that, when the publication is on public display, the classification given to the publication must be shown by way of a label—
   - (i) issued in accordance with a direction under [section 36A(2)](#DLM313474); and either
-  - (ii) affixed to the publication in a manner specified by the Classification Office; or
+  - (ii) displayed on the publication in a manner specified by the Classification Office; or
   - (iii) brought in some other, more practical or convenient way to the attention of persons to whom the publication is displayed in a manner specified by the Classification Office:
 - (b) that the publication must be publicly displayed only in a sealed package:
 - (c) that where the publication is publicly displayed in a package, the package must be made of opaque material:
@@ -785,6 +793,7 @@ For the purposes of this Act, the classification given to a publication under [s
 <details><summary>Amendment history</summary>
 
 - Section 27(4)(a): substituted, on 21 May 2005, by [section 12(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333275) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 27(4)(a)(ii): amended, on 1 October 2012, by [section 6](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444210) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -850,7 +859,7 @@ Where,—
 then, subject to [section 55(3)](#DLM313812), that decision shall be of no effect in relation to those proceedings until,—
 
 - (c) if no application for a review of that decision is lodged pursuant to [section 47](#DLM313496) before the relevant deadline specified in [section 48A](#DLM313802), that deadline; or
-- (d) if an application for a review of that kind is lodged before that deadline, the Board has made a determination in relation to that review.
+- (d) if an application for a review of that kind is lodged before that deadline, the Board has made a decision in relation to that review.
 
 1987 No 85 s 26
 
@@ -858,6 +867,7 @@ then, subject to [section 55(3)](#DLM313812), that decision shall be of no effec
 
 - Section 31(c): substituted, on 22 February 2005, by [section 19(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333283) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 31(d): substituted, on 22 February 2005, by [section 19(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333283) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 31(d): amended, on 1 October 2012, by [section 7](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444211) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -994,7 +1004,13 @@ the Classification Office may include, as part of the terms of that order, such 
 
 1963 No 22 s 15A; 1972 No 136 s 5
 
-### Classification decisions
+### Notice of classification decisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 October 2012, by [section 8](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444212) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM313479"></a>
 
@@ -1021,38 +1037,61 @@ the Classification Office may include, as part of the terms of that order, such 
 
 </details>
 
+### Classification decisions made on or after 1 October 2012
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2012, by [section 9](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444214) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
 <a id="DLM313482"></a>
 
-#### 39 Register of Classification Decisions
+#### 39 Register of classification decisions made on or after 1 October 2012
 
-(1) The Chief Censor shall set up and maintain a Register of Classification Decisions.
+(1) The Chief Censor must establish and maintain a register of classification decisions made on or after 1 October 2012.
 
-(2) The Chief Censor shall cause to be entered into the register, in respect of each publication examined by the Classification Office or the Board under this Act,—
+(2) The register must be established and maintained in an electronic medium.
 
-- (a) the classification given to the publication by the Classification Office; and
-- (b) where that publication is examined by the Board, the classification given to the publication by the Board; and
-- (c) such other particulars as may be prescribed.
+(3) There must be entered in the register for each publication examined by the Classification Office or the Board the following information:
 
-(3) The register shall be open to inspection by the public during ordinary office hours.
+- (a) the decision as to the publication's classification; and
+- (b) the date on which notice of the decision was given, under [section 38(1)](#DLM313479), by the Classification Office or, under [section 55(1)(c)](#DLM313812), by the Board; and
+- (c) the date of entry of the decision in the register; and
+- (d) such other information as may be prescribed in regulations made under [section 149](#DLM314419).
 
-1983 No 130 s 21; 1987 No 85 s 28; 1990 No 58 s 5; 1990 No 59 s 6
+(4) The information specified in subsection (3) must be entered in the register,—
+
+- (a) in the case of a publication examined by the Classification Office, within 5 working days after the date on which, under [section 38(1)](#DLM313479), the Classification Office gives notice of its decision:
+- (b) in the case of a publication examined by the Board, within 5 working days after the date on which, under [section 55(1)(c)](#DLM313812), the Board gives notice of its decision.
+
+(5) The Chief Censor must take all reasonable steps to ensure that the information contained in the register is available at all reasonable times for inspection by the public.
+
+(6) The Chief Censor must supply to any person a paper or an electronic copy of all or part of the register on request and on payment of a reasonable charge for the production of the copy.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: replaced, on 1 October 2012, by [section 10](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444216) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM313483"></a>
 
-#### 40 Classification Office to publish list of decisions
+#### 40 Search criteria
 
-(1) The Classification Office shall, not later than the tenth working day of every month, produce a list, in alphabetical order, of the publications that, during the month immediately preceding the month in which the list is produced, have been examined by the Classification Office or the Board and in respect of which the Classification Office or the Board has made a decision.
+(1) The register must be established and maintained so that it may be searched by reference to all or any 1 or more of the following criteria:
 
-(2) Every list produced in accordance with subsection (1) shall contain—
+- (a) the title of a publication:
+- (b) a specified date or period of entry of decisions in the register:
+- (c) a kind of classification.
 
-- (a) such particulars of the publications listed in it as may be prescribed; and
-- (b) such decisions of the Board as are required, pursuant to [section 55(1)(e)(ii)](#DLM313812), to be published by the Classification Office.
+(2) The register may be established and maintained so that it may be searched by reference to any criteria additional to the criteria in subsection (1).
 
-(3) The list produced in accordance with subsection (1) shall be kept by the Classification Office, and shall be open to inspection by the public during ordinary office hours.
+<details><summary>Amendment history</summary>
 
-(4) Every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of any list produced in accordance with subsection (1).
+- Section 40: replaced, on 1 October 2012, by [section 10](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444216) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
-1983 No 130 s 21A; 1987 No 85 s 28A; 1990 No 58 s 6; 1990 No 59 s 6
+</details>
 
 <a id="DLM313484"></a>
 
@@ -1067,7 +1106,7 @@ the Classification Office may include, as part of the terms of that order, such 
   - (ii) if the availability of the publication is restricted to specified persons or classes of persons:
   - (iii) if the publication is used for 1 or more specified purposes.
 
-(2) Where any person is charged with an offence against this Act or any other enactment, nothing in subsection (1) shall prevent that person from challenging any decision of the Classification Office or the Board in respect of any publication if not less than 1 year has elapsed since that decision was, in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1).
+(2) Where any person is charged with an offence against this Act or any other enactment, nothing in subsection (1) shall prevent that person from challenging any decision of the Classification Office or the Board in respect of any publication if not less than 1 year has elapsed since that decision was entered in the register in accordance with [section 39](#DLM313482).
 
 (3) Where subsection (2) applies in respect of any decision of the Classification Office or the Board, the court shall, at the request of the person so charged, refer the decision to the Classification Office for reconsideration, or to the Board where the decision to be reconsidered is a decision of the Board.
 
@@ -1075,7 +1114,7 @@ the Classification Office may include, as part of the terms of that order, such 
 
 <details><summary>Amendment history</summary>
 
-- Section 41(2): amended, on 22 February 2005, by [section 15](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333279) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 41(2): amended, on 1 October 2012, by [section 11](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444219) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -1083,9 +1122,9 @@ the Classification Office may include, as part of the terms of that order, such 
 
 #### 42 Reconsideration of publications
 
-(1) Any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was, in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1), and the Classification Office may alter or confirm the previous decision.
+(1) Any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was entered in the register in accordance with [section 39](#DLM313482), and the Classification Office may alter or confirm the previous decision.
 
-(2) Any owner, maker, publisher, or authorised distributor of a publication may submit that publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was, in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1), and the Classification Office may alter or confirm the previous decision.
+(2) Any owner, maker, publisher, or authorised distributor of a publication may submit that publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was entered in the register in accordance with [section 39](#DLM313482), and the Classification Office may alter or confirm the previous decision.
 
 (3) Notwithstanding that the period specified in subsection (1) or subsection (2) has not expired, any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of any decision made in respect of it within the period referred to in those subsections if—
 
@@ -1096,8 +1135,68 @@ the Classification Office may include, as part of the terms of that order, such 
 
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 22 February 2005, by [section 16](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333280) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 42(2): amended, on 22 February 2005, by [section 16](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333280) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 42(1): amended, on 1 October 2012, by [section 12](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444220) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 42(2): amended, on 1 October 2012, by [section 12](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444220) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+### Classification decisions made before 1 October 2012
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2012, by [section 13](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444221) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+<a id="DLM4796323"></a>
+
+#### 42A Register of classification decisions made before 1 October 2012
+
+(1) The Chief Censor must—
+
+- (a) continue to maintain, in any form the Chief Censor considers appropriate, the register that was established under [section 39](#DLM313482) prior to the repeal and substitution of that section by [section 10](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444216) of the Films, Videos, and Publications Classification Amendment Act 2012; and
+- (b) continue to make that register open to inspection by the public during ordinary office hours.
+
+(2) Nothing in this section prevents the Chief Censor combining—
+
+- (a) the register that continues to be maintained under subsection (1); and
+- (b) the register that is established and maintained under [section 39](#DLM313482) (as substituted by [section 10](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444216) of the Films, Videos, and Publications Classification Amendment Act 2012).
+
+(3) If the Chief Censor combines the registers referred to in subsection (2), the search criteria in [section 40](#DLM313483) do not apply to the register that continues to be maintained under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 1 October 2012, by [section 13](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444221) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+<a id="DLM4796324"></a>
+
+#### 42B Classification Office to publish list of decisions made before 1 October 2012
+
+(1) The Classification Office must continue to—
+
+- (a) keep the lists produced in accordance with section 40 prior to the repeal of that section by [section 10](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444216) of the Films, Videos, and Publications Classification Amendment Act 2012; and
+- (b) make those lists open to inspection by the public during ordinary office hours; and
+- (c) supply to any person on request, and on payment of a fee (if any), a copy of any such list.
+
+(2) Any fee charged under subsection (1)(c) must be no more than is reasonably required to recover the cost of supplying the list.
+
+<details><summary>Amendment history</summary>
+
+- Section 42B: inserted, on 1 October 2012, by [section 13](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444221) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
+<a id="DLM4796325"></a>
+
+#### 42C Saving in respect of decisions made before 1 October 2012
+
+The provisions of this Act and the Films, Videos, and Publications Classification Regulations 1994 continue to apply to decisions made by the Classification Office or Board before 1 October 2012 as if the [Films, Videos, and Publications Classification Amendment Act 2012](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444202) had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Section 42C: inserted, on 1 October 2012, by [section 13](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444221) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -1183,7 +1282,7 @@ In any prosecution for an offence against this Act, the burden of proving that t
 - (a) be made in the prescribed manner; and
 - (b) be lodged with the Secretary before the deadline specified in subsection (3A).
 
-(3A) The deadline referred to in subsection (3)(b) is the end of ordinary office hours on the 20th working day after the day on which the relevant decision of the Classification Office is, in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1).
+(3A) The deadline referred to in subsection (3)(b) is the end of ordinary office hours on the 20th working day after the day on which the relevant decision of the Classification Office is entered in the register in accordance with [section 39](#DLM313482).
 
 (4) For the purposes of this section, a decision of the Classification Office under [section 27](#DLM313459) to impose any condition on the public display of any restricted publication, or any advertising poster or film poster relating to a restricted publication, or both, or a refusal or failure to impose any such condition, or any particular such condition, under that section, shall be deemed to be a decision with respect to the classification of that publication.
 
@@ -1193,6 +1292,7 @@ In any prosecution for an offence against this Act, the burden of proving that t
 
 - Section 47(3): substituted, on 22 February 2005, by [section 17(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 47(3A): inserted, on 22 February 2005, by [section 17(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 47(3A): amended, on 1 October 2012, by [section 14](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444226) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -1225,12 +1325,14 @@ The deadline referred to in [section 48(1)(b)](#DLM313499) is,—
 
 - (a) if the person concerned requires the leave of the Secretary under [section 47(2)(e)](#DLM313496) in order to seek the review, the end of ordinary office hours on whichever is the later of the following:
   - (i) the fifth working day after the day on which that leave is granted by the Secretary; or
-  - (ii) the 30th working day after the day on which the relevant decision of the Classification Office is, in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1); and
-- (b) in every other case, the end of ordinary office hours on the 30th working day after the day on which the relevant decision of the Classification Office is, in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1).
+  - (ii) the 30th working day after the day on which the relevant decision of the Classification Office is entered in the register in accordance with [section 39](#DLM313482); and
+- (b) in every other case, the end of ordinary office hours on the 30th working day after the day on which the relevant decision of the Classification Office is entered in the register in accordance with [section 39](#DLM313482).
 
 <details><summary>Amendment history</summary>
 
 - Section 48A: inserted, on 22 February 2005, by [section 19(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333283) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 48A(a)(ii): amended, on 1 October 2012, by [section 15](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444227) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 48A(b): amended, on 1 October 2012, by [section 15](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444227) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -1350,19 +1452,25 @@ The deadline referred to in [section 48(1)(b)](#DLM313499) is,—
   - (iii) if the review is in respect of a publication referred to the Classification Office by a court pursuant to [section 29](#DLM313463) or [section 41(3)](#DLM313484), to that court; and
 - (d) where the review is in respect of a film submitted to the Classification Office pursuant to [section 12](#DLM313434), order the Classification Office to direct the labelling body to issue a label in respect of that film pursuant to [section 36](#DLM313473); and
 - (da) where the review is in respect of a publication (other than a film) and the Board imposes a condition pursuant to [section 27(4)(a)](#DLM313459), order the Classification Office to direct the labelling body, in accordance with [section 36A(2)](#DLM313474), to issue a label in respect of the publication; and
-- (e) direct the Classification Office—
-  - (i) to enter the Board's decision in the register; and
-  - (ii) to publish that decision in the next list produced, in accordance with [section 40](#DLM313483), after the end of the month in which that direction is given.
+- (e) direct the Classification Office to enter the Board's decision in the register.
 
 (2) Notwithstanding anything in subsection (1), on any review of a publication, the Board shall have the same powers as are conferred on the Classification Office by this Act (other than the powers conferred by [section 37](#DLM313477)).
 
-(3) Where the Board makes any determination in relation to any publication submitted to it under [section 47](#DLM313496), the decision of the Classification Office in relation to that publication (including any conditions imposed under [section 27](#DLM313459)), and the classification given to that publication by the Classification Office, shall, for the purposes of this Act, be deemed to be cancelled.
+(2A) Before giving written notice of its decision under subsection (1)(c), the Board may inform the persons specified in that paragraph of—
+
+- (a) the classification given to the publication under subsection (1)(a); and
+- (b) any conditions imposed under subsection (1)(b).
+
+(3) Where the Board makes any decision in relation to any publication submitted to it under [section 47](#DLM313496), the decision of the Classification Office in relation to that publication (including any conditions imposed under [section 27](#DLM313459)), and the classification given to that publication by the Classification Office, shall, for the purposes of this Act, be deemed to be cancelled.
 
 1983 No 130 s 33(6), (7); 1987 No 85 s 38(8)–(10); 1990 No 58 s 9; 1990 No 59 s 7
 
 <details><summary>Amendment history</summary>
 
 - Section 55(1)(da): inserted, on 21 May 2005, by [section 20](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333285) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 55(1)(e): replaced, on 1 October 2012, by [section 16(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444228) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 55(2A): inserted, on 1 October 2012, by [section 16(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444228) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 55(3): amended, on 1 October 2012, by [section 16(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444228) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -1392,42 +1500,63 @@ The Board may, on its own motion, state a case for the opinion of the High Court
 
 #### 58 Appeal against decision of Board on question of law
 
-(1) Where the Board makes any determination in respect of any publication referred to it under [section 41(3)](#DLM313484), or submitted to it under [section 47](#DLM313496), any of the persons specified in subsection (2) who are dissatisfied with that determination as being erroneous in point of law may appeal to the High Court on that question of law.
+(1) Where the Board makes any decision in respect of any publication referred to it under [section 41(3)](#DLM313484), or submitted to it under [section 47](#DLM313496), any of the persons specified in subsection (2) who are dissatisfied with that decision as being erroneous in point of law may appeal to the High Court on that question of law.
 
 (2) The following persons may appeal under subsection (1):
 
-- (a) the person who sought the review, by the Board, of the publication in respect of which the determination was made:
-- (b) where the determination was made in respect of any publication referred to the Board under [section 41(3)](#DLM313484), any party to the proceeding in respect of which that referral was made:
+- (a) the person who sought the review, by the Board, of the publication in respect of which the decision was made:
+- (b) where the decision was made in respect of any publication referred to the Board under [section 41(3)](#DLM313484), any party to the proceeding in respect of which that referral was made:
 - (c) where the review by the Board was sought pursuant to paragraph (c) of [section 47(2)](#DLM313496), any party to the proceeding referred to in that paragraph:
-- (d) the owner, maker, publisher, or authorised distributor of the publication in respect of which the determination was made.
+- (d) the owner, maker, publisher, or authorised distributor of the publication in respect of which the decision was made.
 
 (3) Subject to this Part, every appeal under this section shall be dealt with in accordance with rules of court.
 
 1983 No 130 s 37; 1987 No 85 s 41; 1990 No 58 s 8(2)(b); 1991 No 60 [s 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 1 October 2012, by [section 17](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444229) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 58(2)(a): amended, on 1 October 2012, by [section 17](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444229) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 58(2)(b): amended, on 1 October 2012, by [section 17](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444229) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 58(2)(d): amended, on 1 October 2012, by [section 17](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444229) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
+
 <a id="DLM313819"></a>
 
 #### 59 Notice of appeal
 
-(1) Every appeal under [section 58](#DLM313818) shall be instituted by the appellant lodging a notice of appeal, within 20 working days after the date of the determination, with—
+(1) Every appeal under [section 58](#DLM313818) shall be instituted by the appellant lodging a notice of appeal, within 20 working days after the date the decision is given, with—
 
 - (a) the Registrar of the High Court at Wellington; and
 - (b) the Secretary.
 
-(2) Subject to [section 60](#DLM313820), either before or immediately after the lodging of the notice of appeal the appellant shall serve a copy of the notice of appeal, either personally or by post, on every other person who would have been entitled to appeal under [section 58](#DLM313818) against the determination in respect of which the appeal has been brought.
+(1A) For the purpose of subsection (1), a decision is given when the Board gives written notice, under[section 55(1)(c)](#DLM313812), of its decision and of the reasons for its decision.
+
+(2) Subject to [section 60](#DLM313820), either before or immediately after the lodging of the notice of appeal the appellant shall serve a copy of the notice of appeal, either personally or by post, on every other person who would have been entitled to appeal under [section 58](#DLM313818) against the decision in respect of which the appeal has been brought.
 
 (3) Service under subsection (2), if by post, shall be by registered letter and shall, for the purposes of this section, be deemed in the absence of evidence to the contrary to be effected at the time when the letter would be delivered in the ordinary course of post.
 
 (4) Every notice of appeal shall specify—
 
-- (a) the determination or the part of the determination appealed from; and
+- (a) the decision or the part of the decision appealed from; and
 - (b) the error of law alleged by the appellant; and
 - (c) the question of law to be resolved; and
 - (d) the grounds of the appeal, which grounds shall be specified with such reasonable particularity as to give full advice to both the court and the other parties of the issues involved.
 
-(5) The Secretary shall, as soon as practicable after receiving a notice of appeal, send a copy of the whole of the determination appealed against to the Registrar of the High Court at Wellington.
+(5) The Secretary shall, as soon as practicable after receiving a notice of appeal, send a copy of the whole of the decision appealed against to the Registrar of the High Court at Wellington.
 
 1983 No 130 s 38; 1987 No 85 s 42; 1990 No 58 s 8(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1): amended, on 1 October 2012, by [section 18(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444230) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 59(1A): inserted, on 1 October 2012, by [section 18(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444230) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 59(2): amended, on 1 October 2012, by [section 18(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444230) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 59(4)(a): amended, on 1 October 2012, by [section 18(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444230) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 59(5): amended, on 1 October 2012, by [section 18(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444230) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM313820"></a>
 
@@ -1454,11 +1583,17 @@ Where any person cannot be served with a notice of appeal in accordance with [se
 
 #### 62 Appeal in respect of additional points of law
 
-(1) Where any party to an appeal under [section 58](#DLM313818) other than the appellant wishes to contend at the hearing of the appeal that the determination appealed from is erroneous on a point of law other than those set out in the notice of appeal, that party shall, within 20 working days after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court at Wellington.
+(1) Where any party to an appeal under [section 58](#DLM313818) other than the appellant wishes to contend at the hearing of the appeal that the decision appealed from is erroneous on a point of law other than those set out in the notice of appeal, that party shall, within 20 working days after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court at Wellington.
 
 (2) The provisions of [section 58](#DLM313818), subsections (2) to (4) of [section 59](#DLM313819), [section 60](#DLM313820), and [sections 63 to 66](#DLM313823) shall apply, with any necessary modifications, to any notice lodged under this section as if it were a notice of appeal.
 
 1983 No 130 s 42; 1987 No 85 s 46
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 1 October 2012, by [section 19](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444231) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM313823"></a>
 
@@ -1467,8 +1602,8 @@ Where any person cannot be served with a notice of appeal in accordance with [se
 (1) Subject to subsections (2) and (3), the High Court may, on its own motion or on the application of any party to the appeal, make all or any of the following orders:
 
 - (a) an order directing the Secretary to lodge with the Registrar of the High Court at Wellington any document or other written material or any exhibit in the possession or custody of the Secretary:
-- (b) an order directing the Secretary to lodge with the Registrar a report recording, in respect of any matter or issue that the court may specify, any of the findings of fact of the Board that are not set out, or fully set out, in its determination:
-- (c) an order directing the Secretary to lodge with the Registrar a report setting out, in respect of any matter or issue that the court may specify, any reasons or considerations of the Board to which the Board had regard but that are not set out in its determination.
+- (b) an order directing the Secretary to lodge with the Registrar a report recording, in respect of any matter or issue that the court may specify, any of the findings of fact of the Board that are not set out, or fully set out, in its decision:
+- (c) an order directing the Secretary to lodge with the Registrar a report setting out, in respect of any matter or issue that the court may specify, any reasons or considerations of the Board to which the Board had regard but that are not set out in its decision.
 
 (2) An application under subsection (1) shall be made,—
 
@@ -1478,6 +1613,13 @@ Where any person cannot be served with a notice of appeal in accordance with [se
 (3) The High Court may make an order under subsection (1) only if it is satisfied that a proper determination of the point of law in issue so requires; and the order may be made subject to such conditions as the High Court thinks fit.
 
 1983 No 130 s 40; 1987 No 85 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1)(b): amended, on 1 October 2012, by [section 20](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444232) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 63(1)(c): amended, on 1 October 2012, by [section 20](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444232) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM313824"></a>
 
@@ -2225,7 +2367,7 @@ the Inspector may seize the poster and deliver it to the Secretary.
 
 #### 109 Search warrants for offences against specified sections (other than sections 126 and 131A)
 
-A District Court Judge, Justice, or Community Magistrate, or a Registrar (not being a constable) may, on an application in writing made on oath, issue a search warrant if satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant if satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
 
 - (a) any objectionable publication that there are reasonable grounds to believe is being kept for the purpose of being so dealt with as to constitute an offence against [section 123](#DLM314143) or [section 124](#DLM314148) or [section 127](#DLM314155) or [section 129](#DLM314159); or
 - (b) any thing that there are reasonable grounds to believe will be evidence of the commission of an offence of that kind; or
@@ -2234,7 +2376,7 @@ A District Court Judge, Justice, or Community Magistrate, or a Registrar (not be
 <details><summary>Amendment history</summary>
 
 - Section 109: substituted, on 22 February 2005, by [section 23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 109: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 109: amended, on 1 October 2012, by [section 242(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136976) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2242,7 +2384,7 @@ A District Court Judge, Justice, or Community Magistrate, or a Registrar (not be
 
 #### 109A Search warrants from District Court Judges for offences against sections 126 and 131A
 
-(1) A District Court Judge may, on an application in writing made on oath, issue a search warrant if satisfied—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant if satisfied—
 
 - (a) that there are reasonable grounds for believing that there is in or on any place or thing—
   - (i) a publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against [section 126](#DLM314154) (offences involving knowledge in relation to restricted publications); or
@@ -2260,6 +2402,7 @@ A District Court Judge, Justice, or Community Magistrate, or a Registrar (not be
 <details><summary>Amendment history</summary>
 
 - Section 109A: inserted, on 22 February 2005, by [section 23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 109A(1): amended, on 1 October 2012, by [section 242(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136976) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2267,7 +2410,7 @@ A District Court Judge, Justice, or Community Magistrate, or a Registrar (not be
 
 #### 109B Search warrants from Registrars, etc, for offences against section 126 or section 131A
 
-A Justice, Community Magistrate, or Registrar (not being a constable) may, on an application in writing made on oath, issue a search warrant if satisfied—
+An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant if satisfied—
 
 - (a) that, in the particular case,—
   - (i) that all reasonable efforts have been made to obtain a warrant under [section 109A](#DLM313899); but
@@ -2282,7 +2425,7 @@ A Justice, Community Magistrate, or Registrar (not being a constable) may, on an
 <details><summary>Amendment history</summary>
 
 - Section 109B: inserted, on 22 February 2005, by [section 23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 109B: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 109B: amended, on 1 October 2012, by [section 242(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136976) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2301,27 +2444,15 @@ An application under [section 109](#DLM313896) or [section 109A](#DLM313899) or 
 
 <a id="DLM314105"></a>
 
-#### 110 Form and content of search warrant
+#### 110 Application of Part 4 of Search and Surveillance Act 2012
 
-(1) Every search warrant shall be in the prescribed form.
+(1) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply in respect of any search warrant issued under [section 109](#DLM313896), [109A](#DLM313899), or [109B](#DLM314101).
 
-(2) Every search warrant shall be directed generally to every Inspector and every constable.
-
-(3) Every search warrant shall be subject to such special conditions (if any) as the person issuing the warrant may specify in the warrant.
-
-(4) Every search warrant shall contain the following particulars:
-
-- (a) the place or thing that may be searched pursuant to the warrant:
-- (b) the offence or offences in respect of which the warrant is issued:
-- (c) a description of the kind of property that is authorised to be seized:
-- (d) the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
-- (e) any conditions specified pursuant to subsection (3).
-
-1957 No 87 [s 198(2)](../1957/87-summary-proceedings-act-1957.md#DLM314010); 1991 No 120 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+(2) This section is subject to [sections 115 to 117](#DLM314113).
 
 <details><summary>Amendment history</summary>
 
-- Section 101(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 110: replaced, on 1 October 2012, by [section 243](../2012/24-search-and-surveillance-act-2012.md#DLM2136977) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2329,110 +2460,61 @@ An application under [section 109](#DLM313896) or [section 109A](#DLM313899) or 
 
 #### 111 Powers conferred by warrant
 
-(1) A search warrant may be executed by any Inspector or any constable.
-
-(2) Subject to any special conditions specified in the warrant pursuant to [section 110(3)](#DLM314105), every search warrant shall authorise the person executing the warrant—
-
-- (a) to enter and search the place or thing specified in the warrant at any time by day or night during the currency of the warrant; and
-- (b) to use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (c) to use such force as is reasonable in the circumstances for the purpose of effecting entry, and for breaking open anything in or on the place searched; and
-- (d) to search for and seize anything referred to—
-  - (i) in [section 109(a) to (c)](#DLM313896), if the warrant is issued under section 109; or
-  - (ii) in [section 109A(1)(a)(i) or (ii)](#DLM313899), if the warrant is issued under section 109A in respect of an offence against [section 126](#DLM314154); or
-  - (iii) in [section 109A(1)(a)(iii) or (iv)](#DLM313899), if the warrant is issued under [section 109A](#DLM313899) in respect of an offence against [section 131A](#DLM314171); or
-  - (iv) in [section 109B(b)(i) or (ii)](#DLM314101), if the warrant is issued under section 109B in respect of an offence against [section 126](#DLM314154); or
-  - (v) in [section 109B(b)(iii) or (iv)](#DLM314101), if the warrant is issued under section 109B in respect of an offence against [section 131A](#DLM314171).
-
-(3) Every person called upon to assist any person executing a search warrant shall have the powers described in paragraphs (c) and (d) of subsection (2).
-
-(4) The power to enter and search any place or thing pursuant to a search warrant may be exercised on 1 occasion only.
-
-1957 No 87 [s 198(2)–(5)](../1957/87-summary-proceedings-act-1957.md#DLM314010); 1991 No 120 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 111(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 111(2)(d): substituted, on 22 February 2005, by [section 23(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 111: repealed, on 1 October 2012, by [section 243](../2012/24-search-and-surveillance-act-2012.md#DLM2136977) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314108"></a>
 
 #### 111A Power to stop vehicles
 
-If it is necessary for a constable to stop a vehicle for the purpose of exercising a search power conferred by [section 111(2)](#DLM314106), [sections 314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are references to section 111(2).
-
 <details><summary>Amendment history</summary>
 
-- Section 111A: inserted, on 1 January 1998, by [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 111A: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 111A: repealed, on 1 October 2012, by [section 243](../2012/24-search-and-surveillance-act-2012.md#DLM2136977) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314110"></a>
 
 #### 112 Person executing warrant to produce evidence of authority
 
-Every person executing any search warrant—
-
-- (a) shall have that warrant with him or her; and
-- (b) shall produce it on initial entry and, if requested, at any subsequent time; and
-- (c) shall identify himself or herself to any person in or on the place or thing to be searched; and
-- (d) if he or she is a constable who is not in uniform, shall produce evidence that he or she is a constable; and
-- (e) if he or she is an Inspector (not being a constable), shall produce the warrant issued to that person under [section 105](#DLM313891); and
-- (f) shall, if requested at the time of the execution of the warrant or at any subsequent time, provide a copy of the warrant within 7 days after the request is made.
-
-1991 No 120 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 112(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 112(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 112: repealed, on 1 October 2012, by [section 243](../2012/24-search-and-surveillance-act-2012.md#DLM2136977) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314111"></a>
 
 #### 113 Notice of execution of warrant
 
-(1) Where any Inspector or any constable enters any place or thing under the authority of a search warrant and is unable, despite reasonable efforts, to find in or on that place or thing the owner or occupier of the place or thing, that Inspector or constable shall, after the entry and before leaving the place or thing, leave in or on the place or thing a written notice addressed to the owner or occupier, which notice shall state—
-
-- (a) the date and time of the entry; and
-- (b) the Inspector or constable who was in charge of the entry; and
-- (c) the authority under which entry was made; and
-- (d) where any inquiries regarding the entry may be made.
-
-(2) Every Inspector and every constable who executes a search warrant shall, not later than 7 days after the seizure of any property pursuant to that warrant, give to the owner or occupier of the place or thing searched, and to every other person whom the Inspector or constable has reason to believe may have an interest in the property seized, a written notice specifying—
-
-- (a) the date and time of the execution of the warrant; and
-- (b) the identity of the person who executed the warrant; and
-- (c) the property seized under the warrant; and
-- (d) the place or thing from which the property was seized; and
-- (e) the place where the property is held.
-
-1991 No 120 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 113(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 113(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 113(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 113: repealed, on 1 October 2012, by [section 243](../2012/24-search-and-surveillance-act-2012.md#DLM2136977) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314112"></a>
 
 #### 114 Custody of property seized
 
-Where property is seized under [section 108](#DLM313895) or pursuant to a search warrant, the property shall be kept in the custody of an Inspector or a constable, except while it is being used in evidence or is in the custody of any body or person for the purposes of any proceedings under this Act, until it is dealt with in accordance with [sections 115 to 118](#DLM314113) or [section 136](#DLM314181).
-
-1957 No 85 s 199(1); 1991 No 120 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 114: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 114: repealed, on 1 October 2012, by [section 243](../2012/24-search-and-surveillance-act-2012.md#DLM2136977) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314113"></a>
 
@@ -2474,30 +2556,13 @@ Where property is seized under [section 108](#DLM313895) or pursuant to a search
 
 #### 118 Disposal of things seized
 
-(1) This section shall apply with respect to anything seized under a search warrant, except where that thing is dealt with in accordance with [sections 115 to 117](#DLM314113).
-
-(2) In any proceedings for an offence relating to anything seized under a search warrant, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in such manner as the court thinks fit.
-
-(3) Any Inspector or any constable may at any time, unless an order has been made under subsection (2), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order as to its disposal. On any such application, the District Court Judge may make any order that a court may make under subsection (2).
-
-(4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her. On any such application, the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a court may make under subsection (2).
-
-(5) Where any person is convicted in any proceedings for an offence relating to anything in respect of which a search warrant has been issued under [section 109](#DLM313896) or [section 109A](#DLM313899) or [section 109B](#DLM314101) enabling seizure, and any order is made under this section, the operation of the order shall be suspended—
-
-- (a) in any case until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or, as the case may require, the time prescribed by the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) for the filing of notice of appeal or an application for leave to appeal; and
-- (b) where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
-- (c) where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
-
-(6) Where the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
-
-1957 No 87 [s 199(3)–(5)](../1957/87-summary-proceedings-act-1957.md#DLM314018); 1963 No 22 s 25(7); 1987 No 85 s 57(8); 1991 No 69 [s 337](../1991/69-resource-management-act-1991.md#DLM239036)
-
 <details><summary>Amendment history</summary>
 
-- Section 118(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 118(5): amended, on 22 February 2005, by [section 23(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 118: repealed, on 1 October 2012, by [section 244](../2012/24-search-and-surveillance-act-2012.md#DLM3330257) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM314118"></a>
 
@@ -2543,7 +2608,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 (1) Every person commits an offence against this Act who supplies to the public or offers for supply to the public—
 
 - (a) any film in respect of which no label has been issued under this Act; or
-- (b) any film that, in contravention of regulations made under this Act, does not have affixed either to it or to any cassette, case, or other container in or on which that film is supplied to the public or offered for supply to the public, the label issued under this Act in respect of that film.
+- (b) any film that, in contravention of regulations made under this Act, does not have displayed either on it or on any cassette, case, or other container in or on which that film is supplied to the public or offered for supply to the public, the label issued under this Act in respect of that film.
 
 (2) Every person commits an offence against this Act who—
 
@@ -2552,7 +2617,7 @@ No action shall lie against any person for any act done in good faith in pursuan
   - (i) fails to display, in the prescribed form and manner, the contents of any label issued under this Act in respect of a film; or
   - (ii) fails to advertise, in the prescribed form and manner, the contents of any such label.
 
-(3) Every person commits an offence against this Act who supplies to the public or offers for supply to the public any film at a time when that film, or the cassette, case, or other container in or on which that film is supplied to the public or offered for supply to the public, has affixed to it, otherwise than in accordance with regulations made under this Act, the label issued under this Act in respect of that film.
+(3) Every person commits an offence against this Act who supplies to the public or offers for supply to the public any film at a time when that film, or the cassette, case, or other container in or on which that film is supplied to the public or offered for supply to the public, has displayed on it, otherwise than in accordance with regulations made under this Act, the label issued under this Act in respect of that film.
 
 (4) Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by [section 7](#DLM313426) or [section 8](#DLM313427) from the requirements of [section 6](#DLM313425).
 
@@ -2562,6 +2627,13 @@ No action shall lie against any person for any act done in good faith in pursuan
 - (b) in the case of a body corporate, $10,000.
 
 1983 No 130 s 24; 1987 No 85 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1)(b): amended, on 1 October 2012, by [section 21(1)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444233) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 120(3): amended, on 1 October 2012, by [section 21(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444233) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 <a id="DLM314124"></a>
 
@@ -2927,7 +2999,7 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 
 #### 132A Aggravating factor to be taken into account in sentencing, etc, for certain publications offences
 
-(1) This section applies to an offence (the **offence**) if it is committed after the commencement and it is an offence against—
+(1) This section applies to an offence (the **offence**) if it is committed after the commencement of this section and it is an offence against—
 
 - (a) [section 124(1)](#DLM314148); or
 - (b) [section 127(4)](#DLM314155); or
@@ -3291,7 +3363,14 @@ the submission of that film to the Classification Office shall be deemed to have
 
 #### 148 Fees charged by Classification Office to be reasonable
 
-Any fee charged under [section 15(6)](#DLM313441) or [section 38(3)](#DLM313479) or [section 40(4)](#DLM313483) for a copy of any document shall be no more than is reasonably required to recover the costs of making that copy.
+Any fee charged under [section 15(6)](#DLM313441) or [section 38(3)](#DLM313479) or [section 39(6)](#DLM313482) for a copy of any document shall be no more than is reasonably required to recover the costs of supplying that copy.
+
+<details><summary>Amendment history</summary>
+
+- Section 148: amended, on 1 October 2012, by [section 22(a)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444234) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 148: amended, on 1 October 2012, by [section 22(b)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444234) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+</details>
 
 ### Regulations
 
@@ -3315,14 +3394,14 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (i) an item on which has been classified under this Act as a restricted publication; and
   - (ii) all other material on which is material to which the labelling body would, in accordance with regulations made under this Act, be permitted to assign a rating:
 - (i) prescribing the form and content of labels to be used for the purposes of this Act, and regulating—
-  - (i) the affixing of such labels to films that are supplied to the public or offered for supply to the public, and to the cassettes, cases, or other containers in or on which such films are kept:
+  - (i) the display of such labels on films that are supplied to the public or offered for supply to the public, and on the cassettes, cases, or other containers in or on which such films are kept:
   - (ii) the public display or advertising, in respect of films exhibited to the public, of the content of such labels:
-  - (iii) the affixing of such labels to, or the display of such labels on, or the inclusion of the content of such labels in, any posters or other advertising material used or intended for use in relation to the advertising of any film to the public:
+  - (iii) the display of such labels on, or the inclusion of the content of such labels in, any posters or other advertising material used or intended for use in relation to the advertising of any film to the public:
 - (j) requiring the display, on premises where films are supplied to the public, offered for supply to the public, or exhibited to the public, of posters and advertising material explaining the ratings and classifications assigned to films under this Act:
 - (ja) requiring the display, on premises where films to which regulations made under paragraph (nd) apply are supplied to the public or offered for supply to the public, of posters and advertising material explaining the ratings and classifications under the Video Recordings Act 1987, and their equivalent ratings and classifications under this Act:
 - (k) prescribing the procedures relating to the examination and approval of film posters by the labelling body and the Classification Office:
-- (l) prescribing the form and content of the register to be kept pursuant to [section 39](#DLM313482):
-- (m) prescribing the form and content of the lists to be produced pursuant to [section 40](#DLM313483):
+- (l) prescribing information to be included in the register of classification decisions:
+- (m) *\[Repealed\]*
 - (n) providing for the dissemination, by the labelling body, of notice of the rating and description (if any) assigned by it to any film, and for the labelling body to charge a reasonable fee for supplying to any person a copy of any such notice:
 - (na) prescribing, in relation to—
   - (i) ratings and classifications under the Video Recordings Act 1987; and
@@ -3341,7 +3420,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Section 149(ha): inserted, on 22 February 2005, by [section 35](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333734) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 149(i)(i): amended, on 1 October 2012, by [section 23(1)(a)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)(i): amended, on 1 October 2012, by [section 23(1)(b)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)(iii): amended, on 1 October 2012, by [section 23(2)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(ja): inserted, on 24 March 1999, by [section 3(1)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(l): replaced, on 1 October 2012, by [section 23(3)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(m): repealed, on 1 October 2012, by [section 23(4)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(na): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nb): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nc): inserted, on 28 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
@@ -3387,7 +3471,7 @@ In [sections 152 to 159](#DLM314433), unless the context otherwise requires,—
 
 (3) For the purposes of [section 39](#DLM313482), where notice of a decision to which this section applies has been published in the *Gazette*, that decision shall be deemed to have been entered in, and to form part of, the register.
 
-(4) For the purposes of the application of [sections 41](#DLM313484) and [42](#DLM313486) to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words “in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1)” as they appear in each of those provisions, there were substituted in each case the word “made”.
+(4) For the purposes of the application of [sections 41](#DLM313484) and [42](#DLM313486) to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words “entered in the register” as they appear in each of those provisions, there were substituted in each case the word “made”.
 
 (5) Subject to [section 155](#DLM314437), where, in respect of a decision to which this section applies (being a decision of the Tribunal), the period of 28 days referred to in section 19(1) of the Indecent Publications Act 1963 within which any party to the proceedings before the Tribunal is entitled to appeal to the High Court against that decision has not, at the date of the commencement of this section, expired, and no such appeal has been lodged before that date,—
 
@@ -3398,7 +3482,7 @@ In [sections 152 to 159](#DLM314433), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 152(4): amended, on 22 February 2005, by [section 36](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333735) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 152(4): amended, on 1 October 2012, by [section 24](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444236) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -3522,7 +3606,7 @@ In [sections 161 to 166](#DLM314448), unless the context otherwise requires,—
 
 (4) For the purposes of [section 39](#DLM313482), every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
 
-(5) For the purposes of the application of [sections 41](#DLM313484) and [42](#DLM313486) to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words “in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1)” as they appear in each of those provisions, there were substituted in each case the word “made”.
+(5) For the purposes of the application of [sections 41](#DLM313484) and [42](#DLM313486) to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words “entered in the register” as they appear in each of those provisions, there were substituted in each case the word “made”.
 
 (6) Subject to [section 164](#DLM314452), where, in respect of a decision to which this section applies (being a decision of the Authority), the period of 30 days prescribed by section 37(1)(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
@@ -3533,7 +3617,7 @@ In [sections 161 to 166](#DLM314448), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 161(5): amended, on 22 February 2005, by [section 37](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333736) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 161(5): amended, on 1 October 2012, by [section 25](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444237) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -3633,7 +3717,7 @@ In [sections 168 to 170](#DLM314461), unless the context otherwise requires,—
 
 (4) For the purposes of [section 39](#DLM313482), every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
 
-(5) For the purposes of the application of [sections 41](#DLM313484) and [42](#DLM313486) to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words “in accordance with [section 40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section 40(1)” as they appear in each of those provisions, there were substituted in each case the word “made”.
+(5) For the purposes of the application of [sections 41](#DLM313484) and [42](#DLM313486) to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words “entered in the register” as they appear in each of those provisions, there were substituted in each case the word “made”.
 
 (6) Where, in respect of a decision to which this section applies (being a decision of the Chief Censor), the period of 30 days prescribed by section 31(1)(a) of the Films Act 1983 within which an application may be made under section 30 of that Act to the Films Censorship Board of Review in respect of the film has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
@@ -3646,7 +3730,7 @@ In [sections 168 to 170](#DLM314461), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 168(5): amended, on 22 February 2005, by [section 38](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333737) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 168(5): amended, on 1 October 2012, by [section 26](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444238) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 
 </details>
 
@@ -4212,11 +4296,88 @@ see section 2
 
 (3) The amendments in this section and section 19 apply only in respect of a decision of the Classification Office made on or after the commencement of this section.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4835751"></a>
+
+#### 1 Title
+
+This Act is the Search and Surveillance Act 2012.
+
+<a id="DLM4835752"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4835755"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4835756"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4835757"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4835758"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4835760"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Films, Videos, and Publications Classification Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Films, Videos, and Publications Classification Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4256,6 +4417,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Films, Videos, and Publications Classification Amendment Act 2012](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444202) (2012 No 62)
+
+Search and Surveillance Act 2012 (2012 No 24):[sections 242–244](../2012/24-search-and-surveillance-act-2012.md#DLM2136976)
 
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033)
 
