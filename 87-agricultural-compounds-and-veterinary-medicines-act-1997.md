@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 21 November 1997
 
@@ -2770,12 +2770,9 @@ No action or proceedings may be brought against any ACVM officer, recognised age
 - (c) inspect, inquire about, or copy any documents or other records including records in an electronic form relating to the obligations imposed under this Act, and remove any documents or other records including records in an electronic form from the place for the purposes of copying such documents or records:
 - (d) order the person in charge of the place to identify and hold any agricultural compound for up to 5 working days.
 
-(3) Every ACVM officer exercising any of the powers conferred by this section must, at the time of exercising that power and thereafter on request, produce—
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [subpart 8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) apply.
 
-- (a) evidence of that person’s appointment as an ACVM officer; and
-- (b) evidence of that person’s identity.
-
-(4) An ACVM officer may take any person on to the place to assist him or her with the inspection.
+(4) *\[Repealed\]*
 
 (5) Nothing in this section limits or affects the privilege against self-incrimination.
 
@@ -2784,9 +2781,8 @@ No action or proceedings may be brought against any ACVM officer, recognised age
 - Section 64(1): substituted, on 18 October 2007, by [section 38(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(1A): inserted, on 18 October 2007, by [section 38(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(2): amended, on 18 October 2007, by [section 38(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 64(3): amended, on 18 October 2007, by [section 38(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 64(3)(a): amended, on 18 October 2007, by [section 38(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 64(4): amended, on 18 October 2007, by [section 38(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970148) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 64(3): replaced, on 1 October 2012, by [section 183](../2012/24-search-and-surveillance-act-2012.md#DLM2136904) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 64(4): repealed, on 1 October 2012, by [section 183](../2012/24-search-and-surveillance-act-2012.md#DLM2136904) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2844,27 +2840,31 @@ If an ACVM officer has issued a prohibition notice under [section 65](#DLM415145
 
 #### 69 Issue of search warrants
 
-(1) Any District Court Judge or Justice of the Peace or any Registrar who is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is in, on, under, or over any place (including any dwellinghouse or marae)—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, that there are reasonable grounds for believing that there is in, on, under, or over any place (including any dwellinghouse or marae)—
 
 - (a) any agricultural compound, substance, mixture of substances, or biological compound that is evidence of an offence committed against [section 55(1)](#DLM415129) or section 55(1A):
 - (b) any agricultural compound, substance, mixture of substances, or biological compound used or intended to be used as an agricultural compound that has been abandoned:
-- (c) any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence under this Act to which paragraph (a) or paragraph (b) applies,—
+- (ba) any trade name product or agricultural compound manufactured or imported in breach of the provisions of this Act:
+- (c) any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence under this Act to which paragraph (a), (b), or (ba) applies,—
 
-may issue a search warrant in the form set out in [Schedule 1](#DLM415458).
+may issue a search warrant.
 
-(2) Every search warrant must be directed either to a constable by name or to every constable or to any ACVM officer by name, but in any of those cases, the warrant may be executed by any constable.
+(2) Subject to subsection (3) and [section 70](#DLM415150), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
 
-(3) On issuing a warrant, the Judge, Justice of the Peace, or Registrar may impose such reasonable conditions on its execution as he or she thinks fit.
+(3) Despite subsection (2), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
-(4) Any constable or any ACVM officer may call any person to assist him or her in the execution of a search warrant.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1): amended, on 1 October 2012, by [section 184(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1): amended, on 1 October 2012, by [section 184(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136905) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 69(1)(a): amended, on 18 October 2007, by [section 41(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970152) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 69(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 69(2): amended, on 18 October 2007, by [section 41(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970152) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 69(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 69(4): amended, on 18 October 2007, by [section 41(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970152) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 69(1)(ba): inserted, on 1 October 2012, by [section 184(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1)(c): amended, on 1 October 2012, by [section 184(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(2): replaced, on 1 October 2012, by [section 184(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(3): replaced, on 1 October 2012, by [section 184(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(4): repealed, on 1 October 2012, by section 184(4) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2872,44 +2872,25 @@ may issue a search warrant in the form set out in [Schedule 1](#DLM415458).
 
 #### 70 Powers of entry with warrant
 
-(1) Every warrant, subject to any conditions imposed under subsection (3), authorises the constable or the ACVM officer who is executing it and any person called on by that constable or ACVM officer to assist—
+(1) Without limiting the powers conferred by any warrant issued under [section 69(1)](#DLM415149), and subject to any conditions imposed by the issuing officer, every warrant issued under that section authorises the constable or the ACVM officer who is executing it, and any person called on by that constable or ACVM officer to assist, to seize and detain any trade name product or agricultural compound that—
 
-- (a) to enter the place, dwellinghouse, or marae on 1 occasion within 14 days after the date of the issue of the warrant at any time that is reasonable in the circumstances; and
-- (b) to use such force, both for making entry (either by breaking open doors or otherwise) and for breaking open anything on the place, dwellinghouse, or marae, as is reasonable in the circumstances; and
-- (c) to search for and seize—
-  - (i) any agricultural compound, any trade name product, or substance, mixture of substances, or biological compound used or intended to be used as an agricultural compound found on the place, dwellinghouse, or marae where it is suspected on reasonable grounds to be evidence of an offence committed against [section 55(1)](#DLM415129) or section 55(1A):
-  - (ii) any documents or other records or things which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act; and
-- (d) to take any photographs, and make any drawings, of any structure, container, packaging, or label, or any other thing where there are reasonable grounds to believe that the structure, container, packaging, or label or other thing is in breach of the provisions of this Act or regulations; and
-- (e) to seize and detain any trade name product or any agricultural compound manufactured or imported in breach of the provisions of this Act; and
-- (f) to seize and detain any trade name product or any agricultural compound that—
-  - (i) is a risk to public health, agricultural security, trade in or market access for primary produce, the welfare of animals, or may breach domestic food residue standards; and
-  - (ii) appears to an ACVM officer, who has made such inquiries as appear reasonable in the circumstances, to have been abandoned or have no apparent or readily identifiable owner.
+- (a) is a risk to public health, agricultural security, trade in or market access for primary produce, or the welfare of animals, or that may breach domestic food residue standards; and
+- (b) appears to an ACVM officer, who has made such inquiries as appear reasonable in the circumstances, to have been abandoned or to have no apparent or readily identifiable owner.
 
-(2) Any constable or ACVM officer who executes a search warrant must carry the warrant with him or her, and produce it for inspection—
+(2) *\[Repealed\]*
 
-- (a) on first entering the place, dwellinghouse, or marae, to the person appearing to be in charge of the place, dwellinghouse, or marae; and
-- (b) whenever subsequently required to do so, on the place, dwellinghouse, or marae, by any other person appearing to be in charge of the place, dwellinghouse, or marae or any part of the place, dwellinghouse, or marae.
+(3) *\[Repealed\]*
 
-(3) Where the occupier of the place, dwellinghouse, or marae is not present at the time the search warrant is executed, the constable or ACVM officer must leave in a prominent place on the place, dwellinghouse, or marae a written statement of the time and date of the search, and the name of the constable or ACVM officer, and the address of the Police station or other office to which enquiries should be made.
-
-(4) Where any trade name product, any agricultural compound, trade name products, substance, mixture of substances, or biological compound, or books, documents, or other records or things is, or are, seized in execution of a search warrant, the constable or ACVM officer executing the warrant must leave in a prominent place on the place, dwellinghouse, or marae or send to the occupier, within 10 working days after the search, a written inventory of all things so seized.
+(4) *\[Repealed\]*
 
 (5) Where any action is taken under a warrant in, on, under or over a dwellinghouse, or marae, that action must be taken in the presence of a constable.
 
 <details><summary>Amendment history</summary>
 
-- Section 70(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 70(1): amended, on 18 October 2007, by [section 42(1)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(1)(c)(i): amended, on 18 October 2007, by [section 42(1)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(1)(e): amended, on 18 October 2007, by [section 42(1)(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(1)(f)(i): substituted, on 18 October 2007, by [section 42(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(1)(f)(ii): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 70(2): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 70(3): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 70(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 70(4): amended, on 18 October 2007, by [section 42(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970153) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 70(1): replaced, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 70(2): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 70(3): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2 012 (2012 No 24).
+- Section 70(4): repealed, on 1 October 2012, by [section 185](../2012/24-search-and-surveillance-act-2012.md#DLM2136906) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 70(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2918,17 +2899,20 @@ may issue a search warrant in the form set out in [Schedule 1](#DLM415458).
 
 #### 71 Disposal of property seized
 
-(1) Except as provided in subsection (2) of this section, [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies to any property seized by any constable under a search warrant issued under [section 69](#DLM415149) and, with the necessary modifications, to any property seized by any ACVM officer under such a warrant.
+(1) Subject to subsection (3), [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply in respect of any property seized by any constable under a search warrant issued under [section 69](#DLM415149) and, with the necessary modifications, in respect of any property seized by any ACVM officer under such a warrant.
 
-(2) If proceedings for an offence relating to the property seized are not brought within a period of 6 months after the date of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her; and on any such application the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for the proceedings to be brought, or may make any order that a court may make under [section 199(3)(a)](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957.
+(2) *\[Repealed\]*
 
-(3) Where any agricultural compound or trade name product is seized under [section 70(1)(f)(ii)](#DLM415150), and no person is charged with an offence under this Act or applies to have the agricultural compound or trade name product returned, the agricultural compound or trade name product must be disposed of as directed by the Director-General.
+(3) Where any agricultural compound or trade name product is seized under [section 70(1)](#DLM415150), and no person is charged with an offence under this Act or applies to have the agricultural compound or trade name product returned, the agricultural compound or trade name product must be disposed of as directed by the Director-General.
+
+(4) If any person is convicted of an offence to which the seized property relates, the court may, if it thinks fit, order that the item be disposed of as the court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the Commissioner of Police or the Director-General.
 
 <details><summary>Amendment history</summary>
 
-- Section 71(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 71(1): amended, on 18 October 2007, by [section 43(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970154) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 71(1): amended, on 18 October 2007, by [section 43(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970154) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 71(1): replaced, on 1 October 2012, by [section 186(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136907) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71(2): repealed, on 1 October 2012, by [section 186(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136907) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71(3): amended, on 1 October 2012, by [section 186(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136907) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71(4): inserted, on 1 October 2012, by [section 186(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136907) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -3570,7 +3554,13 @@ they are to be treated as having been revoked with the close of 31 December in t
 
 #### 84 Amendment of Schedule 1
 
-The Governor-General may from time to time, by Order in Council, amend the form set out in [Schedule 1](#DLM415458) or revoke that form and substitute a new form.
+<details><summary>Amendment history</summary>
+
+- Section 84: repealed, on 1 October 2012, by [section 187](../2012/24-search-and-surveillance-act-2012.md#DLM4355900) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM415183"></a>
 
@@ -4058,40 +4048,9 @@ The enactments specified in [Schedule 2](#DLM415460) are amended in the manner i
 
 [s 69](#DLM415149)
 
-[Section 69](#DLM415149) Agricultural Compounds and Veterinary Medicines Act 1997
-
-**To** every constable
-
-*or* \[*full name*\], an ACVM officer or \[*full name*\] constable
-
-I am satisfied on an application in writing made on oath by \[*full name*\], an ACVM officer under the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576) that there is reasonable ground for believing that there is (or are) on, in, under or over
-
-\[*description of place, dwellinghouse, or marae*\]
-
-the following thing (or things) which or each of which is a thing
-
-- in respect of which an offence against the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576) has been or may have been committed; or
-- that is or may be evidence of the commission of an offence against the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576); or
-- that is intended to be used for the commission of an offence against the [Agricultural Compounds and Veterinary Medicines Act 1997](#DLM414576).
-
-\[*Description of thing or things and, in respect of each, reference to offence concerned*\]
-
-**I authorise you** to enter and search that place on 1 occasion at any reasonable time within 14 days of the date of this warrant.
-
-###### This warrant is issued subject to the conditions specified below
-
-If issued to a named ACVM officer in respect of a dwellinghouse or marae, this warrant may not be executed unless the ACVM officer executing it is accompanied by a constable.
-
-\[*Other conditions (if any)*\]
-
-Issued at: \[*place, date*\]
-
-District Court Judge<br>(*or* Justice of the Peace)<br>(*or* Registrar (not being a constable)).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule 1: amended, on 18 October 2007, by [section 54](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970182) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Schedule 1: repealed, on 1 October 2012, by [section 188](../2012/24-search-and-surveillance-act-2012.md#DLM4355901) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -4422,11 +4381,88 @@ This Act amends the Agricultural Compounds and Veterinary Medicines Act 1997.
 
 A person who, immediately before the commencement of this Act, was recognised to carry out specified functions under section 62 of the principal Act is deemed to have been recognised to carry out those specified functions under Part 3A of the principal Act, and anything evidencing the recognition is valid as a notice of recognition under Part 3A of the principal Act until it expires or is suspended or revoked.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4837300"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4837301"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4837304"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4837305"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4837306"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4837307"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4837309"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4468,6 +4504,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Agricultural Compounds and Veterinary Medicines Amendment Act 2012](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453000) (2012 No 58)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 183–188](../2012/24-search-and-surveillance-act-2012.md#DLM2136904)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
