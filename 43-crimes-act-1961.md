@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 1 November 1961
 
@@ -1831,27 +1831,9 @@ whether the document would, by its unauthorised disclosure at the time of the al
 
 #### 78D Search without warrant
 
-(1) Where a constable who is of or above the level of position of inspector is satisfied that there is reasonable ground for believing—
-
-- (a) that there is in any building, aircraft, ship, hovercraft, carriage, vehicle, box, receptacle, premises, or place—
-  - (i) any thing upon or in respect of which an offence against [section 78](#DLM328526) has been or is suspected of having been committed; or
-  - (ii) any thing which there is reasonable ground to believe will be evidence as to the commission of any such offence; or
-  - (iii) any thing which there is reasonable ground to believe is intended to be used for the purpose of committing any such offence; and
-- (b) that the case is one of great emergency and that immediate action is necessary,—
-
-he may by a written order signed by him give to any constable the like authority that may be given by a search warrant issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, and the provisions of that section shall apply accordingly with all necessary modifications.
-
-(2) Every constable exercising the authority conferred by an order made under subsection (1) shall identify himself to any person in or on the building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place who questions his right to enter and search it, and shall also tell such person that the search is being made pursuant to that subsection. He shall also, if not in uniform and if so required, produce evidence that he is a constable.
-
-(3) Any constable who is of or above the level of position of inspector who exercises the power conferred by subsection (1) shall, within 3 days after the day on which he exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
-
 <details><summary>Amendment history</summary>
 
-- Section 78D: inserted, on 1 July 1983, by section 2(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
-- Section 78D(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 78D(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 78D(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 78D(3): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 78D: repealed, on 1 October 2012, by [section 325(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -4565,35 +4547,13 @@ Every one is liable to imprisonment for a term not exceeding 1 year who assaults
 
 #### 202B Powers in respect of crime against section 202A
 
-(1) Where any constable has reasonable grounds for believing that any person is committing an offence against [section 202A(4)(a)](#DLM329710) he may—
-
-- (a) stop and search that person and any package or receptacle he has with him that the constable has reasonable grounds for believing contains any knife, offensive weapon, or disabling substance, and may detain that person for as long as is reasonably necessary to conduct that search:
-- (b) stop and search any vehicle in which that person is travelling or from which he has alighted if the constable has reasonable grounds for believing that the vehicle contains any knife, offensive weapon, or disabling substance, and may detain that vehicle for as long as is reasonably necessary to conduct that search;—
-
-and in any such case the constable may take possession of any knife, offensive weapon, or disabling substance found.
-
-(2) Every constable exercising the powers conferred by subsection (1) shall identify himself to every person searched, tell him that the search is being made under this section, and, if not in uniform and if so required, produce evidence that he is a constable.
-
-(2A) If it is necessary for any constable to stop a vehicle for the purpose of exercising the power conferred by subsection (1)(a) to search a person who is in the vehicle, [sections 314B to 314D](#DLM331223) apply with any necessary modifications as if references in those sections to a statutory search power are references to subsection (1)(a).
-
-(2B) Despite [section 314A](#DLM331219), [sections 314B to 314D](#DLM331223) apply to the exercise of the power to stop a vehicle conferred by subsection (1)(b).
-
-(3) Where any person is convicted of a crime against [section 202A](#DLM329710), the court may make an order for the forfeiture or disposal of any knife, offensive weapon, or substance in respect of which the crime was committed.
-
-1927 No 35 s 53A(3)–(6); 1976 No 157 s 4(1); 1979 No 133 s 2
-
 <details><summary>Amendment history</summary>
 
-- Section 202B: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Summary Offences Act 1981 (1981 No 113).
-- Section 202B(1): amended, on 1 August 1987, by section 2(2)(c) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
-- Section 202B(1)(a): amended, on 1 August 1987, by section 2(2)(a) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
-- Section 202B(1)(b): amended, on 1 August 1987, by section 2(2)(c) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
-- Section 202B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 202B(2A): inserted, on 1 January 1998, by [section 3](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418009) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 202B(2B): inserted, on 1 January 1998, by [section 3](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418009) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 202B(3): amended, on 1 August 1987, by section 2(2)(d) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 202B: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM329722"></a>
 
@@ -5070,7 +5030,7 @@ A person who claims in good faith a right to the possession of a young person un
 - Section 216B: inserted, on 6 August 1979, by section 2 of the Crimes Amendment Act 1979 (1979 No 5).
 - Section 216B heading: amended, on 1 October 2003, by [section 10(1)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(1): amended, on 1 October 2003, by [section 10(2)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 216B(1): amended, on 1 October 2003, by [section 10(3)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39)
+- Section 216B(1): amended, on 1 October 2003, by [section 10(3)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(1): amended, on 14 October 1999, by section 10(1) of the Penal Institutions Amendment Act 1999 (1999 No 114).
 - Section 216B(2): substituted, on 1 February 1998, by [section 4(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418010) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 216B(2)(b)(i): replaced, on 18 April 2012, by [section 325(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -5579,71 +5539,25 @@ Every one who commits theft is liable as follows:
 
 #### 224 Power of search for goods stolen or unlawfully obtained in transit
 
-(1) This section applies if—
-
-- (a) any constable has reasonable grounds for believing that any property that has been stolen or unlawfully obtained is—
-  - (i) in the possession of any person; or
-  - (ii) in any container, package, or receptacle; or
-  - (iii) in or on any aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle; and
-- (b) the person, container, package, receptacle, aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle is—
-  - (i) in any airport or in or on any port or harbour or waterway; or
-  - (ii) in or on any railway or railway line or railway station or in any depot, terminus, or yard; or
-  - (iii) in or on any other place used between trips by vehicles engaged in the carriage of goods for reward.
-
-(2) In the circumstances specified in subsection (1), the constable may, without warrant, search and detain for the purpose of searching the person, container, package, receptacle, aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle, and may take possession of any property described in subsection (1)(a) found during the search.
-
-(3) If it is necessary for any constable to stop a vehicle for the purpose of exercising the power conferred by subsection (2) to search a person who is in the vehicle, [sections 314A to 314D](#DLM331219) apply with any necessary modifications as if references in those sections to a statutory search power were references to the power to search a person under subsection (2).
-
-(4) Subsection (3) does not limit the application of [sections 314A to 314D](#DLM331219) in respect of the stopping of any vehicle for the purpose of exercising the power to search the vehicle under subsection (2).
-
-(5) Any constable conducting a search under subsection (2) may use reasonable force, if necessary,—
-
-- (a) to break open any container, package, or receptacle:
-- (b) to effect entry to any aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle.
-
-1961 No 43 [s 227A](#DLM330223)
-
 <details><summary>Amendment history</summary>
 
-- Section 224: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 224(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 224(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 224(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 224(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 224: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM330213"></a>
 
 #### 225 Power to search vehicles for goods stolen or obtained by crimes involving dishonesty
 
-(1) Any constable who has reasonable grounds for believing that any property that is stolen or obtained by a crime involving dishonesty is in or on any vehicle may, without warrant, search that vehicle for the purpose of locating that property.
-
-(2) Any constable conducting a search under subsection (1) may use reasonable force, if necessary, to effect entry to the vehicle.
-
-(3) During a search under subsection (1), any constable may seize any property that is—
-
-- (a) stolen or obtained by a crime involving dishonesty; and
-- (b) found in or on the vehicle.
-
-(4) Every constable must, before conducting a search under subsection (1),—
-
-- (a) identify himself or herself to any person in or on the vehicle; and
-- (b) if the constable is not in uniform and if so required, produce evidence that the constable is a constable; and
-- (c) tell any person in or on the vehicle that the search is being conducted under this section.
-
-1961 No 43 [s 227B](#DLM330227)
-
 <details><summary>Amendment history</summary>
 
-- Section 225: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 225(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 225(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 225(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 225(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 225(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 225: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM330215"></a>
 
@@ -7652,7 +7566,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Heading: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -7660,105 +7574,49 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 314A Statutory search power
 
-(1) For the purposes of [sections 314B](#DLM331223) and [314C](#DLM331225), a **statutory search power** means any power conferred by statute that expressly authorises any constable to search a vehicle, but does not include a power that itself authorises any constable to stop a vehicle.
-
-(2) A power conferred by statute described in subsection (1) is a statutory search power for the purposes of [sections 314B](#DLM331223) and [314C](#DLM331225) whether or not the power conferred by statute—
-
-- (a) involves the issue of a warrant:
-- (b) authorises any other person to exercise that power.
-
-(3) For the purposes of this section and [sections 314B](#DLM331223) and [314C](#DLM331225), the term **vehicle** does not include any aircraft, hovercraft, ship or ferry or other vessel, train, or carriage.
-
 <details><summary>Amendment history</summary>
 
-- Section 314A: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 314A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314A: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331223"></a>
 
 #### 314B General power to stop vehicles
 
-(1) Any constable may stop a vehicle for the purpose of conducting a search under a statutory search power if the constable is satisfied that,—
-
-- (a) in respect of a statutory search power to search without a warrant, the ground or grounds, as the case may be, for exercising that statutory search power, as set out in the applicable statute, exist; or
-- (b) in respect of a statutory search power to search with a warrant, the warrant has been issued and is in force.
-
-(2) Any constable who stops a vehicle under subsection (1) must—
-
-- (a) be wearing a uniform or distinctive cap, hat, or helmet with a badge of authority affixed to that cap, hat, or helmet; or
-- (b) be following immediately behind the vehicle in a motor vehicle displaying flashing blue lights, or flashing blue and red lights, and sounding a siren.
-
-(3) A person driving a vehicle must stop the vehicle as soon as is practicable on being required to do so by a constable exercising the stopping power conferred by subsection (1).
-
-(4) Every constable exercising the stopping power conferred by subsection (1) must, immediately after the vehicle has stopped,—
-
-- (a) identify himself or herself to the driver of the vehicle; and
-- (b) tell the driver that the stopping power is being exercised under this section for the purpose of exercising a statutory search power; and
-- (c) tell the driver the statutory search power in respect of which the stopping power is being exercised; and
-- (d) if not in uniform and if so required, produce evidence that he or she is a constable.
-
-(5) Subsection (4) does not limit any other duties that a constable must carry out when exercising the applicable statutory search power.
-
-(6) Despite subsection (5), a constable need not carry out any duty that is contained in the applicable statutory search power if that duty is exactly the same as a duty contained in subsection (4).
-
-(7) This section does not limit or affect the powers of any person other than a constable under any power of search conferred by statute.
-
 <details><summary>Amendment history</summary>
 
-- Section 314B: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 314B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(4)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314B(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331225"></a>
 
 #### 314C Powers incidental to stopping vehicles under section 314B
 
-(1) This section applies whenever a vehicle is stopped under [section 314B](#DLM331223).
-
-(2) Any constable may do either or both of the following:
-
-- (a) require any person in or on the vehicle to state his or her name, address, and date of birth, or such of those particulars as the constable may specify:
-- (b) require that the vehicle remain stopped for as long as is reasonably necessary to enable a statutory search power to be exercised.
-
-(3) This section does not limit or affect the exercise of any other power, whether express or implied, that is incidental to the applicable statutory search power.
-
 <details><summary>Amendment history</summary>
 
-- Section 314C: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 314C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314C(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314C: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331227"></a>
 
 #### 314D Offences relating to stopping vehicles under section 314B
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
-
-- (a) fails to stop as soon as is practicable when required to do so by a constable exercising the power conferred by [section 314B(1)](#DLM331223); or
-- (b) fails to comply with a requirement made by a constable under paragraph (a) or paragraph (b) of [section 314C(2)](#DLM331225).
-
-(2) Any constable may arrest without warrant any person whom the constable has good cause to suspect has committed an offence against subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 314D: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 314D(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314D(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 314D(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314D: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 ### Arrest
 
@@ -7835,191 +7693,61 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 317 Power to enter premises to arrest offender or prevent offence
 
-(1) Where any constable is authorised by this Act or by any other enactment to arrest any person without warrant, that constable, and all persons whom he calls to his assistance, may enter on any premises, by force if necessary, to arrest that person if the constable—
-
-- (a) has found that person committing any offence punishable by imprisonment and is freshly pursuing that person; or
-- (b) has good cause to suspect that that person has committed any such offence on those premises.
-
-(2) Any constable, and all persons whom he calls to his assistance, may enter on any premises, by force if necessary, to prevent the commission of any offence that would be likely to cause immediate and serious injury to any person or property, if he believes, on reasonable and probable grounds, that any such offence is about to be committed.
-
-(3) If, in any case to which this section applies, the constable is not in uniform and any person in actual occupation of the premises requires him to produce evidence of his authority, he shall before entering on the premises produce his badge or other evidence that he is a constable.
-
-(4) Nothing in this section shall affect in any way the power of any constable to enter any premises pursuant to a warrant.
-
 <details><summary>Amendment history</summary>
 
-- Section 317(1)(a): amended, on 26 December 1989, by [section 3(6)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
+- Section 317: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331236"></a>
 
 #### 317A Power to stop vehicles for purpose of arrest
 
-(1) Any constable who—
-
-- (a) has reasonable grounds to suspect that there is in or on any vehicle any person who either—
-  - (i) is unlawfully at large; or
-  - (ii) has committed an offence punishable by imprisonment; and
-- (b) either—
-  - (i) is wearing a uniform or a distinctive cap, hat, or helmet with a badge of authority affixed thereto; or
-  - (ii) is following immediately behind the vehicle in a motor vehicle displaying flashing blue lights, or flashing blue and red lights, and sounding a siren—
-
-  may stop the vehicle for the purpose of arresting that person.
-
-(2) A person driving a vehicle must stop the vehicle as soon as is practicable on being required to do so by a constable exercising the power conferred by subsection (1).
-
-(3) Every constable exercising any power conferred by subsection (1) must, immediately after the vehicle has stopped,—
-
-- (a) identify himself or herself to the driver of the vehicle; and
-- (b) tell the driver that the power is being exercised under this section; and
-- (c) if not in uniform and if so required, produce evidence that he or she is a constable.
-
-(4) Where a vehicle fails to stop at a road block established under [section 317B](#DLM331245), subsection (1) applies and any constable may, in relation to that vehicle and any person in or on it, exercise all or any of the powers conferred by this section and [sections 317AA](#DLM331239) and [317AB](#DLM331242).
-
-(5) For the purposes of this section, the term **unlawfully at large**, in relation to any person, includes (but is not limited to) any case where a warrant for the arrest of that person is for the time being in force.
-
-1961 No 43 [s 202B](#DLM329717); 1981 No 113 [s 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746); Road Traffic Act 1988 s 163 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 317A: substituted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317A(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317A(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317A(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317A(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317A: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331239"></a>
 
 #### 317AA Powers incidental to stopping vehicles under section 317A
 
-(1) Subject to [section 317A(3)](#DLM331236), where any vehicle is stopped pursuant to section 317A, any constable may do all or any of the following:
-
-- (a) require any person in or on any such vehicle to state his or her name, address, and date of birth, or such of those particulars as the constable may specify:
-- (b) search the vehicle for the purpose of—
-  - (i) locating a person referred to in [section 317A(1)(a)](#DLM331236); or
-  - (ii) locating property that is evidence of the commission of the offence in respect of which the vehicle is stopped pursuant to [section 317A(1)(a)(ii)](#DLM331236),—
-
-  if the constable or any other constable believes on reasonable grounds that such a person, or such property, is in or on the vehicle:
-
-- (c) use reasonable force to enter a vehicle for the purpose of conducting a search pursuant to paragraph (b):
-- (d) require that the vehicle remain stopped for as long as is reasonably necessary to enable a constable to exercise any powers conferred by this subsection, regardless of whether such powers are exercised in respect of—
-  - (i) the vehicle; or
-  - (ii) the occupants of the vehicle; or
-  - (iii) the property in or on the vehicle.
-
-(2) Every constable exercising any power conferred by subsection (1)(b) must, before conducting the search, tell the driver the object of the proposed search.
-
 <details><summary>Amendment history</summary>
 
-- Section 317AA: inserted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317AA(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317AA(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317AA(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317AA(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317AA(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AA: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331242"></a>
 
 #### 317AB Offences relating to stopping vehicles under section 317A
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
-
-- (a) fails to stop as soon as is practicable when required to do so by a constable exercising the power conferred by [section 317A(1)](#DLM331236); or
-- (b) fails to comply with a requirement made by a constable under paragraph (a) or paragraph (d) of [section 317AA(1)](#DLM331239).
-
-(2) Any constable may arrest without warrant any person whom the constable has good cause to suspect has committed an offence against subsection (1).
-
-1962 No 135 [s 66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 317AB: inserted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317AB(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317AB(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317AB(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AB: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM331245"></a>
 
 #### 317B Road blocks
 
-(1) Where any senior constable (holding a level of position not lower than sergeant) has reasonable grounds to suspect that there is in or on any vehicle any person who—
-
-- (a) has committed an offence punishable by a term of imprisonment of 7 years or more; or
-- (b) is unlawfully at large,—
-
-that senior constable may authorise the establishment of a road block for the purpose of arresting that person if he or she—
-
-- (c) has reasonable grounds to suspect that the vehicle may travel past the place where it is proposed that the road block be established; and
-- (d) is satisfied that as far as is reasonably practicable the safety of all road users will be ensured in the area in which the road block is established.
-
-(2) An authorisation under this section—
-
-- (a) shall operate for an initial period not exceeding 24 hours, specified by the person giving the authorisation:
-- (b) may be renewed from time to time by a District Court Judge for such further period not exceeding 24 hours as the Judge may specify in writing.
-
-(3) An authorisation may be granted under this section orally or in writing, but in every case the person giving the authorisation shall keep or cause to be kept a written record of the following matters:
-
-- (a) the place at which the establishment of a road block was authorised:
-- (b) the period or periods for which the authorisation was granted or renewed:
-- (c) the grounds on which the authorisation was granted or renewed.
-
-(4) Subject to subsection (5), where a road block is authorised under this section, any constable may do all or any of the following:
-
-- (a) establish a road block at the place or places specified in the authorisation:
-- (b) stop vehicles at or in the vicinity of the road block:
-- (c) require any person in or on any such vehicle to state his or her name, address, and date of birth, or such of those particulars as the constable may specify:
-- (d) search the vehicle for the purpose of locating a person referred to in paragraph (a) or paragraph (b) of subsection (1), if the constable or any other constable believes on reasonable grounds that the person is in or on the vehicle:
-- (e) use reasonable force to enter a vehicle for the purpose of locating a person referred to in paragraph (a) or paragraph (b) of subsection (1), if the constable or any other constable believes on reasonable grounds that such a person is in the vehicle:
-- (f) require that the vehicle remain stopped for as long as is reasonably necessary to enable a constable to exercise any powers conferred by this subsection, regardless of whether such powers are exercised in respect of—
-  - (i) the vehicle; or
-  - (ii) the occupants of the vehicle.
-
-(5) Every constable exercising the power conferred by any of paragraphs (b) to (f) of subsection (4) shall identify himself or herself to the driver of the vehicle, tell the driver that the power is being exercised under this section, and, if not in uniform and if so required, produce evidence that he or she is a constable.
-
-(6) *\[Repealed\]*
-
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
-
-- (a) fails to stop, as soon as is practicable, when required to do so by a constable exercising the power conferred by subsection (4)(b); or
-- (b) fails to comply with a requirement made by a constable under paragraph (c) or paragraph (f) of subsection (4).
-
-(7A) Any constable may arrest without warrant any person whom the constable has good cause to suspect has committed an offence against subsection (7).
-
-(8) For the purposes of this section, **road block** means any form of barrier or obstruction preventing or limiting the passage of vehicles.
-
-(9) For the purposes of this section, a person is not unlawfully at large by reason only of the fact that a warrant for the arrest of that person is for the time being in force.
-
-Police and Criminal Evidence Act 1984 s 4 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 317B: inserted, on 1 September 1993, by section 3 of the Crimes Amendment Act (No 2) 1993 (1993 No 46).
-- Section 317B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 317B(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(4): amended, on 1 January 1998, by [section 23(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317B(4)(c): substituted, on 1 January 1998, by [section 23(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317B(4)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(4)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(4)(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(4)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(6): repealed, on 1 January 1998, by [section 23(3)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317B(7): amended, on 1 January 1998, by [section 23(4)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317B(7)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(7)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 317B(7A): inserted, on 1 January 1998, by [section 23(5)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317B(7A): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317B: repealed, on 1 October 2012, by [section 325(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 ### Bail
 
@@ -9747,7 +9475,7 @@ The Attorney-General may at any time after any person has been committed for tri
 
 (2) A court may, if it considers that the interests of justice so require, exclude any person from the hearing of an application under [section 378A](#DLM1399224) or [378D](#DLM1399247), or forbid any report or account of any evidence given or referred to at such a hearing or prohibit the publication of the name of the acquitted person or of any other person connected with a retrial for which leave is sought or has been granted.
 
-(3) For the purposes of subsection (2), [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5  of the Criminal Procedure Act 2011, so far as it is applicable, applies with the necessary modifications.
+(3) For the purposes of subsection (2), [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5 of the Criminal Procedure Act 2011, so far as it is applicable, applies with the necessary modifications.
 
 <details><summary>Amendment history</summary>
 
@@ -12224,13 +11952,9 @@ This Act amends the Crimes Act 1961.
 
 see section 2
 
-<a id="DLM4430211"></a>
-
 #### 1 Title
 
 This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4430212"></a>
 
 #### 2 Commencement
 
@@ -12242,11 +11966,27 @@ This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveil
 
 (4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+## Part 1 General provisions
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
 ## Part 5 Amendments, repeals, and miscellaneous provisions
 
 ### Subpart 4 Regulation-making powers, transitional provisions, and review provision
 
-<a id="DLM4430252"></a>
+### Transitional provisions
 
 #### 346 Transitional provision relating to Part 11A of Crimes Act 1961
 
@@ -12265,7 +12005,7 @@ This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveil
 
 ### 1 General
 
-This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 18 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12306,7 +12046,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Search and Surveillance Act 2012 (2012 No 24): [section 325(2)–(3), (5), (7)–(13)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120)
+Search and Surveillance Act 2012 (2012 No 24): [section 325](../2012/24-search-and-surveillance-act-2012.md#DLM2137120)
 
 [Crimes Amendment Act 2012](../2012/8-crimes-amendment-act-2012.md#DLM4014000) (2012 No 8)
 
