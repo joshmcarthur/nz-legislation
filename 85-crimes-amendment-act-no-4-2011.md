@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Crimes Amendment Act (No 4) 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/85/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/85-crimes-amendment-act-no-4-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/85/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 17 October 2011
 
@@ -59,11 +59,11 @@ OIC SR 2011/412 2012-03-05
 
 Sections 4(1) and 5 come into force on 5 March 2012.
 
-OIC 2013-10-17
+OIC SR 2013/160 2013-07-01
 
 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
-This Act may be brought into force earlier than this date by OIC. See section 2(2) and (3) above.
+Rest of this Act bought into force by SR 2013/160. See section 2(2) and (3) above.
 
 <a id="DLM4057907"></a>
 
@@ -295,18 +295,6 @@ Insert after section 243:
 >
 > A person charged with an offence against section 243(2) or (3) of this Act or section 12B of the Misuse of Drugs Act 1975 in respect of any property that is the proceeds of a serious offence may be charged whether or not the person who committed that serious offence has been charged or convicted or is amenable to justice
 
-<a id="DLM4057953"></a>
-
-#### [Section 312I(2)](../1961/43-crimes-act-1961.md#DLM330981)
-
-Omit “summary”.
-
-<a id="DLM4057954"></a>
-
-#### [Section 312K(2)](../1961/43-crimes-act-1961.md#DLM330989)
-
-Omit “summary”.
-
 <a id="DLM4057955"></a>
 
 #### [Section 313](../1961/43-crimes-act-1961.md#DLM331215)
@@ -318,24 +306,6 @@ Repeal.
 #### [Section 314](../1961/43-crimes-act-1961.md#DLM331216)
 
 Repeal.
-
-<a id="DLM4057957"></a>
-
-#### [Section 314D(1)](../1961/43-crimes-act-1961.md#DLM331227)
-
-Omit “summary”.
-
-<a id="DLM4057958"></a>
-
-#### [Section 317AB(1)](../1961/43-crimes-act-1961.md#DLM331242)
-
-Omit “summary”.
-
-<a id="DLM4057959"></a>
-
-#### [Section 317B(7)](../1961/43-crimes-act-1961.md#DLM331245)
-
-Omit “summary”.
 
 <a id="DLM4057960"></a>
 
@@ -405,11 +375,17 @@ Subsection (3): omit “read as a reference to an indictment or, as the case may
 
 [Form 4](../1961/43-crimes-act-1961.md#DLM332418): repeal.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 October 2012, by [section 326(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356917) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Crimes Amendment Act (No 4) 2011. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crimes Amendment Act (No 4) 2011. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -449,5 +425,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 326](../2012/24-search-and-surveillance-act-2012.md#DLM4356917)
 
 [Crimes Amendment Act (No 4) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/412-crimes-amendment-act-no-4-2011-commencement-order-2011.md#DLM4153400) (SR 2011/412)
