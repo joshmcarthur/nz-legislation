@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 26 August 1993
 
@@ -5505,6 +5505,24 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 (4) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
 
+2014-07-01
+
+[Biosecurity (Psa—Kiwifruit Levy) Order 2013](../../../secondary-legislation/pco-drafted/2013/140-biosecurity-psa-vkiwifruit-levy-order-2013.md#DLM5179000)
+
+This order deemed to be revoked at the close of 30 June 2014 unless it is confirmed by prior to that date.
+
+2014-07-01
+
+[Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md)
+
+This order deemed to be revoked at the close of 30 June 2014 unless it is confirmed prior to that date.
+
+2014-07-01
+
+[Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md)
+
+This order deemed to be revoked at the close of 30 June 2014 unless confirmed by an Act of Parliament prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 100S: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -6584,9 +6602,9 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 #### 110 Warrant to inspect dwellinghouse, marae, etc
 
-(1) A District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable) may, on the written application of an inspector or authorised person made on oath, issue a warrant in the prescribed form authorising the inspector or authorised person to enter and inspect the dwellinghouse, marae, or building associated with a marae specified in the application.
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by an inspector or authorised person, issue a warrant authorising the inspector or authorised person to enter and inspect the dwellinghouse, marae, or building associated with a marae specified in the application.
 
-(2) Such a warrant may be issued only if the Judge, Justice, Magistrate, or Registrar is satisfied that there is reasonable ground for believing that—
+(2) Such a warrant may be issued only if the issuing officer is satisfied that there is reasonable ground for believing that—
 
 - (a) there is, on or in the place (being a dwellinghouse, marae, or building associated with a marae) specified in the application, any pest, pest agent, unwanted organism, unauthorised goods, or risk goods; or
 - (b) an activity that is regulated by or under the Act is being carried out on or in the place (being a dwellinghouse, marae, or building associated with a marae) specified in the application.
@@ -6596,10 +6614,14 @@ may search the person, and take possession of any uncleared risk goods or unauth
 - (a) authorises the inspector or authorised person to enter and inspect the place concerned on 1 occasion within 14 days of the issue of the warrant; and
 - (b) may be unconditional or subject to conditions.
 
+(4) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
+
 <details><summary>Amendment history</summary>
 
 - Section 110: substituted, on 8 July 2003, by [section 17](../2003/38-biosecurity-amendment-act-2003.md#DLM199749) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 110(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 110(1): replaced, on 1 October 2012, by [section 203(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 110(2): amended, on 1 October 2012, by [section 203(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 110(4): inserted, on 1 October 2012, by [section 203(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -6607,7 +6629,7 @@ may search the person, and take possession of any uncleared risk goods or unauth
 
 #### 111 Entry in respect of offences
 
-(1) Subject to subsection (2), a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
+(1) Subject to subsection (2), an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on an application (made in the manner provided by [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act) by an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
 
 - (a) in respect of which an offence against this Act punishable by imprisonment has been or may have been committed; or
 - (b) that is or may be evidence of the commission of an offence against this Act punishable by imprisonment; or
@@ -6636,12 +6658,12 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 
 (5) Subject to subsection (4), a person exercising a warrant under subsection (1) may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
+(6) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except for [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
 <details><summary>Amendment history</summary>
 
-- Section 111(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 111(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 111(1): amended, on 1 October 2012, by [section 203(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 111(1): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(1): amended, on 26 November 1997, by [section 75(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(2): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 111(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -6649,6 +6671,7 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 - Section 111(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 111(3)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 111(3)(d): amended, on 26 November 1997, by [section 75(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM416559) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(6): inserted, on 1 October 2012, by [section 203(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -6660,7 +6683,7 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 
 - (a) must have with him or her—
   - (i) evidence of his or her identity and appointment as an inspector, authorised person, or constable; and
-  - (ii) in the case of entry under [section 109](#DLM316083) to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant under [section 110](#DLM316094) or in the case of entry under [section 111](#DLM316300), the warrant authorising the entry; and
+  - (ii) in the case of entry under [section 109](#DLM316083) to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant or copy of the warrant under [section 110](#DLM316094) or in the case of entry under [section 111](#DLM316300), the warrant or copy of the warrant authorising the entry; and
 - (b) must produce them to any person appearing to be in charge of the place entered—
   - (i) on entering the place (if such a person is then present); and
   - (ii) at any reasonable time thereafter, if asked to do so by the person; and
@@ -6678,6 +6701,7 @@ may issue, unconditionally or subject to conditions, a warrant (in the prescribe
 - Section 112: substituted, on 26 November 1997, by [section 76](../1997/89-biosecurity-amendment-act-1997.md#DLM416560) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 112(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 112(1)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 112(1)(a)(ii): amended, on 1 October 2012, by [section 203(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 112(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 112(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -6857,7 +6881,16 @@ to assist in the exercise of the power.
 - (a) may search for, and if it is found seize, any thing that is, or is a thing of a kind or description, specified in the warrant concerned; and
 - (b) while at the place specified in the warrant, may seize any other thing that the person believes on reasonable grounds to be a thing in respect of which the person could have obtained a warrant under that section.
 
-(2) [Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 shall, with any necessary modifications, apply to any thing seized under subsection (1).
+(2) [Subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012 shall, with any necessary modifications, apply to any thing seized under subsection (1).
+
+(3) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 118(2): amended, on 1 October 2012, by [section 203(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(3): inserted, on 1 October 2012, by [section 203(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2136929) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM316319"></a>
 
@@ -7439,6 +7472,12 @@ it shall be deemed to have been revoked with the close of 30 June in that next y
 - (b) has not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
 
 it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
+
+2014-07-01
+
+[Biosecurity (System Entry Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md)
+
+This Order deemed revoked on close of 30 June 2014 unless confirmed prior to that date. (refer to Section 138(1) above)
 
 <a id="DLM316376"></a>
 
@@ -11315,11 +11354,88 @@ Section 162A of the principal Act, as it was immediately before its repeal by se
 
 (7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4839528"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4839529"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4839532"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4839533"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4839534"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4839535"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4839537"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11363,6 +11479,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Biosecurity Law Reform Act 2012 (2012 No 73): [Part 1](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388109)
 
 [Biosecurity Amendment Act 2012](../2012/26-biosecurity-amendment-act-2012.md#DLM4330600) (2012 No 26)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 203](../2012/24-search-and-surveillance-act-2012.md#DLM2136929)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
