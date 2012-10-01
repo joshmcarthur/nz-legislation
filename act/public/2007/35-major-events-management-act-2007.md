@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 28 August 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry for Primary Industries.
 
 <a id="DLM411990"></a>
 
@@ -1277,147 +1277,154 @@ If a body corporate is convicted of an offence against any of [sections 13](#DLM
 
 #### 67 Issue of warrant
 
-(1) Any High Court Judge, District Court Judge, Community Magistrate, Justice of the Peace, or Registrar of a District Court may issue a search warrant for any place, vehicle, or thing if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that place, vehicle, or thing, any thing—
+(1) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant for any place, vehicle, or thing if satisfied, on application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, that there are reasonable grounds for believing that there is at that place, vehicle, or thing, any thing—
 
 - (a) in respect of which an offence under this Act has been or is being committed; or
 - (b) that has been, is being, or is intended to be used by any person for the commission of an offence under this Act; or
 - (c) that is evidence of the commission of an offence under this Act by any person.
 
-(2) The Judge, Community Magistrate, Justice, or Registrar may impose any reasonable conditions on the exercise of the warrant that he or she thinks fit.
+(1A) Despite subsection (1), in addition to satisfying any applicable requirement in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012,—
+
+- (a) an application under subsection (1) must include details of any thing that is to be searched for and covered; and
+- (b) a search warrant issued under subsection (1) must state whether it authorises any thing to be covered and, if so, contain, in reasonable detail, a description of the thing to be covered; and
+- (c) a person who executes a warrant and covers any thing must leave in a prominent position or at the place searched or give to the owner or occupier a written notice stating a list of the particulars of the covered thing, and that it may be uncovered in accordance with [sections 77](#DLM413248) and [78](#DLM413249).
+
+(2) Subject to [section 68](#DLM413239) and subsection (3), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
+
+(3) Despite subsection (2), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
 2003 No 12 [s 130](../2003/12-motor-vehicle-sales-act-2003.md#DLM188924)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 1 October 2012, by [section 272(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 67(1A): inserted, on 1 October 2012, by [section 272(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 67(2): replaced, on 1 October 2012, by [section 272(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 67(3): inserted, on 1 October 2012, by [section 272(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM413239"></a>
 
 #### 68 Powers conferred by warrant
 
-(1) A warrant authorises the person named in it—
+(1) Without limiting the powers conferred by any warrant issued under [section 67(1)](#DLM413238), and subject to any conditions specified by the issuing officer, every warrant issued under that section authorises a person authorised to execute it to search for and cover any thing that the warrant authorises to be covered.
 
-- (a) to enter and search the place, vehicle, or thing specified in the warrant on 1 occasion within 14 days of the date of issue of the warrant at a time that is reasonable in the circumstances:
-- (b) to use any assistance that is reasonable in the circumstances:
-- (c) to use any force for gaining entry and for breaking open any article or thing that is reasonable in the circumstances:
-- (d) to search for and seize any thing that the warrant authorises the person who is executing the warrant to search for and seize:
-- (e) to search for and cover any thing that the warrant authorises the person who is executing the warrant to search for and cover:
-- (f) if necessary, to take copies of documents, or extracts from documents, that the warrant authorises the person who is executing the warrant to copy:
-- (g) if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
+(1A) In applying the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012, any requirement in that Part to provide details or other information in relation to a thing that is seized is to be taken to include the same requirement in relation to a thing that is covered.
 
-(2) The power in subsection (1) to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the Police.
+(2) The power conferred by a warrant to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the Police.
 
-(3) A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (f).
+(3) *\[Repealed\]*
 
-(4) The warrant must be executed in accordance with any reasonable conditions that may be specified in the warrant when it is issued.
+(4) *\[Repealed\]*
 
 2002 No 84 [s 172(3)](../2002/84-local-government-act-2002.md#DLM173447); 2003 No 12 [s 131](../2003/12-motor-vehicle-sales-act-2003.md#DLM188925)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): replaced, on 1 October 2012, by [section 272(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1A): inserted, on 1 October 2012, by [section 272(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(2): amended, on 1 October 2012, by [section 272(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(3): repealed, on 1 October 2012, by [section 272(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(4): repealed, on 1 October 2012, by [section 272(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM413240"></a>
 
 #### 69 Form and content of search warrant
 
-A search warrant must—
+<details><summary>Amendment history</summary>
 
-- (a) be in the prescribed form; and
-- (b) be directed to—
-  - (i) a member of the Police by name; or
-  - (ii) any member of the Police; or
-  - (iii) an enforcement officer; and
-- (c) contain all of the following particulars:
-  - (i) the place, vehicle, or thing that may be searched in accordance with the warrant; and
-  - (ii) the offence for which the warrant is issued; and
-  - (iii) a description of the kind of thing that is authorised to be searched for and seized; and
-  - (iv) a description of the kind of thing that is authorised to be searched for and covered; and
-  - (v) the period during which the warrant may be executed; and
-  - (vi) any conditions specified under [section 67(2)](#DLM413238).
+- Section 69: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
 
-2003 No 12 [s 132](../2003/12-motor-vehicle-sales-act-2003.md#DLM188926)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413241"></a>
 
 #### 70 Warrant must be produced
 
-A person executing a warrant must—
+<details><summary>Amendment history</summary>
 
-- (a) have the warrant with him or her; and
-- (b) produce it on initial entry and, if requested, at any subsequent time; and
-- (c) identify himself or herself and any person assisting or accompanying him or her to the owner or occupier or person in charge of the place if that person is present; and
-- (d) produce evidence of his or her identity and the identity of any person assisting or accompanying him or her.
+- Section 70: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
 
-2002 No 84 [s 166(1)](../2002/84-local-government-act-2002.md#DLM173429); 2003 No 12 [s 133](../2003/12-motor-vehicle-sales-act-2003.md#DLM188927)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413242"></a>
 
 #### 71 Other duties of person who executes warrant
 
-A person who executes a warrant must, when the search is completed, leave in a prominent position at the place searched or give to the owner or occupier, a written notice stating—
+<details><summary>Amendment history</summary>
 
-- (a) the date and time when the place, vehicle, or thing was searched; and
-- (b) the name of the person who executed the warrant and any person who assisted or accompanied him or her; and
-- (c) for any seized thing, a list of its particulars and that it may be returned in accordance with [sections 76](#DLM413247) and [78](#DLM413249); and
-- (d) for any covered thing, a list of its particulars and that it may be uncovered in accordance with [sections 77](#DLM413248) and [78](#DLM413249).
+- Section 71: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
 
-2002 No 84 [s 166(1)](../2002/84-local-government-act-2002.md#DLM173429); 2003 No 12 [s 134](../2003/12-motor-vehicle-sales-act-2003.md#DLM188928)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413243"></a>
 
 #### 72 When alternative to list of seized things may be provided
 
-If it is not practicable to prepare a list under [section 71](#DLM413242) after completing the search in relation to seized things, or if the owner or occupier of the place being searched consents, the person executing the warrant—
+<details><summary>Amendment history</summary>
 
-- (a) may, instead of leaving a list, leave a notice stating that things have been seized during the search and that, within 7 days of the search, a list will be delivered, left, or sent stating what things have been seized; and
-- (b) must, within 7 days of the search,—
-  - (i) deliver a list to the owner or occupier; or
-  - (ii) leave a list in a prominent position at the place searched; or
-  - (iii) send a list by post to the owner or occupier of the place searched.
+- Section 72: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
 
-2003 No 12 [s 135](../2003/12-motor-vehicle-sales-act-2003.md#DLM188929)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413244"></a>
 
 #### 73 Matters that must be stated in list of documents
 
-A list under [section 71](#DLM413242) must state—
+<details><summary>Amendment history</summary>
 
-- (a) the things that have been seized; and
-- (b) the location from where they were seized; and
-- (c) the location where they are being held.
+- Section 73: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
 
-2003 No 12 [s 136](../2003/12-motor-vehicle-sales-act-2003.md#DLM188930)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413245"></a>
 
 #### 74 Duty to assist
 
-The occupier or person in charge of the place that a person authorised by a warrant enters for the purpose of searching must provide that person with all reasonable facilities and assistance in executing the warrant.
+<details><summary>Amendment history</summary>
 
-2003 No 12 [s 137](../2003/12-motor-vehicle-sales-act-2003.md#DLM188931)
+- Section 74: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413246"></a>
 
 #### 75 Power to inspect and take copies of documents, etc, obtained under warrant
 
-The chief executive of the Ministry of Economic Development, or any person authorised by the chief executive of the Ministry of Economic Development for the purpose, may inspect and take copies of any documents or extracts from them obtained under a warrant.
+<details><summary>Amendment history</summary>
 
-2003 No 12 [s 138](../2003/12-motor-vehicle-sales-act-2003.md#DLM188932)
+- Section 75: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413247"></a>
 
 #### 76 Disposal of things seized
 
-(1) In any proceedings for an offence relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that it be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
+<details><summary>Amendment history</summary>
 
-(2) Any member of the Police or an enforcement officer may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
+- Section 76: repealed, on 1 October 2012, by [section 272(8)](../2012/24-search-and-surveillance-act-2012.md#DLM2137019) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(3) An application under subsection (2) must be made on notice to any person known to have an interest in the thing.
+</details>
 
-(4) On an application under subsection (2), the Judge may make any order that a court may make under subsection (1).
-
-(5) If proceedings for an offence relating to the thing are not brought within 3 months of seizure, any person claiming to be entitled to it may, after the expiry of that period, apply to a Judge for an order that it be delivered to him or her.
-
-(6) On any such application, the Judge may—
-
-- (a) adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-- (b) make any order that a court may make under subsection (1).
-
-2003 No 12 [s 139](../2003/12-motor-vehicle-sales-act-2003.md#DLM188933)
+*\[Repealed\]*
 
 <a id="DLM413248"></a>
 
@@ -1675,11 +1682,88 @@ Olympic Gold
 - (3) Any abbreviation, extension, or derivation of a word or words in clause 1 or 2.
 - (4) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1 or 2.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4846155"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4846156"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4846159"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4846160"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4846161"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4846162"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4846164"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Major Events Management Act 2007. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1723,5 +1807,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
 
 [Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416500) (SR 2012/80)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 272](../2012/24-search-and-surveillance-act-2012.md#DLM2137019)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
