@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 31 March 1987
 
@@ -5130,24 +5130,27 @@ issue permits for hunting in the area or any specified part of it.
 
 (4) Any person who, when required to desist from an offence against this Act, continues the offence, commits a further offence against this Act.
 
-(4A) A power of entry under this section shall be exercised only at times that are reasonable in the circumstances.
+(4A) *\[Repealed\]*
 
-(4B) When exercising a power of entry under this section, a warranted officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+(4B) *\[Repealed\]*
 
 (5) Any constable or warranted officer who has reason to believe that an offence against this Act has been committed in respect of any animal, animal product, freshwater fish, freshwater fish product, natural or historic resource, or plant may seize it.
 
 (6) In the case of every warranted officer, the provisions of this section are subject to any restrictions or limitations specified in the warrant issued to that person under [section 59](#DLM106939).
+
+(7) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except for [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
 
 <details><summary>Amendment history</summary>
 
 - Section 40(1)(a): amended, on 10 April 1990, by [section 23(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(1)(b): amended, on 10 April 1990, by [section 23(1)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(1)(c): amended, on 10 April 1990, by [section 23(1)(c)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(4A): inserted, on 10 April 1990, by [section 23(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(4B): inserted, on 10 April 1990, by [section 23(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(4A): repealed, on 1 October 2012, by [section 212(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 40(4B): repealed, on 1 October 2012, by [section 212(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 40(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 40(5): amended, on 10 April 1990, by [section 23(3)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(6): added, on 10 April 1990, by [section 23(4)](../1990/31-conservation-law-reform-act-1990.md#DLM208728) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(7): inserted, on 1 October 2012, by [section 212(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -5268,13 +5271,13 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 #### 46 Forfeiture of property
 
-(1) Subject to subsection (2), where any warranted officer has seized any thing under this Act, it shall be retained by the Director-General pending the trial of that person in respect of the offence in respect of which it was seized.
+(1) *\[Repealed\]*
 
-(2) Where any constable has seized any thing under this Act, it shall be retained by the Commissioner of Police pending the trial of the person in respect of the offence in respect of which it was received.
+(2) *\[Repealed\]*
 
-(3) If satisfied that any thing seized under this Act may perish, rot, or spoil, the Director-General may arrange for its sale (at a price that is reasonable in the circumstances) in any manner, the Director-General thinks fit.
+(3) *\[Repealed\]*
 
-(4) Subject to subsections (2) and (8), if no proceedings are taken in respect of the offence concerned within 12 months of the seizure of any thing under this Act, or if the information concerned is dismissed, the thing or, as the case may be, the proceeds from its sale, shall be released from the custody of the Crown.
+(4) *\[Repealed\]*
 
 (5) Subject to subsection (7), on the conviction of any person for any offence against this Act,—
 
@@ -5299,7 +5302,10 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 <details><summary>Amendment history</summary>
 
-- Section 46(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 46(1): repealed, on 1 October 2012, by [section 212(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 46(2): repealed, on 1 October 2012, by [section 212(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 46(3): repealed, on 1 October 2012, by [section 212(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 46(4): repealed, on 1 October 2012, by [section 212(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136944) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 46(5)(a): amended, on 10 April 1990, by [section 26(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(5)(b): amended, on 10 April 1990, by [section 26(1)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(6)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -6972,11 +6978,88 @@ This Act amends the Conservation Act 1987.
 
 (2) The principal Act, as amended by this Act, applies to the process, and any application for a concession to which the process relates, which is made or proposed to be made on or after the commencement of this Act, must be dealt with accordingly.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4841220"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4841221"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4841224"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4841225"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4841226"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4841227"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4841229"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7018,6 +7101,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Conservation Amendment Act 2012](../2012/61-conservation-amendment-act-2012.md#DLM4444000) (2012 No 61)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 212](../2012/24-search-and-surveillance-act-2012.md#DLM2136944)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [sections 127(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597422), [128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
