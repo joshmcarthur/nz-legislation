@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 9 April 2003
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM188107"></a>
 
@@ -2233,147 +2233,143 @@ A person must not communicate to any person any information acquired in the cour
 
 #### 130 Issue of warrant
 
-(1) Any District Court Judge, Community Magistrate, Justice of the Peace, or Registrar of a District Court may issue a search warrant for any place if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that place any thing—
+(1) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant for any place if satisfied, on application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, that there are reasonable grounds for believing that there is at that place any thing—
 
 - (a) in respect of which an offence under this Act has been or is being committed; or
 - (b) that has been, is being, or is intended to be used by any person for the commission of an offence under this Act; or
 - (c) that is or may be evidence of the commission of an offence under this Act by any person.
 
-(2) The Judge, Community Magistrate, Justice, or Registrar may impose any reasonable conditions on the exercise of the warrant that he or she thinks fit.
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
+
+(3) Despite subsection (2), [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) of the Search and Surveillance Act 2012 apply only in respect of a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 1 October 2012, by [section 284(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(2): replaced, on 1 October 2012, by [section 284(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(3): inserted, on 1 October 2012, by [section 284(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM188925"></a>
 
 #### 131 Powers conferred by warrant
 
-(1) A warrant authorises the person named in it—
+<details><summary>Amendment history</summary>
 
-- (a) to enter and search the place specified in the warrant on 1 occasion within 20 working days of the date of issue of the warrant at a time that is reasonable in the circumstances:
-- (b) to use any assistance that is reasonable in the circumstances:
-- (c) to use any force for gaining entry and for breaking open any article or thing that is reasonable in the circumstances:
-- (d) to search for and remove documents or any article or thing that the person executing the warrant believes on reasonable grounds may be relevant:
-- (e) when necessary, to take copies of documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant:
-- (f) if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
+- Section 131: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (e).
+</details>
 
-(3) The warrant must be executed in accordance with any reasonable conditions that may be specified in the warrant when it is issued.
+*\[Repealed\]*
 
 <a id="DLM188926"></a>
 
 #### 132 Form and content of search warrant
 
-A search warrant must—
-
-- (a) be in the prescribed form; and
-- (b) be directed to—
-  - (i) a constable by name; or
-  - (ii) any constable; or
-  - (iii) the Registrar; or
-  - (iv) a person authorised by the Registrar under [section 125](#DLM188918); and
-- (c) contain all of the following particulars:
-  - (i) the place or thing that may be searched in accordance with the warrant; and
-  - (ii) the offence for which the warrant is issued; and
-  - (iii) a description of the kind of property that is authorised to be seized; and
-  - (iv) the period during which the warrant may be executed; and
-  - (v) any conditions specified under [section 130(2)](#DLM188924).
-
 <details><summary>Amendment history</summary>
 
-- Section 132(b)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 132(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 132: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM188927"></a>
 
 #### 133 Warrant must be produced
 
-A person executing a warrant must—
+<details><summary>Amendment history</summary>
 
-- (a) have the warrant with him or her; and
-- (b) produce it on initial entry and, if requested, at any subsequent time; and
-- (c) identify himself or herself to the owner or occupier or person in charge of the place if that person is present; and
-- (d) produce evidence of his or her identity.
+- Section 133: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188928"></a>
 
 #### 134 Other duties of person who executes warrant
 
-A person who executes a warrant must, before completing the search, leave in a prominent place at the place searched,—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of a search carried out at a time when the owner or occupier was not present, a written notice stating—
-  - (i) the date and time when the warrant was executed; and
-  - (ii) the name of the person who executed the warrant; and
-- (b) in the case of a search where a document or article or thing was seized from the place being searched, a list of documents or articles or things that were seized during the search.
+- Section 134: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188929"></a>
 
 #### 135 When alternative to list of seized documents may be provided
 
-If it is not practicable to prepare a list under [section 134](#DLM188928) before completing the search, or if the owner or occupier of the place being searched consents, the person executing the warrant—
+<details><summary>Amendment history</summary>
 
-- (a) may, instead of leaving a list, leave a notice stating that documents or articles or things have been seized during the search and that, within 5 working days of the search, a list will be delivered, left, or sent stating what documents, articles, or things have been seized; and
-- (b) must, within 5 working days of the search,—
-  - (i) deliver a list to the owner or occupier; or
-  - (ii) leave a list in a prominent position at the place searched; or
-  - (iii) send a list by mail to the owner or occupier of the place searched.
+- Section 135: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188930"></a>
 
 #### 136 Matters that must be stated in list of documents
 
-A list under [section 134](#DLM188928) must state—
+<details><summary>Amendment history</summary>
 
-- (a) the documents, articles, and things that have been seized; and
-- (b) the location from where they were seized; and
-- (c) the location where they are being held.
+- Section 136: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188931"></a>
 
 #### 137 Duty to assist
 
-The occupier or person in charge of the place that a person authorised by a warrant enters for the purpose of searching must provide that person with all reasonable facilities and assistance in executing the warrant.
+<details><summary>Amendment history</summary>
+
+- Section 137: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188932"></a>
 
 #### 138 Power to inspect and take copies of documents, etc, obtained under warrant
 
-The Registrar, or any person authorised by the Registrar for the purpose, may inspect and take copies of any documents or extracts from them obtained under a warrant.
+<details><summary>Amendment history</summary>
+
+- Section 138: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188933"></a>
 
 #### 139 Disposal of things seized
 
-(1) In any proceedings for an offence relating to any thing seized under warrant, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
-
-(2) Any constable or the Registrar may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
-
-(3) On any such application, the District Court Judge may make any order that a court may make under subsection (1).
-
-(4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiry of that period, apply to a District Court Judge for an order that it be delivered to him or her.
-
-(5) On any such application, the District Court Judge may—
-
-- (a) adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-- (b) make any order that a court may make under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 139(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 139: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM188934"></a>
 
 #### 140 Court order for disposal of things seized to be suspended on conviction
 
-(1) If any person is convicted in any proceedings for an offence relating to anything for which a warrant has been issued, and any order is made under [section 139](#DLM188933), the operation of the order is suspended,—
+<details><summary>Amendment history</summary>
 
-- (a) in any case, until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for the filing of a notice of appeal or an application for leave to appeal; and
-- (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
-- (c) if application for leave to appeal is filed within the time so prescribed, until the application is determined, and, if leave to appeal is granted, until the determination of the appeal.
+- Section 140: repealed, on 1 October 2012, by [section 284(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137041) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) If the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM188935"></a>
 
@@ -3038,11 +3034,88 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 *Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)*.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4847001"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4847002"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4847005"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4847006"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4847007"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4847008"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4847010"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3082,6 +3155,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 284](../2012/24-search-and-surveillance-act-2012.md#DLM2137041)
 
 [Motor Vehicle Sales Amendment Act 2010](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061900) (2010 No 112)
 
