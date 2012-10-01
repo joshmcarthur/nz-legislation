@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2011-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 28 April 1986
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 Title
 
@@ -6649,20 +6649,19 @@ Where the Commission considers it necessary or desirable for the purposes of car
 
 (1) The Commission may, from time to time, authorise an employee of the Commission to search under a warrant issued under subsection (2) any place named in the warrant for the purpose of ascertaining whether a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention of this Act, not being a contravention of [section 99A](#DLM89941).
 
-(2) A District Court Judge, Justice, or Community Magistrate, or a court Registrar (not being a constable) who is satisfied on application made on oath by a person who is authorised under subsection (1) that there are reasonable grounds to believe that it is necessary for the purpose of ascertaining whether or not a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention of this Act, not being a contravention of [section 99A](#DLM89941), for an employee of the Commission to search any place may, by warrant, authorise that employee to search a place specified in the warrant.
+(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act by a person who is authorised under subsection (1) that there are reasonable grounds to believe that it is necessary for the purpose of ascertaining whether or not a person has engaged in or is engaging in conduct that constitutes or may constitute a contravention of this Act, not being a contravention of [section 99A](#DLM89941), for an employee of the Commission to search any place may, by warrant, authorise that employee to search a place specified in the warrant.
 
-(3) A person who applies for a warrant shall, having made reasonable inquiries, disclose—
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply, with any necessary modifications.
 
-- (a) details of every previous application for a warrant to search the place that the person knows has been made within the preceding 28 days; and
-- (b) the result of the application.
-
-(4) In this section, a reference to a contravention of this Act includes a reference to contravening the requirements of any type of regulation under [Part 4](#DLM88433).
+(4) In this section, a reference to a contravention of this Act includes a reference to contravening the requirements of any type of regulation under [Part 4](#DLM88433) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 98A: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 98A(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 98A(2): amended, on 1 October 2012, by [section 313(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 98A(3): replaced, on 1 October 2012, by [section 313(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 98A(4): added, on 14 October 2008, by [section 22](../2008/70-commerce-amendment-act-2008.md#DLM1432038) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 98A(4): amended, on 1 October 2012, by [section 313(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -6670,106 +6669,72 @@ Where the Commission considers it necessary or desirable for the purposes of car
 
 #### 98B Powers conferred by warrant
 
-(1) A warrant issued under [section 98A](#DLM89919) authorises the person named in it—
-
-- (a) to enter and search the place specified in the warrant on 1 occasion within 30 days of the date of issue of the warrant at a time that is reasonable in the circumstances:
-- (b) to use such assistance as is reasonable in the circumstances:
-- (c) to use such force for gaining entry and for breaking open any article or thing as is reasonable in the circumstances:
-- (d) to search for and remove documents or any article or thing that the person executing the warrant believes on reasonable grounds may be relevant:
-- (e) where necessary, to take copies of documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant:
-- (f) where necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce, in usable form, information recorded or stored in a document.
-
-(2) A person assisting the person executing the warrant also has the powers referred to in paragraphs (c), (d), and (e) of subsection (1).
-
-(3) The warrant shall be executed in accordance with such reasonable conditions as may be specified in the warrant when it is issued.
-
 <details><summary>Amendment history</summary>
 
-- Section 98B: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 98B: repealed, on 1 October 2012, by [section 313(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM89924"></a>
 
 #### 98C Warrant to be produced
 
-A person executing a warrant issued under [section 98A](#DLM89919)—
-
-- (a) must have the warrant with him or her; and
-- (b) must produce it on initial entry and, if requested, at any subsequent time; and
-- (c) must identify himself or herself to the owner or occupier or person in charge of the place if that person is present; and
-- (d) must produce evidence of his or her identity.
-
 <details><summary>Amendment history</summary>
 
-- Section 98C: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 98C: repealed, on 1 October 2012, by [section 313(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM89926"></a>
 
 #### 98D Other duties of person who executes a warrant
 
-(1) A person who executes a warrant issued under [section 98A](#DLM89919) must, before completing the search, leave in a prominent place at the place searched,—
-
-- (a) in the case of a search carried out at a time when the owner or occupier was not present, a written notice stating,—
-  - (i) the date and time when the warrant was executed; and
-  - (ii) the name of the person who executed the warrant; and
-- (b) in the case of a search where a document or article or thing was removed from the place being searched, a schedule of documents or articles or things that were removed during the search.
-
-(2) If it is not practicable to prepare a schedule before completing the search, or if the owner or occupier of the place being searched consents, the person executing the warrant—
-
-- (a) may, instead of leaving a schedule, leave a notice stating that documents, or articles, or things have been removed during the search and that, within 7 days of the search, a schedule will be delivered, left, or sent stating what documents, articles, or things have been removed; and
-- (b) must, within 7 days of the search,—
-  - (i) deliver a schedule to the owner or occupier; or
-  - (ii) leave a schedule in a prominent position at the place searched; or
-  - (iii) send a schedule by mail to the owner or occupier of the place searched.
-
-(3) Every schedule must state—
-
-- (a) the documents, articles, and things that have been removed; and
-- (b) the location from where they were removed; and
-- (c) the location where they are being held.
-
 <details><summary>Amendment history</summary>
 
-- Section 98D: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 98D: repealed, on 1 October 2012, by [section 313(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM89928"></a>
 
 #### 98E Duty to assist
 
-The occupier or person in charge of the place that a person authorised pursuant to a warrant issued under [section 98A](#DLM89919) enters for the purpose of searching must provide that person with all reasonable facilities and assistance in executing the warrant.
-
 <details><summary>Amendment history</summary>
 
-- Section 98E: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 98E: repealed, on 1 October 2012, by [section 313(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM89930"></a>
 
 #### 98F Power to inspect and take copies of documents, etc
 
-The Commission, or any person authorised by the Commission for the purpose, may inspect and take copies of any documents or extracts from them obtained pursuant to a warrant issued under [section 98A](#DLM89919).
-
 <details><summary>Amendment history</summary>
 
-- Section 98F: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 98F: repealed, on 1 October 2012, by [section 313(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM89932"></a>
 
 #### 98G Commission may exercise powers notwithstanding other proceedings
 
-The Commission may exercise any power under [sections 98 to 98F](#DLM89917) notwithstanding that any proceedings, whether under [Part 6](#DLM89401) or otherwise, have been instituted in any court.
+The Commission may exercise any power under [sections 98](#DLM89917) and [98A](#DLM89919) notwithstanding that any proceedings, whether under [Part 6](#DLM89401) or otherwise, have been instituted in any court.
 
 <details><summary>Amendment history</summary>
 
 - Section 98G: inserted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 98G: amended, on 1 October 2012, by [section 313(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137099) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -7673,11 +7638,88 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) For the avoidance of doubt, any appointment made before the commencement of this Act under section 11 of the principal Act is valid and effective whether or not it relates to a matter or class of matters under an Act other than the principal Act.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4850101"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4850102"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4850105"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4850106"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4850107"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4850108"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4850110"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 15 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7717,6 +7759,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 313](../2012/24-search-and-surveillance-act-2012.md#DLM2137099)
 
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2011](../../../secondary-legislation/pco-drafted/2011/274-commerce-part-4-regulationgas-pipeline-services-order-2011.md#DLM3893410) (SR 2011/274)
 
