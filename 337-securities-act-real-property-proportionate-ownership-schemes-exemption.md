@@ -10,9 +10,21 @@ gazetted: "2007-11-01"
 
 # Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/337/en/2007-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/337/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Securities Commission.
+**Version as at:** 1 October 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007: expired, on 1 October 2012, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 (SR 2002/315).
+
+</details>
 
 Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -352,22 +364,38 @@ Chairperson.
 
 This notice, which (with the exception of *clause [4(2)](#DLM981510)*) comes into force on the day after the date of its notification in the *Gazette*, amends the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 (the **principal notice**) by—
 
-- • extending the notice to cover 2 types of unit title schemes (namely, unit title pooled schemes and undivided unit title schemes); and
-- • in *clause [4(2)](#DLM981510)*, extending the notice to cover a person who offers specified participatory securities to the public by or through a lawyer, an incorporated law firm, a conveyancing practitioner, or an incorporated conveyancing film (rather than a real estate agent or trustee corporation). This reflects changes made by the Lawyers and Conveyancers Act 2006 and comes into force with that enactment; and
-- • updating the notice to reflect changes that have occurred since the notice was granted.
+- extending the notice to cover 2 types of unit title schemes (namely, unit title pooled schemes and undivided unit title schemes); and
+- in *clause [4(2)](#DLM981510)*, extending the notice to cover a person who offers specified participatory securities to the public by or through a lawyer, an incorporated law firm, a conveyancing practitioner, or an incorporated conveyancing film (rather than a real estate agent or trustee corporation). This reflects changes made by the Lawyers and Conveyancers Act 2006 and comes into force with that enactment; and
+- updating the notice to reflect changes that have occurred since the notice was granted.
 
 The Securities Commission considers that the amendments are appropriate because—
 
-- • the principal notice exempts certain offers of securities from provisions of securities law where subscribers for securities receive title to real estate. The principal notice recognises that the detailed disclosure provisions of the Securities Act 1978 and the Securities Regulations 1983 are not ideally suited to offers of real property. It also recognises the protection afforded to investors where they obtain title to land; and
-- • the amendment extends the exemption to schemes involving unit titles. This recognises that the same principles apply to land acquired under the Unit Titles Act 1972 as apply to land acquired under the Land Transfer Act 1952; and
-- • the conditions of exemption require offerors to provide investors with information that is tailored to an investment in real estate and that also takes into account the key elements of these schemes. This is achieved by requiring—
-  - • that prospective financial information about a scheme complies with applicable financial reporting standards; and
-  - • the provision of an offeror's statement based on the requirements for an investment statement; and
-  - • the provision of a report by an independent registered valuer; and
-  - • that all advertisements for the scheme refer to the offeror's statement; and
-- • the conditions of exemption also provide protection for investors by requiring that subscription money be held on trust until the offeror has taken all necessary steps to allow registration of title; and
-- • the amendment extends the notice to offers of real estate by lawyers and conveyancers recognising that the Lawyers and Conveyancers Act 2006 will allow lawyers and conveyancers to sell real estate and will regulate that activity. This amendment will come into effect when the Lawyers and Conveyancers Act 2006 comes into force.
+- the principal notice exempts certain offers of securities from provisions of securities law where subscribers for securities receive title to real estate. The principal notice recognises that the detailed disclosure provisions of the Securities Act 1978 and the Securities Regulations 1983 are not ideally suited to offers of real property. It also recognises the protection afforded to investors where they obtain title to land; and
+- the amendment extends the exemption to schemes involving unit titles. This recognises that the same principles apply to land acquired under the Unit Titles Act 1972 as apply to land acquired under the Land Transfer Act 1952; and
+- the conditions of exemption require offerors to provide investors with information that is tailored to an investment in real estate and that also takes into account the key elements of these schemes. This is achieved by requiring—
+  - that prospective financial information about a scheme complies with applicable financial reporting standards; and
+  - the provision of an offeror's statement based on the requirements for an investment statement; and
+  - the provision of a report by an independent registered valuer; and
+  - that all advertisements for the scheme refer to the offeror's statement; and
+- the conditions of exemption also provide protection for investors by requiring that subscription money be held on trust until the offeror has taken all necessary steps to allow registration of title; and
+- the amendment extends the notice to offers of real estate by lawyers and conveyancers recognising that the Lawyers and Conveyancers Act 2006 will allow lawyers and conveyancers to sell real estate and will regulate that activity. This amendment will come into effect when the Lawyers and Conveyancers Act 2006 comes into force.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 November 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007. The eprint incorporates all the amendments to the notice as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 (SR 2002/315): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md)
