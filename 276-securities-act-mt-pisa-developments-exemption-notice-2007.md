@@ -10,15 +10,21 @@ gazetted: "2007-09-20"
 
 # Securities Act (Mt Pisa Developments) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/276-securities-act-mt-pisa-developments-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/276-securities-act-mt-pisa-developments-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/276-securities-act-mt-pisa-developments-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/276/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/276-securities-act-mt-pisa-developments-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/276-securities-act-mt-pisa-developments-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/276-securities-act-mt-pisa-developments-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/276/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 1 October 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Act (Mt Pisa Developments) Exemption Notice 2007 is administered by the Securities Commission.
+This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Mt Pisa Developments) Exemption Notice 2007: expired, on 1 October 2012, by [clause 3](#DLM973047).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -149,7 +155,7 @@ Date of notification in *Gazette*: 20 September 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Mt Pisa Developments) Exemption Notice 2007. The reprint incorporates all the amendments to the Securities Act (Mt Pisa Developments) Exemption Notice 2007 as at 21 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Mt Pisa Developments) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -189,3 +195,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Mt Pisa Developments) Exemption Notice 2007 (SR 2007/276): [clause 3](#DLM973047)
