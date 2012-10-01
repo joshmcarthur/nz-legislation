@@ -9,11 +9,23 @@ assent: "2001-09-26"
 
 # Telecommunications Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/80-telecommunications-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/80-telecommunications-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/80/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/80-telecommunications-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/80-telecommunications-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/80/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2012
 
 **Assent:** 26 September 2001
 
-This Act is administered in the Ministry of Economic Development.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act [1989](../1986/5-commerce-act-1986.md#DLM89922) have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Telecommunications Amendment Act 2001: repealed, on 1 October 2012, pursuant to [section 341](../2012/24-search-and-surveillance-act-2012.md#DLM2137159) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -154,6 +166,18 @@ Add:
 >   - (a) a District Court Judge if the document relates to a call data warrant that was issued by a District Court Judge; and
 >   - (b) a Judge of the High Court if the document relates to a call data warrant that was issued by a Judge of the High Court.
 
-**Legislative history**
+**Notes**
 
-20 September 2001 Divided from Statutes Amendment Bill (Bill 97-2), third reading
+### 1 General
+
+This is an eprint of the Telecommunications Amendment Act 2001. The eprint incorporates all the amendments to the Act as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 341](../2012/24-search-and-surveillance-act-2012.md#DLM2137159)
