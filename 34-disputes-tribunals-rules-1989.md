@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunals Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2012
 
 Paul Reeves, Governor-General
 
@@ -64,17 +64,24 @@ These rules apply to all proceedings under the Act.
 
 #### 4 Commencement of proceedings
 
-Every claim lodged with a Tribunal shall be in [form 1](#DLM129311).
+Every claim lodged with a Tribunal shall be in [form 1](#DLM129311), or in an online form to the same effect and made available by the Secretary for Justice on an Internet site maintained by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4: amended, on 1 October 2012, by [rule 4](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631807) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+
+</details>
 
 <a id="DLM3821401"></a>
 
 #### 4A Memorandum of agreement to extend financial limit must be in prescribed form
 
-A memorandum of the parties' agreement, pursuant to [section 13(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Act, that a Tribunal have jurisdiction to hear and determine the claim, must be in [form 1A](#DLM3822111).
+A memorandum of the parties' agreement, pursuant to [section 13(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Act, that a Tribunal have jurisdiction to hear and determine the claim, must be in [form 1A](#DLM3822111), or in an online form to the same effect and made available by the Secretary for Justice on an Internet site maintained by the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
 - Rule 4A: inserted, on 19 May 2011, by [rule 4](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651131) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Rule 4A: amended, on 1 October 2012, by [rule 5](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631808) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
 
 </details>
 
@@ -122,7 +129,13 @@ A memorandum of the parties' agreement, pursuant to [section 13(1)](../../../act
 
 #### 8 Form of acknowledgement from applicant's insurer
 
-Every acknowledgement from an applicant's insurer lodged under [section 29(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133674) of the Act shall be in [form 4](#DLM129323).
+Every acknowledgement from an applicant's insurer lodged under [section 29(1)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133674) of the Act shall be in [form 4](#DLM129323), or in an online form to the same effect and made available by the Secretary for Justice on an Internet site maintained by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8: amended, on 1 October 2012, by [rule 6](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631809) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+
+</details>
 
 <a id="DLM128858"></a>
 
@@ -266,12 +279,14 @@ Every request under [section 47(2)](../../../act/public/1988/110-disputes-tribun
 
 #### 23 Application for rehearing
 
-Every application for a rehearing under [section 49](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM134101) of the Act must be in [form 9](#DLM129334) and must specify the grounds on which the application is made.
+Every application for a rehearing under [section 49](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM134101) of the Act must—
+
+- (a) be in [form 9](#DLM129334) or in an online form to the same effect and made available by the Secretary for Justice on an Internet site maintained by the Ministry of Justice; and
+- (b) specify the grounds on which the application is made.
 
 <details><summary>Amendment history</summary>
 
-- Rule 23: substituted, on 13 September 1999, by [rule 2](../1999/245-disputes-tribunals-amendment-rules-1999.md#DLM290643) of the Disputes Tribunals Amendment Rules 1999 (SR 1999/245).
-- Rule 23: amended, on 19 May 2011, by [rule 5](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651133) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Rule 23: replaced, on 1 October 2012, by [rule 7](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631810) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
 
 </details>
 
@@ -540,7 +555,7 @@ Every document of any of the following classes shall, when issuing out of a Trib
 
 (1) For the purpose of encouraging the nomination, as candidates for appointment as Referees, of men and women from diverse backgrounds and diverse ethnic and age groups, the Secretary for Justice shall cause every notice under [section 8(1)(a)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act—
 
-- (a) to be published in at least 1 newspaper circulating in the area served or to be served by the Tribunal in respect of which the appointment or reappointment is proposed to be made; and
+- (a) to be advertised in the area served or to be served by the Tribunal in respect of which the appointment or reappointment is proposed to be made; and
 - (b) to be publicised by such other means, including contact with community groups operating in the area, as appear to the Secretary to be necessary to ensure that it reaches a wide section of the community in the area.
 
 (2) The Secretary for Justice shall, on receiving from members of the public the names of any persons whom they consider would be suitable for appointment as Referees, refer those names to the assessment panel appointed under [section 8(1)(b)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act.
@@ -551,23 +566,36 @@ Every document of any of the following classes shall, when issuing out of a Trib
 
 (5) If any person to whom an invitation is given under subclause (3) does not make such an application by the date specified by the panel, that person shall not be assessed by the panel for appointment or reappointment as a Referee.
 
+<details><summary>Amendment history</summary>
+
+- Rule 36(1)(a): amended, on 1 October 2012, by [rule 8](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631812) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+
+</details>
+
 <a id="DLM129306"></a>
 
 #### 37 Assessment of candidates
 
 (1) The assessment panel shall select from the applications received by it under [rule 36(3)](#DLM129305) the persons whom the panel considers are most likely to be suitable for appointment or reappointment as Referees, having regard to the criteria specified in [rule 38](#DLM129307), and shall invite those persons to attend at a time and place specified by the panel to be assessed by the panel in accordance with subclause (2) of this rule.
 
-(2) For the purposes of assessing a candidate for appointment or reappointment as a Referee, the panel shall—
+(2) For the purposes of assessing a candidate for appointment or reappointment as a Referee, the panel—
 
-- (a) interview the candidate; and
-- (b) require the candidate to participate, in the role of a Referee, in at least 3 simulated proceedings under the Act; and
-- (c) hold a group discussion with the candidate and any other candidates on such topic or topics as the panel thinks fit.
+- (a) must interview the candidate; and
+- (b) may require the candidate to participate, in the role of a Referee, in at least 3 simulated proceedings under the [Act](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133281); and
+- (c) may hold a group discussion with the candidate and any other candidates on such topic or topics as the panel thinks fit; and
+- (d) may require the candidate to undergo other forms of assessment as the panel thinks fit.
 
 (3) During any assessment the members of the panel may ask any candidate any questions that may assist the panel to determine whether or not the candidate meets the criteria specified in [rule 38](#DLM129307).
 
 (4) At least 3 of the members of the panel shall be present during each part of the assessment, and each member of the panel shall independently assess each candidate in accordance with the criteria specified in [rule 38](#DLM129307).
 
 (5) On completing the assessment, the panel shall retire to consider whether or not to make a recommendation for appointment or reappointment in accordance with [section 8(3)](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133632) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 37(2): replaced, on 1 October 2012, by [rule 9](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631813) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+
+</details>
 
 <a id="DLM129307"></a>
 
@@ -627,7 +655,13 @@ The following rules are hereby revoked:
 
 Use this form to make a claim to the Tribunal.
 
-###### Completing and submitting this form
+<a id="DLM4631815"></a>
+
+###### Ways to complete this form
+
+This form may be completed by post or in person, or online at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
+
+###### Completing and submitting this form by post or in person
 
 - (1) Fill in all sections below.
 - (2) Print in capital letters.
@@ -637,7 +671,7 @@ Use this form to make a claim to the Tribunal.
 
 - (4) Submit this form by post or in person to the District Court closest to your physical address.
 
-  **Note:** If you live in Auckland, there are 5 District Courts: North Shore, Waitakere, Auckland City, Manukau, and Papakura. Full address details for all District Courts can be found at www.justice.govt.nz/tribunals
+  **Note:** If you live in Auckland, there are 5 District Courts: North Shore, Waitakere, Auckland City, Manukau, and Papakura. Full address details for all District Courts can be found at www.justice.govt.nz.
 
 ###### What happens after you have submitted this form
 
@@ -795,7 +829,7 @@ Your insurer’s postal address:
 
 How much do you want the Tribunal to award you?
 
-(**Note:** if your claim is for more than $15,000 but is not for more than $20,000 you will need to complete an “Agreement to Extend Financial Limit” form (Disputes Tribunal form 1A) available at www.justice.govt.nz/tribunals)
+(**Note:** if your claim is for more than $15,000 but is not for more than $20,000 you will need to complete an “Agreement to Extend Financial Limit” form (Disputes Tribunal form 1A) available at www.justice.govt.nz)
 
 What do you claim happened? Include specific details, including relevant dates and locations, of the dispute.
 
@@ -816,6 +850,10 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Schedule form 1: amended, on 1 October 2012, by [rule 10(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631814) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 1: amended, on 1 October 2012, by [rule 10(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631814) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 1: amended, on 1 October 2012, by [rule 10(3)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631814) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 1: amended, on 1 October 2012, by [rule 10(4)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631814) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
 
 </details>
 
@@ -827,9 +865,15 @@ Date:
 
 ###### What is this form for?
 
-Use this form to extend the financial limit of your Disputes Tribunal claim. Complete this agreement only if your claim is for more than $15,000 but is not for more than $20,000. The Tribunal can only hear and determine claims within that range if all parties agree to the Tribunal being authorised to do that, and sign and date this form.
+Use this form to extend the financial limit of your Disputes Tribunal claim. Complete this agreement only if your claim is for more than $15,000 but is not for more than $20,000. The Tribunal can only hear and determine claims within that range if all parties agree to the Tribunal being authorised to do that, and sign and date this form (if submitting this form by post or in person), or if all parties agree and complete this form online.
 
-###### Completing and submitting this form
+<a id="DLM4631817"></a>
+
+###### Ways to complete this form
+
+This form may be completed by post or in person, or online by all parties at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
+
+###### Completing and submitting this form by post or in person
 
 - (1) Fill in all sections below.
 - (2) Print in capital letters.
@@ -895,6 +939,9 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule form 1A: inserted, on 19 May 2011, by [rule 8(b)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Schedule form 1A: amended, on 1 October 2012, by [rule 11(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631816) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 1A: amended, on 1 October 2012, by [rule 11(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631816) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 1A: amended, on 1 October 2012, by [rule 11(3)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631816) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
 
 </details>
 
@@ -936,7 +983,13 @@ Date:
 
 Use this form if you (the applicant) have been, are entitled to be, or have sought to be, indemnified (that is, compensated) by your insurer for any loss caused by or arising out of the act, omission, or event on which your Disputes Tribunal claim is based, and your insurer wishes to waive notice of proceedings, or to abandon rights of subrogation, or both, in respect of your Disputes Tribunal claim.
 
-###### Completing and submitting this form
+<a id="DLM4631819"></a>
+
+###### Ways to complete this form
+
+This form may be completed by post or in person, or online at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
+
+###### Completing and submitting this form by post or in person
 
 - (1) This form is to be filled in by you (you must fill in Part 1) and your insurer (it must fill in Parts 2 to 4).
 - (2) Print in capital letters.
@@ -1023,6 +1076,8 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule form 4: substituted, on 19 May 2011, by [rule 8(a)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Schedule form 4: amended, on 1 October 2012, by [rule 12(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631818) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 4: amended, on 1 October 2012, by [rule 12(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631818) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
 
 </details>
 
@@ -1571,7 +1626,13 @@ Date:
 
 Use this form to apply for a rehearing of your dispute. An application for rehearing can only be made after a Disputes Tribunal order (or approval of agreed settlement or variation of term of agreed settlement). You should provide reasons and evidence to support your application.
 
-###### Completing and submitting this form
+<a id="DLM4631821"></a>
+
+###### Ways to complete this form
+
+This form may be completed by post or in person, or online at www.justice.govt.nz. Your insurer may complete this form online on your behalf if they have gained your express consent.
+
+###### Completing and submitting this form by post or in person
 
 - (1) Fill in all sections below.
 - (2) Print in capital letters.
@@ -1729,6 +1790,8 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule form 9: substituted, on 19 May 2011, by [rule 8(b)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651103) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+- Schedule form 9: amended, on 1 October 2012, by [rule 13(1)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631820) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
+- Schedule form 9: amended, on 1 October 2012, by [rule 13(2)](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631820) of the Disputes Tribunals Amendment Rules 2012 (SR 2012/213).
 
 </details>
 
@@ -1952,7 +2015,7 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 February 1989.
 
@@ -1960,7 +2023,7 @@ Date of notification in *Gazette*: 23 February 1989.
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Rules 1989. The reprint incorporates all the amendments to the rules as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Disputes Tribunals Rules 1989. The reprint incorporates all the amendments to the rules as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1972,7 +2035,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2000,6 +2063,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Disputes Tribunals Amendment Rules 2012](../2012/213-disputes-tribunals-amendment-rules-2012.md#DLM4631800) (SR 2012/213)
 
 [Disputes Tribunals Amendment Rules (No 2) 2011](../2011/159-disputes-tribunals-amendment-rules-no-2-2011.md#DLM3744200) (SR 2011/159)
 
