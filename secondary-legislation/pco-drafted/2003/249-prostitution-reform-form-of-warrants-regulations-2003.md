@@ -10,9 +10,9 @@ gazetted: "2003-09-11"
 
 # Prostitution Reform (Form of Warrants) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/249/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/249/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Silvia Cartwright, Governor-General
 
@@ -50,7 +50,13 @@ These regulations come into force on 10 October 2003.
 
 (1) A search warrant issued under [section 27](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197881) of the Prostitution Reform Act 2003 must be in the form set out in [Schedule 1](#DLM211949).
 
-(2) A search warrant issued under [section 30](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197885) of the Prostitution Reform Act 2003 must be in the form set out in [Schedule 2](#DLM211952).
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2): revoked, on 1 October 2012, by [regulation 4](../2012/243-prostitution-reform-form-of-warrants-amendment-regulations-2012.md#DLM4687059) of the Prostitution Reform (Form of Warrants) Amendment Regulations 2012 (SR 2012/243).
+
+</details>
 
 <a id="DLM211949"></a>
 
@@ -96,34 +102,9 @@ Issued at \[*place*\].
 
 [r 3(2)](#DLM211948)
 
-**To** every constable
-
-I am satisfied, on an application made on oath, that, in relation to \[*address of place*\],—
-
-- (a) there is good cause to suspect that an offence is being, has been, or is likely to be committed at that place under—
-  - (\*(i) [section 23](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197876) of the Prostitution Reform Act 2003 (which concerns using persons under 18 years in prostitution); or
-  - (\*(ii) [section 34](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197890) of the Prostitution Reform Act 2003 (which concerns being an operator while not holding a certificate); and
-- (b) there are reasonable grounds to believe that it is necessary for a constable to enter the place for the purpose of preventing the commission or repetition of that offence or investigating that offence.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-- 1 This warrant authorises you, on any one occasion during the 14 days following the issue of this warrant, to—
-  - (a) enter and search the premises specified above, at any time of the day or night; and
-  - (b) use the assistance that is reasonable in the circumstances to enter and search the place; and
-  - (c) use the force that is reasonable in the circumstances to gain entry and to break open anything in, on, over, or under the place; and
-  - (d) search and seize any property or thing that you have reasonable grounds to believe is evidence of the commission of any offence to which this warrant relates.
-- 2 This warrant is subject to the following special conditions:
-- \[*set out any special conditions, or state “None specified”*\].
-
-Issued at \[*place*\].
-
-\_\_\_\_ <br>(District Court Judge, Justice,<br>Community Magistrate, or<br>Registrar of a District Court<br>who is not a constable)<br> \_\_\_\_ <br>Date
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2: revoked, on 1 October 2012, by [regulation 5](../2012/243-prostitution-reform-form-of-warrants-amendment-regulations-2012.md#DLM4687060) of the Prostitution Reform (Form of Warrants) Amendment Regulations 2012 (SR 2012/243).
 
 </details>
 
@@ -137,9 +118,9 @@ Date of notification in *Gazette*: 11 September 2003.
 
 ### 1 General
 
-This is a reprint of the Prostitution Reform (Form of Warrants) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prostitution Reform (Form of Warrants) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -149,7 +130,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -177,5 +158,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Prostitution Reform (Form of Warrants) Amendment Regulations 2012](../2012/243-prostitution-reform-form-of-warrants-amendment-regulations-2012.md#DLM4687052) (SR 2012/243)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
