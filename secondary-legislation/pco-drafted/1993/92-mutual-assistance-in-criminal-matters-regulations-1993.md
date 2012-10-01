@@ -10,9 +10,9 @@ gazetted: "1993-04-22"
 
 # Mutual Assistance in Criminal Matters Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/92/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/92/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Catherine A Tizard, Governor-General
 
@@ -203,7 +203,7 @@ I am satisfied—
 
 and in my opinion nothing in the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) precludes the granting of this request.
 
-I hereby authorise you to apply to a District Court Judge for a search warrant in accordance with [section 44](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274458) of the Mutual Assistance in Criminal Matters Act 1992 in respect of that article (*or* thing).
+I hereby authorise you to apply to an issuing officer (within the meaning of [section 3](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) for a search warrant in accordance with [section 44](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274458) of the Mutual Assistance in Criminal Matters Act 1992 in respect of that article (*or* thing).
 
 Dated at: \[*place, date*\]
 
@@ -211,7 +211,8 @@ Attorney-General:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 4: amended, on 1 October 2012, by [regulation 4(1)](../2012/242-mutual-assistance-in-criminal-matters-amendment-regulations-2012.md#DLM4687090) of the Mutual Assistance in Criminal Matters Amendment Regulations 2012 (SR 2012/242).
+- Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 4: amended, on 1 May 2000, by [regulation 3](../2000/34-mutual-assistance-in-criminal-matters-amendment-regulations-2000.md#DLM3412) of the Mutual Assistance in Criminal Matters Amendment Regulations 2000 (SR 2000/34).
 
 </details>
@@ -220,52 +221,13 @@ Attorney-General:
 
 ### 5 Warrant to search and seize article or thing relevant to foreign offence
 
-[Section 44(1)](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274458), Mutual Assistance in Criminal Matters Act 1992
-
-No: \[*number/date*\]
-
-**To** every constable
-
-(*or* **To** \[*insert class of constables*\])
-
-(*or* **To** \[*full name*\], constable)
-
-I am satisfied on application in writing made on oath by \[*full name*\], a constable authorised by the Attorney-General under [section 43](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274456) of the Mutual Assistance in Criminal Matters Act 1992 to make that application, that there are reasonable grounds for believing that there is in (*or* on) \[*describe place or thing that may be searched pursuant to the warrant*\] the following article (*or* thing) \[*insert description of the article or thing to be searched for and seized*\], being an article or thing—
-
-Upon or in respect of which the offence of \[*specify offence*\], being an offence under the law of \[*country*\], and being an offence punishable by imprisonment for a term of 2 years or more, has been (*or* is suspected of having been) committed.
-
-***or***
-
-Which there are reasonable grounds for believing will be evidence of the commission of the offence of \[*specify offence*\], being an offence under the law of \[*country*\], and being an offence punishable by imprisonment for a term of 2 years or more.
-
-***or***
-
-Which there are reasonable grounds for believing is intended to be used for the purpose of committing the offence of \[*specify offence*\], being an offence under the law of \[*country*\], and being an offence punishable by imprisonment for a term of 2 years or more.
-
-This warrant authorises you, at any time by day or night within \[*specify the period during which the warrant may be executed, which may not exceed 14 days from the date of issue*\] days of the date of the issue of this warrant to enter and search the said \[*specify*\].
-
-In exercising the authority conferred by this warrant, you may—
-
-- (a) use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
-- (b) use such force as is reasonable in the circumstances for the purposes of effecting entry, and for breaking open anything in or on the place searched; and
-- (c) search for and seize the article (*or* thing) described in this warrant.
-
-This warrant is subject to the following special conditions: \[*specify*\]
-
-When executing this warrant you are required to comply with [section 47](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274463) of the Mutual Assistance in Criminal Matters Act 1992.
-
-If you seize any article or thing pursuant to this warrant, you are required to comply with [section 48](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274464) of the Mutual Assistance in Criminal Matters Act 1992.
-
-Dated at: \[*place, date*\]
-
-District Court Judge:
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule form 5: amended, on 1 May 2000, by [regulation 3](../2000/34-mutual-assistance-in-criminal-matters-amendment-regulations-2000.md#DLM3412) of the Mutual Assistance in Criminal Matters Amendment Regulations 2000 (SR 2000/34).
+- Schedule form 5: revoked, on 1 October 2012, by [regulation 4(2)](../2012/242-mutual-assistance-in-criminal-matters-amendment-regulations-2012.md#DLM4687090) of the Mutual Assistance in Criminal Matters Amendment Regulations 2012 (SR 2012/242).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM173054"></a>
 
@@ -416,7 +378,7 @@ Date of notification in *Gazette*: 22 April 1993.
 
 ### 1 General
 
-This is a reprint of the Mutual Assistance in Criminal Matters Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mutual Assistance in Criminal Matters Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -456,6 +418,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Mutual Assistance in Criminal Matters Amendment Regulations 2012](../2012/242-mutual-assistance-in-criminal-matters-amendment-regulations-2012.md#DLM4687083) (SR 2012/242)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
