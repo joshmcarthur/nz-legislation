@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 1 November 2007
 
@@ -19054,17 +19054,13 @@ amount , arrangement , beneficiary , deduction , general limitation , general pe
 
 #### DX 3 Tax credits: supplementary dividend holding companies
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a supplementary dividend holding company derives a supplementary dividend in relation to which its annual total deduction is allocated as described in [section LP 10](#DLM1518317) (Limitation on deductions).
+- Section DX 3: repealed, on 1 October 2012 (applying for the 2013–14 and later income years), by [section 17(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324024) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-**Limited deduction**
+</details>
 
-(2) Despite [section BD 4](#DLM1512373) (Allocation of deductions to particular income years), the company is allowed a deduction for the expenditure for an income year only to the extent set out in [section LP 10(1)](#DLM1518317).
-
-annual total deduction , deduction , income year , supplementary dividend holding company
-
-2004 No 35 ss [LE 3(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1514203"></a>
 
@@ -115581,7 +115577,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 20 August 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -115591,13 +115587,13 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 26(2)-(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
+Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 26(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
 Taxation (Budget Measures) Act 2012 (2012 No 38): [sections 4](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [5](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) [6](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [7](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518)
 
-Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Sections 3–16](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324010), [18–138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324025)
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Sections 3–16](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324010), [17](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324024), [18–138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324025)
 
 Income Tax (Minimum Family Tax Credit) Order 2011 (SR 2011/404): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/404-income-tax-minimum-family-tax-credit-order-2011.md)
 
