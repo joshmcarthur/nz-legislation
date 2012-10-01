@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2011-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 19 December 2001
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM124964"></a>
 
@@ -568,7 +568,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (d) [section 15](../1986/5-commerce-act-1986.md#DLM88206) (except as provided in [section 10(4)](#DLM125753) of this Act) (meetings of Commission):
 - (e) *\[Repealed\]*
 - (f) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (g) subject to [section 16](#DLM125769), [sections 98A to 98G](../1986/5-commerce-act-1986.md#DLM89919) (Commission's powers of search and seizure):
+- (g) subject to [section 16](#DLM125769), [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
 - (h) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
 - (i) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
 - (j) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (Commission may state case for opinion of High Court):
@@ -587,6 +587,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - Section 15(c): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(d): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(e): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(g): amended, on 1 October 2012, by [section 339(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137154) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 15(n): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -8952,13 +8953,9 @@ This Act is the [Telecommunications Amendment Act (No 2) 2006](../2006/83-teleco
 
 (2) The rest of this Act comes into force on 22 December 2006.
 
-<a id="DLM2633628"></a>
-
 ## Part 2 Consequential amendments and transitional provisions
 
 ### Transitional provisions
-
-<a id="DLM2633637"></a>
 
 #### 62 Transitional provision for uncompleted determinations under section 27
 
@@ -8974,13 +8971,9 @@ This Act is the [Telecommunications Amendment Act (No 2) 2006](../2006/83-teleco
 
 (3) For the purposes of subsection (2)(b), the provisions of subpart 2A of Part 2 of the principal Act (as inserted by this Act) apply with any necessary modifications.
 
-<a id="DLM2633638"></a>
-
 #### 63 Transitional provision for TSO determinations
 
 Despite the amendments made by this Act to the principal Act, the principal Act continues to apply as if those amendments had not been made in respect of any TSO determinations that were commenced, but not completed, before the commencement of this Act.
-
-<a id="DLM2633639"></a>
 
 #### 64 Transitional provision for enforcement of determinations and approved codes made before commencement of this Act
 
@@ -8998,13 +8991,9 @@ Despite the amendments made by this Act to the principal Act, the principal Act 
   - (ii) the reference in paragraph (f) of that definition to an approved code under Schedule 2 were a reference to that code whether approved before or after the commencement of this Act; and
 - (b) the other provisions of subpart 2 of Part 4A of the principal Act apply with any necessary modifications.
 
-<a id="DLM2633640"></a>
-
 #### 65 Transitional provision for descriptions of services in existing determinations
 
 Despite the amendments made to the designated access services under Part 2 of Schedule 1 of this Act, any determinations relating to those services that are in force before the commencement of this Act continue to apply according to their terms as if those amendments had not been enacted.
-
-<a id="DLM2633641"></a>
 
 #### 66 Transitional provision for uncompleted Schedule 3 investigations
 
@@ -9021,21 +9010,15 @@ Despite the amendments made to the designated access services under Part 2 of Sc
 
 see section 2
 
-<a id="DLM3164134"></a>
-
 #### 1 Title
 
 This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
-
-<a id="DLM3164135"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
 ### Transitional provision
-
-<a id="DLM3164137"></a>
 
 #### 28 Transitional provision
 
@@ -9047,13 +9030,9 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 see section 2
 
-<a id="DLM3880300"></a>
-
 #### 1 Title
 
 This Act is the [Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387305).
-
-<a id="DLM3880301"></a>
 
 #### 2 Commencement
 
@@ -9067,11 +9046,7 @@ This Act is the [Telecommunications (TSO, Broadband, and Other Matters) Amendmen
 
 ## Part 1 Telecommunications service obligations and general matters
 
-<a id="DLM3880400"></a>
-
 ### Subpart 2 Savings and transitional issues
-
-<a id="DLM3880401"></a>
 
 #### 28 Savings provision for financial years up to and including 2009/10 financial year
 
@@ -9079,8 +9054,6 @@ The principal Act continues to apply, as if this Act had not been passed, to—
 
 - (a) all TSO instruments, deemed TSO instruments, TSO providers, and liable persons for the financial year ended 30 June 2010 and all prior financial years; and
 - (b) every decision or determination relating to a TSO instrument or deemed TSO instrument made, or required to be made, by the Commission in respect of the financial year ended 30 June 2010 and all prior financial years.
-
-<a id="DLM3880402"></a>
 
 #### 29 Transitional provision concerning liability allocation determination for 2010/11 financial year
 
@@ -9106,27 +9079,19 @@ The principal Act continues to apply, as if this Act had not been passed, to—
 - (a) section 81(2) and (3) apply for the purpose of determining whether a person is a liable person, within the meaning of subsection (2)(b)(i) of this section, to whom subpart 2 of Part 3 of the principal Act applies in respect of the financial year ended 30 June 2011; and
 - (b) except as provided in subsections (1) and (2) of this section, subpart 2 of Part 3 of the principal Act (as substituted by this Act) otherwise applies in respect of the financial year ended 30 June 2011.
 
-<a id="DLM3880405"></a>
-
 #### 30 Transitional provision concerning information about deemed TSO instruments to be included in TSO cost calculation determinations
 
 Section 100BA of the principal Act (as inserted by this Act) does not apply in respect of any TSO charge received by a TSO provider before the 2010/11 financial year.
 
 ## Part 2 Structural separation of Telecom
 
-<a id="DLM3880410"></a>
-
 ### Subpart 1 Preparation for separation of Telecom
-
-<a id="DLM3880411"></a>
 
 #### 31 Interpretation of this subpart
 
 For the purposes of this subpart, the terms defined in Part 2A of the principal Act (as substituted by section 51 of this Act, were that section in force) and used, but not defined, in this subpart have the same meanings as set out in that Part, with necessary modifications.
 
 ### Approval of asset allocation plan
-
-<a id="DLM3880413"></a>
 
 #### 32 Preparation of asset allocation plan
 
@@ -9142,13 +9107,9 @@ For the purposes of this subpart, the terms defined in Part 2A of the principal 
 
 (4) **Material**, in this section and section 37, must be determined having regard to the degree of importance of the matter, in terms of its likely impact on, and likely consequences for, the provision of telecommunications services to the market.
 
-<a id="DLM3880415"></a>
-
 #### 33 Updating of asset allocation plan before approval
 
 Telecom may, by notice in writing to the Minister, make changes to the asset allocation plan in order to update it at any time before the Minister approves the plan.
-
-<a id="DLM3880416"></a>
 
 #### 34 Decision of Minister concerning approval of asset allocation plan
 
@@ -9161,8 +9122,6 @@ Telecom may, by notice in writing to the Minister, make changes to the asset all
 
 (3) The Minister may decline to recommend the making of an Order in Council under section 36 only if the Minister is not satisfied that the plan meets the information requirements set out in section 32(3).
 
-<a id="DLM3880417"></a>
-
 #### 35 Variation of asset allocation plan
 
 (1) If the Minister declines to recommend the making of an Order in Council approving the asset allocation plan,—
@@ -9173,8 +9132,6 @@ Telecom may, by notice in writing to the Minister, make changes to the asset all
 
 (2) Sections 32(2) and (3) and 34 and subsection (1) of this section apply, with all necessary modifications, to a revised asset allocation plan as if it were an asset allocation plan.
 
-<a id="DLM3880418"></a>
-
 #### 36 Asset allocation plan approved by Order in Council
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, approve the asset allocation plan.
@@ -9182,8 +9139,6 @@ Telecom may, by notice in writing to the Minister, make changes to the asset all
 (2) An Order in Council under this section may be made only before separation day.
 
 (3) An Order in Council under this section must identify, but need not contain, the asset allocation plan.
-
-<a id="DLM3880419"></a>
 
 #### 37 Telecom must make overview of asset allocation plan publicly available
 
@@ -9195,8 +9150,6 @@ Telecom may, by notice in writing to the Minister, make changes to the asset all
 
 (4) In this section, **publicly available** means available at all reasonable times, free of charge, on an Internet site maintained by or on behalf of Telecom.
 
-<a id="DLM3880420"></a>
-
 #### 38 Telecom must update Minister and overview on day before separation day
 
 Telecom must, on the day before separation day,—
@@ -9206,8 +9159,6 @@ Telecom must, on the day before separation day,—
   - (ii) trivial differences between the plan as approved and the demerger arrangement; and
 - (b) notify the Minister in writing of the changes made; and
 - (c) update the overview made available under section 37 to take account of that information.
-
-<a id="DLM3880421"></a>
 
 #### 39 Demerger must be in accordance with asset allocation plan
 
@@ -9221,19 +9172,13 @@ Telecom must, on the day before separation day,—
 
 ### Approval of Chorus undertakings
 
-<a id="DLM3880423"></a>
-
 #### 40 Minister must consider purposes in section 69W
 
 In making a decision under sections 42 and 43, the Minister must consider the purposes set out in section 69W and make the decision that the Minister considers best gives, or is best likely to give, effect to the purposes set out in that section.
 
-<a id="DLM3880424"></a>
-
 #### 41 Chorus must submit undertakings for approval by Minister
 
 Chorus must submit draft undertakings that comply with section 69XB of the principal Act (were that section in force) not later than 20 working days after the date on which this section comes into force or any later date, before separation day, that the Minister may allow.
-
-<a id="DLM3880425"></a>
 
 #### 42 Minister may approve or decline to approve undertakings
 
@@ -9253,8 +9198,6 @@ Chorus must submit draft undertakings that comply with section 69XB of the princ
 
 (5) The Minister must notify his or her approval of an undertaking by notice in the *Gazette*.
 
-<a id="DLM3880426"></a>
-
 #### 43 Approval of amended undertakings
 
 (1) As soon as practicable after receiving amended undertakings, the Minister must—
@@ -9267,8 +9210,6 @@ Chorus must submit draft undertakings that comply with section 69XB of the princ
 (3) The Minister must give notice in writing to Chorus of the approval of the amended undertakings, accompanied by a copy of the undertakings as approved.
 
 (4) The Minister must notify his or her approval of an undertaking by notice in the *Gazette*.
-
-<a id="DLM3880427"></a>
 
 #### 44 Failure to submit undertakings
 
@@ -9283,8 +9224,6 @@ Chorus must submit draft undertakings that comply with section 69XB of the princ
 
 ### Notice of separation day
 
-<a id="DLM3880429"></a>
-
 #### 45 Telecom must give notice of separation day and provide information
 
 (1) Telecom must make the following information publicly available for a period of not less than 1 month before separation day:
@@ -9295,8 +9234,6 @@ Chorus must submit draft undertakings that comply with section 69XB of the princ
 (2) In this section, **publicly available** has the same meaning as in section 37, and the information referred to in that section may be combined with the information referred to in this section.
 
 ### Approval of proposals for tax purposes
-
-<a id="DLM3880431"></a>
 
 #### 46 Proposals may be approved for tax purposes by Orders in Council
 
@@ -9321,8 +9258,6 @@ Chorus must submit draft undertakings that comply with section 69XB of the princ
 
 ### Transitional provision relating to TSO obligations
 
-<a id="DLM3880470"></a>
-
 #### 69 TSO provider cannot request TSO cost calculation determination under section 94 for financial year in which separation day occurs
 
 (1) Despite section 94, a TSO provider under a TSO instrument that does not contain a specified amount may not notify the Commission that it wishes to invoke the procedure in sections 94D to 94K for the preparation of a TSO cost calculation determination for the financial year in which separation day occurs.
@@ -9331,15 +9266,11 @@ Chorus must submit draft undertakings that comply with section 69XB of the princ
 
 ### Transitional provision relating to shared asset arrangements
 
-<a id="DLM3880472"></a>
-
 #### 70 Minister may grant exemptions in relation to shared asset arrangements
 
 The Minister may grant an exemption under section 69N of the principal Act (as inserted by section 51 of this Act) as if those sections were in force.
 
 ### Saving and transitional provisions relating to designated access services
-
-<a id="DLM3880474"></a>
 
 #### 71 Standard terms determinations continue to apply
 
@@ -9358,8 +9289,6 @@ The Minister may grant an exemption under section 69N of the principal Act (as i
 
 (3) Subsections (1) and (2) are subject to sections 72 to 79.
 
-<a id="DLM3880477"></a>
-
 #### 72 General provision concerning reviews of standard terms determinations for purpose of implementing amendments to Schedule 1 of principal Act
 
 (1) The Commission may review any standard terms determination referred to in section 71 under section 30R for the purpose of making any changes to the determination that the Commission considers necessary to implement the amendments made by this Act to Schedule 1 of the principal Act—
@@ -9376,8 +9305,6 @@ The Minister may grant an exemption under section 69N of the principal Act (as i
 - (c) the Commission may not make a replacement determination under section 30R(2); and
 - (d) any variation of, addition to, or deletion of terms in a determination for the purpose of implementing an amendment made by this Act to the principal Act may not come into force or take effect until the relevant amendment comes into force or takes effect; and
 - (e) on conducting any review of the standard terms determination for Telecom's unbundled copper local loop network service dated 7 November 2007 and the Sub-loop services standard terms determination, the Commission's powers under section 30R are subject to section 73(3).
-
-<a id="DLM3880478"></a>
 
 #### 73 Commission must complete reviews of standard terms determinations for certain designated access services before separation day
 
@@ -9401,8 +9328,6 @@ The Minister may grant an exemption under section 69N of the principal Act (as i
 | Standard terms determination for Telecom’s unbundled copper local loop network co-location service, 7 November 2007 | Chorus's unbundled copper local loop network co-location |
 | Standard terms determination for Telecom's unbundled copper local loop network backhaul (telephone exchange to interconnect point) service, 27 June 2008 | Chorus's unbundled copper local loop network backhaul (telephone exchange to interconnect point) |
 
-<a id="DLM3880481"></a>
-
 #### 74 Commission must make standard terms determination for Chorus's unbundled copper low frequency service before separation day
 
 (1) The Commission must make reasonable efforts to make a standard terms determination under section 30M for Chorus's unbundled copper low frequency service before separation day.
@@ -9414,8 +9339,6 @@ The Minister may grant an exemption under section 69N of the principal Act (as i
 
 ### Further transitional provisions relating to Chorus's unbundled bitstream access service
 
-<a id="DLM3880483"></a>
-
 #### 75 Certain clauses of standard terms determination do not apply to Chorus's unbundled bitstream access service
 
 Despite section 71(1), the following clauses of Schedule 2 of the standard terms determination for Telecom's unbundled bitstream access service dated 12 December 2007 do not apply to Chorus's unbundled bitstream access service from the close of the day before separation day:
@@ -9424,8 +9347,6 @@ Despite section 71(1), the following clauses of Schedule 2 of the standard terms
 - (b) clause 4B (quarterly adjustment to early termination charge):
 - (c) clause 5 (adjustment to enhanced UBA monthly (with POTS) charge):
 - (d) clause 6 (adjustment to enhanced UBA service (without POTS) charges).
-
-<a id="DLM3880484"></a>
 
 #### 76 Certain provisions of Part 2 and Schedule 3 of principal Act do not apply in relation to Chorus's unbundled bitstream access service
 
@@ -9436,8 +9357,6 @@ Despite section 71(2), the following provisions of the principal Act do not appl
 - (c) section 59 (reconsideration of determination):
 - (d) clause 1(1) and (5) of Schedule 3 (Commission's investigation).
 
-<a id="DLM3880485"></a>
-
 #### 77 Review of standard terms determination for unbundled bitstream access service before expiry of 1 year from separation day
 
 (1) The Commission must make reasonable efforts to do the following before the expiry of 1 year from separation day:
@@ -9447,8 +9366,6 @@ Despite section 71(2), the following provisions of the principal Act do not appl
 
 (2) To avoid doubt, no variation of, addition to, or deletion of terms specified in the standard terms determination as a result of the Commission's review in accordance with subsection (1) may take effect before the expiry of 3 years from separation day.
 
-<a id="DLM3880486"></a>
-
 #### 78 Party to standard terms determination for Chorus's unbundled bitstream access service may apply for pricing review
 
 (1) A party to the standard terms determination for Chorus's unbundled bitstream access service may apply for a pricing review under section 42 as if the review under section 77(1)(a) were a determination made under section 30M regarding the price payable for the service.
@@ -9456,8 +9373,6 @@ Despite section 71(2), the following provisions of the principal Act do not appl
 (2) The pricing review application must be made in accordance with section 43, except that section 43(b)(ii) (which relates to the time within which an application under section 42 must be made) does not apply and the application must be given to the Commission not later than 25 working days after the Commission gives public notice of the review in accordance with section 77(1)(b).
 
 (3) The Commission must make reasonable efforts to complete the pricing review determination before the expiry of 3 years from separation day.
-
-<a id="DLM3880487"></a>
 
 #### 79 Chorus's unbundled bitstream access prices grandfathered
 
@@ -9474,17 +9389,92 @@ Despite section 71(2), the following provisions of the principal Act do not appl
 
 ### Miscellaneous
 
-<a id="DLM3880489"></a>
-
 #### 80 Operational separation undertakings cease to have effect
 
 The separation undertakings given by Telecom in favour of the Crown for the purposes of Part 2A (before its repeal and substitution by this Act) cease to have legal effect from the close of the day before separation day.
+
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4852204"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4852205"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4852208"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4852209"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4852210"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4852211"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4852213"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 30 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9524,6 +9514,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 339](../2012/24-search-and-surveillance-act-2012.md#DLM2137154)
 
 [Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387305) (2011 No 27)
 
