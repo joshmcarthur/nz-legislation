@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 8 December 1998
 
@@ -7212,22 +7212,21 @@ must release the vehicle to that person immediately.
 - (a) determining whether or not a power conferred on an enforcement officer by [section 68](#DLM434827) or [section 69](#DLM434828) should be exercised in respect of that person:
 - (b) exercising or completing the exercise of any such power in respect of that person (as if the person were in a motor vehicle on a road).
 
-(3) An enforcement officer may without warrant enter, by force if necessary, a building or place where a vehicle to which [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) applies is being stored or kept, and seize and impound the vehicle, if—
+(2A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770)of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power in subsection (2).
 
-- (a) an enforcement officer has been freshly pursuing the vehicle; or
-- (b) it is likely that a person was about to remove, conceal, destroy, or dispose of the vehicle; or
-- (c) an enforcement officer suspects on reasonable grounds that the vehicle was about to be used in the commission of a crime; or
-- (d) because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do any thing referred to in paragraph (b) or (c).
+(3) An enforcement officer may, without warrant, enter, by force if necessary, a building or place where a vehicle to which [section 96](#DLM435033), [96A](#DLM435045), or [123](#DLM435118) applies is being stored or kept, and seize and impound the vehicle,—
+
+- (a) if—
+  - (i) an enforcement officer has been freshly pursuing the vehicle; or
+  - (ii) it is likely that a person was about to remove, conceal, destroy, or dispose of the vehicle; or
+  - (iii) an enforcement officer believes on reasonable grounds that the vehicle was about to be used in the commission of a crime; and
+- (b) if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)(ii) or (iii).
 
 (4) For the purposes of seizing and impounding a vehicle under [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5).
 
-(5) An enforcement officer may apply on oath to a District Court Judge for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
+(5) An enforcement officer may apply, in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act), for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
 
-(6) It is the duty of every enforcement officer exercising a power conferred by subsection (2) or subsection (3) or under subsection (5)—
-
-- (a) to identify himself or herself as an enforcement officer to the pursued person and to the occupant of the premises entered; and
-- (b) to tell the pursued person and the occupant of the premises entered that the power of entry is being exercised under this section; and
-- (c) if the enforcement officer is not in uniform, to produce to the pursued person and the occupant of the premises entered on initial entry, and, if requested, at any subsequent time, evidence that he or she is an enforcement officer.
+(6) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply in respect of the powers in subsections (3) and (5) (except for [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of that Part in relation to subsection (3)).
 
 (7) An enforcement officer who enters any premises under this section may not exercise on those premises any power of arrest conferred by this Act other than a power of arrest conferred by any of [sections 68(3)](#DLM434827), [69(6)](#DLM434828), and [120](#DLM435115).
 
@@ -7235,10 +7234,12 @@ must release the vehicle to that person immediately.
 
 <details><summary>Amendment history</summary>
 
-- Section 119(3): amended, on 1 October 2007, by [section 67(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 119(3)(d): amended, on 10 May 2011, by [section 69](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231245) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 119(2A): inserted, on 1 October 2012, by [section 268(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 119(3): replaced, on 1 October 2012, by [section 268(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(4): amended, on 1 October 2007, by [section 67(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(5): amended, on 1 October 2012, by [section 268(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(5): amended, on 1 October 2007, by [section 67(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(6): replaced, on 1 October 2012, by [section 268(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -11827,11 +11828,88 @@ This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009
 
 In the period commencing on the commencement of this section and ending immediately before the commencement of section 32(2) of the Land Transport Amendment Act 2009, any reference to a registered person in sections 96(2A), 98(1), and 98A(2) of the Land Transport Act 1998 (as inserted or substituted by this Act) must be read as a reference to a registered owner within the meaning of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4845813"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4845814"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4845817"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4845818"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4845819"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4845820"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4845822"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 10 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11871,6 +11949,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 268](../2012/24-search-and-surveillance-act-2012.md#DLM2137013)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
@@ -11945,5 +12025,3 @@ New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)]
 [Land Transport (Commencement of Provisions) Order 1999](../../../secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md#DLM279584) (SR 1999/96)
 
 [Land Transport (Commencement of Repeals) Order 1999](../../../secondary-legislation/pco-drafted/1999/28-land-transport-commencement-of-repeals-order-1999.md#DLM275440) (SR 1999/28)
-
-Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
