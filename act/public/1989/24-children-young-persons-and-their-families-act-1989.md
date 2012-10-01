@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 27 May 1989
 
@@ -922,7 +922,7 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 39 Place of safety warrants
 
-(1) Any District Court Judge or, if no District Court Judge is available, any Justice or any Community Magistrate or any Registrar (not being a constable), who, on application in writing made on oath, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable or a social worker, either by name or generally, to search for the child or young person.
+(1) Any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable or a social worker, either by name or generally, to search for the child or young person.
 
 (2) An application for a warrant under subsection (1) may be made by a constable or a social worker.
 
@@ -939,8 +939,8 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 1 October 2012, by [section 207(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 39(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 39(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 39(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 39(3)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 39(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -951,7 +951,7 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 40 Warrant to remove child or young person
 
-(1) Where an application for a declaration under [section 67](#DLM150051) has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any Justice or any Community Magistrate or any Registrar (not being a constable), may, on application in writing made on oath, where there are reasonable grounds for believing that the child or young person is—
+(1) Where an application for a declaration under [section 67](#DLM150051) has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, where there are reasonable grounds for believing that the child or young person is—
 
 - (a) suffering, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm; or
 - (b) so seriously disturbed as to be likely—
@@ -977,8 +977,7 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 <details><summary>Amendment history</summary>
 
-- Section 40(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 40(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 40(1): amended, on 1 October 2012, by [section 207(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 40(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 40(4)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 40(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -9561,7 +9560,7 @@ A child or young person who has had his or her mail inspected under [section 384
 
 #### 386 Search warrants
 
-(1) Any Judge or Justice or Community Magistrate or any Registrar (not being a constable) who, on application in writing made on oath by any constable or a social worker, is satisfied that there are reasonable grounds for suspecting that a child or young person to whom [section 385](#DLM154514) applies is for the time being at any known premises or place, may issue a warrant authorising any constable or social worker to—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act by any constable or a social worker, is satisfied that there are reasonable grounds for suspecting that a child or young person to whom [section 385](#DLM154514) applies is for the time being at any known premises or place, may issue a warrant authorising any constable or social worker to—
 
 - (a) enter and search, by force if necessary, any such premises or place specified in the warrant; and
 - (b) remove the child or young person, using such force as may reasonably be necessary; and
@@ -9575,8 +9574,8 @@ A child or young person who has had his or her mail inspected under [section 384
 
 <details><summary>Amendment history</summary>
 
+- Section 386(1): amended, on 1 October 2012, by [section 207(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 386(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 386(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 386(2): repealed, on 2 September 1996, by section 2(2) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
 </details>
@@ -10647,7 +10646,7 @@ No person who furnishes a report to any court for the purposes of any proceeding
 
 #### 445A Person executing warrant to produce evidence of authority and identity
 
-Every social worker, constable, or other person executing any warrant issued under [section 39](#DLM150002) or [section 40](#DLM150005) or [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 296C](#DLM3275480) or [section 386](#DLM154515)—
+Every social worker, constable, or other person executing any warrant issued under [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 296C](#DLM3275480)—
 
 - (a) shall have that warrant with him or her; and
 - (b) shall produce it on initial entry and, if requested, at any subsequent time; and
@@ -10661,6 +10660,8 @@ Every social worker, constable, or other person executing any warrant issued und
 <details><summary>Amendment history</summary>
 
 - Section 445A: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445A: amended, on 1 October 2012, by [section 208(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 445A: amended, on 1 October 2012, by [section 208(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445A: amended, on 1 October 2010, by [section 51](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581887) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 445A: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 445A(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -10673,7 +10674,7 @@ Every social worker, constable, or other person executing any warrant issued und
 
 (1) In this section, the term **facsimile copy**, in relation to a warrant, means a copy of the warrant that is produced by a facsimile machine, computer, or other electronic device when the warrant is sent by facsimile transmission.
 
-(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a constable) may authorise the use of a facsimile copy of a warrant issued under [section 39](#DLM150002), [40](#DLM150005), [122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), [296C](#DLM3275480), or [386](#DLM154515) in the execution of that warrant.
+(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a constable) may authorise the use of a facsimile copy of a warrant issued under [section 122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), or [296C](#DLM3275480) in the execution of that warrant.
 
 (2A) The use of a facsimile copy of a warrant may be authorised when the warrant is issued, or later.
 
@@ -10696,7 +10697,7 @@ and shall sign that endorsement.
 
 - Section 445B: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 - Section 445B(2): substituted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
-- Section 445B(2): amended, on 1 October 2010, by [section 52](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581888) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 445B(2): amended, on 1 October 2012, by [section 208(2)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 445B(2A): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Section 445B(2B): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
@@ -10717,6 +10718,18 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 <details><summary>Amendment history</summary>
 
 - Section 445C: inserted, on 2 September 1996, by section 2 of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+
+</details>
+
+<a id="DLM4838326"></a>
+
+#### 445D Certain provisions of Search and Surveillance Act 2012 apply to some warrants
+
+[Sections 101](../2012/24-search-and-surveillance-act-2012.md#DLM2136792) and [105](../2012/24-search-and-surveillance-act-2012.md#DLM2136797) of the Search and Surveillance Act 2012 apply, with any necessary modifications, in respect of any warrant applied for or issued under [section 39](#DLM150002), [40](#DLM150005), or [386](#DLM154515).
+
+<details><summary>Amendment history</summary>
+
+- Section 445D: inserted, on 1 October 2012, by [section 209](../2012/24-search-and-surveillance-act-2012.md#DLM3132300) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -11408,11 +11421,88 @@ The Criminal Disclosure Act 2008.
 
 *Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53756)*.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4838300"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4838301"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4838304"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4838305"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4838306"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4838307"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4838309"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11452,6 +11542,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 207–209](../2012/24-search-and-surveillance-act-2012.md#DLM2136936)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
