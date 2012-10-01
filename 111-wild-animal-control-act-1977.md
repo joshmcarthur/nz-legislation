@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 23 December 1977
 
@@ -522,15 +522,17 @@ unless satisfied, after consulting the relevant regional council, as to the matt
 
 provided that the revocation of any such permit or licence shall not release the holder of the permit or licence from liability for any antecedent breach of the conditions of the permit or licence or for any offence committed against this Act.
 
-(10) Any warranted officer shall have power, on production of his warrant of appointment if so required, to enter at all reasonable times on the land or premises of the holder of any permit or licence to which any of the foregoing provisions of this section applies, or any other land or premises where he has reasonable cause to suspect that any animal is being kept in breach of this section, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence are being complied with or, as the case may be, whether any animal is being kept in contravention of this section:
+(10) Any warranted officer shall have power to enter at all reasonable times on the land or premises of the holder of any permit or licence to which any of the foregoing provisions of this section applies, or any other land or premises where he has reasonable cause to suspect that any animal is being kept in breach of this section, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence are being complied with or, as the case may be, whether any animal is being kept in contravention of this section:
 
-provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant under the hand of a District Court Judge, who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012 by an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act), who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
 
-(11) Any District Court Judge or Justice of the Peace or Community Magistrate who is satisfied on oath that there is probable cause to suspect that any breach of this section has been or is being committed may, by warrant under his hand, empower a warranted officer to enter any dwellinghouse, garden, or curtilage for the purpose of detecting that offence at such time or times of the day as are mentioned in the warrant, but no such warrant shall continue in force for more than 14 days from the date thereof.
+(11) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied that there are reasonable grounds to believe that any breach of this section has been or is being committed may, by warrant under his hand, empower a warranted officer to enter any dwellinghouse, garden, or curtilage for the purpose of detecting that offence.
 
 (11A) *\[Repealed\]*
 
 (12) Where any wild animal lawfully held under a permit issued under this Act escapes from its enclosure and strays from the property of the lawful owner, it shall be deemed to be a wild animal and may be hunted or killed as provided for in [section 8](#DLM16993).
+
+(13) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 1956 No 6 s 8A; 1967 No 143 s 3
 
@@ -555,15 +557,16 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 12(6): amended, on 14 December 1979, by section 4(5) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 12(9): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 12(10): amended, on 1 October 2012, by [section 308(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(10): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 12(10) proviso: amended, on 1 October 2012, by [section 308(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(10) proviso: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 12(10) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 12(11): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(11): amended, on 1 October 2012, by [section 308(3)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(11): amended, on 1 October 2012, by [section 308(3)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(11): amended, on 25 November 1994, by [section 4(2)(a)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341467) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12(11): amended, on 25 November 1994, by [section 4(2)(b)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341467) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
-- Section 12(11): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 12(11): amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(11A): repealed, on 25 November 1994, by [section 4(3)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341467) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 12(13): inserted, on 1 October 2012, by [section 308(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -697,7 +700,7 @@ shall remain the property of the owner if that deer is identified in accordance 
 
 #### 13 Powers of warranted officers
 
-(1) Every warranted officer holding a warrant for the purposes of this Act may, on production of his warrant of appointment if so required, in the exercise of his duty,—
+(1) Every warranted officer holding a warrant for the purposes of this Act may in the exercise of his duty,—
 
 - (a) at all times without let or hindrance,—
   - (i) where he has good reason to believe that an offence is about to be or is being or has been committed, enter upon, pass through, or remain on any land (including any yard and enclosure), shed, barn, hut, tent, and other erection, and any other premises of any description for the purpose of preventing or detecting offences against this Act:
@@ -728,19 +731,24 @@ shall remain the property of the owner if that deer is identified in accordance 
 
 (5) Notwithstanding the foregoing provisions of this section, the Director-General may, if he thinks fit, at any time restore any animal or thing removed or seized by a warranted officer under this section to the person who owned or was in possession of the animal or thing at the time when it was removed or seized, either unconditionally or upon compliance with such conditions (including payment to the Crown) as the Director-General thinks fit.
 
-(6) Any warranted officer shall have power, on production of his warrant of appointment if so required, to enter at all reasonable times on the land or premises of the holder of any permit or licence or other authority to which any of the provisions of this Act apply, or any other land or premises where he has good reason to believe that an offence against this Act is about to be or is being or has been committed, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence or other authority are being complied with or, as the case may be, whether any offence against this Act has been committed; and where he has good reason to believe that any offence has been committed against this Act, search any land, or any hut, tent, caravan, bach, or other erection, or any barn, storehouse, or other premises of any description, or any trailer, vehicle, vessel, or aircraft to which paragraph (e) of subsection (1) applies, or any riding or pack animal, or any other device for transportation or carriage found on any premises or on any water:
+(5A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply in respect of the powers in subsection (1).
 
-provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant under the hand of a District Court Judge or Justice of the Peace or Community Magistrate, who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+(6) Any warranted officer shall have power to enter at all reasonable times on the land or premises of the holder of any permit or licence or other authority to which any of the provisions of this Act apply, or any other land or premises where he has good reason to believe that an offence against this Act is about to be or is being or has been committed, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence or other authority are being complied with or, as the case may be, whether any offence against this Act has been committed; and where he has good reason to believe that any offence has been committed against this Act, search any land, or any hut, tent, caravan, bach, or other erection, or any barn, storehouse, or other premises of any description, or any trailer, vehicle, vessel, or aircraft to which paragraph (e) of subsection (1) applies, or any riding or pack animal, or any other device for transportation or carriage found on any premises or on any water:
 
-(7) Any District Court Judge or Justice of the Peace or Community Magistrate who is satisfied on oath that there is probable cause to suspect that any offence against this Act has been or is being committed within any dwellinghouse, garden, or curtilage may, by warrant under his hand, empower a warranted officer to enter therein for the purpose of detecting that offence at such time or times of the day as are mentioned in the warrant, but no such warrant shall continue in force for more than 14 days from the date thereof.
+provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant issued by an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012), who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+
+(7) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied that there are reasonable grounds to believe that any offence against this Act has been or is being committed within any dwellinghouse, garden, or curtilage may, by warrant under his hand, empower a warranted officer to enter therein for the purpose of detecting that offence.
 
 (8) The Director-General shall supply to every person to be appointed as a warranted officer (except a constable) a written warrant signed by himself or on his behalf evidencing the warranted officer's appointment, and the production of that warrant shall be sufficient proof of the appointment.
 
 (9) The production by any person of evidence that that person is a constable shall, until the contrary is proved, be sufficient authority for that person to have and exercise all the powers of a warranted officer otherwise appointed under this Act.
 
+(10) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
 <details><summary>Amendment history</summary>
 
 - Section 13 heading: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 13(1): amended, on 1 October 2012, by [section 308(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(1)(c): amended, on 12 October 1982, by section 5(1)(a) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(1)(g): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
@@ -753,22 +761,21 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 13(3A): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(3A): amended, on 12 October 1982, by section 5(1)(c) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(5): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(6): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 13(5A): inserted, on 1 October 2012, by [section 308(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 13(6): amended, on 1 October 2012, by [section 308(7)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(6) proviso: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 13(6) proviso: amended, on 1 October 2012, by [section 308(7)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(6) proviso: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(6) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 13(6) proviso: amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 13(7): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 13(7): amended, on 1 October 2012, by [section 308(8)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 13(7): amended, on 1 October 2012, by [section 308(8)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 13(7): amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(7): amended, on 19 October 1978, by section 3(2) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
 - Section 13(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(8): amended, on 12 October 1982, by section 5(1)(d) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(8): amended, on 14 December 1979, by section 7(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(9): added, on 14 December 1979, by section 7(3) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(9): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 13(10): inserted, on 1 October 2012, by [section 308(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -784,17 +791,18 @@ provided also that, where the occupier of land held under any permit, lease, lic
 
 (2) Nothing in subsection (1) shall prevent a warranted officer, on production of his warrant of appointment if so required, from entering onto any Crown-owned land at any time where he has good reason to believe that an offence against this Act or any regulations made under this Act is about to be, or is being, or has been, committed:
 
-provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant under the hand of a District Court Judge or Justice of the Peace or Community Magistrate, who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant issued by an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012), who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 <details><summary>Amendment history</summary>
 
 - Section 14 heading: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 14(2) proviso: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 14(2) proviso: amended, on 1 October 2012, by [section 308(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(2) proviso: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 14(2) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(2) proviso: amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 14(3): inserted, on 1 October 2012, by [section 308(11)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1413,6 +1421,83 @@ The enactments specified in the [Schedule](#DLM17678) are hereby repealed.
 
 #### Noxious Animals Amendment Act 1967 (1967 No 143)
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4849401"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4849402"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4849405"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4849406"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4849407"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4849408"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4849410"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Biosecurity Law Reform Act 2012**
 
 2012-09-17
@@ -1468,7 +1553,7 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 ### 1 General
 
-This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1510,6 +1595,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 90](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388547)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 308](../2012/24-search-and-surveillance-act-2012.md#DLM2137088)
 
 [Wild Animal Control Amendment Act 2012](../2012/21-wild-animal-control-amendment-act-2012.md#DLM4015302) (2012 No 21)
 
