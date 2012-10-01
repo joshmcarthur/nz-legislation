@@ -10,9 +10,9 @@ gazetted: "1989-10-12"
 
 # Children, Young Persons, and Their Families (Forms) Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/296/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/296/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 October 2012
 
 Paul Reeves, Governor-General
 
@@ -119,32 +119,29 @@ The regulations specified in [Schedule 2](#DLM133311) are hereby revoked.
 
 [Section 39](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002), Children, Young Persons, and Their Families Act 1989
 
-I, \[*full name*\], of \[*address*\], a social worker (*or* constable) swear:
+I, \[*full name*\], of \[*address*\], a social worker (*or* constable) state—
 
 - (1) I have reasonable grounds to suspect that \[*full name of child or young person*\], born on \[*date of birth*\], is a child (*or* young person) who is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm.
 - (2) The grounds for my so suspecting are \[*set out facts on which applicant relies*\].
 - (3) The child (*or* young person) may be (*or* is likely to be) found at \[*address* or *place*\] with \[*name of person(s) having the care of the child or young person*\].
 
+I confirm the truth and accuracy of the statements in paragraphs 1 to 3.
+
 I apply for the issue of a place of safety warrant to search for the child (*or* young person).
 
-Signature of applicant:<br>**Sworn** at \[*place, date*\] before me:
-
-\[*Signature*\]
-
-\*District Court Judge
-
-\*Registrar (not being a constable)
-
-\*Justice of the Peace
-
-\*Solicitor of the High Court
-
-|  |
-| --- |
-| \*Delete if inapplicable.<br> |
+Signature of applicant:<br>Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(a)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(b)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(c)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(d)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(e)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(f)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(g)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(h)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 1: amended, on 1 October 2012, by [regulation 4(1)(i)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
 - Schedule 1 form 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -157,7 +154,7 @@ Signature of applicant:<br>**Sworn** at \[*place, date*\] before me:
 
 **To** every social worker and to every constable (*or* **To** \[*full name*\], social worker (*or* constable))
 
-I am satisfied, on an application in writing made on oath, that there are reasonable grounds for suspecting that \[*full name of child or young person*\], born on \[*date of birth*\], is a child (*or* young person) who is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm.
+I am satisfied, on an application in writing verified in accordance with [section 99](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136790) of the Search and Surveillance Act 2012, that there are reasonable grounds for suspecting that \[*full name of child or young person*\], born on \[*date of birth*\], is a child (*or* young person) who is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm.
 
 This warrant authorises you to search for the child (*or* young person).
 
@@ -168,14 +165,25 @@ In exercising the authority conferred by this warrant you may—
   - (i) remove or detain, by force if necessary, the child (*or* young person) and place the child (*or* young person) in the custody of the chief executive of the responsible department; or
   - (ii) where the child (*or* young person) is in a hospital, direct the Medical Superintendent of that hospital to keep the child (*or* young person) in the hospital.
 
-When executing this warrant you are required to comply with [section 124](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150483) of the Children, Young Persons, and Their Families Act 1989.
+When executing this warrant you are required to comply with [sections 101(2)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136794) and [131](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136838) of the Search and Surveillance Act 2012.
 
 The issue of this warrant also authorises a social worker to arrange for the child (*or* young person) to be medically examined by a  medical practitioner under [section 53](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150032) of the Children, Young Persons, and Their Families Act 1989. This is subject to the restrictions in that section and in sections [54](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150035) and [55](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150036) of that Act.
 
-\[*Signature*\]<br>District Court Judge (*or*<br> Justice of the Peace *or*<br> Registrar (not being a constable))<br>Date:
+If it is not possible or practicable for you to have this warrant in your possession at the time of execution, one of the following documents may be executed in accordance with [section 105](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136797) of the Search and Surveillance Act 2012:
+
+- (a) a facsimile, or a printout of an electronically generated copy, of the warrant as issued:
+- (b) a copy made by the person to whom the warrant is issued, at the direction of the issuing officer and endorsed to that effect.
+
+\[*Signature*\]<br>(Issuing officer)
+
+Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 2: amended, on 1 October 2012, by [regulation 4(2)(a)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 2: amended, on 1 October 2012, by [regulation 4(2)(b)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 2: amended, on 1 October 2012, by [regulation 4(2)(c)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 2: amended, on 1 October 2012, by [regulation 4(2)(d)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
 - Schedule 1 form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule 1 form 2: amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Schedule 1 form 2: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -188,7 +196,7 @@ The issue of this warrant also authorises a social worker to arrange for the chi
 
 [Section 40](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005), Children, Young Persons, and Their Families Act 1989
 
-I, \[*full name*\], of \[*address*\], a social worker (*or* constable) swear:
+I, \[*full name*\], of \[*address*\], a social worker (*or* constable) state—
 
 - (1) An application for a declaration under section 67 of the Children, Young Persons, and Their Families Act 1989 has been made to the Family Court at \[*place*\] in respect of \[*full name of child or young person*\], born on \[*date of birth*\]. A copy of the application is attached.
 - (2) I have reasonable grounds to believe that \[*full name*\] is a child (*or* young person) who is—
@@ -199,28 +207,25 @@ I, \[*full name*\], of \[*address*\], a social worker (*or* constable) swear:
 - (3) The grounds for my so believing are \[*set out facts on which applicant relies*\].
 - (4) The child (*or* young person) may be (*or* is likely to be) found at \[*address* or *place*\] with \[*name(s) of person(s) having the care of the child or young person*\].
 
+I confirm the truth and accuracy of the statements in paragraphs 1 to 4.
+
 I make application for a warrant to remove the child (*or* young person).
 
 Signature of applicant:
 
-**Sworn** at \[*place, date*\] before me:
-
-\[*Signature*\]
-
-\*District Court Judge
-
-\*Registrar (not being a constable)
-
-\*Justice of the Peace
-
-\*Solicitor
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
+Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(a)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(b)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(c)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(d)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(e)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(f)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(g)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(h)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 3: amended, on 1 October 2012, by [regulation 4(3)(i)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
 - Schedule 1 form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -233,7 +238,7 @@ Signature of applicant:
 
 **To** every social worker and to every constable (*or* **To** \[*full name*\], social worker (*or* constable))
 
-I am satisfied, on an application in writing made on oath, that there are reasonable grounds for believing that \[*full name of child or young person*\], born on \[*date of birth*\], is a child (*or* young person) who is—
+I am satisfied, on an application in writing verified in accordance with [section 99](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136790) of the Search and Surveillance Act 2012, that there are reasonable grounds for believing that \[*full name of child or young person*\], born on \[*date of birth*\], is a child (*or* young person) who is—
 
 - (a) suffering, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm; or
 - (b) so seriously disturbed as to be likely—
@@ -251,14 +256,23 @@ In exercising the authority conferred by this warrant you may—
   - (i) remove or detain, by force if necessary, the child (*or* young person) and place him or her in the custody of the chief executive of the responsible department; or
   - (ii) where the child (*or* young person) is in hospital, direct the Medical Superintendent of that hospital to keep the child (*or* young person) in that hospital.
 
-When executing this warrant you are required to comply with section 124 of the Children, Young Persons, and Their Families Act 1989.
+When executing this warrant you are required to comply with [sections 101(2)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136792) and [131](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136838) of the Search and Surveillance Act 2012.
 
-\[*Signature*\]<br>District Court Judge (*or*<br>Justice of the Peace *or*<br>Registrar (not being a constable))
+If it is not possible or practicable for you to have this warrant in your possession at the time of execution, one of the following documents may be executed in accordance with [section 105](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136797) of the Search and Surveillance Act 2012:
+
+- (a) a facsimile, or a printout of an electronically generated copy, of the warrant as issued:
+- (b) a copy made by the person to whom the warrant is issued, at the direction of the issuing officer and endorsed to that effect.
+
+\[*Signature*\]<br>(Issuing officer)
 
 Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 4: amended, on 1 October 2012, by [regulation 4(4)(a)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 4: amended, on 1 October 2012, by [regulation 4(4)(b)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 4: amended, on 1 October 2012, by [regulation 4(4)(c)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
+- Schedule 1 form 4: amended, on 1 October 2012, by [regulation 4(4)(d)](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686512) of the Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012 (SR 2012/231).
 - Schedule 1 form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule 1 form 4: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -349,6 +363,7 @@ Where a senior social worker and a constable issue a joint certificate in this f
 
 - Schedule 1 form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule 1 form 6: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Schedule 1 form 6: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
@@ -424,7 +439,7 @@ Date of notification in *Gazette*: 12 October 1989.
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families (Forms) Regulations 1989. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families (Forms) Regulations 1989. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -436,7 +451,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -464,6 +479,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Children, Young Persons, and Their Families (Forms) Amendment Regulations 2012](../2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md#DLM4686505) (SR 2012/231)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
