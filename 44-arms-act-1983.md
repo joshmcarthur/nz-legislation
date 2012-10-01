@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2010
+**Version as at:** 1 October 2012
 
 **Assent:** 29 November 1983
 
@@ -1435,83 +1435,47 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 ### Search and seizure of firearms
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2012, by [section 323(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137116) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 <a id="DLM73311"></a>
 
 #### 60 Search of suspected persons and seizure of firearms, airguns, pistols, imitation firearms, restricted weapons, ammunition, or explosives
 
-(1) If a member of the Police has reasonable grounds to suspect that any person being in a public place is carrying or is in possession of any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive in breach of this Act, the member of the Police may, without warrant,—
-
-- (a) search that person, or any vehicle, package, or other thing there in his possession or under his control; and
-- (aa) use such force as is reasonable in the circumstances for the purposes of effecting entry to the vehicle, and for breaking open any package or other thing to which paragraph (a) relates; and
-- (b) detain that person for the purpose of any search under paragraph (a); and
-- (c) seize any such firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive, and detain the same.
-
-(1A) If it is necessary for a member of the Police to stop a vehicle for the purpose of exercising the power conferred by subsection (1) to search a person who is in the vehicle, [sections 314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power are references to the power to search a person under subsection (1).
-
-(1B) Subsection (1A) does not limit the application of [sections 314A to 314D](../1961/43-crimes-act-1961.md#DLM331219) of the Crimes Act 1961 in respect of the stopping of any vehicle for the purpose of exercising the power to search the vehicle under subsection (1).
-
-(2) If any member of the Police has reasonable grounds to suspect that any person has in his possession or under his control in any place any firearm, airgun, pistol, restricted weapon, ammunition, or explosive and that the person is, by reason of physical or mental condition, however arising, incapable of having proper control of the firearm, airgun, pistol, restricted weapon, ammunition, or explosive or may kill or do bodily injury to himself or any other person, the member of the Police may, without warrant,—
-
-- (a) enter that place and search that person and that place; and
-- (b) detain that person for the purpose of any search under paragraph (a); and
-- (c) seize any such firearm, airgun, pistol, restricted weapon, ammunition, or explosive, and detain the same.
-
-(3) It is the duty of everyone exercising any power conferred by subsection (1) or subsection (2)—
-
-- (a) to identify himself to the person searched and to the occupant of any premises searched; and
-- (b) to tell the person searched and the occupant of any premises searched the section and subsection of this Act under which the power is being exercised; and
-- (c) if he is not in uniform, to produce on initial entry, and, if requested, at any subsequent time, evidence that he is a member of the Police.
-
-(4) Where any member of the Police exercises any power conferred by subsection (1) or subsection (2), he shall, within 3 days after the day on which he exercises the power, furnish to the Commissioner a written report on the exercise of the power and the circumstances in which it came to be exercised.
-
-1958 No 21 s 24; 1976 No 151 s 12(1)(a), (2)
-
 <details><summary>Amendment history</summary>
 
-- Section 60(1)(aa): inserted, on 1 January 1998, by [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 60(1A): inserted, on 1 January 1998, by [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 60(1B): inserted, on 1 January 1998, by [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 60: repealed, on 1 October 2012, by [section 323(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137116) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM73314"></a>
 
 #### 60A Search of suspected persons and seizure of firearms in cases of domestic violence
 
-If any member of the Police has reasonable grounds to suspect, in relation to any person,—
-
-- (a) that that person has in that person's possession or under that person's control in any place any firearm, airgun, pistol, restricted weapon, ammunition, or explosive; and
-- (b) either—
-  - (i) that there are grounds under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for the making against that person of an application for a protection order; or
-  - (ii) that such an order is in force under that Act in respect of that person,—
-
-the member of the Police may, without warrant, exercise the powers specified in paragraphs (a) to (c) of subsection (2) of [section 60](#DLM73311), and subsections (3) and (4) of that section shall apply in relation to the exercise of those powers pursuant to this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 60A: inserted, on 1 November 1992, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 60A(b): substituted, on 1 July 1996, by [section 130(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (1995 No 86).
+- Section 60A: repealed, on 1 October 2012, by [section 323(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137116) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM73317"></a>
 
 #### 61 Search of land or buildings for firearms, airguns, pistols, imitation firearms, restricted weapons, ammunition, or explosives
 
-(1) If any commissioned officer of Police has reason to suspect that there is in any building, aircraft, vessel, hovercraft, carriage, vehicle, premises, or place any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive in respect of which any offence against this Act or any indictable offence has been or is about to be committed or which may be evidence of any such offence, the commissioned officer, or any member or members of the Police authorised by him in writing, may—
+<details><summary>Amendment history</summary>
 
-- (a) enter any such building, aircraft, vessel, hovercraft, carriage, vehicle, premises, or place, by force if necessary, and either by day or night, and search the same or any part thereof; and
-- (b) seize any firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive found therein and detain the same.
+- Section 61: repealed, on 1 October 2012, by [section 323(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137116) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) It is the duty of everyone exercising any power conferred by subsection (1)—
+</details>
 
-- (a) to identify himself to the occupant of the premises searched; and
-- (b) to tell the occupant of the premises searched that the search is being made pursuant to subsection (1); and
-- (c) if he is not in uniform, to produce on initial entry, and, if requested, at any subsequent time, evidence that he is a member of the Police.
-
-(3) Where any member of the Police exercises any power conferred by subsection (1), he shall, within 3 days after the day on which he exercises the power, furnish to the Commissioner a written report on the exercise of the power and the circumstances in which it came to be exercised.
-
-1958 No 21 s 25; 1976 No 151 s 12(1)(b)
+*\[Repealed\]*
 
 ### Appeals
 
@@ -1977,8 +1941,6 @@ shall, subject to [section 27](#DLM72928) of this Act, be deemed, until the clos
 
 see section 1(2)
 
-<a id="DLM1844444"></a>
-
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Arms Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md), and shall be read together with and deemed part of the Arms Act 1983 (hereinafter referred to as “the principal Act”).
@@ -1987,13 +1949,9 @@ see section 1(2)
 
 ### Transitional provisions
 
-<a id="DLM1844449"></a>
-
 #### 32 Duration of existing firearms licences
 
 Every firearms licence in force on 1 November 1992 shall, unless sooner cancelled, revoked, or surrendered, expire with the close of 31 October 2002.
-
-<a id="DLM1844450"></a>
 
 #### 33 Calling-in of existing firearms licences
 
@@ -2003,13 +1961,9 @@ Every firearms licence in force on 1 November 1992 shall, unless sooner cancelle
 
 (3) The notice shall, among other things, inform the licence holder of the substance of section 34B of the principal Act and of section 38 of this Act.
 
-<a id="DLM1844451"></a>
-
 #### 34 Surrender of firearms licences
 
 If the holder of the firearms licence does not wish to continue to be the holder of a firearms licence, he or she shall surrender his or her firearms licence by delivering it or causing it to be delivered to a member of the Police at an Arms Office.
-
-<a id="DLM1844452"></a>
 
 #### 35 Applications for new firearms licences
 
@@ -2024,13 +1978,9 @@ If the holder of the firearms licence does not wish to continue to be the holder
 
 (2) The photographs of the holder of the firearms licence (which shall be identical) shall comply with such other requirements (including requirements as to size) as are specified in the notice.
 
-<a id="DLM1844453"></a>
-
 #### 36 Re-issue of firearms licences
 
 Where a person who was the holder of a firearms licence on 1 November 1992 and who wishes to continue to be the holder of a firearms licence complies with section 35 by the close of the date specified in the notice given to that person under section 33(1), a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person's existing firearms licence and, subject to section 24(2) of the principal Act and to compliance by that person with any notice given to that person under section 37(2) of this Act, issue a new firearms licence to that person.
-
-<a id="DLM1844454"></a>
 
 #### 37 Photographs of holders of firearms licences or dealers' licences
 
@@ -2040,19 +1990,15 @@ Where a person who was the holder of a firearms licence on 1 November 1992 and w
 
 (3) Every notice given to a person under subsection (2) shall specify the days on which and the times during which that person may have his or her photograph taken at the Arms Office.
 
-<a id="DLM1844455"></a>
-
 #### 38 Effect of failure to respond to calling-in of firearms licence
 
 (1) Where a notice under section 33(1) is given to a person who was the holder of a firearms licence on 1 November 1992 and that person does not, within the period of 6 months beginning with the date on which that notice was given to that person, comply with section 34 or section 35, that licence, unless sooner cancelled, revoked, or surrendered, shall be deemed to be revoked as from the close of that period.
 
 (2) Where a licence is deemed to be revoked by subsection (1), the person to whom the licence was issued shall cease to be licensed to possess firearms, airguns, pistols, or restricted weapons by virtue of that licence or any endorsement on it.
 
-<a id="DLM1844456"></a>
-
 #### 39 Power to reinstate licences deemed to be revoked
 
-(1) Notwithstanding anything in [section 38](#DLM1844455), where a person whose firearms licence has been revoked by section 38(1) satisfies a member of the Police, before the close of 31 October 2002, that—
+(1) Notwithstanding anything in section 38, where a person whose firearms licence has been revoked by section 38(1) satisfies a member of the Police, before the close of 31 October 2002, that—
 
 - (a) that person did not receive the notice sent to that person under section 33(1); or
 - (b) that person has a reasonable excuse for failing to comply with section 35,—
@@ -2066,13 +2012,90 @@ that member of the Police may direct that that person's firearms licence be rein
 
 (3) Where a firearms licence is reinstated under subsection (1), a member of the Police shall forthwith proceed to consider under section 36 whether that person is a fit and proper person to be in possession of a firearm or airgun and sections 36 and 37 shall, with all necessary modifications, apply accordingly.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4851408"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4851409"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4851412"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4851413"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4851414"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4851415"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4851417"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Arms Act 1983. The reprint incorporates all the amendments to the Act as at 1 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arms Act 1983. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2082,7 +2105,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2111,6 +2134,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Search and Surveillance Act 2012 (2012 No 24): [section 323](../2012/24-search-and-surveillance-act-2012.md#DLM2137116)
+
 Cluster Munitions Prohibition Act 2009 (2009 No 68): [section 20](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
@@ -2125,11 +2150,9 @@ Anti-Personnel Mines Prohibition Act 1998 (1998 No 111): [sections 28](../1998/1
 
 Postal Services Act 1998 (1998 No 2): [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785)
 
-Crimes Amendment Act (No 2) 1997 (1997 No 93): [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033)
-
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160)
 
-Domestic Violence Act 1995 (1995 No 86): [section 130(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+Domestic Violence Act 1995 (1995 No 86): [section 130(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 [Arms Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) (1992 No 95)
 
