@@ -10,9 +10,9 @@ gazetted: "1999-10-21"
 
 # Weights and Measures Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 October 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation and Employment.
 
 Pursuant to [sections 41](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102968) and [42](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102978) of the Weights and Measures Act 1987, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -1737,7 +1737,13 @@ A certificate of appointment as an Inspector or a Trainee Inspector must be in [
 
 #### 88 Warrant to enter dwellinghouse
 
-A warrant issued under [section 28(3)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102900) of the Act authorising an Inspector to enter a dwellinghouse must be in [form 3](#DLM301997).
+<details><summary>Amendment history</summary>
+
+- Regulation 88: revoked, on 1 October 2012, by [regulation 4](../2012/246-weights-and-measures-amendment-regulations-2012.md#DLM4686996) of the Weights and Measures Amendment Regulations 2012 (SR 2012/246).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM301967"></a>
 
@@ -2250,21 +2256,11 @@ as Inspector (*or* Trainee Inspector) of Weights and Measures.
 
 [r 88](#DLM301966)
 
-[Section 28(3)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102900), Weights and Measures Act 1987
+<details><summary>Amendment history</summary>
 
-No \_\_\_\_ /20 \_\_\_\_
+- Schedule 5 form 3: revoked, on 1 October 2012, by [regulation 5](../2012/246-weights-and-measures-amendment-regulations-2012.md#DLM4686997) of the Weights and Measures Amendment Regulations 2012 (SR 2012/246).
 
-**To** \[*full name*\], Inspector of Weights and Measures
-
-I am satisfied, on an application in writing made on oath, that there is reasonable ground for believing that it is necessary for the purpose of exercising the powers conferred under [section 28(1)](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102900) of the Weights and Measures Act 1987 that an Inspector enter the dwellinghouse described below, and I authorise you at any reasonable time or times within 1 month from the date of this warrant to enter that dwellinghouse.
-
-###### Description of dwellinghouse
-
-\[*Here describe the dwellinghouse concerned*\]
-
-Dated at \[*place, day, month, year*\].
-
-\_\_\_\_ <br>District Court Judge<br>(*or* Justice of the Peace<br>*or* Registrar (not being a constable))
+</details>
 
 <a id="DLM301999"></a>
 
@@ -3135,9 +3131,9 @@ Date of notification in *Gazette*: 21 October 1999.
 
 ### 1 General
 
-This is a reprint of the Weights and Measures Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weights and Measures Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3147,7 +3143,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3175,6 +3171,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Weights and Measures Amendment Regulations 2012](../2012/246-weights-and-measures-amendment-regulations-2012.md#DLM4686989) (SR 2012/246)
 
 [Weights and Measures Amendment Regulations 2009](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599000) (SR 2009/377)
 
