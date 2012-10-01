@@ -10,11 +10,21 @@ gazetted: "1999-10-21"
 
 # Biosecurity (Forms) Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/368/en/1999-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/368/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Agriculture and Forestry.
+**Version as at:** 1 October 2012
 
-PURSUANT to section [165(1)(x)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Biosecurity (Forms) Amendment Regulations 1999: revoked, on 1 October 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/277-biosecurity-form-of-search-warrant-regulations-2012.md) of the Biosecurity (Form of Search Warrant) Regulations 2012 (SR 2012/277).
+
+</details>
+
+PURSUANT to [section 165(1)(x)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 <a id="DLM300769"></a>
 
@@ -30,19 +40,19 @@ PURSUANT to section [165(1)(x)](../../../act/public/1993/95-biosecurity-act-1993
 
 Regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) of the principal regulations is amended by adding the following paragraph:
 
-> - (e) For the purposes of section [159A(4)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316729) of the principal Act, the form of infringement notice set out in the Schedule as Form E.
+> - (e) For the purposes of section 159A(4) of the principal Act, the form of infringement notice set out in the Schedule as Form E.
 
 <a id="DLM300772"></a>
 
 #### 3 Form added to Schedule
 
-The Schedule of the principal regulations is amended by adding the Form [E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) set out in the Schedule of these regulations.
+The Schedule of the principal regulations is amended by adding the [Form E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) set out in the Schedule of these regulations.
 
 <a id="DLM300773"></a>
 
 ## Schedule Form E added to schedule of principal regulations
 
-r [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md)
+[r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md)
 
 > ### E Infringement Notice
 >
@@ -128,8 +138,22 @@ Clerk of the Executive Council.
 
 *This note is not part of the regulations, but is intended to indicate their general effect.*
 
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, prescribe an infringement offence form for the purposes of the accelerated infringement notice procedure provided for in section [159A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316729) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) (as inserted by section [4](../../../act/public/1999/29-biosecurity-amendment-act-1999.md#DLM23931) of the [Biosecurity Amendment Act 1999](../../../act/public/1999/29-biosecurity-amendment-act-1999.md#DLM23923)).
+These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, prescribe an infringement offence form for the purposes of the accelerated infringement notice procedure provided for in [section 159A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316729) of the Biosecurity Act 1993 (as inserted by [section 4](../../../act/public/1999/29-biosecurity-amendment-act-1999.md#DLM23931) of the [Biosecurity Amendment Act 1999](../../../act/public/1999/29-biosecurity-amendment-act-1999.md#DLM23923)).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 October 1999.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Biosecurity (Forms) Amendment Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Biosecurity (Form of Search Warrant) Regulations 2012 (SR 2012/277): [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/277-biosecurity-form-of-search-warrant-regulations-2012.md)
