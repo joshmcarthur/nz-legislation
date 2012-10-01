@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2011-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 28 April 1989
 
@@ -715,15 +715,9 @@ shall, until the contrary is proved, be sufficient authority for any such office
 
 (2) Notwithstanding subsection (1), no officer shall enter any dwellinghouse or a marae or a building associated with a marae or, in the case of the exercise of the power under subsection 1(d), any other land or premises unless the officer is authorised in that behalf by a search warrant obtained under [section 38(2)](#DLM146592).
 
-(3) Every officer exercising a power to enter under subsection (1) shall identify himself or herself and have with him or her due evidence of his or her appointment and shall produce that evidence to the owner or occupier or, as the case may be, person in charge of the vehicle, land, or premises—
+(3) *\[Repealed\]*
 
-- (a) if practicable, on first entering the vehicle or on the land or premises; and
-- (b) whenever subsequently reasonably required to do so by that owner or occupier or person in charge.
-
-(4) If an officer exercises a power to enter under subsection (1), written advice of the entry and the purpose of the entry shall be given to the owner or occupier or, as the case may be, person in charge of the vehicle, land, or premises as soon as practicable after that entry where—
-
-- (a) no prior notice or agreement of the entry was given or made; and
-- (b) that owner or occupier or person in charge was not present at the time of entry.
+(4) *\[Repealed\]*
 
 (5) No person shall be required to answer any question by an officer if the answer would or could tend to incriminate that person.
 
@@ -734,11 +728,16 @@ shall, until the contrary is proved, be sufficient authority for any such office
 - (a) must do so either personally or, where requested by the owner or person in charge of the animal, by instructing a veterinary surgeon to do so; and
 - (b) must make every effort to avoid unnecessary disturbance of the animal, including, with respect to an animal which is secured within an enclosure, exercising his or her powers only during the hours of daylight except where the officer judges that there will be less disturbance to the animal if the powers are exercised outside those hours.
 
+(8) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
+
 <details><summary>Amendment history</summary>
 
 - Section 37(1)(d): added, on 14 May 1998, by [section 9(a)](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425614) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 37(2): amended, on 14 May 1998, by [section 9(b)](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425614) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(3): repealed, on 1 October 2012, by [section 303(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 37(4): repealed, on 1 October 2012, by [section 303(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 37(7): added, on 14 May 1998, by [section 9(c)](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425614) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(8): inserted, on 1 October 2012, by [section 303(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -748,7 +747,7 @@ shall, until the contrary is proved, be sufficient authority for any such office
 
 (1) Subject to subsection (2), any officer who has entered any vehicle, land, or premises (including a dwellinghouse and a marae and a building associated with a marae) under [section 37(1)](#DLM146588) may search that vehicle, land, or premises and open (by force if necessary) any bulk cargo container, packing case, crate, box, or any other form of receptacle on that vehicle, land, or premises.
 
-(2) Any District Court Judge or Justice of the Peace or Community Magistrate or Registrar of any court (not being a constable), who, on application by an officer in writing made on oath, is satisfied that there is in any dwellinghouse or any marae or a building associated with a marae—
+(2) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, is satisfied that there is in any dwellinghouse or any marae or a building associated with a marae—
 
 - (a) any specimen of an endangered, threatened, or exploited species that there is reasonable ground to believe—
   - (i) has been traded otherwise than in accordance with this Act; or
@@ -756,15 +755,18 @@ shall, until the contrary is proved, be sufficient authority for any such office
 - (b) any thing which there is reasonable ground to believe may be evidence of the commission of any offence against this Act; or
 - (c) any thing which there is reasonable ground to believe is intended to be used for the purpose of committing any such offence—
 
-may issue a search warrant to that officer; and the provisions of subsections (3) to (8) of [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 shall apply accordingly.
+may issue a search warrant to that officer.
 
 (3) A search warrant is also required pursuant to subsection (2) in the case of entry to any other land or premises for the purpose of the exercise of the power under [section 37(1)(d)](#DLM146588).
 
+(4) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
+
 <details><summary>Amendment history</summary>
 
-- Section 38(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 38(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 38(2): amended, on 1 October 2012, by [section 303(4)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 38(2): amended, on 1 October 2012, by [section 303(4)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 38(3): added, on 14 May 1998, by [section 10](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425615) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 38(4): inserted, on 1 October 2012, by [section 303(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -772,11 +774,12 @@ may issue a search warrant to that officer; and the provisions of subsections (3
 
 #### 38A Application of Customs and Excise Act 1996
 
-[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996  shall apply in relation to the importation or exportation of any endangered, threatened, or exploited species as if such endangered, threatened, or exploited species were a prohibited import or prohibited export within the meaning of that Act.
+[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996  shall apply in relation to the importation or exportation of any endangered, threatened, or exploited species as if such endangered, threatened, or exploited species were a prohibited import or prohibited export within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 38A: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 38A: amended, on 1 October 2012, by [section 303(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 38A: amended (with effect on 9 October 2002), on 2 July 2004, by [section 47(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 </details>
@@ -2461,11 +2464,88 @@ The Governor-General may from time to time, by Order in Council, make regulation
 | 12 | Logs, sawn wood, veneer sheets, plywood, and essential oil (excluding finished products packaged and ready for retail trade). |
 | 13 | Kernel and any derivative thereof. |
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4847278"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4847279"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4847282"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4847283"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4847284"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4847285"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4847287"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Trade in Endangered Species Act 1989. The reprint incorporates all the amendments to the Act as at 10 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade in Endangered Species Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2505,6 +2585,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 303](../2012/24-search-and-surveillance-act-2012.md#DLM2137084)
 
 [Trade in Endangered Species Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/369-trade-in-endangered-species-order-2011.md) (SR 2011/369)
 
