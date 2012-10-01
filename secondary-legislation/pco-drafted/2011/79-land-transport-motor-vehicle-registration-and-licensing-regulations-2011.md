@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2011-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2011
+**Version as at:** 1 October 2012
 
 Anand Satyanand, Governor-General
 
@@ -68,10 +68,15 @@ In these regulations, unless the context otherwise requires,—
 
 **licence fee** means the fee specified in [Part 2](#DLM2938475) of Schedule 5
 
-**mobile machinery** means—
+**logging trailer** means a heavy trailer within the meaning of the Land Transport Rule: Heavy Vehicles 2004 that is used only to transport tree stems and timber logs
 
-- (a) a motor vehicle designed and used primarily for earthmoving or construction and maintenance of roads, bridges, ditches, or buildings; but
-- (b) excludes any motor vehicle designed primarily for carrying passengers or goods or any motor vehicle designed for carrying passengers or goods to which machinery has been added
+**logging truck** means a heavy motor vehicle within the meaning of the Land Transport Rule: Heavy Vehicles 2004 that is used only to transport tree stems and timber logs
+
+**mobile machinery**—
+
+- (a) means a motor vehicle designed and used primarily for earthmoving or construction and maintenance of roads, bridges, ditches, or buildings; and
+- (b) includes an off-road dump truck; but
+- (c) excludes any motor vehicle designed primarily for carrying passengers or goods or any motor vehicle designed for carrying passengers or goods to which machinery has been added
 
 **unique identifier** means—
 
@@ -83,7 +88,16 @@ In these regulations, unless the context otherwise requires,—
 **vintage motor vehicle** means a motor vehicle that—
 
 - (a) was manufactured on or after 1 January 1919; and
-- (b) is at least 40 years old on the date that it is registered or reregistered.
+- (b) is at least 40 years old on the date that it is registered, reregistered, or licensed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **logging trailer**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 3 **logging truck**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 3 **mobile machinery**: replaced, on 1 October 2012, by [regulation 4(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 3 **vintage motor vehicle** paragraph (b): amended, on 1 October 2012, by [regulation 4(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938321"></a>
 
@@ -158,9 +172,15 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) is damaged; and
 - (b) is insured; and
-- (c) the insurer has decided not to repair because its safe tolerance (as defined in Land Transport Rule: Vehicle Repair 1998) has been compromised.
+- (c) the insurer has decided not to repair and its safe tolerance (as defined in Land Transport Rule: Vehicle Repair 1998) has been compromised.
 
 1986 No 6 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(6) **written off** paragraph (c): amended, on 1 October 2012, by [regulation 5](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687636) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938329"></a>
 
@@ -341,7 +361,11 @@ SR 1994/244 [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) The application must be in a form acceptable to the Registrar, and contain the information and declarations that are specified by the Registrar.
 
-(4) On receipt of a properly completed application, accompanied by any unpaid licence fees and accident insurance levies, the Registrar must, subject to subclauses (7) and (9), grant an exemption for a period that the Registrar thinks fit.
+(3A) The application must be accompanied by the prescribed fee.
+
+(4) On receipt of a properly completed application, accompanied by any unpaid licence fees and accident insurance levies (or where the Registrar is satisfied that satisfactory arrangements have been made for the payment of those unpaid fees and levies), the Registrar must, subject to subclauses (7) and (9), grant an exemption for a period that the Registrar thinks fit.
+
+(4A) The Registrar may decline to grant an exemption if there are unpaid licence fees or levies or the Registrar is not satisfied that satisfactory arrangements have been made for the payment of those unpaid fees or levies.
 
 (5) The Registrar may require the registered person, or the person acting on the registered person’s behalf, to surrender the registration plate or plates of the motor vehicle for the duration of the exemption.
 
@@ -361,6 +385,14 @@ SR 1994/244 [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the part of the other fees payable for licensing the motor vehicle that relates to the period commencing on the day after the date of expiry of that licence or exemption and ending with the day immediately preceding the date on which the application is lodged.
 
 SR 1994/244 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(3A): inserted, on 1 October 2012, by [regulation 6(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687638) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (2012/227).
+- Regulation 20(4): amended, on 1 October 2012, by [regulation 6(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687638) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (2012/227).
+- Regulation 20(4A): inserted, on 1 October 2012, by [regulation 6(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687638) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (2012/227).
+
+</details>
 
 <a id="DLM2938345"></a>
 
@@ -1032,27 +1064,39 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 ### Amounts payable
 
-<a id="DLM2938412"></a>
+<a id="DLM4782213"></a>
 
 #### 63 Registration and licensing fees
 
-(1) The fee payable for the registration of a motor vehicle is specified in [Part 1](#DLM2938473) of Schedule 5.
+(1) The fees payable for the registration or cancellation of registration of a motor vehicle are specified in [Parts 1](#DLM2938473) and [1A](#DLM4687655) of Schedule 5.
 
-(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938475), [3](#DLM2938477), and [4](#DLM2938479) of Schedule 5.
+(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938475), [2A](#DLM4782218), [3](#DLM2938477), and [4](#DLM4782220) of Schedule 5.
 
-(3) The fees (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)) payable under subclauses (1) and (2) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229) of the Land Transport Management Act 2003.
+(3) The fees specified in [Parts 1](#DLM2938473), [2](#DLM2938475), and [3](#DLM2938477) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the Goods and Services Tax Act 1985) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: replaced, on 1 October 2012, by [regulation 7](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687639) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (2012/227).
+
+</details>
 
 <a id="DLM2938413"></a>
 
 #### 64 Fees for registration plates
 
-(1) The fee payable for the issue of a registration plate is specified in [Part 5](#DLM2938481) of Schedule 5.
+(1) The fees payable for the issue of a registration plate are specified in [Parts 5](#DLM2938481) and [5A](#DLM4782222) of Schedule 5.
 
 (2) That fee is payable as follows:
 
 - (a) in the case of ordinary plates, the fee must accompany the application for registration of the motor vehicle or other relevant application:
 - (b) in the case of personalised plates, the fee must accompany the request for the issue of the plates:
 - (c) in the case of trade plates or supplementary plates, the fee must accompany the application for the plate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64(1): replaced, on 1 October 2012, by [regulation 8](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687641) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938414"></a>
 
@@ -1063,6 +1107,26 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 (2) The fee payable for the issue of a replacement registration plate under [regulation 60](#DLM2938407) is the same as the fee specified in [Part 5](#DLM2938481) of Schedule 5 for the issue of a registration plate.
 
 (3) The fee payable for the issue of replacement reflectorised plates under [regulation 62](#DLM2938409) is the same as the fee specified in [Part 5](#DLM2938481) of Schedule 5 for the issue of ordinary plates.
+
+(4) The administration fees payable for the issue of duplicates and replacements are specified in [Part 6A](#DLM4782224) of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(4): inserted, on 1 October 2012, by [regulation 9](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687642) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
+<a id="DLM4790703"></a>
+
+#### 65A Registrar may waive, refund, or rebate administration fee
+
+The Registrar may waive, refund, or rebate any administration fee payable under these regulations by any person or class of persons if the Registrar considers that to do so would be commercially or otherwise advantageous to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65A: inserted, on 1 October 2012, by [regulation 10](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687643) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938415"></a>
 
@@ -1088,12 +1152,15 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 - (a) who is to be registered in respect of the motor vehicle; or
 - (b) who is registered and, owing to a change from joint to sole registered person, remains registered in respect of the motor vehicle.
 
-(3) The Registrar may discount the fee if the person liable to pay the fee is—
-
-- (a) a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103):
-- (b) a person who is otherwise engaged in trading motor vehicles.
+(3) The Registrar may discount the fee specified in item 2 of [Part 8](#DLM4782226) of Schedule 5 if the person liable to pay the fee, while not being a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103), is a person who is otherwise engaged in trading motor vehicles.
 
 (4) The Registrar may waive the fee if the person liable to pay the fee is the survivor or one of the survivors of a jointly registered person who is giving notice under [regulation 50(2)(b)](#DLM2938385).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(3): replaced, on 1 October 2012, by [regulation 11](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687645) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938417"></a>
 
@@ -1119,7 +1186,7 @@ The fees specified in [Schedule 5](#DLM2938471) are exclusive of any goods and s
 
 #### 70 Apportionment of liability for licence fees and accident insurance levies
 
-(1) If a person becomes registered in respect of a motor vehicle of which the licence has expired,—
+(1) If a person becomes registered in respect of, or becomes the owner of, a motor vehicle of which the licence has expired,—
 
 - (a) the person is liable to pay only that part of the annual licence fee, the additional annual licence fee, and the accident insurance levy that the Registrar determines relates to the period commencing on the day after the date on which the person became the owner of the motor vehicle; and
 - (b) any person previously registered in respect of the motor vehicle is liable to pay that part of the annual licence fee, the additional annual licence fee, and the accident insurance levy that the Registrar determines relates to the period during which the person was the owner of the motor vehicle.
@@ -1129,6 +1196,12 @@ The fees specified in [Schedule 5](#DLM2938471) are exclusive of any goods and s
 - (a) specified in a notice lodged under [regulation 48(1)](#DLM2938383); or
 - (b) specified by the Registrar if a notice is not lodged under [regulation 48(1)](#DLM2938383).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 70(1): amended, on 1 October 2012, by [regulation 12](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687646) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
 <a id="DLM2938422"></a>
 
 #### 71 Abatement of licence fees and accident insurance levies
@@ -1137,9 +1210,15 @@ In the case of a licence to be issued for a period of less than a year, the annu
 
 <a id="DLM2938423"></a>
 
-#### 72 Recovery of unpaid fees, unpaid accident insurance levies, and penalties for late payment
+#### 72 Recovery of unpaid fees and costs of collection
 
-If a person fails to pay all or part of a fee or an accident insurance levy to the Registrar that the person is obliged to pay under this Part, the Registrar may recover the unpaid fee or levy and any penalty for late payment from the person as a debt due to the Crown.
+If a person fails to pay all or part of a fee to the Registrar that the person is obliged to pay under this Part, the Registrar may recover the unpaid fee and any costs of collecting the fee as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72: replaced, on 1 October 2012, by [regulation 13](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687647) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938424"></a>
 
@@ -1215,7 +1294,7 @@ For the purposes of any application or notification under [Part 17](../../../act
 
 (4) In proceedings for an offence against subclause (1) or (2) that relates to an unlicensed motor vehicle, it is a defence if the defendant proves that—
 
-- (a) the motor vehicle was only operated on a road while being taken directly to a place of, and for the purpose of, inspection, servicing, repair, or obtaining evidence of vehicle inspection; or
+- (a) the motor vehicle was operated on a road only while being taken directly to a place of repair or inspection for the purpose of repair or obtaining evidence of vehicle inspection; and
 - (b) at the time of the alleged offence,—
   - (i) a licence was issued for the motor vehicle and the licence was appropriate for the motor vehicle’s use; and
   - (ii) the licence was affixed and displayed in the manner described in [regulation 16](#DLM2938339); and
@@ -1239,6 +1318,12 @@ For the purposes of any application or notification under [Part 17](../../../act
   - (ii) from one farm to another adjoining farm which is owned or managed by the same person.
 
 (8) For the purposes of subclause (7), 2 farms are to be treated as adjoining if they are contiguous, or are contiguous except for a separation by a river, stream, drain, canal, or other watercourse, or by a road, motorway, or railway.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(4)(a): replaced, on 1 October 2012, by [regulation 14](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687649) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938434"></a>
 
@@ -1277,10 +1362,16 @@ A person commits an offence if the person applies for a licence for a motor vehi
 
 (1) A person commits an offence if the person operates a motor vehicle for which a licence fee and accident insurance levy have been paid that are lower than the licence fee and accident insurance levy payable for motor vehicles of that class or use.
 
-(2) A person who commits an offence against subclause (1) is liable to pay, in addition to any penalty for late payment under [regulation 72](#DLM2938423), the amount of the difference between—
+(2) A person who commits an offence against subclause (1) is liable to pay, in addition to any costs of collecting the fee under [regulation 72](#DLM2938423), the amount of the difference between—
 
 - (a) the licence fee paid and the licence fee payable; and
 - (b) the accident insurance levy paid and the accident insurance levy payable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81(2): amended, on 1 October 2012, by [regulation 15](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687650) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938439"></a>
 
@@ -1351,10 +1442,18 @@ A person commits a stationary vehicle offence if the person—
 
 #### 88 Driving vehicle with temporary exemption from continuous licensing requirement
 
-A person commits—
+(1) A person commits—
 
 - (a) an offence if the person operates a motor vehicle by driving or using it on a road while an exemption under [regulation 20](#DLM2938344) in respect of the motor vehicle is in force:
 - (b) a stationary vehicle offence if the person causes or permits a motor vehicle to be on a road while an exemption under [regulation 20](#DLM2938344) in respect of the motor vehicle is in force.
+
+(2) In proceedings for an offence against this regulation, it is a defence if the defendant proves that the motor vehicle was operated on a road only while being taken directly to a place of repair or inspection for the purpose of repair or obtaining evidence of vehicle inspection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(2): inserted, on 1 October 2012, by [regulation 16](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687651) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938446"></a>
 
@@ -1489,7 +1588,7 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
   - (d) manufacturer or model:
   - (e) expiry day, expiry month, expiry year, and licence number:
   - (f) label number, bar coding, print batch, and time and date that the licence is printed.
-- (3) If, at the time of application for the licence, the motor vehicle is one that is required also to be licensed under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the licence must show the letters “RUC” as indicated in diagram 1. In all other cases, those letters must be omitted.
+- (3) If, at the time of application for the licence, the motor vehicle is one that is required also to be licensed under the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), the licence must show the letters “RUC” as indicated in diagram 1. In all other cases, those letters must be omitted.
 - (4) The licence must show a stripe that is coloured blue.
 - (5) The licence may include a short description of information relevant to vehicle classification (for example, information identifying the vehicle as complying with restrictions applying to use by learner or restricted driver licence holders).
 
@@ -1506,6 +1605,12 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
 | A heavy motor vehicle (other than one falling within any preceding description in this table) for which current evidence of vehicle inspection is required | K |
 | A motor vehicle (other than one falling within any preceding description in this table) for which current evidence of vehicle inspection is not required | N |
 | A motor vehicle listed in [Part 2](#DLM3612734) of Schedule 2 or [Part 3](#DLM3612736) of Schedule 2 | A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 note 3: amended, on 1 October 2012, by [regulation 17](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687652) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM3616190"></a>
 
@@ -1546,6 +1651,13 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
 - (2) A motor vehicle propelled and supported solely by self-laying tracks.
 - (3) An all-terrain vehicle.
 - (4) Any mobile machinery used on roads only in road construction zones in accordance with notices declaring such zones.
+- (5) A logging truck or logging trailer that is unladen and is only used on a road while being taken directly to a place of, and for the purpose of, inspection, servicing, repair, or obtaining evidence of vehicle inspection.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 5: inserted, on 1 October 2012, by [regulation 18](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687653) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM3612736"></a>
 
@@ -1622,6 +1734,23 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | 7 | For an all-terrain vehicle | 47.00 |
 | 8 | For a motor vehicle not falling within any of the previous categories | 92.00 |
 
+<a id="DLM4687655"></a>
+
+### Part 1A Administration fees for registration and cancellation of registration
+
+|  |  |
+| --- | --- |
+| For each application for registration | $6.43 |
+| For application for cancellation of registration | $7.91 |
+| For application for cancellation of registration of new vehicle by motor vehicle trader registered under the Motor Vehicle Sales Act 2003 or a person who is otherwise engaged in trading motor vehicles | $50.00 |
+| These fees are in addition to any fee prescribed in Part 1 of this Schedule. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 1A: inserted, on 1 October 2012, by [regulation 19(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
 <a id="DLM2938475"></a>
 
 ### Part 2 Licence fees
@@ -1634,12 +1763,32 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 |  | - (a) veteran motor vehicle (including a motorcycle and a moped): | 10.50 |
 |  | - (b) vintage motor vehicle (including a motorcycle but not including a moped) | 19.50 |
 | 4 | For a trailer that, with the load it is for the time being carrying, does not weigh more than 2 000 kilograms | 24.50 |
-| 5 | For a tractor or self-propelled agricultural machine | 24.50 |
+| 5 | For a tractor or self-propelled agricultural machine | 43.50 |
 | 6 | For a traction engine | 10.50 |
 | 7 | For an all-terrain vehicle | 24.50 |
 | 8 | For a motor vehicle not falling within any of the previous categories | 43.50 |
 | 9 | For any trade plate for use on a motorcycle or moped | 24.50 |
 | 10 | For any trade plate for use on any other motor vehicle | 43.50 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2 item 5: amended, on 1 October 2012, by [regulation 19(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
+<a id="DLM4782218"></a>
+
+### Part 2A Licence label fee
+
+|  |  |
+| --- | --- |
+| For issue of licence label | $0.17 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2A: inserted, on 1 October 2012, by [regulation 19(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938477"></a>
 
@@ -1649,13 +1798,23 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | --- | --- |
 | For a motor vehicle other than—<br>- (a) a trailer that is designed to be used for human habitation:<br>- (b) a trailer under 3.5 tonnes:<br>- (c) a moped:<br>- (d) a tractor:<br>- (e) a motor vehicle to which [Part 2](#DLM3612734) or [3](#DLM3612736) of Schedule 2 applies:<br>- (f) a motor vehicle that is an exempted vehicle within the meaning of the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) | 1.64 |
 
-<a id="DLM2938479"></a>
+<a id="DLM4782220"></a>
 
-### Part 4 Licence application administration fee
+### Part 4 Administration fees for licences
 
-| Administration fee for each application for a licence period beginning on or after 1 May 2011<br>Administration fee for each application for a licence period beginning before 1 May 2011 | $6.40<br>$6.50 |
+|  |  |
 | --- | --- |
+| Administration fee for each application for a licence— |  |
+| - (a) if application made over the counter to Registrar or agent of Registrar authorised to take applications from the public generally | $6.26 |
+| - (b) if application made to motor vehicle industry agent of Registrar | $2.43 |
+| - (c) if application made to Registrar over the Internet | $3.57 |
 | This fee is in addition to any fee prescribed in [Part 2](#DLM2938475) or [Part 3](#DLM2938477) of this schedule. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 4: replaced, on 1 October 2012, by regulation 19(4) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938481"></a>
 
@@ -1674,6 +1833,22 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | 6 | For trade plates for use on other motor vehicles | $5.33 each plate |
 | 7 | For adhesive plates | Reasonable cost of manufacturing and distributing each plate |
 
+<a id="DLM4782222"></a>
+
+### Part 5A Administration fees for registration plates
+
+|  |  |
+| --- | --- |
+| For issue of supplementary plates | $1.91 |
+| For issue of trade plates | $28.09 |
+| These fees are in addition to any fee prescribed in Part 5 of this schedule. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 5A: inserted, on 1 October 2012, by [regulation 19(5)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
 <a id="DLM2938484"></a>
 
 ### Part 6 Duplicates and replacements fees
@@ -1681,12 +1856,35 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 |  |  | **Fee** |
 | --- | --- | --- |
 | 1 | For duplicate or replacement licences | $0.22 |
-| 2 | For replacement certificates of registration | $8.18 |
+| 2 | For replacement certificates of registration | $7.91 |
 | 3 | For duplicate registration plates for use on— |  |
 |  | - (a) motorcycles, mopeds, and tractors: | $18.22 each plate |
 |  | - (b) trailers: | $18.22 each plate |
 |  | - (c) other motor vehicles | $18.22 each plate or pair of plates (as the case may be) |
 | 4 | For personalised plates that are not standard issue personalised plates | Reasonable cost of manufacturing and distributing each plate |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 6 item 2: amended, on 1 October 2012, by [regulation 19(6)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
+<a id="DLM4782224"></a>
+
+### Part 6A Administration fees for duplicates and replacements
+
+|  |  |
+| --- | --- |
+| For issue of replacement registration plate under regulation 60 | $4.09 |
+| For issue of duplicate registration plates (ordinary or personalised) | $1.91 |
+| For issue of replacement licence label | $3.57 |
+| These fees are in addition to any fee prescribed in any other Part of this schedule. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 6A: inserted, on 1 October 2012, by [regulation 19(7)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM3223900"></a>
 
@@ -1694,25 +1892,44 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 | **Request type** | **Charge per record**<br>**($)** |
 | --- | --- |
-| *For immediate response* |  |
+| *Request for immediate response made using online service* |  |
 | Current details | 0.16 |
 | Registered person as at a specified date | 0.16 |
 | Registered person history | 0.20 |
 | Vehicle details | 0.16 |
 | Vehicle usage history | 0.16 |
-| *Overnight (delayed) response* |  |
+| *Request for overnight (delayed) response made using online service* |  |
 | Current details or registered person as at a specified date | 0.02 |
 | Registered person history | 0.02 |
 | Vehicle details | 0.02 |
 | Vehicle usage history | 0.02 |
+| *Request other than by using online service* |  |
+| Current details | 13.04 |
+| Registered person history | 13.04 |
+| In this schedule, **online service** means a service provided by or on behalf of the Registrar for the making of requests by means of the Internet for information from the register. |  |
 
-<a id="DLM2938488"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 7: amended, on 1 October 2012, by [regulation 19(8)(a)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 7: amended, on 1 October 2012, by [regulation 19(8)(b)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 7: amended, on 1 October 2012, by [regulation 19(9)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
+
+<a id="DLM4782226"></a>
 
 ### Part 8 Recording change of registered person
 
-|  |  |
-| --- | --- |
-| The fee payable under [regulation 49](#DLM2938384) or [50](#DLM2938385) for recording a change of registered person | $8.18 |
+|  |  |  |
+| --- | --- | --- |
+| 1 | The fee payable under [regulation 49](#DLM2938384) or [50](#DLM2938385) for recording a change of registered person if the person liable to pay the fee is a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103) | $0.78 |
+| 2 | The fee payable under [regulation 49](#DLM2938384) or [50](#DLM2938385) for recording a change of registered person if the person liable to pay the fee is not a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103) | $7.83 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 8: replaced, on 1 October 2012, by [regulation 19(10)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938490"></a>
 
@@ -1725,6 +1942,22 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | Representative body with disciplinary power | 1,013.30 |
 | Representative body with no disciplinary power | 1,148.40 |
 | Any other person | 1,013.30 |
+
+<a id="DLM4782228"></a>
+
+### Part 10 Administration fee for application for exemption
+
+|  |  |
+| --- | --- |
+| Administration fee for application under regulation 20 for exemption— |  |
+| - (a) if application made over the counter to agent of Registrar authorised to take applications from the public generally or to motor vehicle industry agent of Registrar | $4.78 |
+| - (b) if application made to Registrar | $9.04 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 10: inserted, on 1 October 2012, by [regulation 19(11)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM2938492"></a>
 
@@ -1741,27 +1974,55 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | [77(1)(a)](#DLM2938433) | Operating unlicensed motor vehicle by driving or using it on road in contravention of section 242(1) | 1,000 | — | 100 | — |
 | [77(1)(b)](#DLM2938433) | Operating motor vehicle on road without plates affixed | 1,000 | — | 150 | — |
 | [77(1)(b)](#DLM2938433) | Operating motor vehicle on road without licence affixed | 1,000 | — | 75 | — |
-| [77(2)(a)](#DLM2938433) | Causing or permitting unregistered or unlicensed motor vehicle to be on road in contravention of section 242(1) | 1,000 | 5,000 | 200 | — |
-| [77(2)(b)](#DLM2938433) | Causing or permitting motor vehicle to be on road without plates or licence affixed | 1,000 | 5,000 | 200 | — |
-| [78](#DLM2938434) | Failing to comply with continuous licensing requirement | 1,000 | 5,000 | 100 | — |
-| [79](#DLM2938436) | Applying for registration of motor vehicle that the person knows or ought to know is registered | 500 | — | 200 | — |
-| [80](#DLM2938437) | Applying for licence for motor vehicle whose registration has been cancelled | 500 | — | 200 | — |
+| [77(2)(a)](#DLM2938433) | Causing or permitting unregistered or unlicensed motor vehicle to be on road in contravention of section 242(1) | 1,000 | 5,000 | 200 | 200 |
+| [77(2)(b)](#DLM2938433) | Causing or permitting motor vehicle to be on road without plates or licence affixed | 1,000 | 5,000 | 200 | 200 |
+| [78](#DLM2938434) | Failing to comply with continuous licensing requirement | 1,000 | 5,000 | 200 | 1,000 |
+| [79](#DLM2938436) | Applying for registration of motor vehicle that the person knows or ought to know is registered | 1,000 | 5,000 | 200 | 1,000 |
+| [80](#DLM2938437) | Applying for licence for motor vehicle whose registration has been cancelled | 1,000 | 5,000 | 200 | 1,000 |
 | [81](#DLM2938438) | Operating motor vehicle for which licence fee or accident insurance levy paid is lower than licence fee or accident insurance levy payable | 1,000 | 5,000 | 200 | 1,000 |
 | [82](#DLM2938439) | Failing to notify particulars | 1,000 | 5,000 | 200 | 1,000 |
 | [83](#DLM3616128) | Failing to notify under [regulation 6(1)](#DLM2938324) or [18](#DLM2938341) | 1,000 | 5,000 | 200 | 1,000 |
-| [84](#DLM2938441) | Using trade plate when not eligible | 2,000 | 10,000 | 250 | 1,000 |
+| [84](#DLM2938441) | Using trade plate when not eligible | 2,000 | 10,000 | 200 | 1,000 |
 | [85(1)(a)](#DLM2938442) | Operating motor vehicle displaying plates or licence not authorised for that motor vehicle | 1,000 | — | 100 | — |
 | [85(1)(b)](#DLM2938442) | Operating motor vehicle displaying object or design likely to be mistaken for plates or licence authorised for that motor vehicle | 1,000 | — | 100 | — |
-| [85(2)(a)](#DLM2938442) | Causing or permitting motor vehicle to be on road displaying plates or licence not authorised for that motor vehicle | 1,000 | 5,000 | 200 | 1,000 |
-| [85(2)(b)](#DLM2938442) | Causing or permitting motor vehicle to be on road displaying object or design likely to be mistaken for plates or licence authorised for that motor vehicle | 1,000 | 5,000 | 200 | 1,000 |
-| [86](#DLM2938443) | Operating motor vehicle displaying object or design intended to deceive | 1,000 | 5,000 | — | — |
-| [87(1)](#DLM2938444) | Operating motor vehicle with plates or licence that is wholly or partially obscured or not easily distinguishable | 1,000 | 5,000 | 100 | 1,000 |
-| [87(2)](#DLM2938444) | Causing or permitting motor vehicle to be on road with plates or licence that is wholly or partially obscured or not easily distinguishable | 1,000 | 5,000 | 200 | 1,000 |
+| [85(2)(a)](#DLM2938442) | Causing or permitting motor vehicle to be on road displaying plates or licence not authorised for that motor vehicle | 1,000 | 5,000 | 200 | 200 |
+| [85(2)(b)](#DLM2938442) | Causing or permitting motor vehicle to be on road displaying object or design likely to be mistaken for plates or licence authorised for that motor vehicle | 1,000 | 5,000 | 200 | 200 |
+| [86](#DLM2938443) | Operating motor vehicle displaying object or design intended to deceive | 1,000 | 5,000 | 200 | 200 |
+| [87(1)](#DLM2938444) | Operating motor vehicle with plates or licence that is wholly or partially obscured or not easily distinguishable | 1,000 | — | 100 | — |
+| [87(2)](#DLM2938444) | Causing or permitting motor vehicle to be on road with plates or licence that is wholly or partially obscured or not easily distinguishable | 1,000 | 5,000 | 200 | 200 |
 | [88(a)](#DLM3616140) | Operating on road motor vehicle with temporary exemption granted under [regulation 20](#DLM2938344) | 1,000 | — | 150 | — |
-| [88(b)](#DLM3616140) | Causing or permitting to be on road motor vehicle with temporary exemption granted under [regulation 20](#DLM2938344) | 1,000 | 5,000 | 200 | 1,000 |
-| [89](#DLM2938446) | Interfering with prohibition notice | 1,000 | 5,000 | 200 | 1,000 |
+| [88(b)](#DLM3616140) | Causing or permitting to be on road motor vehicle with temporary exemption granted under [regulation 20](#DLM2938344) | 1,000 | 5,000 | 200 | 200 |
+| [89](#DLM2938446) | Interfering with prohibition notice | 2,000 | — | 400 | — |
 | [90(1)](#DLM2938447) | Failing to surrender registration plate when required to do so under section 257(4) or 265(1) | 1,000 | 5,000 | 200 | 1,000 |
 | [90(2)](#DLM2938447) | Failing to surrender registration plate or licence when required to do so under [regulation 10](#DLM2938332), [43(9)](#DLM2938374), [44(5)](#DLM2938377), [60(3)(c)](#DLM2938407), or [61](#DLM2938408) | 1,000 | 5,000 | 200 | 1,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(4)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(5)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(6)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(7)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(8)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(9)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(10)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(11)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(12)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(13)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(14)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(15)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(16)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(17)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(18)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(19)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(20)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(21)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(22)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 6: amended, on 1 October 2012, by [regulation 20(23)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687670) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+
+</details>
 
 <a id="DLM3613751"></a>
 
@@ -1806,7 +2067,7 @@ Date of notification in *Gazette*: 31 March 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 18 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1846,6 +2107,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687619)
 
 Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md)
 
