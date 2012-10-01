@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 19 December 1989
 
@@ -2648,13 +2648,17 @@ whether or not it appears to the court that the person intends to engage again, 
 
 (2) No person shall exercise the powers conferred by subsection (1) unless the person obtains a warrant authorising that person to exercise those powers in accordance with subsection (3).
 
-(3) Where any District Court Judge, Justice, or Community Magistrate, or any court Registrar (not being a constable), is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that any person has committed or is committing an offence against this Act, or against any regulations made under [section 134(1)(g)](#DLM197395), that District Court Judge, Justice, Community Magistrate, or court Registrar may, by warrant, authorise an employee of the Ministry of Economic Development authorised for the purpose, or a constable, to exercise the powers conferred by subsection (1) in relation to any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place specified in the warrant.
+(3) Where any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) is satisfied, on application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, that there are reasonable grounds for believing that any person has committed or is committing an offence against this Act, or against any regulations made under [section 134(1)(g)](#DLM197395), that issuing officer may, by warrant, authorise an employee of the Ministry of Economic Development authorised for the purpose, or a constable, to exercise the powers conferred by subsection (1) in relation to any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place specified in the warrant.
+
+(4) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
 <details><summary>Amendment history</summary>
 
 - Section 120(1): amended, on 7 September 2000, pursuant to [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 120(3): amended, on 1 October 2012, by [section 295(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 120(3): amended, on 1 October 2012, by [section 295(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 120(3): amended, on 7 September 2000, pursuant to [section 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 120(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 120(4): inserted, on 1 October 2012, by [section 295(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2662,72 +2666,85 @@ whether or not it appears to the court that the person intends to engage again, 
 
 #### 121 Powers conferred by warrant
 
-(1) Every warrant issued under [section 120](#DLM197358) shall authorise the person named in the warrant, or any constable, to enter upon and search the premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place specified in the warrant and—
+<details><summary>Amendment history</summary>
 
-- (a) inspect and remove any documents in the possession of, or under the control of, any person, and take copies of or extracts from any such documents:
-- (b) inspect and remove any radio apparatus or interfering equipment in the possession of, or under the control of, any person.
+- Section 121: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) Any warrant issued under [section 120](#DLM197358) may be executed by the person named in the warrant or by any constable.
+</details>
 
-(3) Every warrant issued under [section 120](#DLM197358) to search any premises, building, aircraft, ship, carriage, vehicle, or place shall authorise the person named in the warrant or any constable at any time within 1 month from the date of the issue of the warrant to enter and search the premises, building, aircraft, ship, carriage, vehicle, or place, with such assistants as may be necessary, and, if necessary, to use force for making entry, whether by breaking open doors or otherwise; and shall authorise any person named in the warrant or any constable to break open any box or receptacle, by force if necessary.
-
-(4) Every warrant issued under [section 120](#DLM197358) to search any box or receptacle shall authorise any person named in the warrant or any constable to break open the box or receptacle, by force if necessary.
-
-(5) The power to enter and search any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place pursuant to a warrant issued under [section 120](#DLM197358) may be exercised on 1 occasion only.
+*\[Repealed\]*
 
 <a id="DLM197361"></a>
 
 #### 122 Person executing warrant to produce evidence of authority and identity
 
-Every person executing any warrant issued under [section 120](#DLM197358)—
+<details><summary>Amendment history</summary>
 
-- (a) shall have the warrant with him or her; and
-- (b) shall produce it on initial entry and, if requested, at any subsequent time; and
-- (c) shall identify himself or herself to the owner or occupier of the premises, building, or place, or to the owner or person for the time being in charge of the aircraft, ship, carriage, vehicle, box, or receptacle, as the case may require; and
-- (d) if he or she is a constable who is not in uniform, shall produce evidence that he or she is a constable; and
-- (e) if he or she is not a constable, shall produce evidence of that person's identity.
+- Section 122: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM197362"></a>
 
 #### 123 Schedule of evidence taken to be prepared
 
-(1) Every person who executes a warrant issued under [section 120](#DLM197358) shall prepare a schedule specifying—
+<details><summary>Amendment history</summary>
 
-- (a) any documents that have been removed from the premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place or of which any copies or extracts have been taken:
-- (b) any radio apparatus or interfering equipment that has been removed from the premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place:
-- (c) the place from which any such documents or extracts or radio apparatus or interfering equipment have been removed:
-- (d) the place where any such documents or extracts or radio apparatus or interfering equipment are held.
+- Section 123: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) A copy of every schedule prepared under subsection (1) shall be given to the occupier or person in charge of the premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place as soon as practicable.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM197363"></a>
 
 #### 124 Duty to provide all reasonable facilities and assistance
 
-The occupier or person in charge of any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place that an authorised person enters pursuant to a warrant issued under [section 120](#DLM197358) shall provide the authorised person with all reasonable facilities and assistance for the effective exercise of the authorised person's powers.
+<details><summary>Amendment history</summary>
+
+- Section 124: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM197364"></a>
 
 #### 125 Power to inspect and take copies of documents, etc
 
-The Secretary, or any person authorised in writing by the Secretary for the purpose, or any constable, may—
+<details><summary>Amendment history</summary>
 
-- (a) inspect and take copies of any documents or extracts therefrom obtained pursuant to a warrant issued under [section 120](#DLM197358); or
-- (b) inspect any radio apparatus or interfering equipment obtained under any such warrant.
+- Section 125: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM197365"></a>
 
 #### 126 Offence
 
-Every person commits an offence against this Act who obstructs any authorised person acting pursuant to a warrant issued under [section 120](#DLM197358).
+<details><summary>Amendment history</summary>
+
+- Section 126: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM197366"></a>
 
 #### 127 Proceedings privileged
 
-(1) This section applies to every person authorised to enter and search any premises pursuant to a warrant issued under [section 120](#DLM197358).
+<details><summary>Amendment history</summary>
 
-(2) No proceedings, civil or criminal, shall lie against any person to whom this section applies for anything that person may do or fail to do in the course of the exercise or intended exercise of the person's functions under [section 120](#DLM197358) or [section 121](#DLM197360), unless it is shown that the person acted in bad faith.
+- Section 127: repealed, on 1 October 2012, by [section 295(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137061) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 ### Penalties
 
@@ -4497,11 +4514,88 @@ If, before the commencement of this Act, a rightholder has given notice in accor
 
 (2) If a licence to which subsection (1) applies does not describe the radio apparatus by referring to radio frequencies, the holder of the licence must return the licence to the Secretary who must amend the licence to include the frequencies upon which transmissions can be made in accordance with the licence.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4847826"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4847827"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4847830"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4847831"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4847832"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4847833"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4847835"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Radiocommunications Act 1989. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radiocommunications Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4544,6 +4638,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Radiocommunications Amendment Act 2012](../2012/65-radiocommunications-amendment-act-2012.md#DLM4444400) (2012 No 65)
 
+Search and Surveillance Act 2012 (2012 No 24): [section 295](../2012/24-search-and-surveillance-act-2012.md#DLM2137061)
+
 [Radiocommunications Amendment Act 2010](../2010/80-radiocommunications-amendment-act-2010.md#DLM3043700) (2010 No 80)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
@@ -4581,8 +4677,6 @@ Ministry of Economic Development Act 2000 (2000 No 28): [section 5(a)](https://g
 [Radiocommunications Amendment Act 2000](../2000/8-radiocommunications-amendment-act-2000.md#DLM53931) (2000 No 8)
 
 Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
-
-District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
 Radiocommunications Amendment Act 1996 (1996 No 76)
 
