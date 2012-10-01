@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2011-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2011
+**Version as at:** 1 October 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 36(1)](../../../act/public/2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55728) of the Energy Efficiency and Conservation Act 2000, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -300,12 +300,12 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 <a id="DLM108794"></a>
 
-#### 17 Application of regulations to certain items if standard in Schedule 1 or Schedule 2 replaced
+#### 17 Application of regulations to certain items if standard in Schedule 1 or Schedule 2 replaced or new standard added
 
 (1) This regulation applies to an item if—
 
 - (a) the item belongs to a product class listed in [Schedule 1](#DLM108798) or [Schedule 2](#DLM109302); and
-- (b) a standard referred to in the Schedule that applies to the product class is replaced with a new or revised standard; and
+- (b) a standard referred to in the Schedule that applies to the product class is replaced with a new or revised standard, or a reference to a new standard is added to the schedule and applies to the product class; and
 - (c) the item—
   - (i) was manufactured in New Zealand before the date on which the new or revised standard was included in the Schedule; or
   - (ii) was imported into New Zealand before the new or revised standard was included in the Schedule.
@@ -315,26 +315,34 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 <details><summary>Amendment history</summary>
 
 - Regulation 17: added, on 16 June 2006, by [regulation 5](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385379) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
+- Regulation 17 heading: amended, on 1 October 2012, by [regulation 4(1)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667445) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Regulation 17(1)(b): amended, on 1 October 2012, by [regulation 4(2)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667445) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
 
 </details>
 
 <a id="DLM108796"></a>
 
-#### 18 Application of regulations to certain items if new standard added to Schedule 1 or Schedule 2
+#### 18 Application of regulations to certain items if new product class and standard added to Schedule 1 or Schedule 2
 
 (1) This regulation applies to an item if—
 
-- (a) the item belongs to a product class listed in [Schedule 1](#DLM108798) or [Schedule 2](#DLM109302); and
-- (b) a reference to a new standard is added to the Schedule and applies to the product class; and
+- (a) a product class is added to the list of product classes in [Schedule 1](#DLM108798) or [2](#DLM109302) and the item belongs to the product class; and
+- (b) a reference to a standard is added to the Schedule at the same time and applies to the product class; and
 - (c) the item—
-  - (i) was manufactured in New Zealand before the date on which the new standard was added in the Schedule; or
-  - (ii) was imported into New Zealand before the date on which the new standard was added in the Schedule.
+  - (i) was manufactured in New Zealand before the date on which the new product class and standard were added in the Schedule; or
+  - (ii) was imported into New Zealand before the date on which the new product class and standard were added in the Schedule.
 
-(2) [Regulations 4 to 7](#DLM108774) apply to an item as if the new standard had not been added in the Schedule.
+(2) [Regulations 4 to 7](#DLM108774) do not apply to an item to which this regulation applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18: added, on 16 June 2006, by [regulation 5](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385379) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
+- Regulation 18 heading: amended, on 1 October 2012, by [regulation 5(1)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667446) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Regulation 18(1)(a): replaced, on 1 October 2012, by [regulation 5(2)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667446) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Regulation 18(1)(b): amended, on 1 October 2012, by [regulation 5(3)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667446) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Regulation 18(1)(c)(i): amended, on 1 October 2012, by [regulation 5(4)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667446) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Regulation 18(1)(c)(ii): amended, on 1 October 2012, by [regulation 5(4)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667446) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Regulation 18(2): replaced, on 1 October 2012, by [regulation 5(5)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667446) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
 
 </details>
 
@@ -356,6 +364,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 | Chillers | AS/NZS 4776.2:2008: Liquid-chilling packages using the vapour compression cycle—Minimum energy performance standard (MEPS) and compliance requirements |  | AS/NZS 4776.1.1:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Rating; and |
 |  |  | AS/NZS 4776.1.2:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Testing |  |
 | Close control air conditioners | AS/NZS 4965.2:2008: Performance of close control airconditioners—Minimum energy performance standard (MEPS) requirements |  | AS/NZS 4965.1:2008: Performance of close control airconditioners—Testing for rating |
+| Compact fluorescent lamps | AS/NZS 4847.2:2010: Self-ballasted lamps for general lighting services—Minimum Energy Performance standards (MEPS) requirements, except that, despite clauses 4.2 and 5.3, the standard applies, with all necessary modifications, as if the provisions concerning the option for alternative certification by the Efficient Lighting Initiative or UK Energy Saving Trust programmes that is available in Australia is also available in New Zealand |  | AS/NZS 4847.1:2010: Self-ballasted lamps for general lighting services—Test methods—Energy performance |
 | Distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers |  | AS 2374.1–1997: Power transformers—General |
 | Dry-type distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers |  | AS 2735–1984: Dry-type power transformers |
 | External power supplies | AS/NZS 4665.2:2005: Performance of external power supplies—Minimum energy performance standard (MEPS) requirements |  | AS/NZS 4665.1:2005: Performance of external power supplies—Test method and energy performance mark |
@@ -365,16 +374,24 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 |  | NZS 4602:1988: Low pressure copper thermal storage electric water heaters |  |  |
 | Refrigerated display cabinets | AS 1731.14–2003: Refrigerated display cabinets—Minimum energy performance standard (MEPS) requirements |  | AS 1731 Parts 1 to 13–2003: Refrigerated display cabinets |
 | Set-top boxes | AS/NZS 62087.2.1:2008: Power consumption of audio, video and related equipment—Minimum energy performance standards (MEPS) requirements for digital television set-top boxes |  | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
-| Single-phase ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements |  | AS/NZS 3823.1.2:2001: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or |
+| Single-phase ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements |  | AS/NZS 3823.1.2:2012: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or |
 |  | AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |  |  |
-| Single-phase non-ducted air conditioners and heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements |  | AS/NZS 3823.1.1:1998: Performance of electrical appliances—Airconditioners and heat pumps—Non-ducted airconditioners and heat pumps—Testing and rating for performance; or |
+| Single-phase non-ducted air conditioners and heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements |  | AS/NZS 3823.1.1:2012: Performance of electrical appliances—Airconditioners and heat pumps—Non-ducted airconditioners and heat pumps—Testing and rating for performance; or |
 |  | AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |  |  |
 | Storage water heaters (electrically heated) | AS/NZS 4692.2:2005: Electric water heaters—Minimum Energy Performance Standard (MEPS) requirements and energy labelling |  | AS/NZS 4692.1:2005: Electric water heaters—Energy consumption, performance and general requirements; or |
 |  | NZS 4606.1:1989: Storage water heaters—General requirements |  |  |
-| Three-phase air conditioners and heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements |  | AS/NZS 3823.1.2:2001: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or |
+| Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Minimum energy level performance standards (MEPS) and energy rating label requirements for television sets, except that clause 5.1 of that standard applies as if, for all the words in that clause, there were substituted the words “From 1 October 2012 a television shall meet the Tier 1 requirements in Clause 5.2.” |  | AS/NZS 62087.1:2010: Power consumption of audio, video and related equipment—Methods of measurement |
+| Three-phase air conditioners and heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements |  | AS/NZS 3823.1.2:2012: Performance of electrical appliances—Airconditioners and heat pumps—Test methods—Ducted airconditioners and air-to-air heat pumps—Testing and rating for performance; or |
 |  | AS/NZS 3823.3:2002: Performance of electrical appliances—Airconditioners and heat pumps—Calculation of performance for minimum energy performance standard (MEPS) requirements |  |  |
 | Three-phase cage induction motors | AS/NZS 1359.5:2004: Rotating electrical machines—General requirements—Three-phase cage induction motors—High efficiency and minimum energy performance standards requirements |  | AS/NZS 1359.102.3:2000: Rotating electrical machines—General requirements—Methods for determining losses and efficiency—Three-phase cage induction motors |
 | Tubular fluorescent lamps | AS/NZS 4782.2:2004: Double-capped fluorescent lamps—Performance specifications—Minimum Energy Performance Standard (MEPS) |  | AS/NZS 4782.1:2004: Double-capped fluorescent lamps—Performance specifications—General |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 October 2012, by [regulation 6(1)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667421) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Schedule 1: amended, on 1 October 2012, by [regulation 6(2)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667421) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+
+</details>
 
 <a id="DLM109302"></a>
 
@@ -390,11 +407,19 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 | **Product class** | **Mandatory energy performance labelling** | **Testing standards** |
 | --- | --- | --- |
-| Clothes washing machines | AS/NZS 2040.2:2005: Performance of household electrical appliances—Clothes washing machines—Energy efficiency labelling requirements | AS/NZS 2040.1:2005: Performance of household electrical appliances—Clothes washing machines—Methods for measuring performance, energy and water consumption |
-| Dishwashers | AS/NZS 2007.2:2005: Performance of household electrical appliances—Dishwashers—Energy efficiency labelling requirements | AS/NZS 2007.1:2005: Performance of household electrical appliances—Dishwashers—Methods for measuring performance, energy and water consumption |
+| Clothes washing machines | AS/NZS 2040.2:2005: Performance of household electrical appliances—Clothes washing machines—Energy efficiency labelling requirements | AS/NZS 2040.2:2005: Performance of household electrical appliances—Clothes washing machines—Energy efficiency labelling requirements |
+| Dishwashers | AS/NZS 2007.2:2005: Performance of household electrical appliances—Dishwashers—Energy efficiency labelling requirements | AS/NZS 2007.2:2005: Performance of household electrical appliances—Dishwashers—Energy efficiency labelling requirements |
 | Household refrigerating appliances | AS/NZS 4474.2:2009: Performance of household electrical appliances—Refrigerating appliances—Energy labelling and minimum energy performance standard requirements | AS/NZS 4474.1:2007: Performance of household electrical appliances—Refrigerating appliances—Energy consumption and performance |
 | Rotary clothes dryers | AS/NZS 2442.2:2000: Performance of household electrical appliances—Rotary clothes dryers—Energy labelling requirements | AS/NZS 2442.1:1996: Performance of household electrical appliances—Rotary clothes dryers—Energy consumption and performance |
 | Single-phase non-ducted air conditioners and air-to-air heat pumps | AS/NZS 3823.2:2009: Performance of electrical appliances—Airconditioners and heat pumps—Energy labelling and minimum energy performance standard (MEPS) requirements | AS/NZS 3823.1.1:1998: Performance of electrical appliances—Airconditioners and heat pumps—Non-ducted airconditioners and heat pumps—Testing and rating for performance |
+| Television sets | AS/NZS 62087.2.2:2011: Power consumption of audio, video and related equipment—Minimum energy level performance standards (MEPS) and energy rating label requirements for television sets | AS/NZS 62087.1:2010: Power consumption of audio, video, and related equipment—Methods of measurement |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 October 2012, by [regulation 7(1)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667423) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+- Schedule 2: amended, on 1 October 2012, by [regulation 7(2)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667423) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
+
+</details>
 
 <a id="DLM109307"></a>
 
@@ -486,7 +511,7 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 9 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -526,6 +551,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Energy Efficiency (Energy Using Products) Amendment Regulations 2012](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667437) (SR 2012/249)
 
 [Energy Efficiency (Energy Using Products) Amendment Regulations 2011](../2011/129-energy-efficiency-energy-using-products-amendment-regulations-2011.md#DLM3702316) (SR 2011/129)
 
