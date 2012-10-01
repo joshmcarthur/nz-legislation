@@ -9,15 +9,19 @@ assent: "2011-10-17"
 
 # Summary Proceedings Amendment Act (No 2) 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/94/en/2012-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/94/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 17 October 2011
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM4059000"></a>
 
@@ -37,7 +41,7 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2011.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 4–6: brought into force, on 5 March 2012, by the [Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/415-summary-proceedings-amendment-act-no-2-2011-commencement-order-2011.md#DLM4152600) (SR 2011/415).
+- Section 2(1): sections 4–6 brought into force, on 5 March 2012, by the [Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/415-summary-proceedings-amendment-act-no-2-2011-commencement-order-2011.md#DLM4152600) (SR 2011/415).
 
 </details>
 
@@ -53,11 +57,11 @@ OIC SR 2011/415 2012-03-05
 
 Sections 4 to 6 come into force on a date appointed by the Governor-General by Order in Council.
 
-OIC 2013-10-17
+OIC SR 2013/170 2013-07-01
 
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-Any provision that has not earlier been brought into force on a date appointed by the Governor-General by Order in Council (other than sections 4 to 6) comes into force on the day that is 2 years after the date on which this Act receives the Royal assent.
+Sections 7 to 9 brought into force by OIC. No other section remain to be brought into force.
 
 <a id="DLM4059015"></a>
 
@@ -91,9 +95,11 @@ The power conferred on a Registrar by [section 23(2)](../1957/87-summary-proceed
 
 [Section 4](#DLM4059015) expires on the date that [section 7](#DLM4059018) comes into force.
 
-Section 4 is expired when section 7 comes into force.
+Section 4 is expired when section 7 comes into force. 2013-07-01
 
 [Summary Proceedings Amendment Act (No 2) 2011](#DLM4059011)
+
+SR 2013/170 set the commencement date as 1 July 2013
 
 <a id="DLM4059018"></a>
 
@@ -115,11 +121,11 @@ The [principal Act](../1957/87-summary-proceedings-act-1957.md#DLM310742) as ame
 
 [Sections 19](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1381100) and [20](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380051) of the Summary Proceedings Amendment Act (No 2) 2008 are repealed.
 
-2013-10-17
+OIC SR 2013/170 2013-07-01
 
 [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706)
 
-Any provision that has not earlier been brought into force on a date appointed by the Governor-General by Order in Council (other than sections 4 to 6) comes into force on the day that is 2 years after the date on which this Act receives the Royal assent.
+Brought into force by Order in Council (other than sections 4 to 6)
 
 <a id="DLM4059021"></a>
 
@@ -279,7 +285,7 @@ Repeal.
 
 <a id="DLM4059003"></a>
 
-#### Section 79D(3)
+#### [Section 79D(3)](../1957/87-summary-proceedings-act-1957.md#DLM4289173)
 
 Omit “on indictment”.
 
@@ -309,25 +315,25 @@ Omit “summary”.
 
 <a id="DLM4059004"></a>
 
-#### Section 88AB(c)
+#### [Section 88AB(c)](../1957/87-summary-proceedings-act-1957.md#DLM4290127)
 
 Omit “section 46 of this Act” and substitute “section 168 of the Criminal Procedure Act 2011”.
 
 <a id="DLM4059005"></a>
 
-#### Section 88AC(d)
+#### [Section 88AC(d)](../1957/87-summary-proceedings-act-1957.md#DLM4290128)
 
 Omit “section 46 of this Act” and substitute “section 168 of the Criminal Procedure Act 2011”.
 
 <a id="DLM4059006"></a>
 
-#### Section 88AE(3)
+#### [Section 88AE(3)](../1957/87-summary-proceedings-act-1957.md#DLM4290130)
 
 Omit “sections 45 to 59” and substitute “sections 167 to 170 of the Criminal Procedure Act 2011”.
 
 <a id="DLM4059007"></a>
 
-#### Section 88AF(1)
+#### [Section 88AF(1)](../1957/87-summary-proceedings-act-1957.md#DLM4290131)
 
 Omit “information or complaint” and substitute “charge”.
 
@@ -404,22 +410,6 @@ Insert after [section 106F](../1957/87-summary-proceedings-act-1957.md#DLM312653
 #### [Parts 4](../1957/87-summary-proceedings-act-1957.md#DLM312656), [5](../1957/87-summary-proceedings-act-1957.md#DLM313128), [5A](../1957/87-summary-proceedings-act-1957.md#DLM313732), [6](../1957/87-summary-proceedings-act-1957.md#DLM313757), and [7](../1957/87-summary-proceedings-act-1957.md#DLM313779)
 
 Repeal.
-
-<a id="DLM4059067"></a>
-
-#### [Section 198B(6)](../1957/87-summary-proceedings-act-1957.md#DLM314016)
-
-Omit “summary”.
-
-<a id="DLM4059068"></a>
-
-#### [Section 199(4)(a)](../1957/87-summary-proceedings-act-1957.md#DLM314018)
-
-Repeal and substitute:
-
-> - (a) in any case until the expiration of the time prescribed by subpart 3 of Part 6 of the Criminal Procedure Act 2011 for the filing of a notice of appeal or of an application for leave to appeal; and
-
-.
 
 <a id="DLM4059069"></a>
 
@@ -501,11 +491,17 @@ Repeal.
 
 Repeal.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 October 2012, by [section 338](../2012/24-search-and-surveillance-act-2012.md#DLM4356920) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Amendment Act (No 2) 2011. The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Amendment Act (No 2) 2011. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -517,7 +513,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -545,5 +541,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 338](../2012/24-search-and-surveillance-act-2012.md#DLM4356920)
 
 [Summary Proceedings Amendment Act (No 2) 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/415-summary-proceedings-amendment-act-no-2-2011-commencement-order-2011.md#DLM4152600) (SR 2011/415)
