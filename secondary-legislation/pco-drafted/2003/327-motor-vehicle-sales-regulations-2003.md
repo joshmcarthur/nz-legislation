@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation and Employment.
 
 Pursuant to [section 144](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188943) of the Motor Vehicle Sales Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -388,39 +388,13 @@ I, \[*full name and address of applicant*\], apply under [section 28](../../../a
 
 ### 3 Search warrant issued under section 130 of Motor Vehicle Sales Act 2003
 
-- (To) \[*name of constable*\] *or* any constable *or* the Registrar of Motor Vehicle Traders *or* \[*name of person authorised by the Registrar of Motor Vehicle Traders under section 125 of the Motor Vehicle Sales Act 2003*\]
-
-I am satisfied, on an application made on oath, that, in relation to \[*address of place or description of thing that may be searched*\], there are reasonable grounds to believe that there is in, on, over, or under that place or thing some thing—
-
-- (\*(a) in respect of which an offence against \[*specify offence provision*\] of the Motor Vehicle Sales Act 2003 has been or is being committed; or
-- (\*(b) that has been, is being, or is intended to be used by a person for the commission of an offence against \[*specify offence provision*\] of the Motor Vehicle Sales Act 2003; or
-- (\*(c) that is or may be evidence of the commission of an offence against \[*specify offence provision*\] of the Motor Vehicle Sales Act 2003 by a person.
-
-|  |
-| --- |
-| \*Delete whichever is inapplicable. |
-
-- (1) This warrant authorises you, on 1 occasion within 20 working days of the date of issue of this warrant, to—
-  - (a) enter and search the place or thing specified at a time that is reasonable in the circumstances; and
-  - (b) use any assistance that is reasonable in the circumstances to enter and search the place or thing; and
-  - (c) use any force that is reasonable in the circumstances to gain entry and to break open any article or thing in, on, over, or under the place or thing; and
-  - (d) search for and remove \[*describe the kind of property that is authorised to be seized*\] and any documents or any article or thing that you believe on reasonable grounds may be relevant to the commission of the offence; and
-  - (e) when necessary, take copies of documents, or extracts from documents, that you believe on reasonable grounds may be relevant to the commission of the offence; and
-  - (f) if necessary, require a person to reproduce, or assist you to reproduce in usable form, information recorded or stored in a document.
-- (2) A person assisting you also has the powers referred to in paragraph 1(c) to (e).
-- (3) This warrant is subject to the following reasonable conditions:
-
-  \[*set out any reasonable conditions, or state “None specified”*\].
-
-Issued at \[*place*\], \[*date*\].
-
-\_\_\_\_ <br>(District Court Judge *or*<br>Community Magistrate *or*<br>Justice of the Peace *or*<br>Registrar of a District Court)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule form 3: revoked, on 1 October 2012, by [regulation 4](../2012/241-motor-vehicle-sales-amendment-regulations-2012.md#DLM4687519) of the Motor Vehicle Sales Amendment Regulations 2012 (SR 2012/241).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM225306"></a>
 
@@ -440,7 +414,7 @@ Date of notification in *Gazette*: 20 November 2003.
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Sales Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -480,6 +454,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Motor Vehicle Sales Amendment Regulations 2012](../2012/241-motor-vehicle-sales-amendment-regulations-2012.md#DLM4687512) (SR 2012/241)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
