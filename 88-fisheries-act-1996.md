@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 October 2012
 
 **Assent:** 13 August 1996
 
@@ -2602,7 +2602,7 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 
 (1) The general scheme and effect of the provisions governing overseas investments in fishing quota are as follows:
 
-- (a) their interpretation is covered by [section 57A](#DLM396082)of this Act and [Part 1](../2005/82-overseas-investment-act-2005.md#DLM356886) of the Overseas Investment Act 2005:
+- (a) their interpretation is covered by [section 57A](#DLM396082) of this Act and [Part 1](../2005/82-overseas-investment-act-2005.md#DLM356886) of the Overseas Investment Act 2005:
 - (b) when consent is required and the criteria for consent are stated in [sections 57B to 57I](#DLM396300):
 - (c) the procedure for obtaining consent and imposing conditions of consent is set out in [subpart 2](../2005/82-overseas-investment-act-2005.md#DLM358032) of Part 2 of the Overseas Investment Act 2005:
 - (d) who administers those provisions is set out in [section 57J](#DLM396321) of this Act and the role of the main regulator is set out in [subpart 3](../2005/82-overseas-investment-act-2005.md#DLM358042) of Part 2 of the Overseas Investment Act 2005:
@@ -9085,25 +9085,31 @@ To avoid doubt, the powers of a fishery officer conferred by or under this Part 
 
 </details>
 
+<a id="DLM4843100"></a>
+
+#### 199B Application of Part 4 of Search and Surveillance Act 2012
+
+(1) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (other than [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [section 119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [subpart 8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) apply in respect of the powers conferred by [section 199(1)](#DLM398609).
+
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (other than [subparts 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) apply in respect of the powers conferred by [section 199A](#DLM4428301).
+
+<details><summary>Amendment history</summary>
+
+- Section 199B: inserted, on 1 October 2012, by [section 249](../2012/24-search-and-surveillance-act-2012.md#DLM4356311) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
 <a id="DLM398610"></a>
 
 #### 200 Conditions relating to exercise of powers of entry, etc
 
-(1) A fishery officer shall not exercise any power under this Act to enter a place that is a private dwelling place, or the enclosed garden or curtilage of a private dwelling place, or any Maori reservation constituted by or under the Maori Affairs Act 1953 or [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993, unless he or she is authorised in writing by a Justice, Community Magistrate, District Court Judge, or Registrar of a District Court.
+(1) A fishery officer shall not exercise any power under this Act to enter a place that is a private dwelling place, or the enclosed garden or curtilage of a private dwelling place, or any Maori reservation constituted by or under the Maori Affairs Act 1953 or [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993, unless he or she is authorised in writing by an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012).
 
-(2) An application for authorisation shall be made by a fishery officer on oath in writing, or on oath orally if the Justice, Community Magistrate, District Court Judge, or Registrar of a District Court considers it appropriate to do so; and, in such a case, that Justice, Community Magistrate, Judge, or Registrar shall make a written note of the grounds of the application.
+(2) An application for authorisation must be made by a fishery officer in the manner provided for an application for a search warrant under [subpart 3 of Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of the Search and Surveillance Act 2012.
 
-(3) A Justice, Community Magistrate, District Court Judge, or Registrar of a District Court shall not grant such authority unless he or she is satisfied that the fishery officer has reasonable grounds for requiring entry into the private dwelling place, garden or curtilage, or Maori reservation.
+(3) An issuing officer shall not grant such authority unless he or she is satisfied that the fishery officer has reasonable grounds for requiring entry into the private dwelling place, garden or curtilage, or Maori reservation.
 
-(4) The following provisions apply in relation to every authorisation under subsection (1):
-
-- (a) an authorisation shall be directed to any fishery officer by name or generally to every fishery officer, and may be executed by any fishery officer:
-- (b) every person exercising the power of entry conferred by an authorisation shall have the authorisation with him or her and produce it if required to do so:
-- (c) an authorisation is valid for 30 days after the date of issue unless otherwise specified in the authorisation:
-- (d) an authorisation shall authorise entry on only 1 occasion within the period referred to in paragraph (c), unless otherwise stated in the authorisation:
-- (e) if the owner or occupier is not present when the examination or search is undertaken, the fishery officer executing the examination or search shall take reasonable steps to promptly advise the owner or occupier of the examination or search, unless otherwise directed by the authorisation:
-- (f) an authorisation may be executed at any time:
-- (g) an authorisation shall be in the form set out in [Schedule 7](#DLM401792).
+(4) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
 
 (5) For the purposes of this section, a place is a private dwelling if private dwelling is the dominant purpose for which the place is used.
 
@@ -9111,9 +9117,10 @@ To avoid doubt, the powers of a fishery officer conferred by or under this Part 
 
 <details><summary>Amendment history</summary>
 
-- Section 200(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 200(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 200(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 200(1): amended, on 1 October 2012, by [section 250(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 200(2): replaced, on 1 October 2012, by [section 250(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 200(3): amended, on 1 October 2012, by [section 250(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 200(4): replaced, on 1 October 2012, by [section 250(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -9200,7 +9207,13 @@ a fishery officer may, with the leave of the court, exercise all or any of the f
 
 #### 205 Power to use reasonable force in exercise of certain powers
 
-For the purpose of the enforcement of this Act, other than the exercise of any power under [section 201](#DLM398612), a fishery officer is justified in using such force as may be reasonably necessary to enable the exercise of his or her powers under this Act.
+For the purpose of the enforcement of this Act, other than the exercise of any power under [section 201](#DLM398612), a fishery officer is justified in using such force as is necessary to enable the exercise of his or her powers under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 205: amended, on 1 October 2012, by [section 250(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Power to take copies of documents
 
@@ -9213,9 +9226,16 @@ For the purpose of the enforcement of this Act, other than the exercise of any p
 - (a) make or take copies of any record or document, and for this purpose may take possession of and remove from the place where they are kept any such record or document, for such period of time as is reasonable in the circumstances:
 - (b) if necessary, require a person to reproduce, or assist the fishery officer to reproduce, in a useable form, information recorded or stored in a document.
 
-(2) Any documents to which [section 198A](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 applies that are copied by a fishery officer under this section shall be dealt with in accordance with section 198A of that Act, and the provisions of that section, with any necessary modifications, shall apply accordingly.
+(2) Any documents to which [section 137](../2012/24-search-and-surveillance-act-2012.md#DLM2136845) of the Search and Surveillance Act 2012 applies that are copied by a fishery officer under this section shall be dealt with in accordance with section 137 of that Act, and the provisions of that section, with any necessary modifications, shall apply accordingly.
 
 1983 No 14 [s 79(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206(2): amended, on 1 October 2012, by[section 250(6)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 206(2): amended, on 1 October 2012, by[section 250(6)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Provisions relating to seizure
 
@@ -9229,13 +9249,21 @@ For the purpose of the enforcement of this Act, other than the exercise of any p
 - (b) any fish, aquatic life, or seaweed which he or she believes on reasonable grounds are being, or have been, taken, killed, transported, bought, sold, or found in the possession of any person, in contravention of this Act; or any fish, aquatic life, or seaweed with which such fish, aquatic life, or seaweed have been intermixed:
 - (c) any article, record, document, or thing which he or she believes on reasonable grounds is evidence of the commission of an offence against this Act.
 
-(2) Any property seized under subsection (1) shall be delivered into the custody of the chief executive.
+(2) [Subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
 
-(3) Any documents to which [section 198A](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 applies that are seized by a fishery officer under this section shall be dealt with in accordance with section 198A of that Act, and the provisions of that section, with any necessary modifications, shall apply accordingly.
+(3) *\[Repealed\]*
 
-(4) The decision whether to lay any information or charge for an alleged offence in respect of which any property is seized under subsection (1) shall be made as soon as reasonably practicable after the property is seized.
+(4) *\[Repealed\]*
 
 1983 No 14 [s 80(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207(2): replaced, on 1 October 2012, by [section 250(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 207(3): repealed, on 1 October 2012, by [section 250(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 207(4): repealed, on 1 October 2012, by [section 250(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136986) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 ### Provisions relating to seized property
 
@@ -9243,78 +9271,63 @@ For the purpose of the enforcement of this Act, other than the exercise of any p
 
 #### 208 Chief executive may release seized property under bond
 
-(1) On application by—
-
-- (a) a person from whom property has been seized under [section 207](#DLM398625); or
-- (b) the owner or person entitled to possession of the property seized,—
-
-the chief executive may, at any time until an information or charge is laid for the alleged offence in respect of which the property was seized, release the property to any such person under bond in such sum and under such sureties and conditions (if any) as the chief executive may specify.
-
-(2) It is a condition of every bond under this section that, upon the forfeiture under this Act of the property that is the subject of the bond, the person to whom the property is released shall forthwith return the property to the custody of the chief executive unless the chief executive advises the person in writing that the property does not have to be so returned.
-
-(3) If any person to whom property is released under subsection (1) fails to comply with the conditions of any bond or with any condition specified by the chief executive,—
-
-- (a) the property may be reseized at any time at the direction of the chief executive; and
-- (b) the provisions of this section shall apply to the property as if it had been seized under [section 207](#DLM398625); and
-- (c) the chief executive may, in the case of failure to comply with the conditions of any bond, apply to a court for an order for estreat of the bond; and
-- (d) if the chief executive so applies, the chief executive shall fix a time and place for the hearing of the application, and shall, not less than 7 days before the time fixed, cause to be served on every person bound by the bond, and every surety, a notice of the time and place so fixed; and
-- (e) if, on the hearing of any such application, it is proved to the satisfaction of the court that any condition of the bond has not been complied with, the court may make an order to estreat the bond to such an amount as it thinks fit against any person bound thereby, and any order it thinks fit in relation to any surety on whom notice is proved to have been served in accordance with this subsection; and
-- (f) any amount payable in accordance with this subsection shall be recoverable as if it were a fine.
-
-1983 No 14 [s 80(3), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 208(3)(d): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 208: repealed, on 1 October 2012, by [section 251(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM398629"></a>
 
 #### 209 Seized property to be held by the Crown if not released
 
-All property seized under [section 207](#DLM398625) and (if applicable) the proceeds from the sale of any such property under [section 212](#DLM398632), except where such property or proceeds have been forfeited to the Crown under [section 211](#DLM398631), shall, subject to [section 208(1)](#DLM398627), be held in the custody of the Crown—
+<details><summary>Amendment history</summary>
 
-- (a) until a decision is made not to lay any information or charge for any alleged offence in respect of which the property was seized; or
-- (b) if a charge or information is laid for an offence in respect of which the property was seized, until the completion of such proceedings, and, if the property is forfeit, until the disposal of the property under this Act or such sooner time as the court may determine.
+- Section 209: repealed, on 1 October 2012, by [section 251(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
 
-1983 No 14 [s 80(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM398630"></a>
 
 #### 210 Crown to release seized property in certain circumstances
 
-(1) If any property has been seized under [section 207](#DLM398625), and such property or the proceeds from the sale of such property under [section 212](#DLM398632) remains in the custody of the Crown, then such property or proceeds shall forthwith be released from the custody of the Crown—
+<details><summary>Amendment history</summary>
 
-- (a) if a decision is made not to lay an information or charge:
-- (b) on the acquittal of all persons charged with any offence for which forfeiture of the property or proceeds is a consequence of conviction.
+- Section 210: repealed, on 1 October 2012, by [section 251(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
 
-(2) If any information or charge has been laid for any alleged offence in respect of which the property was seized under [section 207](#DLM398625) and that property, or the proceeds from the sale of such property under [section 212](#DLM398632), remains in the custody of the Crown, the court may at any time release the property or proceeds, on application by—
+</details>
 
-- (a) the person from whom the property was seized; or
-- (b) the owner or person entitled to the possession of the property seized;—
-
-and any such release may be subject to such sureties and conditions as the court may specify.
-
-1983 No 14 [s 80(6A), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+*\[Repealed\]*
 
 <a id="DLM398631"></a>
 
 #### 211 Seized property forfeited to the Crown if ownership not established
 
-(1) If the ownership of any property cannot be ascertained by the chief executive within 90 days from the date of seizure, the property seized shall be forfeit to the Crown and shall be disposed of as directed by the chief executive.
+<details><summary>Amendment history</summary>
 
-(2) If there is a dispute as to the ownership of any property that has been seized under this Act, the chief executive may apply to a court for directions as to the holding and disposal of the property and the court may give such directions accordingly.
+- Section 211: repealed, on 1 October 2012, by [section 251(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
 
-1983 No 14 [s 80(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM398632"></a>
 
 #### 212 Chief executive may sell perishable seized property
 
-If, in the opinion of the chief executive, any fish, aquatic life, seaweed, or other thing seized under [section 207](#DLM398625) may rot, spoil, deteriorate, or otherwise perish, the chief executive may dispose of it in such manner and for such price (if any) as the chief executive may determine.
+If, in the opinion of the chief executive, any fish, aquatic life, seaweed, or other thing seized under [section 207](#DLM398625) may rot, spoil, deteriorate, or otherwise perish, and the thing is liable to be forfeited under this Act if the owner is convicted, the chief executive may dispose of it in such manner and for such price (if any) as the chief executive may determine.
 
 1983 No 14 [s 80(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 212: amended, on 1 October 2012, by [section 251(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
 
 <a id="DLM398633"></a>
 
@@ -9468,6 +9481,8 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 
 (4) The Crown may not be held directly or indirectly liable for an act or omission of any such fishery officer, high seas fishery inspector, or person, unless the officer, inspector, or person would himself or herself incur liability for the act or omission.
 
+(5) This section is subject to [sections 164 to 168](../2012/24-search-and-surveillance-act-2012.md#DLM2136878) of the Search and Surveillance Act 2012 (where applied by this Act).
+
 1983 No 14 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
 <details><summary>Amendment history</summary>
@@ -9477,6 +9492,7 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 - Section 220(2): amended, on 1 October 2001, by [section 23(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41967) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 220(3): amended, on 1 October 2001, by [section 23(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41967) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 220(4): substituted, on 1 October 2001, by [section 23(4)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41967) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 220(5): inserted, on 1 October 2012, by [section 251(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -16318,41 +16334,9 @@ STN1
 
 [s 200](#DLM398610)
 
-**I am satisfied** having considered:
-
-- (a) an application made in writing on oath/affirmation,
-- (b) an oral application made on oath/affirmation,
-
-**that there are reasonable grounds for requiring entry to**:
-
-\[*insert address or description of dwelling place, curtilage, or enclosed garden of such a dwelling place, or Maori reservation*\]
-
-**because**:
-
-- (a) the administration and enforcement of the Fisheries Act 1996 requires such entry; or
-- (b) there are reasonable grounds to believe that an offence is being or has been committed against the Fisheries Act 1996, namely: \[*insert details of alleged offence*\]
-
-and that the following things are at the place specified above:
-
-\[*insert details of things in respect of which entry is sought*\].
-
-###### This is to authorise
-
-\[*insert name(s) of fishery officer(s)*\]
-
-or any other fishery officer, at any time, within 30 days \[*or insert other time period*\], from the date of this Authority, to enter the said dwelling place, curtilage, or enclosed garden of such dwelling place, or Maori reservation, with the aid of such assistants as are necessary, for the purpose of exercising his/her lawful powers under the Fisheries Act 1996.
-
-This Authorisation authorises entry on 1/..... \[*delete whichever does not apply*\] occasion within the time period specified.
-
-The requirements of [section 200(4)(e)](#DLM398610) of the Fisheries Act 1996, shall/shall not \[*delete whichever does not apply*\] apply in respect of the execution of this Authority.
-
-I \[*name*\] give this Authority under [section 200](#DLM398610) of the Fisheries Act 1996, at \[*place*\], \[*date*\].
-
-District Court Judge/Justice of the Peace/Community Magistrate/Registrar of a District Court.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Schedule 7: repealed, on 1 October 2012, by [section 252](../2012/24-search-and-surveillance-act-2012.md#DLM4356313) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -18526,6 +18510,83 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) The consultation is to be treated as complying with section 12 of the principal Act if, had it been undertaken after the commencement of this Act, it would have complied with section 12 of the principal Act.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4843164"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4843165"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4843168"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4843169"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4843170"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4843171"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4843173"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Fisheries Amendment Act 2012**
 
 2012-08-31
@@ -18554,7 +18615,7 @@ Any recognition of a person as a notified user under section 104(2) of the princ
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18597,9 +18658,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Fisheries Amendment Act 2012](../2012/63-fisheries-amendment-act-2012.md#DLM4444100) (2012 No 63)
 
-[Fisheries (Schedule 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362141) (SR 2012/53)
+Search and Surveillance Act 2012 (2012 No 24): [sections 248–252](../2012/24-search-and-surveillance-act-2012.md#DLM4356307)
 
-Search and Surveillance Act 2012 (2012 No 24): [sections 248](../2012/24-search-and-surveillance-act-2012.md#DLM4356307), [251(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136987)
+[Fisheries (Schedule 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/53-fisheries-schedule-6-order-2012.md#DLM4362141) (SR 2012/53)
 
 [Fisheries Amendment Act 2011](../2011/68-fisheries-amendment-act-2011.md#DLM3960721) (2011 No 68)
 
