@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # Ozone Layer Protection Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/40-ozone-layer-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/40/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/40-ozone-layer-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/40/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 24 June 1996
 
@@ -627,28 +627,21 @@ The powers conferred by this Part may be exercised to the extent reasonably nece
 
 #### 23 Search warrants
 
-(1) Any District Court Judge or Justice or Community Magistrate or any Registrar (not being a constable) who is satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is in or on any premises any substances or goods, or any books, documents, or other records, which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act, may issue a search warrant in the prescribed form.
+(1) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, that there are reasonable grounds for believing that there is in or on any premises any substances or goods, or any books, documents, or other records, which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act, may issue a search warrant in the prescribed form.
 
 (2) Every search warrant shall be directed either to a constable by name or to every constable or to any officer by name, but in any of those cases, the warrant may be executed by any constable.
 
-(3) On issuing a warrant, the Judge, Justice, Community Magistrate, or Registrar may impose such reasonable conditions on its execution as he or she thinks fit.
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
-(4) Any constable or any officer may call any person to assist him or her in the execution of a search warrant.
+(4) *\[Repealed\]*
 
-(5) Every warrant shall, subject to any conditions imposed under subsection (3), authorise the constable or the officer who is executing it, and any person called by that constable or officer to assist,—
+(5) *\[Repealed\]*
 
-- (a) to enter the premises on one occasion within 14 days of the date of the issue of the warrant at any time that is reasonable in the circumstances; and
-- (b) to use such force, both for making entry (either by breaking open doors or otherwise) and for breaking open anything on the premises, as is reasonable in the circumstances; and
-- (c) to search for and seize any substances or goods found on the premises, and any books, documents, or other records, which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act.
+(6) *\[Repealed\]*
 
-(6) Any constable or officer who executes a search warrant shall carry the warrant with him or her, and shall produce it for inspection—
+(7) *\[Repealed\]*
 
-- (a) on first entering the premises, to the person appearing to be in charge of the premises; and
-- (b) whenever subsequently required to do so on the premises, by any other person appearing to be in charge of the premises or any part of the premises.
-
-(7) Where the occupier of the premises is not present at the time the search warrant is executed, the constable or officer shall leave in a prominent place on the premises a written statement of the time and date of the search, and of that constable's name and the address of the Police station or other office to which enquiries should be made.
-
-(8) Where any substances or goods or books, documents, or other records are seized in execution of a search warrant, the constable or officer executing the warrant shall leave in a prominent place on the premises or send to the occupier within 10 working days of the search a written inventory of all things so seized.
+(8) *\[Repealed\]*
 
 (9) For the purposes of this section, **premises** means any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place.
 
@@ -658,14 +651,14 @@ The powers conferred by this Part may be exercised to the extent reasonably nece
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 23(1): amended, on 1 October 2012, by [section 288(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 23(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 23(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 23(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 23(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 23(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 23(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 23(3): replaced, on 1 October 2012, by [section 288(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(4): repealed, on 1 October 2012, by [section 288(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(5): repealed, on 1 October 2012, by [section 288(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(6): repealed, on 1 October 2012, by [section 288(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(7): repealed, on 1 October 2012, by [section 288(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(8): repealed, on 1 October 2012, by [section 288(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137048) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -681,26 +674,21 @@ Any Customs officer who, in the course of exercising a power conferred on that o
 
 #### 25 Retention of property seized
 
-(1) Subject to any regulations made under this Act relating to return of property seized, where any constable seizes any substance or goods under this Act, it shall be retained by the Commissioner of Police pending the trial of the person in respect of the offence for which the substance or goods were seized.
-
-(2) Subject to any regulations made under this Act relating to return of property seized, where any officer seizes any substance or goods under this Act, it shall be retained by the New Zealand Customs Service or the Environmental Protection Authority as the case may be, pending the trial of the person in respect of the offence for which the substance or goods were seized.
-
-1990 No 50 s 41
+If any constable or officer seizes any substance or goods under this Act, [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply in respect of the seizure of that substance or those goods.
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 25(2): amended, on 1 July 2011, by [section 15](../2011/18-ozone-layer-protection-amendment-act-2011.md#DLM3719339) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 25: replaced, on 1 October 2012, by [section 289](../2012/24-search-and-surveillance-act-2012.md#DLM2137049) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
 <a id="DLM391929"></a>
 
-#### 26 Return or forfeiture of property seized
+#### 26 Forfeiture of property seized
 
-(1) If no proceedings are taken in respect of an offence within 12 months after the seizure of the substance or goods under this Act or, where proceedings are taken, no order of forfeiture is made under subsection (3), the substance or goods shall be returned to the person from whom they were seized.
+(1) *\[Repealed\]*
 
-(2) If any person directly affected by the seizure of any substance or goods appeals and the appeal is successful, the substance or goods shall be returned to the person from whom they were seized.
+(2) *\[Repealed\]*
 
 (3) Where any person has been convicted of an offence against paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of [section 13](#DLM391910), the court may, if it thinks fit, order that any substance or goods in relation to which the offence was committed shall be forfeited to the Crown and disposed of as the Minister directs.
 
@@ -708,6 +696,9 @@ Any Customs officer who, in the course of exercising a power conferred on that o
 
 <details><summary>Amendment history</summary>
 
+- Section 26 heading: amended, on 1 October 2012, by [section 290(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2137051) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 26(1): repealed, on 1 October 2012, by [section 290(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137051) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 26(2): repealed, on 1 October 2012, by [section 290(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137051) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 26(3): amended, on 1 July 2011, by [section 16](../2011/18-ozone-layer-protection-amendment-act-2011.md#DLM3719340) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
 </details>
@@ -1248,11 +1239,88 @@ This Act is the [Ozone Layer Protection Amendment Act 2011](../2011/18-ozone-lay
 
 Despite this Act and section 54 of the Environmental Protection Authority Act 2011, an application for a permit or exemption made before the commencement of this section must be determined by the Minister responsible for the administration of the Ozone Layer Protection Act 1996 as if this Act and the Environmental Protection Authority Act 2011 had not been passed.
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4847099"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4847100"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4847103"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4847104"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4847105"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4847106"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4847108"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Ozone Layer Protection Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ozone Layer Protection Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1264,7 +1332,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1292,6 +1360,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [sections 288–290](../2012/24-search-and-surveillance-act-2012.md#DLM2137048)
 
 [Ozone Layer Protection Amendment Act 2011](../2011/18-ozone-layer-protection-amendment-act-2011.md#DLM3719302) (2011 No 18)
 
