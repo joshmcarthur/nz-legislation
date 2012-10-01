@@ -10,15 +10,21 @@ gazetted: "2002-09-19"
 
 # Securities Act (Union Medical Benefits Society Limited) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/287-securities-act-union-medical-benefits-society-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/287-securities-act-union-medical-benefits-society-limited-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/287-securities-act-union-medical-benefits-society-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/287/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/287-securities-act-union-medical-benefits-society-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/287-securities-act-union-medical-benefits-society-limited-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/287-securities-act-union-medical-benefits-society-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/287/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2007
+**Version as at:** 1 October 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This notice is administered in the Securities Commission.
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Union Medical Benefits Society Limited) Exemption Notice 2002: expired, on 1 October 2012, by [clause 3](#DLM157541).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -84,23 +90,13 @@ The exemption in clause [5](#DLM157551) is subject to the conditions that—
 - (a) No member of the society is allotted more than 1 specified participatory security; and
 - (b) the society's rules provide that a copy of the society's most recent audited financial statements are available, on request and free of charge, to every member of the society.
 
+\[Seal\]
+
 Dated at Wellington this 17th day of September 2002.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-J Diplock,
-
-Chairperson
-
-\[LS\]
-
-<a id="DLM157554"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 1 October 2002 and expires on 30 September 2007, replaces the Securities Act (Union Medical Benefits Society Limited) Exemption Notice (No 2) 1997. The provisions of that notice have been carried forward with no change of substance. Certain drafting changes have been made to reflect current drafting practice.
+J Diplock,<br>Chairperson.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -110,12 +106,16 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Union Medical Benefits Society Limited) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Union Medical Benefits Society Limited) Exemption Notice 2002 as at 21 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (Union Medical Benefits Society Limited) Exemption Notice 2002. The eprint incorporates all the amendments to the notice as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Union Medical Benefits Society Limited) Exemption Notice 2002 (SR 2002/287): [clause 3](#DLM157541)
 
 Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007: [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md)
