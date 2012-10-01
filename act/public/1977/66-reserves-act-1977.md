@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 October 2012
 
 **Assent:** 23 December 1977
 
@@ -2865,13 +2865,16 @@ he commits an offence against this Act, and may be arrested without warrant by a
 
 (4) The production by any officer of his warrant, instrument of appointment, or other written evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by this section.
 
-(5) For the purposes of this section the expression **officer** means any ranger, constable, or officer or employee of the administering body.
+(5) In this section, **officer** means—
+
+- (a) any ranger or constable; and
+- (b) any officer or employee of an administering body who is authorised by that body to exercise the powers of an officer under this Part.
 
 1953 No 69 s 83
 
 <details><summary>Amendment history</summary>
 
-- Section 93(5): amended, on 27 December 1983, by section 10(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 93(5): replaced, on 1 October 2012, by [section 299(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2951,15 +2954,15 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 
 #### 95 Seizure and forfeiture of property
 
-(1) Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in [section 94(1)(f)](#DLM444971), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in [section 93(5)](#DLM444968), if he has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act, and shall be retained by the administering body, or by the Commissioner if there is no administering body, pending the trial of that person for the offence in respect of which it was seized.
+(1) Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in [section 94(1)(f)](#DLM444971), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in [section 93(5)](#DLM444968), if he has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
 
-(2) If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the information is dismissed, then—
+(2) If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the information is dismissed, then, despite [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012,—
 
 - (a) in any case where the property seized is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be dealt with pursuant to the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
 - (b) in any case where the property seized is a protected New Zealand object, it shall be dealt with as follows:
   - (i) where pursuant to the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) it is the property of the Crown, it shall be delivered to the Secretary for Internal Affairs or, with the consent of the Secretary for Internal Affairs, retained in the custody of the Director-General:
-  - (ii) in any other case, it shall be delivered to the person who is entitled to its custody pursuant to the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115):
-- (c) in any other case, the property seized shall be returned to the person from whom it was seized.
+  - (ii) in any other case, it shall be delivered to the person who is entitled to its custody pursuant to the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115).
+- (c) *\[Repealed\]*
 
 (3) Where in proceedings taken within that period in respect of that offence against the person from whom the property was seized the defendant is convicted, then—
 
@@ -2976,7 +2979,9 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 
 (5) All buildings, signs, hoardings, or apparatus erected on any reserve without the consent in writing of the Minister or the administering body shall be deemed to be forfeited to the Crown or, as the case may be, the administering body, and shall be disposed of by the Commissioner or that body in such manner as he or it thinks fit.
 
-(6) Any firearm, trap, net, or other like object found illegally in the possession of any person in any reserve, and any tool or instrument or other equipment found in the possession of any person in any reserve and used in committing an offence in the reserve (the firearm, trap, net, other like object, tool, instrument, or equipment being hereinafter in this subsection referred to as the seized property) may be seized by any officer as defined in [section 93(5)](#DLM444968), and shall be retained by the Commissioner or the administering body, as the case may be, pending the hearing of the charge against the person for the offence in respect of which it was seized. If proceedings are not taken within 6 months against the person from whom the seized property was seized, it shall at the expiration of that period be returned to him. Where proceedings are taken against the person from whom the seized property was seized, the seized property shall, when the proceedings are completed, be returned to that person, unless the court, where it enters a conviction, directs that the seized property shall be deemed to be forfeited to the Crown or the administering body, and the seized property shall then be disposed of as the Commissioner or that body, as the case may be, directs.
+(6) Any firearm, trap, net, or other like object found illegally in the possession of any person in any reserve, and any tool or instrument or other equipment found in the possession of any person in any reserve and used in committing an offence in the reserve may be seized by any officer (within the meaning of [section 93(5)](#DLM444968)).
+
+(6A) Subject to subsection (2), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the seizure of any thing under this section.
 
 (7) The proceeds of the sale or disposal of anything sold or otherwise disposed of under this section shall, where it is sold or disposed of by the Commissioner, be paid into the Public Account to the credit of the Trust Account, and may be applied, as directed by the Minister, in purchasing, taking on lease, managing, administering, maintaining, protecting, improving, and developing reserves or as consideration for conservation covenants, and, where it is sold or disposed of by an administering body, shall form part of the funds of that body.
 
@@ -2986,16 +2991,21 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 
 <details><summary>Amendment history</summary>
 
+- Section 95(1): amended, on 1 October 2012, by [section 299(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 95(2): amended, on 1 October 2012, by [section 299(4)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 95(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 95(2)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 95(2)(b)(i): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 95(2)(b)(i): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 95(2)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(2)(c): repealed, on 1 October 2012, by [section 299(4)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 95(3)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 95(3)(b)(i): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 95(3)(b)(i): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 95(3)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 95(4)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 95(6): replaced, on 1 October 2012, by [section 299(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 95(6A): inserted, on 1 October 2012, by [section 299(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -3075,7 +3085,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 - (b) inspect, seize, and detain any specimens of flora or fauna or rock mineral or soil or protected New Zealand objects on board which he has good cause to suspect of having been taken from a reserve; and
 - (c) arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
 
-(2) Any officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
+(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of any entry, search, or seizure conducted under this section.
 
 (3) The production by any officer referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (7) of his warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
 
@@ -3101,6 +3111,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 - Section 100(1): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 100(1)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 100(2): replaced, on 1 October 2012, by [section 299(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 100(7)(c): repealed, on 27 December 1983, by section 10(2) of the Reserves Amendment Act 1983 (1983 No 43).
 
 </details>
@@ -3968,11 +3979,88 @@ Where under any provision of this Act the consent or approval of the Minister is
 | Rotokino Wildlife Management Reserve | Category B |  |
 | Paynes Gully Extension Wildlife Management Reserve | Category B |  |
 
+**Search and Surveillance Act 2012**
+
+2012-04-05
+
+see section 2
+
+<a id="DLM4847784"></a>
+
+#### 1 Title
+
+This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
+
+<a id="DLM4847785"></a>
+
+#### 2 Commencement
+
+(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+
+(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+
+(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+
+</details>
+
+<a id="DLM4847788"></a>
+
+## Part 1 General provisions
+
+<a id="DLM4847789"></a>
+
+#### 5 Purpose
+
+The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
+
+- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
+- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
+- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
+
+<a id="DLM4847790"></a>
+
+## Part 5 Amendments, repeals, and miscellaneous provisions
+
+<a id="DLM4847791"></a>
+
+### Subpart 4 Regulation-making powers, transitional provisions, and review provision
+
+### Transitional provisions
+
+<a id="DLM4847793"></a>
+
+#### 351 Transitional provision relating to provisions brought into force under section 2
+
+(1) Despite any amendment in Part 5 of this Act,—
+
+- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
+- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
+
+(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+
+(3) In this section,—
+
+**authorising Act** means an Act amended by Part 5
+
+**continuing warrant** means a warrant or other authority issued under an authorising Act—
+
+- (a) before the relevant commencement; or
+- (b) on or after that date on an application made before that date
+
+**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Reserves Act 1977. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserves Act 1977. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3984,7 +4072,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4012,6 +4100,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 299](../2012/24-search-and-surveillance-act-2012.md#DLM2137067)
 
 [Reserves Amendment Act 2010](../2010/20-reserves-amendment-act-2010.md#DLM2853500) (2010 No 20)
 
