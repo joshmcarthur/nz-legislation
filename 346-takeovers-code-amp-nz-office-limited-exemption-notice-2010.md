@@ -10,9 +10,9 @@ gazetted: "2010-09-30"
 
 # Takeovers Code (AMP NZ Office Limited) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/346-takeovers-code-amp-nz-office-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/346-takeovers-code-amp-nz-office-limited-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/346-takeovers-code-amp-nz-office-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/346/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/346-takeovers-code-amp-nz-office-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/346-takeovers-code-amp-nz-office-limited-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/346-takeovers-code-amp-nz-office-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/346/en/2012-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 12 October 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -52,6 +52,8 @@ This notice applies to acts or omissions occurring on or after 28 September 2010
 
 (1) In this notice, unless the context otherwise requires,—
 
+**ACHL** means AMP Capital Holdings Limited, a company incorporated in Australia
+
 **Act** means the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
 
 **AHML** means AMP Haumi Management Limited
@@ -60,8 +62,9 @@ This notice applies to acts or omissions occurring on or after 28 September 2010
 
 **AMPCI party** means any of the following:
 
-- (a) AMP Limited, a company incorporated in Australia:
-- (b) any body corporate that is directly or indirectly wholly owned by AMP Limited
+- (a) AMP Limited, a company incorporated in Australia; or
+- (b) any body corporate that is directly or indirectly wholly owned by AMP Limited; or
+- (c) ACHL, and any body corporate that is directly or indirectly wholly owned by ACHL, provided MUTB holds or controls not more than 20% of the voting rights in ACHL and all voting rights in ACHL not held or controlled by MUTB are held or controlled, directly or indirectly, by AMP Limited
 
 **annual report** includes a concise annual report
 
@@ -115,6 +118,8 @@ This notice applies to acts or omissions occurring on or after 28 September 2010
 
 **HNZLP** means Haumi (NZ) Limited Partnership
 
+**MUTB** means Mitsubishi UFJ Trust and Banking Corporation, a company incorporated in Japan
+
 **non-converting unit** means—
 
 - (a) any unit held by a non-converting unit holder; and
@@ -159,6 +164,14 @@ This notice applies to acts or omissions occurring on or after 28 September 2010
 (2) In this notice, a reference to a person increasing voting control is a reference to the person becoming the holder or controller of an increased percentage of the voting rights in the company.
 
 (3) Any term or expression that is defined in the Act or the Code and used, but not defined, in this notice has the same meaning as in the Act or the Code.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **ACHL**: inserted, on 1 October 2012, by [clause 4(2)](../2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md#DLM4764316) of the Takeovers Code (AMP NZ Office Limited) Exemption Amendment Notice 2012 (SR 2012/313).
+- Clause 4(1) **AMPCI party**: replaced, on 1 October 2012, by [clause 4(1)](../2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md#DLM4764316) of the Takeovers Code (AMP NZ Office Limited) Exemption Amendment Notice 2012 (SR 2012/313).
+- Clause 4(1) **MUTB**: inserted, on 1 October 2012, by [clause 4(2)](../2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md#DLM4764316) of the Takeovers Code (AMP NZ Office Limited) Exemption Amendment Notice 2012 (SR 2012/313).
+
+</details>
 
 ### Corporatisation transfer
 
@@ -438,6 +451,10 @@ D O Jones,<br>Chairperson.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- [Takeovers Code (AMP NZ Office Limited) Exemption Amendment Notice 2012](../2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md#DLM4764309)
+
 This notice applies to acts or omissions occurring on or after 28 September 2010.
 
 The exemptions relate to voting securities in AMP NZ Office Limited (the **company**). The exemptions mainly concern AMP Limited and bodies corporate that it wholly owns (the **AMPCI parties**) and certain entities that are part of the Haumi group (the **Haumi parties**).
@@ -492,6 +509,10 @@ The Panel considers that the exemptions for the employee share scheme administra
 - the conditions to the exemption reflect the shareholder approval mechanism, which is an exception to the fundamental rule, set out in [rules 7(c)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) and [15](../2000/210-takeovers-code-approval-order-2000.md#DLM10339) of the Code; and
 - although the exemptions may be in force for some time, the Panel has the ability to revoke the exemptions, and would do so if it considered that the exemptions were being misused.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- [Takeovers Code (AMP NZ Office Limited) Exemption Amendment Notice 2012](../2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md#DLM4764309)
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 September 2010.
@@ -500,7 +521,7 @@ Date of notification in *Gazette*: 30 September 2010.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (AMP NZ Office Limited) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (AMP NZ Office Limited) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 12 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -540,5 +561,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Takeovers Code (AMP NZ Office Limited) Exemption Amendment Notice 2012](../2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md#DLM4764309) (SR 2012/313)
 
 Takeovers Code (AMP NZ Office Limited) Exemption Notice 2010 (SR 2010/346): [clause 3](#DLM3255206)
