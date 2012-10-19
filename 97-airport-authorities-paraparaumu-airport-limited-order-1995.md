@@ -10,9 +10,9 @@ gazetted: "1995-05-11"
 
 # Airport Authorities (Paraparaumu Airport Limited) Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/97/en/1995-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/97/en/2012-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 1995
+**Version as at:** 19 October 2012
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Airport Authorities (Paraparaumu Airport Limited) Order 1995: revoked, on 19 October 2012, by [clause 4](../2012/201-airport-authorities-kapiti-coast-airport-holdings-limited-order-2012.md#DLM4628407) of the Airport Authorities (Kapiti Coast Airport Holdings Limited) Order 2012 (SR 2012/201).
+
+</details>
 
 Pursuant to [section 3(3)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379882) of the Airport Authorities Act 1966, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, by this order, which shall come into force on 8 June 1995, consents to the exercise by Paraparaumu Airport Limited of the powers conferred on local authorities by section 3 of that Act.
 
@@ -48,7 +54,7 @@ Date of notification in *Gazette*: 11 May 1995.
 
 ### 1 General
 
-This is a reprint of the Airport Authorities (Paraparaumu Airport Limited) Order 1995. The reprint incorporates all the amendments to the order as at 12 May 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Airport Authorities (Paraparaumu Airport Limited) Order 1995. The reprint incorporates all the amendments to the order as at 19 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -60,7 +66,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -88,3 +94,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Airport Authorities (Kapiti Coast Airport Holdings Limited) Order 2012 (SR 2012/201): [clause 4](../2012/201-airport-authorities-kapiti-coast-airport-holdings-limited-order-2012.md#DLM4628407)
