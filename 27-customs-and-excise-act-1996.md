@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 October 2012
 
 **Assent:** 4 June 1996
 
@@ -2449,12 +2449,6 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
 
-2013-01-01
-
-[Customs Import Prohibition (Toothfish) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/65-customs-import-prohibition-toothfish-amendment-order-2012.md)
-
-This order deemed expired on the close of 31 December 2012 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 10 May 2015
-
 2014-01-01
 
 [Customs Import Prohibition (Trout) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/311-customs-import-prohibition-trout-amendment-order-2012.md)
@@ -2565,12 +2559,6 @@ This order deemed expired on close of 31 December 2013 unless confirmed prior to
 (8) Unless otherwise specified in the order, an Order in Council under this section prohibiting the exportation of goods extends to and applies to the shipment of the goods for use as stores by a craft.
 
 1966 No 19 s 70(2)–(4), (8), (9)
-
-2013-01-01
-
-[Customs Export Prohibition (Toothfish) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/64-customs-export-prohibition-toothfish-amendment-order-2012.md)
-
-This order deemed expired on the close of 31 December 2012 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 10 May 2015
 
 <details><summary>Amendment history</summary>
 
@@ -3356,6 +3344,11 @@ where—
 
 *c* is the existing rate of duty in respect of the goods to which the order relates.
 
+(3A) If an Order in Council is made under subsection (1), changes the rates of excise duty and excise-equivalent duty for tobacco products, and comes into force on 1 January in 2013, 2014, 2015, or 2016, then despite subsections (1) to (3),—
+
+- (a) every new rate of excise duty or excise-equivalent duty that the Order in Council imposes on a tobacco product is calculated by adding 10% of the existing rate of duty on the product to the result achieved by applying the formula in subsection (3); and
+- (b) the Order in Council must be called (as the case requires) an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2012, 2013, 2014, or 2015.
+
 (4) In this section,—
 
 **alcoholic beverages** means goods that are—
@@ -3374,6 +3367,7 @@ where—
 - Section 79(2)(b): amended, on 6 March 2007, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(2)(c): amended, on 6 March 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3): amended, on 6 March 2007, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 79(3A): inserted, on 24 October 2012, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
 - Section 79(4): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -3389,6 +3383,26 @@ where—
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM4840502"></a>
+
+#### 79AB Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2013 to 2016
+
+(1) This section, in accordance with [section 76G(1)](#DLM2676028), amends the Excise and Excise-equivalent Duties Table.
+
+(2) A rate in that Table is amended by this section only if the rate is one that is—
+
+- (a) a rate of excise duty or excise-equivalent duty on a tobacco product (as defined in [section 79(4)](#DLM378630)); and
+- (b) in force immediately before 1 January in 2013, 2014, 2015, or 2016; and
+- (c) not changed on that date by an Order in Council made under [section 79(1) and (3A)](#DLM378630).
+
+(3) The rate is on that date replaced with a new rate calculated by adding to the rate an amount equal to 10% of the rate.
+
+<details><summary>Amendment history</summary>
+
+- Section 79AB: inserted, on 24 October 2012, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
+
+</details>
 
 <a id="DLM378643"></a>
 
@@ -3432,12 +3446,6 @@ where—
 (3) If the House of Representatives resolves that any Order in Council to which this section applies should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty collected thereunder in excess of the duty otherwise payable shall, so far as such resolution provides, be refunded.
 
 (4) The repeal of any Act of Parliament that expressly confirms pursuant to subsection (1A) any Orders in Council does not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
-
-2013-01-01
-
-[Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/135-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2012.md)
-
-This Order deemed expired on close of 31 December 2012 unless confirmed prior to that date
 
 <details><summary>Amendment history</summary>
 
@@ -11619,8 +11627,6 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) f
 
 3 December 1985
 
-<a id="DLM3153103"></a>
-
 #### 1 Short Title, etc
 
 (1) This Act may be cited as the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
@@ -11647,8 +11653,6 @@ see section 2
 
 This Act is the [Customs and Excise Amendment Act (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md).
 
-<a id="DLM1658272"></a>
-
 #### 2 Commencement
 
 (1) Sections 3, 10, and 12 come into force on the day after the date on which this Act receives the Royal assent.
@@ -11667,100 +11671,19 @@ This Act is the [Customs and Excise Amendment Act (No 3) 2008](https://github.co
 
 ### Transitional provisions
 
-<a id="DLM1658282"></a>
-
 #### 23 Transitional provision relating to exemption for tobacco manufactured for personal use
 
 Until the close of 30 June 2009, section 68A(2)(d) of the principal Act, as inserted by section 8 of this Act, must be read as if for “any year ending with 30 June” there were substituted “the period commencing on 1 October 2008 and ending with the close of 30 June 2009”.
-
-<a id="DLM2382481"></a>
 
 #### 24 Transitional provision relating to appeals against seizure
 
 Sections 231 to 235 of the principal Act, as in force before the commencement of section 16 of this Act, continue to apply in respect of goods seized, under section 226 of the principal Act, before the commencement of section 16 of this Act.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4835006"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4835007"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4835052"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4835361"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4835401"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4835995"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4836013"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11800,6 +11723,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) (2012 No 77)
 
 [Customs and Excise Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) (2012 No 25)
 
@@ -11857,7 +11782,7 @@ Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63): [section 6(2)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-[Customs and Excise Amendment Act 2006](../2006/6-crimes-amendment-act-2006.md#DLM371816) (2006 No 7)
+[Customs and Excise Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) (2006 No 7)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
