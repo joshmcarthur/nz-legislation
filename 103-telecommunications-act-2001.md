@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 October 2012
 
 **Assent:** 19 December 2001
 
@@ -570,6 +570,9 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (f) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
 - (g) subject to [section 16](#DLM125769), [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
 - (h) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
+- (ha) [sections 99B(a)](../1986/5-commerce-act-1986.md#DLM4854102) and [99C to 99P](../1986/5-commerce-act-1986.md#DLM4854103) (assistance to overseas regulators), as if—
+  - (i) references in those sections to competition law functions, or functions in relation to competition law, were references to functions relating to the regulation of telecommunications; and
+  - (ii) references in those sections to the Minister were references to the Minister responsible for telecommunications:
 - (i) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
 - (j) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (Commission may state case for opinion of High Court):
 - (k) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) (notices) and [102](../1986/5-commerce-act-1986.md#DLM89950) (service of notices):
@@ -588,6 +591,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - Section 15(d): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(e): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(g): amended, on 1 October 2012, by [section 339(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137154) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 15(ha): inserted, on 24 October 2012, by [section 4](../2012/87-telecommunications-international-co-operation-amendment-act-2012.md#DLM4484500) of the Telecommunications (International Co-operation) Amendment Act 2012 (2012 No 87).
 - Section 15(n): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -9474,7 +9478,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9514,6 +9518,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Telecommunications (International Co-operation) Amendment Act 2012](../2012/87-telecommunications-international-co-operation-amendment-act-2012.md#DLM4484501) (2012 No 87)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 339](../2012/24-search-and-surveillance-act-2012.md#DLM2137154)
 
