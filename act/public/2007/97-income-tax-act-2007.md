@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 October 2012
 
 **Assent:** 1 November 2007
 
@@ -66766,19 +66766,19 @@ amount , family tax credit , in-work tax credit , minimum family tax credit , pa
 <details><summary>Amendment history</summary>
 
 - Section MF 7(1)(a): substituted, on 24 May 2011, by [section 6(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(1)(a): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by [section 94(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by [section 489(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by [section 114](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123534) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section MF 7(1)(a)(i): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(ab): inserted, on 24 May 2011, by [section 6(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(2)(a): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
 - Section MF 7(2)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 35](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328076) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MF 7(2)(b): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010, by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010, by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2B): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
 - Section MF 7(2C) heading: inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(2C): inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -115577,7 +115577,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 24 October 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -115586,6 +115586,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): [section 3](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307)
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 26(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
