@@ -9,9 +9,9 @@ assent: "1954-09-30"
 
 # War Pensions Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 24 October 2012
 
 **Assent:** 30 September 1954
 
@@ -2597,7 +2597,7 @@ On the death of any person who is ordinarily resident in New Zealand on the date
 
 (2) Subject to subsection (3), the rates of veterans’ pensions specified in clauses 1 and 2(b) of [Schedule 11](#DLM286347) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter that ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter that ended with the immediately preceding 31 December.
 
-(2A) The adjustments (by any percentage movements upwards in the CPI) required under subsection (2) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (1) and (2), be calculated,—
+(2A) The adjustments (by any percentage movements upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
 - (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
 - (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
@@ -2618,17 +2618,12 @@ On the death of any person who is ordinarily resident in New Zealand on the date
 
 1990 No 26 [s 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
-2013-03-03
-
-[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md)
-
-This order deemed expired on close of 2 March 2013 unless validated and confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 74C: inserted, on 15 April 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74C(1) **standard tax**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 74C(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/31-war-pensions-amendment-act-2010.md) of the War Pensions Amendment Act 2010 (2010 No 31).
+- Section 74C(2A): amended, on 24 October 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/83-war-pensions-indexationbudget-measures-amendment-act-2012.md) of the War Pensions (Indexation—Budget Measures) Amendment Act 2012 (2012 No 83).
 - Section 74C(3)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
@@ -4391,7 +4386,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Act 1954. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4403,7 +4398,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4431,6 +4426,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[War Pensions (Indexation—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/83-war-pensions-indexationbudget-measures-amendment-act-2012.md) (2012 No 83)
 
 [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) (SR 2012/26)
 
