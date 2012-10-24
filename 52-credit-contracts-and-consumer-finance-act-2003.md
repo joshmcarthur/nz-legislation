@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 October 2012
 
 **Assent:** 13 October 2003
 
@@ -1935,6 +1935,9 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (c) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
 - (d) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
 - (e) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
+- (ea) [sections 99B to 99P](../1986/5-commerce-act-1986.md#DLM4854102) (assistance to overseas regulators), as if—
+  - (i) references in those sections to competition law were references to consumer credit law; and
+  - (ii) references in those sections to the Minister were references to the Minister of Consumer Affairs:
 - (f) [section 100](../1986/5-commerce-act-1986.md#DLM89944) (powers of Commission to prohibit disclosure of information, documents, and evidence):
 - (g) [section 100A](../1986/5-commerce-act-1986.md#DLM89946) (Commission may state case for opinion of High Court):
 - (h) [sections 101](../1986/5-commerce-act-1986.md#DLM89948) (notices) and [102](../1986/5-commerce-act-1986.md#DLM89950) (service of notices):
@@ -1949,6 +1952,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 
 - Section 113(a): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 113(d): amended, on 1 October 2012, by [section 314(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137101) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 113(ea): inserted, on 24 October 2012, by [section 4](../2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md#DLM4484206) of the Credit Contracts and Consumer Finance (International Co-operation) Amendment Act 2012 (2012 No 85).
 - Section 113(k): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -2843,7 +2847,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Credit Contracts and Consumer Finance Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Credit Contracts and Consumer Finance Act 2003. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2883,6 +2887,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Credit Contracts and Consumer Finance (International Co-operation) Amendment Act 2012](../2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md#DLM4484200) (2012 No 85)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 314](../2012/24-search-and-surveillance-act-2012.md#DLM2137101)
 
