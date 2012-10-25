@@ -10,9 +10,9 @@ gazetted: "2002-12-12"
 
 # Food (Safety) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/396/en/2007-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/396/en/2012-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2007
+**Version as at:** 25 October 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the New Zealand Food Safety Authority.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -107,15 +107,16 @@ These regulations come into force on 20 December 2002.
 
 #### 4 Expiry
 
-[Regulations 24](#DLM174561) and [26](#DLM174564) expire on 30 October 2012.
+[Regulations 24](#DLM174561) and [26](#DLM174564) expire on 30 October 2017.
 
-2012-10-30
+2017-10-30
 
 rr 24 and 26 of the [Food (Safety) Regulations 2002](#DLM173192)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4: substituted, on 25 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/290-food-safety-amendment-regulations-2007.md) of the Food (Safety) Amendment Regulations 2007 (SR 2007/290).
+- Regulation 4: amended, on 25 October 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/281-food-safety-amendment-regulations-2012.md) of the Food (Safety) Amendment Regulations 2012 (SR 2012/281).
 
 </details>
 
@@ -554,9 +555,9 @@ Date of notification in *Gazette*: 12 December 2002.
 
 ### 1 General
 
-This is a reprint of the Food (Safety) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 25 October 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Food (Safety) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 25 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -594,6 +595,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Food (Safety) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/281-food-safety-amendment-regulations-2012.md) (SR 2012/281)
 
 Food (Safety) Amendment Regulations 2007 (SR 2007/290)
 
