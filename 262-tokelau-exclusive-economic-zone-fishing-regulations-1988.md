@@ -10,9 +10,9 @@ gazetted: "1988-11-03"
 
 # Tokelau (Exclusive Economic Zone) Fishing Regulations 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/262/en/1989-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/262/en/2012-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 1989
+**Version as at:** 25 October 2012
 
 Paul Reeves, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Tokelau (Exclusive Economic Zone) Fishing Regulations 1988: revoked, on 25 October 2012, by [regulation 56](../2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md#DLM4756910) of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 (SR 2012/278).
+
+</details>
 
 Pursuant to [sections 8](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20902) and [11](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20908) of the Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -396,7 +402,7 @@ Date of notification in *Gazette*: 3 November 1988.
 
 ### 1 General
 
-This is a reprint of the Tokelau (Exclusive Economic Zone) Fishing Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 November 1989, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tokelau (Exclusive Economic Zone) Fishing Regulations 1988. The reprint incorporates all the amendments to the regulations as at 25 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -436,5 +442,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 (SR 2012/278): [regulation 56](../2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md#DLM4756910)
 
 Tokelau (Exclusive Economic Zone) Fishing Regulations 1988, Amendment No 1 (SR 1989/268)
