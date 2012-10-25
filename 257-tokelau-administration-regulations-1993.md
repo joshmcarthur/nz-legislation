@@ -10,9 +10,9 @@ gazetted: "1993-08-12"
 
 # Tokelau Administration Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/257/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/257/en/2012-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 25 October 2012
 
 Catherine A Tizard, Governor-General
 
@@ -115,7 +115,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 7 Delegation to General Fono
 
-Where, pursuant to [regulation 5](#DLM180682), the Administrator delegates any power to the General Fono, then, in any case where the General Fono is not in session, the Council of Faipule may exercise that power in the same manner and with the same effect as if the power had been delegated to the Council of Faipule under that regulation.
+Where, pursuant to [regulation 5](#DLM180682), the Administrator delegates any power to the General Fono, then, in any case where the General Fono is not in session, the Council for the Ongoing Government may exercise that power in the same manner and with the same effect as if the power had been delegated to the Council for the Ongoing Government under that regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 25 October 2012, by [regulation 58(2)](../2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md#DLM4757033) of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 (SR 2012/278).
+
+</details>
 
 <a id="DLM180685"></a>
 
@@ -133,7 +139,7 @@ Date of notification in *Gazette*: 12 August 1993.
 
 ### 1 General
 
-This is a reprint of the Tokelau Administration Regulations 1993. The reprint incorporates all the amendments to the regulations as at 20 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tokelau Administration Regulations 1993. The reprint incorporates all the amendments to the regulations as at 25 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -145,7 +151,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -173,5 +179,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 (SR 2012/278): [regulation 58](../2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md#DLM4757033)
 
 Tokelau Amendment Act 2007 (2007 No 84): [section 7](../../../act/public/2007/84-tokelau-amendment-act-2007.md#DLM968585)
