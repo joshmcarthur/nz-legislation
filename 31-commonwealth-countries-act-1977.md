@@ -9,9 +9,9 @@ assent: "1977-10-06"
 
 # Commonwealth Countries Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/31-commonwealth-countries-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/31-commonwealth-countries-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/31-commonwealth-countries-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/31/en/2007-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/31-commonwealth-countries-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/31-commonwealth-countries-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/31-commonwealth-countries-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/31/en/2012-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2007
+**Version as at:** 26 October 2012
 
 **Assent:** 6 October 1977
 
@@ -116,6 +116,10 @@ Belize
 
 Botswana
 
+Brunei Darussalam
+
+Cameroon
+
 Canada
 
 Cyprus
@@ -146,9 +150,15 @@ Malawi
 
 Malaysia
 
+Maldives
+
 Malta
 
 Mauritius
+
+Mozambique
+
+Namibia
 
 Nauru
 
@@ -156,11 +166,19 @@ New Zealand
 
 Nigeria
 
+Pakistan
+
 Papua New Guinea
+
+Rwanda
+
+St Kitts & Nevis
 
 St Lucia
 
 St Vincent and the Grenadines
+
+Samoa
 
 Seychelles
 
@@ -169,6 +187,8 @@ Sierra Leone
 Singapore
 
 Solomon Islands
+
+South Africa
 
 Sri Lanka
 
@@ -188,20 +208,27 @@ United Kingdom
 
 Vanuatu
 
-Western Samoa
-
 Zambia
-
-Zimbabwe
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended (with effect on 1 January 1984), on 26 October 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 1 November 1995), on 26 October 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 9 July 1982), on 26 October 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 13 November 1995), on 26 October 2012, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 21 March 1990), on 26 October 2012, by [clause 3(5)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 1 October 1989), on 26 October 2012, by [clause 3(6)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 29 November 2009), on 26 October 2012, by [clause 3(7)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by [clause 3(8)(a)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by [clause 3(8)(b)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 19 September 1983), on 26 October 2012, by [clause 3(9)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 1 June 1994), on 26 October 2012, by [clause 3(10)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+- Schedule 1: amended (with effect on 7 December 2003), on 26 October 2012, by [clause 3(11)](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709606) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 - Schedule 1: amended (with effect on 30 July 1980), on 12 July 1982, by clause 2 of the Commonwealth Countries (Vanuatu, Belize, and Antigua and Barbuda) Order 1982 (SR 1982/170).
 - Schedule 1: amended (with effect on 21 September 1981), on 12 July 1982, by clause 3 of the Commonwealth Countries (Vanuatu, Belize, and Antigua and Barbuda) Order 1982 (SR 1982/170).
 - Schedule 1: amended (with effect on 1 November 1981), on 12 July 1982, by clause 4 of the Commonwealth Countries (Vanuatu, Belize, and Antigua and Barbuda) Order 1982 (SR 1982/170).
 - Schedule 1: amended (with effect on 12 June 1979), on 26 June 1980, by clause 2 of the Commonwealth Countries (Kiribati, St Vincent and the Grenadines, and Zimbabwe) Order 1980 (SR 1980/119).
 - Schedule 1: amended (with effect on 27 October 1979), on 26 June 1980, by clause 3 of the Commonwealth Countries (Kiribati, St Vincent and the Grenadines, and Zimbabwe) Order 1980 (SR 1980/119).
-- Schedule 1: amended (with effect on 18 April 1980), on 26 June 1980, by clause 4 of the Commonwealth Countries (Kiribati, St Vincent and the Grenadines, and Zimbabwe) Order 1980 (SR 1980/119).
 - Schedule 1: amended (with effect on 7 July 1978), on 28 June 1979, by clause 2 of the Commonwealth Countries (Solomon Islands, Tuvalu, Dominica, and St Lucia) Order 1979 (SR 1979/123).
 - Schedule 1: amended (with effect on 1 October 1978), on 28 June 1979, by clause 3 of the Commonwealth Countries (Solomon Islands, Tuvalu, Dominica, and St Lucia) Order 1979 (SR 1979/123).
 - Schedule 1: amended (with effect on 3 November 1978), on 28 June 1979, by clause 4 of the Commonwealth Countries (Solomon Islands, Tuvalu, Dominica, and St Lucia) Order 1979 (SR 1979/123).
@@ -329,7 +356,7 @@ Zimbabwe
 
 ### 1 General
 
-This is a reprint of the Commonwealth Countries Act 1977. The reprint incorporates all the amendments to the Act as at 1 August 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commonwealth Countries Act 1977. The reprint incorporates all the amendments to the Act as at 26 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -369,6 +396,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Commonwealth Countries (Membership) Order 2012](../../../secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md#DLM4709600) (SR 2012/317)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
