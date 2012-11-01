@@ -10,9 +10,9 @@ gazetted: "2004-03-04"
 
 # Hazardous Substances (Tank Wagons and Transportable Containers) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/46/en/2004-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/46/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2004
+**Version as at:** 1 November 2012
 
 Silvia Cartwright, Governor-General
 
@@ -56,13 +56,17 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
+**compressed gas** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Regulations 2004
+
 **gas** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
 **liquid** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
+**low-hazard hazardous substance** means a hazardous substance with a hazard classification other than class 1, 2.1.1A, 3.1A, 3.1B, 3.1C, 4, 5.1.1A, 5.1.1B, 5.1.1C, 5.1.2A, 5.2, 6.1A, 6.1B, 6.1C, 8.2A, 8.2B, 8.2C, or 9.1A
+
 **maximum filling level** means the level to which a tank may be filled with a liquid when the temperature of that liquid is 15°C but that would allow each compartment of that tank to remain less than full if the temperature of that liquid were raised to 40°C
 
-**maximum obtainable pressure** means a pressure that is not more than the pressure of a hydrostatic head of liquid when the tank is full, plus—
+**maximum obtainable pressure** means the pressure of a hydrostatic head of liquid when the tank is full, plus—
 
 - (a) 30 kPa for tank compartments with a capacity exceeding 8 600 ℓ; or
 - (b) 20 kPa for tank compartments with a capacity not exceeding 8 600 ℓ
@@ -90,7 +94,20 @@ In these regulations, unless the context otherwise requires,—
 - (b) can be unloaded at a destination or transferred to another transport mode; and
 - (c) is referred to in chapter 6.5 or chapter 6.7 of the UN Model Regulations
 
-**UN Model Regulations** mean the 13th revised edition of the Recommendation on the Transport of Dangerous Goods Model Regulations, published in 2003 by the United Nations.
+**UN Model Regulations**—
+
+- (a) means the 17th revised edition of the *UN Recommendations on the Transport of Dangerous Goods—Model Regulations* (2011); and
+- (b) includes any amendment to, or replacement of, material in the model regulations that has legal effect as part of these regulations under [section 141B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914553) of the Act; but
+- (c) does not include any material that ceases to have legal effect as part of these regulations under [section 141D](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914555) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **compressed gas**: inserted, on 1 November 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 3 **low-hazard hazardous substance**: inserted, on 1 November 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 3 **maximum obtainable pressure**: amended, on 1 November 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 3 **UN Model Regulations**: replaced, on 1 November 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM245697"></a>
 
@@ -108,11 +125,12 @@ In these regulations, unless the context otherwise requires,—
 
 (4) If a tank wagon is to be used to carry hazardous substances with the classifications 6 or 8, the person in charge of that tank wagon must ensure that a TSR number is issued by the Director General of Health that authorises that tank wagon or type of tank wagon to carry those hazardous substances.
 
-(5) A tank wagon to which subclause (3) or subclause (4) applies must comply with [regulations 6(2)](#DLM247001), [7(1)](#DLM247003), 7(3), 7(5), [16](#DLM247021), [38](#DLM247055), [39](#DLM247056), and [42](#DLM247059).
+(5) A tank wagon to which subclause (3) or subclause (4) applies must comply with [regulations 6(2)](#DLM247001), [7(1)](#DLM247003), 7(3), [16](#DLM247021), [38](#DLM247055), [39](#DLM247056), and [42](#DLM247059).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(2): amended, on 23 September 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/256-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256).
+- Regulation 4(5): amended, on 1 November 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
 
 </details>
 
@@ -169,9 +187,16 @@ This Part applies to any tank or tank wagon that carries a hazardous substance o
 
 (3) Markings must be attached to the tank or tank sub-frame that specify the name and contact details of the test certifier who certified the last in service test certificate for the tank wagon as complying with these regulations.
 
-(4) The markings required by subclauses (2) to (3) must meet the standards of comprehensibility, clarity, and durability required by [regulations 34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001.
+(4) *\[Revoked\]*
 
-(5) The markings required by subclause (1) must meet the standards of comprehensibility and clarity required by [regulations 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) and [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001.
+(5) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(4): revoked, on 1 November 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 7(5): revoked, on 1 November 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247004"></a>
 
@@ -181,10 +206,17 @@ This Part applies to any tank or tank wagon that carries a hazardous substance o
 
 #### 8 Application of Part 3
 
-This Part applies to a tank wagon—
+This Part applies to a tank wagon that—
 
-- (a) that carries a hazardous substance of any hazard classification; and
+- (a) carries a hazardous substance of any hazard classification; and
 - (b) has a tank capacity that is not less than 2 000 ℓ.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: amended, on 1 November 2012, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 8(a): amended, on 1 November 2012, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247006"></a>
 
@@ -231,9 +263,7 @@ This Part applies to a tank wagon—
   - (iii) the temperatures generated by any heating and cooling system:
   - (iv) the substance transfer used:
   - (v) the pressure management capability of the tank; and
-- (b) if the hazardous substance is a liquid, ensure that the maximum obtainable pressure for that part of the tank or fittings is no less than the hydrostatic head of liquid when the tank is full, plus—
-  - (i) 30 kPa for tank compartments with a capacity exceeding 8 600 ℓ; or
-  - (ii) 20 kPa for tank compartments with a capacity not exceeding 8 600 ℓ.
+- (b) ensure that each part of the tank and fittings is designed so that, if the part contains a liquid hazardous substance, it is capable of operation at a pressure at least as great as the maximum obtainable pressure for the part.
 
 (3) For the purposes of subclause (2)(a)(ii), the temperature must be—
 
@@ -252,6 +282,7 @@ This Part applies to a tank wagon—
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1)(b): substituted, on 23 September 2004, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/256-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256).
+- Regulation 10(2)(b): replaced, on 1 November 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
 - Regulation 10(6): amended, on 23 September 2004, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/256-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256).
 
 </details>
@@ -267,10 +298,10 @@ This Part applies to a tank wagon—
 
 (2) The repeated filling and discharging from tanks must be checked in design or tested as follows:
 
-- (a) all road tank wagons 5 × 10 pressure cycles from −7 kPa to the recommended operating pressure; or
-- (b) all rail tank wagons 5 × 10 pressure cycles from −7 kPa to the recommended operating pressure.
+- (a) for a road tank wagon, by 5 000 000 pressure cycles from −7 kPa to the recommended operating pressure:
+- (b) for a rail tank wagon, by 500 000 pressure cycles from −7 kPa to the recommended operating pressure:
 
-(3) A tank must be designed and constructed to be able to withstand fatigue stresses from movement while in transit produced by 5 × 10 pressure cycles at the following amplitudes (where g is gravitational acceleration (9.81 m/s<sup>2</sup>) and M is weight of tank, contents, and fittings (but excluding chassis)):
+(3) A tank must be designed and constructed to be able to withstand fatigue stresses from movement while in transit produced by 5 000 000 cycles at the following amplitudes (where g is gravitational acceleration (9.81 m/s<sup>2</sup>) and M is weight of tank, contents, and fittings (but excluding chassis)):
 
 - (a) vertical 0.6 g × M:
 - (b) longitudinal 0.4 g × M:
@@ -278,10 +309,22 @@ This Part applies to a tank wagon—
 
 (4) For the purpose of the calculations in subclause (3), the mass for the fatigue test is,—
 
-- (a) at the maximum part of the load cycle, the sum of the mass of the empty tank plus the mass of the contents (assuming the tank is 100% full using the density of the contents or a density of 1000 kg/m, whichever is greater):
+- (a) at the maximum part of the load cycle, the sum of the mass of the empty tank plus the mass of the contents (assuming the tank is 100% full using the density of the contents or a density of 1000 kg/m<sup>3</sup>, whichever is greater):
 - (b) at the minimum part of the load cycle, the mass is the empty tank only.
 
 (5) Subclauses (1) and (3) do not apply to a tank (or its fittings) designed and constructed in accordance with the pressure requirements in the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451).
+
+(6) Subclause (2) does not apply to a tank that contains a liquid hazardous substance at atmospheric pressure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(a): replaced, on 1 November 2012, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 11(2)(b): replaced, on 1 November 2012, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 11(3): amended, on 1 November 2012, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 11(4)(a): amended, on 1 November 2012, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 11(6): inserted, on 1 November 2012, by [regulation 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247012"></a>
 
@@ -293,19 +336,16 @@ A tank must have a wall thickness specified in the design that takes into accoun
 
 #### 13 Tank impact resistance
 
-(1) A tank must be designed and constructed to ensure that, if the tank is struck from any direction by a 20 kg smooth, hard, spherical object with a radius of 85 mm at a speed of 5 m/s,—
-
-- (a) if the tank contains a liquid hazardous substance, the loss of the liquid hazardous substance from the tank is not more than 0.1 ℓ per day; or
-- (b) *\[Revoked\]*
+(1) A tank must be designed and constructed to ensure that, if the empty tank is struck from any direction by a 20 kg smooth, hard, spherical object with a radius of 85 mm at a speed of 5 m/s, and the tank later contains a liquid hazardous substance, the loss of the liquid hazardous substance from the tank is not more than 0.1 ℓ per day.
 
 (2) Subclause (1) does not apply to a tank and fittings designed and constructed in accordance with the pressure requirements in the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451).
 
-(3) For the purpose of the design and construction requirements in subclause (1), the tank must be empty.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(1)(b): revoked, on 23 September 2004, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/256-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256).
-- Regulation 13(3): added, on 23 September 2004, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/256-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256).
+- Regulation 13(1): replaced, on 1 November 2012, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 13(3): revoked, on 1 November 2012, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
 
 </details>
 
@@ -324,11 +364,12 @@ Any fittings positioned below the upper liquid level of a full tank containing a
 
 (1) A compartment of a tank wagon that is a refuelling unit, other than a road tank wagon, must not have a capacity greater than 20 000 ℓ.
 
-(2) A compartment of any other tank wagon must not have a capacity greater than 10 000 ℓ.
+(2) A compartment of any other tank wagon, other than a compartment that contains a gaseous hazardous substance, must not have a capacity greater than 10 000 ℓ.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14A: inserted, on 23 September 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/256-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256).
+- Regulation 14A(2): amended, on 1 November 2012, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
 
 </details>
 
@@ -336,21 +377,24 @@ Any fittings positioned below the upper liquid level of a full tank containing a
 
 #### 15 Emergency preparedness
 
-(1) A tank carrying a hazardous substance with the classification of 2.1.1, 3, 4, or 5 must be designed, construed, and operated to ensure that, if a fire occurs in the load tank, the person operating the tank wagon is protected for not less than 1 minute from 80% of the heat emitted from the fire.
+(1) A tank carrying a hazardous substance with the classification of 2.1.1, 3, 4, or 5 must be designed, constructed, and operated to ensure that, if a fire occurs in the load tank, the driver of the tank wagon is protected for not less than 1 minute.
 
-(2) The means of motive power or propulsion of any road tank wagon must be designed and constructed to ensure that, if a fire occurs, the person operating the tank wagon is protected for not less than 1 minute from 80% of the heat emitted from the fire.
+(2) The means of motive power or propulsion of any road tank wagon must be designed and constructed to ensure that, if a fire occurs, the driver of the tank wagon is protected for not less than 1 minute.
 
-(3) For the purposes of subclauses (1) and (2), the heat emitted from a fire must be calculated using the following formula:
-
-Q = 1.7 + 60t<sup>-0.9</sup>
-
-where—
-
-*Q* is heat radiation in kilowatts per metres squared; and
-
-*t* is time in seconds.
+(3) *\[Revoked\]*
 
 (4) A tank carrying a hazardous substance with the classification of 2.1.1, 3, 4, or 5 must be designed and constructed to contain, and must have installed, in addition to the normal means of tank closure, an automatic heat-activated closing device that closes at a temperature not more than 80% of the auto-ignition temperature of the liquid at the tank outlets, for every valve that is used for transferring liquids.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): amended, on 1 November 2012, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 15(1): amended, on 1 November 2012, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 15(1): amended, on 1 November 2012, by [regulation 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 15(2): amended, on 1 November 2012, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 15(2): amended, on 1 November 2012, by [regulation 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 15(3): revoked, on 1 November 2012, by [regulation 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247021"></a>
 
@@ -472,10 +516,17 @@ A road tank wagon with a compartment size of more than 8 600 ℓ must be designe
 
 #### 25 Application of Part 5
 
-This Part applies to a road tank trailer—
+This Part applies to a road tank trailer that—
 
-- (a) that carries a liquid hazardous substance of any hazard classification; and
+- (a) carries a liquid hazardous substance of any hazard classification; and
 - (b) has a tank capacity that is less than 2 000 ℓ.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 1 November 2012, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 25(a): amended, on 1 November 2012, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247040"></a>
 
@@ -517,21 +568,42 @@ Any fittings positioned below the upper liquid level of a full tank must be desi
 
 #### 30 Application of Part 6
 
-This Part applies to any transportable container that carries a hazardous substance of any hazard classification.
+This Part applies to any transportable container that carries—
+
+- (a) a hazardous substance of any hazard classification; or
+- (b) a compressed gas.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: replaced, on 1 November 2012, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247046"></a>
 
 #### 31 Requirements for UN approved containers
 
-(1) A transportable container that complies with chapter 6.5 (intermediate bulk containers) or chapter 6.7 (portable tanks) of the UN Model Regulations may be used for the transport of hazardous substances in New Zealand if—
+(1) A transportable container that complies with chapter 6.5 (intermediate bulk containers) of the UN Model Regulations may be used for the transport of a hazardous substance, but,—
 
-- (a) the transportable container has the test certificates required in [Part 7](#DLM247047); and
-- (b) the strength of the attachment to the deck of the truck is able to resist the forces specified in [Schedule 1](#DLM247061); and
-- (c) transported when—
-  - (i) empty; or
-  - (ii) carrying substances at the maximum recommended filling capacity.
+- (a) for a container manufactured in New Zealand, only if the container has the design test certificate required by [Part 7](#DLM247047) of these regulations; and
+- (b) where a hazardous substance other than a low-hazard hazardous substance is transported, and the hazardous substance is to be transferred to or from the container while the container remains attached to the deck of the vehicle, only if [regulations 40](#DLM247057), [41](#DLM247058), [42](#DLM247059), and [43](#DLM247060) are complied with.
 
-(2) Subclause (1)(c) does not apply if the vehicle transporting the vehicle container complies with [regulation 21](#DLM247030).
+(2) A transportable container that complies with chapter 6.7 (portable tanks and multiple-element gas containers) of the UN Model Regulations may be used for the transport of a hazardous substance or compressed gas if,—
+
+- (a) for a container manufactured in New Zealand, the container has the design test certificate required by [Part 7](#DLM247047) of these regulations; and
+- (b) the attachment of the container to the deck of the vehicle is able to resist the forces specified in [Schedule 1](#DLM247061) of these regulations; and
+- (c) 1 or both of the following apply:
+  - (i) the container is transported when empty or when filled to the maximum recommended filling capacity:
+  - (ii) the vehicle transporting the container complies with [regulation 21](#DLM247030); and
+- (d) where a hazardous substance other than a low-hazard hazardous substance is transported, and the hazardous substance is to be transferred to or from the container while the container remains attached to the deck of the vehicle, [regulations 14](#DLM247016), [15](#DLM247019), [16](#DLM247021), [18](#DLM247025), [20](#DLM247029), [23](#DLM247036), [24](#DLM247037), [40](#DLM247057), [41](#DLM247058), [42](#DLM247059), and [43](#DLM247060) are complied with.
+
+(3) The regulations referred to in subclauses (1)(b) and (2)(c)(ii) and (d) apply as if the vehicle were a road tank wagon and the transportable container were a tank.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: replaced, on 1 November 2012, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247047"></a>
 
@@ -541,9 +613,13 @@ This Part applies to any transportable container that carries a hazardous substa
 
 #### 32 Requirements for issue of design test certificates
 
-(1) A person designing a tank wagon, part of a tank wagon, or a transportable container must obtain a design test certificate to certify that the tank wagon, part of a tank wagon, or transportable container complies with the design requirements of these regulations.
+(1) A person designing a tank wagon or part of a tank wagon must obtain a design test certificate to certify that the tank wagon or part complies with the design requirements of these regulations.
 
-(2) Despite subclause (1), a design is to be treated as a design for which a design test certificate was issued if,—
+(1A) However, a design test certificate is not required for a tank wagon with a tank capacity of less than 450 ℓ that carries a low-hazard hazardous substance.
+
+(1B) A person designing a transportable container for manufacture and use in New Zealand must obtain a design test certificate to certify that the container complies with chapter 6.5 (intermediate bulk containers) or 6.7 (portable tanks and multiple-element gas containers) of the UN Model Regulations.
+
+(2) Despite subclause (1) or (1B), a design is to be treated as a design for which a design test certificate was issued if,—
 
 - (a) in the case of a tank wagon design, the design is approved under [regulation 4](#DLM245697); or
 - (b) in the case of a transportable container design, the design—
@@ -553,9 +629,22 @@ This Part applies to any transportable container that carries a hazardous substa
 (3) An application for a design test certificate for a tank wagon, part of a tank wagon, or a transportable container must include the technical drawings, calculations, and specifications for—
 
 - (a) each design component set out in [Schedule 2](#DLM247063) if the certification is for the whole tank wagon; or
-- (b) each relevant component in [Schedule 2](#DLM247063) if the certification is for part of a tank wagon.
+- (b) each relevant component in [Schedule 2](#DLM247063) if the certification is for part of a tank wagon; or
+- (c) each design component set out in chapter 6.5 (intermediate bulk containers) or 6.7 (portable tanks and multiple-element gas containers) of the UN Model Regulations if the certification is for a transportable container.
 
-(4) For the purposes of this regulation, a certificate of design issued under the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) is a design test certificate for the components to which that certificate of design applies.
+(4) For the purposes of this regulation, a certificate of design verification issued under the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) is a design test certificate for the components to which that certificate of design verification applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): replaced, on 1 November 2012, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 32(1A): inserted, on 1 November 2012, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 32(1B): inserted, on 1 November 2012, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 32(2): amended, on 1 November 2012, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 32(3)(b): amended, on 1 November 2012, by [regulation 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 32(3)(c): inserted, on 1 November 2012, by [regulation 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 32(4): amended, on 1 November 2012, by [regulation 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247049"></a>
 
@@ -580,6 +669,11 @@ A copy of a design test certificate must be given to the Authority by the test c
 
 (1) Before operating a tank wagon, a person must apply for a pre-commissioning test certificate.
 
+(1A) However, a pre-commissioning test certificate is not required for a tank wagon—
+
+- (a) with a tank capacity of less than 450 ℓ that carries a low-hazard hazardous substance; or
+- (b) with a tank capacity of less than 2 000 ℓ that is manufactured by an approved fabricator in accordance with the terms and conditions of the fabricator's approval.
+
 (2) A pre-commissioning test certificate may be issued if the test certifier is satisfied that—
 
 - (a) each component of the tank wagon specified in [Schedule 2](#DLM247063) as requiring a pre-commissioning test certificate has been constructed and installed in accordance with a design for which a design test certificate has been issued in accordance with [regulation 32](#DLM247048); and
@@ -593,31 +687,63 @@ A copy of a design test certificate must be given to the Authority by the test c
   - (ii) at atmospheric pressure; or
 - (c) a pressure test specified in a code of practice approved by the Authority under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act.
 
+(4) The Authority may, upon written application by a person, give written notice to the person—
+
+- (a) approving the person as an approved fabricator; and
+- (b) specifying the terms and conditions of the approval, including the 1 or more tank wagon designs that the person is approved to manufacture.
+
+(5) The Authority may, at any time, give written notice to an approved fabricator—
+
+- (a) revoking the approval; or
+- (b) changing the terms and conditions of the approval.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1A): inserted, on 1 November 2012, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 35(4): inserted, on 1 November 2012, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 35(5): inserted, on 1 November 2012, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
+
 <a id="DLM247052"></a>
 
 #### 36 Requirements for issue and renewal of in-service test certificates
 
 (1) A person in charge of a tank wagon must obtain an in-service test certificate for that tank wagon not more than 2 years after—
 
-- (a) the date of issue of the pre-commissioning test certificate under [regulation 35](#DLM247051) for that tank wagon; or
+- (a) either—
+  - (i) the date of the pre-commissioning test certificate issued under [regulation 35](#DLM247051) for the tank wagon; or
+  - (ii) the date of manufacture of the tank wagon, if the tank wagon did not require a pre-commissioning test certificate; or
 - (b) the date of the previous in-service test certificate issued under this regulation.
 
-(2) An in-service test certificate may be issued by a test certifier for a tank wagon if the test certifier, after completing an internal and external visual inspection of that tank’s compartments, is satisfied that the tank and tank wagon comply with [regulations 6](#DLM247001), [12](#DLM247012), [16](#DLM247021), [23](#DLM247036), and [24](#DLM247037).
+(1A) However, an in-service test certificate is not required for a tank wagon with a tank capacity of less than 2 000 ℓ that carries a low-hazard hazardous substance.
+
+(2) An in-service test certificate may be issued by a test certifier for a tank wagon if the test certifier, after completing an external visual inspection of the tank's compartments, is satisfied that the tank and tank wagon comply with whichever of [regulations 12](#DLM247012), [16](#DLM247021), [23](#DLM247036), and [24](#DLM247037) apply to them.
 
 (3) An in-service test certificate may be issued by a test certifier if the test certifier is satisfied that the tank wagon and tank comply with [Schedule 2](#DLM247063).
 
 (4) An in-service test certificate may not be issued in accordance with subclause (2) unless a test certificate has been issued for that tank wagon in accordance with subclause (3) or [regulation 35](#DLM247051) within the past 4 years.
 
-(5) The Authority may allow the in-service test certificate issued in accordance with subclause (2) or subclause (3) to be issued at a later date than is specified in that subclause but that later date must not be more than—
+(5) The Authority may allow the in-service test certificate issued in accordance with subclause (2) or subclause (3) to be issued at a later date than is specified in subclause (1) but that later date must not be more than—
 
 - (a) 5 years after the date of issue of the previous test certificate if the previous test certificate was issued in accordance with subclause (2); or
 - (b) 10 years after the date of issue of the previous test certificate if the previous test certificate was issued in accordance with subclause (3).
 
-(6) The Authority, when exercising its discretion under clause (5) must take into account—
+(6) The Authority, when exercising its discretion under subclause (5) must take into account—
 
 - (a) the maximum quantities and types of hazardous substances transported and the frequency of use of the tank wagon; and
 - (b) the review and monitoring systems in place for the management of hazardous substances and the tank wagon; and
 - (c) whether the person seeking the extension of time for renewal of the test certificate has promptly complied with the requirements of the Act and regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(1)(a): replaced, on 1 November 2012, by [regulation 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 36(1A): inserted, on 1 November 2012, by [regulation 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 36(2): replaced, on 1 November 2012, by [regulation 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 36(5): amended, on 1 November 2012, by [regulation 18(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 36(6): amended, on 1 November 2012, by [regulation 18(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247053"></a>
 
@@ -666,14 +792,28 @@ The person in charge of transferring a liquid hazardous substance or gaseous haz
 
 #### 41 Supervision of tank wagons
 
-(1) Despite [regulation 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 and [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) of the Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001, the person in charge of a tank wagon that contains a liquid hazardous substance or gaseous hazardous substance of any hazard classification may leave that tank wagon unattended—
+(1) Despite [regulations 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md), [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md), and [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 and [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) of the Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001, the person in charge of a tank wagon that contains a liquid hazardous substance or gaseous hazardous substance of any hazard classification to which those regulations apply may leave that tank wagon unattended—
 
-- (a) if the tank wagon is in a transit depot; or
-- (b) for up to 5 minutes if the tank wagon—
-  - (i) is not less than 30 m away from an area of high intensity land use; or
-  - (ii) is not less than 8 m away from an area of low intensity land use.
+- (a) in a transit depot; or
+- (b) in a hazardous substance location in compliance with the current test certificate required by the [Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) for that hazard classification; or
+- (c) on a road or elsewhere for up to 5 minutes if the tank wagon is—
+  - (i) at least 30 m away from all areas of high intensity land use other than roads; and
+  - (ii) at least 8 m away from all areas of low intensity land use other than roads.
+
+(1A) To avoid doubt, a tank wagon contains a hazardous substance for the purposes of subclause (1) if, after being emptied, it retains any of the hazardous substance as a flammable vapour.
 
 (2) For the purposes of subclause (1), the terms **area of high intensity land use**, **area of low intensity land use**, and **transit depot** have the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substance (Classes 1 to 5 Controls) Regulations 2001.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(1): amended, on 1 November 2012, by [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 41(1): amended, on 1 November 2012, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 41(1)(a): replaced, on 1 November 2012, by [regulation 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 41(1)(b): replaced, on 1 November 2012, by [regulation 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 41(1)(c): inserted, on 1 November 2012, by [regulation 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+- Regulation 41(1A): inserted, on 1 November 2012, by [regulation 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 <a id="DLM247059"></a>
 
@@ -710,7 +850,13 @@ A person in charge of a road tank wagon with a tank capacity of not less than 2 
 
 ## Schedule 1 Forces able to be resisted by attachment of tank to chassis
 
-[rr 17](#DLM247024), [31(1)(b)](#DLM247046)
+[rr 17](#DLM247024), [31(2)(b)](#DLM247046)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 1 November 2012, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 | **Forces** | **Road** | **Rails** |
 | --- | --- | --- |
@@ -729,31 +875,37 @@ A person in charge of a road tank wagon with a tank capacity of not less than 2 
 
 ## Schedule 2 Requirements for design, pre-commissioning, and in-service test certification
 
-[rr 32(3)](#DLM247048), [35(2)(a)](#DLM247051), [36(3)](#DLM247052)
+[rr 32(3)(a) and (b)](#DLM247048), [35(2)(a)](#DLM247051), [36(3)](#DLM247052)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 1 November 2012, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) of the Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012 (SR 2012/285).
+
+</details>
 
 | **Regulation** | **Provision/component** | **Rail** | **Road (≥2 000 ℓ)** | **Road (\<2 000 ℓ)** |
 | --- | --- | --- | --- | --- |
-| [6(1) and (2)](#DLM247001) | Compatibility | D, PC | D, PC | D, PC |
-| [7](#DLM247003) | Marking | D, PC | D, PC | D, PC |
-| [9(1)(a)](#DLM247006) | Ability to withstand stress of load | D, PC | D, PC | D, PC |
+| 6(1) and (2) | Compatibility | D, PC | D, PC | D, PC |
+| 7 | Marking | D, PC | D, PC, IS | D, PC, IS |
+| 9(1)(a) | Ability to withstand stress of load | D, PC, IS | D, PC, IS | D, PC, IS |
 | 9(1)(b) | Ability to withstand stress of load | D, PC | D, PC | D, PC |
-| 9(3) | Ability to withstand stress of load | D, PC, IS | D, PC, IS | D, PC, IS |
-| [10(5) and (6)](#DLM247008) | Pressure resistance | D, PC | D, PC | D, PC |
-| [11](#DLM247011) | Fatigue resistance | D, PC | D, PC |  |
-| [12](#DLM247012) | Corrosion resistance | D, PC, IS | D, PC, IS | D, PC, IS |
-| [13](#DLM247013) | Tank impact resistance | D, PC | D, PC | D, PC |
-| [14](#DLM247016) | Fittings impact resistance | D, PC | D, PC | D, PC |
-| [15(1) and (2)](#DLM247019) | Emergency preparedness | D, PC | D, PC | D, PC |
-| 15(3) | Emergency preparedness | D, PC, IS | D, PC, IS |  |
-| [16(1) to (4)](#DLM247021) | Transfer of liquids or gases | D, PC, IS | D, PC, IS | D, PC, IS |
-| [17](#DLM247024) | Attachment of tank to chassis | D, PC | D, PC | D, PC |
-| [18](#DLM247025) | Minimising risk of possible ignition |  | D, PC |  |
-| [20](#DLM247029) | Vehicle fuel tank requirements | D, PC, IS | D, PC, IS | D, PC, IS |
-| [21](#DLM247030) | Stability and manoeuvrability |  | D, PC | D, PC |
-| [22](#DLM247035) | Longitudinal surging |  | D, PC |  |
-| [23](#DLM247036) | Rear end collision protection |  | D, PC | D, PC |
-| [24](#DLM247037) | Rear run-under by small vehicles |  | D, PC | D, PC |
-| [35(3)](#DLM247051) | Tank compartment pressure test | PC, IS | PC, IS | PC |
+| 10(5) and (6) | Pressure resistance | D, PC | D, PC | D, PC |
+| 11 | Fatigue resistance | D, PC | D, PC |  |
+| 12 | Corrosion resistance | D, PC, IS | D, PC, IS | D, PC, IS |
+| 13 | Tank impact resistance | D, PC | D, PC |  |
+| 14 | Fittings impact resistance | D, PC | D, PC |  |
+| 15(1) and (2) | Emergency preparedness |  | D, PC, IS |  |
+| 16 | Transfer of liquids or gases | D, PC, IS | D, PC, IS |  |
+| 17 | Attachment of tank to chassis | D, PC | D, PC | D, PC |
+| 18 | Minimising risk of possible ignition |  | D, PC, IS | D, PC, IS |
+| 20 | Vehicle fuel tank requirements |  | D, PC, IS |  |
+| 21 | Stability and manoeuvrability |  | D, PC | D, PC |
+| 22 | Longitudinal surging |  | D, PC |  |
+| 23 | Rear end collision protection |  | D, PC, IS | D, PC, IS |
+| 24 | Rear run-under by small vehicles |  | D, PC, IS |  |
+| 28 | Fittings impact resistance |  |  | D, PC |
+| 29 | Rear run-under |  |  | D, PC, IS |
+| 35(3) | Tank compartment pressure test | PC | PC | PC |
 | D = design test certification |  |  |  |  |
 | IS = in-service test certification |  |  |  |  |
 | PC = pre-commissioning test certification |  |  |  |  |
@@ -768,9 +920,9 @@ Date of notification in *Gazette*: 4 March 2004.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Tank Wagons and Transportable Containers) Regulations 2004. The reprint incorporates all the amendments to the Regulations as at 23 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Tank Wagons and Transportable Containers) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -780,7 +932,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -808,5 +960,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/285-hazardous-substances-tank-wagons-and-transportable-containers-amendment.md) (SR 2012/285)
 
 Hazardous Substances (Tank Wagons and Transportable Containers) Amendment Regulations 2004 (SR 2004/256)
