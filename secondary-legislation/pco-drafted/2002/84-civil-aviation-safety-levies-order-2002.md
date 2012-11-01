@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Civil Aviation (Safety) Levies Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2009-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2009
+**Version as at:** 1 November 2012
 
 Silvia Cartwright, Governor-General
 
@@ -85,16 +85,16 @@ This order comes into force on 1 May 2002.
 
 **domestic sector** means the flight sector or leg within New Zealand that is between an aircraft’s take-off and its next landing (other than an in-flight emergency)
 
-**international operator**—
+**international operator** means a person who—
 
-- (a) means a person who—
-  - (i) is the holder of an aviation document issued under the Act; and
-  - (ii) operates an aircraft in respect of journeys—
-    - (A) beginning in New Zealand and ending outside New Zealand; or
-    - (B) beginning outside New Zealand and ending in New Zealand; or
-    - (C) beginning and ending outside New Zealand with an intermediate stop in New Zealand; or
-    - (D) beginning and ending in New Zealand with an intermediate stop outside New Zealand; and
-- (b) includes any person who as owner or hirer is making use of the aircraft described in paragraph (a), either personally or through servants or agents, in respect of those operations
+- (a) is the holder of an aviation document issued under the Act; and
+- (b) operates an aircraft in respect of journeys—
+  - (i) beginning in New Zealand and ending outside New Zealand; or
+  - (ii) beginning outside New Zealand and ending in New Zealand; or
+  - (iii) beginning and ending outside New Zealand with an intermediate stop in New Zealand; or
+  - (iv) beginning and ending in New Zealand with an intermediate stop outside New Zealand
+
+**maximum certificated take-off weight**, in relation to an aircraft, means the weight specified as the maximum take-off weight of the aircraft in a flight manual or airworthiness certificate relating to the aircraft
 
 **MCTOW** means maximum certificated take-off weight
 
@@ -110,7 +110,8 @@ This order comes into force on 1 May 2002.
 <details><summary>Amendment history</summary>
 
 - Clause 3(1) **domestic passenger levy**: amended, on 4 December 2009, by [clause 4](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504719) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
-- Clause 3(1) **international operator**: inserted, on 1 October 2005, by [clause 3](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333467) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
+- Clause 3(1) **international operator**: replaced, on 1 November 2012, by [clause 4(1)](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765807) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+- Clause 3(1) **maximum certificated take-off weight**: inserted, on 1 November 2012, by [clause 4(2)](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765807) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
 
 </details>
 
@@ -127,9 +128,15 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 
 #### 5 Domestic air passenger operators must pay domestic passenger levy
 
-(1) A domestic air passenger operator must pay to the Authority a levy calculated at the rate of $2 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
+(1) A domestic air passenger operator must pay to the Authority a levy calculated at the rate of $1.97 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
 
-(2) Despite subclause (1), if the number of passengers actually carried by an domestic air passenger operator in the immediately preceding 12-month period of operation is smaller than 15 000, then, as at the commencement of the next 12-month period, the operator must be regarded as an aviation operator for the purposes of [clause 10](#DLM119522) and is liable to pay the participation levy instead of the domestic passenger levy.
+(2) Despite subclause (1), if the number of passengers actually carried by a domestic air passenger operator in the immediately preceding 12-month period of operation is smaller than 15 000, then, as at the commencement of the next 12-month period, the operator must be regarded as an aviation operator for the purposes of [clause 10](#DLM119522) and is liable to pay the participation levy instead of the domestic passenger levy.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1): amended, on 1 November 2012, by [clause 5](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765813) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+
+</details>
 
 <a id="DLM2620501"></a>
 
@@ -144,13 +151,14 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
   - (i) has carried more than 20 000 passengers in the previous 12 months; or
   - (ii) if the operator is a new operator, intends to carry more than 20 000 passengers in the next 12 months.
 
-(2) The operator must pay to the Authority a levy calculated at the rate of $1.66 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
+(2) The operator must pay to the Authority a levy calculated at the rate of $1.78 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
 
 (3) To avoid doubt, an operator who is liable to pay a levy under this clause is not required to pay a levy under [clause 5](#DLM119512).
 
 <details><summary>Amendment history</summary>
 
 - Clause 5A: inserted, on 4 December 2009, by [clause 5](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504721) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+- Clause 5A(2): amended, on 1 November 2012, by [clause 6](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765814) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
 
 </details>
 
@@ -160,7 +168,7 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 
 (1) In estimating the total number of passengers an operator intends to carry in any 12-month period, only those passengers who are to be carried on a regular air transport passenger service that is operating in accordance with Part 121 or Part 125 or Part 129 may be counted.
 
-(2) In calculating the total number of passengers for the purposes of [regulation 5(2)](#DLM119512), [5A(2)](#DLM2620501), or [regulation 10(2)](#DLM119522), only those passengers who are carried on a regular air transport passenger service that is operating in accordance with Part 121 or Part 125 or Part 129 may be counted.
+(2) In calculating the total number of passengers for the purposes of [clause 5(2)](#DLM119512), [5A(2)](#DLM2620501), or [10(2)](#DLM119522), only those passengers who are carried on a regular air transport passenger service that is operating in accordance with Part 121 or Part 125 or Part 129 may be counted.
 
 <details><summary>Amendment history</summary>
 
@@ -216,7 +224,7 @@ For each regular air transport passenger service flight, a domestic passenger le
 
 #### 9 International operators must pay departing international passenger levy
 
-(1) An international operator must pay to the Authority a levy calculated at the rate of $1 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
+(1) An international operator must pay to the Authority a levy calculated at the rate of $1.50 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
 
 (2) The levy imposed by subclause (1) is not payable for—
 
@@ -249,6 +257,7 @@ For each regular air transport passenger service flight, a domestic passenger le
 
 - Clause 9 heading: amended, on 1 October 2005, by [clause 4(1)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 - Clause 9(1): substituted, on 1 October 2005, by [clause 4(2)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
+- Clause 9(1): amended, on 1 November 2012, by [clause 7](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765815) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
 - Clause 9(2)(e)(i): amended, on 1 October 2005, by [clause 4(4)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 - Clause 9(3): amended, on 1 October 2005, by [clause 4(3)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 - Clause 9(4): amended, on 1 October 2005, by [clause 4(3)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
@@ -274,10 +283,35 @@ For each regular air transport passenger service flight, a domestic passenger le
 
 (2) Despite subclause (1), if the number of passengers actually carried by an aviation operator in any 12-month period is larger than 20 000, then, as at the commencement of the next 12-month period, the operator must be regarded as a domestic air passenger operator for the purposes of [clause 5](#DLM119512) and is liable to pay the domestic passenger levy instead of the participation levy.
 
+(3) The annual participation levy is payable by an aviation operator in advance on 1 July every year in respect of the financial year beginning on 1 July and ending on 30 June the following year, unless the aviation operator becomes liable to pay an annual participation levy after 1 July in a financial year.
+
+(4) If an aviation operator becomes liable to pay an annual participation levy after 1 July in a financial year, a pro-rated levy is payable—
+
+- (a) in respect of the financial year; and
+- (b) within 30 days after the date on which the aviation operator becomes liable to pay an annual participation levy.
+
+(5) The pro-rated levy must be determined in accordance with the following formula:
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| a | × | b | = | c |
+|  | 12 |  |  |  |
+
+where—
+
+*a* is the annual participation levy
+
+*b* is the number of whole months between the date on which the aviation operator becomes liable to pay an annual participation levy and the next occurrence of 1 July
+
+*c* is the amount payable within 30 days after the date on which the aviation operator becomes liable to pay an annual participation levy.
+
 <details><summary>Amendment history</summary>
 
 - Clause 10(1): amended, on 4 December 2009, by [clause 8(1)](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504726) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
 - Clause 10(1A): inserted, on 4 December 2009, by [clause 8(2)](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504726) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+- Clause 10(3): inserted, on 1 November 2012, by [clause 8](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765816) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+- Clause 10(4): inserted, on 1 November 2012, by [clause 8](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765816) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+- Clause 10(5): inserted, on 1 November 2012, by [clause 8](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765816) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
 
 </details>
 
@@ -318,18 +352,20 @@ The Civil Aviation (Safety) Levies Order 1995 (SR 1995/114) is revoked.
 
 [cl 10(1)](#DLM119522)
 
-| **Category (MCTOW)** |  | **Annual levy per aircraft**<br>**($)** |
-| --- | --- | --- |
-| Heavy (exceeding 100 000 kg) |  | 10,000 |
-| Medium heavy (exceeding 13 600 kg but not exceeding 100 000 kg) |  | 2,400 |
-| Medium (exceeding 5 700 kg but not exceeding 13 600 kg) |  | 1,000 |
-| Medium light (exceeding 2 730 kg but not exceeding 5 700 kg) |  | 400 |
-| Light (exceeding 1 000 kg but not exceeding 2 730 kg) for— |  |  |
-|  | air transport/aerial work, where the aviation operation holds an air service certificate or an aerial work certificate | 150 |
-|  | private, where the aviation operator does not hold an air service certificate or an aerial work certificate | 85 |
-| Very light (not exceeding 1 000 kg) for— |  |  |
-|  | air transport/aerial work, where the aviation operation holds an air service certificate or an aerial work certificate | 150 |
-|  | private, where the aviation operator does not hold an air service certificate or an aerial work certificate | 60 |
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 November 2012, by [clause 9](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765819) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+
+</details>
+
+| **Category (MCTOW)** | **Annual levy per aircraft**<br>**($)** |
+| --- | --- |
+| Heavy (exceeding 100 000 kg) | 11,900 |
+| Medium heavy (exceeding 13 600 kg but not exceeding 100 000 kg) | 2,900 |
+| Medium (exceeding 5 700 kg but not exceeding 13 600 kg) | 1,200 |
+| Medium light (exceeding 2 730 kg but not exceeding 5 700 kg) | 480 |
+| Light (exceeding 1 000 kg but not exceeding 2 730 kg) | 100 |
+| Very light (not exceeding 1 000 kg) | 70 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -337,13 +373,85 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 28 March 2002.
 
+**Civil Aviation (Safety) Levies Amendment Order 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 1st day of October 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 42A of the Civil Aviation Act 1990, His Excellency the Governor-General makes the following order, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the Minister of Transport made—
+  - (i) at the request and with the concurrence of the Civil Aviation Authority; and
+  - (ii) after being satisfied about the matters specified in subsection (3) of that section.
+
+**Order**
+
+<a id="DLM4856576"></a>
+
+#### 1 Title
+
+This order is the [Civil Aviation (Safety) Levies Amendment Order 2012](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765800).
+
+<a id="DLM4856577"></a>
+
+#### 2 Commencement
+
+This order comes into force on 1 November 2012.
+
+<a id="DLM4856578"></a>
+
+#### 3 Principal order
+
+This order amends the Civil Aviation (Safety) Levies Order 2002 (the **principal order**).
+
+<a id="DLM4856582"></a>
+
+#### 10 Transitional provision
+
+(1) Despite clause 8, an annual participation levy determined in accordance with this clause is payable by every aviation operator that—
+
+- (a) was liable to pay an annual participation levy on 1 July 2012; or
+- (b) became liable to pay an annual participation levy after 1 July 2012 and before 1 November 2012.
+
+(2) The levy is payable—
+
+- (a) in respect of the financial year ending on 30 June 2013; and
+- (b) on or before 30 November 2012.
+
+(3) The levy must be determined in accordance with the following formula:
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | (a × b) |  | + | (c × 8) | = | d |
+| 12 |  | 12 |  |  |  |  |
+
+where—
+
+*a* is the annual participation levy that applied prior to the commencement of this order
+
+*b* is the number of whole months between the date on which the aviation operator becomes liable to pay an annual participation levy and 31 October 2012
+
+*c* is the annual participation levy that applies from the commencement of this order
+
+*d* is the levy payable on or before 30 November 2012.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 4 October 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Safety) Levies Order 2002. The reprint incorporates all the amendments to the order as at 4 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Safety) Levies Order 2002. The reprint incorporates all the amendments to the order as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -353,7 +461,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -381,6 +489,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation (Safety) Levies Amendment Order 2012](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765800) (SR 2012/306)
 
 [Civil Aviation (Safety) Levies Amendment Order 2009](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504712) (SR 2009/341)
 
