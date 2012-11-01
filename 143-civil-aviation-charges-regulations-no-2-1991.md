@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 1 November 2012
 
 Catherine A Tizard, Governor-General
 
@@ -48,7 +48,7 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **the Act** means the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
-**air operator certificate** means a certificate issued by the Director under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) that authorises the holder to carry passengers or goods by air for hire or reward
+**air operator certificate** means an airline air operator certificate or a general aviation air operator certificate
 
 **Airport Authority**, in relation to an aerodrome, means the Crown or any body, authority, organisation, or person for the time being responsible for the management and maintenance of the aerodrome; but does not include a company formed and registered under [section 4](../../../act/public/1987/195-auckland-airport-act-1987.md#DLM125617) of the Auckland Airport Act 1987 or [section 4](../../../act/public/1990/56-wellington-airport-act-1990.md#DLM212331) of the Wellington Airport Act 1990, or an airport company established under the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823)
 
@@ -60,41 +60,35 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **Director** means the Director of Civil Aviation
 
-**domestic operator** means a person carrying on in New Zealand 1 or more of the following flight operations, and includes any person who as owner or hirer is making use of an aircraft, either personally or through servants or agents, for 1 or more of the following flight operations:
+**domestic operator** means an operator carrying on in New Zealand 1 or more of the following flight operations:
 
-- (a) air transport operations, being operations, other than those referred to in any of paragraphs (b) to (e), in which aircraft are used for the carriage of passengers or goods for hire or reward, comprising—
-  - (i) scheduled air services—in which the operations are conducted to fixed schedules, to and from specified terminals in New Zealand over specified routes with or without intermediate stopping places between terminals; and
-  - (ii) non-scheduled air services—in which the operations are not conducted to fixed schedules to and from specified terminals in New Zealand; including operations in which the aircraft used leaves from and returns to the same aerodrome without an intermediate stop:
-- (b) aerial work operations:
-- (c) flight training operations:
-- (d) special operations:
-- (e) private operations
+- (a) air transport operations between aerodromes in New Zealand, and air transport operations that leave from and return to the same aerodrome in New Zealand without an intermediate stop:
+- (b) commercial transport operations:
+- (c) flight training operations
 
 **domestic sector** means the flight sector or leg within New Zealand that is between an aircraft’s take-off and its next landing (other than an in-flight emergency)
 
-**goods** includes freight, baggage, and mails
-
-**grant**, in relation to any document or approval, includes the issue of that document or approval; and **issue**, in relation to any document or approval, includes the grant of that document or approval
-
 **gross operating revenue** means the actual amount paid or payable to the operator in respect of flight operations carried on by the operator without taking into account any costs or expenses incurred by the operator in respect of the operations; but does not include any payments received from pilots (whether student pilots or otherwise) undergoing flight training
 
-**gross weight** or **MCTOW**, in relation to an aircraft, means the maximum take-off weight of the aircraft as specified in the airworthiness certificate in respect of the aircraft and its associated flight manual
-
-**hirer**, in relation to an aircraft, includes any person, other than the owner, lawfully entitled to possession of the aircraft
-
-**international operator** means a person operating an aircraft in respect of journeys beginning in New Zealand and ending outside New Zealand, or beginning outside New Zealand and ending in New Zealand, or beginning and ending outside New Zealand with an intermediate stop in New Zealand, or beginning and ending in New Zealand with an intermediate stop outside New Zealand; and includes any person who as owner or hirer is making use of the aircraft, either personally or through servants or agents, in respect of such operations
+**international operator** means a person operating an aircraft in respect of journeys beginning in New Zealand and ending outside New Zealand, or beginning outside New Zealand and ending in New Zealand, or beginning and ending outside New Zealand with an intermediate stop in New Zealand, or beginning and ending in New Zealand with an intermediate stop outside New Zealand
 
 **joint-venture airport** means an airport operated by the Crown and 1 or more local authorities in partnership; but does not include Auckland International Airport, Wellington International Airport, or an airport operated by an airport company established under the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823)
 
-**Minister** means the Minister of Transport
+**maximum certificated take-off weight**, in relation to an aircraft, means the weight specified as the maximum take-off weight of the aircraft in a flight manual or airworthiness certificate relating to the aircraft
 
-**Ministry** means the Ministry of Transport
+**MCTOW** means maximum certificated take-off weight
 
-**monitoring** includes any form of audit, inspection, checking monitoring, or investigation (other than an investigation in relation to an offence under the Act)
+**Minister** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
 
-**operator** means a domestic operator or an international operator, or both
+**Ministry** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
 
-**Secretary** means the Secretary for Transport.
+**monitoring** includes any form of audit, inspection, checking monitoring, or investigation (other than any investigation under [section 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act or an investigation in relation to an offence under the Act)
+
+**operator** means any person that flies or uses an aircraft, or causes or permits an aircraft to fly, be used, or be in any place, whether or not the person is present with the aircraft
+
+**Register** means the New Zealand Register of Aircraft established under [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
+
+**Secretary** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act.
 
 (2) In determining the gross operating revenue of any operator for the purposes of these regulations, the following provisions shall apply:
 
@@ -102,16 +96,31 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (b) where a single ticket, consignment note, or other document authorising the carriage of a passenger or goods is issued by an operator, the gross operating revenue of the operator in respect of any such carriage shall be determined in relation to the aerodrome of origin of that carriage and in respect of the complete journey referred to in the document and, in any such case, no account shall be taken of intermediate stops or of any change of aircraft which may occur during the carriage from the aerodrome of origin to the aerodrome of destination and the airport charges shall be payable to the Airport Authority of the aerodrome of origin of carriage:
 - (c) where no document referred to in paragraph (b) is issued by the operator in respect of the carriage of a passenger or goods, the gross operating revenue of the operator in respect of any such carriage shall be determined in relation to the aerodrome of origin of that carriage in accordance with the contract made by the operator in respect of the carriage and in respect of the complete journey to which the contract relates and, in any such case, no account shall be taken of intermediate stops or of any change of aircraft which may occur during the carriage from the aerodrome of origin to the aerodrome of destination and the airport charges shall be payable to the Airport Authority of the aerodrome of origin of carriage.
 
-(3) Where any word or expression in any provision of these regulations is not defined in these regulations or in the Act but is defined or used in the Civil Aviation Regulations 1953 (SR 1953/108), that word or expression shall, unless the context otherwise requires, bear in that provision the meaning it has in those regulations.
+(3) Where any word or expression in any provision of these regulations is not defined in these regulations or in the Act but is defined or used in the rules made under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act, that word or expression shall, unless the context otherwise requires, bear in that provision the meaning it has in those rules.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(1) **air operator certificate**: inserted, on 1 April 2002, by [regulation 3](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113130) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
+- Regulation 2(1) **air operator certificate**: replaced, on 1 November 2012, by [regulation 4(1)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **Authority**: inserted, on 12 August 1992, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 - Regulation 2(1) **Director**: inserted, on 12 August 1992, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 2(1) **domestic operator**: replaced, on 1 November 2012, by [regulation 4(2)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **domestic sector**: inserted, on 1 April 2002, by [regulation 3](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113130) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
-- Regulation 2(1) **gross weight** or **MCTOW**: amended, on 11 July 1997, by [regulation 2](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233248) of the Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
+- Regulation 2(1) **goods**: revoked, on 1 November 2012, by [regulation 4(3)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **grant**: revoked, on 1 November 2012, by [regulation 4(3)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **gross weight** or **MCTOW**: revoked, on 1 November 2012, by [regulation 4(3)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **hirer**: revoked, on 1 November 2012, by [regulation 4(3)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **international operator**: amended, on 1 November 2012, by [regulation 4(4)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **maximum certificated take-off weight**: inserted, on 1 November 2012, by [regulation 4(5)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **MCTOW**: inserted, on 1 November 2012, by [regulation 4(5)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Minister**: replaced, on 1 November 2012, by [regulation 4(6)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Ministry**: replaced, on 1 November 2012, by [regulation 4(7)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **monitoring**: amended, on 1 November 2012, by [regulation 4(8)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **operator**: replaced, on 1 November 2012, by [regulation 4(9)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **public licensed aerodrome**: revoked, on 29 September 1994, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 2 (SR 1994/194).
+- Regulation 2(1) **Register**: inserted, on 1 November 2012, by [regulation 4(10)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Secretary**: replaced, on 1 November 2012, by [regulation 4(11)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(3): amended, on 1 November 2012, by [regulation 4(12)(a)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(3): amended, on 1 November 2012, by [regulation 4(12)(b)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
@@ -119,18 +128,18 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 3 Application
 
-(1) Except as otherwise provided in these regulations, these regulations apply in relation to civil aviation services and work provided or carried out by the Authority.
+(1) Except as otherwise provided in these regulations, these regulations apply in relation to the functions and duties performed, powers exercised, and services provided by the Authority.
 
 (2) Nothing in these regulations applies to—
 
 - (a) aircraft used for the purposes of the New Zealand Defence Force; or
-- (b) aircraft operated by the Crown and used for the purposes of the Authority; or
+- (b) *\[Revoked\]*
 - (c) aircraft used for the military, diplomatic, or ceremonial purposes of any Government.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1): amended, on 12 August 1992, by regulation 11(1) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
-- Regulation 3(2)(b): amended, on 12 August 1992, by regulation 11(1) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 3(1): amended, on 1 November 2012, by [regulation 5(1)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771241) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 3(2)(b): revoked, on 1 November 2012, by [regulation 5(2)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771241) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
@@ -144,52 +153,72 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 4 Fees and charges for personnel licensing
 
-Subject to these regulations, every person who makes an application in respect of any document or matter specified in [section A](#DLM148649) of the Schedule shall be liable to pay the appropriate fees and charges specified in that section.
+Subject to these regulations, every person who makes an application in respect of any document or matter specified in [Part 1](#DLM4868844) of the Schedule shall be liable to pay the appropriate fees and charges specified in that section.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: amended, on 1 November 2012, by [regulation 6](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771242) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
 
 <a id="DLM148384"></a>
 
 #### 5 Examination fees
 
-Where written and oral examinations are required for the issue of a licence or rating, separate fees shall be payable for each examination.
+<details><summary>Amendment history</summary>
+
+- Regulation 5: revoked, on 1 November 2012, by [regulation 7](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771243) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM148385"></a>
 
 #### 6 Priority licensing transaction surcharge
 
-The Authority may require the payment of the priority licensing transaction surcharge specified in Part 4 of [section A](#DLM148649) of the Schedule, in addition to the prescribed fee, if an examination, test, or licensing transaction is requested after a specified closing date or as a matter of urgency.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6: amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 6: revoked, on 1 November 2012, by [regulation 8](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771244) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148387"></a>
 
 #### 7 Flight tests unable to be completed
 
-Where a flight test is unable to be completed because of the weather, aircraft unserviceability, or any other factor beyond the control of the applicant, any money paid for the test shall be applied by the Secretary towards the re-scheduled test.
+Where a flight test is unable to be completed because of the weather, aircraft unserviceability, or any other factor beyond the control of the applicant, any money paid for the test shall be applied by the Authority towards the re-scheduled test.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 1 November 2012, by [regulation 9](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771245) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
 
 <a id="DLM148388"></a>
 
 #### 8 Refund of examination recount and review fees
 
-The Authority must refund the relevant fee paid by an examination candidate for a recount if the candidate achieves a pass standard as a result of the recount.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: substituted, on 20 April 2006, by [regulation 3](../2006/63-civil-aviation-charges-amendment-regulations-2006.md#DLM372682) of the Civil Aviation Charges Amendment Regulations 2006 (SR 2006/63).
+- Regulation 8: revoked, on 1 November 2012, by [regulation 10](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771246) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148391"></a>
 
 #### 9 Refund for withdrawal from test
 
-Where a candidate applies to sit or undergo a technical examination, practical test, or flight test, and subsequently withdraws from that examination or test, the Authority shall refund to him or her 80% of the relevant fee paid by the candidate if notification of withdrawal is received more than 7 days before the date of the examination or test.
+Where a candidate applies to sit or undergo a practical test or flight test and subsequently withdraws from that test, the Authority shall refund to him or her 80% of the relevant fee paid by the candidate if notification of withdrawal is received more than 7 days before the date of the test.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9: amended, on 1 November 2012, by [regulation 11(a)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771247) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 9: amended, on 1 November 2012, by [regulation 11(b)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771247) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 9: amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 
 </details>
@@ -200,9 +229,15 @@ Where a candidate applies to sit or undergo a technical examination, practical t
 
 #### 10 Aircraft fees and other charges
 
-(1) Subject to subclause (2), the relevant owner, operator, provider, applicant, or other person, as the case may be, shall be liable to pay the appropriate fees and charges specified in [sections B to I](#DLM148655) of the Schedule.
+(1) Subject to subclause (2), the relevant owner, operator, provider, applicant, or other person, as the case may be, shall be liable to pay the appropriate fees and charges specified in [Parts 2 to 9](#DLM4868846) of the Schedule.
 
 (2) Where there is a change in the ownership or registration of an aircraft, the appropriate fee or charge shall be payable by the person registered as the owner of the aircraft immediately before the change is effected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 1 November 2012, by [regulation 12](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771248) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
 
 ### Payment of fees and charges
 
@@ -215,12 +250,13 @@ Where a candidate applies to sit or undergo a technical examination, practical t
 - (a) in the case of an application fee, at the time of making the application; and
 - (b) in any other case, upon an invoice issued by or on behalf of the Authority and within the time specified in the invoice.
 
-(2) The Authority may approve other arrangements for the payment of charges by any operator under this Part.
+(2) The Authority may approve other arrangements for the payment of charges by any operator under this Part, including arrangements for payment in advance.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11(1): amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 - Regulation 11(1)(b): amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 11(2): amended, on 1 November 2012, by [regulation 13](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771249) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 11(2): amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 
 </details>
@@ -229,20 +265,13 @@ Where a candidate applies to sit or undergo a technical examination, practical t
 
 #### 12 Authority may decline to process application if prescribed fees and charges not paid
 
-Until the appropriate fees and charges prescribed or fixed by or under this Part have been paid, the Authority or the Director may decline to—
-
-- (a) do any act; or
-- (b) permit any act to be done; or
-- (c) receive any document,—
-
-in respect of which those fees and charges are payable.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12 heading: substituted, on 12 August 1992, by regulation 3 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
-- Regulation 12: amended, on 12 August 1992, by regulation 3 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 12: revoked, on 1 November 2012, by [regulation 14](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771250) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148600"></a>
 
@@ -433,11 +462,15 @@ Where, in relation to any matter for which a fee or charge is payable under thes
 - (a) the reasonable travel costs incurred by that employee or person; and
 - (b) a charge in respect of the travelling time of that employee or person, being an amount calculated—
   - (i) at the per person hour rate (if any) applicable under these regulations to the work in respect of which the travel is undertaken; or
-  - (ii) in any other case, at the rate of $124 per hour.
+  - (ii) in any other case,—
+    - (A) for the period from 1 November 2012 to 30 June 2013, at the rate of $208 per person hour:
+    - (B) for the period from 1 July 2013 to 30 June 2014, at the rate of $244 per person hour:
+    - (C) from 1 July 2014, at the rate of $284 per person hour.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21: amended, on 12 August 1992, by regulation 5 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 21(b)(ii): replaced, on 1 November 2012, by [regulation 15](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771251) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
@@ -445,7 +478,13 @@ Where, in relation to any matter for which a fee or charge is payable under thes
 
 #### 22 Services provided away from scheduled venues
 
-Where an examination or test is carried out away from a scheduled venue, the examiner’s travel costs shall be payable by the applicant in addition to any other fees and charges payable under these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 22: revoked, on 1 November 2012, by [regulation 16](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771252) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM148627"></a>
 
@@ -454,15 +493,22 @@ Where an examination or test is carried out away from a scheduled venue, the exa
 (1) Where the Authority provides advice or is consulted in relation to any licence, rating, certificate, approval, or monitoring, the person who requested the service shall, on receipt of an invoice from the Authority, be liable to pay—
 
 - (a) a charge calculated at the per person hour rate (if any) applicable to the grant of that document or approval, or to the carrying out of that monitoring; or
-- (b) in any other case, a charge calculated at the rate of $124 per person hour.
+- (b) in any other case,—
+  - (i) for the period from 1 November 2012 to 30 June 2013, a charge calculated at the rate of $208 per person hour:
+  - (ii) for the period from 1 July 2013 to 30 June 2014, a charge calculated at the rate of $244 per person hour:
+  - (iii) from 1 July 2014, a charge calculated at the rate of $284 per person hour.
 
-(2) Where aeronautical information is supplied by the Authority to any person, a reasonable charge for the supply of that information shall be payable in addition to any other fees and charges payable under these regulations.
+(1A) A charge payable under subclause (1) for advice or consultation in relation to a document, an approval, or monitoring is payable irrespective of whether the document or approval is granted or the monitoring is carried out.
+
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23(1): amended, on 12 August 1992, by regulation 11(1) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 - Regulation 23(1): amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
-- Regulation 23(2): amended, on 12 August 1992, by regulation 11(1) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 23(1)(b): replaced, on 1 November 2012, by [regulation 17(1)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771253) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 23(1A): inserted, on 1 November 2012, by [regulation 17(2)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771253) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 23(2): revoked, on 1 November 2012, by [regulation 17(3)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771253) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
@@ -500,12 +546,13 @@ Where the same person carries on business in New Zealand both as an internationa
 
 - (a) the fee or charge is payable by a non-commercial and non-profit organisation; or
 - (b) the fee or charge is payable by a person who is not generally involved in civil aviation; or
-- (c) the application in respect of which the fee or charge is payable has been declined.
+- (c) the application or matter in respect of which the fee or charge is payable has been declined.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26(1): amended, on 12 August 1992, by regulation 7 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 - Regulation 26(2): amended, on 12 August 1992, by regulation 7 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 26(2)(c): amended, on 1 November 2012, by [regulation 18](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771254) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
@@ -517,15 +564,28 @@ Where an applicant applies for more than 1 type of licence, rating, certificate,
 
 <a id="DLM148635"></a>
 
-#### 28 Minimum payments to be credited towards total fee or charge payable
+#### 28 Payments in advance to be credited towards total fee or charge payable
 
-Where, in relation to any fee or charge, these regulations require the payment in advance of any specified minimum amount, that payment shall be credited towards the total fee or charge payable.
+Where, in relation to any fee or charge payable under these regulations, any payment is made in advance, that payment shall be credited towards the total fee or charge payable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28 heading: replaced, on 1 November 2012, by [regulation 19(1)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771255) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 28: amended, on 1 November 2012, by [regulation 19(2)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771255) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
 
 <a id="DLM148636"></a>
 
 #### 29 Aggregation of small fees and charges
 
-Where different fees or charges of less than $50 are payable by any person under these regulations, those fees or charges may be invoiced as an aggregate amount instead of being invoiced separately.
+<details><summary>Amendment history</summary>
+
+- Regulation 29: revoked, on 1 November 2012, by [regulation 20](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771256) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM148637"></a>
 
@@ -537,28 +597,25 @@ Where any fee or charge has not been paid within the period prescribed or fixed 
 
 #### 31 Exemptions
 
-No fee shall be payable under these regulations for the issue or renewal of any licence, rating, certificate, or approval where the issue or renewal is lawfully made by a person who is not employed by the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 31: amended, on 12 August 1992, by regulation 8 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 31: revoked, on 1 November 2012, by [regulation 21](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771257) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148640"></a>
 
 #### 32 Transitional provisions
 
-The following provisions shall apply in relation to persons who became liable under the Civil Aviation Charges Regulations 1991 (SR 1991/25) to pay any annual variable charge in respect of any period ending after the commencement of these regulations:
-
-- (a) such charges shall be payable only in respect of any period ending with the close of the day before the commencement of these regulations:
-- (b) any amount of any annual variable charge specified in section C of the Schedule of the Civil Aviation Charges Regulations 1991, that has been paid under those regulations and relates to any period to which these regulations apply, shall be refunded by the Secretary.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 32(b): amended, on 12 August 1992, by regulation 9 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
+- Regulation 32: revoked, on 1 November 2012, by [regulation 21](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771257) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148643"></a>
 
@@ -580,545 +637,264 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 1995, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 3 (SR 1995/115).
+- Schedule: replaced, on 1 November 2012, by [regulation 23](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771259) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
-<a id="DLM148649"></a>
-
-### Section A Fees and charges for personnel licensing
-
-<details><summary>Amendment history</summary>
-
-- Schedule section A: substituted, on 11 July 1997, by [regulation 5(1)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) of the Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
-
-</details>
-
-| **Matters in respect of which fees are payable** | **Fee**<br> **($)** |
-| --- | --- |
-| *Training, examining, flight testing, and conducting organisation* |  |
-| Issue of certificate of approval | 133 per person hour |
-| A minimum fee of $133 is payable on application for issue of certificate of approval | 133 per person hour |
-| Renewal of, or amendment to, certificate of approval | 133 per person hour |
-| Monitoring of, or carrying out checks in relation to, certificate of approval holder | 133 per person hour |
-| Level 6 proficiency demonstration for proficient English speakers | 99 |
-| Review of level 6 proficiency demonstration for proficient English speakers | 52 |
-| Formal language evaluation for applicants whose native language is not English | 246 |
-| Review of formal language evaluation for applicants whose native language is not English | 79 |
-| *Air traffic service personnel licences and ratings (Part 65 of the Civil Aviation Rules)* |  |
-| Air traffic trainee licence | 50 |
-| Air traffic controller licence | 60 |
-| Flight service trainee licence | 50 |
-| Flight service operator licence | 60 |
-| Air traffic service instructor rating | 50 |
-| Air traffic service examiner rating | 50 |
-| *Aircraft maintenance personnel licences and ratings (Part 66 of the Civil Aviation Rules)* |  |
-| Aircraft maintenance engineer licence (includes issue plus one category) | 161 |
-| Aircraft maintenance engineer licence—additional category | 121 |
-| Aircraft maintenance engineer licence—rating | 121 |
-| Aircraft maintenance engineer licence—maintenance approval | 161 |
-| Aircraft maintenance engineer licence—certificate of inspection authorisation | 161 |
-| Exchange aircraft maintenance engineer licence (old type to lifetime equivalent) | 80 |
-| *Flight crew licensing (Part 61 of the Civil Aviation Rules)* |  |
-| Private pilot licence | 55 |
-| Recreational pilot licence | 55 |
-| Commercial pilot licence | 60 |
-| Airline transport pilot licence | 60 |
-| Cadet flight engineer licence | 50 |
-| Flight engineer licence | 60 |
-| Flight engineer instructor rating | 50 |
-| Flight engineer examiner rating | 50 |
-| Instrument rating | 50 |
-| Flight instructor rating—A category | 50 |
-| Flight instructor rating—B category | 50 |
-| Flight instructor rating—C category | 50 |
-| Flight instructor rating—D category | 50 |
-| Flight instructor rating—E category | 50 |
-| Flight examiner rating | 50 |
-| Validation of foreign pilot licence | 65 |
-| Replacement of licence, certificate, or rating | 50 |
-| Amendment to face of document | 50 |
-| *Flight testing* |  |
-| Airline transport pilot licence (aeroplane)—issue flight test | 1206 |
-| Airline transport pilot licence (helicopter)—issue flight test | 665 |
-| Flight instructor rating |  |
-| – A category—issue flight test | 1972 |
-| – A category—biennial check | 559 |
-| – B category—issue flight test | 1025 |
-| – B category—annual check | 559 |
-| – C category—issue flight test | 1025 |
-| – C category—annual check | 559 |
-| – D category—issue flight test | 559 |
-| – E category—issue flight test | 559 |
-| Commercial pilot licence—flight test | 559 |
-| Instrument rating |  |
-| – issue flight test | 559 |
-| – annual flight test | 559 |
-| Airline flight examiner rating—issue and renewal test | 133 per person hour |
-| General aviation flight examiner rating |  |
-| – issue | 133 per person hour |
-| – renewal | 487 |
-| Flight tests for which a fee is not otherwise prescribed | 133 per person hour |
-| *Examinations* |  |
-| Aircraft maintenance engineer licence |  |
-| – each written examination | 175 |
-| – each oral examination | 249 |
-| – each recount and review of a written examination | 100 |
-| Aircraft maintenance engineer rating |  |
-| – each written examination | 175 |
-| – each oral examination | 249 |
-| – each recount and review of a written examination | 100 |
-| Aircraft maintenance engineer maintenance approval |  |
-| – each written examination | 175 |
-| – each oral examination | 249 |
-| – each recount and review of a written examination | 100 |
-| Private pilot licence |  |
-| – each technical examination | 49 |
-| – each examination recount and review | 40 |
-| Commercial pilot licence |  |
-| – each technical examination | 108 |
-| – each examination recount and review | 100 |
-| Airline transport pilot licence |  |
-| – each technical examination | 175 |
-| – each examination recount and review | 120 |
-| Flight engineer |  |
-| – each technical examination | 108 |
-| – each examination recount and review | 100 |
-| Instrument rating |  |
-| – each technical examination | 108 |
-| – each examination recount and review | 100 |
-| Chemical rating |  |
-| – each technical examination | 108 |
-| – each examination recount and review | 100 |
-| Basic turbine knowledge |  |
-| – each technical examination | 108 |
-| – each examination recount and review | 100 |
-| Any examination recount without review | 25 |
-| *Medical* |  |
-| **Routine medical assessments** |  |
-| Routine medical assessment—initial | 162 |
-| Routine medical assessment—subsequent | 81 |
-| **Special medical assessments** |  |
-| Special medical assessment—initial | 133 per person hour |
-| Special medical assessment—subsequent | 133 per person hour |
-| Special medical assessment—review | 133 per person hour |
-| **Aviation Medical Assessor and Designated Medical Examiner certification** |  |
-| Providing a Medical Manual issued by the Authority | 113 |
-| Designated Medical Examiner approval | 55 |
-| Aviation Medical Assessor approval | 169 |
-| Aviation Medical Assessor upgrade—Grade 2 to Grade 1 | 55 |
-| *Trans-Tasman Mutual Recognition Agreement* |  |
-| Registration of licensees recognised under the Agreement | 25 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule section A: amended, on 8 May 2008, by [regulation 4](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249007) of the Civil Aviation Charges Amendment Regulations 2008 (SR 2008/99).
-- Schedule section A: amended, on 20 April 2006, by [regulation 4](../2006/63-civil-aviation-charges-amendment-regulations-2006.md#DLM372684) of the Civil Aviation Charges Amendment Regulations 2006 (SR 2006/63).
-
-</details>
-
-<a id="DLM148655"></a>
-
-### Section B Aircraft related fees and charges
-
-<a id="DLM148656"></a>
-
-#### 1 Aircraft registration
-
-The fees payable in respect of the registration of aircraft shall be the following:
-
-|  | **$** |
-| --- | --- |
-| Initial registration | 171 |
-| Annual fee for maintenance of the Register | 36 |
-| Change of registration | 86 |
-| Change of ownership | 30 |
-| Allocation of a particular registration mark | 30 |
-| Reservation of a particular registration mark | 30 |
-
-<a id="DLM148658"></a>
-
-#### 2 Type certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, a type certificate issued under rules made under the Act.
-
-<a id="DLM148659"></a>
-
-#### 3 Type acceptance certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant of a type acceptance certificate issued under rules made under the Act, with a minimum charge of $266 payable in advance.
-
-<a id="DLM148660"></a>
-
-#### 4 Design certification of aircraft parts or equipment
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, a design certification of aircraft parts or equipment.
-
-<a id="DLM148661"></a>
-
-#### 5 Airworthiness certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant of an airworthiness certificate issued under rules made under the Act, with a minimum charge of $266 payable in advance.
-
-<a id="DLM148662"></a>
-
-#### 6 Renewal of or amendment to airworthiness certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the renewal of, or any amendment to, an airworthiness certificate issued under rules made under the Act.
-
-<a id="DLM148663"></a>
-
-#### 7 Approval of minimum equipment list
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, an approval of a minimum equipment list.
-
-<a id="DLM148664"></a>
-
-#### 8 Approval of aircraft modifications
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, an approval of aircraft modifications.
-
-<a id="DLM148665"></a>
-
-#### 9 Approval of flight manuals or amendments
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, an approval of a flight manual or any amendment to a flight manual.
-
-<a id="DLM148666"></a>
-
-#### 10 Approval of aircraft radio station
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, an approval of an aircraft radio station.
-
-<a id="DLM148667"></a>
-
-#### 11 Special flight permit
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, a special flight permit.
-
-<a id="DLM148668"></a>
-
-### Section C Air service charges
-
-<details><summary>Amendment history</summary>
-
-- Schedule section C: substituted, on 11 July 1997, by [regulation 5(2)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) of the Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
-
-</details>
-
-<a id="DLM148670"></a>
-
-#### 1 Grant of air operator certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant of an air operator certificate, with a minimum charge of $532 payable in advance.
-
-<a id="DLM148671"></a>
-
-#### 2 Renewal or amendment of air operator certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the renewal of, or any amendment to, an air operator certificate.
-
-<a id="DLM148672"></a>
-
-#### 3 Monitoring of holders of air operator certificate
-
-A charge of $133 per person hour is payable in respect of the monitoring of the holder of an air operator certificate.
-
-<a id="DLM148673"></a>
-
-#### 4 Assessment of manuals, etc
-
-A charge of $133 per person hour is payable in respect of the assessment of manuals, programmes, or approvals to ensure continued compliance with the conditions of an air operator certificate.
-
-<a id="DLM148674"></a>
-
-### Section D Aerodrome charges
-
-<a id="DLM148675"></a>
-
-#### 1 Aerodrome operating certificates
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, an aerodrome operating certificate issued under rules made under the Act.
-
-<a id="DLM148676"></a>
-
-#### 2 Monitoring of holders of aerodrome operating certificates
-
-A charge of $133 per person hour is payable in respect of the monitoring of an aerodrome operating certificate holder.
-
-<a id="DLM148677"></a>
-
-### Section E Other aviation related charges
-
-<a id="DLM148678"></a>
-
-#### 1 Grant of certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant of a certificate approving or authorising the construction, design, processing, or supply of aircraft or aircraft components, with a minimum charge of $266 payable in advance.
-
-<a id="DLM148679"></a>
-
-#### 2 Renewal or amendment of certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the renewal of, or any amendment to, a certificate approving or authorising the construction, design, processing, or supply of aircraft or aircraft components.
-
-<a id="DLM148680"></a>
-
-#### 3 Monitoring of approved organisations
-
-A charge of $133 per person hour is payable in respect of the monitoring of a firm or person approved or authorised in respect of the construction, design, processing, or supply of aircraft or aircraft components.
-
-<a id="DLM148681"></a>
-
-#### 4 Amendment of manuals, etc
-
-A charge of $133 per person hour is payable in respect of the assessment or approval of any amendment to a manual, programme, or approval to ensure the continued compliance with the conditions of a certificate of approval or authorisation held in respect of the construction, design, maintenance, processing, or supply of aircraft or aircraft components.
-
-<a id="DLM148682"></a>
-
-#### 5 Approval of simulators
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the issue or renewal of, or any amendment to, a certificate of approval or authorisation in respect of a simulator.
-
-<a id="DLM148683"></a>
-
-#### 6 Approval of training and checking organisations
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, an approval or authorisation in respect of a training and checking organisation.
-
-<a id="DLM148684"></a>
-
-#### 7 Monitoring of training and checking organisations
-
-A charge of $133 per person hour is payable in respect of the monitoring of an approved checking and training organisation.
-
-<a id="DLM148685"></a>
-
-#### 8 Grant of maintenance organisation certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, a maintenance organisation certificate issued under rules made under the Act.
-
-<a id="DLM148686"></a>
-
-#### 9 Monitoring of maintenance organisation
-
-A charge of $133 per person hour is payable in respect of the monitoring of the holder of a maintenance organisation certificate issued under rules made under the Act.
-
-<a id="DLM148687"></a>
-
-### Section F Air traffic services, navigation installation, and instrument flight procedure service and registration charges
-
-<details><summary>Amendment history</summary>
-
-- Schedule section F heading: substituted, on 23 October 2008, by [regulation 4(1)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
-
-</details>
-
-<a id="DLM148688"></a>
-
-#### 1 Telecommunication service certificate, air traffic service certificate, aeronautical information service certificate, and instrument flight procedure service certificate
-
-A charge of $133 per person hour is payable in respect of—
-
-- (a) the assessment of an application; or
-- (b) the grant or renewal of, or any amendment to, a telecommunication service certificate, an air traffic service certificate, an aeronautical information service certificate, or an instrument flight procedure service certificate.
-
-<details><summary>Amendment history</summary>
-
-- Schedule section F item 1: substituted, on 23 October 2008, by [regulation 4(2)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
-
-</details>
-
-<a id="DLM148690"></a>
-
-#### 2 Monitoring of providers of air traffic services, navigation installations, or instrument flight procedure services
-
-A charge of $133 per person hour is payable in respect of the monitoring of an air traffic services provider, an air navigation installation provider, or an instrument flight procedure service provider.
-
-<details><summary>Amendment history</summary>
-
-- Schedule section F item 2: substituted, on 23 October 2008, by [regulation 4(3)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
-
-</details>
-
-<a id="DLM148691"></a>
-
-#### 3 Assessment of radio frequencies
-
-A charge of $133 per person hour is payable in respect of the assessment of a radio frequency within those parts of the radio frequency spectrum specified in the following table:
-
-| **Spectrum**<br> **(MHz)** |  | **Allocation** |
-| --- | --- | --- |
-| 0.19 | 0.415 | Radio navigation (non-directional beacon) |
-| 1.6065 | 1.632 | Radio navigation (non directional beacon) |
-| 2.85 | 3.155 | Aeronautical mobile communications |
-| 3.4 | 3.5 | Aeronautical mobile communications |
-| 3.9 | 3.95 | Aeronautical fixed communications |
-| 4.65 | 4.75 | Aeronautical mobile communications |
-| 5.48 | 5.73 | Aeronautical mobile communications |
-| 6.525 | 6.765 | Aeronautical mobile communications |
-| 8.815 | 9.04 | Aeronautical mobile communications |
-| 10.005 | 10.1 | Aeronautical mobile communications |
-| 11.175 | 11.4 | Aeronautical mobile communications |
-| 13.2 | 13.36 | Aeronautical mobile communications |
-| 15.01 | 15.1 | Aeronautical mobile communications |
-| 17.9 | 18.03 | Aeronautical mobile communications |
-| 21.87 | 21.924 | Aeronautical fixed communications |
-| 21.924 | 22 | Aeronautical mobile communications |
-| 23.2 | 23.35 | Aeronautical fixed and mobile communications |
-| 74.8 | 75.2 | Radio navigation (Marker beacon) |
-| 108 | 118 | Radio navigation (ILS localizer, VOR) |
-| 118 | 137 | Aeronautical communications |
-| 328.6 | 335.4 | Radio navigation (ILS glidepath) |
-| 960 | 1 215 | Radio navigation (DME, SSR) |
-| 5 000 | 5 250 | Radio navigation (MLS) |
-
-<a id="DLM148692"></a>
-
-#### 4 Allocation of ICAO location indicators or ICAO aircraft operating agency designators
-
-A charge of $133 per person hour is payable in respect of the allocation of an ICAO location indicator or an ICAO aircraft operating agency designator.
-
-<a id="DLM148693"></a>
-
-#### 5 Instrument flight procedure registration
-
-A charge of $133 per person hour is payable in respect of the registration of instrument flight procedures.
-
-<details><summary>Amendment history</summary>
-
-- Schedule section F item 5: substituted, on 23 October 2008, by [regulation 4(4)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
-
-</details>
-
-<a id="DLM148695"></a>
-
-### Section G Aviation security
-
-<a id="DLM148696"></a>
-
-#### 1 Approvals
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, any approval in respect of—
-
-- (a) any provider of aviation security services:
-- (b) any aerodrome security programme or procedure:
-- (c) any other security programme or procedure that is required by or under the Act, or any person or organisation required to establish such a programme or procedure.
-
-<details><summary>Amendment history</summary>
-
-- Schedule section G item 1: substituted, on 11 July 1997, by [regulation 5(4)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) of the Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
-
-</details>
-
-<a id="DLM148698"></a>
-
-#### 2 Monitoring
-
-A charge of $133 per person hour is payable in respect of the monitoring of any programme, procedure, or person referred to in [clause 1](#DLM148696).
-
-<a id="DLM148699"></a>
-
-### Section H Meteorological service providers
-
-<a id="DLM148800"></a>
-
-#### 1 Grant of meteorological service certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, a certificate authorising the provision of meteorological services to civil aviation.
-
-<a id="DLM148801"></a>
-
-#### 2 Monitoring of meteorological service providers
-
-A charge of $133 per person hour is payable in respect of the monitoring of the holder of a meteorological certificate issued under rules made under the Act.
-
-<a id="DLM148802"></a>
-
-### Section I Miscellaneous
-
-<details><summary>Amendment history</summary>
-
-- Schedule section I: substituted, on 11 July 1997, by [regulation 5(5)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) of the Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
-
-</details>
-
-<a id="DLM148804"></a>
-
-#### 1 Certification and clearance of Aeronautical Information Publication material
-
-A charge of $133 per person hour is payable for the certification and clearance, or other processing, of material to be published in the Aeronautical Information Publication.
-
-<a id="DLM148805"></a>
-
-#### 2 Other aviation publications
-
-A charge of $133 per person hour is payable in respect of the production of, or amendment to, any aviation publication other than the Aeronautical Information Publication.
-
-<a id="DLM148806"></a>
-
-#### 3 Exemptions
-
-A charge of $133 per person hour is payable in respect of an investigation carried out for the purpose of assessing an application for an exemption from any rules made under the Act.
-
-<a id="DLM148807"></a>
-
-#### 4 Aerodrome determinations
-
-A charge of $133 per person hour is payable in respect of an investigation carried out for the purpose of assessing an application for a determination in respect of the construction, alteration, activation, or deactivation of an aerodrome.
-
-<a id="DLM148808"></a>
-
-#### 5 Compliance advice
-
-A charge of $133 per person hour is payable in respect of an investigation carried out for the purpose of assessing an application for acceptance of a means of compliance (other than a means of compliance considered to be acceptable in the relevant advisory information) with any rules made under the Act.
-
-<a id="DLM148809"></a>
-
-#### 6 Examination approvals
-
-A charge of $133 per person hour is payable in respect of an investigation carried out for the purpose of assessing an application for approval of any written examinations or their equivalents.
-
-<a id="DLM148810"></a>
-
-#### 7 Aeronautical study or safety review
-
-A charge of $133 per person hour is payable in respect of any aeronautical study or safety review conducted for the purposes of rules made under the Act.
-
-<a id="DLM148811"></a>
-
-#### 8 Construction or alteration of structure, or other activity, that could constitute hazard
-
-A charge of $133 per person hour is payable in respect of any aeronautical study conducted to determine whether or not the proposed construction or alteration of a structure, or any other proposed activity, could constitute a hazard in navigable airspace.
-
-<a id="DLM148812"></a>
-
-#### 9 Safety and security inspections and monitoring
-
-A charge of $133 per person hour is payable in respect of any inspections or monitoring carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act, for which a specific charge is not otherwise prescribed.
-
-<a id="DLM148813"></a>
-
-#### 10 Approval or investigations for which specified charge is not otherwise prescribed
-
-Where, for any purpose under the Act or any rules made under the Act, any employee of the Authority carries out—
-
-- (a) the assessment of an application in respect of the grant or renewal of, or any amendment to, any approval; or
-- (b) any monitoring,—
-
-a charge of $133 per person hour is payable in respect of that work if a fee or charge is not prescribed or fixed in respect of that work by or under any other provision of these regulations.
+<a id="DLM4868842"></a>
+
+### Definition
+
+- (1) In this schedule, **standard rate** means,—
+  - (a) for the period from 1 November 2012 to 30 June 2013, $208 per person hour:
+  - (b) for the period from 1 July 2013 to 30 June 2014, $244 per person hour:
+  - (c) from 1 July 2014, $284 per person hour.
+
+<a id="DLM4868844"></a>
+
+### Part 1 Fees for personnel licensing
+
+- (2) The following fees are payable in respect of personnel licensing:
+
+  |  | **($)** |
+  | --- | --- |
+  | *Training, examining, flight testing, and conducting organisation* |  |
+  | Issue of certificate of approval | Standard rate |
+  | A minimum fee equal to 1 hour at the standard rate is payable on application for issue of certificate of approval |  |
+  | Renewal of, or amendment to, certificate of approval | Standard rate |
+  | Monitoring of, or carrying out checks in relation to, certificate of approval holder | Standard rate |
+  | *Air traffic service personnel licences and ratings (Part 65 of Civil Aviation Rules)* |  |
+  | Air traffic trainee licence | 197 |
+  | Air traffic controller licence | 197 |
+  | Flight service trainee licence | 197 |
+  | Flight service operator licence | 197 |
+  | Air traffic service instructor rating | 131 |
+  | Air traffic service examiner rating | 131 |
+  | *Aircraft maintenance personnel licences and ratings (Part 66 of Civil Aviation Rules)* |  |
+  | Aircraft maintenance engineer licence (includes issue plus 1 category) | 299 |
+  | Aircraft maintenance engineer licence—additional category | 200 |
+  | Aircraft maintenance engineer licence—rating | 200 |
+  | Aircraft maintenance engineer licence—maintenance approval | 266 |
+  | Aircraft maintenance engineer licence—certificate of inspection authorisation | 266 |
+  | Exchange aircraft maintenance engineer licence (old type to lifetime equivalent) | 197 |
+  | *Flight crew licensing (Part 61 of Civil Aviation Rules)* |  |
+  | Recreational pilot licence | 230 |
+  | Private pilot licence | 230 |
+  | Commercial pilot licence | 230 |
+  | Airline transport pilot licence | 230 |
+  | Instrument rating | 131 |
+  | Flight instructor rating—A category | 131 |
+  | Flight instructor rating—B category | 131 |
+  | Flight instructor rating—C category | 131 |
+  | Flight instructor rating—D category | 131 |
+  | Flight instructor rating—E category | 131 |
+  | Flight examiner rating | 197 |
+  | Validation of foreign pilot licence | 197 |
+  | Replacement of licence, certificate, or rating | 99 |
+  | Amendment to face of document | 131 |
+  | *Flight testing* |  |
+  | Airline transport pilot licence (aeroplane)—issue flight test | 2,759 |
+  | Airline transport pilot licence (helicopter)—issue flight test | 2,759 |
+  | Airline flight examiner rating—issue and renewal test | Standard rate |
+  | General aviation flight examiner rating |  |
+  | – issue | Standard rate |
+  | – renewal | 1,379 |
+  | Flight tests for which a fee is not otherwise prescribed | Standard rate |
+  | *Medical* |  |
+  | Medical certificate application | 313 |
+  | *Trans-Tasman Mutual Recognition Agreement* |  |
+  | Registration of licensees recognised under the Trans-Tasman Mutual Recognition Agreement | 197 |
+
+<a id="DLM4868846"></a>
+
+### Part 2 Aircraft-related fees and charges
+
+- (3) The following fees are payable in respect of the registration of aircraft:
+
+  |  | **($)** |
+  | --- | --- |
+  | Initial registration | 296 |
+  | Annual fee for maintenance of the Register | 99 |
+  | Change of registration | 394 |
+  | Change of ownership | 263 |
+  | Allocation of a particular registration mark | 197 |
+  | Reservation of a particular registration mark | 197 |
+  | Registration of irrevocable deregistration and export request authorisation (“Cape Town registration”) | 279 |
+  | Foreign owner deregistration | 440 |
+
+- (4) Subject to clause 5, the annual fee for maintenance of the Register is payable in advance on 1 July in respect of the financial year beginning 1 July in one year and ending on 30 June the following year.
+- (5) No annual fee for maintenance of the Register is payable in respect of the financial year ending on 30 June in which the initial registration fee is payable.
+- (6) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for the grant or renewal of, or any amendment to, a type certificate issued under rules made under the Act:
+  - (b) the assessment of an application for the grant of a type acceptance certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), with a minimum charge equal to 2 hours at the standard rate payable in advance:
+  - (c) the assessment of an application for the grant or renewal of, or any amendment to, a design certification of aircraft parts or equipment:
+  - (d) the assessment of an application for the grant of an airworthiness certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), with a minimum charge equal to 2 hours at the standard rate payable in advance:
+  - (e) the assessment of an application for the renewal of, or any amendment to, an airworthiness certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (f) the assessment of an application for the grant or renewal of, or any amendment to, an approval of a minimum equipment list:
+  - (g) the assessment of an application for the grant or renewal of, or any amendment to, an approval of aircraft modifications:
+  - (h) the assessment of an application for the grant or renewal of, or any amendment to, an approval of a flight manual or any amendment to a flight manual:
+  - (i) the assessment of an application for the grant or renewal of, or any amendment to, an approval of an aircraft radio station:
+  - (j) the assessment of an application for the grant or renewal of, or any amendment to, a special flight permit.
+
+<a id="DLM4868848"></a>
+
+### Part 3 Air service charges
+
+- (7) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for the grant of an air operator certificate, with a minimum charge equal to 4 hours at the standard rate payable in advance:
+  - (b) the assessment of an application for the renewal of, or any amendment to, an air operator certificate:
+  - (c) the monitoring of the holder of an air operator certificate:
+  - (d) the assessment of manuals, programmes, or approvals to ensure continued compliance with the conditions of an air operator certificate.
+
+<a id="DLM4868849"></a>
+
+### Part 4 Aerodrome charges
+
+- (8) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for the grant or renewal of, or any amendment to, an aerodrome operating certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (b) the monitoring of an aerodrome-operating certificate holder.
+
+<a id="DLM4868850"></a>
+
+### Part 5 Other aviation-related charges
+
+- (9) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for the grant of a certificate approving or authorising the construction, design, processing, or supply of aircraft or aircraft components, with a minimum charge equal to 2 hours at the standard rate payable in advance:
+  - (b) the assessment of an application for the renewal of, or any amendment to, a certificate approving or authorising the construction, design, processing, or supply of aircraft or aircraft components:
+  - (c) the monitoring of a firm or person approved or authorised in respect of the construction, design, processing, or supply of aircraft or aircraft components:
+  - (d) the assessment or approval of any amendment to a manual, programme, or approval to ensure the continued compliance with the conditions of a certificate of approval or authorisation held in respect of the construction, design, maintenance, processing, or supply of aircraft or aircraft components:
+  - (e) the issue or renewal of, or any amendment to, a certificate of approval or authorisation in respect of a simulator:
+  - (f) the grant or renewal of, or any amendment to, an approval or authorisation in respect of a training and checking organisation:
+  - (g) the monitoring of an approved training and checking organisation:
+  - (h) the assessment of an application for the grant or renewal of, or any amendment to, a maintenance organisation certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (i) the monitoring of the holder of a maintenance organisation certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+
+<a id="DLM4868851"></a>
+
+### Part 6 Air traffic services, navigation installation, and instrument flight procedure service and registration charges
+
+- (10) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for, or the grant or renewal of, or any amendment to, a telecommunication service certificate, an air traffic service certificate, an aeronautical information service certificate, or an instrument flight procedure service certificate:
+  - (b) the monitoring of an air traffic services provider, an air navigation installation provider, or an instrument flight procedure service provider:
+  - (c) the allocation of an ICAO location indicator or an ICAO aircraft operating agency designator:
+  - (d) the registration of instrument flight procedures:
+  - (e) the assessment of a radio frequency within those parts of the radio frequency spectrum specified in the following table:
+
+    | **Spectrum (MHz)** | **Allocation** |
+    | --- | --- |
+    | 0.19–0.415 | Radio navigation (non-directional beacon) |
+    | 1.6065–1.632 | Radio navigation (non-directional beacon) |
+    | 2.85–3.155 | Aeronautical mobile communications |
+    | 3.4–3.5 | Aeronautical mobile communications |
+    | 3.9–3.95 | Aeronautical fixed communications |
+    | 4.65–4.75 | Aeronautical mobile communications |
+    | 5.48–5.73 | Aeronautical mobile communications |
+    | 6.525–6.765 | Aeronautical mobile communications |
+    | 8.815–9.04 | Aeronautical mobile communications |
+    | 10.005–10.1 | Aeronautical mobile communications |
+    | 11.175–11.4 | Aeronautical mobile communications |
+    | 13.2–13.36 | Aeronautical mobile communications |
+    | 15.01–15.1 | Aeronautical mobile communications |
+    | 17.9–18.03 | Aeronautical mobile communications |
+    | 21.87–21.924 | Aeronautical fixed communications |
+    | 21.924–22 | Aeronautical mobile communications |
+    | 23.2–23.35 | Aeronautical fixed and mobile communications |
+    | 74.8–75.2 | Radio navigation (marker beacon) |
+    | 108–118 | Radio navigation (ILS localizer, VOR) |
+    | 118–137 | Aeronautical communications |
+    | 328.6–335.4 | Radio navigation (ILS glidepath) |
+    | 960–1 215 | Radio navigation (DME, SSR) |
+    | 5 000–5 250 | Radio navigation (MLS) |
+
+<a id="DLM4868853"></a>
+
+### Part 7 Aviation security
+
+- (11) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for the grant or renewal of, or any amendment to, any approval in respect of—
+    - (i) any provider of aviation security services:
+    - (ii) any aerodrome security programme or procedure:
+    - (iii) any other security programme or procedure that is required by or under the Act, or any person or organisation required to establish such a programme or procedure:
+  - (b) the monitoring of any programme, procedure, or person referred to in paragraph (a).
+
+<a id="DLM4868854"></a>
+
+### Part 8 Meteorological service providers
+
+- (12) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the assessment of an application for the grant or renewal of, or any amendment to, a certificate authorising the provision of meteorological services to civil aviation:
+  - (b) the monitoring of the holder of a meteorological certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+
+<a id="DLM4868855"></a>
+
+### Part 9 Miscellaneous
+
+- (13) A charge, at the standard rate, is payable in respect of the following:
+  - (a) the certification and clearance, or other processing, of material to be published in the Aeronautical Information Publication:
+  - (b) the production of, or amendment to, any aviation publication other than the Aeronautical Information Publication New Zealand:
+  - (c) any investigation carried out for the purpose of assessing an application for an exemption from any rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (d) any investigation carried out for the purpose of assessing an application for a determination in respect of the construction, alteration, activation, or deactivation of an aerodrome:
+  - (e) any investigation carried out for the purpose of assessing an application for acceptance of a means of compliance (other than a means of compliance considered to be acceptable in the relevant advisory information) with any rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (f) any investigation carried out for the purpose of assessing an application for approval of any written examinations or their equivalents:
+  - (g) any aeronautical study or safety review conducted for the purposes of rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (h) any aeronautical study conducted to determine whether the proposed construction or alteration of a structure, or any other proposed activity, could constitute a hazard in navigable airspace.
+  - (i) any inspections or monitoring carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act for which a specific charge is not otherwise prescribed:
+  - (j) any assessment of an application in respect of the grant or renewal of, or any amendment to, any approval, or any monitoring, for any purpose under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or any rules made under the Act, that is carried out by any employee of the Authority and for which a fee or charge is not otherwise prescribed or fixed.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in *Gazette*: 1 August 1991.
+Date of notification in Gazette: 1 August 1991.
+
+**Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 1st day of October 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 38 and 100 of the Civil Aviation Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4868858"></a>
+
+#### 1 Title
+
+These regulations are the [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200).
+
+<a id="DLM4868859"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 November 2012.
+
+<a id="DLM4868865"></a>
+
+#### 22 Transitional fee for maintenance of Register
+
+(1) Despite clauses 3 and 4 of the Schedule, a transitional fee of $78 for the maintenance of the Register is payable for every aircraft that was registered on 1 July 2012 and which remains registered on 1 November 2012.
+
+(2) The transitional fee is payable—
+
+- (a) in respect of the financial year ending on 30 June 2013; and
+- (b) on or before 30 November 2012.
+
+(3) Any payment of the annual fee for maintenance of the Register for an aircraft in respect of the financial year ending on 30 June 2013 that was made before 1 November 2012 must be credited towards the transitional fee.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 4 October 2012.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation Charges Regulations (No 2) 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation Charges Regulations (No 2) 1991. The reprint incorporates all the amendments to the regulations as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1158,6 +934,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200) (SR 2012/305)
 
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757207) (SR 2011/199)
 
