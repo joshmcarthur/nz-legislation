@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2012-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2012
+**Version as at:** 1 November 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 228](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the KiwiSaver Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -593,29 +593,43 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 </details>
 
-### Exemption from regulation 7A(4) of Securities Regulations 1983
+### Implied term as to no external financial advantages
 
 <details><summary>Amendment history</summary>
 
-- Heading: revoked, on 1 August 2008, pursuant to regulation 32(4).
+- Heading: replaced, on 1 November 2012, by [regulation 4](../2012/282-kiwisaver-amendment-regulations-no-2-2012.md#DLM4697312) of the KiwiSaver Amendment Regulations (No 2) 2012 (SR 2012/282).
 
 </details>
 
-<a id="DLM1142404"></a>
+<a id="DLM4859001"></a>
 
-#### 32 Exemption from regulation 7A(4) of Securities Regulations 1983
+#### 32 Implied term as to no external financial advantages
 
-2008-08-01
+(1) The following clause is an implied term of the trust deed of every KiwiSaver scheme and overrides any express terms of the trust deed to the contrary.
 
-[regulation 32](#DLM1142404)
+> #### No external financial advantages
+>
+> (1) The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must ensure that the entire value, benefit, or other return derived in respect of the member's accumulation is credited to the member's accumulation and is not received as an external financial advantage.
+>
+> (2) In this clause, an **external financial advantage**—
+>
+> - (a) means any direct or indirect financial advantage payable to or derived by the member or any associated person of the member (within the meaning of [subpart YB](../../../act/public/2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007); and
+> - (b) includes the value of a reduction or an avoidance of a financial liability (such as a financial advantage obtained by using any part of the member's accumulation to offset, or to reduce the interest payable on, a loan); and
+> - (c) to avoid doubt, excludes permitted withdrawals.
+>
+> (3) This clause does not prevent minor financial advantages that are incidental or secondary to a KiwiSaver scheme membership from being provided to or in respect of a member, including such advantages in the form of—
+>
+> - (a) an inducement or incentive or other form of reward to contribute to, or be a member of, the KiwiSaver scheme; or
+> - (b) a reduction or rebate of the fees or commission payable to a financial adviser, or for financial adviser services, that takes into account the member's accumulation; or
+> - (c) rewards such as discounts on fees payable in respect of non-KiwiSaver services or products.
+
+(2) Subclause (1) applies whether or not the trust deed for a KiwiSaver scheme was entered into before the date on which this regulation comes into force.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 32: expired, on 1 August 2008, by regulation 32(4).
+- Section 32: replaced, on 1 November 2012, by [regulation 4](../2012/282-kiwisaver-amendment-regulations-no-2-2012.md#DLM4697312) of the KiwiSaver Amendment Regulations (No 2) 2012 (SR 2012/282).
 
 </details>
-
-*\[Expired\]*
 
 <a id="DLM4376402"></a>
 
@@ -1176,7 +1190,7 @@ Date of notification in *Gazette*: 30 November 2006.
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 31 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1216,6 +1230,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[KiwiSaver Amendment Regulations (No 2) 2012](../2012/282-kiwisaver-amendment-regulations-no-2-2012.md#DLM4697305) (SR 2012/282)
 
 [KiwiSaver Amendment Regulations 2012](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310200) (SR 2012/32)
 
