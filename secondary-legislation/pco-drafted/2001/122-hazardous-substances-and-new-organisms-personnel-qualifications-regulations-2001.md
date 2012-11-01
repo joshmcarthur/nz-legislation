@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/122/en/2004-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/122/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2004
+**Version as at:** 1 November 2012
 
 Silvia Cartwright, Governor-General
 
@@ -255,12 +255,13 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 
 (4) On completion of the Authority's investigation and consideration, the Authority must either—
 
-- (a) return the licence to the licence holder (if satisfied that the holder continues to meet the requirements of [regulation 6A](#DLM43147); or
+- (a) return the licence to the licence holder (if satisfied that the holder continues to meet the requirements of [regulation 6A](#DLM43147)); or
 - (b) revoke the licence under [regulation 6E](#DLM43155).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6D: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6D(4)(a): amended, on 1 November 2012, by [regulation 4](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741308) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
 
 </details>
 
@@ -306,15 +307,11 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
   - (vii) the circumstances in which a search may be conducted and the procedures for conducting a search; and
   - (viii) the procedures for declaring an emergency, and the extent of the emergency powers under the Act.
 
-(2) The person making the appointment must also be satisfied that the person to be appointed knows and is able to describe and demonstrate, in relation to the enforcement functions specified for that person,—
-
-- (a) the common procedures and equipment used to comply with the controls that could be imposed; and
-- (b) the likely circumstances in which the procedures and equipment may not comply with the controls imposed; and
-- (c) the steps that should be taken to re-establish compliance with those controls.
+(2) *\[Revoked\]*
 
 (3) The person appointed must also have had, in relation to the enforcement functions specified for that person, not less than 6 months' practical experience under the guidance of an enforcement officer.
 
-(4) To avoid doubt, where enforcement functions specified in a warrant relate to hazardous properties or hazard classifications, it is sufficient for the purposes of subclauses (1), (2), and (3) that the person appointed to perform the enforcement functions has the knowledge or experience—
+(4) To avoid doubt, where enforcement functions specified in a warrant relate to hazardous properties or hazard classifications, it is sufficient for the purposes of subclauses (1) and (3) that the person appointed to perform the enforcement functions has the knowledge or experience—
 
 - (a) required for hazardous substances that generally—
   - (i) have those hazardous properties; or
@@ -326,6 +323,8 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 28 August 2003, by [regulation 3](../2003/185-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM200875) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2003 (SR 2003/185).
+- Regulation 7(2): revoked, on 1 November 2012, by [regulation 5(1)](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741309) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+- Regulation 7(4): amended, on 1 November 2012, by [regulation 5(2)](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741309) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
 
 </details>
 
@@ -333,22 +332,13 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 
 #### 8 Transitional qualification for hazardous substances enforcement officers
 
-(1) [Regulation 7](#DLM43158) does not apply until 2 July 2004 in respect of—
-
-- (a) any person who, during the 12 months before the commencement of these regulations, has been continually undertaking enforcement duties under 1 or more of the Animal Remedies Act 1967, the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the Dangerous Goods Act 1974, the Explosives Act 1957, the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839), the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), the Pesticides Act 1979, the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and the Toxic Substances Act 1979; or
-- (b) any person warranted as an inspector under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) before the commencement of these regulations and who, in the opinion of the Secretary of Labour, has demonstrated reasonable knowledge of the management of hazardous substances.
-
-(2) A person to whom subclause (1) applies may be appointed as an enforcement officer to perform the enforcement functions—
-
-- (a) specified in the warrant issued to that person under [section 100](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384680) of the Act; and
-- (b) for which he or she has, in the opinion of the person making the appointment, relevant inspection or enforcement experience.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8(1): amended, on 28 August 2003, by [regulation 4(1)](../2003/185-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM200877) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2003 (SR 2003/185).
-- Regulation 8(2): substituted, on 28 August 2003, by [regulation 4(2)](../2003/185-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM200877) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2003 (SR 2003/185).
+- Regulation 8: revoked, on 1 November 2012, by [regulation 6](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741310) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
 
 </details>
+
+*\[Revoked\]*
 
 ### New organisms enforcement officers
 
@@ -358,7 +348,7 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 
 (1) Before being appointed as an enforcement officer in relation to new organisms, a person must know and be able to describe the following matters:
 
-- (a) the procedures necessary to determine the status of an organism under [section 26](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383179) of the Act:
+- (a) *\[Revoked\]*
 - (b) the controls that may be imposed on an approval for any category of new organism under [section 45](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383582) of the Act in relation to the matters specified in [Schedule 3](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386562) of the Act, if the person is to be appointed to enforce the provisions of the Act in relation to that category of organism:
 - (c) the circumstances in which the procedures and equipment described in subclause (2) are likely to or may fail to comply with the controls imposed, and the steps that should be taken to re-establish compliance:
 - (d) the significance and effects of the inclusion of an organism as a prohibited new organism in [Schedule 2](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386556) of the Act:
@@ -375,18 +365,31 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 
 (2) The person must also know, and be able to describe and demonstrate, the common procedures and equipment used to meet the controls imposed for any new organism in relation to the matters specified in [Schedule 3](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386562) of the Act, if the person is to be appointed to enforce the provisions of the Act in relation to that category of organism.
 
-(3) The person must also—
+(3) The person must also know the procedures for determining—
 
-- (a) know and be able to determine the nature of an organism and whether or not it is a new organism; or
-- (b) if unable to do so, know the procedures that will enable the organism's nature, and whether or not it is a new organism, to be determined.
+- (a) the nature of the organism; and
+- (b) whether or not the organism is a new organism.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(a): revoked, on 1 November 2012, by [regulation 7(1)](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741311) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+- Regulation 9(3): replaced, on 1 November 2012, by [regulation 7(2)](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741311) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+
+</details>
 
 <a id="DLM43165"></a>
 
 #### 10 Transitional qualification for new organisms enforcement officers
 
-(1) [Regulation 9](#DLM43164) does not apply to an inspector appointed under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) who has been continually undertaking inspection or enforcement duties under that Act before the date on which the regulations revoked by [regulation 12](#DLM43169) came into force.
+(1) [Regulation 9](#DLM43164) does not apply to an inspector appointed under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) who has been continually undertaking inspection or enforcement duties under that Act before the date on which the regulations revoked by [regulation 12](#DLM43169) came into force (being 8 December 2000).
 
 (2) A person to whom subclause (1) applies is qualified for and may be appointed as an enforcement officer in relation to any new organism for which he or she has inspection or enforcement experience.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 1 November 2012, by [regulation 8](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741312) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+
+</details>
 
 ### Test certifiers
 
@@ -415,8 +418,8 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 
 (3) The person must also have either—
 
-- (a) a minimum of 2 years practical experience of actively undertaking testing, inspection, enforcement, or handling duties, under 1 or more of the Animal Remedies Act 1967, the Dangerous Goods Act 1974, the Explosives Act 1957, the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), the Pesticides Act 1979, the Toxic Substances Act 1979, and the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) in respect of—
-  - (i) substances or equipment regulated under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
+- (a) a minimum of 2 years of practical experience of actively undertaking—
+  - (i) the testing, inspection, enforcement, or handling of substances or equipment, or the design of equipment, regulated under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
   - (ii) the operation of systems or equipment for which the test certifier may issue test certificates; or
 - (b) a minimum period of between 3 months and 24 months (to be specified by the Authority) of practical experience under the supervision of a test certifier covering the types of equipment or qualifications or situations for which the person will issue test certificates.
 
@@ -425,6 +428,12 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 - (a) in the case of the requirements specified in subclause (1) or (2), signed by a person who has trained or assessed the person and describing the method of assessment of the knowledge and practical skills of the person, and the results of that assessment; or
 - (b) in the case of the requirements specified in subclause (3)(a), signed by the person's supervisor or an enforcement officer, or included in a statutory declaration by the person describing the person's practical experience; or
 - (c) in the case of the requirements specified in subclause (3)(b), signed by the person's supervisor describing the person's practical experience.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3)(a): replaced, on 1 November 2012, by [regulation 9](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741313) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+
+</details>
 
 ### Miscellaneous
 
@@ -444,9 +453,9 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 23 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -484,6 +493,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741300) (SR 2012/283)
 
 [Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280398) (SR 2004/257)
 
