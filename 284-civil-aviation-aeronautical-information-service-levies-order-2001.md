@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Civil Aviation (Aeronautical Information Service) Levies Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/284-civil-aviation-aeronautical-information-service-levies-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/284-civil-aviation-aeronautical-information-service-levies-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/284-civil-aviation-aeronautical-information-service-levies-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/284/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/284-civil-aviation-aeronautical-information-service-levies-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/284-civil-aviation-aeronautical-information-service-levies-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/284-civil-aviation-aeronautical-information-service-levies-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/284/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 November 2012
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation (Aeronautical Information Service) Levies Order 2001: revoked, on 1 November 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/304-civil-aviation-aeronautical-information-service-levies-order-revocation-order.md) of the Civil Aviation (Aeronautical Information Service) Levies Order Revocation Order 2012 (SR 2012/304).
+
+</details>
 
 Pursuant to [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, Her Excellency the Governor-General, acting on the recommendation of the Minister of Transport and on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -157,13 +163,48 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 20 September 2001.
 
+**Civil Aviation (Aeronautical Information Service) Levies Order Revocation Order 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 1st day of October 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 42A of the Civil Aviation Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Transport, makes the following order.
+
+**Order**
+
+#### 1 Title
+
+This order is the [Civil Aviation (Aeronautical Information Service) Levies Order Revocation Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/304-civil-aviation-aeronautical-information-service-levies-order-revocation-order.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 November 2012.
+
+#### 4 Transitional provision
+
+(1) Despite clause 3, any person that was liable under the Civil Aviation (Aeronautical Information Service) Levies Order 2001 to pay an annual aeronautical information service levy for the year commencing 1 July 2012 must pay to the Authority an amount equal to one-third of the annual aeronautical information service levy.
+
+(2) Any levy payable under subclause (1)—
+
+- (a) must be paid to the Authority; and
+- (b) is payable in arrears on or before 30 June 2013.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 4 October 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Aeronautical Information Service) Levies Order 2001. The reprint incorporates all the amendments to the order as at 1 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Aeronautical Information Service) Levies Order 2001. The reprint incorporates all the amendments to the order as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -201,6 +242,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation (Aeronautical Information Service) Levies Order Revocation Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/304-civil-aviation-aeronautical-information-service-levies-order-revocation-order.md) (SR 2012/304)
 
 [Civil Aviation (Aeronautical Information Service) Levies Amendment Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) (SR 2008/130)
 
