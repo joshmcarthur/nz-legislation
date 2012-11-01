@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 November 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -140,7 +140,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
 - (b) a vehicle that the Agency has declared under [section 168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998 to be a mobility device
 
-**moped** has the same meaning as in [section 233(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998
+**moped** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **motor vehicle**—
 
@@ -292,6 +292,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **mobility device**: inserted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **moped**: substituted, on 1 May 2011, by [section 35(6)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Clause 2(1) **moped**: amended, on 1 November 2012, by [clause 6](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773435) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 - Clause 2(1) **motor vehicle** paragraph (c)(ii): revoked, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motor vehicle** paragraph (c)(vi): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motor vehicle** paragraph (c)(vii): added, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1160,10 +1161,10 @@ The holder of a driving instructor endorsement must—
 - (c) when a car pool is being conducted in which persons are carried to or from their place of employment, business, or education under a cost-sharing arrangement between occupants of the vehicle; or
 - (d) when a parent is transporting a child under a Ministry of Education transport allowance; or
 - (e) when the driver is a volunteer driving the motor vehicle to assist in the activities of an incorporated charitable organisation or a hospital; or
-- (f) when the motor vehicle is being operated to escort a lawfully detained person to or from a Police station, court, or prison by—
-  - (i) a constable; or
-  - (ii) a security officer employed by the Department of Corrections; or
-  - (iii) a personal guard under contract to the Department of Corrections; or
+- (f) when the motor vehicle is being operated to escort a lawfully detained person by—
+  - (i) a personal guard; or
+  - (ii) a Police employee; or
+  - (iii) a security officer; or
 - (g) when the only person or persons being carried in the vehicle, in addition to the driver, is or are present—
   - (i) to service or test the vehicle; or
   - (ii) to instruct or test the driver; or
@@ -1174,18 +1175,19 @@ The holder of a driving instructor endorsement must—
 
 **personal guard** has the meaning given to it in [section 10](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594507) of the Private Security Personnel and Private Investigators Act 2010
 
+**Police employee** has the meaning given to it in [section 4](../../../act/public/2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
 **security officer** means a person appointed or engaged under [section 17](../../../act/public/2004/50-corrections-act-2004.md#DLM295415) of the Corrections Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Clause 26(1)(b): revoked, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Clause 26(2)(f): substituted, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 26(2)(f)(i): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Clause 26(2)(f)(iii): amended, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Clause 26(2)(f): replaced, on 1 November 2012, by [clause 7(1)](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773437) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 - Clause 26(2)(g): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(2)(h): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(3): added, on 1 June 2006, by [clause 12(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(3) **personal guard**: inserted, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Clause 26(3) **Police employee**: inserted, on 1 November 2012, by [clause 7(2)](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773437) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 - Clause 26(3) **security guard**: revoked, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Clause 26(3) **security officer**: substituted, on 16 June 2008, by [clause 9](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317912) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
@@ -2081,7 +2083,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - (a) the words “NEW ZEALAND DRIVER LICENCE”:
 - (b) an image of the New Zealand flag:
 - (c) a photographic image of the holder:
-- (d) the holder's name:
+- (d) the holder's full name, unless it is impracticable to display the name in full:
 - (e) the holder's date of birth:
 - (f) the date on which the driver licence expires:
 - (g) the driver licence number and driver licence card version number.
@@ -2098,6 +2100,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - Clause 63: substituted, on 1 October 2011, by [clause 28](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956732) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 63(1)(ca): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 63(1)(cb): inserted, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Clause 63(2)(d): replaced, on 1 November 2012, by [clause 8](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773440) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 
 </details>
 
@@ -2641,9 +2644,16 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 #### 81 Suspension of endorsements
 
-(1) A driving instructor endorsement is suspended in part if the holder ceases to hold 1 or more, but not all, of the classes of driver licence that formed part of the prerequisites under [Part 5](#DLM281359) for obtaining that endorsement.
+(1) An endorsement is suspended if the holder ceases to hold all of the classes of driver licence that formed part of the prerequisites under [Part 5](#DLM281359) for obtaining that endorsement.
 
-(2) An endorsement is suspended if the holder ceases to hold all of the classes of driver licence that formed part of the prerequisites under [Part 5](#DLM281359) for obtaining that endorsement.
+(2) A driving instructor endorsement is suspended in part if the holder ceases to hold 1 or more, but not all, of the classes of driver licence that formed part of the prerequisites under [Part 5](#DLM281359) for obtaining that endorsement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 81(1) subclause number: replaced, on 1 November 2012, by [clause 9](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773441) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
+- Clause 81(2) subclause number: replaced, on 1 November 2012, by [clause 9](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773441) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
+
+</details>
 
 ### Revocation of driver licences and endorsements
 
@@ -3845,7 +3855,7 @@ Date of notification in *Gazette*: 1 September 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3857,7 +3867,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3886,6 +3896,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Land Transport (Driver Licensing) Amendment Rule 2012](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773428) (SR 2012/302)
+
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2011](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067006) (SR 2011/346)
 
 [Land Transport (Driver Licensing) Amendment Rule 2011](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956573) (SR 2011/306)
@@ -3901,8 +3913,6 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(6)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2008](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783600) (SR 2009/1)
-
-Policing Act 2008 (2008 No 72): [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
