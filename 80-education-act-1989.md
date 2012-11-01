@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2012
+**Version as at:** 1 November 2012
 
 **Assent:** 29 September 1989
 
@@ -5057,7 +5057,7 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 30 December 2012 (as from time to time extended under [section 91M(1)](#DLM180444))
+**application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 31 December 2015 (as from time to time extended under [section 91M(1)](#DLM180444))
 
 **board** means a board of trustees constituted under [Part 9](#DLM180448); and, in relation to a school, means the school's board
 
@@ -5085,7 +5085,7 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
-- Section 91A(1) **application period**: amended, on 1 November 2009, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md) of the Education (Extension of Application Period) Order 2009 (SR 2009/232).
+- Section 91A(1) **application period**: amended, on 1 November 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/204-education-extension-of-application-period-order-2012.md) of the Education (Extension of Application Period) Order 2012 (SR 2012/204).
 - Section 91A(2): repealed, on 15 July 1998, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 
 </details>
@@ -22946,7 +22946,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
-<a id="DLM6621102"></a>
+<a id="DLM6622002"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -22959,7 +22959,7 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM6621104"></a>
+<a id="DLM6622004"></a>
 
 #### 76 Validation in respect of Part 20
 
@@ -22970,7 +22970,7 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-<a id="DLM6621105"></a>
+<a id="DLM6622005"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -23134,6 +23134,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/79-education-student-allowances-indexationbudget-measures-amendment-act-2012.md) (2012 No 79)
 
+Education (Extension of Application Period) Order 2012 (SR 2012/204): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/204-education-extension-of-application-period-order-2012.md)
+
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) (2011 No 80)
@@ -23153,8 +23155,6 @@ Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/1
 [Education (Polytechnics) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) (2009 No 70)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
-
-Education (Extension of Application Period) Order 2009 (SR 2009/232): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md)
 
 [Education (National Standards) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) (2008 No 108)
 
