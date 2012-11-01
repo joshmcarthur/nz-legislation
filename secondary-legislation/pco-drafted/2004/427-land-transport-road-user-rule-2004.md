@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2012-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2012
+**Version as at:** 1 November 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -131,8 +131,9 @@ In this rule, unless the context otherwise requires,—
 
 **defence force emergency vehicle** means a vehicle that is—
 
-- (a) operated by the Royal New Zealand Navy Naval Police, the New Zealand Army Military Police, or the Air Security Branch of the Royal New Zealand Air Force; or
-- (b) an improvised explosive device disposal (**IEDD**) response vehicle
+- (a) operated by the Royal New Zealand Navy Naval Police, the New Zealand Army Military Police, or the Force Protection Branch of the Royal New Zealand Air Force; or
+- (b) an improvised explosive device disposal (**IEDD**) response vehicle; or
+- (c) a medical response vehicle operated by the New Zealand Defence Force
 
 **delineator** means a traffic control device, including a guide post, chevron board, bollard, barrel, or barrier, that is placed on or beside a roadway to guide road users
 
@@ -285,12 +286,12 @@ In this rule, unless the context otherwise requires,—
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
 - (b) a vehicle that the Agency has declared under [section 168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998 to be a mobility device
 
-**moped** has the same meaning as in [section 233(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998
+**moped** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **motor vehicle**—
 
 - (a) has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act; and
-- (b) in [Part 5](#DLM303082), includes a light rail vehicle
+- (b) in [Part 5](#DLM303082) of this rule, includes a light rail vehicle
 
 **motorcycle**—
 
@@ -388,7 +389,7 @@ In this rule, unless the context otherwise requires,—
 **safety chain** means a chain or steel wire rope running from the rear of a vehicle to the front of a trailer for the purposes of—
 
 - (a) retaining the link between the vehicle and the trailer; and
-- (b) restricting the movement of the trailer if the link fails
+- (b) restricting the movement of the trailer if the coupling fails
 
 **safety zone** means a portion of roadway—
 
@@ -509,6 +510,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **defence force emergency vehicle**: replaced, on 1 November 2012, by [clause 6(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -518,7 +520,9 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **mobility device**: substituted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **moped**: substituted, on 1 May 2011, by [section 35(6)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Clause 1.6 **moped**: amended, on 1 November 2012, by [clause 6(2)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **motor vehicle**: substituted, on 1 November 2009, by [clause 6(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **motor vehicle** paragraph (b): amended, on 1 November 2012, by [clause 6(3)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **motorcycle** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **motorway**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **parking**: amended, on 1 October 2011, by [clause 6(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
@@ -526,6 +530,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **passenger service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **power-assisted cycle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **safety chain**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **safety chain** paragraph (b): amended, on 1 November 2012, by [clause 6(4)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **school bus**: substituted, on 1 October 2011, by [clause 6(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 1.6 **school bus sign**: inserted, on 1 October 2011, by [clause 6(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
@@ -886,7 +891,7 @@ SR 1976/227 [r 18(1), (3), (6)](../1976/227-traffic-regulations-1976.md#DLM50879
   - (iii) give way to motor vehicles and cycles lawfully proceeding straight ahead:
 - (c) a driver facing the signal and turning right must give way to vehicles approaching from the opposite direction and lawfully turning or about to turn left.
 
-(2) While a green signal in the form of a disc is the only signal displayed, pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal may proceed across the roadway unless a special signal for pedestrians indicates a flashing or steady red standing human figure symbol.
+(2) While a green signal in the form of a disc is the only signal displayed, pedestrians, riders of mobility devices, and riders of wheeled recreational devices facing the signal may enter the roadway unless a special signal for pedestrians indicates a flashing or steady red standing human figure symbol.
 
 (3) If 2 drivers travelling in opposite directions each has a green signal to proceed and this clause does not specify who must give way, the driver required by [clause 4.2](#DLM303076) to give way must give way accordingly.
 
@@ -908,6 +913,7 @@ SR 1976/227 [r 18(5)(a), (c), (e)](../1976/227-traffic-regulations-1976.md#DLM50
 - Clause 3.2(1)(c): amended, at 5 am on 25 March 2012, by [clause 7(a)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972703) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 3.2(1)(c): amended, at 5 am on 25 March 2012, by [clause 7(b)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972703) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 3.2(2): substituted, on 1 November 2009, by [clause 10(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 3.2(2): amended, on 1 November 2012, by [clause 7](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773746) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 3.2(3): substituted, on 1 November 2009, by [clause 10(3)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 3.2(4)(b): substituted, on 1 November 2009, by [clause 10(4)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 3.2(5)(b): substituted, on 1 November 2009, by [clause 10(5)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255772) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -1155,11 +1161,17 @@ SR 1976/227 [r 9(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 (5) In subclause (4),—
 
-**continuing road** means a road that a terminating road intersects with and ends at
+**continuing road** means—
 
-**terminating road** means a road that intersects with 1 side of a continuing road and from which no road continues on the other side of the continuing road
+- (a) the 2 sections of road that meet at a T-intersection and are connected by a marked centre line to indicate the normal flow of traffic; or
+- (b) if no centre line is marked through a T-intersection, the 2 sections of road that continue generally in the same direction
 
-**T-intersection** means the intersection of a terminating road with a continuing road.
+**T-intersection**—
+
+- (a) means the intersection of 3 sections of road where 2 of those sections of road form the continuing road and the other road is the terminating road; and
+- (b) does not include the point at which the exit from a slip lane joins a road
+
+**terminating road** means the section of road at a T-intersection that does not form part of a continuing road.
 
 SR 1976/227 [r 9(3), (4)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
@@ -1172,7 +1184,7 @@ SR 1976/227 [r 9(3), (4)](../1976/227-traffic-regulations-1976.md#DLM50848)
 - Clause 4.2(2A): amended, at 5 am on 25 March 2012, by [clause 10(2)(b)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 4.2(3): amended, at 5 am on 25 March 2012, by [clause 10(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 4.2(4): inserted, at 5 am on 25 March 2012, by [clause 10(4)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
-- Clause 4.2(5): inserted, at 5 am on 25 March 2012, by [clause 10(4)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.2(5): replaced, on 1 November 2012, by [clause 8](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773747) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 
 </details>
 
@@ -2662,9 +2674,9 @@ SR 1976/227 [r 38](../1976/227-traffic-regulations-1976.md#DLM51105)
 
 (2) The approved standards for safety helmets are—
 
-- (a) AS/NZS 2063, Pedal cycle helmets; or
-- (b) NZS 5439, Pedal cycle helmets; or
-- (c) AS 2063.2, Pedal cycle helmets; or
+- (a) AS/NZS 2063, Bicycle helmets; or
+- (b) EN 1078, Helmets for pedal cyclists and for users of skateboards and roller skates; or
+- (c) AS 2063.2, Lightweight protective helmets (for use in pedal cycling, horse riding and other activities requiring similar protection)—Helmets for pedal cyclists; or
 - (d) any safety helmet manufactured to the Snell standard for protective headgear for use with bicycles; or
 - (e) any safety helmet manufactured to ASTM F1447; or
 - (f) any safety helmet manufactured to the Consumer Product Safety Commission Safety Standard for Bicycle Helmets (reference 16 CFR) Part 1203, complying with the CPSC certification process.
@@ -2692,6 +2704,9 @@ SR 1976/227 [r 38A](../1976/227-traffic-regulations-1976.md#DLM51109)
 
 <details><summary>Amendment history</summary>
 
+- Clause 11.8(2)(a): amended, on 1 November 2012, by [clause 9(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
+- Clause 11.8(2)(b): replaced, on 1 November 2012, by [clause 9(2)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
+- Clause 11.8(2)(c): replaced, on 1 November 2012, by [clause 9(3)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773754) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 11.8(7): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 11.8(8): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 11.8(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2924,7 +2939,7 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 25 March 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2936,7 +2951,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2964,6 +2979,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Road User) Amendment Rule 2012](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773732) (SR 2012/303)
 
 [Land Transport (Road User) Amendment Rule 2011](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972747) (SR 2011/307)
 
