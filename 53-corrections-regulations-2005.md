@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2011-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 September 2011
+**Version as at:** 2 November 2012
 
 Silvia Cartwright, Governor-General
 
@@ -707,6 +707,18 @@ SR 2000/81 r 114(2)–(5)
 (4) A prisoner who is issued with authorised property may ask the manager of the prison to store it.
 
 SR 2000/81 r 116
+
+<a id="DLM4868901"></a>
+
+#### 32A Tobacco and equipment used for smoking tobacco declared to be unauthorised items
+
+Tobacco and any equipment used for smoking tobacco are declared to be unauthorised items.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32A: inserted, on 2 November 2012, by [regulation 4](../2012/310-corrections-amendment-regulations-2012.md#DLM4770207) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+
+</details>
 
 <a id="DLM315831"></a>
 
@@ -2513,69 +2525,109 @@ In these regulations, **pepper spray** means an aerosol spray that—
 
 <a id="DLM316283"></a>
 
-#### 121 Restrictions on carrying batons or pepper spray
+#### 121 Restrictions on carrying batons
 
-(1) A security officer must not carry a baton or pepper spray while performing his or her functions as a security officer in any circumstance.
+(1) A security officer must not carry a baton while performing his or her duty as a security officer in any circumstance.
 
-(2) A staff member of a prison must not carry a baton or pepper spray outside a prison while performing his or her functions as a staff member in any circumstance.
+(2) A staff member of a prison must not carry a baton outside a prison while performing his or her functions as a staff member in any circumstance.
 
-(3) A staff member of a prison may carry a baton or pepper spray only if—
+(3) A staff member of a prison may carry a baton only if—
 
-- (a) the baton or pepper spray was issued at the direction of the manager; and
-- (b) the staff member has received adequate training in the use of the baton or pepper spray, as the case may be.
+- (a) the baton was issued at the direction of the manager; and
+- (b) the staff member has received adequate training in the use of the baton.
 
-(4) Staff members trained to use batons or pepper spray must undergo refresher courses, approved by the chief executive, in the use of batons or pepper spray, as the case may be, at least once a year.
+(4) Staff members trained to use batons must undergo refresher courses, approved by the chief executive, in the use of batons at least once a year.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 121 heading: amended, on 1 January 2010, by [regulation 8(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(1): amended, on 1 January 2010, by [regulation 8(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(2): amended, on 1 January 2010, by [regulation 8(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(3): amended, on 1 January 2010, by [regulation 8(3)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(3)(a): amended, on 1 January 2010, by [regulation 8(3)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(3)(b): amended, on 1 January 2010, by [regulation 8(4)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(4): amended, on 1 January 2010, by [regulation 8(5)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 121(4): amended, on 1 January 2010, by [regulation 8(6)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577715) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 121: replaced, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
 
 </details>
 
 <a id="DLM316284"></a>
 
-#### 122 Issue and storage of batons or pepper spray
+#### 122 Issue and storage of batons
 
-(1) The manager must ensure that batons and pepper spray are securely stored at all times except when they have been issued to staff members.
+(1) The manager must ensure that batons are securely stored at all times except when they have been issued to staff members.
 
-(2) The manager may direct the issuing of batons or pepper spray to staff members only if he or she reasonably believes that—
+(2) The manager may direct the issuing of batons to staff members only if he or she reasonably believes that—
 
 - (a) there is a serious threat to prison security or to the safety of any person; and
-- (b) the use of batons or pepper spray, as the case may be, will reduce or eliminate the serious threat; and
+- (b) the use of batons will reduce or eliminate the serious threat; and
 - (c) other means of reducing or eliminating the serious threat have been or are likely to be ineffective.
 
-(3) The manager must promptly direct that batons and pepper spray be returned to storage once the serious threat no longer exists.
+(3) The manager must promptly direct that batons be returned to storage once the serious threat no longer exists.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 122 heading: amended, on 1 January 2010, by [regulation 9(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 122(1): amended, on 1 January 2010, by [regulation 9(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 122(2): amended, on 1 January 2010, by [regulation 9(3)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 122(2)(b): amended, on 1 January 2010, by [regulation 9(4)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 122(3): amended, on 1 January 2010, by [regulation 9(5)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577716) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 122: replaced, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
 
 </details>
 
 <a id="DLM316285"></a>
 
-#### 123 Use of batons or pepper spray
+#### 123 Use of batons
 
-(1) A staff member who has been issued a baton or pepper spray may draw or use the baton or pepper spray only if the manager's approval has been obtained, unless it is impracticable in the circumstances.
+(1) A staff member who has been issued a baton may draw or use the baton only if the manager's approval has been obtained, unless it is impracticable in the circumstances.
 
-(2) A staff member must use the baton or pepper spray in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
+(2) A staff member must use the baton in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 123 heading: amended, on 1 January 2010, by [regulation 10(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577717) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 123(1): amended, on 1 January 2010, by [regulation 10(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577717) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Regulation 123(2): amended, on 1 January 2010, by [regulation 10(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577717) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 123: replaced, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+
+</details>
+
+<a id="DLM4868903"></a>
+
+#### 123A Restrictions on carrying pepper spray
+
+(1) A security officer, or a staff member who is not an officer, must not carry pepper spray while performing his or her functions in any circumstance.
+
+(2) An officer must not carry pepper spray outside a prison while performing his or her functions as a staff member in any circumstance.
+
+(3) An officer may carry pepper spray only if—
+
+- (a) the officer has received adequate training in the use of pepper spray; and
+- (b) the pepper spray was issued at the direction of—
+  - (i) the manager; or
+  - (ii) another officer who has received adequate training in the use of pepper spray, if it is impracticable for the manager to direct the issue of the pepper spray.
+
+(4) Officers trained to use pepper spray must undergo refresher courses, approved by the chief executive, in the use of pepper spray at least once a year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123A: inserted, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+
+</details>
+
+<a id="DLM4868904"></a>
+
+#### 123B Issue and storage of pepper spray
+
+(1) The manager must ensure that pepper spray is securely stored at all times except when it has been issued to officers.
+
+(2) The manager, or officer, as the case may be, may direct the issue of pepper spray to officers only if he or she reasonably believes that it is, or will be, necessary to use force against a prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123B: inserted, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+
+</details>
+
+<a id="DLM4868905"></a>
+
+#### 123C Use of pepper spray
+
+(1) An officer who has been issued pepper spray may draw or use the pepper spray if he or she has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+
+(2) An officer must use pepper spray in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
+
+(3) The manager or officer who directs the issue of pepper spray must promptly direct that the pepper spray be returned to storage once he or she reasonably believes that it is no longer necessary to use force against a prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123C: inserted, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
 
 </details>
 
@@ -3430,9 +3482,15 @@ SR 2000/81 r 154
 - (e) use of a television, radio, audio cassette player, compact disc player, or other electronic equipment used for recreational purposes; and
 - (f) use of a musical instrument, unless it is part of a prisoner's management plan; and
 - (g) pursuit of a hobby; and
-- (h) purchase of anything other than essential toiletries, tobacco, writing materials, and stamps.
+- (h) purchase of anything other than essential toiletries, writing materials, and stamps.
 
 (2) The loss of opportunity to make telephone calls after the evening meal does not include the loss of telephone calls to which a prisoner is entitled under the Act or these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 158(1)(h): amended, on 2 November 2012, by [regulation 6](../2012/310-corrections-amendment-regulations-2012.md#DLM4770216) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+
+</details>
 
 <a id="DLM317035"></a>
 
@@ -5725,7 +5783,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 22 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5765,6 +5823,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Corrections Amendment Regulations 2012](../2012/310-corrections-amendment-regulations-2012.md#DLM4770200) (SR 2012/310)
 
 [Corrections Amendment Regulations 2011](../2011/284-corrections-amendment-regulations-2011.md#DLM3952100) (SR 2011/284)
 
