@@ -10,9 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 2 November 2012
 
 Anand Satyanand, Governor-General
 
@@ -68,17 +68,62 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM1847815"></a>
 
-#### 5 Court fees
+#### 5 Court fees for proceedings under Family Proceedings Act 1980
 
-(1) The fees, if any, payable in respect of a proceeding or an intended proceeding under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) are specified in [Schedule 1](#DLM1847822).
-
-(2) The fees, if any, payable in respect of a proceeding or an intended proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) are specified in [Schedule 2](#DLM4710712).
-
-(3) The fees, if any, payable in respect of a proceeding or an intended proceeding under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) are specified in [Schedule 3](#DLM4710714).
+The court fees, if any, payable in respect of a proceeding or an intended proceeding under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) are specified in [Schedule 1](#DLM1847822).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5: replaced, on 1 July 2012, by [regulation 5](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453307) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+- Regulation 5: replaced, on 2 November 2012, by [regulation 4](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768222) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
+
+</details>
+
+<a id="DLM4867002"></a>
+
+#### 5A Court fees for proceedings under Care of Children Act 2004
+
+(1) The court fees, if any, payable in respect of a proceeding or an intended proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) are specified in [Schedule 2](#DLM4710712).
+
+(2) Despite subclause (1), the fees in items 1 and 2 of [Schedule 2](#DLM4710712) are not payable by an applicant if the child in respect of whom the application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) or [56(1)(a) or 56(1)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) of the Care of Children Act 2004 is made is subject to—
+
+- (a) an order under [section 101(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to—
+  - (i) a direction under [section 104(2)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
+  - (ii) an arrangement under [section 105(1)(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150432) of that Act; or
+  - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
+- (b) an order under [section 101(1)(b) or (c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to—
+  - (i) a direction under [section 104(2)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
+  - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
+  - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
+- (c) an order under [section 101(1)(d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to—
+  - (i) a direction under [section 104(2)(c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
+  - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
+  - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
+- (d) an order under [section 101(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to that order:
+- (e) a sole guardianship order under [section 110(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
+  - (i) a direction under [section 104(2)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
+  - (ii) an arrangement under [section 105(1)(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150432) of that Act; or
+  - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
+- (f) a sole guardianship order under [section 110(1)(b) or (c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
+  - (i) a direction under [section 104(2)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
+  - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
+  - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
+- (g) a sole guardianship order under [section 110(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to that order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 2 November 2012, by [regulation 4](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768222) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
+
+</details>
+
+<a id="DLM4867003"></a>
+
+#### 5B Court fees for proceedings under Property (Relationships) Act 1976
+
+The court fees, if any, payable in respect of a proceeding or an intended proceeding under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) are specified in [Schedule 3](#DLM4710714).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 2 November 2012, by [regulation 4](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768222) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
 
 </details>
 
@@ -189,11 +234,12 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 
 ## Schedule 1 Fees payable in respect of applications under Family Proceedings Act 1980
 
-[r 5(1)](#DLM1847815)
+[r 5](#DLM1847815)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: replaced, on 1 July 2011, by [regulation 4](../2011/162-family-courts-fees-amendment-regulations-2011.md#DLM3744407) of the Family Courts Fees Amendment Regulations 2011 (SR 2011/162).
+- Schedule 1 heading: amended, on 2 November 2012, by [regulation 5](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768226) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
 
 </details>
 
@@ -209,11 +255,12 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 
 ## Schedule 2 Fees payable in respect of applications under Care of Children Act 2004
 
-[r 5(2)](#DLM1847815)
+[r 5A](#DLM4867002)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2: inserted, on 1 July 2012, by [regulation 7](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453311) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+- Schedule 2 heading: amended, on 2 November 2012, by [regulation 6](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768227) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
 
 </details>
 
@@ -227,11 +274,12 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 
 ## Schedule 3 Fees payable in respect of applications under Property (Relationships) Act 1976
 
-[r 5(3)](#DLM1847815)
+[r 5B](#DLM4867003)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: inserted, on 1 July 2012, by [regulation 7](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453311) of the Family Courts Fees Amendment Regulations 2012 (SR 2012/101).
+- Schedule 3 heading: amended, on 2 November 2012, by [regulation 7](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768228) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
 
 </details>
 
@@ -252,7 +300,7 @@ Date of notification in *Gazette*: 9 April 2009.
 
 ### 1 General
 
-This is a reprint of the Family Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -264,7 +312,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -292,6 +340,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Family Courts Fees Amendment Regulations (No 2) 2012](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768215) (SR 2012/308)
 
 [Family Courts Fees Amendment Regulations 2012](../2012/101-family-courts-fees-amendment-regulations-2012.md#DLM4453300) (SR 2012/101)
 
