@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Tax Administration (Binding Rulings) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/236/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/236/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2010
+**Version as at:** 2 November 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -64,10 +64,10 @@ In these regulations, unless the context otherwise requires,—
 
 (1) Subject to subclause (1A), the fees payable in respect of an application for a private ruling, a product ruling, or a status ruling are as follows:
 
-- (a) an application fee of $310, which must accompany the application:
+- (a) an application fee of $280 plus any GST, which must accompany the application:
 - (b) a further fee,—
-  - (i) if the application for a private ruling, a product ruling, or a status ruling is received by the Commissioner on or after the commencement of these regulations, calculated at $155 per hour (or part hour), beyond the first 2 hours, spent in consideration of the application by the Commissioner, including any time spent by the Commissioner in consulting with the applicant; or
-  - (ii) if the application for a private ruling or a product ruling is received by the Commissioner before the commencement of these regulations, calculated at $105 per hour (or part hour), beyond the first 2 hours, spent in consideration of the application by the Commissioner, including any time spent by the Commissioner in consulting with the applicant:
+  - (i) if the application for a private ruling, a product ruling, or a status ruling is received by the Commissioner on or after the commencement of these regulations, calculated at $140 plus any GST per hour (or part hour), beyond the first 2 hours, spent in consideration of the application by the Commissioner, including any time spent by the Commissioner in consulting with the applicant; or
+  - (ii) *\[Revoked\]*
 - (c) reimbursement fees in respect of—
   - (i) any fees paid by the Commissioner to any person, if the Commissioner requires external advice in relation to the ruling; or
   - (ii) any costs and reasonable disbursements incurred by the Commissioner in relation to the ruling.
@@ -84,6 +84,9 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1): amended, on 13 December 2001, by [regulation 3(1)](../2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md#DLM92638) of the Tax Administration (Binding Rulings) Amendment Regulations 2001 (SR 2001/342).
+- Regulation 3(1)(a): amended, on 2 November 2012, by [section 265(a)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986078) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 3(1)(b)(i): amended, on 2 November 2012, by [section 265(b)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986078) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 3(1)(b)(ii): revoked, on 2 November 2012, by [section 265(c)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986078) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Regulation 3(1A): inserted, on 13 December 2001, by [regulation 3(2)](../2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md#DLM92638) of the Tax Administration (Binding Rulings) Amendment Regulations 2001 (SR 2001/342).
 - Regulation 3(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 3(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -124,15 +127,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 7 Goods and services tax
 
-(1) The fees prescribed by these regulations include goods and services tax. However, for a supply that is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), the amount of a fee prescribed by these regulations is reduced by an amount equal to the tax fraction of the fee under that Act.
-
-(2) Subclause (1) applies if a person's application for the relevant binding ruling was received by the Commissioner on or after the day on which the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546300) receives the Royal assent.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 7: substituted, on 7 September 2010, by [section 213](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546464) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Regulation 7: revoked, on 2 November 2012, by [section 266](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986079) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM289929"></a>
 
@@ -150,7 +151,7 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Tax Administration (Binding Rulings) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 7 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tax Administration (Binding Rulings) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -162,7 +163,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -191,7 +192,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 212](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546462), [213](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546464)
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 265](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986078), [266](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986079)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [section 212](../../../act/public/2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546462)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
