@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 2 November 2012
 
 **Assent:** 7 May 2004
 
@@ -4169,7 +4169,7 @@ Commissioner , employee , share , share purchase agreement
 
 **Meaning**
 
-(1) **Expenditure on account of an employee** means a payment made by an employer relating to expenditure incurred by an employee.
+(1) **Expenditure on account of an employee** means a payment made by an employer relating to expenditure incurred by an employee or to be incurred by an employee.
 
 **Inclusion**
 
@@ -4199,6 +4199,7 @@ additional transport costs , associated person , close company , contribution , 
 
 <details><summary>Amendment history</summary>
 
+- Section CE 5(1): replaced (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 241(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986044) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Subsection (2) was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse or civil union partner” for “spouse”.
 - Subsection (2) was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner or de facto partner” for “spouse or civil union partner”.
 - Subsection (3)(a) to (h) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
@@ -7381,7 +7382,7 @@ exempt income
 
 **Exempt income: expenditure on account**
 
-(1) Expenditure on account of an employee incurred by an employer in connection with the employee's employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
+(1) Expenditure on account of an employee, being a payment to which [section CE 5](#DLM247458) (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee's employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
 
 **Exempt income: reimbursement**
 
@@ -7408,6 +7409,7 @@ amount , deduction , depreciation loss , employee , employer , employment limita
 
 <details><summary>Amendment history</summary>
 
+- Section CW 13(1): amended (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 242(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986046) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CW 13(4) heading: added (with effect on 1 April 2005), on 6 October 2009, by [section 746(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401749) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 13(4): added (with effect on 1 April 2005), on 6 October 2009, by [section 746(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401749) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 13(4): amended (with effect on 1 April 2005), on 7 December 2009, by [section 151](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517752) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -12124,6 +12126,45 @@ amount , capital limitation , deduction , depreciation loss , general limitation
 
 </details>
 
+### Unsuccessful software development
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2006), on 2 November 2012 (applying for the 2006–07 and later income years), by [section 243(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986047) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="DLM4871004"></a>
+
+#### DB 31B Expenditure in unsuccessful development of software
+
+**When this section applies**
+
+(1) This section applies when a person incurs expenditure in the development of software for use in the person's business if—
+
+- (a) the development of the software is abandoned before the software is fit to be used in the person's business; and
+- (b) the person would have been entitled to a deduction for an amount of depreciation loss for the software if the software had been made fit to be used in the person's business.
+
+**Deduction**
+
+(2) The person is allowed a deduction for the expenditure incurred in the development of the software to the extent to which no deduction has been allowed for the expenditure under another provision of this Act or under another Act.
+
+**Timing of deduction**
+
+(3) The deduction is allocated to the income year in which the development of the software is abandoned.
+
+**Link with subpart DA**
+
+(4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+capital limitation , deduction , general limitation , general permission , income year
+
+<details><summary>Amendment history</summary>
+
+- Section DB 31B: inserted (with effect on 1 April 2006), on 2 November 2012 (applying for the 2006–07 and later income years), by [section 243(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986047) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
 ### Marketing
 
 <a id="DLM250845"></a>
@@ -13316,11 +13357,13 @@ Commissioner , company , employee , normal retiring age , period of restriction 
 
 **employee** —
 
-- (a) means a person employed by a company; and
+- (a) means a person that—
+  - (i) is employed by a company:
+  - (ii) is not a corporation sole, a body corporate, or an unincorporated body:
 - (b) does not include—
   - (i) a director of the company; or
-  - (ii) a person who, with any associated person, holds 10% or more of the issued capital of the company; or
-  - (iii) a company, a local authority, a public authority, or an unincorporated body of persons
+  - (ii) a person who, with any associated person, holds 10% or more of the issued capital of the company
+  - (iii) *\[Repealed\]*
 
 **employing company**, for an employee, means the company that employs the employee
 
@@ -13363,6 +13406,14 @@ This subsection is overridden by subsection [(4)](#DLM251268).
 associated person , company , director , employee , employing company , group of companies , group of persons , local authority , normal retiring age , period of restriction , public authority , share , share purchase scheme , trustee , year
 
 1994 No 164 s DF 7(3)
+
+<details><summary>Amendment history</summary>
+
+- Section DC 14(1) **employee** paragraph (a): replaced (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 244(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986051) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 14(1) **employee** paragraph (b)(ii): amended (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 244(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986051) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 14(1) **employee** paragraph (b)(iii): repealed (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 244(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986051) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM251283"></a>
 
@@ -14674,7 +14725,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (6) The first amount is calculated using the formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v10.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v1.jpg)
 
 **Definition of items in formula**
 
@@ -18931,9 +18982,9 @@ closing stock, income year, low-turnover trader, trading stock, turnover
 
 #### EC 1 Application of this subpart
 
-**What this subpart does**
+**When this subpart applies**
 
-(1) This subpart sets out the rules for valuing livestock not used in a dealing business.
+(1) This subpart applies to the valuation of property when a person who owns or carries on a business, other than of selling livestock, holds livestock for the purposes of sale or exchange in the ordinary course of carrying on the business.
 
 **Groups of livestock**
 
@@ -18950,6 +19001,8 @@ bloodstock, business, high-priced livestock, non-specified livestock, specified 
 
 <details><summary>Amendment history</summary>
 
+- Section EC 1(1) heading: replaced (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years, except when the context requires otherwise), by [section 245(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986054) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EC 1(1): replaced (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years, except when the context requires otherwise), by [section 245(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986054) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Subsection (2)(a) to (c) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
 
 </details>
@@ -22962,7 +23015,7 @@ assessment, Commissioner, income, income year, interest, notice, pay, tax year
 
 **Assessment made in same year as liability arises**
 
-(2) If the original assessment is made in the same tax year as that to which the income tax liability relates, the deduction is allocated to the following income year.
+(2) If the original assessment is made in the same tax year as that to which the assessed liability relates, the deduction is allocated to the following income year.
 
 **Effect of amended assessment**
 
@@ -22983,6 +23036,12 @@ assessment, Commissioner, income, income year, interest, notice, pay, tax year
 assessment, Commissioner, deduction, income tax liability, interest, income year, liquidation, notice, pay, tax year
 
 1994 No 164 ss ED 6(1), (3), ED 7(1)(a), (d), (2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section EF 5(2): amended (with effect on 1 April 2005), on 2 November 2012, by [section 246](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505243) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM255933"></a>
 
@@ -25470,7 +25529,7 @@ amount, deduction, income, income year
 
 **When this section applies: generally**
 
-(1) This section applies when a person who carries on a fishing business in New Zealand is allowed a deduction for expenditure incurred in making repairs or alterations required by Part [10](../1994/104-maritime-transport-act-1994.md#DLM336434) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) to the equipment, hull, or machinery of a fishing boat used wholly for the purposes of the business.
+(1) This section applies when a person who carries on a fishing business in New Zealand is allowed a deduction for expenditure incurred in making repairs or alterations required by [Part 21](../1994/104-maritime-transport-act-1994.md#DLM337351) of the Maritime Rules made under the Maritime Transport Act 1994 to the equipment, hull, or machinery of a fishing boat used wholly for the purposes of the business.
 
 **When subsection [(3)](#DLM257261) applies**
 
@@ -25502,12 +25561,19 @@ amount, deduction, income, income year
 
 **fishing boat**—
 
-- (a) means a boat registered as a fishing boat under Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); and
+- (a) means a boat registered as a fishing vessel under [section 103](../1996/88-fisheries-act-1996.md#DLM396970) of the Fisheries Act 1996; and
 - (b) includes a small boat belonging to any boat that is so registered fishing business means a business of catching or taking fish, including crustaceans and shellfish, for the purposes of sale.
 
 amount, business, deduction, fishing boat, fishing business, income year, New Zealand, tax year
 
 1994 No 164 s DO 2
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 2(1): amended (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 247(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986055) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EJ 2(6) **fishing boat** paragraph (a): amended (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by [section 247(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986055) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM257265"></a>
 
@@ -32893,7 +32959,7 @@ accounting period, accounting profits method, amount, attributing interest, bran
 
 (7) If the change occurs during an accounting period of the FIF and the person uses the accounting profits methods or the branch equivalent method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v30.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
 
 **Definition of items in formula**
 
@@ -32944,7 +33010,7 @@ accounting period, accounting profits method, amount, attributing interest, bran
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or branch equivalent method to calculate FIF income or loss from the rights for that period, section [EX 25](#DLM258814) does not apply and the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v30.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
 
 **Definition of items in formula**
 
@@ -42362,7 +42428,7 @@ where—
 - (a) the maximum imputation credit which may be attached to that dividend by virtue of [section ME 8(1)](#DLM267598); and
 - (b) an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v30.jpg)
+  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
 
   where—
 
@@ -44748,6 +44814,11 @@ amount, deduction, income, NZIAS 39, portfolio allocation period, portfolio inve
 - (a) the portfolio investor rate for the investor for the portfolio allocation period, if paragraph (b) does not apply; or
 - (b) 30%, if the entity is treated as the sole investor under [section HL 16](#DLM264613).
 
+(9B) For the purposes of subsection (9) and the determination of a person's prescribed investor rate, the person's taxable income does not include an amount that—
+
+- (a) arises because their portfolio investor rate is lower than their prescribed investor rate; and
+- (b) is treated as taxable income because [section CX 44D](#DLM250031) does not apply.
+
 **Days in allocation period**
 
 (10) Days in allocation period is the number of days in the portfolio allocation period.
@@ -44765,10 +44836,7 @@ amount, deduction, income, NZIAS 39, portfolio allocation period, portfolio inve
 
 **Determining investors' prescribed investor rate**
 
-(13) For the purposes of determining the item **rate** in subsection (9), the taxable income of the investor does not include an amount that—
-
-- (a) arises because their portfolio investor rate is lower than their prescribed investor rate; and
-- (b) is treated as taxable income because [section CX 44D](#DLM250031) (Portfolio investor allocated income and distributions of income by portfolio investment entities) does not apply.
+(13) *\[Repealed\]*
 
 amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity , prescribed investor rate , tax year , taxable income
 
@@ -44784,14 +44852,15 @@ amount, investor, portfolio allocation period, portfolio class taxable income, p
 - Section HL 20(4) formula: amended (with effect from 1 October 2007), on 19 December 2007, by [section 119(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171960) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(5): amended, on 1 October 2007, by [section 27(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(9)(b): amended, on 1 October 2007, by [section 27(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(9B): inserted (with effect on 1 October 2007), on 2 November 2012, by [section 248(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986057) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HL 20(11) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by [section 119(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171960) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11) heading: added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(11): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 119(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171960) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11): added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12) heading: added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12): added, on 1 October 2007, by [section 27(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(13) heading:added, (with effect on 1 October 2007), on 29 August 2011, by [section 204(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HL 20(13): added (with effect on 1 October 2007), on 29 August 2011, by [section 204(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20(13) heading: repealed (with effect on 1 October 2007), on 2 November 2012, pursuant to [section 248(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986057) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HL 20(13): repealed (with effect on 1 October 2007), on 2 November 2012, by [section 248(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986057) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HL 20 list of defined terms  **prescribed investor rate**: inserted  (with effect on 1 October 2007), on 29 August 2011, by [section 204(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HL 20 list of defined terms  **taxable income**: inserted  (with effect on 1 October 2007), on 29 August 2011, by [section 204(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819770) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -47510,7 +47579,7 @@ where—
 
 (5) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v30.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v3.jpg)
 
 where—
 
@@ -48724,7 +48793,7 @@ where—
 
 (4) The amount of an imputation credit or dividend withholding payment credit, in relation to a partner of a partnership that, during an income year, derives dividends with an imputation credit or dividend withholding payment credit attached by reason of being a partner of the partnership is, for the purposes of subsection [(1)(b)](#DLM266089), an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v30.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
 
 where—
 
@@ -54162,7 +54231,7 @@ elect, on or before the day it makes the distribution, by notice to the Commissi
 
 (1) Where a co-operative company determines under section [ME 35(1)(a)](#DLM268192) to attach an imputation credit to a cash distribution, the aggregate of all imputation credits to be attached in respect of the distribution is an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v20.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v2.jpg)
 
 where—
 
@@ -54198,7 +54267,7 @@ where—
 
 Where a co-operative company determines under section [ME 35(1)(b)](#DLM268192) to make a notional distribution with an imputation credit attached, the amount of the imputation credit is, in relation to each person who was a shareholder of the cooperative company during the year of determination, an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v20.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v2.jpg)
 
 where—
 
@@ -55268,7 +55337,7 @@ where—
 
 (1) Where a company pays a dividend with both an imputation credit and a dividend withholding payment credit attached, the company must ensure that the combined imputation and dividend withholding payment ratio of the dividend does not exceed the ratio calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v20.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v2.jpg)
 
 where—
 
@@ -60640,7 +60709,7 @@ and to a refund of any late payment penalty imposed under section [139B](../1994
 
 (6) Where a company is paid a refund under subsection [(5)](#DLM1308178), the amount of the net loss referred to in that subsection is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v60.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -60688,7 +60757,7 @@ section [NH 3(2)](#DLM1308172) does not apply, but where—
 
 the nominated company may by notice to the Commissioner elect, within the period for payment specified in section [NH 3(1)](#DLM1308172), that payment of all or part of the dividend withholding payment is satisfied by reducing any such net loss, so far as the balance of the net loss extends, by an amount not exceeding an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v60.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -60729,7 +60798,7 @@ the company is, upon application in writing to the Commissioner, entitled to a r
 
 and the amount of the loss is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v60.jpg)
+![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -62162,7 +62231,7 @@ where—
 
 **dividend withholding payment ratio** means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/106499190.jpg)
+![Image](35-income-tax-act-2004/10649919.jpg)
 
 where—
 
@@ -62299,6 +62368,7 @@ where—
 **employee**—
 
 - (a) means a person who receives or is entitled to receive a source deduction payment:
+- (ab) for the purposes of the FBT rules, includes a shareholder-employee:
 - (b) in [sections CW 13](#DLM248575), [CW 13B](#DLM2471894), [CW 13C](#DLM2471896), and [CW 14](#DLM248577) (which relate to expenditure, reimbursement, and allowances of employees),—
   - (i) means a person who receives or is entitled to receive a source deduction payment; and
   - (ii) includes a person to whom section [OB 2(2)](#DLM1281490) (Meaning of source deduction payment: shareholder-employees of close companies) applies:
@@ -63296,7 +63366,7 @@ where—
 
 **imputation ratio** means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/106499190.jpg)
+![Image](35-income-tax-act-2004/10649919.jpg)
 
 where—
 
@@ -67084,6 +67154,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section [87(8)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355232) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - eligible period: paragraph (f) of this definition was inserted, as from 1 April 2005, by section [155(11)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section OB 1 **eligible period** paragraph (f): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **employee** paragraph (ab): inserted, on 2 November 2012, by [section 249(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986058) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section OB 1 **employee** paragraph (b): amended (with effect on 1 April 2005), on 6 October 2009, by [section 844(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - employee's superannuation accumulation: this definition was inserted, as from 18 December 2006, by section [155(12)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 **employee's superannuation accumulation** paragraph (a): substituted, on 1 April 2008, by [section 12(5)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -82219,7 +82290,7 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 29 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2004. The eprint incorporates all the amendments to the Act as at 2 November 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -82228,6 +82299,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 241–249](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986044)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 192–208](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945142)
 
