@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 2 November 2012
 
 **Assent:** 6 September 2006
 
@@ -242,6 +242,8 @@ This Act is the KiwiSaver Act 2006.
 
 **nominee**, in relation to a nominated person, means a person appointed by the nominated person and eligible to act as a nominee under [section 116I](#DLM3708811)
 
+**non-deduction notice** means a notice described in [section 112B](#DLM4869313)
+
 **opt in** means to opt in to the overall KiwiSaver scheme as provided in [sections 33 to 39](../2001/84-new-zealand-superannuation-act-2001.md#DLM114276)
 
 **opt out** means to opt out of the overall KiwiSaver scheme as provided in [sections 16 to 21](#DLM378847)
@@ -355,6 +357,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **New Zealand resident**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **nominated person**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **nominee**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) **non-deduction notice**: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 228](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -726,7 +729,8 @@ An opt-out notice given in respect of one employment terminates the application 
 - (b) his or her tax file number; and
 - (c) whether or not he or she is already a member of a KiwiSaver scheme and, if that person is a member, must either—
   - (i) give to his or her employer a KiwiSaver deduction notice; or
-  - (ii) give or show to his or her employer a copy of a notice given by the Commissioner under [section 105](#DLM379107) that grants a contributions holiday that has not yet ended.
+  - (ii) give or show to his or her employer a copy of a notice given by the Commissioner under [section 105](#DLM379107) that grants a contributions holiday that has not yet ended; or
+  - (iii) give his or her employer a non-deduction notice.
 
 (2) That information must be given as soon as practicable after the person starts the new employment.
 
@@ -735,6 +739,8 @@ An opt-out notice given in respect of one employment terminates the application 
 <details><summary>Amendment history</summary>
 
 - Section 22 heading: amended, on 7 September 2010, by [section 177(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(1)(c)(ii): amended (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(1)(c)(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(3): added, on 7 September 2010, by [section 177(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -1697,10 +1703,12 @@ This subpart does not apply to an employer in respect of an employee, or to a pa
 
 - (a) if [section 20(2)](#DLM378851) has required the employer to stop making deductions after an opt-out; or
 - (b) if the employee has given or shown the employer a notice of a contributions holiday, or the Commissioner has notified the employer of a contributions holiday, that has been granted under [subpart 4](#DLM379102), for so long as the employer is satisfied that the employee is on that contributions holiday; or
+- (bb) for the period that the employee has a valid non-deduction notice that they have given to their employer under [section 112B](#DLM4869313); or
 - (c) if, in accordance with the PAYE rules, no tax deduction is required to be made from the payment of salary or wages at the time the payment is made and the payment is not salary and wages for a private domestic worker.
 
 <details><summary>Amendment history</summary>
 
+- Section 62(bb): inserted (with effect on 1 July 2012), on 2 November 2012, by [section 230](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505236) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 62(c): amended (with effect on 1 July 2007), on 19 December 2007, by [section 48](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107243) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -2005,13 +2013,14 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 #### 78 Treatment of unremitted deductions in holding account
 
-To the extent that an amount referred to in [section 73(1)](#DLM379051) is not paid to the Commissioner on or before the date on which the employer is required to pay the deduction to the Commissioner under [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007,—
+To the extent that an amount referred to in [section 73(1)(a)](#DLM379051) is not paid to the Commissioner on or before the date on which the employer is required to pay the deduction to the Commissioner under [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007,—
 
 - (a) the Commissioner must pay the amount out of a Crown Bank Account, without further authority than this section; and
 - (b) the amount is treated, for the purposes of [section 73](#DLM379051), as having been received by the Commissioner on the 15th day of the month in which the deduction is made.
 
 <details><summary>Amendment history</summary>
 
+- Section 78: amended, on 2 November 2012, by [section 232](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986036) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 78: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -2177,7 +2186,13 @@ where—
 
 #### 88 How and when interest is paid on on-payments
 
-Interest that is payable under [section 84](#DLM379063) on an amount of contribution that is on-paid to a provider must be paid to the provider of the person’s KiwiSaver scheme, in respect of the person, at the same time that the amount of contribution is on-paid to the provider.
+Interest that is payable under [section 84](#DLM379063) on an amount of contribution that is on-paid to a provider must be paid to the provider of the person’s KiwiSaver scheme, in respect of the person, within 3 months of when the amount of contribution is on-paid to the provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 2 November 2012, by [section 233](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986037) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM379081"></a>
 
@@ -2917,6 +2932,22 @@ The Commissioner must give notice to each affected employer known to the Commiss
 (2) A person may at any time reinstate his or her contributions holiday in respect of an employer by giving notice to the employer requiring the employer to stop making deductions from salary or wages under [subpart 1](#DLM379030).
 
 (3) [Sections 106](#DLM379109) and [108](#DLM379111) apply, with necessary modifications, as if the reinstatement of a contributions holiday were the granting of a contributions holiday.
+
+<a id="DLM4869313"></a>
+
+#### 112B Non-deduction notices
+
+(1) A person who has passed the KiwiSaver end payment date described in [Schedule 1](#DLM379487), clause 4(2) may give to their employer a notice (a **non-deduction notice**) stating that the employer must stop making deductions of contributions from the person's salary or wages under [subpart 1](#DLM379030).
+
+(2) The non-deduction notice is valid, for the purposes of [section 62(bb)](#DLM379034), for the first payment of salary or wages after the non-deduction notice is given to the person's employer. It is valid for subsequent payments of salary or wages, until the person revokes that non-deduction notice by giving to the employer another notice (a **revocation notice**), in accordance with subsection (3), stating that the employer must start making deductions of contributions from the person's salary or wages under [subpart 1](#DLM379030).
+
+(3) A person must not give a revocation notice to the employer within 3 months of giving a non-deduction notice to them, unless the employer agrees to receive the revocation notice within those 3 months.
+
+<details><summary>Amendment history</summary>
+
+- Section 112B: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 235](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505237) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM379118"></a>
 
@@ -5861,7 +5892,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 <a id="DLM379476"></a>
 
-#### 226 Crown contribution
+#### 226 Crown contribution: kick-start contributions
 
 (1) The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member before they reach the New Zealand superannuation qualification age.
 
@@ -5884,6 +5915,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 <details><summary>Amendment history</summary>
 
+- Section 226 heading: amended, on 2 November 2012, by [section 236](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986039) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1): amended, on 21 December 2010, by [section 179](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353330) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by [section 731(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401736) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6160,6 +6192,21 @@ If, as a result of amendments in [sections 7 to 14](../2011/23-taxation-annual-r
 
 </details>
 
+<a id="DLM4869320"></a>
+
+#### 238 Protection from non-compliance: Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012
+
+If an effect of the enactment of [sections 166](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985958), [231](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035), and [234](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (the **Act**) for an issuer of a security is their non-compliance with an enactment related to securities, that non-compliance is ignored, if it starts before the date (the **end date**) that is 2 months after the day (the **assent day**) on which the Act receives the Royal assent and does not continue on or after the end date, or if it relates to—
+
+- (a) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) on or before assent day:
+- (b) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated on or before assent day.
+
+<details><summary>Amendment history</summary>
+
+- Section 238: inserted, on 2 November 2012, by [section 237](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986040) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -6324,12 +6371,18 @@ If requested by the trustee, the manager must—
 
 (1) For each pay period, an employee member must contribute to the KiwiSaver scheme at least the minimum contribution rate of that employee’s salary or wages in accordance with [sections 64 to 68](#DLM379037).
 
-(2) Subclause (1) does not apply if the employee is taking a contributions holiday.
+(2) Subclause (1) does not apply if the employee is taking a contributions holiday or for the period that the employee has a valid non-deduction notice under [section 112B](#DLM4869313) that they have given to their employer.
 
 (3) For the purposes of this clause, a member does not contribute to the KiwiSaver scheme, if the contributions are made for a purpose other than—
 
 - (a) to enable the payment of future benefits to the member under the KiwiSaver scheme; or
 - (b) to enable the payment of fees in respect of the KiwiSaver scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by [section 238(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505239) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM379491"></a>
 
@@ -6340,7 +6393,7 @@ If requested by the trustee, the manager must—
 (2) For the purposes of subclause (1), the KiwiSaver end payment date is the later of—
 
 - (a) the date on which the member reaches the New Zealand superannuation qualification age; or
-- (b) the date on which the member has been a member of a KiwiSaver scheme for 5 years; or
+- (b) the 5 year qualification date; or
 - (c) the date on which the member has been a member of a complying superannuation fund (or of a complying superannuation fund and a KiwiSaver scheme) for 5 years.
 
 (3) A member is entitled to withdraw an amount not more than the member’s accumulation on the later date referred to in subclause (2).
@@ -6352,11 +6405,17 @@ If requested by the trustee, the manager must—
 - (a) the balance in all of the member’s accounts reaches zero; and
 - (b) the provider gives notice to the member that the person’s membership is terminated.
 
+(6) For the purposes of these rules, **5 year qualification date** means the earlier of––
+
+- (a) the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
+- (b) the date that is 5 years after the day, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4(2)(b): amended, on 1 July 2007, by [section 227(a)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401674) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Schedule 1 clause 4(2)(b): replaced (with effect on 1 July 2012), on 2 November 2012, by [section 238(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505239) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 1 clause 4(2)(c): added, on 1 July 2007, by [section 227(b)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401674) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Schedule 1 clause 4(3): amended, on 19 December 2007, by [section 102(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 1 clause 6: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 238(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505239) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -6955,7 +7014,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6995,6 +7054,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–230](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232), [232, 233](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986036), [235–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505237)
 
 KiwiSaver Amendment Act 2011 (2011 No 8): [sections 63](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638473), [64](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638474)
 
