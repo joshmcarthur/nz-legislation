@@ -10,9 +10,9 @@ gazetted: "1987-04-15"
 
 # Income Tax (Determinations) Regulations 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/114/en/2001-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/114/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2001
+**Version as at:** 2 November 2012
 
 Paul Reeves, Governor-General
 
@@ -228,9 +228,15 @@ In addition to any written and oral submissions provided for in the foregoing pr
 
 #### 10 Publication of determinations
 
-Every determination shall be published in the *Gazette* within 30 days of the making of the determination in the form and containing the matters set out in [Schedule](#DLM119690):
+Every determination shall be published, in a publication chosen by the Commissioner, within 30 days of the making of the determination in the form and containing the matters set out in [Schedule](#DLM119690):
 
 provided that, where an applicant has given an anonymity notification, the Commissioner shall publish only the anonymous version of the determination prepared pursuant to [regulation 8(2)](#DLM119679).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: amended, on 2 November 2012, by [section 262](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986073) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM119682"></a>
 
@@ -269,7 +275,13 @@ provided that the Commissioner may make the determination and may cause the dete
 
 #### 13 Waiver of fees
 
-The Commissioner may in exceptional circumstances, in the Commissioner's discretion, waive in whole or in part any fee payable by an applicant under these regulations.
+The Commissioner may waive all or part of a fee payable under these regulations if the Commissioner considers it is fair and reasonable in the circumstances to do so, having regard to the nature of the issue that is the subject of the application, the level of skill and experience required in the consideration of the application, and any other relevant factors.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 2 November 2012, by [section 263](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986074) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM119689"></a>
 
@@ -349,7 +361,7 @@ Date of notification in *Gazette*: 15 April 1987.
 
 ### 1 General
 
-This is a reprint of the Income Tax (Determinations) Regulations 1987. The reprint incorporates all the amendments to the regulations as at 11 October 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax (Determinations) Regulations 1987. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -389,6 +401,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 262](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986073), [263](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986074)
 
 [Income Tax (Determinations) Amendment Regulations 2001](../2001/234-income-tax-determinations-amendment-regulations-2001.md#DLM70356) (SR 2001/234)
 
