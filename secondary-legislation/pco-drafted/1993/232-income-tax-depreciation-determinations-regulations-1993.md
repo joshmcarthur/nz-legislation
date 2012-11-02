@@ -10,9 +10,9 @@ gazetted: "1993-07-08"
 
 # Income Tax (Depreciation Determinations) Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/232/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/232/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 2 November 2012
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -173,16 +173,21 @@ but no other person is entitled to be present.
 
 (1) An applicant is liable to pay the following fees in respect of any application for a depreciation determination other than an application for determination of a provisional rate under [section 91AAG](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353648) of the Act:
 
-- (a) an initial fee of $50 to be paid at the time the application is lodged:
-- (b) a processing fee at the rate of $30 per hour for every hour (or part hour), beyond the first 2 hours, spent in departmental processing of the application (such processing time to include time spent by the Commissioner or representatives of the Commissioner in attending a conference, but not the time of consultants referred to in paragraph (c) or paragraph (d)):
-- (c) a departmental consultation reimbursement fee equal to the lesser of—
-  - (i) the amount of fees paid by the Department to consultants such as valuers, engineers, and architects in obtaining advice as to the estimated useful life or estimated residual value of the property to which the application relates (not being fees to which paragraph (d) applies); or
-  - (ii) $300:
-- (d) an additional consultation reimbursement fee, equal to the amount of fees paid by the Department to the relevant consultant, in any case where—
-  - (i) the applicant, in writing to the Commissioner, requests that a consultant carry out further work; or
-  - (ii) the applicant requests a conference, and a consultant paid by the Department attends the conference on the nomination of either the applicant or the Commissioner.
+- (a) an initial fee of $150 plus any GST to be paid at the time the application is lodged:
+- (b) a processing fee at the rate of $75 plus any GST per hour for every hour (or part hour), beyond the first 2 hours, spent in departmental processing of the application (such processing time to include time spent by the Commissioner or representatives of the Commissioner in attending a conference, but not the time of consultants referred to in paragraph (c) or paragraph (d)):
+- (c) a departmental consultation reimbursement fee equal to the amount of fees, less GST, paid by the Commissioner to consultants such as valuers, engineers, and architects in obtaining advice as to the estimated useful life or estimated residual value of the property to which the application relates (not being fees to which paragraph (d) applies), plus any GST:
+- (d) an additional consultation reimbursement fee, equal to the amount of fees, less GST, paid by the Commissioner to the relevant consultant, plus any GST, where the applicant—
+  - (i) requests, in writing to the Commissioner, that a consultant carry out further work on the application:
+  - (ii) requests a conference on the application and a consultant paid by the Commissioner attends the conference on the nomination of either the applicant or the Commissioner.
 
-(2) Where, following a request by an applicant for a conference or for further work to be done by a consultant, it appears that an additional consultation reimbursement fee will become payable by the applicant under subclause (1)(d), the Commissioner shall advise the applicant of the fees likely to be incurred as a result of the request with a view to ascertaining whether or not the applicant wishes to pursue the application.
+(1B) An applicant for a determination of a provisional rate under [section 91AAG](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353648) of the Act is liable to pay for the application an additional consultation reimbursement fee equal to the amount of fees, less GST, paid by the Commissioner to the relevant consultant, plus any GST, if—
+
+- (a) the Commissioner declines to issue a determination, or issues a determination that is unfavourable to the applicant; and
+- (b) the applicant, after the Commissioner's decision,—
+  - (i) requests, in writing to the Commissioner, that a consultant carry out further work on the application but the further work does not cause the Commissioner to issue a determination favourable to the applicant:
+  - (ii) requests a conference on the application and a consultant paid by the Commissioner attends the conference on the nomination of either the applicant or the Commissioner but the conference does not cause the Commissioner to issue a determination favourable to the applicant.
+
+(2) Where, following a request by an applicant for a conference or for further work to be done by a consultant, it appears that an additional consultation reimbursement fee will become payable by the applicant under subclause (1)(d) or (1B), the Commissioner shall advise the applicant of the fees likely to be incurred as a result of the request with a view to ascertaining whether or not the applicant wishes to pursue the application.
 
 (3) Before engaging a consultant the Commissioner shall have regard to any information of the kind referred to in [regulation 3(2)(c)](#DLM180206) that is provided by the applicant, and the Commissioner shall not unreasonably require advice from a consultant if the Commissioner considers that such information is sufficient to determine an appropriate rate of depreciation.
 
@@ -191,6 +196,12 @@ but no other person is entitled to be present.
 <details><summary>Amendment history</summary>
 
 - Regulation 9(1): amended, on 6 October 2009 (applying for the 2005–06 and later income years), by [section 864(1)(d)](../../../act/public/2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401904) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Regulation 9(1)(a): amended, on 2 November 2012, by [section 257(1)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 9(1)(b): amended, on 2 November 2012, by [section 257(2)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 9(1)(c): replaced, on 2 November 2012, by [section 257(3)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 9(1)(d): replaced, on 2 November 2012, by [section 257(3)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 9(1B): inserted, on 2 November 2012, by [section 257(4)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 9(2): amended, on 2 November 2012, by [section 257(5)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -198,21 +209,40 @@ but no other person is entitled to be present.
 
 #### 10 Payment of fees
 
-(1) Where the Commissioner determines to proceed to the making of a final determination, the Commissioner shall inform the applicant of that fact and at the same time shall advise the applicant of the fees payable by the applicant under paragraphs (b) to (d) of [regulation 9(1)](#DLM180220).
+(1) Where the Commissioner determines to proceed to the making of a final determination, the Commissioner shall inform the applicant of that fact and at the same time shall advise the applicant of the fees payable by the applicant under [regulation 9(1)(b) to (d) or (1B)](#DLM180220).
 
-(2) Where an application is withdrawn the Commissioner shall advise the applicant of the fees payable under paragraphs (b) to (d) of [regulation 9(1)](#DLM180220) for processing or consultation work done before the Commissioner received notice of the withdrawal.
+(2) Where an application is withdrawn the Commissioner shall advise the applicant of the fees payable under [regulation 9(1)(b) to (d) or (1B)](#DLM180220) for processing or consultation work done before the Commissioner received notice of the withdrawal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 2 November 2012, by [section 258(1)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986067) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Regulation 10(2): amended, on 2 November 2012, by [section 258(2)](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986067) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM180224"></a>
 
 #### 11 Waiver of fees
 
-The Commissioner may in exceptional circumstances waive in whole or in part any fee payable by an applicant under these regulations.
+The Commissioner may waive all or part of a fee payable under these regulations if the Commissioner considers it is fair and reasonable in the circumstances to do so, having regard to the nature of the issue that is the subject of the application, the level of skill and experience required in the consideration of the application, the fees paid by the Commissioner to consultants in the application, and any other relevant factors.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 2 November 2012, by [section 259](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986068) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
 
 <a id="DLM180225"></a>
 
 #### 12 Fees inclusive of goods and services tax
 
-The fees payable by an applicant under these regulations are inclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+<details><summary>Amendment history</summary>
+
+- Regulation 12: revoked, on 2 November 2012, by [section 260](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986070) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+*\[Revoked\]*
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -224,7 +254,7 @@ Date of notification in *Gazette*: 8 July 1993.
 
 ### 1 General
 
-This is a reprint of the Income Tax (Depreciation Determinations) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 6 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax (Depreciation Determinations) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -236,7 +266,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -264,6 +294,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 257–260](../../../act/public/2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986066)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 864](../../../act/public/2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401904)
 
