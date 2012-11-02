@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 2 November 2012
 
 Michael Hardie Boys, Governor-General
 
@@ -1311,8 +1311,10 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 6–10 omissions | 20 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 11 or more omissions | 30 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person fails to produce logbook | 35 |
-| 1A. [Land Transport (Driver Licensing) Rule 1999](100-land-transport-driver-licensing-rule-1999.md#DLM280561) (91001) |  | [16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) |  | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches [clause 16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | 35 |
+| 1A. Land Transport (Driver Licensing) Rule 1999 (91001) |  | [16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) |  | Drives motor vehicle contrary to the conditions of his or her driver licence (other than conditions relating to display of L plate) in a manner that breaches [clause 16(1)(a), (c)(ii) or (iii), (d)(i)(A) or (ii)](100-land-transport-driver-licensing-rule-1999.md#DLM281347), [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353), or [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | 35 |
 |  | [16(1)(b), (c)(i), or (d)(i)(B)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) |  | Failure to display L plate as required | 25 |  |
+|  |  | [19H(3)](100-land-transport-driver-licensing-rule-1999.md#DLM4786454) |  | Drives in breach of conditions applying to stage 2 of accelerated licensing process | 35 |
+|  |  | 19K(3) |  | Drives in breach of conditions applying to stage 3 of accelerated licensing process | 35 |
 | 2. Land Transport (Road User) Rule 2004 (61001) |  | [2.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to drive as near as practicable to the left of the roadway | 20 |
 |  | [2.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303041) |  | Fail to allow impeded traffic to pass | 20 |  |
 |  |  | [2.6(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303048) |  | Unsafe passing | 35 |
@@ -1366,7 +1368,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 - Schedule 2 Part 1 item 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 1 May 2011, by [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 2 Part 1 item 1A: replaced, on 1 October 2012, by [regulation 5(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
+- Schedule 2 Part 1 item 1A: replaced, on 2 November 2012, by [regulation 4](../2012/327-land-transport-offences-and-penalties-amendment-regulations-no-2-2012.md#DLM4816252) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2012 (SR 2012/327).
 - Schedule 2 Part 1 item 1B: revoked, on 1 October 2012, by [regulation 5(4)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(2)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 2 Part 1 item 2: amended, at 5 am on 25 March 2012, by [regulation 6(3)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001159) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
@@ -2195,7 +2197,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2235,6 +2237,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2012](../2012/327-land-transport-offences-and-penalties-amendment-regulations-no-2-2012.md#DLM4816245) (SR 2012/327)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2012](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678900) (SR 2012/228)
 
