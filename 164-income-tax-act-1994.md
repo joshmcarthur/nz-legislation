@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Income Tax Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 August 2011
+**Version as at:** 2 November 2012
 
 **Assent:** 20 December 1994
 
@@ -55,6 +55,9 @@ A general outline of these changes is set out in the notes at the end of this ep
 - Section DL 1(16): added (with effect on 1 April 1995), on 29 August 2011, by [section 222](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945151) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DL 1(17): added (with effect on 1 April 1995), on 29 August 2011, by [section 222](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945151) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DL 1(18): added (with effect on 1 April 1995), on 29 August 2011, by [section 222](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945151) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DO 2(1): amended (with effect on 1 February 1995), on 2 November 2012 (applying for the 1995–96 to 1997–98 income years), by [section 251(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986062) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DO 2(1): amended (with effect on 1 April 1998), on 2 November 2012 (applying for the 1998–99 and later income years), by [section 251(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986062) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DO 2(2): amended (with effect on 1 October 2001), on 2 November 2012 (applying for the 2001–02 and later income years), by [section 251(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986062) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section ED 4(3): amended (with effect on 1 January 2005), on 21 December 2010, by [section 184](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123603) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EF 1(5A): amended (with effect on 1 October 2001), on 6 October 2009, by [section 849](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179044) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EG 10(1)(b): substituted (with effect on 1 April 1995), on 6 October 2009, by [section 850(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -358,7 +361,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 29 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 2 November 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -367,6 +370,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [section 251](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986062)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 219–222](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945149)
 
