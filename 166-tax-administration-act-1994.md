@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 2 November 2012
 
 **Assent:** 20 December 1994
 
@@ -473,7 +473,10 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 **petroleum mining operations**, in [section 91](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**petroleum permit**, in [section 91](#DLM353604), has the same meaning as in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+**petroleum permit**, in [section 91](#DLM353604) of this Act, means—
+
+- (a) a petroleum permit under [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (b) a replacement permit under section [YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act
 
 **policyholder net loss**, in [section 112](#DLM354945) of this Act, has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -957,7 +960,9 @@ under the tax law
 - Section 3(1) **person incorrectly assumed to be a provisional taxpayer**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(45)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **person incorrectly assumed to be a taxpayer**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(45)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **petroleum mining operations**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **petroleum permit**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **petroleum permit**: replaced (with effect on 1 April 2005), on 2 November 2012, by [section 170(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3(1) **petroleum permit**: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 170(3)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3(1) **petroleum permit**: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 170(3)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) **policyholder loss**: repealed, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 430(e) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **policyholder net loss**: inserted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 430(e) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **policyholder net loss**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -2780,11 +2785,11 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (d) where that business involves the provision of services, records of the services provided and all invoices relating to them; and
 - (e) the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the carrying on of that business.
 
-(2) Subject to subsections (2B), (3), (4), and (6), every person who—
+(2) Subject to subsections (2BA), (2B), (3), (4), and (6), every person who—
 
 - (a) carries on any business in New Zealand:
 - (b) carries on any other activity (not being the carrying on of employment as an employee) in New Zealand for the purpose of deriving assessable income:
-- (c) is a person to whom the ESCT rules apply and who makes an employer’s superannuation contribution to a superannuation fund:
+- (c) is a person to whom the ESCT rules apply and who makes an employer's superannuation cash contribution to a superannuation fund:
 - (cb) is a person to whom the RSCT rules apply and who makes a retirement scheme contribution to a retirement savings scheme:
 - (d) makes, holds, or disposes of, for the purpose of deriving assessable income, any investment:
 - (e) is an employer to whom the FBT rules apply or is a person who provides any fringe benefit to any person who, in relation to any employer to whom the FBT rules apply, is an employee:
@@ -2794,7 +2799,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (f) is a company that is an ICA company, a FDPA company, a BETA person, a PCA company, or a PCA person:
 - (fb) is a resident foreign trustee of a foreign trust in any income year,—
 
-shall keep in New Zealand sufficient records in the English language to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
+shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
 - (g) the assessable income derived by that person from the carrying on of that business, or the carrying on of that other activity, or the making or holding or disposing of that investment; and
 - (h) the deductions of that person in the carrying on of that business, or the carrying on of that other activity, or the making or holding or disposing of that investment; and
@@ -2807,13 +2812,18 @@ shall keep in New Zealand sufficient records in the English language to enable t
   - (i) they meet the start-up requirements and the other continuing requirements; and
   - (ii) the amounts derived and incurred by them in performing the research and development activities on behalf of other persons; and
 - (ke) the transfer under [section 24Q](#DLM2687906) of an amount of an employee's payroll donation to the recipient of the donation; and
-- (l) every employer’s superannuation contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer’s superannuation contribution, the occasion of making it, and any related tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007; and
+- (l) every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007; and
 - (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 - (m) the financial position of the foreign trust,—
 
-and shall retain in New Zealand all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate:
+and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
 
-provided that the Commissioner may, on application in writing being made to the Commissioner in that behalf, authorise any such person, by notice, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
+(2BA) A taxpayer required by subsection (2) to keep and retain a record must keep and retain the record—
+
+- (a) in English, or in a language in which the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record; and
+- (b) at a place in New Zealand, or at a place outside New Zealand where—
+  - (i) the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record:
+  - (ii) the record is kept by a person authorised by the Commissioner under subsection (8) to keep records for taxpayers that include the taxpayer.
 
 (2B) A taxpayer referred to in subsection (2)(e) who is required by subsection (2) to retain records is not required to retain those records for a period of more than 7 years after the end of the income year to which the records relate.
 
@@ -2851,6 +2861,23 @@ provided that the Commissioner may, on application in writing being made to the 
     - (C) if the trust carries on a business, the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the administration of the trust:
 - (e) for the purposes of subsection (2)(kc), other documents evidencing research and development activities.
 
+(8) The Commissioner may, upon application in writing by the taxpayer or person, authorise for the purposes of subsection (2BA),—
+
+- (a) a taxpayer to keep and retain a record or type of record—
+  - (i) in a language other than English:
+  - (ii) at a place outside New Zealand:
+- (b) a person to hold, for taxpayers, records—
+  - (i) at places outside New Zealand; and
+  - (ii) in a form approved by the Commissioner; and
+  - (iii) accessible by the Commissioner in a way approved by the Commissioner.
+
+(9) The Commissioner may, for an authorisation under subsection (8) of a person,—
+
+- (a) impose reasonable conditions on the authorisation:
+- (b) reasonably vary the conditions on the authorisation:
+- (c) withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
+- (d) give public notice of an action under subsection (8)(b) or this subsection, in a publication chosen by the Commissioner.
+
 1976 No 65 s 428; 1994 No 76 s 73
 
 <details><summary>Amendment history</summary>
@@ -2869,11 +2896,16 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(1)(c)(v): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)(c)(v): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)(e): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 2 November 2012, by [section 171(1)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2): amended, on 2 November 2012, by [section 171(1)(c)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2): amended, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2): amended (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by [section 171(1)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(cb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -2895,12 +2927,15 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(2)(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by [section 605(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 22(2)(l): amended (with effect on 1 April 2008), on 2 November 2012, by [section 171(1)(d)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)(l): amended, on 1 April 2008, by [section 17](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107180) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(m): added (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by [section 211(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(3): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(3): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -2919,6 +2954,8 @@ provided that the Commissioner may, on application in writing being made to the 
 - Section 22(7)(d): added, on 1 October 2006, by [section 211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)(d)(iii)(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(7)(e): added, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(8): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(9): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -2982,10 +3019,14 @@ provided that the Commissioner may, on application in writing being made to the 
 
 #### 23 Keeping of returns where information transmitted electronically
 
-(1) Where information contained in a taxpayer's return has been transmitted by electronic means in the prescribed electronic format in accordance with [section 36](#DLM351127), the taxpayer shall retain or cause to be retained the return (being the signed hard copy transcript of the information so transmitted) for—
+(1) Where information contained in a taxpayer's return has been transmitted by electronic means in the prescribed electronic format in accordance with [section 36](#DLM351127), the taxpayer shall retain or cause to be retained—
 
-- (a) 7 years after the end of the income year to which the return relates; or
-- (b) such greater period as the Commissioner requires under [section 22](#DLM350462) in relation to any other records of the taxpayer, where the Commissioner gives the taxpayer notice of a further retention period under subsection (5) of that section.
+- (a) the return in the form of—
+  - (i) a signed hard-copy transcript of the information transmitted:
+  - (ii) an electronic form meeting the requirements of [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002; and
+- (b) for a period of—
+  - (i) 7 years after the end of the income year to which the return relates; or
+  - (ii) a greater period that the Commissioner requires under [section 22](#DLM350462) for other records of the taxpayer, if the Commissioner gives the taxpayer notice of a further retention period under section 22(5).
 
 (2) This section does not require the retention of any return—
 
@@ -2997,7 +3038,7 @@ provided that the Commissioner may, on application in writing being made to the 
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1)(a): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 212(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370278) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 23(1): replaced, on 2 November 2012, by [section 172](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 23(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 23(2)(b): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 23(2)(c): added, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -3512,7 +3553,7 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - (b) is sent by post addressed to the recipient at the recipient's last known place of abode or business; or
 - (c) is given personally to any other person authorised to act on behalf of the recipient; or
 - (d) is sent by post addressed to that other person at that other person's last known place of abode or business; or
-- (e) is sent electronically to the recipient or to a person authorised to act on behalf of the recipient and the recipient or the authorised person agree to receiving the certificate this way.
+- (e) is made available electronically to the recipient or to a person authorised to act on behalf of the recipient and the recipient or the authorised person agrees to having the certificate made available in this way.
 
 (11) In this section, a dividend that is resident passive income paid by an RWT proxy as described in [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 is treated as being interest.
 
@@ -3550,7 +3591,7 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(9): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(10): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(10)(d): amended, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 74(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 25(10)(e): added, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 74(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 25(10)(e): replaced (with effect on 17 October 2002), on 2 November 2012 (applying to RWT withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in the 2001–02 and subsequent income years), by [section 173(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985979) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 25(11): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -3738,7 +3779,8 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - (a) is given to the shareholder personally; or
 - (b) is sent by post addressed to the shareholder's usual or last known place of abode or business; or
 - (c) is given personally to any person authorised to act on behalf of the shareholder; or
-- (d) is sent by post addressed to that other person at that other person's last known place of abode or business.
+- (d) is sent by post addressed to that other person at that other person's last known place of abode or business; or
+- (e) is made available electronically to the shareholder or to a person authorised to act on behalf of the shareholder and the shareholder or the authorised person agrees to having the shareholder dividend statement made available in this way.
 
 1976 No 65 s 394I
 
@@ -3761,6 +3803,8 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - Section 29(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 213(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1C)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(2)(d): amended, on 2 November 2012, by [section 174](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505211) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 29(2)(e): inserted, on 2 November 2012, by [section 174](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505211) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -3868,9 +3912,10 @@ A share user under a share-lending arrangement who pays a replacement payment to
 (2) A notice is treated as having been given to a member if the notice is—
 
 - (a) given to the member personally; or
-- (b) is sent by post to the member's usual or last known place of abode or business; or
-- (c) is given personally to a person authorised to act on behalf of the member; or
-- (d) is sent by post to the person at their last known place of abode or business.
+- (b) sent by post to the member's usual or last known place of abode or business; or
+- (c) given personally to a person authorised to act on behalf of the member; or
+- (d) sent by post to the authorised person at their last known place of abode or business; or
+- (e) made available electronically to the member or to a person authorised to act on behalf of the member and the member or the authorised person agrees to having the notice made available in this way.
 
 <details><summary>Amendment history</summary>
 
@@ -3882,6 +3927,10 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31(1)(ed): amended, on 1 April 2008, by [section 194(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ee): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ee): amended, on 1 April 2008, by [section 194(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(2)(b): amended, on 2 November 2012, by [section 175(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2)(c): amended, on 2 November 2012, by [section 175(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2)(d): replaced, on 2 November 2012, by [section 175(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2)(e): inserted, on 2 November 2012, by [section 175(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -4412,7 +4461,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
     - (A) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
     - (BA) *\[Repealed\]*
     - (B) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
-  - (via) dividends if that person's annual gross income is more than $70,000; and
+  - (via) *\[Repealed\]*
   - (vib) taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
   - (vii) interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
   - (viii) *\[Repealed\]*
@@ -4520,8 +4569,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(vi)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(i)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(l)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(via): inserted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)(b)(via): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(m)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(via): repealed, on 2 November 2012, by [section 178](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985982) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 33A(1)(b)(vib): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 90(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33A(1)(b)(vib): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(j)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -4730,9 +4778,10 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
 
 (3) Where a taxpayer or registered person, or agent of a taxpayer or registered person, transmits to the Commissioner in the prescribed electronic format the information contained in any return of the taxpayer or registered person in accordance with an approval given under subsection (1),—
 
-- (a) the taxpayer or registered person shall retain or cause to be retained a hard copy transcript of the information so transmitted; and
-- (b) the hard copy transcript shall be deemed to be the return of the taxpayer or registered person, and shall be signed by the taxpayer or registered person in accordance with [section 40](#DLM351184) and held by the taxpayer or registered person on behalf of the Commissioner; and
-- (ba) paragraph (b) does not apply to an employer monthly schedule or annual reconciliation statement under [section 57B](#DLM351593) furnished electronically; and
+- (a) the taxpayer or registered person shall retain or cause to be retained the information in—
+  - (i) a hard-copy transcript:
+  - (ii) an electronic form meeting the requirements of [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002; and
+- (b) if no electronic form under paragraph (a)(ii) of a return is retained, and the return is not an employer monthly schedule or annual reconciliation statement under [section 57B](#DLM351593), the hard-copy transcript must be signed under [section 40](#DLM351184) and held by the taxpayer or registered person on behalf of the Commissioner; and
 - (c) the information transmitted to the Commissioner shall be treated for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
 (4) In this section, **registered person** has the same meaning as in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985.
@@ -4741,8 +4790,9 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
 
 - Section 36: substituted, on 12 December 1995, by section 4(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 36(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 36(3)(ba): inserted, 7 October 1998 (applying on and after 1 April 1999), by [section 11(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431935) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36(3)(ba): amended, on 1 October 2007, by [section 54](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408506) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 36(3)(a): replaced, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 36(3)(b): replaced, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 36(3)(ba): repealed, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -5748,9 +5798,9 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <a id="DLM351529"></a>
 
-#### 47 ESCT statements provided by employers
+#### 47 ESCT statements provided by employers and others
 
-(1) This section applies when an employer or PAYE intermediary withholds in a period an amount of ESCT from an employer’s superannuation contribution.
+(1) This section applies when an employer, person, or PAYE intermediary withholds in a period an amount of ESCT from an employer's superannuation cash contribution.
 
 (2) The employer or PAYE intermediary must deliver to the Commissioner a PAYE payment form showing the amount of employer’s superannuation contribution, the amount of ESCT relating to the contribution, and any other particulars required by the Commissioner as follows:
 
@@ -5761,6 +5811,8 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 47: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 47 heading: amended (with effect on 1 April 2008), on 2 November 2012, by [section 186(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 47(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 186(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -6017,7 +6069,7 @@ that person shall provide to the Commissioner the information required to be pro
 
 (6) The Commissioner may vary any of the requirements of this section in relation to any person or class of persons in such cases and to such extent as the Commissioner thinks fit, and in every such case this section shall apply as so varied.
 
-(7) In this section, a dividend that to which [section RE 3(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies is treated as being interest.
+(7) In this section, a dividend to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies is treated as being interest.
 
 1976 No 65 s 327I
 
@@ -6047,6 +6099,7 @@ that person shall provide to the Commissioner the information required to be pro
 - Section 51(5C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 220(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370294) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 51(5C)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(7): added (with effect on 21 December 2004), on 21 June 2005, by [section 130](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356051) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 51(7): amended, on 2 November 2012, by [section 187](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505217) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 51(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -6225,6 +6278,8 @@ Every authorised savings institution shall, not later than 15 May in each year,�
   - (ii) 15 January after the end of the exit period, if the period ends in November; and
 - (b) for an investor who holds an investor interest at the end of the tax year, for the tax year by the end of the month after the end of the tax year.
 
+(5B) Despite subsection (5), a foreign investment zero-rate PIE is not required to carry out the responsibilities in relation to exiting investors as described in subsection (5) for a tax year if the only exiting investors of the PIE in the tax year are notified foreign investors. Instead, the PIE must provide the required information in its return for the tax year.
+
 (6) If the PIE voluntarily makes a payment of income tax under [section HM 45](../2007/97-income-tax-act-2007.md#DLM2888807) of that Act for a period in a tax year that is not included in a return required under subsection (5), the PIE must file a return in the prescribed form as described in subsection (2)—
 
 - (a) the end of the month that follows the month in which the period ends:
@@ -6248,6 +6303,7 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 <details><summary>Amendment history</summary>
 
 - Section 57B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57(5B): inserted, on 2 November 2012, by [section 188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505218) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 57B(7)(a): substituted, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 57B(7)(ab): inserted, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -10904,8 +10960,8 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 (2) A CFC satisfies this subsection if—
 
 - (a) the CFC is controlled by a company resident in New Zealand that—
-  - (i) has a business of insurance registered and rated under the [Insurance Companies (Ratings and Inspection) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md):
-  - (ii) is in the same group of companies as a company resident in New Zealand that has a business of insurance registered and rated under that Act; and
+  - (i) has a business of insurance to which [section 60(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839) of the Insurance (Prudential Supervision) Act 2010 applies:
+  - (ii) is in the same group of companies as a company resident in New Zealand that has a business of insurance to which [section 60(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839) of that Act applies; and
 - (b) the CFC has, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 - (c) the CFC or a company in the group of companies to which the CFC belongs, before and after 30 June 2009,—
   - (i) was controlled by a New Zealand resident; and
@@ -10917,7 +10973,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
   - (i) was controlled by a New Zealand resident; and
   - (ii) had, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 - (b) each CFC is—
-  - (i) controlled by a company resident in New Zealand that has a business of insurance registered and rated under the [Insurance Companies (Ratings and Inspection) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) or that is in the same group of companies as such a company; and
+  - (i) controlled by a company resident in New Zealand that has a business of insurance to which [section 60(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839) of the Insurance (Prudential Supervision) Act 2010 applies or that is in the same group of companies as such a company; and
   - (ii) is incorporated in the same country or territory as the other CFCs; and
   - (iii) is subject to the laws of the country or territory; and
   - (iv) is liable in the country or territory to income tax on its income; and
@@ -10952,6 +11008,9 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 652](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(2)(a)(i): replaced (with effect on 7 March 2012), on 2 November 2012, by [section 194(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 91AAQ(2)(a)(ii): replaced (with effect on 7 March 2012), on 2 November 2012, by [section 194(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 91AAQ(3)(b)(i): amended (with effect on 7 March 2012), on 2 November 2012, by [section 194(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(4)(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 147(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324223) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 147(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324223) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(8): amended, on 7 September 2010, by [section 150](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955220) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -11333,6 +11392,8 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - (b) the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 - (c) the applicant has outstanding debts relating to earlier binding ruling applications.
 
+(3B) Despite subsection (1), the Commissioner may decide to not make a private ruling, to the extent to which it would be a ruling on how [section GA 1](../2007/97-income-tax-act-2007.md#DLM1516864) of the Income Tax Act 2007 applies or would apply.
+
 (4) The Commissioner may not make a private ruling if—
 
 - (a) the application for the ruling would require the Commissioner to determine a proscribed question; or
@@ -11363,6 +11424,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91E(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(b): amended (with effect on 1 October 1996), on 23 September 1997, by [section 75(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(3)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3B): inserted, on 2 November 2012, by [section 195](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985993) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91E(4)(a): amended, on 7 September 2010, by [section 154(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(i): substituted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -11481,11 +11543,17 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - (d) state the propositions of law (if any) which are relevant to the issues raised in the application; and
 - (e) provide a draft ruling.
 
+(1B) In the case of an application for a private ruling that relates to how either [sections GC 6 to GC 14](../2007/97-income-tax-act-2007.md#DLM1517090) or [YD 5](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007 applies, or would apply, the applicant must state in a notice, signed by them and sent to the Commissioner at the same time as the application described in subsection (1), that—
+
+- (a) they have examined the application; and
+- (b) to the best of their knowledge and belief, the information disclosed for the application is comprehensive.
+
 (2) If the Commissioner considers that it would be unreasonable to require the applicant to comply with any of the requirements in paragraphs (c) to (e) of subsection (1), the Commissioner may waive those requirements.
 
 <details><summary>Amendment history</summary>
 
 - Section 91ED: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91ED(1B): inserted, on 2 November 2012, by [section 196](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985994) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -12531,7 +12599,7 @@ by the partnership or the other group of persons, as the case may be.
 
 #### 98 Assessment of ESCT
 
-(1) The Commissioner may, in respect of any employer who is chargeable with ESCT under [section RD 67](../2007/97-income-tax-act-2007.md#DLM1520168) of the Income Tax Act 2007, make an assessment of the amount of the employer’s superannuation contribution on which, in the Commissioner's judgment, ESCT ought to be imposed and an assessment of the amount of that tax, and that employer shall be liable to pay the tax so assessed except so far as the employer establishes in proceedings challenging the assessment that the assessment is excessive or that the employer is not chargeable with the tax so assessed.
+(1) The Commissioner may, in respect of any employer or person who is chargeable with ESCT under [section RD 67](../2007/97-income-tax-act-2007.md#DLM1520168) of the Income Tax Act 2007, make an assessment of the amount of the employer's superannuation cash contribution on which, in the Commissioner's judgment, ESCT ought to be imposed and an assessment of the amount of that tax, and that employer or person shall be liable to pay the tax so assessed except so far as the employer or person establishes in proceedings challenging the assessment that the assessment is excessive or that the employer or person is not chargeable with the tax so assessed.
 
 (2) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply, so far as may be, with respect to every assessment made under subsection (1) of this section as if—
 
@@ -12545,6 +12613,8 @@ by the partnership or the other group of persons, as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 98 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 199(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985998) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 98(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 199(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985998) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 98(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(1): amended, on 1 October 1996, by [section 21(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392973) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 98(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -16868,7 +16938,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 - (c) an amount of tax withheld for—
   - (i) resident passive income:
   - (ii) non-resident passive income:
-  - (iii) an employer’s superannuation contribution:
+  - (iii) an employer's superannuation cash contribution:
 - (d) a deduction of contribution that was payable under Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006:
 - (e) a salary or wage deduction made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
 - (f) *\[Repealed\]*
@@ -16905,6 +16975,7 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A(5)(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)(c)(iii): amended (with effect on 1 April 2008), on 2 November 2012, by [section 202](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986007) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 143A(5)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(e): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -18809,6 +18880,8 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) making a claim stating why recovery of outstanding tax would place the taxpayer in serious hardship; or
 - (b) requesting to enter into an instalment arrangement with the Commissioner by telephone or in writing.
 
+(1B) For the purposes of subsection (1)(a), when assessing whether recovery would place the taxpayer in serious hardship, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
+
 (2) The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)(a) by notice.
 
 (3) Upon receiving a request, the Commissioner may—
@@ -18825,6 +18898,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Section 177: substituted, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177(1B): inserted, on 2 November 2012, by [section 203](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986008) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 177(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -18926,7 +19000,10 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 (4) Despite subsection (2), the Commissioner may reinstate all or part of the outstanding tax written off if the Commissioner receives, by operation of law, additional funds in respect of a taxpayer after the taxpayer becomes bankrupt, is liquidated or if additional funds due to the taxpayer's estate are discovered after the taxpayer's estate has been distributed.
 
-(5) If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, the Commissioner must extinguish all or part of the taxpayer's tax loss, by dividing the amount written off by 33% and reducing the tax loss by that amount.
+(5) If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, the Commissioner must extinguish all or part of the taxpayer's tax loss, by—
+
+- (a) dividing the amount written off by 0.33 and reducing the tax loss by that amount, if the taxpayer is not a company; or
+- (b) dividing the amount written off by 0.28 and reducing the tax loss by that amount, if the taxpayer is a company.
 
 (5B) If the Commissioner writes off outstanding tax for a taxpayer who has a tax credit carried forward under [section LE 3](../2007/97-income-tax-act-2007.md#DLM1518034) of the Income Tax Act 2007, the Commissioner must extinguish an amount of the tax credit on a one-for-one basis.
 
@@ -18950,7 +19027,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by [section 100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 177C(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 77C(5): replaced, on 2 November 2012, by [section 204](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986009) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 177C(5B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(6): substituted, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -20427,13 +20504,14 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (2) The Commissioner may charge the taxpayer, at the time that the taxpayer uses the service, a fee for the service. The fee, if it is charged, must be paid on top of the amount, and as part of the same payment (using the same service).
 
-(3) The fee for the service is 1.42% of the amount.
+(3) The fee for the service is 1.42% of the amount, plus any GST.
 
 (4) Despite subsection (3), the Governor-General may from time to time, by Order in Council, change the fee, with effect from a date specified in the Order in Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 226C: inserted, on 29 August 2011, by [section 190](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389036) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 226C(3): amended, on 2 November 2012, by [section 205](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986010) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -21325,6 +21403,124 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 - (a) in a return of income that they have furnished on or before 24 November 2010:
 - (b) in a notice of proposed adjustment that is issued on or before 24 November 2010.
 
+**Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012**
+
+2012-11-02
+
+see section 2
+
+<a id="DLM4879903"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802).
+
+<a id="DLM4879904"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
+
+(2) Section 251(1) and (4) come into force on 1 February 1995.
+
+(3) Section 251(2) and (5) come into force on 1 April 1998.
+
+(4) Section 251(3) and (6) come into force on 1 October 2001.
+
+(5) Section 173 comes into force on 17 October 2002.
+
+(6) Section 209(2) and (3) come into force on 1 April 2003.
+
+(7) Sections 209(1) and 214(1) come into force on 1 January 2005.
+
+(8) Sections 170(2) and (5), 241, 242, 244, 245, 246, and 247 come into force on 1 April 2005.
+
+(9) Section 243 comes into force on 1 April 2006.
+
+(10) Section 248 comes into force on 1 October 2007.
+
+(11) Sections 11, 16, 21, 23, 30, 37, 38, 39, 69, 72, 82, 84, 85(1), (2), (3), (7), and (9), 86, 115, 117, 120, 122, 124, 125, 126(1), 127(2), 134, 136, 139, 140(1), (2), and (4), 141, 143, 144, 145, 153, 154(7), (11), (12), (17), and (43), 162(3), (4), and (7), 170(3) and (6), 171(1)(b) and (d), 186, 199, and 202 come into force on 1 April 2008.
+
+(12) Section 83 comes into force on 1 April 2009.
+
+(13) Section 154(30) comes into force on 9 June 2009.
+
+(14) Sections 24(1), (3), (4), and (6), 25(1), (3), (4), and (6), 28, 40, 41, 42(1), (2), (6), (7), and (8), 43(1) to (6), 44, 52, 63, 64, 65, 76, 114, 129, 131, 132, 146, and 154(8) and (44) come into force on 30 June 2009.
+
+(15) Sections 68 and 154(40) come into force on 1 July 2009.
+
+(16) Section 152 comes into force on 1 February 2010.
+
+(17) Sections 98 and 100 come into force on 1 April 2010.
+
+(18) Section 66 comes into force on 30 June 2010.
+
+(19) Sections 31, 32, 53, 54, and 55 come into force on 1 July 2010.
+
+(20) Section 45 comes into force on 1 August 2010.
+
+(21) Sections 12, 13, 18, 19, 20, 29, 35, 36, 56, 57, 58, 59, 60, 61, and 73 come into force on 4 September 2010.
+
+(22) Sections 27 and 33 come into force on 7 September 2010.
+
+(23) Section 154(3), (4), and (42) come into force on 1 October 2010.
+
+(24) Section 154(5) comes into force on 27 October 2010.
+
+(25) Sections 154(22) and 207(3) come into force on 1 November 2010.
+
+(26) Sections 154(28), 155, 156(a), and 158 come into force on 1 January 2011.
+
+(27) Sections 78, 79, 80, 81, 111, 112, 123, 126(2) and (3), 127(1) and (3), 154(6), (9), (10), (14), (19), (27), and (32), 162(1), (2), (5), (6), and (8), 207(2) and (4), 208(2) and (3), 210, 211, 212, 214, 215, 216, 217, 218, 221, 222, 223, 224, 225, and 226 come into force on 1 April 2011.
+
+(28) Sections 24(2) and (7), 25(2) and (7), 42(3), (4), (5), and (9), 43(7) and (8), 46, 48, 49, 50, 116, 128, and 133 come into force on 1 July 2011.
+
+(29) Sections 90, 91, 97, 252, 253, 254, and 255 come into force on 29 August 2011.
+
+(30) Section 208(1) comes into force on the date of introduction of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill.
+
+(31) Sections 47 and 51 come into force on 1 October 2011.
+
+(32) Section 194 comes into force on 7 March 2012.
+
+(33) Sections 70, 85(4), (5), (6), and (8), 89, 94, 140(3), 142, 154(20) and (33), and 163(2) come into force on 1 April 2012.
+
+(34) Section 168(1)(d) comes into force on 31 May 2012.
+
+(35) Sections 71, 228, 229, 230, 235, and 238 come into force on 1 July 2012.
+
+(36) Sections 6, 7, 8, 9, 10, 147, 148, 151, and 154(2), (31), (37), and (39) come into force on 1 October 2012.
+
+(37) Sections 88, 93(2), 99, 101, 103, 104(2), 107, 118, 150, 154(18) and (29), 163(3), 166, 168(1)(a) to (c) and (e) and (3), 231, and 234 come into force on 1 April 2013.
+
+(38) Sections 137, 154(25), 170(4), 171(3), 176, 177, 179, 180, 181, 183, 184, 185, 189, 190, 191, 192, 193, 197, 198, 200, 201, and 239 come into force on 1 April 2016 or on an earlier date set by Order in Council.
+
+(39) Section 168(2) and (4) come into force on 1 April 2014.
+
+<a id="DLM4880128"></a>
+
+## Part 3 Amendments to Tax Administration Act 1994
+
+<a id="DLM4880129"></a>
+
+#### 169 Tax Administration Act 1994
+
+This Part amends the Tax Administration Act 1994.
+
+<a id="DLM4880130"></a>
+
+#### 170 Interpretation
+
+(1)–(4) *Amendment(s) incorporated in the Act(s)*.
+
+(5) Subsection (2) applies for the 2005–06 and later income years. However, subsection (2) does not apply to a person in relation to a tax position taken by the person—
+
+- (a) in the period from 1 April 2005 to the date of introduction of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill; and
+- (b) relating to the treatment of a petroleum permit or replacement permit; and
+- (c) relying on the definition of **petroleum permit** as it was before the amendment made by subsection (2).
+
+(6) Subsection (3) applies for the 2008–09 and later income years.
+
 **Reprints notes**
 
 ### 1 General
@@ -21340,6 +21536,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 170(1)–(3), (5), (6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964), [171(1), (2), (4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977), [172–175](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978), [178](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985982), [182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985), [186–188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988), [194–196](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379), [199](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985998), [202–205](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986007)
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
 
