@@ -10,15 +10,21 @@ gazetted: "2007-05-03"
 
 # Securities Act (KCL Investments Limited) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/101-securities-act-kcl-investments-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/101-securities-act-kcl-investments-limited-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/101-securities-act-kcl-investments-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/101/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/101-securities-act-kcl-investments-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/101-securities-act-kcl-investments-limited-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/101-securities-act-kcl-investments-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/101/en/2012-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 3 November 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (KCL Investments Limited) Exemption Notice 2007: expired, on 3 November 2012, by [clause 3](#DLM434713).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -664,7 +670,7 @@ J Diplock,<br>Chairperson.
 
 ### 1 General
 
-This is a reprint of the Securities Act (KCL Investments Limited) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (KCL Investments Limited) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 3 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -704,6 +710,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (KCL Investments Limited) Exemption Notice 2007 (SR 2007/101): [clause 3](#DLM434713)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
