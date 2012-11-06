@@ -10,9 +10,9 @@ gazetted: "2006-11-09"
 
 # Commodity Levies (Pipfruit) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/338-commodity-levies-pipfruit-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/338-commodity-levies-pipfruit-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/338-commodity-levies-pipfruit-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/338/en/2006-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/338-commodity-levies-pipfruit-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/338-commodity-levies-pipfruit-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/338-commodity-levies-pipfruit-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/338/en/2012-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 November 2006
+**Version as at:** 6 November 2012
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Commodity Levies (Pipfruit) Order 2006 is administered by the Ministry of Agriculture and Forestry.
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Pipfruit) Order 2006: revoked, on 6 November 2012, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Agriculture, makes the following order.
 
@@ -49,6 +55,12 @@ This order comes into force on the 28th day after the date of its notification i
 [Commodity Levies (Pipfruit) Order 2006](#DLM414999)
 
 Expiry - see Explanatory Note
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 27 November 2007, by [section 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) of the Subordinate Legislation (Confirmation and Validation) Act 2007 (2007 No 103).
+
+</details>
 
 <a id="DLM415307"></a>
 
@@ -499,9 +511,9 @@ Date of notification in *Gazette*: 9 November 2006.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Pipfruit) Order 2006. The reprint incorporates all the amendments to the Commodity Levies (Pipfruit) Order 2006 as at 10 November 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Pipfruit) Order 2006. The reprint incorporates all the amendments to the order as at 6 November 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -511,7 +523,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -539,3 +551,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2007 (2007 No 103): [section 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
