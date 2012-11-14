@@ -9,9 +9,9 @@ assent: "1975-09-30"
 
 # Mount Maunganui Borough Reclamation and Empowering Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/local/1975/11/en/1993-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/local/1975/11/en/2012-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 1993
+**Version as at:** 14 November 2012
 
 **Assent:** 30 September 1975
 
@@ -20,6 +20,12 @@ assent: "1975-09-30"
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+<details><summary>Amendment history</summary>
+
+- Mount Maunganui Borough Reclamation and Empowering Act 1975: repealed, on 14 November 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2012/3-mount-maunganui-borough-reclamation-and-empowering-act-repeal-act-2012.md) of the Mount Maunganui Borough Reclamation and Empowering Act Repeal Act 2012 (2012 No 3 (L)).
+
+</details>
 
 An Act to authorise the Mount Maunganui Borough Council to reclaim tidal lands constituting part of the bed of the Harbour of Tauranga and to develop such reclaimed land for sewerage and other municipal purposes
 
@@ -127,7 +133,7 @@ All that area in the South Auckland Land District, Tauranga County, situated in 
 
 ### 1 General
 
-This is a reprint of the Mount Maunganui Borough Reclamation and Empowering Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 1993, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mount Maunganui Borough Reclamation and Empowering Act 1975. The reprint incorporates all the amendments to the Act as at 14 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -167,5 +173,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Mount Maunganui Borough Reclamation and Empowering Act Repeal Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2012/3-mount-maunganui-borough-reclamation-and-empowering-act-repeal-act-2012.md) (2012 No 3 (L))
 
 Health Amendment Act 1993 (1993 No 24): [section 38(3)(a)](../../public/1993/24-health-amendment-act-1993.md#DLM296637)
