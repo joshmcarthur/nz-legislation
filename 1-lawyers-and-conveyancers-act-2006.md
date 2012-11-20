@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2012-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 20 November 2012
 
 **Assent:** 20 March 2006
 
@@ -212,7 +212,7 @@ In this Act, unless the context otherwise requires,—
   - (i) conveyancing practitioners of the kind described in paragraph (b); or
   - (ii) persons who are administrators of the estates of persons who, at the time of their death, were conveyancing practitioners of the kind described in paragraph (b); and
 - (d) has as its shareholders, in respect of shares that do not confer voting rights, no persons other than—
-  - (i) conveyancing practitioners of the kind described in paragraph (b); or
+  - (i) conveyancing practitioners of the kind described in paragraph (b) (any 1 or more or each of whom may, but none of whom is required to, hold those shares as a trustee of a qualifying trust); or
   - (ii) persons who are relatives of conveyancing practitioners of the kind described in paragraph (b); or
   - (iii) persons who are administrators of the estates of persons who, at the time of their death, were shareholders of the kind described in subparagraph (i) or subparagraph (ii)
 
@@ -226,7 +226,7 @@ In this Act, unless the context otherwise requires,—
   - (i) lawyers of the kind described in paragraph (b); or
   - (ii) persons who are administrators of the estates of persons who, at the time of their death, were lawyers of the kind described in paragraph (b); and
 - (d) has as its shareholders, in respect of shares that do not confer voting rights, no persons other than—
-  - (i) lawyers of the kind described in paragraph (b); or
+  - (i) lawyers of the kind described in paragraph (b) (any 1 or more or each of whom may, but none of whom is required to, hold those shares as a trustee of a qualifying trust); or
   - (ii) persons who are relatives of lawyers of the kind described in paragraph (b); or
   - (iii) persons who are administrators of the estates of persons who, at the time of their death, were shareholders of the kind described in subparagraph (i) or subparagraph (ii)
 
@@ -312,6 +312,11 @@ whether of New Zealand or any other country
   - (i) which is contained in an electronic file or record; and
   - (ii) which can be filled in, in whole or in part, before being transmitted electronically or being reproduced by printing it from that electronic file or record
 
+**qualifying trust** means, for the purposes of the definitions in this section of incorporated conveyancing firm and incorporated law firm, a trust in which—
+
+- (a) each beneficiary is a relative of 1 or more of the trustees; and
+- (b) each trustee is (for an incorporated conveyancing firm) a conveyancing practitioner, or (for an incorporated law firm) a lawyer, who is actively involved in the provision by the body corporate of regulated services
+
 **record** includes—
 
 - (a) any file, register, ledger, book of account, or passbook, and any reproduction or copy of any of them or of any entry in any of them; and
@@ -362,7 +367,7 @@ whether of New Zealand or any other country
 - (b) a parent or grandparent of the conveyancing practitioner or lawyer:
 - (c) a step-parent of the conveyancing practitioner or lawyer:
 - (d) a brother, sister, half-brother, or half-sister of the conveyancing practitioner or lawyer:
-- (e) a child of the conveyancing practitioner or lawyer:
+- (e) a child or grandchild of the conveyancing practitioner or lawyer:
 - (f) a step-child of the conveyancing practitioner or lawyer:
 - (g) a parent of the conveyancing practitioner's or lawyer's spouse, civil union partner, or de facto partner
 
@@ -429,6 +434,10 @@ whether of New Zealand or any other country
 - Section 6 **employee**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 6 **employer organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 **health professional organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 **incorporated conveyancing firm** paragraph (d)(i): amended, on 20 November 2012, by [section 8(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 **incorporated law firm** paragraph (d)(i): amended, on 20 November 2012, by [section 8(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 **qualifying trust**: inserted, on 20 November 2012, by [section 8(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 **relative** paragraph (e): amended, on 20 November 2012, by [section 8(4)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 **union**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 
 </details>
@@ -1442,7 +1451,7 @@ On the making by the High Court of an order admitting any person as a barrister 
 
 #### 58 Striking off and restoration of names by order of Disciplinary Tribunal or High Court
 
-(1) On the publication in the *Gazette* of a notice of an order made by the Lawyers and Conveyancers Disciplinary Tribunal, or by the High Court on appeal from the Lawyers and Conveyancers Disciplinary Tribunal, that the name of a barrister and solicitor be struck off the roll, the Registrar must forthwith strike that name off the roll.
+(1) On the publication in the *Gazette* of a notice of an order made by the Lawyers and Conveyancers Disciplinary Tribunal, or by the High Court on appeal from the Lawyers and Conveyancers Disciplinary Tribunal, that the name of a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act be struck off the roll, the Registrar must forthwith strike that name off the roll.
 
 (2) On the publication in the *Gazette* of a notice of an order made by the Lawyers and Conveyancers Disciplinary Tribunal that the name of a person be restored to the roll, and on payment of the prescribed restoration fee, the Registrar must restore that name to the roll.
 
@@ -1450,11 +1459,17 @@ On the making by the High Court of an order admitting any person as a barrister 
 
 1982 No 123 s [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 20 November 2012, by [section 10](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872801) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
+
 <a id="DLM365779"></a>
 
 #### 59 Removal from roll if deemed registration ceases in some circumstances
 
-(1) The Registrar must remove from the roll the name of a barrister and solicitor who—
+(1) The Registrar must remove from the roll the name of a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act who—
 
 - (a) was admitted under [section 52(4)](#DLM365771); and
 - (b) had deemed registration under the [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) at the time he or she was admitted,—
@@ -1466,6 +1481,12 @@ if the Registrar receives written notice from a Registrar acting as a local regi
 (3) The expenses incurred in publishing the notice must be paid by the person whose name is removed.
 
 1982 No 123 [s 51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1): amended, on 20 November 2012, by [section 11](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872802) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM365780"></a>
 
@@ -3174,12 +3195,22 @@ If, under [section 154(a)](#DLM366194), a Standards Committee lays before the Di
 - (c) describe the right of review conferred by [section 193](#DLM366740); and
 - (d) state the period within which an application for a review of the determination or of any such order or both may be lodged (which period is prescribed by [section 198(b)](#DLM366745)).
 
+(2A) A duty under subsection (1) (read with [sections 6](#DLM364948) and [193 to 197](#DLM366740)) to forthwith give written notice to each member of a class (of related persons) in column 1 of a row of the following table is performed sufficiently by forthwith giving written notice only to the individual or smaller class (of related persons) in column 2 of that row:
+
+|  |  |  |
+| --- | --- | --- |
+|  | **Column 1**<br>**Class** | **Column 2**<br>**Individual or smaller class** |
+| 1 | All persons who practise in partnership with the practitioner | Any 1 of those persons who practise in partnership with the practitioner |
+| 2 | All directors of an incorporated law firm or incorporated conveyancing firm in which the practitioner practises | Any 1 of those directors of that firm |
+| 3 | All shareholders of an incorporated law firm or incorporated conveyancing firm in which the practitioner practises | All shareholders of that firm who are shareholders of that firm in respect of shares that confer voting rights |
+
 (3) If the person who is the subject of the determination is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the Standards Committee must provide a written notice of the determination to the Secretary for Justice.
 
 1993 No 28 [s 71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 158(2A): inserted, on 20 November 2012, by [section 13](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872804) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 158(3): added, on 1 July 2011, by [section 140](../2011/4-legal-services-act-2011.md#DLM3143010) of the Legal Services Act 2011 (2011 No 4).
 
 </details>
@@ -3771,8 +3802,14 @@ In the case of the exercise by a Standards Committee (or by any person on its be
 Every application for a review under [section 193](#DLM366740) must—
 
 - (a) be in the prescribed form; and
-- (b) be lodged with the Legal Complaints Review Officer within 30 working days after the determination, requirement, or order is made, or the direction is given, or the function or power is performed or exercised, by the Standards Committee (or by any person on its behalf or with its authority); and
+- (b) be lodged with the Legal Complaints Review Officer within 30 working days after a copy or notice of the determination, requirement, or order made, or the direction given, or the performance or exercise of the function or power, by the Standards Committee (or by any person on its behalf or with its authority) is served on, given to, or otherwise brought to the attention of, the applicant for review (which, in the absence of proof to the contrary, is presumed to have occurred on the fifth working day after it is made, given, or performed or exercised); and
 - (c) be accompanied by the prescribed fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 198(b): replaced, on 20 November 2012, by [section 12(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765236) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM366746"></a>
 
@@ -4007,10 +4044,20 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 
 (2) The report of the outcome of a review must state the reasons for any decision made, as a result of that review, under [section 205](#DLM366753) or [section 211](#DLM366761).
 
+(2A) A duty under subsection (1)(a)(iii) (read with [sections 6](#DLM364948) and [193 to 197](#DLM366740)) to report the outcome of a review to each member of a class (of related persons) in column 1 of a row of the following table is performed sufficiently by reporting that outcome only to the individual or smaller class (of related persons) in column 2 of that row:
+
+|  |  |  |
+| --- | --- | --- |
+|  | **Column 1**<br>**Class** | **Column 2**<br>**Individual or smaller class** |
+| 1 | All persons who practise in partnership with the practitioner | Any 1 of those persons who practise in partnership with the practitioner |
+| 2 | All directors of an incorporated law firm or incorporated conveyancing firm in which the practitioner practises | Any 1 of those directors of that firm |
+| 3 | All shareholders of an incorporated law firm or incorporated conveyancing firm in which the practitioner practises | All shareholders of that firm who are shareholders of that firm in respect of shares that confer voting rights |
+
 (3) If the person who is the subject of the review is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the Legal Complaints Review Officer must report both the outcome of the review and any recommendations made as a result of the review to the Secretary for Justice.
 
 <details><summary>Amendment history</summary>
 
+- Section 213(2A): inserted, on 20 November 2012, by [section 14](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872806) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 213(3): added, on 1 July 2011, by [section 142](../2011/4-legal-services-act-2011.md#DLM3143012) of the Legal Services Act 2011 (2011 No 4).
 
 </details>
@@ -4321,7 +4368,13 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
 - (a) must, if the proceedings relate to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm, be members who hold office under [section 228(d)](#DLM366781); or
 - (b) must, if the proceedings relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, be members who hold office under [section 228(e)](#DLM366781).
 
-(5) This section is subject to [section 392](#DLM368104).
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 234(5): repealed, on 20 November 2012, by [section 27(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872828) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM366788"></a>
 
@@ -4336,7 +4389,22 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
 
 (3) Every question before the Disciplinary Tribunal or a division of the Disciplinary Tribunal is to be determined by the opinion of the majority of the members present at a sitting of the Disciplinary Tribunal or division, and, if the members are equally divided in their opinions, that of the chairperson prevails.
 
-(4) This section is subject to [sections 244](#DLM366799) and [392](#DLM368104).
+(4) Subsection (1) is subject to subsection (5) (which permits a reduced, specified 3-member quorum for specified purposes) and [section 244(2)](#DLM366797) (which specifies minimum attendance and voting requirements for the making of certain orders).
+
+(5) For the purposes specified in [section 240(4)](#DLM366795) (which relates to interim name suppression orders), and for the purposes of [section 245](#DLM367300) (which relates to interim suspension from practice), the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is (not only compliance with subsection (2)(b) of this section, but also) the following 3 members of the Disciplinary Tribunal:
+
+- (a) the chairperson of the Disciplinary Tribunal; and
+- (b) a lay member of the Disciplinary Tribunal; and
+- (c) either—
+  - (i) a member of the Disciplinary Tribunal appointed under [section 228(d)](#DLM366781) (if the practitioner to whom the charge relates is a lawyer); or
+  - (ii) a member of the Disciplinary Tribunal appointed under [section 228(e)](#DLM366781) (if the practitioner to whom the charge relates is a conveyancing practitioner).
+
+<details><summary>Amendment history</summary>
+
+- Section 235(4): replaced, on 20 November 2012, by [section 15](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872809) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 235(5): inserted, on 20 November 2012, by [section 15](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872809) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 ### Procedure
 
@@ -4404,9 +4472,11 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
 
 - (a) an order prohibiting the publication of any report or account of any part of any proceedings before it, whether held in public or in private:
 - (b) an order prohibiting the publication of the whole or any part of any books, papers, or documents produced at any hearing:
-- (c) subject to subsection (3), an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person.
+- (c) an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person.
 
 (2) Unless it is reversed or modified in respect of its currency by the High Court on appeal under [section 253](#DLM367310), an order made under subsection (1) continues in force until such time as may be specified in the order, or, if no time is specified, until the Disciplinary Tribunal, in its discretion, revokes it on the application of any party to the proceedings in which the order was made or any other person.
+
+(2A) Subsections (1)(c) and (2) are subject to subsection (4).
 
 (3) Subsection (1)(c) does not apply to, or in respect of,—
 
@@ -4421,7 +4491,17 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
   - (viii) the Disciplinary Tribunal:
 - (b) the publication pursuant to [section 256](#DLM367314) of a notice in the *Gazette*.
 
+(4) For the purposes of exercising the Disciplinary Tribunal's powers under subsections (1)(c) and (2) to make or revoke, before the start of the hearing of the charge, an order prohibiting the publication of the name or any particulars of the affairs of the person charged or any other person, the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is, despite [section 235(1)](#DLM366788), the 3-member quorum specified in section 235(5).
+
 1982 No 123 [s 111(2)(b)–(d), (3), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 240(1)(c): amended, on 20 November 2012, by [section 16(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872810) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 240(2A): inserted, on 20 November 2012, by [section 16(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872810) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 240(4): inserted, on 20 November 2012, by [section 16(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872810) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM366796"></a>
 
@@ -4446,11 +4526,11 @@ it may, if it thinks fit, make any 1 or more of the orders authorised by [sectio
 
 - (a) any order that a Standards Committee has power to make under [section 156](#DLM366196) on the final determination of a complaint:
 - (b) an order declaring that, in the opinion of the Disciplinary Tribunal, any of the circumstances specified in [section 163](#DLM366706) exist in respect of the practitioner or former practitioner and directing a Standards Committee to exercise any power under [section 164](#DLM366707) or [section 169](#DLM366712):
-- (c) if the person is a lawyer, an order that his or her name be struck off the roll:
-- (d) if the person is a conveyancing practitioner, an order that the person's registration as a conveyancer be cancelled:
-- (e) if the person is a lawyer, an order that the practitioner be suspended from practice as a barrister or as a solicitor, or as both, for such period, not exceeding 36 months, as the Disciplinary Tribunal thinks fit:
-- (f) if the person is a conveyancing practitioner, an order that the person be suspended from practice as a conveyancing practitioner for such period, not exceeding 36 months, as the Disciplinary Tribunal thinks fit:
-- (g) an order prohibiting the practitioner from practising on his or her own account, whether in partnership or otherwise, until authorised by the Disciplinary Tribunal to do so:
+- (c) if the person is a lawyer or former lawyer, an order that the person's name be struck off the roll:
+- (d) if the person is a conveyancing practitioner or former conveyancing practitioner, an order that the person's registration as a conveyancer be cancelled:
+- (e) if the person is a lawyer or former lawyer, an order that the person be suspended from practice as a barrister or as a solicitor, or as both, for such period, not exceeding 36 months, as the Disciplinary Tribunal thinks fit:
+- (f) if the person is a conveyancing practitioner or former conveyancing practitioner, an order that the person be suspended from practice as a conveyancing practitioner for such period, not exceeding 36 months, as the Disciplinary Tribunal thinks fit:
+- (g) if the person is a practitioner or former practitioner, an order prohibiting the person from practising on his or her own account, whether in partnership or otherwise, until authorised by the Disciplinary Tribunal to do so:
 - (h) if the person is an employee or a former employee of a practitioner or an incorporated firm,—
   - (i) an order that any present employment of that person by any practitioner or incorporated firm be terminated:
   - (ii) an order that no practitioner or incorporated firm employ that person in connection with the practitioner's or incorporated firm's practice so long as the order remains in force:
@@ -4461,6 +4541,16 @@ it may, if it thinks fit, make any 1 or more of the orders authorised by [sectio
 (2) Paragraphs (c) and (d) of subsection (1) are subject to [section 244](#DLM366799).
 
 1982 No 123 [ss 112(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [114(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 242(1)(c): replaced, on 20 November 2012, by [section 17](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872812) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)(d): replaced, on 20 November 2012, by [section 17](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872812) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)(e): replaced, on 20 November 2012, by [section 17](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872812) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)(f): replaced, on 20 November 2012, by [section 17](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872812) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)(g): replaced, on 20 November 2012, by [section 17](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872812) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM366798"></a>
 
@@ -4480,19 +4570,29 @@ it may, if it thinks fit, make any 1 or more of the orders authorised by [sectio
 
 #### 244 Making of order for striking off roll, cancellation of registration, or suspension from practice
 
-(1) The Disciplinary Tribunal may not make an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner off the roll or an order, under section 242(1)(d), cancelling the registration of a practitioner unless in its opinion the practitioner is, by reason of his or her conduct, not a fit and proper person to be a practitioner.
+(1) The Disciplinary Tribunal may not make an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner or former practitioner off the roll or an order, under section 242(1)(d), cancelling the registration of a practitioner or former practitioner unless in its opinion the practitioner or former practitioner is, by reason of his or her conduct, not a fit and proper person to be a practitioner.
 
 (2) Except by consent, the Disciplinary Tribunal may not make—
 
-- (a) an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner off the roll; or
-- (b) an order, under [section 242(1)(d)](#DLM366797), cancelling the registration of a practitioner; or
-- (c) an order, under [section 242(1)(e)](#DLM366797), suspending a practitioner from practice,—
+- (a) an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner or former practitioner off the roll; or
+- (b) an order, under [section 242(1)(d)](#DLM366797), cancelling the registration of a practitioner or former practitioner; or
+- (c) an order, under [section 242(1)(e)](#DLM366797), suspending a practitioner or former practitioner from practice,—
 
 unless at least 5 members of the Disciplinary Tribunal are present and vote in favour of the order and those members are either the only members present and voting at the sitting of the Disciplinary Tribunal or the division of the Disciplinary Tribunal or are a majority of the members present and voting at the sitting of the Disciplinary Tribunal or the division of the Disciplinary Tribunal.
 
-(3) Where the Disciplinary Tribunal makes an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner off the roll or an order, under section 242(1)(d), cancelling the registration of a practitioner, the order is, until the expiry of the time allowed for appeal under [section 253](#DLM367310) or, if an appeal is commenced, until the determination of the appeal, to take effect only as an order that the practitioner be suspended from practice as a barrister or as a solicitor or as both, or from practice as a conveyancing practitioner, as the case may require.
+(3) Where the Disciplinary Tribunal makes an order, under [section 242(1)(c)](#DLM366797), striking the name of a practitioner or former practitioner off the roll or an order, under section 242(1)(d), cancelling the registration of a practitioner or former practitioner, the order is, until the expiry of the time allowed for appeal under [section 253](#DLM367310) or, if an appeal is commenced, until the determination of the appeal, to take effect only as an order that the practitioner or former practitioner be suspended from practice as a barrister or as a solicitor or as both, or from practice as a conveyancing practitioner, as the case may require.
 
 1982 No 123 [ss 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [117(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 244(1): amended, on 20 November 2012, by [section 18(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872813) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 244(2)(a): amended, on 20 November 2012, by [section 18(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872813) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 244(2)(b): amended, on 20 November 2012, by [section 18(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872813) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 244(2)(c): amended, on 20 November 2012, by [section 18(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872813) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 244(3): amended, on 20 November 2012, by [section 18(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872813) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367300"></a>
 
@@ -4522,17 +4622,17 @@ make an order that the practitioner be suspended from practice as a barrister or
 
 (6) If an order under subsection (1) is made or revoked by the Disciplinary Tribunal, the Disciplinary Tribunal must forthwith give written notice of the making or revocation of the order to the Registrar-General of Land.
 
-(7) For the purposes of this section, a quorum of the Disciplinary Tribunal is formed by—
-
-- (a) the chairperson of the Disciplinary Tribunal; and
-- (b) a lay member of the Disciplinary Tribunal; and
-- (c) either—
-  - (i) a member of the Disciplinary Tribunal appointed under [section 228(d)](#DLM366781) (if the practitioner to whom the charge relates is a lawyer); or
-  - (ii) a member of the Disciplinary Tribunal appointed under [section 228(e)](#DLM366781) (if the practitioner to whom the charge relates is a conveyancing practitioner).
+(7) For the purposes of exercising the Disciplinary Tribunal's powers under this section, the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is, despite [section 235(1)](#DLM366788), the 3-member quorum specified in section 235(5).
 
 (8) Nothing in this section or in [section 236](#DLM366790) requires the Disciplinary Tribunal to give a practitioner an opportunity to appear or be heard before the Disciplinary Tribunal makes an order under subsection (1) or gives a direction under subsection (3).
 
 1982 No 123 [ss 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [124(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 245(7): replaced, on 20 November 2012, by [section 19](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872815) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367301"></a>
 
@@ -4697,16 +4797,16 @@ Except as provided by this Act or by rules made under this Act, the Disciplinary
 
 (1) Where the Disciplinary Tribunal makes—
 
-- (a) an order under [section 242(1)(c)](#DLM366797) striking the name of a lawyer off the roll; or
+- (a) an order under [section 242(1)(c)](#DLM366797) striking the name of a lawyer or former lawyer off the roll; or
 - (b) an order under [section 242(1)(d)](#DLM366797) cancelling the registration of a person as a conveyancer; or
-- (c) an order under [section 242(1)(e) or (f)](#DLM366797) suspending a practitioner from practice; or
+- (c) an order under [section 242(1)(e) or (f)](#DLM366797) suspending a practitioner or former practitioner from practice; or
 - (d) an order under [section 246(3)](#DLM367301) that the name of any person be restored to the roll or register,—
 
 the chairperson of the Disciplinary Tribunal must ensure that the order is filed in the office of the High Court at Wellington.
 
 (2) Subject to subsection (3), on the filing of the order it takes effect as if it were an order of the High Court to the like effect made within the jurisdiction of the High Court.
 
-(3) If the order filed is an order made under [section 242(1)(c) or (d)](#DLM366797), that order must, until the expiry of the time allowed for appeal under [section 253](#DLM367310), or, if an appeal is commenced, until the determination of the appeal, take effect only as an order that the practitioner be suspended from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner, as the case may require.
+(3) If the order filed is an order made under [section 242(1)(c) or (d)](#DLM366797), that order must, until the expiry of the time allowed for appeal under [section 253](#DLM367310), or, if an appeal is commenced, until the determination of the appeal, take effect only as an order that the practitioner or former practitioner be suspended from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner, as the case may require.
 
 (4) An order filed in the High Court under this section may be inspected by any person during office hours without payment of any fee.
 
@@ -4716,6 +4816,9 @@ the chairperson of the Disciplinary Tribunal must ensure that the order is filed
 
 <details><summary>Amendment history</summary>
 
+- Section 255(1)(a): amended, on 20 November 2012, by [section 20(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872817) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 255(1)(c): amended, on 20 November 2012, by [section 20(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872817) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 255(3): amended, on 20 November 2012, by [section 20(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872817) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 255(5): added, on 1 July 2011, by [section 143](../2011/4-legal-services-act-2011.md#DLM3143013) of the Legal Services Act 2011 (2011 No 4).
 
 </details>
@@ -4729,9 +4832,9 @@ the chairperson of the Disciplinary Tribunal must ensure that the order is filed
 (1) Where—
 
 - (a) the Disciplinary Tribunal makes—
-  - (i) an order under [section 242(1)(c)](#DLM366797) striking the name of a practitioner from the roll; or
+  - (i) an order under [section 242(1)(c)](#DLM366797) striking the name of a lawyer or former lawyer from the roll; or
   - (ii) an order under [section 242(1)(d)](#DLM366797) cancelling the registration of a person as a conveyancer; or
-  - (iii) an order under [section 242(1)(e) or (f)](#DLM366797) suspending a practitioner from practice; or
+  - (iii) an order under [section 242(1)(e) or (f)](#DLM366797) suspending a practitioner or former practitioner from practice; or
   - (iv) an order under [section 242(1)(h)(ii) or (iii)](#DLM366797) in respect of an employee or former employee of a practitioner or an incorporated firm; and
 - (b) no appeal to the High Court is commenced against the order within the time allowed for appeal,—
 
@@ -4740,10 +4843,10 @@ the chairperson of the Disciplinary Tribunal must, forthwith after the expiry of
 (2) Where—
 
 - (a) an appeal to the High Court against an order of the kind described in subsection (1) results—
-  - (i) in the name of a practitioner being ordered to be struck off the roll; or
+  - (i) in the name of a lawyer or former lawyer being ordered to be struck off the roll; or
   - (ii) in the registration of a person as a conveyancer being ordered to be cancelled; or
-  - (iii) in the name of a practitioner being ordered to be restored to the roll or the register of conveyancers; or
-  - (iv) in a practitioner being suspended from practice; or
+  - (iii) in the name of a practitioner or former practitioner being ordered to be restored to the roll or the register of conveyancers; or
+  - (iv) in a practitioner or former practitioner being suspended from practice; or
   - (v) in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in [section 242(1)(h)(ii) or (iii)](#DLM366797); and
 - (b) no appeal to the Court of Appeal is commenced against the determination of the High Court within the time allowed,—
 
@@ -4751,10 +4854,10 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 
 (3) Where an appeal to the Court of Appeal against any determination of the High Court on an appeal under [section 254](#DLM367311) results—
 
-- (a) in the name of a practitioner being ordered to be struck off or restored to the roll; or
+- (a) in the name of a lawyer or former lawyer being ordered to be struck off or restored to the roll; or
 - (b) in the registration of a person as a conveyancer being ordered to be cancelled; or
 - (c) in the name of a person being ordered to be restored to the register of conveyancers; or
-- (d) in a practitioner being suspended from practice; or
+- (d) in a practitioner or former practitioner being suspended from practice; or
 - (e) in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in [section 242(1)(h)(ii) or (iii)](#DLM366797),—
 
 the chairperson of the Disciplinary Tribunal must forthwith cause a notice stating the date and effect of the determination to be published in the *Gazette*.
@@ -4765,6 +4868,18 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 - (b) if the notice relates to a conveyancing practitioner or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, be paid by the New Zealand Society of Conveyancers.
 
 1982 No 123 [s 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 256(1)(a)(i): amended, on 20 November 2012, by [section 21(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(1)(a)(iii): amended, on 20 November 2012, by [section 21(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)(a)(i): amended, on 20 November 2012, by [section 21(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)(a)(iii): amended, on 20 November 2012, by [section 21(4)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)(a)(iv): amended, on 20 November 2012, by [section 21(4)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(3)(a): amended, on 20 November 2012, by [section 21(5)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(3)(d): amended, on 20 November 2012, by [section 21(6)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872818) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367315"></a>
 
@@ -4885,15 +5000,21 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 #### 266 Lawyer's name may be struck off on application to High Court
 
-On application to the High Court in that behalf, the name of a barrister and solicitor may be struck off the roll for reasonable cause, whenever and wherever it arises, in accordance with [section 267](#DLM367327).
+On application to the High Court in that behalf, the name of a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act may be struck off the roll for reasonable cause, whenever and wherever it arises, in accordance with [section 267](#DLM367327).
 
 1982 No 123 [s 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 266: amended, on 20 November 2012, by [section 22](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872820) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367327"></a>
 
 #### 267 High Court may dismiss application, or reserve case for Court of Appeal
 
-(1) When an application is made to the High Court for an order that the name of a barrister and solicitor be struck off the roll,—
+(1) When an application is made to the High Court for an order that the name of a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act be struck off the roll,—
 
 - (a) the High Court may, if it thinks fit, dismiss the application; or
 - (b) if the High Court is of the opinion that the application ought to be granted, or that it is doubtful whether the application ought to be dismissed or granted, the High Court must reserve the case for the consideration of the Court of Appeal.
@@ -4901,7 +5022,7 @@ On application to the High Court in that behalf, the name of a barrister and sol
 (2) The High Court, if it reserves the case under subsection (1)(b),—
 
 - (a) must cause the application and all affidavits made in support of the application, and all other proceedings, to be sent forthwith to the Registrar of the Court of Appeal; and
-- (b) may order that the barrister and solicitor be suspended from practice as a barrister or as a solicitor or as both until the decision of the Court of Appeal on the application is given.
+- (b) may order that the person enrolled be suspended from practice as a barrister or as a solicitor or as both until the decision of the Court of Appeal on the application is given.
 
 (3) If a case is reserved for the consideration of the Court of Appeal, that court—
 
@@ -4910,23 +5031,46 @@ On application to the High Court in that behalf, the name of a barrister and sol
 
 1982 No 123 [s 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 267(1): amended, on 20 November 2012, by [section 23(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872821) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 267(2)(b): amended, on 20 November 2012, by [section 23(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872821) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
+
 <a id="DLM367328"></a>
 
 #### 268 Inherent jurisdiction of High Court
 
-(1) Nothing in this Act (other than [sections 266](#DLM367326) and [267](#DLM367327)) affects the inherent jurisdiction and powers of the High Court over barristers and barristers and solicitors.
+(1) Nothing in this Act (other than [sections 266](#DLM367326) and [267](#DLM367327)) affects the inherent jurisdiction and powers of the High Court over a person enrolled under or by virtue of this Act as a barrister and solicitor of the High Court (whether or not the person is practising as a barrister and solicitor, or as a barrister but not also as a solicitor).
 
-(2) Despite [section 245](#DLM367300), the High Court has, in the exercise of its summary jurisdiction, full power, on reasonable cause being shown, to suspend any barrister and any barrister and solicitor from practice.
+(2) Despite [section 245](#DLM367300), the High Court has, in the exercise of its summary jurisdiction, full power, on reasonable cause being shown, to suspend from practice a person enrolled under or by virtue of this Act as a barrister and solicitor of the High Court (whether or not the person is practising as a barrister and solicitor, or as a barrister but not also as a solicitor).
 
 1982 No 123 [s 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 268(1): amended, on 20 November 2012, by [section 24(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872822) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 268(2): amended, on 20 November 2012, by [section 24(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872822) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367329"></a>
 
 #### 269 Notice of order for striking off or suspension to be published in *Gazette*
 
-If the Court of Appeal or the High Court orders that the name of a barrister or solicitor be struck off the roll, or that a barrister or solicitor be suspended from practice, the Registrar of the court in which the order is made must forthwith cause a notice stating the date and effect of the order to be published in the *Gazette*.
+(1) This section applies if the Court of Appeal or the High Court makes—
 
-1982 No 123 [s 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+- (a) an order that the name of a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act be struck off the roll; or
+- (b) an order that a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act be suspended from practice.
+
+(2) The Registrar of the court in which the order is made must forthwith cause a notice stating the date and effect of the order to be published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 269: replaced, on 20 November 2012, by [section 25](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872823) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367330"></a>
 
@@ -5150,7 +5294,7 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 - (a) 2 Judges of the High Court nominated by the Chief Justice:
 - (b) a District Court Judge, nominated by the Chief District Court Judge:
 - (c) 5 members nominated by the Council of the New Zealand Law Society:
-- (d) the Dean of the Faculty or School of Law of each of the following universities, namely, the University of Auckland, the University of Waikato, the Victoria University of Wellington, the University of Canterbury, and the University of Otago:
+- (d) the Dean of the Faculty or School of Law of each of the following universities, namely, the University of Auckland, the Auckland University of Technology, the University of Waikato, the Victoria University of Wellington, the University of Canterbury, and the University of Otago:
 - (e) 2 members nominated by the Council of the New Zealand Law Students' Association Incorporated:
 - (f) 1 member (not being a practitioner or a law student) nominated by the Minister of Justice:
 - (g) not more than 1 member nominated by the Council.
@@ -5158,6 +5302,12 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 (2) All members of the Council other than those referred to in subsection (1)(d) are appointed by the Governor-General, on the advice of the Attorney-General.
 
 1982 No 123 [s 31(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 282(1)(d): amended, on 20 November 2012, by [section 26](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872826) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM367345"></a>
 
@@ -6746,41 +6896,47 @@ Section 67 of the Land Transfer (Computer Registers and Electronic Lodgement) Am
 
 ### Transitional provisions relating to Disciplinary Tribunal
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 November 2012, by [section 27(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872828) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
+
 <a id="DLM368103"></a>
 
 #### 391 Appointment of members of Disciplinary Tribunal
 
-(1) In respect of the period specified in subsection (2), [section 233](#DLM366786) is to have effect as if, for section 233(3), there were substituted the following subsection:
+<details><summary>Amendment history</summary>
 
-> (3) The members appointed under section 228(e) are to be appointed by the Council of the New Zealand Law Society.
+- Section 391: repealed, on 20 November 2012, by [section 27(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872828) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 
-(2) The period specified for the purposes of subsection (1) is the period—
+</details>
 
-- (a) beginning with the date appointed for the commencement of [section 233](#DLM366786); and
-- (b) ending, subject to [section 393](#DLM368105), with the close of the period of 12 months beginning with the date specified in paragraph (a).
-
-(3) The expiry of the period specified for the purposes of subsection (1) does not affect the term for which any person who, at any time in that period, was appointed, under [section 233(3)](#DLM366786) (as set out in subsection (1)) as a member of the Disciplinary Tribunal.
+*\[Repealed\]*
 
 <a id="DLM368104"></a>
 
 #### 392 Quorum
 
-(1) In respect of the period specified in subsection (2), this Act is to have effect, in relation to any proceedings before the Disciplinary Tribunal or a division of the Disciplinary Tribunal that relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former conveyancing firm or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, as if—
+<details><summary>Amendment history</summary>
 
-- (a) in [section 234(2)](#DLM366787), there were substituted for the words “an even number that is not less than 4”, the figure “2”; and
-- (b) in [section 235(1)](#DLM366788), there were substituted for the figure “5”, the figure “3”; and
-- (c) in [section 244(2)](#DLM366799), there were substituted for the figure “5”, the figure “3”.
+- Section 392: repealed, on 20 November 2012, by [section 27(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872828) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 
-(2) The period specified for the purposes of subsection (1) is the period—
+</details>
 
-- (a) beginning with the date appointed for the commencement of [sections 234](#DLM366787), [235](#DLM366788), and [244](#DLM366799); and
-- (b) ending, subject to [section 393](#DLM368105), with the close of the period of 12 months beginning with the date specified in paragraph (a).
+*\[Repealed\]*
 
 <a id="DLM368105"></a>
 
 #### 393 Power to alter period
 
-The Governor-General may from time to time by Order in Council alter the period specified for the purposes of [section 391(1)](#DLM368103) or the period specified for the purposes of [section 392(1)](#DLM368104) or both by appointing an earlier date or a later date for the end of the period.
+<details><summary>Amendment history</summary>
+
+- Section 393: repealed, on 20 November 2012, by [section 27(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872828) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM368106"></a>
 
@@ -6788,9 +6944,7 @@ The Governor-General may from time to time by Order in Council alter the period 
 
 [s 44](#DLM365759)
 
-<a id="DLM368107"></a>
-
-##### *Appointment of agent to conduct sole practice or act as board of incorporated firm*
+### *Appointment of agent to conduct sole practice or act as board of incorporated firm*
 
 <a id="DLM368108"></a>
 
@@ -6871,6 +7025,7 @@ The periods for which the power of attorney (referred to in [clause 2(1)](#DLM36
 
 - (a) any current or future period or periods during which the donor is wholly or partially incapacitated and unable, by reason of his or her mental or physical condition, to conduct his or her practice; and
 - (b) any current or future period or periods during which the donor is absent from his or her practice; and
+- (ba) any current or future period or periods during which the donor is an undischarged bankrupt; and
 - (c) any current or future period or periods during which the donor is prohibited by an order of the Disciplinary Tribunal from practising on his or her own account; and
 - (d) the period from the date of the donor's death until his or her administrator (within the meaning of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629)) either lawfully disposes of the practice or revokes the power of attorney; and
 - (e) if the donor, being a lawyer, is suspended from practice, then, subject to the consent of the Council of the New Zealand Law Society being obtained at that time to the operation of the power of attorney, any period during which he or she is so suspended; and
@@ -6879,6 +7034,12 @@ The periods for which the power of attorney (referred to in [clause 2(1)](#DLM36
 - (h) if the donor, being a conveyancing practitioner, has his or her registration cancelled, then, subject to the consent of the Council of the New Zealand Society of Conveyancers being obtained at that time to the operation of the power of attorney, the period from the date on which the registration is cancelled until the practice is lawfully disposed of.
 
 1982 No 123 [s 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(ba): inserted, on 20 November 2012, by [section 9(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765234) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
 
 <a id="DLM368123"></a>
 
@@ -7913,7 +8074,7 @@ unless the Council or the committee or person has acted in bad faith.
 
 #### Income Tax Act 2004 (2004 No 35)
 
-*Amendment(s) incorporated in the Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)*.
 
 <a id="DLM1682417"></a>
 
@@ -8025,91 +8186,152 @@ unless the Council or the committee or person has acted in bad faith.
 
 <a id="DLM368267"></a>
 
-###### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
+#### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)*.
 
 <a id="DLM368268"></a>
 
-###### Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113)
+#### Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113)
 
 *Amendment(s) incorporated in the [Act(s)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447)*.
 
 <a id="DLM368269"></a>
 
-###### Department of Justice (Restructuring) Act 1995 (1995 No 39)
+#### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)*.
 
 <a id="DLM368270"></a>
 
-###### Education Amendment Act 1990 (1990 No 60)
+#### Education Amendment Act 1990 (1990 No 60)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)*.
 
 <a id="DLM368271"></a>
 
-###### Estate Duty Repeal Act 1999 (1999 No 64)
+#### Estate Duty Repeal Act 1999 (1999 No 64)
 
 *Amendment(s) incorporated in the [Act(s)](../1999/64-estate-duty-repeal-act-1999.md#DLM30509)*.
 
 <a id="DLM368272"></a>
 
-###### Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39)
+#### Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39)
 
 *Amendment(s) incorporated in the [Act(s)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391459)*.
 
 <a id="DLM368273"></a>
 
-###### Law Practitioners Act 1982 (1982 No 123)
+#### Law Practitioners Act 1982 (1982 No 123)
 
 <a id="DLM368274"></a>
 
-###### Legal Services Act 2000 (2000 No 42)
+#### Legal Services Act 2000 (2000 No 42)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
 
 <a id="DLM368275"></a>
 
-###### New Zealand Council of Law Reporting Act 1938 (1938 No 2)
+#### New Zealand Council of Law Reporting Act 1938 (1938 No 2)
 
 *Amendment(s) incorporated in the [Act(s)](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM224102)*.
 
 <a id="DLM368276"></a>
 
-###### Postal Services Act 1998 (1998 No 2)
+#### Postal Services Act 1998 (1998 No 2)
 
 *Amendment(s) incorporated in the [Act(s)](../1998/2-postal-services-act-1998.md#DLM423790)*.
 
 <a id="DLM368277"></a>
 
-###### Private Savings Bank (Transfer of Undertakings) Act 1992 (1992 No 21)
+#### Private Savings Bank (Transfer of Undertakings) Act 1992 (1992 No 21)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md)*.
 
 <a id="DLM368278"></a>
 
-###### Public Finance Amendment Act 1992 (1992 No 142)
+#### Public Finance Amendment Act 1992 (1992 No 142)
 
 *Amendment(s) incorporated in the [Act(s)](../1992/142-public-finance-amendment-act-1992.md#DLM289859)*.
 
 <a id="DLM368279"></a>
 
-###### Public Finance Amendment Act 2004 (2004 No 113)
+#### Public Finance Amendment Act 2004 (2004 No 113)
 
 *Amendment(s) incorporated in the [Act(s)](../2004/113-public-finance-amendment-act-2004.md#DLM328872)*.
 
 <a id="DLM368280"></a>
 
-###### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
+#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 *Amendment(s) incorporated in the [Act(s)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379)*.
+
+**Lawyers and Conveyancers Amendment Act 2012**
+
+2012-11-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Lawyers and Conveyancers Amendment Act 2012](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765200).
+
+#### 2 Commencement
+
+(1) Part 1 comes into force on 3 December 2012.
+
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act amended
+
+This Act amends the Lawyers and Conveyancers Act 2006.
+
+## Part 2 Amendments relating to other matters
+
+#### 7 Purpose of this Part
+
+The purpose of this Part is to amend the principal Act to—
+
+- (a) enable (but not require) a conveyancing practitioner to hold non-voting shares of an incorporated conveyancing firm, and a lawyer to hold non-voting shares of an incorporated law firm, as a trustee of a trust in which—
+  - (i) each beneficiary is a relative of 1 or more of the trustees; and
+  - (ii) each trustee is (for an incorporated conveyancing firm) a conveyancing practitioner, or (for an incorporated law firm) a lawyer, who is actively involved in the provision by the body corporate of regulated services:
+- (b) enable grandchildren of a conveyancing practitioner or, as the case may be, a lawyer to be non-voting shareholders of an incorporated conveyancing firm or, as the case may be, an incorporated law firm:
+- (c) require the power of attorney that a lawyer or conveyancing practitioner in sole practice must give to authorise the donee of that power to conduct that practice as an agent to be given for any periods during which the lawyer or conveyancer is an undischarged bankrupt:
+- (d) ensure applications for a review by the Legal Complaints Review Officer of a specified decision or action by (or on behalf of, or with the authority of) a Standards Committee must be lodged within a 30-working-day period commencing on the day after a copy or notice of the decision or action is brought to the applicant's attention (which is presumed to have occurred on the fifth working day after the decision or action):
+- (e) make clear the Disciplinary Tribunal's and the High Court's powers in respect of a person enrolled as a barrister and solicitor but not practising as a barrister, a barrister and solicitor, or a solicitor:
+- (f) reduce requirements to notify and report to certain related persons:
+- (g) reduce the quorum for the making of interim name suppression orders (to align it with the quorum for the making of interim suspension from practice orders) by the Disciplinary Tribunal:
+- (h) make clear the Disciplinary Tribunal's jurisdiction over former lawyers and former conveyancing practitioners:
+- (i) make the Dean of the Law School at the Auckland University of Technology a member of the New Zealand Council of Legal Education:
+- (j) repeal spent transitional provisions relating to the Disciplinary Tribunal.
+
+### Appointment of agent to conduct sole practice of lawyer or conveyancing practitioner
+
+#### 9 Schedule 1 amended
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Clause 7(ba) of Schedule 1 of the principal Act (as inserted by subsection (1))—
+
+- (a) applies to a power of attorney that was required by clause 2(1) or 4(1) of that schedule to be given before the commencement of this section; and
+- (b) requires a power of that kind to be amended or replaced within 3 months after the date on which this section comes into force so that, as so amended or replaced, it is given for periods that include the period or periods specified in clause 7(ba) of Schedule 1 of the principal Act (as so inserted).
+
+### Legal Complaints Review Officer
+
+#### 12 Applications for review
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Section 198(b) of the principal Act (as substituted by subsection (1)) applies only to applications for review under section 193 of the principal Act—
+
+- (a) made, and not withdrawn or finally determined, before the commencement of this section; or
+- (b) made after that commencement.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 20 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8149,6 +8371,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lawyers and Conveyancers Amendment Act 2012](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765200) (2012 No 92)
 
 Legal Services Act 2011 (2011 No 4): [sections 139](../2011/4-legal-services-act-2011.md#DLM3143009), [140](../2011/4-legal-services-act-2011.md#DLM3143010), [141](../2011/4-legal-services-act-2011.md#DLM3143011), [142](../2011/4-legal-services-act-2011.md#DLM3143012), [143](../2011/4-legal-services-act-2011.md#DLM3143013), [144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
