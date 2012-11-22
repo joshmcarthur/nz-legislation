@@ -2,6 +2,7 @@
 title: "United Nations Sanctions (Sierra Leone) Amendment Regulations 2000"
 work: "secondary-legislation/pco-drafted/2000/222"
 number: "SR 2000/222"
+made: "2000-11-06"
 gazetted: "2000-11-09"
 ---
 
@@ -9,11 +10,23 @@ gazetted: "2000-11-09"
 
 # United Nations Sanctions (Sierra Leone) Amendment Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/222-united-nations-sanctions-sierra-leone-amendment-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/222-united-nations-sanctions-sierra-leone-amendment-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/222-united-nations-sanctions-sierra-leone-amendment-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/222/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/222-united-nations-sanctions-sierra-leone-amendment-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/222-united-nations-sanctions-sierra-leone-amendment-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/222-united-nations-sanctions-sierra-leone-amendment-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/222/en/2012-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 November 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Foreign Affairs and Trade.
 
-Pursuant to section [2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), His Excellency the Governor-General, acting—
+<details><summary>Amendment history</summary>
+
+- United Nations Sanctions (Sierra Leone) Amendment Regulations 2000: revoked, on 22 November 2012, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/319-united-nations-sanctions-sierra-leone-regulations-revocation-order-2012.md) of the United Nations Sanctions (Sierra Leone) Regulations Revocation Order 2012 (SR 2012/319).
+
+</details>
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), His Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 1306 (2000) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 5 July 2000, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Sierra Leone the measures set out in paragraph 1 of that resolution,—
@@ -36,9 +49,9 @@ These regulations come into force on the 28th day after the date of their notifi
 
 <a id="DLM12415"></a>
 
-#### 3 New heading and regulations [10A to 10C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) inserted
+#### 3 New heading and regulations 10A to 10C inserted
 
-The principal regulations are amended by inserting, after regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md), the following heading and regulations:
+The principal regulations are amended by inserting, after [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md), the following heading and regulations:
 
 > ### Prohibition on importing diamonds originating in Sierra Leone
 >
@@ -88,8 +101,24 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, amend the [United Nations Sanctions (Sierra Leone) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md). The amendments are to give effect to resolution 1306 (2000) of the Security Council of the United Nations, adopted on 5 July 2000. Paragraph 1 of that resolution requires member States to prohibit the importation of rough diamonds from Sierra Leone into their territories.
 
-*Regulation [3](#DLM12415)* inserts *new regulations [10A to 10C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md)*, which prohibit, and impose measures against, the importation of diamonds from Sierra Leone. The prohibition does not apply if the Minister of Foreign Affairs and Trade consents to the importation. Nor does it apply to diamonds exported from Sierra Leone on or before 5 July 2000, the date on which the Security Council resolution took effect.
+*[Regulation 3](#DLM12415)* inserts *new [regulations 10A to 10C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md)*, which prohibit, and impose measures against, the importation of diamonds from Sierra Leone. The prohibition does not apply if the Minister of Foreign Affairs and Trade consents to the importation. Nor does it apply to diamonds exported from Sierra Leone on or before 5 July 2000, the date on which the Security Council resolution took effect.
 
-Issued under the authority of the Acts and [Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 9 November 2000.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the United Nations Sanctions (Sierra Leone) Amendment Regulations 2000. The eprint incorporates all the amendments to the regulations as at 22 November 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+United Nations Sanctions (Sierra Leone) Regulations Revocation Order 2012 (SR 2012/319): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/319-united-nations-sanctions-sierra-leone-regulations-revocation-order-2012.md)
