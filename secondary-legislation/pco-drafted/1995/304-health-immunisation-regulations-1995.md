@@ -10,9 +10,9 @@ gazetted: "1995-12-20"
 
 # Health (Immunisation) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/304/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/304/en/2012-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 29 November 2012
 
 Catherine A Tizard, Governor-General
 
@@ -71,7 +71,9 @@ Pursuant to [section 117](../../../act/public/1956/65-health-act-1956.md#DLM3079
 
 **immunisation register** or **register** means a register maintained pursuant to [regulation 8](#DLM207752) or [regulation 9](#DLM207753)
 
-**National Immunisation Schedule** means the schedule known as the National Immunisation Schedule of the Ministry of Health and for the time being approved by the Minister, being a schedule specifying a programme of vaccinations to promote immunity against the diseases specified in the schedule
+**National Immunisation Schedule** means the schedule known as the National Immunisation Schedule administered by Pharmac, being a schedule specifying a programme of vaccinations to promote immunity against the diseases specified in the schedule
+
+**Pharmac** means the Pharmaceutical Management Agency established by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **primary school** or **school** means—
 
@@ -94,7 +96,9 @@ Pursuant to [section 117](../../../act/public/1956/65-health-act-1956.md#DLM3079
 - Regulation 2(1) **controlling authority** paragraph (a): amended, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Regulation 2(1) **early childhood centre** or **centre**: revoked, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Regulation 2(1) **early childhood education and care centre** or **centre**: inserted, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Regulation 2(1) **National Immunisation Schedule**: amended, on 29 November 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/328-health-immunisation-amendment-regulations-2012.md) of the Health (Immunisation) Amendment Regulations 2012 (SR 2012/328).
 - Regulation 2(1) **parent**: revoked, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **Pharmac**: inserted, on 29 November 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/328-health-immunisation-amendment-regulations-2012.md) of the Health (Immunisation) Amendment Regulations 2012 (SR 2012/328).
 
 </details>
 
@@ -260,7 +264,7 @@ Date of notification in *Gazette*: 20 December 1995.
 
 ### 1 General
 
-This is a reprint of the Health (Immunisation) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health (Immunisation) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 29 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -300,6 +304,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Health (Immunisation) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/328-health-immunisation-amendment-regulations-2012.md) (SR 2012/328)
 
 Education Amendment Act 2006 (2006 No 19): [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
