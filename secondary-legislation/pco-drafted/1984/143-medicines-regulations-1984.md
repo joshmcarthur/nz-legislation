@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2011-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2012-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2011
+**Version as at:** 29 November 2012
 
 David Beattie, Governor-General
 
@@ -20,7 +20,7 @@ David Beattie, Governor-General
 
 At the Government House at Wellington this 5th day of June 1984
 
-Present:<br> His Excellency the Governor-General in Council
+Present:<br>His Excellency the Governor-General in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -69,7 +69,7 @@ Pursuant to [section 105](../../../act/public/1981/118-medicines-act-1981.md#DLM
 
 **approved immunisation programme** means a vaccination programme—
 
-- (a) pursuant to the National Immunisation Schedule of the Ministry of Health; or
+- (a) pursuant to the National Immunisation Schedule administered by Pharmac; or
 - (b) approved by the Director-General or a Medical Officer of Health
 
 **biochemical preparation** includes—
@@ -100,6 +100,8 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 **for external use**, in relation to any medicine or related product, means for application to the anal canal, ear, eye, mucosa of the mouth, nose, skin, teeth, throat, or vagina, where local action only is required and where extensive systemic absorption will not occur; but nothing in these regulations relating to medicines or related products intended for external use shall apply to nasal drops, nasal inhalations, nasal sprays, teething applications, throat lozenges, throat pastilles, throat sprays, or throat tablets
 
 **general sale medicine** has the meaning given to it by [section 99(2)](../../../act/public/1981/118-medicines-act-1981.md#DLM56555) of the Act
+
+**Pharmac** means the Pharmaceutical Management Agency established by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **Pharmacy Council** means the Pharmacy Council established by [section 114(5)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003
 
@@ -143,13 +145,14 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **approved immunisation programme**: inserted, on 17 April 1992, by regulation 2 of the Medicines Regulations 1984, Amendment No 5 (SR 1992/43).
-- Regulation 2(1) **approved immunisation programme**: amended, on 1 July 1993, pursuant to [section 38(3)](../../../act/public/1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
+- Regulation 2(1) **approved immunisation programme** paragraph (a): amended, on 29 November 2012, by [regulation 4(1)](../2012/329-medicines-amendment-regulations-2012.md#DLM4803245) of the Medicines Amendment Regulations 2012 (SR 2012/329).
 - Regulation 2(1) **approved school**: revoked, on 1 August 2011, by [regulation 4(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **colouring substance**: revoked, on 1 August 2011, by [regulation 4(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **designated prescriber nurse**: revoked, on 1 October 2005, by [regulation 3](../2005/255-medicines-amendment-regulations-2005.md#DLM347886) of the Medicines Amendment Regulations 2005 (SR 2005/255).
 - Regulation 2(1) **Dispensary Assistant's Certificate**: revoked, on 1 August 2011, by [regulation 4(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **dispensary technician**: substituted, on 1 August 2011, by [regulation 4(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **general sale medicine**: inserted, on 1 August 2011, by [regulation 4(3)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
+- Regulation 2(1) **Pharmac**: inserted, on 29 November 2012, by [regulation 4(2)](../2012/329-medicines-amendment-regulations-2012.md#DLM4803245) of the Medicines Amendment Regulations 2012 (SR 2012/329).
 - Regulation 2(1) **Pharmacy Council**: inserted, on 1 August 2011, by [regulation 4(4)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **pharmacy graduate**: substituted, on 1 August 2011, by [regulation 4(5)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 2(1) **pharmacy student**: substituted, on 1 August 2011, by [regulation 4(5)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831907) of the Medicines Amendment Regulations 2011 (SR 2011/245).
@@ -718,9 +721,7 @@ It shall not be necessary to comply with the requirements of [regulation 13](#DL
 - (d) in the case of a medicine for internal use, the dose and frequency of dose; and
 - (e) in the case of a medicine for external use, a statement of the directions for use and frequency of use, and one or other of the following statements, or words of similar meaning:
 
-  Caution: Not To Be Taken
-
-  , or “For External Use Only”; and
+  “Caution: Not To Be Taken”, or “For External Use Only”; and
 
 - (f) a unique identifying number or code for the prescription or record of supply; and
 - (g) the date on which the medicine was packed, sold, or supplied.
@@ -756,15 +757,11 @@ It shall not be necessary to comply with the requirements of [regulation 13](#DL
 - (c) directions for the use of the related product or cosmetic:
 - (d) one or other of the following statements, or words of similar meaning:
 
-  Not To Be Taken
-
-  , or “For External Use Only”:
+  “Not To Be Taken”, or “For External Use Only”:
 
 - (e) the following statement, or words of similar meaning:
 
-  May cause serious inflammation of the skin. Do not use on eyelashes
-
-  .
+  “May cause serious inflammation of the skin. Do not use on eyelashes”.
 
 <a id="DLM96195"></a>
 
@@ -4892,7 +4889,7 @@ This licence expires on \[*date*\].
 
 <a id="DLM98135"></a>
 
-## Schedule 5 Analyst's certificate under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)
+## Schedule 5 Analyst's certificate under the Medicines Act 1981
 
 [r 60](#DLM96836)
 
@@ -5104,7 +5101,7 @@ Date of notification in *Gazette*: 7 June 1984.
 
 ### 1 General
 
-This is a reprint of the Medicines Regulations 1984. The reprint incorporates all the amendments to the regulations as at 1 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines Regulations 1984. The reprint incorporates all the amendments to the regulations as at 29 November 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5145,6 +5142,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Medicines Amendment Regulations 2012](../2012/329-medicines-amendment-regulations-2012.md#DLM4803237) (SR 2012/329)
+
 [Medicines Amendment Regulations 2011](../2011/245-medicines-amendment-regulations-2011.md#DLM3831900) (SR 2011/245)
 
 District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
@@ -5174,8 +5173,6 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93):[section 58(3)](..
 [Medicines Amendment Regulations 1997](../1997/165-medicines-amendment-regulations-1997.md#DLM238051) (SR 1997/165)
 
 Medicines Regulations 1984, Amendment No 6 (SR 1994/299)
-
-Health Amendment Act 1993 (1993 No 24): [section 38(3)](../../../act/public/1993/24-health-amendment-act-1993.md#DLM296637)
 
 Medicines Regulations 1984, Amendment No 5 (SR 1992/43)
 
