@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2012-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 30 November 2012
 
 **Assent:** 26 September 2001
 
@@ -1836,6 +1836,12 @@ The intention of this subpart is to promote the following principles:
 
 (4) New co-op must set a June price for a co-operative share to apply as at 1 June in each season.
 
+<details><summary>Amendment history</summary>
+
+- Section 77: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
+
+</details>
+
 <a id="DLM4639251"></a>
 
 #### 77A Price must be fair value
@@ -1857,6 +1863,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 77A: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 77A: inserted, on 27 July 2012, by [section 6](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371946) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -1872,6 +1879,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 77B: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 77B: inserted, on 27 July 2012, by [section 6](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371946) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -1898,6 +1906,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 79: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 79 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 79(1): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 79(2): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -1928,6 +1937,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 80: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 80(1)(b): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 80(1)(d): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
@@ -1948,6 +1958,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 81: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 81 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 81(3): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
@@ -1965,6 +1976,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 82: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 82 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 82(2): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 82(3): repealed, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -1979,6 +1991,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 83: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 83: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2003,6 +2016,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 84: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 84(2): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 84(2)(a): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 84(3): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -2020,6 +2034,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 85: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 85(2): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2076,6 +2091,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 88: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 88 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 88(4): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
@@ -2099,6 +2115,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 89: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 89 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 89(1)(c): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 89(2): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -2134,6 +2151,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 90: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 90(2): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 90(3)(a): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 90(4)(a): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -2152,6 +2170,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 91: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 91(2): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2171,6 +2190,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 92: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 92(2): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 92(2)(a): inserted, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 92(3): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -2187,6 +2207,7 @@ New co-op must not require payment from a new entrant or a shareholding farmer f
 
 <details><summary>Amendment history</summary>
 
+- Section 93: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 93(2): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2254,6 +2275,7 @@ New co-op may reject an application by a new entrant or a shareholding farmer if
 
 <details><summary>Amendment history</summary>
 
+- Section 98: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 98 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 98(1)(b): replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
@@ -2267,6 +2289,7 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 <details><summary>Amendment history</summary>
 
+- Section 99: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 99: replaced, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2281,6 +2304,7 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 <details><summary>Amendment history</summary>
 
+- Section 100: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 100 heading: amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 100(1): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 100(2): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
@@ -2305,6 +2329,7 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 <details><summary>Amendment history</summary>
 
+- Section 101: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 101(1): amended, on 27 July 2012, by [section 18](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372012) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 </details>
@@ -2324,6 +2349,7 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 <details><summary>Amendment history</summary>
 
+- Section 102: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 102(3)(a): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 102(3)(a): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 102(3)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
@@ -2356,6 +2382,12 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 - (c) the price at which the person may require new co-op to acquire the capital notes:
 - (d) the date by which the person must make the requirement under this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 103: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
+
+</details>
+
 <a id="DLM109193"></a>
 
 #### 104 Use of redeemable preference shares
@@ -2378,6 +2410,7 @@ If new co-op accepts a notice of withdrawal from a shareholding farmer outside a
 
 <details><summary>Amendment history</summary>
 
+- Section 104: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
 - Section 104(2): amended, on 15 December 2005, by [section 3(1)](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361702) of the Dairy Industry Restructuring Amendment Act 2005 (2005 No 99).
 - Section 104(3): amended, on 15 December 2005, by [section 3(2)](../2005/99-dairy-industry-restructuring-amendment-act-2005.md#DLM361702) of the Dairy Industry Restructuring Amendment Act 2005 (2005 No 99).
 
@@ -2395,6 +2428,12 @@ New co-op must ensure that redeemable preference shares issued by it under [sect
 - (d) entitle the holder to accumulate unpaid dividends; and
 - (e) are convertible, at the holder’s election, at not less than their face values, into co-operative shares that the holder is entitled to hold under new co-op’s constitution at a time specified by new co-op, but not later than 3 years after their issue; and
 - (f) are redeemable, at the holder’s election, for cash or capital notes (as determined by new co-op) at a time specified by new co-op, but not later than 3 years after their issue.
+
+<details><summary>Amendment history</summary>
+
+- Section 105: this section does not apply on and from 30 November 2012 because of [section 109A](#DLM4639265) and the [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345).
+
+</details>
 
 ### Regulation of milk supply
 
@@ -4412,6 +4451,18 @@ Nothing in [section 82](../1993/105-companies-act-1993.md#DLM320437) of the Comp
 
 </details>
 
+<a id="DLM6263469"></a>
+
+#### 161F Application of section 20(2) and (3) of Co-operative Companies Act 1996
+
+[Section 20(2) and (3)](../1996/24-co-operative-companies-act-1996.md#DLM376849) of the Co-operative Companies Act 1996 do not apply to new co-op.
+
+<details><summary>Amendment history</summary>
+
+- Section 161F: inserted, on 30 November 2012, by [section 17](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4372010) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+</details>
+
 <a id="DLM110106"></a>
 
 #### 162 Shareholders’ Council of new co-op
@@ -5229,7 +5280,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Dairy Industry Restructuring Act 2001. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dairy Industry Restructuring Act 2001. The reprint incorporates all the amendments to the Act as at 30 November 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5270,6 +5321,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../../../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md#DLM4871979) (SR 2012/345)
+
 [Dairy Industry Restructuring Amendment Act 2012](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371901) (2012 No 51)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 230](../2012/24-search-and-surveillance-act-2012.md#DLM2136958)
@@ -5295,3 +5348,5 @@ Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur
 Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
+
+Dairy Industry Restructuring Act 2001 (2001 No 51): [section 109A](#DLM4639265)
