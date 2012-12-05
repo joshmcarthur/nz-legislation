@@ -9,9 +9,9 @@ assent: "2009-11-02"
 
 # Criminal Investigations (Bodily Samples) Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/46/en/2010-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/46/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2010
+**Version as at:** 5 December 2011
 
 **Assent:** 2 November 2009
 
@@ -39,7 +39,8 @@ This Act is the Criminal Investigations (Bodily Samples) Amendment Act 2009.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Criminal Investigations (Bodily Samples) Amendment Act 2009, except for Part 2, brought into force, on 6 September 2010, by the [Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/220-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3115201) (SR 2010/220).
+- Section 2(1): this Act, except for Part 2, brought into force, on 6 September 2010, by the [Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/220-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3115201) (SR 2010/220).
+- Section 2(2): Part 2 brought into force, on 5 December 2011, by the [Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/313-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3982008) (SR 2011/313).
 
 </details>
 
@@ -939,7 +940,7 @@ Section 26B(1)(b) (as inserted by [section 9](#DLM2301426) of this Act) is amend
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 6 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 5 December 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -979,6 +980,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/313-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3982008) (SR 2011/313)
 
 [Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/220-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3115201) (SR 2010/220)
 
