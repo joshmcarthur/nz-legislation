@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 5 December 2012
 
 **Assent:** 29 May 2001
 
@@ -1080,7 +1080,7 @@ In determining the matters specified in paragraphs (a) to (c) of [section 19I(1)
 
 In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)](#DLM93481), the territorial authority and, where appropriate, the Commission must ensure—
 
-- (a) that, in the case of the matters specified in paragraphs (a) to (g) of [section 19J(2)](#DLM93481), it has regard to such of the criteria as apply to reorganisation proposals under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) as the territorial authority or the Commission considers appropriate in the circumstances; and
+- (a) that, in the case of the matters specified in paragraphs (a) to (g) of [section 19J(2)](#DLM93481), it has regard to such of the criteria as apply to local government reorganisation under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) as the territorial authority or the Commission considers appropriate in the circumstances; and
 - (b) that the election of members of the community board, in one of the ways specified in subparagraphs (i) to (iii) of [section 19J(2)(h)](#DLM93481), will provide effective representation of communities of interest within the community and fair representation of electors; and
 - (c) that the boundaries of every community, and of every subdivision of a community, coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes.
 
@@ -1089,6 +1089,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 <details><summary>Amendment history</summary>
 
 - Section 19W: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19W(a): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1184,7 +1185,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election:
-- (b) an election of the members of the body concerned under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002 that is held—
+- (b) an election of the members of the body concerned under section 258I or 258M of the Local Government Act 2002 that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election.
 
@@ -1192,6 +1193,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - Section 19Z: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19Z(4): amended, on 28 June 2006, by [section 4](../2006/25-local-electoral-amendment-act-2006.md#DLM373905) of the Local Electoral Amendment Act 2006 (2006 No 25).
+- Section 19Z(5)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1372,7 +1374,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - (a) in the case of a territorial authority, for the next 2 triennial general elections of the territorial authority, and any associated election; and
 - (b) in the case of a regional council, for the next 2 triennial general elections of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
 
 (3) Subsection (4) applies to a poll held at some other time.
 
@@ -1380,13 +1382,15 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - (a) in the case of a territorial authority, for the next but one triennial general election and the following triennial general election of the territorial authority, and any associated election; and
 - (b) in the case of a regional council, for the next but one triennial general election and the following triennial general election of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
 
 (5) This section is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
 
 <details><summary>Amendment history</summary>
 
 - Section 19ZG: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZG(2)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 19ZG(4)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1541,14 +1545,14 @@ is, at that triennial general election, an elector of that Māori ward.
 
 is, at that general election, an elector of that Māori ward.
 
-(3) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every residential elector of a district who, on the day before polling day for the election,—
+(3) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every residential elector of a district who, on the day before polling day for the election,—
 
 - (a) is registered as a parliamentary elector at an address within a Māori ward; and
 - (b) is registered as an elector of a Māori electoral district,—
 
 is, at that election, an elector of that Māori ward.
 
-(4) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of a district—
+(4) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of a district—
 
 - (a) whose entitlement as an elector arises in respect of property in a Māori ward; and
 - (b) who is registered as a elector of a Māori electoral district,—
@@ -1560,6 +1564,8 @@ is, at the election, an elector of that Māori ward.
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24A(3): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 24A(4): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1620,14 +1626,14 @@ is, at that triennial general election, an elector of that Māori constituency.
 
 is, at that triennial general election, an elector of that Māori constituency.
 
-(3) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every residential elector of a region who, on the day before polling day for the election,—
+(3) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every residential elector of a region who, on the day before polling day for the election,—
 
 - (a) is registered as a parliamentary elector at an address within a Māori constituency; and
 - (b) is registered as an elector of a Māori electoral district,—
 
 is, at that election, an elector of that Māori constituency.
 
-(4) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of the region—
+(4) In the case of an election to fill an extraordinary vacancy or an election called under section 258I or 258M of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of the region—
 
 - (a) whose entitlement as an elector arises in respect of property in a Māori constituency; and
 - (b) who is registered as an elector of a Māori electoral district,—
@@ -1639,6 +1645,8 @@ is, at that election, an elector of that Māori constituency.
 <details><summary>Amendment history</summary>
 
 - Section 24D: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24D(3): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 24D(4): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1721,7 +1729,7 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election:
-- (b) an election of the members of the body concerned called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002 that is held—
+- (b) an election of the members of the body concerned called under section 258I or 258M of the Local Government Act 2002 that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election.
 
@@ -1731,6 +1739,7 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 27(2)(a): substituted, on 25 December 2002, by [section 9(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 27(2)(b)(ii): amended, on 25 December 2002, by [section 9(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 27(4): added, on 25 December 2002, by [section 9(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(4)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1912,17 +1921,19 @@ Two or more electors of a local government area or, in the case of an election i
 
 - (a) for the next 2 triennial general elections:
 - (b) for any associated election:
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
 
 (2) If a poll is held under [section 33](#DLM93995) at some other time, the electoral system adopted or confirmed must be used—
 
 - (a) for the next but one triennial general election and the following triennial general election:
 - (b) for any associated election:
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
 
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 25 December 2002, by [section 16](../2002/85-local-electoral-amendment-act-2002.md#DLM181481) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 34(1)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 34(2)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -4727,7 +4738,7 @@ A determination that, immediately before the commencement of this section, was i
 
 ### 1 General
 
-This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4767,6 +4778,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 58](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693)
 
