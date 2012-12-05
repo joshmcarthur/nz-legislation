@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 5 December 2012
 
 **Assent:** 14 June 2010
 
@@ -149,9 +149,15 @@ If there is any inconsistency between this Part and any Acts referred to in this
 
 #### 9 Prohibition on reorganisation proposals affecting Auckland until after October 2013 triennial general elections
 
-(1) No person (including the Minister or the Auckland Council) may make a reorganisation proposal affecting Auckland for any matter specified in [section 24(1)](../2002/84-local-government-act-2002.md#DLM171833) of the Local Government Act 2002 or section 13A of the Local Government (Auckland Council) Act 2009 until after the completion of the 2013 triennial general elections.
+(1) No person (including the Minister or the Auckland Council) may make a reorganisation proposal or reorganisation application affecting Auckland for any matter specified in [section 24(1)](../2002/84-local-government-act-2002.md#DLM171833) of the Local Government Act 2002 or [section 13A](../2009/32-local-government-auckland-council-act-2009.md#DLM3336410) of the Local Government (Auckland Council) Act 2009 until after the completion of the 2013 triennial general elections.
 
 (2) Subsection (1) applies despite subpart 2 of [Part 3](../2002/84-local-government-act-2002.md#DLM171826) and [Schedule 3](../2002/84-local-government-act-2002.md#DLM174270) of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM3016645"></a>
 
@@ -3858,7 +3864,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3898,6 +3904,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 27(4)](#DLM3016671), [96(6)](#DLM3016834)
 
