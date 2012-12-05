@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2011-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2011
+**Version as at:** 5 December 2012
 
 **Assent:** 22 September 2009
 
@@ -284,7 +284,13 @@ Part 2 of schedule 2 amended by subs (4) of this section
 A local board must be established for each local board area for the purposes of—
 
 - (a) enabling democratic decision making by, and on behalf of, communities within the local board area; and
-- (b) better enabling the promotion of the social, economic, environmental, and cultural well-being of communities within the local board area, in the present and for the future.
+- (b) better enabling the purpose of local government to be given effect to within the local board area.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(b): replaced, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM2044940"></a>
 
@@ -295,7 +301,7 @@ A local board must be established for each local board area for the purposes of�
 (1A) The number of members for each local board may be altered in either of the following ways, but must at all times be no fewer than 5 and no more than 12 members:
 
 - (a) as a consequence of a review carried out by the Council under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and [section 103](#DLM3338692) of this Act:
-- (b) as part of a reorganisation proposal under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and [section 13A](#DLM3336410) of this Act.
+- (b) as part of a local government reorganisation under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and [section 13A](#DLM3336410) of this Act.
 
 (2) Members of a local board—
 
@@ -327,6 +333,7 @@ A local board must be established for each local board area for the purposes of�
 
 - Section 11(1): amended, on 1 November 2010, by [section 12(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(1A): inserted, on 1 November 2010, by [section 12(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 11(1A)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 11(2): substituted, on 1 November 2010, by [section 12(3)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(4): amended, on 1 November 2010, by [section 12(4)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(5): added, on 1 November 2010, by [section 12(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
@@ -387,20 +394,23 @@ A local board must be established for each local board area for the purposes of�
 
 #### 13A Local boards may be subject of reorganisation proposal
 
-(1) A reorganisation proposal may deal with 1 or more of the following matters:
+(1) A reorganisation application may deal with 1 or more of the following matters:
 
 - (a) the establishment of a local board area:
 - (b) the abolition of a local board area:
 - (c) the alteration of the boundaries of a local board area:
 - (d) the union of 2 or more local board areas.
 
-(2) [Sections 24 to 26](../2002/84-local-government-act-2002.md#DLM171833) and [Schedule 3](../2002/84-local-government-act-2002.md#DLM174270) of the Local Government Act 2002 apply to a proposal under subsection (1) as if the local board area or areas were the district of a local authority or the districts of local authorities, as the case may be.
+(2) [Sections 24 to 26A](../2002/84-local-government-act-2002.md#DLM171833) and [Schedule 3](../2002/84-local-government-act-2002.md#DLM174270) of the Local Government Act 2002 apply to an application under subsection (1) as if the local board area or areas were the district of a local authority or the districts of local authorities, as the case may be.
 
-(3) To avoid doubt, the Auckland Council remains the affected local authority for the purposes of any proposal.
+(3) To avoid doubt, the Auckland Council remains the affected local authority for the purposes of any application.
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 1 November 2010, by [section 15](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016049) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 13A(1): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 13A(2): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 13A(3): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -886,11 +896,15 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 
 #### 32A Powers of Minister in relation to local board
 
-The Minister may exercise the powers in [sections 254 to 257](../2002/84-local-government-act-2002.md#DLM174076) of the Local Government Act 2002 in relation to a local board and, for that purpose, those sections and [Part 1](../2002/84-local-government-act-2002.md#DLM176404) of Schedule 15 of that Act apply, with any necessary modifications, as if a local board were a local authority.
+(1) The Minister may exercise the powers in [Part 10](../2002/84-local-government-act-2002.md#DLM174073) of the Local Government Act 2002 in relation to a local board and, for that purpose, that Part applies, with any necessary modifications, as if a local board were a local authority.
+
+(2) This section applies despite [section 255](../2002/84-local-government-act-2002.md#DLM174077) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 November 2010, by [section 28](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016069) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 32A(1): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 32A(2): inserted, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -914,178 +928,91 @@ The Minister may exercise the powers in [sections 254 to 257](../2002/84-local-g
 
 ## Part 3 Transitional arrangements
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
 <a id="DLM2044947"></a>
 
 ### Subpart 1 Local Government Commission
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM2044948"></a>
 
 #### 33 Local Government Commission to determine boundaries of Auckland
 
-(1) The Local Government Commission must, no later than 1 March 2010, determine the boundaries of Auckland.
-
-(2) In making a determination under subsection (1) in relation to the southern boundary of Auckland, the Commission must—
-
-- (a) ensure that the southern boundary of Auckland follows, as closely as practicable, the southern boundary of the Auckland region, except that—
-  - (i) the Mangatawhiri River and Mangatangi Stream catchments must, as far as practicable, be excluded (and consequently included in Waikato district and Waikato region); and
-  - (ii) that part of Franklin district situated between the Mangatangi Stream catchment and the Firth of Thames must, as far as practicable, be excluded (and consequently included in Waikato region and either Hauraki district or Waikato district); and
-- (b) determine all matters arising from the boundary adjustment it is required to make under paragraph (a) (for example, the transfer of responsibilities and assets); and
-- (c) without limiting paragraphs (a) and (b), act in accordance with [Schedule 1](#DLM2286710).
-
-(3) In making a determination in relation to the remaining boundaries of Auckland, the Local Government Commission must ensure that, so far as is practicable and consistent with the boundary determined under subsection (2), the boundaries follow the boundaries of the Auckland region.
-
-(4) For the purposes of making a determination, the Local Government Commission—
-
-- (a) may undertake the investigations and consult the persons that it thinks desirable; but
-- (b) is not required to consult any person.
-
-(5) The Commission may amend a determination made under this section if satisfied that—
-
-- (a) some further or other provision is necessary to enable, or better enable, the intention of the determination; or
-- (b) some provision of the determination is no longer relevant or appropriate to the intention of the determination.
-
-(6) If the amendment relates to a map or plan, the Commission may amend the map or plan, without further authority than this subsection, but must give notice of the amendment in the *Gazette*.
-
-(7) In this section and [Schedule 1](#DLM2286710),—
-
-**Auckland region** means the area described as the Auckland region in the Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2247)
-
-**Franklin district** means the area described as the Franklin district in the Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2267)
-
-**Hauraki district** means the area described as the Hauraki district in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2479)
-
-**Waikato district** means the area described as the Waikato district in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2469)
-
-**Waikato region** means the area described as the Waikato region in the Local Government (Waikato Region) Reorganisation Order 1989 (*Gazette* 1989, p 2463).
-
 <details><summary>Amendment history</summary>
 
-- Section 33(2)(c): amended, on 15 June 2010, by [section 29(1)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016072) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 33(7): amended, on 15 June 2010, by [section 29(2)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016072) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 33: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2044955"></a>
 
 #### 34 Local Government Commission to determine local board areas and wards
 
-(1) The Local Government Commission must, no later than 1 March 2010,—
+<details><summary>Amendment history</summary>
 
-- (a) determine the number and names of local board areas within Auckland; and
-- (b) determine the boundaries of—
-  - (i) each local board area; and
-  - (ii) electoral subdivisions, if any, of each of those areas; and
-- (c) determine the number of elected members of the local board for each of the local board areas and, if the local board areas are subdivided for electoral purposes, the number of members to be elected by the electors of each subdivision; and
-- (d) for the purposes of the October 2010 triennial general elections, divide Auckland into wards and—
-  - (i) determine the number, names, and boundaries of the wards; and
-  - (ii) determine the number of elected members for each ward.
+- Section 34: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-(2) In making a determination under subsection (1)(a), (b), or (c), the Commission must ensure that—
+</details>
 
-- (a) there are no fewer than 20 but no more than 30 local board areas; and
-- (b) there are no fewer than 4 but no more than 9 members for each local board; and
-- (c) so far as is practicable, the boundaries of local board areas, and any electoral subdivisions, and the number of members to be elected, provide effective representation of communities of interest within Auckland; and
-- (d) the subdivision of any local board area for electoral purposes provides fair representation for the electors of the local board area; and
-- (e) the local board area boundaries, or subdivisions of those areas for electoral purposes, coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
-- (f) so far as is practicable, local board area boundaries coincide with ward boundaries; and
-- (g) a local board area is constituted for the Waiheke Island community; and
-- (h) a local board area is constituted for the Great Barrier Island community.
-
-(3) However, if the Commission considers that effective representation of communities of interest so requires, the number of local board areas may be set in a way that does not comply with subsection (2)(a).
-
-(4) In making a determination under subsection (1)(d), the Commission must—
-
-- (a) ensure that the boundaries of the wards—
-  - (i) so far as is practicable, provide effective representation of communities of interest within Auckland; and
-  - (ii) so far as is practicable, coincide with boundaries of local board areas; and
-  - (iii) coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
-- (b) ensure that the boundaries of each ward, together with the number of elected members of each ward, so far as is practicable, provide fair representation to the electors of each ward; and
-- (c) include in its determination—
-  - (i) a single-member ward based on the rural area of Rodney district (as that district is described in the Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2253); and
-  - (ii) a single-member ward, based on the area of Franklin district remaining within the boundaries of Auckland (as determined by the Commission in accordance with [section 33(2)](#DLM2044948)).
-
-(5) For the purposes of giving effect to subsection (2)(d), the Commission must ensure that the population of each subdivision divided by the number of members to be elected by the subdivision produces a figure no more than 10% greater or smaller than the population of the local board area divided by the total number of elected members of the local board.
-
-(6) For the purposes of giving effect to subsection (4)(b), the Commission must ensure that the population of each ward divided by the number of members to be elected by the ward produces a figure no more than 10% greater or smaller than the population of Auckland divided by the total number of elected members (other than the mayor).
-
-(7) However, if the Commission considers that effective representation of communities of interest so requires, wards and subdivisions may be defined, and membership distributed between them, in a way that does not comply with subsection (5) or (6), as the case may be.
-
-(8) [Section 33(4) to (6)](#DLM2044948) apply to any determination made under this section as if it were a determination to which section 33 applied.
+*\[Repealed\]*
 
 <a id="DLM2044956"></a>
 
 #### 35 Order in Council to give effect to determinations
 
-(1) A determination made under [section 33(1)](#DLM2044948) or [34(1)](#DLM2044955)—
+<details><summary>Amendment history</summary>
 
-- (a) is given effect to by Order in Council; and
-- (b) has effect on and from 1 November 2010.
+- Section 35: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-(2) A determination amended under [section 33(5)](#DLM2044948)—
+</details>
 
-- (a) is given effect to by Order in Council; and
-- (b) has effect on and from the date specified for this purpose by the Order in Council.
-
-(3) If a determination does not specifically provide for a matter that the Secretary for Local Government considers to be necessary, desirable, or incidental as a consequence of the determination,—
-
-- (a) the Secretary must consult the Commission about the inclusion of the matter in the Order in Council; and
-- (b) the matter may be included in the order if considered appropriate by the Governor-General in Council.
-
-(4) [Clause 67](../2002/84-local-government-act-2002.md#DLM175171) of Schedule 3 of the Local Government Act 2002 applies in respect of a determination made under [section 33(1)](#DLM2044948) that is given effect to by Order in Council, except to the extent that the determination provides that the clause is—
-
-- (a) amended in its application by the determination; or
-- (b) declared not to apply.
-
-(5) [Clauses 59 to 61](../2002/84-local-government-act-2002.md#DLM175154), [64](../2002/84-local-government-act-2002.md#DLM175164), [65](../2002/84-local-government-act-2002.md#DLM175165), and [68 to 70](../2002/84-local-government-act-2002.md#DLM175173) of Schedule 3 of the Local Government Act 2002 apply to a determination made under [section 33(1)](#DLM2044948) that is given effect to by Order in Council.
-
-(6) For the purposes of subsections (4) and (5), [Schedule 3](../2002/84-local-government-act-2002.md#DLM174270) of the Local Government Act 2002 applies—
-
-- (a) with any necessary modifications; and
-- (b) as if every reference to a reorganisation scheme or scheme were a reference to a determination made under [section 33(1)](#DLM2044948).
-
-(7) An Order in Council under subsection (1)—
-
-- (a) must be made before 10 April 2010; and
-- (b) is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) or the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+*\[Repealed\]*
 
 <a id="DLM3045241"></a>
 
 #### 35A Local Government (Auckland Wards and Local Boards) Determination 2010 amended
 
-(1) In this section,—
-
-**determination** means the determination made by the Local Government Commission under [section 34](#DLM2044955)
-
-**order** means the Order in Council that made the Local Government (Auckland Wards and Local Boards) Determination 2010 (*Gazette*, 2010 p 856) and that gives effect to the determination.
-
-(2) Clauses 4(k), 5(k), 6(r), and 7(18) of the order are amended by omitting “Te Irirangi” and substituting in each case “Howick”.
-
-(3) The amendments made to the order by subsection (2) have effect as if they had been included in the determination.
-
-(4) To avoid doubt, this section applies subject to [sections 13A](#DLM3336410) and [103(3)](#DLM3338692).
-
 <details><summary>Amendment history</summary>
 
-- Section 35A: added, on 15 June 2010, by [section 30](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016010) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 35A: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2044957"></a>
 
 ### Subpart 2 Consequential amendments
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
 <a id="DLM2044958"></a>
 
 #### 36 Amendment to Local Government Act 2002
 
-[Clause 6(1)](../2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 is amended by adding the following paragraphs:
+<details><summary>Amendment history</summary>
 
-> - (e) chairpersons and members of local boards (as defined in section 4(1) of the Local Government (Auckland Council) Act 2009):
-> - (f) chairpersons of committees of local boards (as defined in section 4(1) of the Local Government (Auckland Council) Act 2009).
+- Section 36: repealed, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-2009-09-23
+</details>
 
-[Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+*\[Repealed\]*
 
 <a id="DLM2044959"></a>
 
@@ -3321,7 +3248,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 20 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3361,6 +3288,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 [Local Government (Auckland Council) Amendment Act 2011](../2011/78-local-government-auckland-council-amendment-act-2011.md#DLM3989902) (2011 No 78)
 
