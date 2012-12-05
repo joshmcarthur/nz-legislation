@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 5 December 2012
 
 **Assent:** 24 December 2002
 
@@ -50,7 +50,13 @@ The purpose of this Act is to provide for democratic and effective local governm
 - (a) states the purpose of local government; and
 - (b) provides a framework and powers for local authorities to decide which activities they undertake and the manner in which they will undertake them; and
 - (c) promotes the accountability of local authorities to their communities; and
-- (d) provides for local authorities to play a broad role in promoting the social, economic, environmental, and cultural well-being of their communities, taking a sustainable development approach.
+- (d) provides for local authorities to play a broad role in meeting the current and future needs of their communities for good-quality local infrastructure, local public services, and performance of regulatory functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(d): replaced, on 5 December 2012, by [section 4](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499212) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM170880"></a>
 
@@ -70,13 +76,23 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - (b) the making of grants; and
 - (c) the performance of regulatory and other governmental functions
 
+**affected**,—
+
+- (a) in relation to a local authority, means a local authority whose district or region contains an affected area:
+- (b) in relation to a territorial authority, means a territorial authority whose district contains an affected area
+
+**affected area** has the same meaning as in [clause 2](#DLM4926378) of Schedule 3
+
 **annual plan** means an annual plan adopted under [section 95](#DLM172347)
 
 **bylaw** means a bylaw made by a local authority under any enactment
 
 **capital project** has the meaning given to it in [section 5](6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002
 
-**Commission** means the Local Government Commission continued under [section 28](#DLM171839)
+**Commission**,—
+
+- (a) other than in [Part 10](#DLM174073), means the Local Government Commission continued under [section 28](#DLM171839):
+- (b) in [Part 10](#DLM174073), has the meaning given by [section 256](#DLM174078)
 
 **committee** includes, in relation to a local authority,—
 
@@ -89,11 +105,11 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **community board** means a community board established under [section 49](#DLM171868)
 
-**community facilities** has the meaning set out in [section 197](#DLM173499)
+**community facilities** has the meaning set out in [section 197(2)](#DLM173499)
 
-**community infrastructure** has the meaning set out in [section 197](#DLM173499)
+**community infrastructure** has the meaning set out in [section 197(2)](#DLM173499)
 
-**community outcomes** means the outcomes that a local authority aims to achieve in order to promote the social, economic, environmental, and cultural well-being of its district or region, in the present and for the future
+**community outcomes** means the outcomes that a local authority aims to achieve in meeting the current and future needs of communities for good-quality local infrastructure, local public services, and performance of regulatory functions
 
 **council-controlled organisation** has the meaning set out in [section 6](#DLM171482)
 
@@ -101,9 +117,9 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **council organisation** has the meaning set out in [section 6](#DLM171482)
 
-**development contribution** has the meaning set out in [section 197](#DLM173499)
+**development contribution** has the meaning set out in [section 197(2)](#DLM173499)
 
-**development contribution policy** has the meaning set out in [section 197](#DLM173499)
+**development contribution policy** has the meaning set out in [section 197(2)](#DLM173499)
 
 **district** means the district of a territorial authority
 
@@ -119,6 +135,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - (b) in relation to matters for which no provision is made in financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
   - (i) are appropriate to the local authority or council-controlled organisation; and
   - (ii) have authoritative support within the accounting profession in New Zealand
+
+**good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, has the meaning given in [section 10(2)](#DLM171803)
 
 **group of activities** means 1 or more related activities provided by, or on behalf of, a local authority or council-controlled organisation
 
@@ -144,7 +162,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **natural hazard** has the meaning given to it in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**network infrastructure** has the meaning set out in [section 197](#DLM173499)
+**network infrastructure** has the meaning set out in [section 197(2)](#DLM173499)
 
 **operating expenses** and **operating revenues** have the same meaning as under generally accepted accounting practice
 
@@ -164,9 +182,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **regional council** means a regional council named in [Part 1](#DLM174259) of Schedule 2
 
-**reorganisation proposal** means a proposal initiated under [section 24](#DLM171833)
-
-**reorganisation scheme** means a reorganisation scheme within the meaning of [clauses 18](#DLM174297), [19](#DLM174298), or [46](#DLM175132) of Schedule 3
+**remuneration and employment policy** means a policy adopted by a local authority under [clause 36A](#DLM4929936) of Schedule 7
 
 **reserve fund** means money set aside by a local authority for a specific purpose
 
@@ -174,7 +190,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **significance**, in relation to any issue, proposal, decision, or other matter that concerns or is before a local authority, means the degree of importance of the issue, proposal, decision, or matter, as assessed by the local authority, in terms of its likely impact on, and likely consequences for,—
 
-- (a) the current and future social, economic, environmental, or cultural well-being of the district or region:
+- (a) the district or region:
 - (b) any persons who are likely to be particularly affected by, or interested in, the issue, proposal, decision, or matter:
 - (c) the capacity of the local authority to perform its role, and the financial and other costs of doing so
 
@@ -243,19 +259,32 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **affected**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **affected area**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **bylaw**: inserted, on 28 June 2006, by [section 4(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 5(1) **capital project**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5(1) **Commission**: replaced, on 5 December 2012, by [section 5(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **community facilities**: substituted, on 28 June 2006, by [section 4(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Section 5(1) **community outcomes**: substituted, on 27 November 2010, by [section 4(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(1) **community facilities**: amended, on 5 December 2012, by [section 5(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **community infrastructure**: amended, on 5 December 2012, by [section 5(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **community outcomes**: replaced, on 5 December 2012, by [section 5(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **equity security**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(1) **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 5(1) **good-quality**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **long-term council community plan**: repealed, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **long-term plan**: inserted, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **lump sum contribution**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5(1) **natural hazard**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **remuneration and employment policy**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **reorganisation proposal**: repealed, on 5 December 2012, by [section 5(10)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **reorganisation scheme**: repealed, on 5 December 2012, by [section 5(10)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **reserve fund**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(1) **significance** paragraph (a): replaced, on 5 December 2012, by [section 5(8)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **waterworks**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
@@ -379,13 +408,19 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 - (a) [section 22](#DLM171830) and [subpart 4](#DLM171823) of Part 2 (which relate to the powers of the Minister and of officials); and
 - (b) [Part 3](#DLM171826) and [Schedules 4](#DLM175178), [5](#DLM175622), and [6](#DLM175632) (which relate to the Commission, the reorganisation of local authorities, and the establishment of community boards); and
-- (c) [Part 10](#DLM174073) and [Schedule 15](#DLM176403) (which relate to the Minister's powers in relation to the governance of local authorities).
+- (c) [Part 10](#DLM174073) (which relates to the Minister's powers in relation to the governance of local authorities).
 
 (3) [Subpart 1](#DLM172974) of Part 8 binds the Crown to the extent set out in [sections 153](#DLM172998) and [154](#DLM172999).
 
 (4) Except as provided in subsections (2) and (3), this Act, and the regulations and bylaws made under it, apply to the interest of any lessee, licensee, or other person claiming an interest in any property of the Crown in the same manner as they apply to private property.
 
 (5) A local authority or person or body of persons (whether incorporated or not) appointed, under [section 28](../1977/66-reserves-act-1977.md#DLM444655) of the Reserves Act 1977, to control and manage any public reserve that is vested in the Crown is, by virtue of that appointment, deemed to have an interest in that reserve.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2)(c): amended, on 5 December 2012, by [section 6](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499222) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171800"></a>
 
@@ -408,10 +443,23 @@ This Part—
 
 #### 10 Purpose of local government
 
-The purpose of local government is—
+(1) The purpose of local government is—
 
 - (a) to enable democratic local decision-making and action by, and on behalf of, communities; and
-- (b) to promote the social, economic, environmental, and cultural well-being of communities, in the present and for the future.
+- (b) to meet the current and future needs of communities for good-quality local infrastructure, local public services, and performance of regulatory functions in a way that is most cost-effective for households and businesses.
+
+(2) In this Act, **good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, means infrastructure, services, and performance that are—
+
+- (a) efficient; and
+- (b) effective; and
+- (c) appropriate to present and anticipated future circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(b): replaced, on 5 December 2012, by [section 7(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499223) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 10(2): inserted, on 5 December 2012, by [section 7(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499223) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171804"></a>
 
@@ -499,7 +547,7 @@ In performing its role, a local authority must have particular regard to the con
 - (c) when making a decision, a local authority should take account of—
   - (i) the diversity of the community, and the community's interests, within its district or region; and
   - (ii) the interests of future as well as current communities; and
-  - (iii) the likely impact of any decision on each aspect of well-being referred to in [section 10](#DLM171803):
+  - (iii) the likely impact of any decision on the interests referred to in subparagraphs (i) and (ii):
 - (d) a local authority should provide opportunities for Māori to contribute to its decision-making processes:
 - (e) a local authority should collaborate and co-operate with other local authorities and bodies as it considers appropriate to promote or achieve its priorities and desired outcomes, and make efficient use of resources; and
 - (f) a local authority should undertake any commercial transactions in accordance with sound business practices; and
@@ -508,15 +556,18 @@ In performing its role, a local authority must have particular regard to the con
   - (ii) satisfy itself that the expected returns are likely to outweigh the risks inherent in the investment or activity; and
 - (g) a local authority should ensure prudent stewardship and the efficient and effective use of its resources in the interests of its district or region; and
 - (h) in taking a sustainable development approach, a local authority should take into account—
-  - (i) the social, economic, and cultural well-being of people and communities; and
+  - (i) the social, economic, and cultural interests of people and communities; and
   - (ii) the need to maintain and enhance the quality of the environment; and
   - (iii) the reasonably foreseeable needs of future generations.
 
-(2) If any of these principles, or any aspects of well-being referred to in [section 10](#DLM171803), are in conflict in any particular case, the local authority should resolve the conflict in accordance with the principle in subsection (1)(a)(i).
+(2) If any of these principles conflict in any particular case, the local authority should resolve the conflict in accordance with the principle in subsection (1)(a)(i).
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1)(c)(iii): replaced, on 5 December 2012, by [section 8(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 14(1)(fa): inserted, on 27 November 2010, by [section 6](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922426) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 14(1)(h)(i): amended, on 5 December 2012, by [section 8(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 14(2): amended, on 5 December 2012, by [section 8(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -578,7 +629,7 @@ In performing its role, a local authority must have particular regard to the con
 - (a) a proposal by a regional council to establish, own, or operate a park for the benefit of its region; or
 - (b) a proposal to transfer responsibilities; or
 - (c) a proposal to transfer bylaw-making powers; or
-- (d) a reorganisation proposal; or
+- (d) a reorganisation application under [Schedule 3](#DLM174270); or
 - (e) a proposal to undertake an activity or enter into an undertaking jointly with the Crown.
 
 (9) For the purposes of this section,—
@@ -614,6 +665,7 @@ In performing its role, a local authority must have particular regard to the con
 - Section 16(1)(c)(ii): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 16(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 16(3): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 16(8)(d): amended, on 5 December 2012, by [section 9](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900710) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 16(9) **affected territorial authority** paragraph (b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -746,6 +798,8 @@ This Part—
 
 (3) A territorial authority that is a district council must be described as the “\[*name of district*\] District Council”.
 
+(3A) However, a territorial authority created as a unitary authority after 1 July 2013 must be described as “\[*name of city or district*\] Council”.
+
 (4) A regional council must be described as the “\[*name of region*\] Regional Council”.
 
 (5) Despite subsection (1), the Auckland Council and the Chatham Islands Council are territorial authorities.
@@ -754,6 +808,7 @@ This Part—
 
 <details><summary>Amendment history</summary>
 
+- Section 23(3A): inserted, on 5 December 2012, by [section 10](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499226) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 23(5): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -762,47 +817,133 @@ This Part—
 
 ### Subpart 2 Reorganisation of local authorities
 
+<a id="DLM4923243"></a>
+
+#### 24AA Purpose of local government reorganisation
+
+The purpose of the local government reorganisation provisions of this Act is to improve the effectiveness and efficiency of local government by—
+
+- (a) providing communities with the opportunity to initiate, and participate in considering, alternative local government arrangements for their area; and
+- (b) requiring the Commission, in consultation with communities, to identify, develop, and implement in a timely manner the option that best promotes good local government.
+
+<details><summary>Amendment history</summary>
+
+- Section 24AA: inserted, on 5 December 2012, by [section 11](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900711) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
 <a id="DLM171833"></a>
 
-#### 24 Reorganisation proposals
+#### 24 Scope of local government reorganisation
 
-(1) A reorganisation proposal may deal with any or all of the following matters:
+(1) Local government reorganisation may provide for 1 or more of the following matters:
 
 - (a) the union of districts or regions:
 - (b) the constitution of a new district or region, including the constitution of a new local authority for that district or region:
 - (c) the abolition of a district or region, including the dissolution or abolition of the local authority for that district or region:
 - (d) the alteration of the boundaries of any district or region:
 - (e) the transfer of a statutory obligation from one local authority to another:
-- (f) a proposal that a territorial authority assume the power of a regional council.
+- (f) the assumption by a territorial authority of the powers of a regional council.
 
-(2) [Schedule 3](#DLM174270) applies to reorganisation proposals.
+(2) [Schedule 3](#DLM174270) applies in relation to local government reorganisation.
 
-(3) A reorganisation proposal made before the commencement of this Act must be completed under the provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (as if this Act had not been passed).
+<details><summary>Amendment history</summary>
+
+- Section 24: replaced, on 5 December 2012, by [section 12](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900713) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4923272"></a>
+
+#### 24A Transitional modification or suspension of certain statutory requirements after issue of final proposal for reorganisation
+
+(1) The purpose of this section is to authorise the extension or postponement of certain statutory requirements after public notice of a final proposal relating to local government reorganisation is given under [clause 22](#DLM4927116) of Schedule 3, but before the fate of the final proposal is known.
+
+(2) This section applies to a final reorganisation proposal only if the proposal provides for any of the matters specified in [section 24(1)(a), (b), (c), or (f)](#DLM171833).
+
+(3) The Governor-General may, by Order in Council, in relation to an affected local authority,—
+
+- (a) extend, for a period not exceeding 12 months, the time by which the local authority would otherwise have to complete, within the specified period, any action relating to the preparation or adoption of any plan, policy, or strategy required by or under any enactment:
+- (b) extend the time by which the local authority would otherwise have to complete anything relating to, and dependent or consequential on, the action in relation to which the period has been extended under paragraph (a):
+- (c) postpone, to a date not more than 12 months after the date determined under section 10 of the Local Electoral Act 2001, the next triennial general election of members of the local authority.
+
+(4) However, the power under subsection (3)(c) may be exercised only if the triennial election, or any action or process preliminary to holding it, would otherwise be required to be held or taken in the specified period.
+
+(5) An Order in Council may be made only—
+
+- (a) during the specified period; and
+- (b) on the recommendation of the Minister; and
+- (c) if the Minister is satisfied that the Order in Council is—
+  - (i) necessary to avoid public confusion or waste of public resources; or
+  - (ii) in the interests of the district of the affected local authority; and
+- (d) with the agreement of—
+  - (i) the affected local authority; and
+  - (ii) the Commission.
+
+(6) In this section,—
+
+**specified period** means the period—
+
+- (a) beginning on the date on which public notice is given of the final proposal under [clause 22](#DLM4927116) of Schedule 3; and
+- (b) ending on the close of the date that is 9 months after the day on which public notice is given under [clause 22](#DLM4927116) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 5 December 2012, by [section 13](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499228) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171834"></a>
 
-#### 25 Order in Council to give effect to reorganisation schemes
+#### 25 Order in Council to give effect to final proposals and reorganisation schemes
 
-(1) A reorganisation scheme—
+(1) A final proposal—
 
 - (a) is given effect to by Order in Council; and
 - (b) has effect on and from the date specified for this purpose by Order in Council.
 
-(2) If a reorganisation scheme does not specifically provide for a matter that the Secretary considers to be necessary, desirable, or incidental as a consequence of the scheme,—
+(2) An Order in Council made under subsection (1)—
 
-- (a) the Secretary must consult with the Commission, or any affected local authority, about the inclusion of the matter in the Order in Council; and
+- (a) must establish and provide for 1 or more transition bodies in accordance with—
+  - (i) [clauses 33 to 40](#DLM4927138) of Schedule 3; and
+  - (ii) the provisions in the final proposal relating to transitional matters; and
+- (b) may, with the agreement of the Commission, suspend any statutory requirement that an affected local authority would otherwise be subject to before a final proposal comes into effect, but only if the coming into effect of the final proposal would make compliance with the statutory requirement unnecessary or inappropriate.
+
+(3) An Order in Council made under subsection (1) may, if appropriate, amend [Part 1](#DLM174259) or [2](#DLM174261) of Schedule 2.
+
+(4) A reorganisation scheme—
+
+- (a) is given effect to by Order in Council; and
+- (b) has effect on and from the date specified by Order in Council made under subsection (1)(a).
+
+(5) An Order in Council giving effect to a final proposal or reorganisation scheme is not invalid because it is inconsistent with the provisions of the final proposal or scheme if the inconsistency relates—
+
+- (a) to corrections of clerical, grammatical, or typographical errors; or
+- (b) to matters of a format or referential nature that do not alter the substance or effect of the final proposal or scheme.
+
+(6) If a reorganisation scheme does not specifically provide for a matter that the Secretary considers to be necessary, desirable, or incidental as a consequence of the scheme,—
+
+- (a) the Secretary must consult with the Commission, and each affected local authority, about the inclusion of the matter in the Order in Council under subsection (4); and
 - (b) the matter may be included in the Order in Council if considered appropriate by the Governor-General in Council.
 
-(3) [Clause 67](#DLM175171) of Schedule 3 applies in respect of each reorganisation scheme that is given effect to by Order in Council, except to the extent that the reorganisation scheme provides that the clause is—
+(7) [Clauses 45](#DLM4927155) and [46](#DLM4927156) of Schedule 3 apply in respect of each reorganisation scheme that is given effect to by Order in Council, except to the extent that the reorganisation scheme provides that the clauses are—
 
-- (a) amended in its application by the reorganisation scheme; or
+- (a) amended in their application by the reorganisation scheme; or
 - (b) declared not to apply.
 
-(4) [Clauses 68 to 70](#DLM175173) of Schedule 3 apply to each reorganisation scheme that is given effect to by Order in Council.
+(8) [Clauses 47 to 54](#DLM4927158) of Schedule 3 apply to each reorganisation scheme that is given effect to by Order in Council.
 
-(5) An Order in Council may, if appropriate, consequentially amend [Part 1](#DLM174259) or [Part 2](#DLM174261) of Schedule 2.
+(9) In this section,—
 
-1974 No 66 [ss 37ZZZJ](../1974/66-local-government-act-1974.md#DLM417222), [37ZZZK](../1974/66-local-government-act-1974.md#DLM417227)
+**final proposal** means a final proposal to which [clause 33](#DLM4927138) of Schedule 3 applies
+
+**reorganisation scheme** means a reorganisation scheme prepared and issued under [clause 41(2)](#DLM4927148) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: replaced, on 5 December 2012, by [section 14](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900719) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171835"></a>
 
@@ -822,20 +963,76 @@ This Part—
 
 1974 No 66 [s 37ZZZO](../1974/66-local-government-act-1974.md#DLM417249)
 
+<a id="DLM4929995"></a>
+
+#### 26A Duties of local authorities in relation to local government reorganisation
+
+(1) It is the duty of every local authority to co-operate with, give reasonable assistance to, and provide information to the Commission to enable it to perform its functions and exercise its powers in relation to local government reorganisation.
+
+(2) Without limiting subsection (1), an affected local authority must comply with any lawful request by the Commission for information held or reasonably available to the local authority that may be relevant to a proposed reorganisation or to the development of a reorganisation scheme.
+
+(3) An affected local authority must not make a decision described in subsection (4) at any time after an Order in Council giving effect to a final proposal is made under [section 25](#DLM171834), without first consulting the Commission.
+
+(4) Subsection (3) applies to any decision of an affected local authority that may, directly or because of its consequences,—
+
+- (a) significantly prejudice the implementation of the final proposal; or
+- (b) significantly constrain the powers or capacity of any local authority to be established or changed under the final proposal, or any subsidiary of any such local authority, following the implementation of the final proposal; or
+- (c) have a significant negative impact on the assets or liabilities that may be transferred to any local authority in the implementation of the final proposal.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 5 December 2012, by [section 15](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900725) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
 <a id="DLM171837"></a>
 
 #### 27 Application to be called city council or district council
 
-(1) A territorial authority that wishes to be called a city council or a district council may, instead of making a reorganisation proposal, apply to the Local Government Commission.
+(1) A territorial authority that wishes to be called a city council or a district council may, instead of making a reorganisation application under [Schedule 3](#DLM174270), apply to the Local Government Commission.
 
 (2) The Commission may refer the application to the Minister for the preparation of an Order in Council to give effect to it, if the Commission considers that—
 
 - (a) the application should be approved; and
-- (b) in the case of a territorial authority wishing to be called a city council, the district of the territorial authority meets the criteria specified in [clause 7](#DLM174281) of Schedule 3.
+- (b) in the case of a territorial authority wishing to be called a city council, the district of the territorial authority meets the criteria specified in [clause 7](#DLM4926398) of Schedule 3.
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, give effect to the application.
 
 (4) The Order in Council may consequentially amend [Part 2](#DLM174261) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 5 December 2012, by [section 16](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900727) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4929998"></a>
+
+#### 27A Change of name of unitary authorities
+
+(1) A unitary authority that is described as a city council or district council may apply to the Minister to change its name to the “\[*name of city or district*\] Council”.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, give effect to the application.
+
+(3) The Order in Council may consequentially amend [Part 2](#DLM174261) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 5 December 2012, by [section 17](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499235) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4931200"></a>
+
+#### 27B Orders in Council to be published in *Gazette*
+
+An Order in Council made under any of [sections 24A to 27A](#DLM4923272) must be published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 27B: inserted, on 5 December 2012, by [section 17](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499235) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171838"></a>
 
@@ -879,6 +1076,8 @@ There continues to be a Local Government Commission.
 
 (1) The Commission may consider, report on, and make recommendations to the Minister and any relevant local authority on matters relating to a local authority or local government considered appropriate by the Commission.
 
+(1A) The Commission may consider, report on, and make recommendations to the Minister or any relevant local authority, or both, on any matter arising in the performance of its functions and exercise of its powers under [Schedule 3](#DLM174270).
+
 (2) The Commission must consider, report on, and make recommendations to the Minister and any relevant local authority on matters relating to a local authority or local government that are referred to the Commission by the Minister.
 
 (3) If the Minister refers any matter to the Commission under subsection (2), the Minister must immediately publish the terms of reference in the *Gazette*.
@@ -891,6 +1090,41 @@ There continues to be a Local Government Commission.
 - (b) if the Commission does not specify a date, within 20 working days after receiving a report or recommendation.
 
 1974 No 66 [s 37X](../1974/66-local-government-act-1974.md#DLM416637)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1A): inserted, on 5 December 2012, by [section 18](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900729) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4931203"></a>
+
+#### 31A Minister's expectations of Commission in relation to local government reorganisation
+
+(1) The Minister may, by notice in writing to the Commission, specify measures and expectations relating to the Commission's performance of its functions and exercise of its powers under [Schedule 3](#DLM174270).
+
+(2) Without limiting subsection (1), the Minister may specify—
+
+- (a) the time frames within which the Commission is expected to complete specified matters:
+- (b) which reorganisation applications are to be regarded by the Commission as having a higher priority.
+
+(3) Before specifying measures and expectations under this section, the Minister—
+
+- (a) must consult the Commission; and
+- (b) may consult any other persons or organisations that the Minister considers appropriate to consult.
+
+(4) The Commission must publish, on its Internet site,—
+
+- (a) any measures and expectations given to it by the Minister under subsection (1); and
+- (b) a statement of the impact that meeting those measures and expectations will have on the performance of its functions and exercise of its powers under [Schedule 3](#DLM174270).
+
+(5) The Commission must, in its report to the Minister under [clause 31](#DLM175621) of Schedule 4, describe how and the extent to which it has met the measures and expectations specified under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 5 December 2012, by [section 19](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499237) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171843"></a>
 
@@ -1019,6 +1253,7 @@ A local authority must act in accordance with the following principles in relati
 - (h) consultation policies; and
 - (i) policies for liaising with, and memoranda or agreements with, Māori; and
 - (j) the management structure and the relationship between management and elected members; and
+- (ja) the remuneration and employment policy, if adopted; and
 - (k) equal employment opportunities policy; and
 - (l) key approved planning and policy documents and the process for their development and review; and
 - (m) systems for public access to it and its elected members; and
@@ -1031,6 +1266,7 @@ A local authority must act in accordance with the following principles in relati
 <details><summary>Amendment history</summary>
 
 - Section 40(1)(ba): inserted, on 14 October 2007, by [section 7](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373923) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 40(1)(ja): inserted, on 5 December 2012, by [section 20](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499239) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1069,8 +1305,8 @@ A local authority must act in accordance with the following principles in relati
 - (d) ensuring the effective and efficient management of the activities of the local authority; and
 - (e) maintaining systems to enable effective planning and accurate reporting of the financial and service performance of the local authority; and
 - (f) providing leadership for the staff of the local authority; and
-- (g) employing, on behalf of the local authority, the staff of the local authority; and
-- (h) negotiating the terms of employment of the staff of the local authority.
+- (g) employing, on behalf of the local authority, the staff of the local authority (in accordance with any remuneration and employment policy); and
+- (h) negotiating the terms of employment of the staff of the local authority (in accordance with any remuneration and employment policy).
 
 (3) A chief executive appointed under subsection (1) is responsible to his or her local authority for ensuring, so far as is practicable, that the management structure of the local authority—
 
@@ -1080,6 +1316,13 @@ A local authority must act in accordance with the following principles in relati
 (4) For the purposes of any other Act, a chief executive appointed under this section is the principal administrative officer of the local authority.
 
 1974 No 66 [ss 119C](../1974/66-local-government-act-1974.md#DLM418403), [119D](../1974/66-local-government-act-1974.md#DLM418406)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2)(g): amended, on 5 December 2012, by [section 22(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 42(2)(h): amended, on 5 December 2012, by [section 22(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 ### Other governance matters
 
@@ -1195,7 +1438,14 @@ The following activities of local authorities must be carried out in accordance 
 - (g) procedures at meetings:
 - (h) subordinate decision-making structures:
 - (i) delegations:
-- (j) employment of staff.
+- (j) employment of staff:
+- (k) adoption of a remuneration and employment policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(k): inserted, on 5 December 2012, by [section 23](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499243) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171867"></a>
 
@@ -1207,13 +1457,19 @@ The following activities of local authorities must be carried out in accordance 
 
 (1) A community board must be established for each community constituted, in accordance with [Schedule 6](#DLM175632), by—
 
-- (a) an Order in Council giving effect to a reorganisation scheme; or
+- (a) an Order in Council made under [section 25](#DLM171834); or
 - (b) a resolution made by the territorial authority within whose district the community will be situated as a result of a proposal by electors to establish a community; or
 - (c) a resolution made by the territorial authority within whose district the community will be situated as a result of the territorial authority's review of representation arrangements.
 
 (2) The community board must be described as the “\[*name of community*\] Community Board”.
 
 1974 No 66 [s 101ZG](../1974/66-local-government-act-1974.md#DLM417880)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(a): amended, on 5 December 2012, by [section 24](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900730) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171869"></a>
 
@@ -1622,13 +1878,19 @@ This Part—
 
 - (a) seek to identify all reasonably practicable options for the achievement of the objective of a decision; and
 - (b) assess those options by considering—
-  - (i) the benefits and costs of each option in terms of the present and future social, economic, environmental, and cultural well-being of the district or region; and
+  - (i) the benefits and costs of each option in terms of the present and future interests of the district or region; and
   - (ii) the extent to which community outcomes would be promoted or achieved in an integrated and efficient manner by each option; and
   - (iii) the impact of each option on the local authority's capacity to meet present and future needs in relation to any statutory responsibility of the local authority; and
   - (iv) any other matters that, in the opinion of the local authority, are relevant; and
 - (c) if any of the options identified under paragraph (a) involves a significant decision in relation to land or a body of water, take into account the relationship of Māori and their culture and traditions with their ancestral land, water, sites, waahi tapu, valued flora and fauna, and other taonga.
 
 (2) This section is subject to [section 79](#DLM172322).
+
+<details><summary>Amendment history</summary>
+
+- Section 77(1)(b)(i): amended, on 5 December 2012, by [section 25](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499244) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM172321"></a>
 
@@ -1808,7 +2070,7 @@ This Part—
   - (i) an assessment of the possible effects on other current providers of the activity; and
   - (ii) an assessment of whether there are any conflicts of interest arising from the proposal, and, if so, what they are and how they will be managed.
 
-(4) A statement of proposal to which subsection (1) or subsection (2) applies must also contain a report from the local authority's auditor on—
+(4) A statement of proposal to which subsection (1) or subsection (2) applies must also contain a report from the Auditor-General on—
 
 - (a) the extent to which the statement complies with the requirements of this Act; and
 - (b) the quality of the information and assumptions underlying the forecast information provided in the statement.
@@ -1824,6 +2086,7 @@ This Part—
 - Section 84(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 84(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 84(3): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 84(4): amended, on 5 December 2012, by [section 26](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900731) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 84(4)(b): amended, on 27 November 2010, by [section 10(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922429) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 84(4)(c): repealed, on 27 November 2010, by [section 10(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922429) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
@@ -2036,22 +2299,24 @@ A summary of the information contained in a statement of proposal must—
 
 #### 94 Audit of long-term plan
 
-(1) The long-term plan must contain a report from the local authority's auditor on—
+(1) The long-term plan must contain a report from the Auditor-General on—
 
 - (a) the extent to which the local authority has complied with the requirements of this Act in respect of the plan; and
 - (b) the quality of the information and assumptions underlying the forecast information provided in the plan.
 - (c) *\[Repealed\]*
 
-(2) A report under subsection (1) may be in the form of confirmation or amendment of the report made by the auditor under [section 84(4)](#DLM172331).
+(2) A report under subsection (1) may be in the form of confirmation or amendment of the report made by the Auditor-General under [section 84(4)](#DLM172331).
 
 (3) For the avoidance of doubt, a report under subsection (1) must not comment on the merits of any policy content of the plan.
 
 <details><summary>Amendment history</summary>
 
 - Section 94 heading: amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 94(1): amended, on 5 December 2012, by [section 27(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900732) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 94(1): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 94(1)(b): amended, on 27 November 2010, by [section 14(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922433) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 94(1)(c): repealed, on 27 November 2010, by [section 14(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922433) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 94(2): amended, on 5 December 2012, by [section 27(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900732) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -2197,20 +2462,22 @@ A summary of the information contained in a statement of proposal must—
 
 #### 99 Audit of information in annual report and summary
 
-(1) In addition to the information required by [Part 3 of Schedule 10](#DLM3419233), the annual report must contain the auditor's report on—
+(1) In addition to the information required by [Part 3 of Schedule 10](#DLM3419233), the annual report must contain the Auditor-General's report on—
 
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
 - (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235)of Schedule 10; and
-- (c) the funding impact statement referred to in [clause 30](#DLM3419241)of Schedule 10; and
+- (c) the funding impact statement referred to in [clause 30](#DLM3419241) of Schedule 10; and
 - (d) the local authority's compliance with the requirements of [Schedule 10](#DLM3418900) that are applicable to the annual report.
 
-(2) In addition to the information required by [section 98(5)](#DLM172354), the summary required by section 98(4)(b) must contain the auditor's report on whether the summary represents, fairly and consistently, the information regarding the major matters dealt with in the annual report.
+(2) In addition to the information required by [section 98(5)](#DLM172354), the summary required by section 98(4)(b) must contain the Auditor-General's report on whether the summary represents, fairly and consistently, the information regarding the major matters dealt with in the annual report.
 
 1974 No 66 [s 223E(8)(a)](../1974/66-local-government-act-1974.md#DLM419610)
 
 <details><summary>Amendment history</summary>
 
 - Section 99(1): substituted, on 27 November 2010, by [section 16](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922435) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 99(1): amended, on 5 December 2012, by [section 28](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900733) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 99(2): amended, on 5 December 2012, by [section 28](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900733) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -2275,13 +2542,14 @@ A summary of the information contained in a statement of proposal must—
   - (iii) the period in or over which those benefits are expected to occur; and
   - (iv) the extent to which the actions or inaction of particular individuals or a group contribute to the need to undertake the activity; and
   - (v) the costs and benefits, including consequences for transparency and accountability, of funding the activity distinctly from other activities; and
-- (b) the overall impact of any allocation of liability for revenue needs on the current and future social, economic, environmental, and cultural well-being of the community.
+- (b) the overall impact of any allocation of liability for revenue needs on the community.
 
 1974 No 66 [s 122C(1)(a)–(c), (f)](../1974/66-local-government-act-1974.md#DLM418460)
 
 <details><summary>Amendment history</summary>
 
 - Section 101(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 101(3)(b): amended, on 5 December 2012, by [section 29](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499245) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -2832,7 +3100,7 @@ In this Part,—
 
 #### 125 Requirement to assess water and other sanitary services
 
-(1) A territorial authority must, from time to time,  assess the provision within its district of—
+(1) A territorial authority must, from time to time, assess the provision within its district of—
 
 - (a) water services; and
 - (b) other sanitary services.
@@ -4374,9 +4642,20 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 #### 197 Interpretation
 
-In this subpart and [Schedule 13](#DLM176090),—
+(1) In this subpart and [Schedule 13](#DLM176090),—
 
 **allotment** has the meaning given to it in [section 218(2)](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
+
+**development** means—
+
+- (a) any subdivision or other development that generates a demand for reserves, network infrastructure, or community infrastructure; but
+- (b) does not include the pipes or lines of a network utility operator
+
+**methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
+
+**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991.
+
+(2) In this Act, unless the context otherwise requires,—
 
 **community facilities** means reserves, network infrastructure, or community infrastructure for which development contributions may be required in accordance with [section 199](#DLM173834)
 
@@ -4385,14 +4664,9 @@ In this subpart and [Schedule 13](#DLM176090),—
 - (a) land, or development assets on land, owned or controlled by the territorial authority to provide public amenities; and
 - (b) includes land that the territorial authority will acquire for that purpose
 
-**development** means—
-
-- (a) any subdivision or other development that generates a demand for reserves, network infrastructure, or community infrastructure; but
-- (b) does not include the pipes or lines of a network utility operator
-
 **development contribution** means a contribution—
 
-- (a) provided for in a development contribution policy included in the long-term plan of a territorial authority; and
+- (a) provided for in a development contribution policy of a territorial authority; and
 - (b) calculated in accordance with the methodology; and
 - (c) comprising—
   - (i) money; or
@@ -4401,20 +4675,20 @@ In this subpart and [Schedule 13](#DLM176090),—
 
 **development contribution policy** means the policy on development contributions adopted under [section 102(1)](#DLM172359)
 
-**methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
-
 **network infrastructure** means the provision of roads and other transport, water, wastewater, and stormwater collection and management
-
-**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
 
 **service connection** means a physical connection to a service provided by, or on behalf of, a territorial authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 197: amended, on 28 June 2006, by [section 22(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373953) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Section 197 **community facilities**: inserted, on 28 June 2006, by [section 22(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373953) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Section 197 **development contribution** paragraph (a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 197 **development contribution policy**: substituted, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 197(1): amended, on 28 June 2006, by [section 22(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373953) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 197(1) **community facilities**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **community infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **development contribution**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **development contribution policy**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **network infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **service connection**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(2): inserted, on 5 December 2012, by [section 30(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -5158,7 +5432,7 @@ Every person who fails to comply with a notice referred to in [section 184(1)](#
 
 #### 233 Offence relating to advertising
 
-Every person who wilfully contravenes [clause 58](#DLM175152) of Schedule 3 (which relates to the authorisation of advertising) commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049).
+Every person who wilfully contravenes clause 58 of [Schedule 3](#DLM174270) (which relates to the authorisation of advertising) commits an offence and is liable on summary conviction to the penalty specified in [section 242(2)](#DLM174049).
 
 1974 No 66 [s 37ZZZIF(2)](../1974/66-local-government-act-1974.md#DLM417205)
 
@@ -5467,112 +5741,913 @@ Money payable by a person to the local authority for works, material, or things 
 
 ## Part 10 Powers of Minister to act in relation to local authorities
 
+<details><summary>Amendment history</summary>
+
+- Part 10: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
 <a id="DLM174074"></a>
 
 #### 253 Outline of Part
 
-This Part—
+This Part confers powers on the Minister to—
 
-- (a) confers powers on the Minister to institute reviews or appoint certain persons if local authorities cannot perform, or are not properly performing, their functions, duties, and responsibilities; and
-- (b) authorises the Minister to appoint a Commissioner for Disaster Recovery for the district or region of a local authority.
+- (a) assist local authorities in certain situations; and
+- (b) intervene in the affairs of local authorities in certain situations.
 
-### Powers if local authority not performing
+<details><summary>Amendment history</summary>
+
+- Section 253: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM174076"></a>
 
-#### 254 Minister may appoint review authority
+#### 254 How this Part works
 
-(1) If the Minister considers that 1 or more of the grounds in subsection (2) exist, the Minister may, by notice in the *Gazette*, appoint a review authority to review, consider, and report on the performance of a local authority, either generally or in respect of any particular matter specified in the notice.
+(1) This section is a guide to the overall scheme and effect of this Part. It does not affect the interpretation or application of the other provisions of this Part.
 
-(2) The grounds are that—
+(2) [Subpart 1](#DLM4926103) of this Part provides the Minister with a range of options in relation to a local authority that has a problem. The options are available only in relation to the local authority itself, and not to any entity that the local authority may control or have an interest in.
 
-- (a) there has been a significant or persistent failure by the local authority to meet its obligations under this Act or any other enactment; or
-- (b) there has been significant and identifiable mismanagement of the resources of the local authority; or
-- (c) there is a significant and identifiable deficiency in the management or decision-making processes of the local authority.
+(3) The options vary according to the nature and scale of assistance or intervention required to address the problem.
 
-(3) The Minister must send to the local authority a copy of a notice published under subsection (1).
+(4) The options are not a hierarchy of actions that the Minister must employ sequentially in relation to a local authority.
 
-(4) [Part 1](#DLM176404) of Schedule 15 applies to the review authority and the review.
+(5) Accordingly, the Minister may exercise an option in relation to a local authority without having previously exercised 1 or more of the other options.
 
-1974 No 66 [s 692M](../1974/66-local-government-act-1974.md#DLM424028)
+(6) [Subpart 2](#DLM4925986) of this Part sets out general provisions applying to all the options the Minister may exercise under [subpart 1](#DLM4926103).
+
+(7) The provisions in [subpart 2](#DLM4925986) of this Part are largely procedural in nature and cover matters including notification of the assistance or intervention, reporting requirements, and payment and protection for the individuals carrying out the assistance or intervention.
+
+<details><summary>Amendment history</summary>
+
+- Section 254: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM174077"></a>
 
-#### 255 Minister may appoint Commissioner to perform and exercise powers and duties of local authority or call general election
+#### 255 Application of this Part
 
-(1) If the Minister considers that 1 or both of the grounds in subsection (2) exist, the Minister may, by notice in the *Gazette*,—
+The Minister may appoint a Ministerial body under [subpart 1](#DLM4926103) of this Part only to a local authority and not to any entity that the local authority may control or have an interest in, for example, a council-controlled organisation, council-controlled trading organisation, council organisation, or other subsidiary of the local authority.
 
-- (a) appoint a Commissioner to perform and exercise a local authority's responsibilities, duties, and powers; or
-- (b) call a general election of the local authority; or
-- (c) both.
+<details><summary>Amendment history</summary>
 
-(2) The grounds are that the local authority—
+- Section 255: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-- (a) is unable to perform and exercise its duties and powers under this Act or any other enactment because it cannot hold meetings owing to the lack of a quorum; or
-- (b) requests the appointment of a Commissioner to perform and exercise its duties and powers under this Act and any other enactment.
-
-(3) The Minister must send to the local authority a copy of a notice published under subsection (1).
-
-(4) The Minister may appoint a Commissioner on such terms and conditions as the Minister thinks fit.
-
-(5) [Clauses 16 to 19](#DLM176424) of Schedule 15 apply, with all necessary modifications, to a Commissioner appointed under this section as if the Commissioner were a commission appointed under [clause 14](#DLM176421) of that schedule.
-
-(6) Every reference in this Act and every other enactment to a local authority is to be read as including a Commissioner appointed under this section.
-
-1974 No 66 [s 721](../1974/66-local-government-act-1974.md#DLM425298)
+</details>
 
 <a id="DLM174078"></a>
 
-#### 256 Minister may appoint person to act on behalf of local authority, or initiate review
+#### 256 Interpretation
 
-(1) If the Minister considers that the grounds in subsection (2) exist, the Minister may, by notice in the *Gazette*,—
+In this Part,—
 
-- (a) appoint a person to perform and exercise a local authority's responsibilities, duties, and powers either generally or to the extent specified in the notice; or
-- (b) appoint a person to review, consider, and report on the performance of a local authority, either generally or in respect of any particular matter specified in the notice.
+**Commission** means a commission appointed under [section 258F](#DLM4925976)
 
-(2) The grounds are—
+**Ministerial appointee** means a person appointed under [subpart 1](#DLM4926103) of this Part as a Crown Manager or a Crown Observer, or as a member of a Crown Review Team or of a Commission
 
-- (a) that the local authority is wilfully refusing or substantially refusing to perform and exercise its duties and powers under this Act or any other enactment; and
-- (b) the refusal—
-  - (i) is impairing, or likely to impair, the good local government of the local authority's district or region; or
-  - (ii) endangering, or likely to endanger, the public health or safety of the local authority's district or region.
+**Ministerial body** means a Crown Review Team, a Crown Observer, a Crown Manager, or a Commission appointed under [subpart 1](#DLM4926103) of this Part
 
-(3) Before exercising his or her powers under subsection (1), the Minister must—
+**problem**, in relation to a local authority,—
 
-- (a) give the local authority notice in writing of his or her intention to do so, including the reasons; and
-- (b) give the local authority not less than 20 working days to satisfy the Minister—
-  - (i) that the grounds do not exist; or
-  - (ii) that steps have been taken to rectify the situation.
+- (a) means—
+  - (i) a matter or circumstance relating to the management or governance of the local authority that detracts from, or is likely to detract from, its ability to give effect to the purpose of local government within its district or region; or
+  - (ii) a significant or persistent failure by the local authority to perform 1 or more of its functions or duties under any enactment; or
+  - (iii) the consequences of a state of emergency (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002) affecting, or recently affecting, the local authority's district or region; and
+- (b) includes—
+  - (i) a failure by the local authority to demonstrate prudent management of its revenues, expenses, assets, liabilities, investments, or general financial dealings; and
+  - (ii) a potential problem within the meaning of paragraph (a)(i) or (ii); and
+  - (iii) to avoid doubt, 2 or more problems within the meaning of paragraph (a) or subparagraph (i) or (ii) of this paragraph
 
-(4) [Clauses 16 to 19](#DLM176424) of Schedule 15 apply, with all necessary modifications, to a person appointed under subsection (1)(a) as if the person were a commission appointed under [clause 14](#DLM176072) of that schedule.
+**public notice**, in relation to notice given by the Minister,
 
-(5) [Clauses 4 to 19](#DLM176410) of Schedule 15 apply, with all necessary modifications, to a person appointed under subsection (1)(b) as if the person were a review authority appointed under [section 254](#DLM174076).
+- (a) means a notice published—
+  - (i) in a newspaper circulating in the district or region of the local authority; and
+  - (ii) on the Internet site of the department responsible for the administration of this Act; and
+- (b) includes any other notice that the Minister thinks desirable in the circumstances
 
-<a id="DLM174079"></a>
+**significant**, in relation to a problem of a local authority, means that the problem will have actual or probable adverse consequences for residents and ratepayers within the district or region of the local authority.
 
-#### 257 Election called by Minister
+<details><summary>Amendment history</summary>
 
-If the Minister calls an election under [section 255(1)(b)](#DLM174077) or [Schedule 15](#DLM176403),—
+- Section 256: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-- (a) the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) applies to the election; but
-- (b) the Minister may set a date for the election that is different from the date for the triennial general election of members of local authorities.
+</details>
 
-### Powers in relation to disaster recovery
+<a id="DLM4926103"></a>
 
-<a id="DLM174081"></a>
+### Subpart 1 Ministerial powers of assistance and intervention
 
-#### 258 Appointment of Commissioner and Deputy Commissioners for Disaster Recovery
+<details><summary>Amendment history</summary>
 
-(1) The Minister may appoint a person to be a Commissioner for Disaster Recovery for the district or region of a local authority if—
+- Subpart 1: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-- (a) a state of emergency within the meaning of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) is current, or has just expired, in relation to the local authority's district or region; and
-- (b) the local authority is unable to exercise adequately its responsibilities, duties, or powers.
+</details>
 
-(2) The Minister may, at the same time as appointing a Commissioner for Disaster Recovery or subsequently, appoint 1 or more persons to be Deputy Commissioners of Disaster Recovery.
+### Minister may require information from local authority
 
-(3) [Part 2](#DLM176431) of Schedule 15 applies to every Commissioner for Disaster Recovery and every Deputy Commissioner for Disaster Recovery appointed under this Part.
+<details><summary>Amendment history</summary>
 
-1974 No 66 [ss 692B](../1974/66-local-government-act-1974.md#DLM423885), [692C](../1974/66-local-government-act-1974.md#DLM423892)
+- Heading: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925965"></a>
+
+#### 257 Minister may require information
+
+(1) The Minister may, by notice in writing, require a local authority to provide to him or her information on the nature and extent of a problem and how the local authority is addressing or planning to address the problem if the Minister believes, on reasonable grounds, that—
+
+- (a) a problem relating to the local authority may exist; and
+- (b) the local authority—
+  - (i) has not publicly acknowledged the nature and extent of the problem; or
+  - (ii) may be unable or unwilling to effectively address the problem.
+
+(2) The Minister may, by notice in writing, require a local authority to provide to him or her information on how the local authority is addressing or planning to address a problem—
+
+- (a) after the expiry of the term of a Ministerial body appointed to assist or intervene in relation to the problem; and
+- (b) for the purpose of the Minister assessing whether further action under this Part is required.
+
+(3) A notice under this section must state—
+
+- (a) the problem; and
+- (b) the information required by the Minister; and
+- (c) the form in which the information is to be provided; and
+- (d) the date by which the information is to be provided.
+
+(4) A local authority must respond to a notice received under this section—
+
+- (a) by the date stated in the notice; or
+- (b) by any other date to which the Minister has agreed.
+
+(5) The Minister may require a local authority to provide information under this section—
+
+- (a) by instalments at specified dates:
+- (b) by instalments at specified intervals.
+
+(6) The Minister may require a local authority to provide information under this section in relation to a problem on which information has already been requested and provided under the section.
+
+<details><summary>Amendment history</summary>
+
+- Section 257: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+### Minister may appoint Crown Review Team
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925967"></a>
+
+#### 258 Minister may appoint Crown Review Team
+
+(1) The Minister may appoint a Crown Review Team to a local authority if—
+
+- (a) the local authority has received a notice from the Minister under [section 257(1)](#DLM4925965) and, for no good reason, has not provided the information required by the notice by the stated or agreed date; or
+- (b) the Minister believes, on reasonable grounds, that a significant problem relating to the local authority may exist and—
+  - (i) the local authority is unable or unwilling to effectively address the problem; or
+  - (ii) a Ministerial body currently or previously appointed to the local authority has recommended the appointment; or
+- (c) the Minister has received a written request from the local authority to do so.
+
+(2) Before the review begins, the Minister must give notice of the appointment—
+
+- (a) to the local authority, in writing; and
+- (b) by notice in the *Gazette*; and
+- (c) by public notice.
+
+(3) Each notice must comply with [section 258S](#DLM4925992).
+
+(4) A Crown Review Team must, to the extent authorised by its terms of reference,—
+
+- (a) investigate and report on the nature and extent of the problem; and
+- (b) make recommendations to the local authority and the Minister on how the local authority could address the problem; and
+- (c) make recommendations to the Minister on whether the Minister should take further action in relation to the local authority, including whether the Minister should appoint any other Ministerial body to the local authority; and
+- (d) ensure, as far as practicable, that the existing organisational capability of the local authority is not diminished.
+
+(5) If applicable, and to the extent authorised by its terms of reference, a Crown Review Team must also investigate, and report on, any related matter as recommended by a Ministerial body currently or previously appointed to the local authority.
+
+(6) A local authority must—
+
+- (a) co-operate with a Crown Review Team so that it may fulfil its terms of reference; and
+- (b) comply with any reasonable request of the Crown Review Team to provide any relevant information that the local authority holds.
+
+(7) A Crown Review Team must produce a final report that complies with [section 258U](#DLM4925994), as soon as practicable after a review is completed.
+
+(8) This section is subject to [section 258Q](#DLM4925990).
+
+<details><summary>Amendment history</summary>
+
+- Section 258: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925968"></a>
+
+#### 258A How Crown Review Team appointed
+
+(1) A Crown Review Team comprises 1 or more members.
+
+(2) If a Crown Review Team comprises 2 or more members, the Minister must appoint 1 member as the chairperson.
+
+(3) The Minister must appoint each member of a Crown Review Team by notice in writing. The notice must include the following information:
+
+- (a) the terms of reference of the Crown Review Team, including—
+  - (i) an outline of the problem in relation to which it has been appointed; and
+  - (ii) the extent of its authority; and
+- (b) the start and end dates of the member's appointment; and
+- (c) the start and end dates of the review period.
+
+<details><summary>Amendment history</summary>
+
+- Section 258A: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+### Minister may appoint Crown Observer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925970"></a>
+
+#### 258B Minister may appoint Crown Observer
+
+(1) The Minister may appoint a Crown Observer to a local authority if—
+
+- (a) the Minister believes, on reasonable grounds, that a significant problem relating to the local authority exists and—
+  - (i) the appointment of a Crown Observer is necessary to enable, or better enable, the local authority to effectively address the problem; or
+  - (ii) the appointment of a Crown Observer is necessary to enable, or better enable, the Minister to monitor the local authority's progress in addressing the problem; or
+  - (iii) a Ministerial body currently or previously appointed to the local authority has recommended the appointment; or
+- (b) the Minister has received a written request from the local authority to do so.
+
+(2) Before the observation period begins, the Minister must give notice of the appointment—
+
+- (a) to the local authority, in writing; and
+- (b) by notice in the *Gazette*; and
+- (c) by public notice.
+
+(3) Each notice must comply with [section 258S](#DLM4925992).
+
+(4) A Crown Observer must, to the extent authorised by his or her terms of reference,—
+
+- (a) assist the local authority to address the problem; and
+- (b) monitor the local authority's progress in relation to the problem; and
+- (c) make recommendations to the Minister on whether the Minister should take further action in relation to the local authority, including whether the Minister should appoint any other Ministerial body to the local authority; and
+- (d) ensure, as far as practicable, that the existing organisational capability of the local authority is not diminished.
+
+(5) If applicable, and to the extent authorised by its terms of reference, a Crown Observer must also assist the local authority with, and monitor progress on, any related matter as recommended by a Ministerial body currently or previously appointed to the local authority.
+
+(6) A local authority must—
+
+- (a) co-operate with a Crown Observer so that he or she may fulfil his or her terms of reference; and
+- (b) comply with any reasonable request of the Crown Observer to provide any relevant information that the local authority holds.
+
+(7) A Crown Observer must produce a final report that complies with [section 258U](#DLM4925994), as soon as practicable after an observation period ends.
+
+(8) This section is subject to [section 258Q](#DLM4925990).
+
+<details><summary>Amendment history</summary>
+
+- Section 258B: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925971"></a>
+
+#### 258C How Crown Observer appointed
+
+The Minister must appoint a Crown Observer by notice in writing. The notice must include the following information:
+
+- (a) the terms of reference of the Crown Observer, including—
+  - (i) an outline of the problem in relation to which the Crown Observer has been appointed; and
+  - (ii) the extent of his or her authority; and
+- (b) the start and end dates of the appointment; and
+- (c) the start and end dates of the observation period.
+
+<details><summary>Amendment history</summary>
+
+- Section 258C: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+### Minister may appoint Crown Manager
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925973"></a>
+
+#### 258D Minister may appoint Crown Manager
+
+(1) The Minister may appoint a Crown Manager to a local authority if—
+
+- (a) the Minister believes, on reasonable grounds, that a significant problem relating to the local authority exists, and—
+  - (i) the nature or extent of the problem is such that the local authority is unlikely to effectively address the problem without the appointment of a Crown Manager; or
+  - (ii) for no good reason, the local authority has not adequately implemented a recommendation of any other Ministerial body in relation to the problem; or
+  - (iii) a Ministerial body currently or previously appointed to the local authority has recommended the appointment; or
+- (b) the Minister has received a written request from the local authority to do so.
+
+(2) Before the management period begins, the Minister must give notice of the appointment—
+
+- (a) to the local authority, in writing; and
+- (b) by notice in the *Gazette*; and
+- (c) by public notice.
+
+(3) Each notice must comply with [section 258S](#DLM4925992).
+
+(4) A Crown Manager must, to the extent authorised by his or her terms of reference,—
+
+- (a) direct the local authority to act to address the problem; and
+- (b) make recommendations to the Minister on whether the Minister should take further action in relation to the local authority, including whether the Minister should appoint any other Ministerial body to the local authority; and
+- (c) ensure, as far as practicable, that the existing organisational capability of the local authority is not diminished.
+
+(5) If applicable, and to the extent authorised by its terms of reference, a Crown Manager must also direct the local authority on any related matter as recommended by a Ministerial body currently or previously appointed to the local authority.
+
+(6) A local authority must—
+
+- (a) co-operate with a Crown Manager so that he or she may fulfil his or her terms of reference; and
+- (b) comply with the directions of a Crown Manager; and
+- (c) comply with any reasonable request of a Crown Manager to provide any relevant information that the local authority holds.
+
+(7) A Crown Manager must produce a final report that complies with [section 258U](#DLM4925994), as soon as practicable after a management period ends.
+
+(8) This section is subject to [section 258Q](#DLM4925990).
+
+<details><summary>Amendment history</summary>
+
+- Section 258D: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925974"></a>
+
+#### 258E How Crown Manager appointed
+
+The Minister must appoint a Crown Manager by notice in writing. The notice must include the following information:
+
+- (a) the terms of reference of the Crown Manager, including—
+  - (i) an outline of the problem in relation to which the Crown Manager has been appointed; and
+  - (ii) the extent of his or her authority; and
+- (b) the start and end dates of the Crown Manager's appointment; and
+- (c) the start and end dates of the management period.
+
+<details><summary>Amendment history</summary>
+
+- Section 258E: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+### Minister may appoint Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925976"></a>
+
+#### 258F Minister may appoint Commission
+
+(1) The Minister may appoint a Commission to a local authority if—
+
+- (a) the Minister believes, on reasonable grounds, that—
+  - (i) a significant problem relating to the local authority—
+    - (A) is impairing, or likely to impair, the good local government of the local authority's district or region; or
+    - (B) is endangering, or likely to endanger, the public health or safety of the people within the local authority's district or region; and
+  - (ii) the local authority is unable or unwilling to effectively address the problem; and
+  - (iii) the problem is such that appointing a Crown Review Team, a Crown Observer, or a Crown Manager to the local authority is unlikely to prevent the consequences described in subparagraph (i); or
+- (b) the local authority refuses or is unable to comply with a direction of a Crown Manager given under [section 258D(4)](#DLM4925973); or
+- (c) the Minister believes, on reasonable grounds, that a significant problem relating to the local authority exists and a Ministerial body currently or previously appointed to the local authority has recommended the appointment; or
+- (d) the Minister has received a written request from the local authority to do so.
+
+(2) Before the Commission begins its term, the Minister must give notice of the Commission's appointment—
+
+- (a) to the local authority, in writing; and
+- (b) by notice in the *Gazette*; and
+- (c) by public notice.
+
+(3) Each notice must comply with [section 258S](#DLM4925992).
+
+(4) A Commission must perform the functions and duties and exercise the powers of the local authority, and its members, under this Act and any other enactment,—
+
+- (a) to the exclusion of the members of the local authority; but
+- (b) subject to—
+  - (i) [section 258H](#DLM4925978); and
+  - (ii) any limits on its authority set out in the terms of reference.
+
+(5) To avoid doubt, a Commission—
+
+- (a) must perform any functions or exercise any powers directly conferred on the mayor or chairperson, or any other member, of a local authority by or under any enactment; and
+- (b) may exercise all the powers of the local authority to set, assess, and collect rates and charges within the district or region and expend their proceeds; and
+- (c) may appoint members of the local authority to a committee or subcommittee established under [Schedule 7](#DLM175643) of this Act.
+
+(6) A Commission must also, to the extent authorised by its terms of reference,—
+
+- (a) make recommendations to the Minister on whether the Minister should take further action in relation to the local authority, including whether the Minister should appoint any other Ministerial body to the local authority; and
+- (b) if applicable, implement the recommendations of a Ministerial body currently or previously appointed to the local authority.
+
+(7) A Commission must ensure, as far as practicable, that the existing organisational capability of the local authority is not diminished.
+
+(8) A Commission must produce a final report that complies with [section 258U](#DLM4925994), as soon as practicable after the term of the Commission ends.
+
+(9) This section is subject to [section 258Q](#DLM4925990).
+
+<details><summary>Amendment history</summary>
+
+- Section 258F: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925977"></a>
+
+#### 258G How Commission appointed
+
+(1) A Commission comprises 1 or more members.
+
+(2) If a Commission comprises 2 or more members, the Minister must appoint 1 member as the chairperson.
+
+(3) The Minister must appoint each member of a Commission by notice in writing. The notice must include the following information:
+
+- (a) the terms of reference of the Commission, including—
+  - (i) an outline of the problem in relation to which it has been appointed; and
+  - (ii) any limitations on the extent of its authority; and
+- (b) the start and end dates of the member's appointment; and
+- (c) the start and end dates of the Commission's term.
+
+<details><summary>Amendment history</summary>
+
+- Section 258G: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925978"></a>
+
+#### 258H Application of this and other enactments during Commission's term of appointment
+
+(1) This section applies during the period in which a Commission is appointed to perform the functions and duties and exercise the powers of a local authority under [section 258F](#DLM4925976).
+
+(2) This Act and any other enactment applies, with any necessary modifications, as if the Commission were the governing body of the local authority and responsible for the decision-making of the local authority.
+
+(3) Without limiting subsection (2), [clauses 31](#DLM176002), [32](#DLM176007), and [32A](#DLM176010) of Schedule 7 apply as if the members of the Commission were elected members of the local authority.
+
+(4) A document that is required to be executed under the seal of the local authority may be executed under the seal and verified by the signature of the chairperson of the Commission, or the Commission, if there is no chairperson.
+
+(5) All acts done by the Commission in the purported exercise of the powers of the local authority under this or any other enactment, whether the powers have been expressly limited in the terms of reference or not, are, except in the case of fraud, as valid as if the Commission had not been appointed and the acts had been done by the local authority in the ordinary course of its business.
+
+<details><summary>Amendment history</summary>
+
+- Section 258H: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925979"></a>
+
+#### 258I Minister may postpone general election when appointing Commission
+
+(1) The Minister may postpone the next triennial general election for members of a local authority—
+
+- (a) at the same time as appointing a Commission to a local authority under [section 258F](#DLM4925976); or
+- (b) at any time during the period in which the Commission is performing the local authority's functions and duties and exercising its powers.
+
+(2) Subsection (1) applies only if the term of the Commission extends more than 120 days beyond the date of that election as determined under [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001.
+
+(3) If the Minister acts under subsection (1), he or she must—
+
+- (a) give public notice of the postponement; and
+- (b) before the term of the Commission ends,—
+  - (i) call a general election of the local authority by notice in the *Gazette*; and
+  - (ii) give public notice of the calling of the election.
+
+(4) Each notice given under subsection (3)(b)—
+
+- (a) must specify the date on which the election is to be held, which must be no later than 7 days before the date on which the term of the Commission ends; and
+- (b) if [section 258J](#DLM4925980) applies, must include a statement setting out the effect of the Minister's decision under that section.
+
+(5) The [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) applies, with any necessary modifications, to the conduct of an election called by the Minister under this section as if the election were a triennial general election.
+
+(6) Despite subsection (5), the electoral officer responsible for the election must give notice of the election under [section 52](../2001/35-local-electoral-act-2001.md#DLM94326) of the Local Electoral Act 2001—
+
+- (a) no later than 7 days after the Minister gives notice of the election under subsection (3)(b); and
+- (b) if [section 258J](#DLM4925980) applies, must include a statement in the notice setting out the effect of the Minister's decision under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 258I: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925980"></a>
+
+#### 258J Timing of election following postponed election
+
+(1) This section applies if—
+
+- (a) the Minister postpones a triennial general election for members of a local authority under [section 258I](#DLM4925979); and
+- (b) the date on which the postponed election is subsequently held is less than 3 years before the date of the next triennial general election for members of the local authority as determined under [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001 (the **next triennial election**).
+
+(2) The Minister must decide whether the election for members of the local authority following the postponed election must be held on the date of—
+
+- (a) the next triennial election; or
+- (b) the next subsequent triennial general election as determined under [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001 (the **second triennial election**), in which case subsections (3) to (5) apply.
+
+(3) A general election for members of the local authority must not be held on the date of the next triennial election. Instead, the next general election for members of the local authority must be held on the date of the second triennial election.
+
+(4) A member of the local authority elected at the postponed election holds office until he or she vacates office, in accordance with [section 116](../2001/35-local-electoral-act-2001.md#DLM94770) of the Local Electoral Act 2001, for the second triennial election.
+
+(5) Subsection (4) applies unless the member sooner vacates his or her office under [clause 5](#DLM175650) of Schedule 7 of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 258J: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925981"></a>
+
+#### 258K Local authority members remain in office but must not act during term of Commission
+
+(1) Subsection (2) applies to each member of a local authority, including the mayor or chairperson, from the date on which a Commission appointed to the local authority under [section 258F](#DLM4925976) begins its term.
+
+(2) A member remains in office but must not act and is not entitled in that capacity to be paid any salary, allowances, or expenses under this Act or any other enactment, or to use any property of the local authority, until the earliest of the following events occurs:
+
+- (a) the Commission ends its term, in which case the member resumes full power to act:
+- (b) a triennial general election is held for the local authority under [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001, in which case the member vacates office in accordance with [section 116](../2001/35-local-electoral-act-2001.md#DLM94770) of that Act:
+- (c) a general election is held for the local authority under [section 258I](#DLM4925979), in which case the member vacates office on the date that the member would have vacated office in accordance with [section 116](../2001/35-local-electoral-act-2001.md#DLM94770) of the Local Electoral Act 2001 had the triennial general election not been postponed:
+- (d) a general election is held for the local authority under [section 258M](#DLM4925985), in which case the member vacates office in accordance with [section 116](../2001/35-local-electoral-act-2001.md#DLM94770) of the Local Electoral Act 2001:
+- (e) the member vacates his or her office in accordance with [clause 5(1)(a), (b), (c), or (e)](#DLM175650) of Schedule 7.
+
+(3) However, if a Commission appoints a member to a committee or subcommittee in accordance with [Schedule 7](#DLM175643), the person—
+
+- (a) may accept the appointment, in the capacity as a person who has the skills, attributes, or knowledge that will assist the work of the committee or subcommittee; and
+- (b) is entitled to receive payment for holding office as a member of the committee or subcommittee in that capacity.
+
+(4) In subsection (2), **act** means to exercise or purport to exercise a power, right, or entitlement, or perform or purport to perform a function or duty, conferred or imposed on the member in his or her capacity as a member of the local authority by this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 258K: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925983"></a>
+
+#### 258L Extraordinary vacancy when Commission appointed or during term of Commission
+
+(1) This section applies if an extraordinary vacancy (within the meaning of [clause 5](#DLM175650) of Schedule 7)—
+
+- (a) exists at the time a Commission is appointed to a local authority; or
+- (b) is created during the term that a Commission is appointed to a local authority.
+
+(2) The vacancy is not required to be filled, and any preparations made by any person towards filling the vacancy in accordance with [sections 117 to 120](../2001/35-local-electoral-act-2001.md#DLM94773) of the Local Electoral Act 2001 must be abandoned, if the Commission's term ends after the date of—
+
+- (a) a triennial general election for the local authority under [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001; or
+- (b) a general election for the local authority under [section 258I](#DLM4925979) or [258M](#DLM4925985).
+
+(3) The vacancy must be filled in accordance with [sections 117 to 120](../2001/35-local-electoral-act-2001.md#DLM94773) of the Local Electoral Act 2001 in any other case except that if the vacancy occurs more than 90 days before the end of the term of the Commission, the vacancy must be treated as if it occurred on the 90th day before that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 258L: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+### Minister may call general election
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925985"></a>
+
+#### 258M Minister may call general election
+
+(1) The Minister may, by notice in the *Gazette*, call a general election of a local authority if the Minister believes, on reasonable grounds, that the membership of the local authority is such that the local authority is unable or unwilling to perform its functions and duties and exercise its powers or there is a significant or persistent failure by the local authority to do so in respect of 1 or more of those functions, duties, and powers.
+
+(2) The notice must specify the date on which the election is to be held, which, to avoid doubt, may be a date that is earlier than the date of the next triennial general election for members of the local authority as determined under [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001.
+
+(3) The Minister must—
+
+- (a) give the local authority a copy of the *Gazette* notice, as soon as practicable after its publication; and
+- (b) give public notice of the calling of the election and the date on which the election is to be held.
+
+(4) The [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) applies, with any necessary modifications, to the conduct of an election called by the Minister under this section, as if the election were a triennial general election.
+
+(5) Despite subsection (4), the electoral officer responsible for the election must give notice of the election under [section 52](../2001/35-local-electoral-act-2001.md#DLM94326) of the Local Electoral Act 2001 no later than 7 days after the Minister gives notice of the election under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 258M: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925986"></a>
+
+### Subpart 2 General provisions applying to Ministerial powers conferred under subpart 1
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925987"></a>
+
+#### 258N Minister may consult any person
+
+(1) The Minister may, but is not obliged to, consult any person, organisation, or group—
+
+- (a) when determining what action, if any, to take under [subpart 1](#DLM4926103) of this Part:
+- (b) when appointing a Ministerial body under [subpart 1](#DLM4926103) of this Part:
+- (c) when formulating the terms of reference for a Ministerial body.
+
+(2) The Minister may, but is not obliged to, consult any person, organisation, or group—
+
+- (a) when postponing a general election under [section 258I](#DLM4925979); or
+- (b) when calling a general election under [section 258M](#DLM4925985).
+
+<details><summary>Amendment history</summary>
+
+- Section 258N: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925988"></a>
+
+#### 258O Minister must publish list in *Gazette*
+
+(1) The Minister must publish in the *Gazette*, and on the Internet site of the department responsible for the administration of this Act, a list of matters relevant to determining what action, if any, to take under [subpart 1](#DLM4926103) of this Part.
+
+(2) Without limiting subsection (1), the list must include the following matters:
+
+- (a) guiding principles that the Minister is likely to adopt when making decisions under this Part:
+- (b) matters or circumstances relating to the management or governance of local authorities that the Minister considers are likely to detract from the ability of local authorities to give effect to the purpose of local government within their districts and regions:
+- (c) the types and sources of information that the Minister is likely to consider when making decisions under this Part.
+
+(3) The Minister must review the list no later than 5 years after the date on which the list is published and, subsequently, at intervals of no more than 5 years after the most recent review.
+
+(4) The list must be republished after each review.
+
+(5) Before publishing or republishing a list, the Minister must consult Local Government New Zealand and may, but is not obliged to, consult any other person, organisation, or group.
+
+(6) The first list must be published no later than 31 March 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 258O: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925989"></a>
+
+#### 258P Minister must have regard to published list
+
+(1) The Minister, when determining what action, if any, to take under [subpart 1](#DLM4926103) of this Part, must have regard to the list published under [section 258O](#DLM4925988).
+
+(2) To avoid doubt, the Minister may act under [subpart 1](#DLM4926103) of this Part and appoint a Ministerial body to a local authority even if the problem in relation to the local authority does not relate to a matter featured in the list.
+
+<details><summary>Amendment history</summary>
+
+- Section 258P: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925990"></a>
+
+#### 258Q Notice to local authority of proposed appointment of Ministerial body
+
+(1) Before appointing a Ministerial body, the Minister must—
+
+- (a) give the local authority concerned written notice that he or she intends to make the appointment; and
+- (b) state in the notice the reasons for the proposed appointment and the proposed terms of reference; and
+- (c) give the local authority an opportunity to satisfy the Minister of the following matters, as applicable, by a date specified in the notice, being no earlier than 10 working days after the date on which notice is given to the local authority:
+  - (i) the reasons for making the appointment do not exist:
+  - (ii) the local authority is acting effectively to address the problem:
+  - (iii) for any other reason, the appointment should not be made:
+  - (iv) a different Ministerial body should be appointed.
+
+(2) The Minister must—
+
+- (a) notify the local authority, in writing, if he or she decides not to appoint a Ministerial body; or
+- (b) act under [section 258(2)](#DLM4925967), [258B(2)](#DLM4925970), [258D(2)](#DLM4925973), or [258F(2)](#DLM4925976) in any other case.
+
+(3) This section does not apply if—
+
+- (a) the local authority has requested the Minister to make the appointment; or
+- (b) the problem in relation to which the Minister intends to make the appointment relates to the consequences of a state of emergency and the Minister believes, on reasonable grounds, that the public health or safety of the people within the local authority's district or region is, or is likely to be, endangered.
+
+<details><summary>Amendment history</summary>
+
+- Section 258Q: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925991"></a>
+
+#### 258R Notice to local authority of proposed general election
+
+(1) Before calling a general election under [section 258M](#DLM4925985), the Minister must—
+
+- (a) give the local authority concerned written notice that he or she intends to call the election; and
+- (b) state in the notice the reasons for the proposed election in terms of [section 258M(1)](#DLM4925985); and
+- (c) give the local authority an opportunity to satisfy the Minister of the following matters, as applicable, by a date specified in the notice, being no earlier than 10 working days after the date on which notice is given to the local authority:
+  - (i) the reasons for calling the election do not exist:
+  - (ii) for any reason, the election should not be called:
+  - (iii) a Ministerial body should be appointed instead.
+
+(2) The Minister must—
+
+- (a) notify the local authority, in writing, if he or she decides not to call the election; or
+- (b) act under [section 258M(3)](#DLM4925985).
+
+<details><summary>Amendment history</summary>
+
+- Section 258R: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925992"></a>
+
+#### 258S Notification of appointment of Ministerial body
+
+(1) A notice of appointment of a Ministerial body under [section 258(1)](#DLM4925967), [258B(1)](#DLM4925970), [258D(1)](#DLM4925973), or [258F(1)](#DLM4925976) must state the following:
+
+- (a) that the Minister has appointed a Ministerial body; and
+- (b) the terms of reference of the Ministerial body; and
+- (c) the start and end dates of the Ministerial body's appointment; and
+- (d) the names of each member of the Ministerial body; and
+- (e) if applicable, the name of the chairperson of the Ministerial body.
+
+(2) Subsection (3) applies if—
+
+- (a) the notice of appointment relates to a Commission; and
+- (b) the Minister has, at the same time, postponed the next triennial general election for members of the local authority under [section 258I](#DLM4925979).
+
+(3) The notice of appointment must also state that the Minister has postponed the next triennial general election for members of the local authority and that the Minister will call a general election, by notice in the *Gazette*, before the term of the Commission ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 258S: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925993"></a>
+
+#### 258T Notification of change of membership of Ministerial body
+
+The Minister must notify any change in the membership of a Ministerial body by notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 258T: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925994"></a>
+
+#### 258U Final report of Ministerial body
+
+(1) A final report produced by a Ministerial body must include the following:
+
+- (a) a narrative description of the activities of the Ministerial body in relation to its terms of reference; and
+- (b) in respect of the problem in relation to which the Ministerial body was appointed, an assessment of progress in addressing the problem; and
+- (c) any final recommendations of the Ministerial body to the Minister, the local authority, or both; and
+- (d) without limiting paragraph (c), any final recommendations of the Ministerial body to the Minister on whether the Minister should take further action in relation to the local authority, including whether the Minister should appoint any other Ministerial body to the local authority; and
+- (e) any other matter required by the Ministerial body's terms of reference.
+
+(2) The Minister must, as soon as practicable,—
+
+- (a) give a copy of the report to the local authority; and
+- (b) make the report publicly available, excluding any information that it is necessary to withhold for any of the reasons stated in [section 6](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122286) or [7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987.
+
+<details><summary>Amendment history</summary>
+
+- Section 258U: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925995"></a>
+
+#### 258V Remuneration and expenses of Ministerial appointees
+
+(1) A Ministerial appointee is entitled—
+
+- (a) to receive remuneration for services as a member of a Ministerial body as determined by the Minister in accordance with the fees framework; and
+- (b) to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member in accordance with the fees framework.
+
+(2) In this section, **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 258V: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925997"></a>
+
+#### 258W Recovery of expenses from local authority
+
+(1) A local authority owes as a debt to the Crown any expenses that the Crown incurs for the appointment of a Crown Manager or a Commission to the local authority, including the payment of remuneration and expenses to the Crown Manager or a member of the Commission.
+
+(2) Any expenses that the Crown incurs for the appointment of a Crown Observer or a Crown Review Team to a local authority, including the payment of remuneration and expenses to the Crown Observer or a member of the Crown Review Team, may be recovered by the Crown from the local authority if—
+
+- (a) the Minister decides that to do so is reasonable in the circumstances; and
+- (b) the terms of reference authorise the recovery.
+
+(3) The Crown may recover expenses under subsection (2) as a debt to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 258W: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925998"></a>
+
+#### 258X Minister may terminate Ministerial body or Ministerial appointee
+
+(1) The Minister may terminate the appointment of a Ministerial body at any time by notice in writing.
+
+(2) The Minister must give notice of the termination—
+
+- (a) to the local authority, in writing; and
+- (b) by notice in the *Gazette*; and
+- (c) by public notice.
+
+(3) The Minister may terminate a Ministerial appointee's appointment at any time by notice in writing, and no compensation is payable to the person as a result of the termination.
+
+<details><summary>Amendment history</summary>
+
+- Section 258X: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4925999"></a>
+
+#### 258Y Protection from liability for Ministerial appointees
+
+(1) A Ministerial appointee is not liable for any act done or omitted to be done by him or her in good faith in the performance or intended performance of his or her functions, responsibilities and duties, or the exercise of his or her powers as a Ministerial appointee.
+
+(2) To avoid doubt, this includes—
+
+- (a) acts done or omitted to be done by a Crown Manager when directing a local authority to act; and
+- (b) acts done or omitted to be done by a Commission member when performing the functions and exercising the powers of a local authority or its members.
+
+<details><summary>Amendment history</summary>
+
+- Section 258Y: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926100"></a>
+
+#### 258Z Disclosure of information held by local authority
+
+(1) For the purposes of this Part, information held by a local authority may be disclosed to the Minister or a Ministerial body despite anything to the contrary in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(2) However, the Minister, the Ministerial body, or a Ministerial appointee must not publish or disclose that information to any other person except in accordance with those Acts.
+
+(3) In this section, **Minister** includes the Minister's officials and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Section 258Z: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926102"></a>
+
+#### 258ZA Decisions and directions of Crown Manager or Commission remain in force until local authority decides otherwise
+
+(1) Subsections (2) and (3) apply to a local authority on and from the expiry of the term of a Crown Manager appointed to the local authority.
+
+(2) A direction given to the local authority by the Crown Manager ceases to have effect.
+
+(3) Despite subsection (2), any decision made by the local authority giving effect to the direction continues in force unless and until the local authority revokes or amends the decision.
+
+(4) Subsection (5) applies to a local authority on and from the expiry of the term of a Commission appointed to the local authority.
+
+(5) A decision of the Commission continues in force as if it were a decision made by the local authority unless and until the local authority revokes or amends the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 258ZA: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM174082"></a>
 
@@ -5602,21 +6677,41 @@ If the Minister calls an election under [section 255(1)(b)](#DLM174077) or [Sche
 - (b) prescribing infringement fees (not exceeding $1,000) for infringement offences:
 - (c) prescribing infringement notice forms:
 - (d) prescribing forms to be used—
-  - (i) in polls on a reorganisation scheme:
+  - (i) in petitions and polls in relation to final proposals for local government reorganisation under [Schedule 3](#DLM174270):
   - (ii) for any other matter for which forms are required under this Act:
 - (da) prescribing matters, not inconsistent with generally accepted accounting practice, that must be specified in a financial statement and the manner in which they must be specified:
 - (db) prescribing forms for the funding impact statements to be included in the long-term plan, annual plan, and annual report:
+- (dc) prescribing parameters or benchmarks for assessing whether a local authority is prudently managing its revenues, expenses, assets, liabilities, investments, and general financial dealings:
+- (dd) prescribing the manner in which a local authority must disclose, in 1 or more of its long-term plan, annual plan, and annual report,—
+  - (i) the planned performance of the local authority against parameters and benchmarks prescribed in regulations made under paragraph (dc):
+  - (ii) the actual performance of the local authority against parameters and benchmarks prescribed in regulations made under paragraph (dc):
 - (e) providing for such matters as are contemplated by, or necessary for giving full effect to, this Act and for its due administration.
 
 (2) Regulations made under subsection (1)(db) may specify in greater detail the information required to be included in a funding impact statement by [Schedule 10](#DLM3418900).
+
+(3) Regulations made under subsection (1)(dc) may—
+
+- (a) prescribe parameters or benchmarks in any manner, including by—
+  - (i) reference to fixed terms (for example, the debt of a local authority in a financial year, generally, should not exceed a fixed sum per resident):
+  - (ii) the use of ratios, factors, or other relative terms (for example, the expenditure of a local authority in a financial year, generally, should not increase by more than the ratio of population growth multiplied by the rate of increase of the Consumers Price Index):
+  - (iii) reference to circumstances, statistics, or other publicly available information, whether only concerning local authorities and their districts and regions or otherwise; and
+- (b) prescribe parameters or benchmarks in a way that differentiates between different types or classes of local authority (for example, regional councils, territorial authorities, and local authorities with a population, assets, or an average income of its population over or under a specified figure); and
+- (c) prescribe parameters or benchmarks in a way that includes or excludes subsidiaries, including council-controlled organisations, council-controlled trading organisations, and council organisations, of a local authority.
+
+(4) The Minister may recommend the making of regulations under subsection (1)(dc) only if the content of the recommendation has been developed in consultation with the New Zealand Local Government Association Incorporated.
 
 1974 No 66 [s 37ZZZI](../1974/66-local-government-act-1974.md#DLM417168)
 
 <details><summary>Amendment history</summary>
 
+- Section 259(1)(d)(i): replaced, on 5 December 2012, by [section 32(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(1)(da): inserted, on 27 November 2010, by [section 39(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 259(1)(db): inserted, on 27 November 2010, by [section 39(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 259(1)(dc): inserted, on 5 December 2012, by [section 32(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(1)(dd): inserted, on 5 December 2012, by [section 32(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 259(2): added, on 27 November 2010, by [section 39(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922463) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 259(3): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259(4): inserted, on 5 December 2012, by [section 32(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499292) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -5662,6 +6757,132 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 
 </details>
 
+<a id="DLM4926335"></a>
+
+#### 259C Auditor-General must report on disclosures made under certain regulations
+
+(1) This section applies to the Auditor-General if regulations are made under [section 259(1)(dd)](#DLM174083) that require disclosure of the matters set out in that paragraph in a long-term plan or an annual report.
+
+(2) The Auditor-General must report on the completeness and accuracy of the disclosures made by each local authority in the report required from him or her under [section 84(4)](#DLM172331), [94(1)](#DLM172346), or [99(1)](#DLM172355), as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 259C: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926336"></a>
+
+#### 259D Regulations may incorporate financial reporting standards by reference
+
+(1) Regulations made under [section 259(1)(dc)](#DLM174083) may incorporate financial reporting standards made under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), as those standards are defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act.
+
+(2) Financial reporting standards may be incorporated by reference in the regulations—
+
+- (a) in whole or in part; and
+- (b) with modifications, additions, or variations specified in the regulations.
+
+(3) Financial reporting standards incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) have legal effect as part of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 259D: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926337"></a>
+
+#### 259E Effect of amendments to, or replacement of, standards incorporated by reference in regulations
+
+(1) An amendment to, or replacement of, a financial reporting standard incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) (the **initial regulations**) has legal effect, and commences to apply, as part of the initial regulations on and from the dates referred to in subsection (2) if—
+
+- (a) the amendment or replacement is made by the External Reporting Board in accordance with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); and
+- (b) the amendment or replacement is of the same general character as the standard amended or replaced; and
+- (c) the initial regulations state that amendments or replacements have this effect.
+
+(2) An amendment to, or replacement of, a financial reporting standard has legal effect as part of the initial regulations on and from the dates on which the amendment or replacement takes effect, and commences to apply, under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 259E: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926338"></a>
+
+#### 259F Proof of standards incorporated by reference
+
+(1) A copy of financial reporting standards incorporated by reference in regulations, including any amendment to, or replacement of, the standards must be—
+
+- (a) certified as a correct copy by the Secretary; and
+- (b) retained by the Secretary.
+
+(2) The production in proceedings of a certified copy of the financial reporting standards is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the regulations of the standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 259F: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926339"></a>
+
+#### 259G Effect of expiry or revocation of standards incorporated by reference
+
+Financial reporting standards incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) that expire or that are revoked or that cease to have effect cease to have legal effect as part of those regulations only if regulations made under that section state that the standards cease to have legal effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 259G: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926340"></a>
+
+#### 259H Access to standards incorporated by reference
+
+(1) The department responsible for the administration of this Act must—
+
+- (a) provide electronic access to any financial reporting standards incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083); and
+- (b) make the standards available for inspection during working hours, free of charge, at the department's head office and at any other place that the Secretary determines is appropriate.
+
+(2) A failure to comply with this section does not invalidate regulations that incorporate any financial reporting standards incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083).
+
+<details><summary>Amendment history</summary>
+
+- Section 259H: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926341"></a>
+
+#### 259I Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference
+
+The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to—
+
+- (a) financial reporting standards incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083); or
+- (b) an amendment to, or replacement of, those standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 259I: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
+<a id="DLM4926342"></a>
+
+#### 259J Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference
+
+(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires financial reporting standards that are incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) to be presented to the House of Representatives.
+
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of section 4 of that Act made by subsection (1) of this section, applies to regulations made under [section 259(1)(dc)](#DLM174083) that incorporate financial reporting standards by reference.
+
+<details><summary>Amendment history</summary>
+
+- Section 259J: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
+
 ### Other Orders in Council
 
 <details><summary>Amendment history</summary>
@@ -5682,12 +6903,13 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 
 (2) The Governor-General may, by Order in Council, make any amendments to [Schedule 2](#DLM174258) that may be necessary to give effect to the abolition or alteration, or may include the name of the new local authority and a description of its district or region in Schedule 2.
 
-(3) Without limiting subsection (2), an Order in Council under that subsection may be combined with an Order in Council that gives effect to any reorganisation scheme, or any other matter, under this or any other Act.
+(3) Without limiting subsection (2), an Order in Council under that subsection may be combined with an Order in Council made under [section 25](#DLM171834), or any other matter, under this or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 260(1)(b): amended, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 260(1)(c): added, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 260(3): amended, on 5 December 2012, by [section 34](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900770) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -6361,7 +7583,7 @@ Despite the repeal by this Act of [section 572](../1974/66-local-government-act-
 
 (1) [Sections 21](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394158) and [22](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394159) of the Local Government Amendment Act (No 3) 1996 continue to have effect.
 
-(2) Despite subsection (1) and [clauses 60(1)](#DLM175157) and [61](#DLM175158) of Schedule 3, if a local authority repays, before its maturity, any loan that is secured by a rate to which clause 60(1) of Schedule 3 refers or any loan in respect of which a rate has been made and levied pursuant to clause 61 of Schedule 3, the provisions of clause 60(1) of Schedule 3 or of clause 61 of Schedule 3 or of both, as the case may require, cease to apply to the rate or the area of land upon which the rate is charged.
+(2) Despite subsection (1) and clauses 60(1) and 61 of [Schedule 3](#DLM174270), if a local authority repays, before its maturity, any loan that is secured by a rate to which clause 60(1) of Schedule 3 refers or any loan in respect of which a rate has been made and levied pursuant to clause 61 of Schedule 3, the provisions of clause 60(1) of Schedule 3 or of clause 61 of Schedule 3 or of both, as the case may require, cease to apply to the rate or the area of land upon which the rate is charged.
 
 <a id="DLM174239"></a>
 
@@ -6628,9 +7850,15 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 - (a) the alteration also has effect with respect to the region; and
 - (b) the boundaries of the region are altered accordingly.
 
-(4) Subclause (3) applies subject to the Order in Council giving effect to a reorganisation scheme.
+(4) Subclause (3) applies subject to the Order in Council made under [section 25](#DLM171834).
 
 1974 No 66 [s 37O](../1974/66-local-government-act-1974.md#DLM416469)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 clause 1(4): amended, on 5 December 2012, by [section 35](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900771) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM174266"></a>
 
@@ -6645,9 +7873,15 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 - (a) the alteration also has effect with respect to the boundaries of that part of the region; and
 - (b) the boundaries of the region are altered accordingly.
 
-(4) Subclause (3) applies subject to the Order in Council giving effect to a reorganisation scheme.
+(4) Subclause (3) applies subject to the Order in Council made under [section 25](#DLM171834).
 
 1974 No 66 [s 37P](../1974/66-local-government-act-1974.md#DLM416473)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 clause 2(4): amended, on 5 December 2012, by [section 35](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900771) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM174267"></a>
 
@@ -6687,1239 +7921,1104 @@ If, immediately before the commencement of this Act, a territorial authority has
 
 ## Schedule 3 Reorganisation of local authorities
 
-[ss 5(1)](#DLM170881), [24(2)](#DLM171833), [25(3)–(4)](#DLM171834), [26(3)](#DLM171835), [27(2)](#DLM171837)
+[s 24](#DLM171833)
 
-<a id="DLM174271"></a>
+<details><summary>Amendment history</summary>
 
-### Part 1 Reorganisation proposals
+- Schedule 3: replaced, on 5 December 2012, by [section 36](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499293) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
-<a id="DLM174272"></a>
+</details>
 
-#### Subpart 1—Initiation of reorganisation proposals
+<a id="DLM4926377"></a>
 
-<a id="DLM1909054"></a>
+#### 1 Overview
 
-##### Initiation
+(1) This clause—
 
-<a id="DLM174274"></a>
+- (a) provides a guide to the scheme of this schedule; and
+- (b) does not affect the interpretation or application of any provision of this schedule.
 
-#### 1 Who may make reorganisation proposal
+(2) [Clause 2](#DLM4926378) contains definitions of terms used in this schedule.
 
-(1) A reorganisation proposal that involves the alteration of a boundary or the transfer of a responsibility may be made—
+(3) [Part 1](#DLM4926391) contains 2 subparts, as follows:
 
-- (a) by an affected local authority; or
-- (b) by the Minister; or
-- (c) by a petition signed by at least 10% of the electors of the area subject to the proposed reorganisation.
+- (a) [subpart 1](#DLM4926392)—
+  - (i) provides that any person, body, or group may make a reorganisation application to the Commission; and
+  - (ii) prohibits the making of a reorganisation application in certain circumstances; and
+  - (iii) specifies what a reorganisation application must contain; and
+- (b) [subpart 2](#DLM4926396)—
+  - (i) requires the Commission to decide whether to assess a reorganisation application; and
+  - (ii) specifies the grounds on which an application may be declined; and
+  - (iii) requires the Commission to be satisfied that an application has demonstrable community support; and
+  - (iv) if it has, requires the Commission to give public notice inviting alternative applications; and
+  - (v) then requires the Commission to identify the reasonably practicable options for local government of the affected area and select the option that best promotes good local government (the **preferred option**).
 
-(2) A reorganisation proposal that involves the constitution of a new district or region may be made—
+(4) [Part 2](#DLM4927105) contains 3 subparts, as follows:
 
-- (a) by resolution by 1 or more of the affected local authorities that has the consent of each of the affected local authorities; or
-- (b) by the Minister; or
-- (c) in the case of a proposed new district with a population of not fewer than 10 000 persons, by a petition signed by at least 10% of the electors of each of the affected districts; or
-- (d) in the case of a proposed new region with a separately elected regional council and population of not fewer than 50 000 persons, by a petition signed by at least 10% of the electors of each of the affected regions.
+- (a) [subpart 1](#DLM4927106)—
+  - (i) requires the Commission to develop the preferred option into a draft proposal; and
+  - (ii) provides for consultation by the Commission on the draft proposal; and
+  - (iii) then provides for the Commission to issue and notify a final proposal; and
+- (b) [subpart 2](#DLM4927117) provides for petitions requiring a poll on a final proposal and for the holding of a poll if required; and
+- (c) [subpart 3](#DLM4927125) places restrictions on advertising by a local authority to promote or oppose a final proposal in the period from the issue of the final proposal to when a poll is held (if required) or the close of the day for receiving a petition. This subpart contains an exception for publication of material that is factual or referential.
 
-(3) A reorganisation proposal that involves the abolition of a district or region and its inclusion in 1 or more adjoining districts or regions, or the union of districts or regions, may be made—
+(5) [Part 3](#DLM4927137) provides for the establishment of transition bodies and related matters.
 
-- (a) by resolution by 1 or more affected local authorities and with the consent of each of the affected local authorities; or
-- (b) by the Minister; or
-- (c) by petition signed by at least 10% of the electors of each district or region that is proposed to be abolished; or
-- (d) by petition signed by at least 10% of the electors of each of the districts or regions proposed to be united.
+(6) [Part 4](#DLM4927146) contains 3 subparts, as follows:
 
-(4) A reorganisation proposal that involves a territorial authority becoming a unitary authority may be made by—
+- (a) [subpart 1](#DLM4927147) requires the Commission to prepare a reorganisation scheme if no poll is required on a final proposal or a poll has been held and has not defeated the final proposal; and
+- (b) [subpart 2](#DLM4926396) specifies the matters the Commission must and may include in a reorganisation scheme; and
+- (c) [subpart 3](#DLM4927152) contains provisions that apply to a reorganisation scheme unless amended or declared not to apply by the scheme.
 
-- (a) resolution of 1 or more of the affected local authorities that has the consent of each of the affected local authorities; or
-- (b) the Minister; or
-- (c) a petition signed by at least 10% of the electors of each of the affected districts or regions.
+<a id="DLM4926378"></a>
 
-1974 No 66 [s 37ZO](../1974/66-local-government-act-1974.md#DLM416699)
+#### 2 Interpretation
 
-<a id="DLM174275"></a>
+In this schedule, unless the context otherwise requires,—
 
-#### 2 Contents of proposal
+**affected area**, in relation to a reorganisation application, draft proposal, or final proposal, means—
 
-(1) If a proposal is a proposal to which [clause 1(1)(c), (2)(c) or (d), (3)(c) or (d), or (4)(c)](#DLM174274) applies,—
+- (a) an area that would be included in the district or region of a new or different local authority if local government in relation to the area were to be reorganised in accordance with the reorganisation application, draft proposal, or final proposal:
+- (b) an area that remains in the district or region of a local authority, but the local authority's responsibilities would be changed if local government in relation to the area were to be reorganised in accordance with the reorganisation application, draft proposal, or final proposal:
+- (c) an area of the district or region of a local authority, if the Commission has declared it to be an affected area because the operational scale, scope, or capability of the local authority would be materially affected if local government in relation to the area were to be reorganised
 
-- (a) each signatory to the proposal must state, against his or her signature, the person's name and address with sufficient particularity to enable that person to be identified as an elector; and
-- (b) the proposal must include the name and address of a representative of the proposers.
+**affected elector** means—
 
-(2) A proposal involving a boundary change or the definition of boundaries must be accompanied by a plan or other description sufficient to identify the area or areas concerned.
+- (a) a person who is a residential elector (within the meaning of [section 23](../2001/35-local-electoral-act-2001.md#DLM93948) of the Local Electoral Act 2001), if the address in respect of which the person is registered is in an affected area:
+- (b) a person who is a ratepayer elector (within the meaning of [section 24](../2001/35-local-electoral-act-2001.md#DLM93949) of the Local Electoral Act 2001), if the person is qualified as a ratepayer elector in respect of a rating unit in an affected area
 
-1974 No 66 [ss 37ZP](../1974/66-local-government-act-1974.md#DLM416703), [37ZQ](../1974/66-local-government-act-1974.md#DLM416707)
+**applicant** means the person making a reorganisation application
 
-<a id="DLM174276"></a>
+**implementation date** means the date specified in an Order in Council made under [section 25(1)(b)](#DLM171834) as the date on which the local government reorganisation described in the final proposal takes effect
 
-#### Subpart 2—Criteria to be considered
+**public notice**, in relation to a notice of a reorganisation application, draft proposal, or final proposal given by the Commission,—
 
-<a id="DLM174277"></a>
+- (a) means a notice published—
+  - (i) in 1 or more newspapers circulating in the affected area; and
+  - (ii) on the Internet site of the Commission; and
+- (b) includes any other notice that the Commission thinks desirable in the circumstances
 
-#### 3 Promotion of good local government
+**reorganisation application** means an application under [clause 3](#DLM4926393) or [10](#DLM4927101) proposing local government reorganisation and dealing with 1 or more of the matters specified in [section 24](#DLM171833).
 
-(1) When considering a reorganisation proposal or scheme, the joint committee of the affected local authorities or the appointed local authority or the Commission must satisfy itself that the proposal or scheme will—
+<a id="DLM4926391"></a>
 
-- (a) promote good local government of the districts or regions concerned; and
-- (b) ensure that each local authority provided for under the proposal will—
-  - (i) have the resources necessary to enable it to carry out its responsibilities, duties, and powers; and
-  - (ii) have a district or region that is appropriate for the efficient and effective performance of its role as specified in [section 11](#DLM171805); and
-  - (iii) contain within its district or region a sufficiently distinct community of interest or sufficiently distinct communities of interests; and
-  - (iv) be able to meet the requirements of [section 76](#DLM172319).
+## Part 1 Reorganisation applications
 
-(2) When considering the matters specified in subclause (1) in relation to any reorganisation proposal or scheme, the joint committee of the affected local authorities or the appointed local authority or the Commission must have regard to—
+<a id="DLM4926392"></a>
+
+### Subpart 1 Making reorganisation applications
+
+<a id="DLM4926393"></a>
+
+#### 3 Who may make reorganisation application
+
+(1) A reorganisation application may be made to the Commission by any person, body, or group, including (but not limited to)—
+
+- (a) 1 or more affected local authorities; or
+- (b) the Minister.
+
+(2) A reorganisation application must be made to the chief executive officer of the Commission.
+
+<a id="DLM4926394"></a>
+
+#### 4 Prohibition on making certain reorganisation applications
+
+No person may make a reorganisation application if—
+
+- (a) the application relates to a local authority that has been the subject of local government reorganisation; and
+- (b) the application, if it were made, would have been made during a period specified by the Commission under [clause 21](#DLM4927115).
+
+<a id="DLM4926395"></a>
+
+#### 5 Contents of reorganisation application
+
+(1) A reorganisation application must include the following:
+
+- (a) the name and address of the person making the application; and
+- (b) if more than 1 person is making the application, the name and address of the person who is the representative of the applicants; and
+- (c) a description of the proposed changes, including (but not limited to)—
+  - (i) which of the matters listed in [section 24(1)](#DLM171833) is being sought; and
+  - (ii) a plan or other description sufficient to identify the affected area or affected areas concerned; and
+- (d) a full and detailed explanation of what the proposed changes are seeking to achieve and how the changes would be achieved by the approach proposed in the application; and
+- (e) a description of the potential improvements that would result from the proposed changes and how they would promote good local government as described in [clause 12](#DLM4927103); and
+- (f) information that demonstrates that the application has community support in the district of each affected territorial authority.
+
+(2) A reorganisation application may include—
+
+- (a) any information requested or recommended in any guidelines issued by the Commission; and
+- (b) any other information that the applicant considers relevant to the Commission's consideration of the application.
+
+(3) A reorganisation application may be accompanied by a petition of affected electors for the purposes of [clause 8(2)](#DLM4926399).
+
+(4) If a reorganisation application is accompanied by a petition, each elector who signed the petition must state, against his or her signature, the person's name and address in sufficient detail to enable the person to be identified as an elector.
+
+<a id="DLM4926396"></a>
+
+### Subpart 2 Commission to decline or assess reorganisation application
+
+<a id="DLM4926397"></a>
+
+#### 6 Action on receipt of application
+
+As soon as practicable after receiving a reorganisation application, the Commission must—
+
+- (a) decide whether to assess the application; and
+- (b) notify the applicant of its decision; and
+- (c) if the Commission decides to decline to assess the application, in the notice to the applicant specify the ground or grounds in [clause 7](#DLM4926398) on which the application is declined and explain why the ground or grounds apply; and
+- (d) if the Commission decides to assess the application, notify the affected local authorities of its decision.
+
+<a id="DLM4926398"></a>
+
+#### 7 When Commission may decline to assess reorganisation application
+
+The Commission may decline to assess a reorganisation application on 1 or more of the following grounds:
+
+- (a) the application is frivolous:
+- (b) the application does not contain the information required by [clause 5(1)](#DLM4926395):
+- (c) the application does contain the information required by [clause 5(1)](#DLM4926395), but not in sufficient detail for the Commission to assess the application:
+- (d) 1 or more of the aspects that would be essential if the application were implemented are inconsistent with this Act or any other enactment:
+- (e) changes substantially similar to those proposed in the application have been considered by the Commission but were not considered to constitute a reasonably practicable option, and the grounds for that decision continue to apply:
+- (f) the Commission is not or is not likely to be in a position to assess the application during the period in which the information in the application is timely and reliable:
+- (g) the application is received after the date specified under clause 9 as the deadline for the receipt of alternative applications, but before a final decision on a reorganisation of the affected area is made:
+- (h) it is not in the public interest to assess the application.
+
+<a id="DLM4926399"></a>
+
+#### 8 Community support
+
+(1) If the Commission decides to assess a reorganisation application, the Commission must first be satisfied that there is demonstrable community support in the district of each affected territorial authority for local government reorganisation in the affected area.
+
+(2) The matters the Commission may consider for the purposes of subclause (1) include (but are not limited to)—
+
+- (a) a petition or petitions of affected electors:
+- (b) questionnaires or surveys of ratepayers or residents:
+- (c) submissions or other correspondence about existing or proposed local government arrangements:
+- (d) meetings with community members or their representatives in which views on the existing or proposed local government arrangements are expressed.
+
+(3) To avoid doubt, for the purposes of subclause (1),—
+
+- (a) the Commission may use information that is reasonably available and does not have to (but may) make its own inquiries and conduct its own investigations:
+- (b) the Commission does not need to determine whether the persons who support local government reorganisation are a majority of the persons in an affected area.
+
+(4) If the reorganisation application is accompanied by a petition,—
+
+- (a) the chief executive officer of the Commission must refer the application to the electoral officers of the affected local authority or local authorities to confirm the names and addresses of electors who signed the petition; and
+- (b) the electoral officers must advise the Commission of the number of qualified electors of each territorial authority district who—
+  - (i) were entitled to sign the petition; and
+  - (ii) have signed the petition.
+
+(5) If the Commission is not satisfied about community support as required by subclause (1), the Commission must—
+
+- (a) decline the application without completing the assessment of it; or
+- (b) require the applicant to provide further evidence of community support; or
+- (c) undertake any other investigations it considers appropriate to determine community support for the application.
+
+<a id="DLM4927100"></a>
+
+#### 9 Commission to seek alternative applications
+
+(1) If the Commission is satisfied about community support, as required by [clause 8](#DLM4926399), the Commission must give—
+
+- (a) public notice; and
+- (b) notice to—
+  - (i) the affected local authorities; and
+  - (ii) each local authority whose district or region adjoins the district or region of an affected local authority; and
+  - (iii) any other person, body, or group that the Commission considers should be notified.
+
+(2) A notice given under subclause (1) must—
+
+- (a) state that a reorganisation application has been received by the Commission; and
+- (b) describe the type of reorganisation proposed, the affected local authorities, and the extent of the affected area; and
+- (c) indicate where further information about the application can be obtained; and
+- (d) invite persons, bodies, and groups to submit, by a date specified in the notice, alternative applications in relation to the affected area; and
+- (e) indicate that any alternative applications received after the date specified under paragraph (d) may be declined.
+
+(3) The date specified by the Commission under subclause (2)(d) for the receipt of alternative applications must not be earlier than 20 working days after the last notice given under subclause (1).
+
+<a id="DLM4927101"></a>
+
+#### 10 Alternative applications
+
+(1) An alternative application must comply with [clause 5](#DLM4926395) as if it were a reorganisation application.
+
+(2) However, an alternative application is not required to comply with [clause 5(1)(f)](#DLM4926395) in relation to a district of a territorial authority in which community support has been demonstrated in the reorganisation application received under [clause 3](#DLM4926393).
+
+<a id="DLM4927102"></a>
+
+#### 11 Commission to determine preferred option
+
+(1) As soon as practicable after the deadline for the receipt of alternative applications, the Commission must, in accordance with this clause, determine its preferred option for local government of the affected area.
+
+(2) The Commission must first identify the reasonably practicable options for local government of the affected area.
+
+(3) In deciding the extent to which it identifies the reasonably practicable options, the Commission must have regard to—
+
+- (a) the scale and scope of the changes proposed; and
+- (b) the degree of community support for relevant applications that has been demonstrated to the Commission; and
+- (c) the potential benefits of considering other options; and
+- (d) the desirability of early certainty about local government arrangements for the affected area.
+
+(4) The reasonably practicable options—
+
+- (a) must include the existing arrangements for local government; and
+- (b) may include—
+  - (i) the proposals in the application made under [clause 3](#DLM4926393); or
+  - (ii) the proposals in an alternative application made under [clause 10](#DLM4927101); or
+  - (iii) options, other than those referred to in paragraph (a) and subparagraphs (i) and (ii), formulated by the Commission; or
+  - (iv) a combination of aspects derived from 2 or more of the options referred to in paragraph (a) and subparagraphs (i) to (iii).
+
+(5) The Commission must be satisfied that any local authority proposed to be established or changed under a reasonably practicable option will—
+
+- (a) have the resources necessary to enable it to carry out effectively its responsibilities, duties, and powers; and
+- (b) have a district or region that is appropriate for the efficient performance of its role as specified in [section 11](#DLM171805); and
+- (c) contain within its district or region 1 or more communities of interest, but only if they are distinct communities of interest; and
+- (d) in the case of a regional council or unitary authority, enable catchment-based flooding and water management issues to be dealt with effectively by the regional council or unitary authority.
+
+(6) For the purposes of subclause (5), the Commission must have regard to—
 
 - (a) the area of impact of the responsibilities, duties, and powers of the local authorities concerned; and
 - (b) the area of benefit of services provided; and
 - (c) the likely effects on a local authority of the exclusion of any area from its district or region; and
 - (d) any other matters that it considers appropriate.
 
-1974 No 66 [s 37ZQA](../1974/66-local-government-act-1974.md#DLM416713)
+(7) In deciding whether any proposed changes are reasonably practicable, the Commission may—
 
-<a id="DLM174278"></a>
+- (a) request further information from applicants and affected local authorities; and
+- (b) undertake any investigations and make any inquiries that the Commission considers appropriate.
 
-#### 4 Appropriate boundaries
+(8) If the Commission identifies 2 or more reasonably practicable options, the Commission must determine, having regard to the criteria in [clause 12](#DLM4927103), its preferred option, being the option that best promotes good local government.
 
-In determining boundaries under any reorganisation proposal or scheme, the joint committee of the affected local authorities or the appointed local authority or the Commission must ensure that,—
+<a id="DLM4927103"></a>
+
+#### 12 Promotion of good local government
+
+For the purposes of [clause 11(8)](#DLM4927102), the Commission must be satisfied that its preferred option—
+
+- (a) will best promote, in the affected area, the purpose of local government as specified in [section 10](#DLM171803); and
+- (b) will facilitate, in the affected area, improved economic performance, which may (without limitation) include—
+  - (i) efficiencies and cost savings; and
+  - (ii) productivity improvements, both within the local authorities and for the businesses and households that interact with those local authorities; and
+  - (iii) simplified planning processes within and across the affected area through, for example, the integration of statutory plans or a reduction in the number of plans to be prepared or approved by a local authority.
+
+<a id="DLM4927104"></a>
+
+#### 13 Procedure after preferred option determined
+
+(1) After determining the preferred option under [clause 11](#DLM4927102), the Commission must—
+
+- (a) give notice of its determination and the reasons for it to—
+  - (i) each applicant; and
+  - (ii) every affected local authority; and
+- (b) proceed under [clause 14](#DLM4927107) to develop a draft reorganisation proposal to give effect to the preferred option.
+
+(2) However, subclause (1)(b) does not apply if the Commission's preferred option, under [clause 11](#DLM4927102), is the existing arrangements for local government.
+
+<a id="DLM4927105"></a>
+
+## Part 2 Reorganisation proposals
+
+<a id="DLM4927106"></a>
+
+### Subpart 1 Preparation of proposals
+
+<a id="DLM4927107"></a>
+
+#### 14 Development of proposal
+
+(1) This clause applies to a draft reorganisation proposal developed by the Commission to give effect to its preferred option (**draft proposal**).
+
+(2) A draft proposal must describe, for each affected local authority proposed to continue in existence,—
+
+- (a) the type of local authority; and
+- (b) the name of the district or region of the local authority; and
+- (c) the nature and extent of any proposed changes to—
+  - (i) the boundaries of the district or region; and
+  - (ii) the representation arrangements of the local authority; and
+  - (iii) the extent to which the areas of interest of iwi and hapū are included in the district or region; and
+  - (iv) any communities and any community boards of the local authority; and
+- (d) any other matters the Commission considers necessary or desirable.
+
+(3) A draft proposal must describe, for each local authority proposed to be established,—
+
+- (a) the type of local authority; and
+- (b) the name of the district or region of the local authority; and
+- (c) the boundaries of the district or region; and
+- (d) the representation arrangements of the local authority; and
+- (e) the names and areas of interest of iwi and hapū in the district or region; and
+- (f) any communities and any community boards of the local authority; and
+- (g) any other matters the Commission considers necessary or desirable.
+
+(4) However, the Commission may decide, if it considers it more appropriate to do so, to defer including in a draft proposal the representation arrangements or community board arrangements, or both, and include them in the reorganisation scheme.
+
+(5) A draft proposal must also—
+
+- (a) contain information about the role, powers, and composition of the transition body, including—
+  - (i) whether the transition body would include a transition board; and
+  - (ii) if a transition board would be included in a transition body, how each affected local authority will be represented on the transition board and whether the transition board will include other persons; and
+- (b) have attached to it a full and detailed explanation of the advantages and disadvantages of the draft proposal and of how it will promote good local government.
+
+(6) In preparing a draft proposal, the Commission may require a local authority affected by the proposal to provide information to assist the Commission to prepare the proposal.
+
+(7) In preparing a draft proposal, the Commission may undertake inquiries and consultations in relation to the draft proposal with any persons, bodies, and groups it considers appropriate.
+
+<a id="DLM4927109"></a>
+
+#### 15 Local boards
+
+(1) This clause applies if—
+
+- (a) the Commission has determined, under [clause 11](#DLM4927102), that the preferred option for local government of an area is a unitary authority; and
+- (b) the area—
+  - (i) will be urban or predominantly urban in nature; and
+  - (ii) has, or is predicted to have within a period of 5 years after public notice of the draft proposal, a population that exceeds 400 000.
+
+(2) In preparing a draft proposal in relation to the affected area, the Commission may include provisions for local boards if it considers that good local government of the district of the unitary authority would be best promoted by providing for local boards.
+
+(3) Provisions for local boards must be consistent with [sections 7](../2009/32-local-government-auckland-council-act-2009.md#DLM2322315), [10 to 32B](../2009/32-local-government-auckland-council-act-2009.md#DLM2044938), [97 to 99](../2009/32-local-government-auckland-council-act-2009.md#DLM3338683), [102](../2009/32-local-government-auckland-council-act-2009.md#DLM3338690), and [105](../2009/32-local-government-auckland-council-act-2009.md#DLM3338696) of the Local Government (Auckland Council) Act 2009, and those sections apply in relation to the proposed unitary authority as if—
+
+- (a) every reference to the Council or Auckland Council were a reference to the unitary authority; and
+- (b) every reference to Auckland were a reference to the district of the unitary authority.
+
+(4) A draft proposal must, in addition to the matters specified in [clause 14](#DLM4927107), specify—
+
+- (a) the number and names of local board areas within the district; and
+- (b) the boundaries of—
+  - (i) each local board area; and
+  - (ii) electoral subdivisions, if any, of each local board area; and
+- (c) the number of elected members of the local board for each local board area and, if a local board area is subdivided for electoral purposes, the number of members to be elected by the electors of each subdivision.
+
+(5) In determining the matters referred to in subclause (4)(a), (b), or (c), the Commission must ensure that—
+
+- (a) there are no fewer than 4 and no more than 9 members for each local board; and
+- (b) so far as is practicable, the boundaries of local board areas, and any electoral subdivisions, and the number of members to be elected, provide effective representation of communities of interest within the district; and
+- (c) the subdivision of any local board area for electoral purposes provides fair representation for the electors of the local board area; and
+- (d) the local board area boundaries, or subdivisions of those areas for electoral purposes, coincide with boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
+- (e) so far as is practicable, local board area boundaries coincide with ward boundaries.
+
+(6) For the purpose of giving effect to subclause (5)(c), the Commission must ensure that the population of each subdivision divided by the number of members to be elected by the subdivision produces a figure no more than 10% greater or smaller than the population of the local board area divided by the total number of elected members of the local board.
+
+(7) However, if the Commission considers that effective representation of communities of interest so requires, subdivisions may be defined, and membership distributed between them, in a way that does not comply with subclause (6).
+
+(8) [Clause 14(4)](#DLM4927107) does not apply to a draft proposal under subclause (2).
+
+(9) To avoid doubt, [clauses 14(3)(f)](#DLM4927107) and [19](#DLM4927113) do not apply to a draft proposal under subclause (2).
+
+(10) A reorganisation scheme in respect of a final proposal to which subclause (2) applies must, in addition to the matters specified in section 30, make an initial allocation of decision-making responsibility for the non-regulatory activities of the unitary authority between the authority's governing body and its local boards in accordance with [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009 as applied by subclause (3).
+
+<a id="DLM4927110"></a>
+
+#### 16 Cities
+
+A draft proposal may not provide that a territorial authority is to be called a city council unless the district of the territorial authority—
+
+- (a) has a population of not less than 50 000 persons; and
+- (b) is predominantly urban; and
+- (c) is a distinct entity and a major centre of activity.
+
+<a id="DLM4927111"></a>
+
+#### 17 Appropriate boundaries
+
+In determining boundaries for a draft proposal, the Commission must ensure that,—
 
 - (a) if practicable, the boundaries of regions conform with catchment boundaries; and
 - (b) if practicable, the boundaries of districts conform with the boundaries of regions; and
 - (c) the boundaries of regions and the boundaries of districts conform with the boundaries of statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes.
 
-1974 No 66 [s 37ZR](../1974/66-local-government-act-1974.md#DLM416716)
+<a id="DLM4927112"></a>
 
-<a id="DLM174279"></a>
+#### 18 Representation
 
-#### 5 Representation
+In determining the representation arrangements of a local authority for a draft proposal or (if [clause 14(4)](#DLM4927107) applies) a reorganisation scheme, the Commission must—
 
-If a joint committee of the affected local authorities or the appointed local authority or the Commission is required to determine the membership of a local authority as a consequence of any reorganisation proposal or scheme, the joint committee of the affected local authorities or the appointed local authority or the Commission must—
+- (a) have regard to the existing electoral and representation arrangements of the affected local authorities; and
+- (b) provide fair and effective representation for individuals and communities of the local authority; and
+- (c) comply with the requirements of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
+- (d) take into account the responsibilities, duties, and powers of the local authority.
 
-- (a) provide fair and effective representation for individuals and communities of that local authority; and
-- (b) comply with the requirements of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
-- (c) take into account the responsibilities, duties, and powers of that local authority.
+<a id="DLM4927113"></a>
 
-1974 No 66 [s 37ZRA](../1974/66-local-government-act-1974.md#DLM416721)
+#### 19 Communities
 
-<a id="DLM174280"></a>
+When preparing a draft proposal or (if [clause 14(4)](#DLM4927107) applies) a reorganisation scheme, the Commission may consider whether good local government of any affected district would be best promoted by—
 
-#### 6 Minimum populations of districts and regions
+- (a) a system of communities and the responsibilities, duties, and powers of the community boards in the district; or
+- (b) an alternative to an existing system of communities; or
+- (c) a change in the responsibilities, duties, and powers of the community boards in the district.
 
-A reorganisation proposal may not proceed if the implementation of that proposal would result in the constitution of—
+<a id="DLM4927114"></a>
 
-- (a) a district with a population of less than 10 000 persons; or
-- (b) a region having both a separately elected regional council and a population of less than 50 000 persons.
+#### 20 Consultation on proposal
 
-1974 No 66 [s 37ZZP](../1974/66-local-government-act-1974.md#DLM416864)
+(1) As soon as practicable after completing a draft proposal, the Commission must—
 
-<a id="DLM174281"></a>
-
-#### 7 Cities
-
-A reorganisation scheme issued under [subpart 4](#DLM175114) may not provide that a territorial authority is to be called a city council unless the scheme provides for the constitution of a new district and the district—
-
-- (a) has a population of not less than 50 000 persons; and
-- (b) is predominantly urban; and
-- (c) is a distinct entity and a major centre of activity within the region.
-
-1974 No 66 [s 37M](../1974/66-local-government-act-1974.md#DLM416462)
-
-<a id="DLM174282"></a>
-
-#### Subpart 3—Proposals for boundary alterations and transfer of responsibilities
-
-<a id="DLM174283"></a>
-
-#### 8 Application of this subpart
-
-Reorganisation proposals for the alteration of the boundaries of a district or region, or the transfer of any responsibility from one local authority to another must be dealt with under this subpart.
-
-<a id="DLM174284"></a>
-
-#### 9 Reorganisation proposal initiated when filed with affected local authorities
-
-A reorganisation proposal is initiated if a copy of the proposal is filed at the principal office of each affected local authority.
-
-1974 No 66 [s 37ZP(1)](../1974/66-local-government-act-1974.md#DLM416703)
-
-<a id="DLM1909055"></a>
-
-##### Procedure for proposals
-
-<a id="DLM174286"></a>
-
-#### 10 Action required by local authorities for proposals relating to boundary changes or transfer of responsibilities
-
-(1) A local authority that receives a reorganisation proposal under this subpart must—
-
-- (a) give notice of that proposal to both the Secretary and the Commission; and
-- (b) consult with the other affected local authorities for the purpose of determining—
-  - (i) whether it should be dealt with by a joint committee of the affected local authorities appointed in accordance with [clause 11](#DLM174288); or
-  - (ii) whether it should be dealt with under this Part by a local authority that the affected local authorities have agreed should be the appointed local authority; or
-  - (iii) whether it should be referred to the Commission under subclause (2); and
-- (c) make the determination under paragraph (b) within 60 days of receiving the reorganisation proposal.
-
-(2) If the affected local authorities agree to refer the reorganisation proposal to the Commission, that proposal must be considered by the Commission under [subpart 4](#DLM175114) (excluding [clauses 40](#DLM175125) and [49 to 58](#DLM175136)).
-
-(3) If the affected local authorities fail to agree to establish a joint committee of the affected local authorities or to appoint a local authority to be the appointed local authority within 60 days of receiving the reorganisation proposal, that proposal must be—
-
-- (a) referred to the Commission; and
-- (b) considered by the Commission under [subpart 4](#DLM175114) (excluding [clauses 40](#DLM175125) and [49 to 58](#DLM175136)).
-
-1974 No 66 [ss 37ZT](../1974/66-local-government-act-1974.md#DLM416734), [37ZV](../1974/66-local-government-act-1974.md#DLM416745)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 clause 10(1)(c): amended, on 28 June 2006, by [section 27(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373964) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-
-</details>
-
-<a id="DLM174288"></a>
-
-#### 11 Joint committee of affected local authorities
-
-(1) A joint committee of the affected local authorities must decide to accept or reject a proposal without referring the matter back to the affected local authorities.
-
-(2) However, the affected local authorities may—
-
-- (a) make submissions on the proposal to the joint committee of the affected local authorities; and
-- (b) appeal the decisions made by the joint committee of the affected local authorities.
-
-(3) Despite anything in [clause 30](#DLM175699) of Schedule 7, the joint committee of the affected local authorities may not appoint a subcommittee.
-
-(4) The membership of the joint committee of the affected local authorities must comprise an equal number of persons from each affected local authority.
-
-(5) The members of the joint committee of the affected local authorities may not participate in the preparation of submissions or appeals by the affected local authorities.
-
-(6) The chairperson of the joint committee of the affected local authorities—
-
-- (a) must be appointed from the membership of the joint committee; and
-- (b) has a deliberative vote but not a casting vote.
-
-(7) If a joint committee of the affected local authorities cannot reach a decision on a proposal, the proposal must be referred to the Commission for a decision.
-
-(8) If the proposal is referred to the Commission, the Commission—
-
-- (a) is not required to call for new submissions; but
-- (b) is required to—
-  - (i) consider the submissions received by the joint committee of the affected local authorities; and
-  - (ii) provide an opportunity to the persons who made those submissions to be heard by the Commission.
-
-<a id="DLM174289"></a>
-
-#### 12 Duties of joint committee of affected local authorities or appointed local authority in relation to proposal
-
-(1) The joint committee of the affected local authorities or appointed local authority must prepare a draft reorganisation scheme based on the reorganisation proposal, including the matters specified in [clause 59](#DLM175154) that are appropriate.
-
-(2) In preparing the draft reorganisation scheme, the joint committee of the affected local authorities or the appointed local authority must—
-
-- (a) incorporate any other matters that the joint committee of the affected local authorities or the appointed local authority considers necessary or appropriate to give effect to the reorganisation proposal; and
-- (b) make consequential changes to the reorganisation proposal that it considers necessary or desirable.
-
-(3) The joint committee of the affected local authorities or the appointed local authority must—
-
-- (a) give public notice of the draft reorganisation scheme; and
-- (b) send a copy of the draft reorganisation scheme to—
-  - (i) the Commission; and
-  - (ii) the affected local authorities; and
-  - (iii) the Auditor-General; and
-  - (iv) the Parliamentary Commissioner for the Environment; and
-  - (v) the Secretary; and
-  - (vi) the Secretary for the Environment; and
-  - (vii) the Chief Executive of Te Puni Kōkiri; and
-  - (viii) any affected Māori organisations identified by Te Puni Kōkiri; and
-  - (ix) any other organisations that the joint committee of the affected local authorities, the appointed local authority, or the Commission considers appropriate; and
-- (c) invite submissions in relation to the draft reorganisation scheme.
-
-1974 No 66 [s 37ZW](../1974/66-local-government-act-1974.md#DLM416750)
-
-<a id="DLM174290"></a>
-
-#### 13 Withdrawal of proposals
-
-(1) The joint committee of affected local authorities or the appointed local authority must provide a copy of the submissions it receives on the proposal to the proposer as soon as practicable after the closing date for submissions on that proposal.
-
-(2) When providing a copy of the submissions on the proposal, or written notice of the absence of submissions, to the proposer, the joint committee of affected local authorities, or the appointed local authority, must give the proposer an opportunity to withdraw the proposal.
-
-(3) The proposer may withdraw the proposal by providing written notice to the joint committee of affected local authorities, or the appointed local authority, within 20 working days of the date on which the joint committee of affected local authorities, or the appointed local authority, provided the opportunity to withdraw the proposal to the proposer.
-
-(4) If notice of withdrawal is given by post,—
-
-- (a) it must be given by registered letter; and
-- (b) is deemed, in the absence of proof to the contrary, to be received on the fifth day after the day on which it was posted.
-
-1974 No 66 [ss 37ZZD(3)](../1974/66-local-government-act-1974.md#DLM416788), [37ZZZD](../1974/66-local-government-act-1974.md#DLM417129)
-
-<a id="DLM174291"></a>
-
-#### 14 Power to decline to consider reorganisation proposal
-
-(1) An affected local authority may request the Commission to direct the joint committee of the affected local authorities or the appointed local authority not to consider a reorganisation proposal on the grounds that it is the same as, or substantially similar to, a proposal that has been considered, declined, or abandoned within the previous 3 years, and the Commission may give a determination accordingly.
-
-(2) The Commission may consider a request under subclause (1) on the basis of the reorganisation proposals that it has received and is not obliged to hear an affected local authority or other person in relation to the request.
-
-(3) If the joint committee of the affected local authorities or the appointed local authority is directed not to consider a reorganisation proposal, it must immediately notify—
-
-- (a) the Secretary; and
-- (b) the proposer; and
-- (c) each affected local authority.
-
-(4) If appropriate, notice given for the purposes of subclause (3)(b) may be given generally by public notice.
-
-1974 No 66 [s 37ZZNA](../1974/66-local-government-act-1974.md#DLM416849)
-
-<a id="DLM1909056"></a>
-
-##### Submissions
-
-<a id="DLM174293"></a>
-
-#### 15 Submissions in relation to draft reorganisation scheme
-
-(1) An interested person or body (including the Secretary) has a right to make submissions on a draft reorganisation scheme.
-
-(2) A submission must be made in writing to the joint committee of the affected local authorities or the appointed local authority—
-
-- (a) within 2 months after the first public notification of the draft reorganisation scheme; or
-- (b) within a further time that may be allowed by the joint committee of the affected local authorities or the appointed local authority.
-
-1974 No 66 [s 37ZX](../1974/66-local-government-act-1974.md#DLM416756)
-
-<a id="DLM174294"></a>
-
-#### 16 Appointment of committee to consider submissions
-
-(1) An appointed local authority may, if it thinks fit, appoint a committee consisting of 2 or more of its members to—
-
-- (a) consider the submissions on the draft reorganisation scheme; and
-- (b) make recommendations to the appointed local authority in respect of the submissions made on the draft reorganisation scheme.
-
-(2) If a committee appointed under subclause (1) is discharged, or if any member of the committee ceases to hold office or is removed from office by operation of law or otherwise before the committee has fully performed its responsibilities under this clause, the appointed local authority may alter or reconstitute the membership of the committee and the committee, as so altered or reconstituted or reappointed, must make its own recommendations or convey those of the previously existing committee to the appointed local authority.
-
-(3) Despite subclause (2), an altered or reconstituted committee must not vary any recommendation of the previous committee that considered or heard the submissions unless all the members of the altered or reconstituted committee—
-
-- (a) have considered them; or
-- (b) if a person making a submission was heard in support of his or her submission, have heard that person in support of his or her submission.
-
-1974 No 66 [s 37ZY](../1974/66-local-government-act-1974.md#DLM416761)
-
-<a id="DLM174295"></a>
-
-#### 17 Consideration and hearing of submissions
-
-(1) The joint committee of the affected local authorities or the appointed local authority or a committee appointed under [clause 16](#DLM174294)—
-
-- (a) must, as soon as practicable, consider all the submissions on the draft reorganisation scheme; and
-- (b) for that purpose, may—
-  - (i) convene meetings (either jointly or separately) with—
-    - (A) all or any of the persons making submissions:
-    - (B) all or any of the affected local authorities:
-    - (C) any other persons or bodies that the joint committee of the affected local authorities or the appointed local authority or committee thinks fit:
-  - (ii) hold discussions with any persons and bodies that the joint committee of the affected local authorities or the appointed local authority or committee thinks fit:
-  - (iii) at any such meeting or discussions, hear the representations submitted that the joint committee of the affected local authorities or the appointed local authority or committee considers relevant or likely to be relevant to the matters being inquired into:
-  - (iv) make any further inquiries that it considers necessary or desirable.
-
-(2) A person who has made a submission must be given the opportunity to be heard in support of his or her submission.
-
-(3) At a meeting or discussion at which a submission is being considered or any representations are being received, no cross-examination is allowed except with the consent of the joint committee of the affected local authorities or the appointed local authority or committee, but members of the joint committee of the affected local authorities or the appointed local authority or committee (or a barrister or solicitor on its behalf) may ask questions relating to the submission or the representations.
-
-1974 No 66 [s 37ZZ](../1974/66-local-government-act-1974.md#DLM416766)
-
-<a id="DLM1909057"></a>
-
-##### Decisions
-
-<a id="DLM174297"></a>
-
-#### 18 Decisions in relation to draft reorganisation scheme
-
-(1) After the joint committee of the affected local authorities or the appointed local authority has considered either the submissions on the draft reorganisation scheme or the recommendations made in respect of those submissions by a committee appointed under [clause 16](#DLM174294), the joint committee of the affected local authorities or the appointed local authority may—
-
-- (a) adopt the draft reorganisation scheme; or
-- (b) adopt the draft reorganisation scheme with amendments to take account of recommendations, submissions, relevant material, representations, or comments received by it; or
-- (c) decide that the draft reorganisation scheme should not proceed.
-
-(2) The joint committee of the affected local authorities or the appointed local authority must—
-
-- (a) give notice of the decision to—
-  - (i) each affected local authority; and
-  - (ii) the Secretary; and
-  - (iii) the Commission; and
-  - (iv) each person who made a submission; and
-  - (v) the proposer or his or her representative; and
-- (b) give public notice of the decision.
-
-(3) If the draft reorganisation scheme is adopted under subclause (1)(a) or (b), and no notice of appeal has been lodged within the time allowed for the lodging of appeals under [clause 21](#DLM175101), the draft reorganisation scheme becomes a reorganisation scheme and the joint committee of the affected local authorities or the appointed local authority must refer it to the Minister for the preparation of an Order in Council to give effect to it.
-
-(4) A joint committee of the affected local authorities or the appointed local authority must not approve a reorganisation scheme that does not comply with the criteria specified in [clauses 3 to 7](#DLM174277).
-
-(5) Notice given for the purposes of subclause (2)(a)(iv) may be given generally by public notice if the joint committee of the affected local authorities or the appointed local authority considers it appropriate.
-
-1974 No 66 [s 37ZZA](../1974/66-local-government-act-1974.md#DLM416772)
-
-<a id="DLM174298"></a>
-
-#### 19 Procedure if no submissions received
-
-If a draft reorganisation scheme has been publicly notified under [clause 12(3)(a)](#DLM174289), and no submissions have been received within the period allowed for submissions, the draft reorganisation scheme becomes a reorganisation scheme and the joint committee of the affected local authorities or the appointed local authority must refer it to the Minister for the preparation of an Order in Council to give effect to it.
-
-1974 No 66 [s 37ZZB](../1974/66-local-government-act-1974.md#DLM416777)
-
-<a id="DLM1909058"></a>
-
-##### Appeals
-
-<a id="DLM175100"></a>
-
-#### 20 Appeal to Commission against decision of joint committee of the affected local authorities or appointed local authority
-
-If a person who is given notice under [clause 18(2)(a)](#DLM174297) is dissatisfied with the decision to which the notice relates, that person may appeal to the Commission against the decision.
-
-1974 No 66 [s 37ZZC](../1974/66-local-government-act-1974.md#DLM416783)
-
-<a id="DLM175101"></a>
-
-#### 21 Notice of appeal
-
-(1) An appeal under [clause 20](#DLM175100) must be instituted by the person lodging a notice of appeal (the **appellant**) within 1 month after the date of the decision with—
-
-- (a) the Chief Executive Officer of the Commission; and
-- (b) the chairperson of the joint committee of the affected local authorities or chief executive of the appointed local authority.
-
-(2) Either before or immediately after the lodging of the notice of appeal, the appellant must serve a copy of the notice of appeal, either personally or by post, on every other person who was given notice under [clause 18(2)(a)](#DLM174297) of the decision to which the notice of appeal relates.
-
-(3) Service under subclause (2), if by post, must be by registered letter and, for the purposes of this clause, is deemed, in the absence of proof to the contrary, as being effected on the fifth day after the day on which it was posted.
-
-(4) A notice of appeal must specify—
-
-- (a) the decision, or the part of the decision, appealed from; and
-- (b) the grounds of the appeal, which must be specified with sufficient particularity to give full advice of the issues involved to both the Commission and to the other parties.
-
-(5) The chairperson of the joint committee of the affected local authorities or the chief executive of the appointed local authority must, as soon as is practicable after receiving a copy of the notice of appeal, send to the Chief Executive Officer of the Commission—
-
-- (a) a copy of the whole of the decision appealed from; and
-- (b) a copy of the draft reorganisation scheme; and
-- (c) a copy of the submissions received on the draft reorganisation scheme; and
-- (d) if the draft reorganisation scheme has been adopted with amendments as a reorganisation scheme, a copy of the reorganisation scheme.
-
-1974 No 66 [s 37ZZD](../1974/66-local-government-act-1974.md#DLM416788)
-
-<a id="DLM175103"></a>
-
-#### 22 Right to appear and be heard on appeals
-
-(1) A person who is served under [clause 21(2)](#DLM175101) with a copy of the notice of appeal and who wishes to appear and be heard on the hearing of the appeal must, within 10 days after the date of the service on that person of a copy of the notice of appeal, lodge with the Chief Executive Officer of the Commission a notice of that person's intention to appear and be heard.
-
-(2) The parties to an appeal are—
-
-- (a) the person who gives notice of his or her intention to appear and be heard:
-- (b) the appellant:
-- (c) the joint committee of the affected local authorities:
-- (d) the appointed local authority.
-
-(3) Each party to the appeal is entitled to receive—
-
-- (a) a copy of each document filed or lodged with the Chief Executive Officer of the Commission that relates to the appeal; and
-- (b) a notice of the date set down for the hearing of the appeal.
-
-1974 No 66 [s 37ZZE](../1974/66-local-government-act-1974.md#DLM416793)
-
-<a id="DLM175104"></a>
-
-#### 23 Commission may seek further information
-
-(1) The Commission may, of its own motion or on the application of a party to the appeal, make all or any of the following orders:
-
-- (a) an order directing the joint committee of the affected local authorities or the appointed local authority to lodge with the Chief Executive Officer of the Commission a document or other written material or an exhibit in the possession or custody of the joint committee of the affected local authorities or the appointed local authority:
-- (b) an order directing the joint committee of the affected local authorities or the appointed local authority to lodge with the Chief Executive Officer of the Commission a report recording, in respect of any matter or issue that the joint committee of the affected local authorities or the appointed local authority may specify, any of the findings of fact of the joint committee of the affected local authorities or the appointed local authority that are not set out nor fully set out in its decision:
-- (c) an order directing the joint committee of the affected local authorities or the appointed local authority to lodge with the Chief Executive Officer of the Commission a report setting out, in respect of any matter or issue that the Commission may specify, any reasons or considerations of the joint committee of the affected local authorities or the appointed local authority to which the joint committee of the affected local authorities or the appointed local authority had regard but that are not set out in its decision.
-
-(2) An application under subclause (1) must,—
-
-- (a) in the case of the appellant, be made within 1 month after the date of the lodging of the notice of appeal; or
-- (b) in the case of any other party to the appeal, within 1 month after the date of service on that party of a copy of the notice of appeal.
-
-(3) The Commission may make an order under subclause (1) only if it is satisfied that a proper determination of the appeal requires it, and the order may be made subject to the conditions that the Commission thinks fit.
-
-(4) In addition to making any order under subclause (1), the Commission may, if it considers it desirable, make the inquiries, and seek further information from any person, that it considers relevant to the appeal, whether or not that person is a party to the appeal.
-
-1974 No 66 [s 37ZZF](../1974/66-local-government-act-1974.md#DLM416798)
-
-<a id="DLM175105"></a>
-
-#### 24 Dismissal of appeal
-
-The Commission may dismiss any appeal made under [clause 20](#DLM175100)—
-
-- (a) if the appellant does not appear at the time appointed for the hearing of the appeal; or
-- (b) if the appellant does not prosecute the appeal with all due diligence and if a party applies to the Commission for the dismissal of the appeal.
-
-1974 No 66 [s 37ZZG](../1974/66-local-government-act-1974.md#DLM416803)
-
-<a id="DLM175106"></a>
-
-#### 25 Appeal in respect of additional matters
-
-(1) If a party to an appeal under [clause 20](#DLM175100), other than the appellant, wishes to contend, on grounds other than those set out in the notice of appeal, that the decision appealed from is erroneous, that party must, within 1 month after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Chief Executive Officer of the Commission.
-
-(2) The provisions of [clauses 20](#DLM175100), [21(2) to (4)](#DLM175101), [23](#DLM175104), [24](#DLM175105), [26](#DLM175107), and [27](#DLM175108) apply, with any modifications that may be necessary, to a notice lodged under this clause as if it were a notice of appeal.
-
-1974 No 66 [s 37ZZH](../1974/66-local-government-act-1974.md#DLM416808)
-
-<a id="DLM175107"></a>
-
-#### 26 Extension of time
-
-On the application of the appellant or intending appellant or any other party, the Commission may, if it thinks fit, extend any time prescribed or allowed under any of the provisions of [clauses 21 to 25](#DLM175101) for the lodging of any notice, application, or other document.
-
-1974 No 66 [s 37ZZI](../1974/66-local-government-act-1974.md#DLM416813)
-
-<a id="DLM175108"></a>
-
-#### 27 Date of hearing
-
-When the appeal is, in all respects, ready for hearing, the Chief Executive Officer of the Commission must arrange a date for the hearing as soon as practicable if a party to the appeal notifies the Chief Executive Officer of the Commission—
-
-- (a) that the notice of appeal has been served on all parties to the proceedings; and
-- (b) either—
-  - (i) that no application has been lodged under [clause 23](#DLM175104) and that no order has been made under that clause; or
-  - (ii) that any application lodged under [clause 23](#DLM175104) has been heard and that any order under that clause has been complied with.
-
-1974 No 66 [s 37ZZJ](../1974/66-local-government-act-1974.md#DLM416818)
-
-<a id="DLM175109"></a>
-
-#### 28 Hearing and determination of appeal
-
-(1) At the hearing of an appeal under [clause 20](#DLM175100), the Commission must hear and consider all evidence tendered and representations made by, or on behalf of, the appellant and any other party to the proceedings.
-
-(2) After hearing the evidence and representations in accordance with subclause (1), the Commission may confirm, discharge, or vary the decision of the joint committee of the affected local authorities or the appointed local authority and generally make the decisions that it considers just and equitable in the circumstances of the case, having regard to the evidence and representations received by it.
-
-(3) A decision under subclause (2) takes effect from the date of the decision or from any later date that may be specified in the decision.
-
-1974 No 66 [s 37ZZK](../1974/66-local-government-act-1974.md#DLM416823)
-
-<a id="DLM175110"></a>
-
-#### 29 Power to refer appeal back for reconsideration
-
-(1) Despite [clause 28](#DLM175109), the Commission may, in any case, before determining an appeal or instead of determining an appeal, direct the joint committee of the affected local authorities or the appointed local authority to reconsider, either generally or in respect of any specified matters, the whole or any specified part of the matter to which the appeal relates.
-
-(2) In giving any direction under this clause, the Commission must—
-
-- (a) advise the joint committee of the affected local authorities or the appointed local authority of its reasons for so doing; and
-- (b) give to the joint committee of the affected local authorities or the appointed local authority the directions that it thinks just concerning the rehearing or reconsideration or otherwise of the whole or any part of the matter that is referred back for reconsideration.
-
-(3) In reconsidering a matter referred back under this clause, the joint committee of the affected local authorities or the appointed local authority must have regard to the Commission's reasons for giving a direction under subclause (1) and to the Commission's directions under subclause (2).
-
-(4) If the Commission, before determining any appeal, gives a direction under subclause (1) for reconsideration, that direction has the effect of staying the proceedings on the appeal until the reconsideration of the matter by the joint committee of the affected local authorities or the appointed local authority has been completed.
-
-1974 No 66 [s 37ZZL](../1974/66-local-government-act-1974.md#DLM416828)
-
-<a id="DLM175111"></a>
-
-#### 30 Notice of decision on appeal
-
-(1) The determination of the Commission on the appeal must be communicated by its Chief Executive Officer to the appellant and to all other parties to the appeal.
-
-(2) The Chief Executive Officer must also give public notice of the Commission's decision together with all other relevant particulars.
-
-1974 No 66 [s 37ZZM](../1974/66-local-government-act-1974.md#DLM416833)
-
-<a id="DLM175112"></a>
-
-#### 31 Procedure after appeal
-
-If, after considering the appeal, the Commission determines that a draft reorganisation scheme is to become a reorganisation scheme, the Commission must refer it to the Minister for the preparation of an Order in Council to give effect to it.
-
-1974 No 66 [s 37ZZMA](../1974/66-local-government-act-1974.md#DLM416838)
-
-<a id="DLM175113"></a>
-
-#### 32 Provisions pending determination of appeal
-
-Pending the determination of an appeal under [clause 20](#DLM175100), the decision to which the appeal relates is deemed to have no effect.
-
-1974 No 66 [s 37ZZN](../1974/66-local-government-act-1974.md#DLM416843)
-
-<a id="DLM175114"></a>
-
-#### Subpart 4—Proposals for union, constitution, and abolition of districts and regions, and creation of unitary authorities
-
-<a id="DLM175115"></a>
-
-#### 33 Application of this subpart
-
-This subpart applies to any reorganisation proposal for any of the matters listed in [section 24(1)(a), (b), (c), and (f)](#DLM171833).
-
-<a id="DLM1909059"></a>
-
-##### Initiation of proposal
-
-<a id="DLM175117"></a>
-
-#### 34 Procedure for initiation of reorganisation proposal
-
-(1) A reorganisation proposal to which this subpart applies must be initiated by the filing of the proposal with the Chief Executive Officer of the Commission, who must notify the affected local authorities.
-
-(2) If a proposal has been initiated under [clause 1](#DLM174274) by the electors of a local authority, the Chief Executive Officer of the Commission must send a copy of the proposal to the electoral officer of each affected local authority.
-
-(3) The electoral officers must—
-
-- (a) check whether or not the proposal has been made by the required number of electors; and
-- (b) not later than 1 month after receiving the proposal, forward to the Commission a certificate to that effect.
-
-<a id="DLM1909060"></a>
-
-##### Initial action by Commission
-
-<a id="DLM175119"></a>
-
-#### 35 Commission may decline proposal
-
-(1) The Commission may decline to proceed with a reorganisation proposal on the grounds that it is the same or substantially similar to a proposal that has been considered, declined, or abandoned within the previous 3 years other than on the grounds of an insufficient number of electors.
-
-(2) The Commission may make a decision under subclause (1) on the basis of the reorganisation proposal as it is received and is not obliged to hear an affected local authority or other person on the proposal.
-
-(3) If the Commission makes a decision under subclause (1), the Commission must give notice of that decision to—
-
-- (a) the proposer; and
-- (b) each affected local authority.
-
-(4) Notice to the proposer under subclause (3)(a) may be given by public notice if the Commission considers it appropriate.
-
-1974 No 66 [s 37ZZSA](../1974/66-local-government-act-1974.md#DLM416891)
-
-<a id="DLM175120"></a>
-
-#### 36 Representative of electors
-
-(1) If the Commission receives a valid reorganisation proposal that has been initiated under [clause 1](#DLM174274) by the electors of a local authority, the Commission must, after consultation with those electors that it considers appropriate, determine a person or organisation to be, in relation to that proposal, the representative of those electors for the purposes of this subpart.
-
-(2) If the Commission has, under subclause (1), determined that a person or organisation is to be the representative of those electors, each reference in [clauses 35](#DLM175119) and [37 to 56](#DLM175122) to the proposer must, in relation to that proposal, be read as a reference to that person or organisation.
-
-1974 No 66 [s 37ZZQA](../1974/66-local-government-act-1974.md#DLM416874)
-
-<a id="DLM1909061"></a>
-
-##### Consideration of proposals
-
-<a id="DLM175122"></a>
-
-#### 37 Consultation on proposal by Commission
-
-(1) As soon as practicable after receiving a reorganisation proposal, the Commission must—
-
-- (a) take the action that it considers necessary to ensure that the persons or organisations who may be interested in a reorganisation proposal are informed of the proposal; and
-- (b) give public notice of the proposal, which must—
-  - (i) advise the location where the proposal may be inspected or how a copy of the proposal may be obtained; and
-  - (ii) invite submissions on the proposal; and
+- (a) take the action that it considers necessary to ensure that the persons, bodies, and groups who may be interested in the draft proposal are informed of the proposal; and
+- (b) give public notice of the draft proposal, which must—
+  - (i) specify the location where the draft proposal may be inspected or how a copy of the draft proposal may be obtained; and
+  - (ii) invite submissions on the draft proposal; and
+  - (iii) specify the date by which submissions must be made to the Commission; and
+  - (iv) specify the manner in which submissions are to be made; and
 - (c) seek the views of—
   - (i) the affected local authorities; and
-  - (ii) the proposer; and
+  - (ii) the applicant; and
   - (iii) the Auditor-General; and
   - (iv) the Parliamentary Commissioner for the Environment; and
   - (v) the Secretary; and
   - (vi) the Secretary for the Environment; and
-  - (vii) the Chief Executive of Te Puni Kōkiri; and
-  - (viii) any affected Māori organisations identified by Te Puni Kōkiri; and
-  - (ix) any other persons or organisations that the Commission considers appropriate.
+  - (vii) the chief executive of Te Puni Kōkiri; and
+  - (viii) the Commissioner of Inland Revenue; and
+  - (ix) any other chief executive of a department of State that may, in the opinion of the Commission, have an interest in or be affected by the proposal; and
+  - (x) any affected iwi and Māori organisations identified by Te Puni Kōkiri; and
+  - (xi) each local authority whose district or region adjoins the district or region of an affected local authority; and
+  - (xii) any local boards, council-controlled organisations, and community boards of affected local authorities; and
+  - (xiii) any other persons, bodies, or groups that the Commission considers appropriate.
 
-(2) Any body or person that wishes to make a submission on a proposal must make the submission to the Commission within 60 days after the first public notification of the proposal or within any further time that the Commission may allow.
+(2) A person, body, or group that wishes to make a submission on a draft proposal must make the submission to the Commission in the manner and by the date specified by the Commission in the public notice.
 
-(3) The Commission must grant the opportunity to meet with, and be heard by, the Commission on the proposal to—
+(3) The Commission must consider each submission received and may hold hearings of submissions or meet with the persons making submissions or their representatives.
+
+(4) The Commission must grant the opportunity to meet, and be heard by, the Commission on the draft proposal to—
 
 - (a) the affected local authorities; and
-- (b) each local authority whose district or region adjoins or is coterminous with an affected local authority; and
-- (c) the proposer.
+- (b) each local authority whose district or region adjoins the district or region of an affected local authority; and
+- (c) the applicant.
 
-(4) The Commission may also undertake, in a manner that it thinks fit, inquiries and consultations in relation to the proposal with whomever it considers appropriate.
+(5) The Commission may also undertake, in a manner that it thinks fit, inquiries and consultations in relation to the draft proposal with any other persons, bodies, and groups it considers appropriate.
 
-<a id="DLM175123"></a>
+<a id="DLM4927115"></a>
 
-#### 38 Withdrawal of proposals
+#### 21 Decisions on draft proposals
 
-(1) The Commission must provide a copy of the submissions and views it receives on the proposal to the proposer as soon as practicable after the closing date for submissions on that proposal.
+(1) After complying with [clause 20](#DLM4927114), the Commission must do 1 of the following:
 
-(2) When providing a copy of the submissions or views on the proposal, or written notice of the absence of submissions or views, to the proposer, the Commission must give the proposer an opportunity to withdraw the proposal.
+- (a) issue the draft proposal as a final proposal:
+- (b) issue a modified draft proposal as a final proposal:
+- (c) identify, under [clause 11](#DLM4927102), another preferred option as the basis for a new draft proposal:
+- (d) decide not to issue a final proposal and give public notice of the decision and the reasons for it.
 
-(3) The proposer may withdraw the proposal by providing written notice to the Commission within 20 working days of the date on which the Commission provided the opportunity to withdraw the proposal to the proposer.
+(2) In making a decision about how to proceed under subclause (1), the Commission must—
 
-(4) If notice of withdrawal is given by post,—
+- (a) consider the submissions, views, and any other information received under [clause 20](#DLM4927114); and
+- (b) have regard to—
+  - (i) the matters specified in [clause 12](#DLM4927103); and
+  - (ii) the scale and scope of the changes proposed; and
+  - (iii) the degree of community support for the draft proposal already demonstrated to the Commission; and
+  - (iv) the potential benefits and disadvantages of modified proposals or alternative options; and
+  - (v) the desirability of early certainty about local government organisation in the affected area.
 
-- (a) it must be given by registered letter; and
-- (b) is deemed, in the absence of proof to the contrary, to be received on the fifth day after the day on which it was posted.
+(3) The Commission must not issue a final proposal under subclause (1)(b) unless the Commission is satisfied that it has sufficient information about the views of the persons referred to in [clause 20(1)(c)](#DLM4927114).
 
-1974 No 66 [ss 37ZZD(3)](../1974/66-local-government-act-1974.md#DLM416788), [37ZZZD](../1974/66-local-government-act-1974.md#DLM417129)
+(4) A final proposal must comply with [clauses 14(2), (3), (4), and (5)(a)](#DLM4927107) and [16 to 19](#DLM4927110) as if references in those provisions to a draft proposal were references to a final proposal.
 
-<a id="DLM175124"></a>
+(5) A final proposal may specify a period for the purpose of [clause 4](#DLM4926394).
 
-#### 39 Decisions on proposals
+(6) Before deciding to issue a final proposal, the Commission must be satisfied that the final proposal is likely to have demonstrable community support in the district of each affected territorial authority.
 
-After the Commission has complied with [clause 37(1)](#DLM175122), and conducted any inquiries and consultations it considers appropriate under clause 37(4), it must—
+(7) For the purposes of subclause (6), [clause 8(2) and (3)(b)](#DLM4926399) apply in relation to a final proposal.
 
-- (a) prepare a draft reorganisation scheme based on the proposal or on some modification or variation of the proposal resulting from the consideration of submissions, consultations, or inquiries, and the consideration of matters under [clause 40](#DLM175125); or
-- (b) decide not to proceed with the proposal and give public notice accordingly.
+<a id="DLM4927116"></a>
 
-<a id="DLM175125"></a>
+#### 22 Notification of final proposal
 
-#### 40 Commission may consider wider issues
+(1) As soon as practicable after issuing a final proposal, the Commission must—
 
-(1) In considering a reorganisation proposal, the Commission may consider how that proposal affects the system of local government of any district or region affected by the reorganisation proposal.
+- (a) give public notice of the final proposal and, in the notice, specify where copies of the proposal may be inspected; and
+- (b) take any other action that it considers necessary to inform the persons, bodies, and groups who made submissions or provided views under [clause 20](#DLM4927114) of the final proposal.
 
-(2) In particular, the Commission may consider under subclause (1)—
+(2) The Commission must attach to a final proposal a full and detailed statement that—
 
-- (a) which system of local government in the district or region best meets the criteria set out in [subpart 2](#DLM174276):
-- (b) whether or not good local government would be promoted by the inclusion of any part of the district or region in the district or region of another local authority (whether by the constitution of a new district or region or by the alteration of boundaries):
-- (c) whether or not the system of representation in the district or region best meets the criteria in [clause 5](#DLM174279):
-- (d) whether or not good local government of the district or region would be best promoted by—
-  - (i) the system of communities (if any) and the responsibilities, duties, and powers of the community boards in the district or region; or
-  - (ii) an alternative system of communities; or
-  - (iii) a change in the responsibilities, duties, and powers of the community boards in the district or region:
-- (e) any other matters that the Commission considers appropriate.
+- (a) explains how the final proposal will promote the purpose of local government and facilitate economic performance, as described in [clause 12](#DLM4927103); and
+- (b) provides a balanced assessment of the final proposal, outlining the advantages and disadvantages of the proposal in respect of—
+  - (i) a proposed new or altered district or region; and
+  - (ii) any remaining area of a district or region affected by the proposal; and
+  - (iii) any changes to the responsibilities of each affected local authority.
 
-(3) The Commission may consider a reorganisation proposal together or in conjunction with any other reorganisation proposal or proposals.
+<a id="DLM4927117"></a>
 
-1974 No 66 [s 37ZZTB](../1974/66-local-government-act-1974.md#DLM416910)
+### Subpart 2 Polls
 
-<a id="DLM1909062"></a>
+<a id="DLM4927118"></a>
 
-##### Draft reorganisation schemes
+#### 23 Application of this subpart
 
-<a id="DLM175127"></a>
+This subpart applies to a final proposal that provides for any of the matters specified in [section 24(1)(a), (b), (c), and (f)](#DLM171833).
 
-#### 41 Draft reorganisation scheme
+<a id="DLM4927119"></a>
 
-(1) If the Commission has resolved to issue a draft reorganisation scheme, it must include in that scheme any of the matters appropriate to the scheme that are specified in [clause 59](#DLM175154).
+#### 24 Petition to require poll
 
-(2) In preparing a draft reorganisation scheme, the Commission may consult or make inquiries of any persons or organisations that it thinks fit.
+(1) If a final proposal has been issued under [clause 21(1)(a) or (b)](#DLM4927115), affected electors may demand a poll to determine whether or not the final proposal is to proceed and become a reorganisation scheme.
 
-1974 No 66 [s 37ZZV](../1974/66-local-government-act-1974.md#DLM416977)
+(2) A poll may be demanded under subclause (1) by a petition of 10% or more of affected electors enrolled in the district of a territorial authority.
 
-<a id="DLM175128"></a>
+(3) A petition must be in the prescribed form (if any).
 
-#### 42 Explanatory statement
+(4) The Commission must, in the public notice of a final proposal under [clause 22(1)(a)](#DLM4927116), advise electors of—
 
-(1) The Commission must attach to a draft reorganisation scheme an explanatory statement of the advantages and disadvantages of the proposal (as proposed to be given effect to in the draft reorganisation scheme).
+- (a) the opportunity to demand a poll under this clause; and
+- (b) the requirements relating to the submission of a petition under this clause; and
+- (c) the date by which a petition must be received by the Commission, being the close of the 60th working day after the first publication of the notice under [clause 22(1)(a)](#DLM4927116); and
+- (d) the affected area.
 
-(2) The explanatory statement must outline the advantages and disadvantages of the proposal in respect of—
+(5) Each person who signs a petition must state, against his or her signature, the person's name and address in sufficient detail to enable the person to be identified as an elector.
 
-- (a) a proposed new district; and
-- (b) any remaining area of a district affected by the proposal; and
-- (c) if appropriate, the responsibilities that would belong to the affected local authorities.
+(6) The chief executive officer of the Commission must send a copy of the petition to the electoral officer of each affected territorial authority, and the electoral officers must advise the Commission, within the time frame required by the Commission, of—
 
-1974 No 66 [s 37ZZW](../1974/66-local-government-act-1974.md#DLM416992)
+- (a) the number of affected electors enrolled as eligible to vote in the district of the territorial authority; and
+- (b) the number of those electors who have signed the petition; and
+- (c) whether the number of those electors who signed the petition constitute 10% or more of the affected electors enrolled in the district of the territorial authority.
 
-<a id="DLM175129"></a>
+(7) To avoid doubt, a petition may not be started before a final proposal is issued.
 
-#### 43 Notification of draft reorganisation scheme
+(8) For the purposes of this subpart, **petition** means 1 or more petitions submitted to the Commission that relate to the same final proposal.
 
-The Commission must, as soon as practicable after issuing a draft reorganisation scheme,—
+<a id="DLM4927121"></a>
 
-- (a) give public notice of the draft reorganisation scheme and, in that notice, invite submissions on the scheme and advise where copies of the scheme may be inspected; and
-- (b) take any other action that it considers necessary to ensure that the persons and organisations listed in [clause 37(1)(c)](#DLM175122) are informed of the scheme.
+#### 25 Poll to be held
 
-1974 No 66 [s 37ZZX](../1974/66-local-government-act-1974.md#DLM416998)
+(1) A poll of electors must be held in the affected area if the Commission is satisfied that the petition—
 
-<a id="DLM175130"></a>
+- (a) is made in accordance with [clause 24](#DLM4927119); and
+- (b) relates to the final proposal.
 
-#### 44 Submissions on draft reorganisation scheme
+(2) Except as otherwise provided in this Part, a poll under this clause must be held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and the provisions of that Act apply, with any necessary modifications, to the conduct of the poll.
 
-A person or body that is interested in a draft reorganisation scheme may, within 2 months after the first public notification of the draft reorganisation scheme or within a further time that the Commission may allow, make submissions to the Commission on that draft reorganisation scheme.
+(3) The Commission must ensure that 1 electoral officer is designated to conduct the poll and to declare the official result of the poll under [clause 27](#DLM4927123).
 
-1974 No 66 [s 37ZZY](../1974/66-local-government-act-1974.md#DLM417103)
+(4) The costs of the poll are to be apportioned among the affected local authorities on the basis of the number of affected electors on the electoral rolls of the affected local authorities.
 
-<a id="DLM175131"></a>
+<a id="DLM4927122"></a>
 
-#### 45 Consideration of submissions
+#### 26 Timing of poll
 
-(1) The Commission must consider each submission received and may hold hearings of submissions or meet with the persons making submissions or their representatives.
+(1) A poll required by [clause 25](#DLM4927121) must be held on a date determined by the Commission in accordance with this clause.
 
-(2) Nothing in this clause obliges the Commission to hold a hearing or to meet with a person.
+(2) In determining the date on which a poll is to be held, the Commission must consult the electoral officer required to conduct the poll.
 
-1974 No 66 [s 37ZZZ](../1974/66-local-government-act-1974.md#DLM417108)
+(3) The Commission must, as soon as practicable after complying with subclause (2), give written notice of the date determined under subclause (1) to the Secretary, to the chief executive of each affected local authority, and to the electoral officer required to conduct the poll.
 
-<a id="DLM175132"></a>
+(4) The electoral officer who receives written notification under subclause (3) must, within 7 days after receiving the notification, give public notice of—
 
-#### 46 Reorganisation scheme
+- (a) the poll; and
+- (b) the place or places at which the final proposal and the explanatory statement may be inspected.
 
-(1) After all the submissions on a draft reorganisation scheme have been considered and any further inquiries or consultations considered by the Commission to be necessary or desirable have been made or carried out, or if no submissions on a draft reorganisation scheme have been received, the Commission may, subject to subclause (2),—
+(5) The date determined under subclause (1) for the conduct of the poll must,—
 
-- (a) approve the scheme—
-  - (i) in the form in which it was publicly notified; or
-  - (ii) with the modifications that the Commission thinks fit, being modifications that result from the submissions made on the draft reorganisation scheme or from any inquiries or consultations made or carried out in relation to that scheme; or
-- (b) decline to proceed with the scheme.
+- (a) if written notice under subclause (3) is to be given on or after 28 September and before 21 November in any year, be a day not earlier than 10 February and not later than 17 February in the following year; and
+- (b) if written notice under subclause (3) is to be given on or after 21 November and before 16 December in any year, be a day not earlier than 7 March and not later than 14 March in the following year; and
+- (c) if written notice under subclause (3) is to be given on or after 16 December in any year and before 13 January in the following year, be a day not earlier than 4 April and not later than 11 April in that following year; and
+- (d) in any other case, be a day not later than 82 days after the day on which written notice under subclause (3) is given to the electoral officer.
 
-(2) The Commission must not approve a draft reorganisation scheme that does not comply with the criteria specified in [clauses 3 to 7](#DLM174277).
+<a id="DLM4927123"></a>
 
-(3) If the Commission approves a draft reorganisation scheme,—
+#### 27 Official result of poll
 
-- (a) it becomes a reorganisation scheme; and
-- (b) the Commission must give public notice of the reorganisation scheme.
+The electoral officer must,—
 
-1974 No 66 [ss 37ZZZA](../1974/66-local-government-act-1974.md#DLM417113), [37ZZZC](../1974/66-local-government-act-1974.md#DLM417124)
+- (a) when declaring the official result of the poll under [section 86](../2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001, include a statement of—
+  - (i) the total number of electors on the roll or rolls compiled for the purpose of the poll; and
+  - (ii) the total number of valid votes cast:
+- (b) as soon as practicable after declaring the result, notify the Secretary, the chief executive of each affected local authority, and the Commission of the result.
 
-<a id="DLM175133"></a>
+<a id="DLM4927124"></a>
 
-#### 47 Confirmation or substitution of explanatory statement
+#### 28 Fate of proposal after poll
 
-If a draft reorganisation scheme becomes a reorganisation scheme, the Commission must either—
+(1) If more than 50% of the valid votes cast in the poll are for a final proposal then [clause 41](#DLM4927148) applies.
 
-- (a) confirm the explanatory statement issued with the draft reorganisation scheme; or
-- (b) prepare and publish a new explanatory statement that complies with [clause 42](#DLM175128).
+(2) In every other case, the final proposal must not proceed.
 
-1974 No 66 [s 37ZZB](../1974/66-local-government-act-1974.md#DLM416777)
+<a id="DLM4927125"></a>
 
-<a id="DLM175134"></a>
+### Subpart 3 Advertising
 
-#### 48 Commission may abandon draft reorganisation scheme
+<a id="DLM4927126"></a>
 
-At any time before approving a draft reorganisation scheme, the Commission may, on the basis of its consideration of the matters listed in [clauses 3 to 7](#DLM174277), abandon a draft reorganisation scheme.
+#### 29 Interpretation
 
-1974 No 66 [s 37ZZDA](../1974/66-local-government-act-1974.md#DLM416772)
+In this subpart, unless the context otherwise requires,—
 
-<a id="DLM1909063"></a>
+**advertising** means advertising in any medium
 
-##### Polls
+**publish**, in relation to advertising,—
 
-<a id="DLM175136"></a>
+- (a) means to bring to the notice of a person in any manner, including (but not limited to)—
+  - (i) displaying in any medium:
+  - (ii) distributing by any means:
+  - (iii) delivering to an address:
+  - (iv) leaving at a place:
+  - (v) sending by post or otherwise:
+  - (vi) printing in a newspaper or other periodical:
+  - (vii) broadcasting by any means:
+  - (viii) disseminating by means of the Internet or any other electronic medium:
+  - (ix) storing electronically in a way that is accessible to the public:
+  - (x) incorporating in a device for use with a computer:
+  - (xi) inserting in a film or video; but
+- (b) excludes addressing 1 or more persons face to face
 
-#### 49 Polls must be held
+**specified period** means,—
 
-(1) If a draft reorganisation scheme has been approved under [clause 46](#DLM175132), a poll of electors on the proposal that the reorganisation scheme proceed must be held in each district or region that is directly affected by the scheme.
+- (a) if a poll is required to be held under [clause 25](#DLM4927121), the period commencing on the day after the date on which public notice of the final proposal is first given and ending with the close of the day on which the poll is held:
+- (b) if a poll is not required to be held under [clause 25](#DLM4927121), the period commencing on the day after the date on which public notice of the final proposal is given and ending with the close of the day specified by the Commission for the purposes of [clause 24(4)(c)](#DLM4927119).
 
-(2) Despite subclause (1), no poll of electors must be held on a reorganisation scheme that deals solely with 1 or more of the matters listed in [clause 40(2)(b), (c), or (d)](#DLM175125).
+<a id="DLM4927133"></a>
 
-(3) Except as otherwise provided in this Part, a poll under this clause must be held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and the provisions of that Act apply, with any necessary modifications, to the conduct of the poll.
+#### 30 Advertising in relation to polls
 
-(4) For the purposes of subclause (1), a district or region is directly affected by a reorganisation scheme if—
+(1) A local authority affected by a final proposal may not, at any time in a specified period, do anything (including publishing any advertising) that—
 
-- (a) the scheme provides for the abolition of that district or region; or
-- (b) the scheme provides for the union of the whole of that district or region with all or part of another or other districts or regions; or
-- (c) the scheme provides for the constitution of a new local authority whose district or region will include the whole of that district or region; or
-- (d) the scheme provides for the constitution of a new local authority whose district or region will include part of that district or region; or
-- (e) the scheme provides for the exclusion of an area from that district or region.
+- (a) involves the expenditure of the authority's money or use of the authority's resources; and
+- (b) promotes or opposes the implementation of the final proposal or a provision of the final proposal.
 
-1974 No 66 [s 37ZZZE](../1974/66-local-government-act-1974.md#DLM417139)
+(2) This clause does not apply to—
 
-<a id="DLM175137"></a>
-
-#### 50 Timing of poll
-
-(1) A poll required by [clause 49](#DLM175136) on a proposal that a reorganisation scheme proceed must be held on a date determined by the Commission in accordance with this clause.
-
-(2) In determining the date on which a poll is to be held, the Commission must consult with each electoral officer required to conduct the poll on the reorganisation scheme.
-
-(3) The Commission must give written notice in accordance with subclause (4) of the date determined under subclause (1) to the Secretary and to the chief executive and to the electoral officer of each territorial authority in whose district the poll is to be held.
-
-(4) Written notification under subclause (3) must be given,—
-
-- (a) if public notification of the reorganisation scheme under [clause 46(3)](#DLM175132) occurs after 24 November in any year and before 10 February in the following year, not later than 10 March in that following year; and
-- (b) in any other case, within 1 month after the public notification of the reorganisation scheme.
-
-(5) Each electoral officer who receives written notification under subclause (4) must, within 7 days after receipt of that notification, give public notice of the poll and of the place or places at which the reorganisation scheme and the explanatory statement may be inspected.
-
-(6) The date determined under subclause (1) for the conduct of the poll must,—
-
-- (a) if written notice under subclause (3) is given on or after 5 October and before 19 November in any year, be a day not earlier than 14 February and not later than 21 February in the following year; and
-- (b) if written notice under subclause (3) is given on or after 19 November in any year and before 8 January in the following year, be a day not earlier than 17 March and not later than 24 March in that following year; and
-- (c) in any other case, be a day not later than 82 days after the day on which written notice under subclause (3) is given to the electoral officer.
-
-1974 No 66 [s 37ZZZF](../1974/66-local-government-act-1974.md#DLM417146)
-
-<a id="DLM175138"></a>
-
-#### 51 Official result of poll
-
-In addition to complying with [section 86](../2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001, the electoral officer must,—
-
-- (a) when declaring the official result of the poll, state the total number of electors on the roll or rolls compiled for the purpose of the poll; and
-- (b) as soon as practicable after declaring the result, notify the Secretary and the Commission of that result.
-
-1974 No 66 [s 37ZZZG](../1974/66-local-government-act-1974.md#DLM417152)
-
-<a id="DLM175139"></a>
-
-#### 52 Fate of proposal after poll
-
-(1) If more than 50% of the valid votes cast in each poll are for a reorganisation scheme, that scheme must be given effect.
-
-(2) In every other case, the reorganisation scheme must not proceed.
-
-(3) Whether or not effect is to be given to a reorganisation scheme, the Commission must give notice of the result of the poll to—
-
-- (a) the local authorities concerned; and
-- (b) the public by public notice.
-
-1974 No 66 [s 37ZZZH](../1974/66-local-government-act-1974.md#DLM417158)
-
-<a id="DLM175140"></a>
-
-#### 53 Regulations
-
-The Governor-General may, by Order in Council, make regulations under [section 259](#DLM174083) that prescribe the forms to be used in polls under this subpart.
-
-1974 No 66 [s 37ZZZI](../1974/66-local-government-act-1974.md#DLM417168)
-
-<a id="DLM1909064"></a>
-
-##### Expenditure limits
-
-<a id="DLM175142"></a>
-
-#### 54 Interpretation
-
-(1) In [clauses 55 to 58](#DLM175148), unless the context otherwise requires,—
-
-**advertising** includes—
-
-- (a) advertising or publications of any kind or statements in any publication; or
-- (b) paid announcements on radio or television broadcasting; or
-- (c) publishing, issuing, distributing, or displaying any poster, pamphlet, or letter
-
-**poll period**, in relation to a poll under [clause 49](#DLM175136), means the period commencing on the day after the date on which public notice of the reorganisation scheme is first given and ending with the close of the day on which the poll is held.
-
-(2) For the purposes of [clause 55](#DLM175148), a reference to **population**, in relation to a district or a region, is a reference to—
-
-- (a) the greater of—
-  - (i) the population of the district or the region as shown by the last census of population for which results have been published:
-  - (ii) the population of the district or the region as assessed by the Government Statistician on a date subsequent to the date of that census; or
-- (b) if the district or the region was not constituted on the date of the last census of population for which results have been published or has had its boundaries altered by the inclusion of additional land since the date of that census, the population of the district or of the region as assessed by the Government Statistician as at the date of its constitution or the date of the boundary alteration.
-
-1974 No 66 [ss 37ZZZIA](../1974/66-local-government-act-1974.md#DLM417174), [37ZZZIB](../1974/66-local-government-act-1974.md#DLM417180)
-
-<a id="DLM175148"></a>
-
-#### 55 Advertising in relation to polls
-
-(1) A local authority affected by a reorganisation scheme may not, at any time in a poll period, publish, broadcast, issue, distribute, or display, or cause to be published, broadcast, issued, distributed, or displayed, other than in accordance with this clause, any advertising that promotes or opposes the implementation of the reorganisation scheme or a provision of that scheme.
-
-(2) Each local authority affected by a reorganisation scheme must, in the period of 20 working days beginning with the first working day after the date on which public notice of the reorganisation scheme is first given, determine, by resolution, the amount of money it proposes to spend on advertising that—
-
-- (a) promotes or opposes the implementation of that scheme or of any provision of that scheme; and
-- (b) is to be published, broadcast, issued, distributed, or displayed in the poll period.
-
-(3) The amount determined under subclause (2) by a territorial authority affected by a reorganisation scheme and the amount that that territorial authority may spend on advertising to which the determination relates must not exceed,—
-
-- (a) if the population of the district of the territorial authority does not exceed 50 000, the sum of $10,000:
-- (b) if the population of the district of the territorial authority exceeds 50 000 but does not exceed 150 000, the sum of $20,000:
-- (c) if the population of the district of the territorial authority exceeds 150 000, the sum of $30,000.
-
-(4) The amount determined under subclause (2) by a regional council affected by a reorganisation scheme and the amount that that regional council may spend on advertising to which the determination relates must not exceed,—
-
-- (a) if the population of its region does not exceed 100 000, the sum of $20,000:
-- (b) if the population of its region exceeds 100 000 but does not exceed 200 000, the sum of $40,000:
-- (c) if the population of its region exceeds 200 000 but does not exceed 500 000, the sum of $50,000:
-- (d) if the population of its region exceeds 500 000, the sum of $60,000.
-
-(5) The sums referred to in subclauses (3) and (4) are inclusive of goods and services tax.
-
-(6) Nothing in this clause applies to—
-
-- (a) the cost of any investigations or research undertaken by, or on behalf of, the local authority that relate to the reorganisation proposal or its effects; or
+- (a) any investigations or research undertaken by, or on behalf of, the local authority that relate to the final proposal or its effects; or
 - (b) the making of submissions or other representations to the Commission by the local authority; or
-- (c) the cost of the labour of any person employed by a local authority; or
-- (d) the publication of any news or comment relating to the reorganisation proposal or the poll in a newspaper or other periodical or in a radio or television broadcast by any person other than the local authority; or
-- (e) any costs that would have been incurred by the local authority whether or not the reorganisation scheme had been proposed.
+- (c) the publication of any news or comment relating to the final proposal or the poll in any medium by any person other than the local authority; or
+- (d) anything done to comply with the requirements of [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987.
 
-1974 No 66 [s 37ZZZIC](../1974/66-local-government-act-1974.md#DLM417186)
+<a id="DLM4927134"></a>
 
-<a id="DLM175149"></a>
+#### 31 Provision of referential information
 
-#### 56 Provision of funding to proposer
+(1) [Clause 30](#DLM4927133) does not preclude a local authority affected by a final proposal from publishing material that—
 
-(1) A local authority affected by a reorganisation scheme must meet, up to the amount specified in subclause (2), the costs incurred by the representative determined under [clause 36](#DLM175120) in publishing, broadcasting, issuing, distributing, or displaying, in a poll period, advertising that promotes or opposes the implementation of the reorganisation scheme or a provision of that scheme.
+- (a) does not expressly or impliedly promote or oppose the final proposal; but
+- (b) contains factual or referential material presented—
+  - (i) in a balanced way; and
+  - (ii) to assist electors considering promoting or signing a petition for the purposes of [subpart 2](#DLM4927149) or voting in a poll to make a better-informed decision.
 
-(2) The maximum amount of the costs that may be met under subclause (1) is an amount equal to the amount determined under [clause 55(2)](#DLM175148) by the local authority.
+(2) A local authority may (but does not have to) seek a ruling from the Commission that material proposed to be published by the local authority under subclause (1) complies with that subsection.
 
-(3) Costs met by a local authority under subclause (1) must, as requested by the representative determined under [clause 36](#DLM175120), be met either directly or by way of reimbursement.
+(3) If the Commission provides a ruling that the material complies with subclause (1), then publication of the material by the local authority is to be treated as published in accordance with subclause (1).
 
-(4) This clause does not apply to a reorganisation scheme that is based on a reorganisation proposal initiated by a local authority or by the Minister.
+<a id="DLM4927135"></a>
 
-1974 No 66 [s 37ZZZID](../1974/66-local-government-act-1974.md#DLM417192)
+#### 32 Authorisation of advertising
 
-<a id="DLM175150"></a>
+(1) A person may not publish advertising that promotes or opposes the implementation of the final proposal or a provision of the final proposal unless the advertising contains a statement setting out the name and address of the person who initiated or instigated the publication of the advertising.
 
-#### 57 Returns of expenditure
+(2) In subclause (1), **address** means,—
 
-(1) If a poll under [clause 49](#DLM175136) is held in the district or region of a local authority, the chief executive of that local authority must, within 1 month after the date of that poll, make a return to the Auditor-General that specifies—
+- (a) in relation to an individual,—
+  - (i) the full street address of the place where the individual usually lives; or
+  - (ii) the full street address of any other place where the individual can usually be contacted between the hours of 9 am and 5 pm on any working day:
+- (b) in relation to a body corporate or unincorporated,—
+  - (i) the full street address of the body's principal place of business; or
+  - (ii) the full street address of the body's head office.
 
-- (a) all advertising that—
-  - (i) promoted or opposed the implementation of the reorganisation scheme or a provision of that scheme; and
-  - (ii) was published, broadcast, issued, distributed, or displayed by the local authority in the poll period or that was caused by the local authority to be published, broadcast, issued, distributed, or displayed in the poll period; and
-- (b) the cost of the advertising specified under paragraph (a).
+<a id="DLM4927137"></a>
 
-(2) The Auditor-General must audit the return made under subsection (1).
+## Part 3 Transition bodies
 
-(3) If the amount spent by a local authority on advertising to which a resolution made under [clause 55(2)](#DLM175148) relates is in excess of the amount specified in that resolution, the entire amount so spent is to be regarded as a loss that has been incurred by that local authority, and the provisions of [sections 44 to 46](#DLM171862) apply accordingly.
+<a id="DLM4927138"></a>
 
-1974 No 66 [s 37ZZZIE](../1974/66-local-government-act-1974.md#DLM417198)
+#### 33 Application
 
-<details><summary>Amendment history</summary>
+This subpart applies to a final proposal that is issued under [clause 21](#DLM4927115) and notified under [clause 22](#DLM4927116) and in relation to which—
 
-- Schedule 3 clause 57(3): amended, on 7 July 2004, by [section 24](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303929) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- (a) a poll, under [clause 25](#DLM4927121),—
+  - (i) has not been held because—
+    - (A) the reorganisation proposal does not include any of the matters specified in [section 24(1)(a), (b), (c), or (f)](#DLM4927119); or
+    - (B) the requirements for a petition under [clause 24](#DLM4927119) have not been met; or
+  - (ii) has been held and more than 50% of the valid votes cast in the poll are for the final proposal; and
+- (b) an Order in Council giving effect to the final proposal is to be made under [section 25(1)](#DLM171834).
 
-</details>
+<a id="DLM4927139"></a>
 
-<a id="DLM175152"></a>
+#### 34 Establishment and purpose of transition body
 
-#### 58 Authorisation of advertising
+(1) This clause applies to a transition body established by an Order in Council giving effect to a final proposal under [section 25(1)](#DLM171834).
 
-(1) A person may not publish, broadcast, issue, distribute, or display advertising that promotes or opposes the implementation of the reorganisation scheme or a provision of that scheme unless that advertising contains a statement setting out the name of the person for whom, or at whose direction, that advertising is published, broadcast, issued, distributed, or displayed and the address of that person's place of residence or business.
+(2) The purpose of a transition body is to—
 
-(2) To avoid doubt, for the purposes of this clause, **person** includes a local authority affected by the reorganisation scheme or a representative determined under [clause 36](#DLM175120).
+- (a) work with the Commission on, and facilitate local input into, the development of the reorganisation scheme to complete the final proposal; and
+- (b) provide advice to the Commission and affected local authorities, as appropriate, on practical matters relating to the reorganisation scheme; and
+- (c) do anything else requested by the Commission in relation to the development and implementation of the reorganisation scheme.
 
-1974 No 66 [s 37ZZZIF](../1974/66-local-government-act-1974.md#DLM417205)
+(3) The transition body is established and continues in existence during the following periods:
 
-<a id="DLM175153"></a>
+- (a) between the day on which a final reorganisation proposal is given effect to by Order in Council under [section 25(1)](#DLM171834) and the day on which the reorganisation scheme is given effect to by Order in Council under section 25(4) (**phase 1**); and
+- (b) between the day on which the reorganisation scheme is given effect to and the implementation date (**phase 2**).
 
-### Part 2 Content of reorganisation schemes
+(4) To avoid doubt, different arrangements for the roles, functions, membership, and accountability of the transition body may apply during phase 1 and phase 2.
 
-<a id="DLM175154"></a>
+<a id="DLM4927140"></a>
 
-#### 59 Provisions for inclusion in reorganisation schemes
+#### 35 Composition and membership of transition body
 
-(1) In preparing a reorganisation scheme, a joint committee of the affected local authorities or the appointed local authority or the Commission—
+(1) A transition body—
 
-- (a) must include the provisions that are necessary to give effect to the scheme and, in particular, must—
-  - (i) include those provisions specified in [clause 66](#DLM175168) that are considered necessary or desirable as a consequence of the scheme; and
-  - (ii) include any provisions that are considered necessary for the purposes of a proposed new district or any other affected district, or for the discharge of the responsibilities of the local authority of any such district, or for any other matter rendered necessary or desirable through the carrying into effect of the provisions; and
-- (b) may provide that the provisions of [clause 67](#DLM175171)—
-  - (i) are amended in their application to the scheme; or
+- (a) must include an implementation team; and
+- (b) may include a transition board.
+
+(2) In developing a draft proposal, the Commission must determine whether or not a transition board is required by the type and scale of the changes proposed to be made by the reorganisation.
+
+(3) However, a transition body must include a transition board if the final proposal involves—
+
+- (a) the establishment of 1 or more new local authorities; or
+- (b) a significant change to 1 or more of the affected local authorities.
+
+(4) A transition body must be broadly representative of the affected area.
+
+(5) Members of the transition body must be appointed by the Commission, which may seek advice or nominations from the affected local authorities.
+
+(6) The Commission must appoint, on such terms and conditions as it thinks fit, a person to be the manager of the implementation team.
+
+(7) If a transition body includes a transition board,—
+
+- (a) the majority of the members of the transition board must be elected members of the affected local authorities; and
+- (b) persons who are not elected members of affected local authorities may be appointed as non-voting members of the transition board to provide particular expertise that elected members do not have or are unlikely to have.
+
+<a id="DLM4927141"></a>
+
+#### 36 Roles and functions of transition body
+
+(1) A transition body is responsible for—
+
+- (a) undertaking the roles and responsibilities specified in an Order in Council under [section 25(1)](#DLM171834); and
+- (b) preparing and implementing a change management plan to guide the transition to the new arrangements specified in a reorganisation scheme; and
+- (c) carrying out any other actions that the Commission considers are necessary or desirable for the transition to the new arrangements.
+
+(2) During phase 1, the role of a transition board may include 1 or more of the following functions:
+
+- (a) making recommendations to the Commission on matters of policy:
+- (b) providing advice to the Commission:
+- (c) exercising any powers and responsibilities delegated by the Commission to it.
+
+(3) If the appointment of an interim chief executive is provided for in the Order in Council under [section 25(1)](#DLM171834), the transition board must make that appointment.
+
+(4) The role of an implementation team may include 1 or more of the following functions:
+
+- (a) giving effect to decisions made by—
+  - (i) the transition board; and
+  - (ii) the Commission; and
+  - (iii) affected local authorities:
+- (b) providing advice on technical and operational matters to—
+  - (i) the transition board; and
+  - (ii) the Commission; and
+  - (iii) affected local authorities:
+- (c) providing support to the interim chief executive, if an interim chief executive is appointed.
+
+<a id="DLM4927142"></a>
+
+#### 37 Accountability arrangements for transition body
+
+(1) During phase 1, the transition body is responsible to the Commission for the performance of its role, responsibilities, and functions under [clause 36](#DLM4927141).
+
+(2) During phase 2,—
+
+- (a) if a transition body includes a transition board,—
+  - (i) members of the transition board are to represent the interests of the communities within the affected area; and
+  - (ii) the manager of the implementation team is responsible to the transition board; and
+- (b) if a transition body does not include a transition board, the manager of the implementation team is responsible to the chief executive of each of the affected local authorities.
+
+<a id="DLM4927143"></a>
+
+#### 38 Appointment of interim chief executive
+
+(1) If an Order in Council under [section 25(1)](#DLM171834) provides for the appointment of an interim chief executive for a local authority, the transition board must, as soon as practicable, appoint a chief executive for the local authority.
+
+(2) The term of an interim chief executive's appointment must end—
+
+- (a) not earlier than 2 years after the effective date of the appointment; and
+- (b) not later than 3 years after the implementation date specified in the Order in Council.
+
+(3) In making an appointment under subclause (1), the transition board must have regard to—
+
+- (a) the matters that a local authority must consider in relation to appointing an interim chief executive under [clause 33](#DLM176016) of Schedule 7; and
+- (b) the skills and experience required of a chief executive in order to—
+  - (i) prepare for the establishment of the local authority on the implementation date; and
+  - (ii) exercise, to the extent authorised by Order in Council, the powers set out in [clause 39](#DLM4927144); and
+  - (iii) provide effective leadership of the staff and management of the systems and resources of the local authority in the early years of its existence.
+
+<a id="DLM4927144"></a>
+
+#### 39 Interim chief executive may appoint staff, enter into contracts, and call first meeting of local authority
+
+(1) A chief executive appointed under [clause 38](#DLM4927143) may, if authorised by the Order in Council,—
+
+- (a) employ, on behalf of the local authority, staff for the local authority with a start date before the implementation date; and
+- (b) employ, on behalf of the local authority, staff for the local authority with a start date on or after the implementation date; and
+- (c) on behalf of the local authority, enter into contracts, leases, and other agreements to enable the local authority to operate efficiently and effectively on and from the implementation date; and
+- (d) exercise the duties of a chief executive under [clause 21](#DLM175679) of Schedule 7 to call, before the implementation date, the first meeting of the local authority to be held on or after that date.
+
+(2) The chief executive must exercise the powers in subclause (1) in accordance with the change management plan developed under [clause 36(1)(b)](#DLM4927141) and any other protocols or processes developed by the Commission.
+
+(3) For the purposes of this clause, the chief executive must exercise the powers and perform the functions described in this clause as if the local authority were established, and—
+
+- (a) any appointment under subclause (1)(a) and (b) made by him or her before the implementation date is—
+  - (i) deemed to be made with the express authority of the local authority; and
+  - (ii) valid and enforceable; and
+- (b) any contract, lease, or other agreement entered into under subclause (1)(c) by him or her before the implementation date is—
+  - (i) deemed to be entered into with the express authority of the local authority; and
+  - (ii) valid and enforceable.
+
+(4) Despite subclause (3), all costs and other obligations associated with any appointment, contract, lease, or other agreement made by the chief executive under subclause (1) and incurred before the implementation date must be apportioned between the affected local authorities in accordance with the determination of the Commission under [clause 40](#DLM4927145).
+
+<a id="DLM4927145"></a>
+
+#### 40 Apportionment of transition costs
+
+(1) The Commission must, as soon as practicable after an Order in Council is made under [section 25(1)](#DLM171834), determine how the costs associated with the transition will be apportioned between the affected local authorities.
+
+(2) Before making a determination under subclause (1), the Commission must consult every affected local authority.
+
+(3) This clause applies to—
+
+- (a) the costs associated with—
+  - (i) the operation of the transition body or transition bodies; and
+  - (ii) the appointment and employment of the interim chief executive; and
+- (b) the costs referred to in [clause 39(4)](#DLM4927144).
+
+<a id="DLM4927146"></a>
+
+## Part 4 Reorganisation schemes
+
+<a id="DLM4927147"></a>
+
+### Subpart 1 Preparation of reorganisation schemes
+
+<a id="DLM4927148"></a>
+
+#### 41 Preparation of reorganisation scheme
+
+(1) This clause applies in relation to a final proposal that is given effect to by an Order in Council under [section 25(1)](#DLM171834).
+
+(2) The Commission must prepare and issue a reorganisation scheme that—
+
+- (a) completes the final proposal; and
+- (b) is consistent with the final proposal, this Act, and any other enactment; and
+- (c) promotes good local government in a way that meets the needs and preferences of affected communities.
+
+(3) In preparing a reorganisation scheme, the Commission—
+
+- (a) must consult the Secretary; and
+- (b) may consult or make inquiries of any other persons, bodies, or groups that it thinks fit.
+
+(4) The Commission may delegate, wholly or in part, to a transition body the responsibility for preparing a reorganisation scheme, but the Commission retains responsibility for ensuring, before the Commission issues it, that the reorganisation scheme complies with subclause (2)(a) to (c).
+
+<a id="DLM4927149"></a>
+
+### Subpart 2 Contents of and provisions that apply to reorganisation schemes
+
+<a id="DLM4927150"></a>
+
+#### 42 Provisions for inclusion in reorganisation schemes
+
+(1) In preparing a reorganisation scheme, the Commission—
+
+- (a) must set out again the matters specified in [clause 14(2) and (3)](#DLM4927107); and
+- (b) must include the provisions that are necessary to give effect to the scheme and, in particular, must include—
+  - (i) the provisions specified in [clause 43](#DLM4927151) that are considered necessary or desirable as a consequence of the scheme; and
+  - (ii) any provisions considered necessary for—
+    - (A) the purposes of the district or region of an affected local authority; or
+    - (B) the discharge of the responsibilities of an affected local authority; or
+    - (C) any other matter that is necessary or desirable to give effect to the provisions; and
+- (c) may provide that 1 or more of the provisions of [clauses 45](#DLM4927155) and [46](#DLM4927156)—
+  - (i) apply to the scheme with modifications; or
   - (ii) do not apply; and
-- (c) may provide for the application, with the modifications that may be necessary or desirable, of any provisions of any Act for the time being in force that are considered appropriate to the particular matter; and
-- (d) may include, in respect of a scheme providing for the constitution of a new district or region, provision for the establishment of committees to assist in the transition to the new local authority; and
-- (e) may incorporate any other matters that it considers necessary or appropriate to give effect to the proposal; and
-- (f) notwithstanding the provisions of [section 19V](../2001/35-local-electoral-act-2001.md#DLM93454) of the Local Electoral Act 2001, may provide that, for a period of not more than 3 years,—
-  - (i) the boundaries of a ward or constituency of a district or region constituted by the scheme must be the same as the boundaries of any region or district abolished by the scheme; or
-  - (ii) the membership of any ward or constituency to which subparagraph (i) applies need not comply with [section 19V](../2001/35-local-electoral-act-2001.md#DLM93905) of the Local Electoral Act 2001.
+- (d) may provide for the application, with the modifications that may be necessary or desirable, of any provisions of any Act for the time being in force that are considered appropriate to the particular matter; and
+- (e) may make provision for any arrangements the Commission considers necessary or desirable for the purposes of the reorganisation; and
+- (f) may incorporate any other matters that it considers necessary or appropriate to give effect to the proposal.
 
-(2) In preparing a reorganisation scheme, the Commission may also provide for the constitution of any community under [Schedule 6](#DLM175632).
+(2) If the Commission has, under [clause 14(4)](#DLM4927107), deferred including representation arrangements or community board arrangements, or both, in a proposal, the Commission must include the representation arrangements or community board arrangements, or both, in the reorganisation scheme.
 
-1974 No 66 [s 37ZZV(2), (3), (4)](../1974/66-local-government-act-1974.md#DLM416977)
+<a id="DLM4927151"></a>
 
-<details><summary>Amendment history</summary>
-
-- Schedule 3 clause 59(2): substituted, on 28 June 2006, by [section 27(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373964) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-
-</details>
-
-<a id="DLM175156"></a>
-
-### Part 3 Implementation of reorganisation schemes
-
-<a id="DLM175157"></a>
-
-#### 60 Effect of Orders in Council giving effect to reorganisation schemes
-
-(1) An Order in Council giving effect to a reorganisation scheme does not affect—
-
-- (a) any separate rate or special rate, and every such rate continues to be charged on the whole of the area of land on which it was charged before the making of the order and does not, for that reason, become a charge on any additional area; and
-- (b) the area within which, and the purposes for which, any unexpended loan money may be expended.
-
-(2) An Order in Council giving effect to a reorganisation scheme is not invalid on the ground that it is inconsistent with the provisions of the scheme if the inconsistency relates solely to matters of a verbal or formal nature or the correction of clerical or typographical errors.
-
-1974 No 66 [s 37ZZZM](../1974/66-local-government-act-1974.md#DLM417237)
-
-<a id="DLM175158"></a>
-
-#### 61 Power to amend basis of certain rates
-
-(1) Despite [clause 60](#DLM175157), a local authority constituted by an Order in Council giving effect to a reorganisation scheme may, with the approval of the Commission, make and levy a rate for the purpose of meeting the annual charges for a special loan (within the meaning of the Local Authorities Loans Act 1956) raised by any of the former authorities.
-
-(2) A rate made and levied under subclause (1) may be made and levied only over the area of the district of the local authority (being an area different from that over which the loan is secured) that the Commission agrees is benefiting or will benefit from the undertaking or amenity for which the special loan was raised.
-
-(3) Nothing in this clause authorises any alteration to the area over which any special loan is secured.
-
-1974 No 66 [s 37ZZZN](../1974/66-local-government-act-1974.md#DLM417242)
-
-<a id="DLM1909065"></a>
-
-##### Miscellaneous
-
-<a id="DLM175160"></a>
-
-#### 62 No compensation payable if responsibility transferred
-
-Unless [clause 63](#DLM175161) or [clause 69](#DLM175174) applies, if provision is made in a reorganisation scheme for a responsibility to be transferred to, or assumed by, a local authority, provision may not be made for the payment of compensation to the local authority from which that responsibility is transferred or assumed.
-
-1974 No 66 [s 37ZZZP](../1974/66-local-government-act-1974.md#DLM417255)
-
-<a id="DLM175161"></a>
-
-#### 63 Payment if undertaking transfer
-
-(1) If a reorganisation scheme provides for the transfer of a trading undertaking from a local authority (the **transferor**) to any other local authority (the **transferee**), the transferor may request the Commission to determine whether or not any payment for the transfer of that trading undertaking should be made by the transferee to the transferor, and if so the amount of the payment.
-
-(2) The Commission may, in considering a request under subclause (1), require the local authorities to each appoint an independent person as an assessor to report to the Commission on whether any payment should be made.
-
-(3) The costs incurred by assessors must be met jointly by the local authorities appointing the assessors.
-
-(4) In making a determination under this clause, the Commission may attach the conditions that it considers desirable.
-
-<a id="DLM175164"></a>
-
-#### 64 Certain matters not affected by transfer of responsibilities, duties, or powers
-
-Nothing effected or authorised by an Order in Council giving effect to a reorganisation scheme—
-
-- (a) is to be regarded as placing a local authority or other person in breach of contract or confidence or as otherwise making the local authority or other person guilty of a civil wrong; or
-- (b) is to be regarded as giving rise to a right for a person to terminate or cancel any contract or arrangement, or to accelerate the performance of an obligation; or
-- (c) is to be regarded as placing a local authority or other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of property or the disclosure of information; or
-- (d) releases a surety wholly or in part from an obligation; or
-- (e) invalidates or discharges a contract or security.
-
-1974 No 66 [s 37ZZZQ](../1974/66-local-government-act-1974.md#DLM417260)
-
-<a id="DLM175165"></a>
-
-#### 65 Registers
-
-(1) A Registrar of Deeds or District Land Registrar, or other person charged with the keeping of books or registers, is not obliged solely by reason of an Order in Council giving effect to a reorganisation scheme to change the name of the transferor to that of the transferee in those books or registers or other documents.
-
-(2) The presentation to a Registrar or other person of an instrument, whether or not comprising an instrument of transfer by the transferee, is, in the absence of proof to the contrary, sufficient evidence that the property is vested in the transferee if it—
-
-- (a) is executed, or purports to be executed, by the transferee; and
-- (b) is related to property held by the transferor; and
-- (c) contains a recital that the property has become vested in the transferee by virtue of an Order in Council giving effect to a reorganisation scheme under this Act or the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
-
-(3) Except as provided in this clause, nothing in this Act derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
-1974 No 66 [s 37ZZZR](../1974/66-local-government-act-1974.md#DLM417265)
-
-<a id="DLM175166"></a>
-
-### Part 4 Provisions for giving effect to reorganisation schemes
-
-<a id="DLM1909066"></a>
-
-##### Provisions to be included in reorganisation scheme if necessary or desirable
-
-<a id="DLM175168"></a>
-
-#### 66 Provisions to be included if necessary or desirable
+#### 43 Provisions to be included if necessary or desirable
 
 If considered necessary or desirable, the following provisions may be included in a reorganisation scheme:
 
-- (a) provisions determining the nature or constitution of a new local authority:
-- (b) provisions necessary for the first or any election or appointment of members of a local authority affected by the scheme:
-- (c) provisions dealing with the division of a district or region into wards or constituencies:
-- (d) provisions that are necessary for the effective transition and future carrying out of responsibilities that are to be transferred from one local authority to another local authority:
-- (e) provisions dealing with the administration of an existing, proposed, or operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (f) if a local authority is constituted or a responsibility is assumed by, or transferred to, a local authority, provisions for—
-  - (i) the committee structure of that local authority:
-  - (ii) the membership and responsibilities of a committee of that local authority for a period not exceeding 3 years:
-- (g) provisions dealing with the apportionment or disposition of the assets and liabilities of all or any of the local authorities affected by the scheme, which provisions may include the date on which any of the apportionment or disposition takes place or may be treated as having taken place:
-- (h) if a new district or region is constituted,—
-  - (i) provisions for the discharge of the responsibilities of the local authority pending the first election of members of the local authority; and
-  - (ii) provisions dealing with the convening of the first meeting of the local authority if the boundaries of an existing district or region are altered by the inclusion in that district or region of the whole part of another district or region (the **enlarged district or region**):
-- (i) provisions determining the system of rating to be in force in a new district or region, or enlarged district or region, which provisions may provide that, for a specified period, different rating systems apply to all rates, or to the kinds of rates that are specified in the scheme, made and levied in those parts of the new district or region, or enlarged district or region, that were, or formed part of, separate districts or regions:
-- (j) despite paragraph (i), if the Commission agrees, provisions that provide that, for a specified period (not exceeding 5 years), different rating systems may be applied to all rates in a district or region, or to the kinds of rates that are specified in the order, made and levied in those parts of the new district or region, or enlarged district or region, at the time the order takes effect:
-- (k) if a district or region is abolished and the whole or any part of it is included in the district or region of another local authority, provisions for the representation of that first-mentioned district or region or part of it on that local authority until the next triennial general election of members of that local authority.
+- (a) provisions necessary for the first or any election or appointment of members of a local authority or community board affected by the scheme:
+- (b) provisions that are necessary for the effective transition and future carrying out of responsibilities that are to be transferred from one local authority to another local authority:
+- (c) provisions dealing with the requirements and application of long-term plans, annual plans, and annual reports as provided for under this enactment:
+- (d) provisions dealing with the requirements in any enactment that relate to plans, programmes, and strategies, including (but not limited to) regional land transport programmes and regional land transport strategies under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (e) provisions dealing with—
+  - (i) the administration of an existing, proposed, or operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM233822) of that Act:
+- (f) if an area is included in the district of another territorial authority, provisions that the civil defence emergency management group plan for the district in which the area is included applies to the area so included and is the only operative local civil defence plan to apply in that area:
+- (g) if a new district or region is constituted, provisions that every civil defence emergency management group plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
+- (h) provisions for committees for the first term of the new local authority and membership and responsibilities of those committees:
+- (i) provisions dealing with the apportionment or disposition of the assets and liabilities of all or any of the local authorities affected by the scheme, which provisions may include the date on which any of the apportionment or disposition takes place or may be treated as having taken place:
+- (j) provisions dealing with the transfer, in accordance with [clause 49](#DLM4927160), of employees of the local authorities affected by the scheme:
+- (k) provisions concerning rating in a new district or region, or enlarged district or region, which may—
+  - (i) specify the date by which a single integrated rating system must be adopted in the district or region; and
+  - (ii) specify the valuation system for any general rate forming part of the initial integrated rating system; and
+  - (iii) specify the basis on which rates may be set and assessed within the district or region between the date the order takes effect and the date specified under subparagraph (i), which may include the use of different rating systems for specified rates, or for specified rates in different parts of the district or region; and
+  - (iv) make such other provision for the transition to, or implementation of, the single integrated rating system as the Commission considers desirable:
+- (l) if a district or region is abolished and the whole or any part of it is included in the district or region of another local authority, provisions for the representation of the district or region being abolished or part of it on the other local authority until the next triennial general election of members of the other local authority.
 
-1974 No 66 Schedule 3B [Part 1](../1974/66-local-government-act-1974.md#DLM425474)
+<a id="DLM4927152"></a>
 
-<a id="DLM1909067"></a>
+### Subpart 3 Implementation and effect of reorganisations
 
-##### Provisions that apply to each reorganisation scheme
+<a id="DLM4927153"></a>
 
-<a id="DLM175171"></a>
+#### 44 Application
 
-#### 67 Provisions that apply to each reorganisation scheme
+(1) This subpart applies—
 
-The following provisions apply to each reorganisation scheme unless amended or declared not to apply by a reorganisation scheme:
+- (a) in relation to a reorganisation scheme on and from the date the scheme is given effect to by an Order in Council under [section 25(4)](#DLM171834); and
+- (b) to the extent that the matters in this subpart have not already been provided for in an Order in Council made under [section 25(1)](#DLM171834) giving effect to a final proposal.
+
+(2) In this subpart, **reorganisation order** means an Order in Council made under [section 25(4)](#DLM171834).
+
+<a id="DLM4927155"></a>
+
+#### 45 Provisions that apply to reorganisation scheme unless modified or excluded
+
+The following provisions apply to a reorganisation scheme unless amended by the reorganisation scheme or declared by the reorganisation scheme not to apply:
 
 - (a) the local authority that assumes, under the scheme, jurisdiction over an area formerly comprising or forming part of a separate district or region, or that takes over the responsibilities of a local authority, has, and may exercise, and is responsible for,—
   - (i) all the powers, duties, acts of authority, and responsibilities that were previously exercised by the former local authority, or that would have been exercised by it if it had remained in existence or in control of that area:
   - (ii) all the liabilities, obligations, engagements, and contracts that were previously the responsibility of the former local authority, or that would have been its responsibility if it had remained in existence or in control of that area:
   - (iii) all the actions, suits, and proceedings pending by or against the former local authority, or that would have been its responsibility if it had remained in existence or in control of that area:
-- (b) the responsibilities, duties, and powers of the chairperson and chief executive of the former local authority must be exercised by the chairperson and chief executive of its successor:
+- (b) the responsibilities, duties, and powers of the mayor, chairperson, and chief executive of the former local authority must be exercised by the mayor, chairperson, and chief executive of its successor:
 - (c) all real and personal property vested in an abolished local authority vests in its successor, subject to all existing encumbrances:
 - (d) a local authority that assumes jurisdiction over an area that was formerly part of a separate district or region has, subject to all existing encumbrances, vested in it all the land situated in that area that was vested in the local authority that formerly had jurisdiction over that area:
-- (e) all bylaws in force in the district or region of an abolished local authority, or in the part of a district or region included in another district or region, that are applicable to the altered circumstances of the new controlling local authority are deemed the bylaws of that local authority, and those bylaws remain, until revoked or altered by that local authority, in force in the area in which they were in force immediately before the abolition or the alteration of boundaries, and, if those bylaws cannot be restricted to that area, they must be treated as inapplicable and revoked by the abolition or alteration of boundaries:
-- (f) all rates or levies and other money payable in respect of an abolished local authority, or of an area of land included in the district or region of another local authority, are due and payable to the new local authority:
-- (g) if the area of an abolished district or region comprises part only of another district or region, any money to the credit of the abolished local authority's accounts must, after all liabilities have been provided for, be expended to the benefit of the residents of that area, and any money required to be paid into the accounts of the abolished local authority to meet any deficiency must be raised within the area of the abolished local authority:
-- (h) the rights or interests of creditors of a district or region must not be affected:
-- (i) the valuation rolls, electoral rolls, and rate records in force in the district or region of an abolished local authority, or in relation to any part of the district or region of a local authority included in the district or region of another local authority, continue in force in the district or region of the new controlling local authority until those rolls or records are made by that local authority, and, until that time, the [Local Government (Rating) Act 2002](6-local-government-rating-act-2002.md#DLM131393) applies:
-- (j) except in the circumstances specified in [clause 1](#DLM174274), [clause 2](#DLM174275), [clause 3](#DLM174277), or [clause 4](#DLM174278), if part of a district or region is excluded from that district or region and included in another district or region, the members of the local authority of the first-mentioned district or region continue to be members of that district or region as if that part had not been excluded from the district or region:
-- (k) if an area is included in the district of another territorial authority, the civil defence emergency management group plan for the district in which the area is included applies to the area so included and is the only operative local civil defence plan to apply in that area:
-- (l) if a new district or region is constituted, every civil defence emergency management group plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+- (e) all rates or levies and other money payable in respect of an abolished local authority, or of an area of land included in the district or region of another local authority, are due and payable to the new local authority:
+- (f) if the area of an abolished district or region comprises part only of another district or region,—
+  - (i) any money to the credit of the abolished local authority's accounts must, after all liabilities have been provided for, be expended to the benefit of the residents of that area; and
+  - (ii) any money required to be paid into the accounts of the abolished local authority to meet any deficiency must be raised within the area of the abolished local authority:
+- (g) the rights or interests of creditors of a district or region are not affected:
+- (h) the valuation rolls, electoral rolls, and rate records in force in the district or region of an abolished local authority, or in relation to any part of the district or region of a local authority included in the district or region of another local authority, continue in force in the district or region of the new controlling local authority until those rolls or records are made by that local authority, and, until that time, the [Local Government (Rating) Act 2002](6-local-government-rating-act-2002.md#DLM131393) applies:
+- (i) except in the circumstances specified in [clause 1](#DLM175646), [2](#DLM175647), [4](#DLM175649), or [5](#DLM175650) of Schedule 7, if part of a district or region is excluded from that district or region and included in another district or region, the members of the local authority of the first-mentioned district or region continue to be members of that district or region as if that part had not been excluded from the district or region.
 
-1974 No 66 Schedule 3B [Part 2](../1974/66-local-government-act-1974.md#DLM425488)
+<a id="DLM4927156"></a>
 
-<a id="DLM1909068"></a>
+#### 46 Bylaws
 
-##### Provisions consequential on coming into force of Order in Council giving effect to reorganisation scheme
+(1) The provisions of this clause apply unless amended by a reorganisation scheme or declared by the reorganisation scheme not to apply.
 
-<a id="DLM175173"></a>
+(2) Subclauses (3) to (8) apply to bylaws if—
 
-#### 68 General
+- (a) they are in force in all or part of a district or region that, under a reorganisation order, is included in the jurisdiction of a local authority other than the local authority that made them; and
+- (b) they are in force immediately before the implementation date; and
+- (c) they are not excluded from the application of this clause by the reorganisation order.
 
-(1) This clause applies if, under a reorganisation scheme, a local authority assumes jurisdiction over an area formerly comprising a separate district or region, or formerly constituting a defined part of the district or region from which it was excluded.
+(3) On and from the implementation date, the bylaws are deemed to have been made by the local authority assuming jurisdiction of the area.
 
-(2) If this clause applies, the local authority—
+(4) Each bylaw must be reviewed by the local authority assuming jurisdiction over the area at the time and in accordance with the requirements of any enactment under which it was made, or last reviewed, by the authority that made it.
 
-- (a) has and may exercise, unless the Order in Council states otherwise, all the powers to raise a loan, or the part of the loan that has not already been raised, that could have been exercised by the local authority that had resolved to raise the loan if it had remained in existence or in control of the part excluded from its district or region; and
-- (b) is subject to the same duties, obligations, and liabilities that were, or would have been, imposed on the local authority that had resolved to raise the loan if it had remained in existence or in control of the part excluded from its district or region if, under the scheme,—
-  - (i) 2 or more districts or regions are united, whether or not of the same kind; or
-  - (ii) a district or region is included in another district or region, or is abolished; or
-  - (iii) a part of a district or region that is or includes a part of the district or region that is separately defined for the purposes of the loan is excluded from the district or region and is constituted as a new district or included in another district or region; and
-- (c) before the union, inclusion, abolition, or exclusion, the local authority of an area formerly comprising a separate district, or of the district or region from which the part was excluded, had resolved to raise a loan, being a loan for the benefit of that defined part, but had not raised the loan, or had raised only part of the loan, and the resolution has not lapsed.
+(5) Each bylaw remains in force, in the area to which it applied immediately before the commencement of the reorganisation order, for a period of 5 years, and is then revoked, unless before that period ends—
 
-(3) If, on the addition of an area to a district of a territorial authority, a liability is imposed on the local authority, a special rate made and levied as security for a loan raised under subclause (2) may be made and levied over the whole district or, if the special order to raise the loan so provides, over the added area.
+- (a) the local authority assuming jurisdiction of the area confirms the bylaw, in which case the confirmed bylaw becomes a bylaw made by that local authority and remains in force until it expires or is revoked; or
+- (b) the local authority assuming jurisdiction of the area amends the bylaw, in which case the bylaw as amended becomes a bylaw made by that local authority and remains in force until it expires or is revoked; or
+- (c) the local authority assuming jurisdiction of the area revokes the bylaw.
 
-(4) If part of a district or region is excluded from that district or region and included in another district or region, the remaining part of the first-mentioned district or region continues to be the same district or region.
+(6) The local authority assuming jurisdiction of the area must use the special consultative procedure before confirming, amending, or revoking a bylaw under subclause (5)(a), (b), or (c).
 
-1974 No 66 Schedule 3B [cls 24–26](../1974/66-local-government-act-1974.md#DLM425508)
+(7) If [section 159](#DLM173412) applies to a bylaw confirmed or amended under this clause, for the purposes of that section the date of the confirmation or amendment of the bylaw must be treated as if it were the date of the last review of the bylaw.
 
-<a id="DLM175174"></a>
+(8) In this clause, **bylaw** includes—
 
-#### 69 Apportionment of assets and liabilities
+- (a) a set of bylaws; and
+- (b) an individual bylaw in a set of bylaws; and
+- (c) a provision within an individual bylaw.
 
-(1) If an Order in Council does not make provision for the apportionment of the assets and liabilities of the local authorities affected by the order, those local authorities may, by agreement, determine the manner in which those assets and liabilities must be apportioned.
+<a id="DLM4927158"></a>
 
-(2) If an agreement is not entered into by the local authorities concerned within 3 months after the date of the coming into force of the order, a local authority directly affected may apply to the Commission for an order apportioning assets and liabilities, and the Commission must make an order directing the manner in which assets and liabilities must be apportioned among the local authorities concerned.
+#### 47 No compensation payable if responsibility transferred
 
-(3) For the purpose of deciding an application to the Commission under subclause (2), the Commission must consult with the Auditor-General and with the local authorities directly affected, may make the enquiries that it thinks fit, and may obtain advice from any other person who, in the opinion of the Commission, has expert knowledge concerning any aspect of the matter to be decided.
+(1) If provision is made in a reorganisation order for a responsibility to be transferred to, or assumed by, a local authority, provision may not be made for the payment of compensation to the local authority from which that responsibility is transferred or assumed.
 
-(4) In the exercise of its powers under subclause (2), the Commission may identify the assets and liabilities to be transferred, which assets and liabilities must include all amounts and items that properly ought to be treated as being of the same character irrespective of how they may be described in the accounts or records of any local authority.
+(2) This clause applies subject to [clauses 48](#DLM4927159) and [53](#DLM4927164).
+
+<a id="DLM4927159"></a>
+
+#### 48 Payment if trading undertaking transferred
+
+(1) If a reorganisation order provides for the transfer of a trading undertaking from a local authority (the **transferor**) to any other local authority (the **transferee**), the transferor may request the Commission to determine whether any payment for the transfer of the trading undertaking should be made by the transferee to the transferor and, if so, the amount of the payment.
+
+(2) The Commission may, in considering a request under subclause (1), require the local authorities to each appoint an independent person as an assessor to report to the Commission on whether any payment should be made.
+
+(3) The costs incurred by assessors must be met jointly by the local authorities appointing the assessors.
+
+(4) The Commission may make a determination under this clause subject to any conditions that it considers desirable.
+
+<a id="DLM4927160"></a>
+
+#### 49 Employees
+
+(1) This clause applies where—
+
+- (a) a local authority (**local authority A**) ceases to exist under a reorganisation scheme and its district or region is included in the district or region of another local authority (**local authority B**); or
+- (b) a reorganisation scheme provides, under [clause 43(j)](#DLM4927151) for the transfer of employees from a local authority **(local authority A)** to another local authority (**local authority B**).
+
+(2) On and from the implementation date, a person who was, immediately before that date, an employee of local authority A becomes an employee of local authority B.
+
+(3) For the purposes of every enactment law, award, determination, contract, and agreement relating to the employment of the person,—
+
+- (a) his or her employment agreement is unbroken; and
+- (b) the period of his or her service with local authority A is to be treated as a period of service with local authority B.
+
+(4) The terms and conditions of employment of the person with local authority B are—
+
+- (a) identical to the terms and conditions of his or her employment with local authority A immediately before the implementation date; and
+- (b) capable of variation in the same manner.
+
+(5) The person is not entitled to receive any payment or other benefit because he or she has, under this Act, ceased to be an employee of local authority A and become an employee of local authority B.
+
+<a id="DLM4927161"></a>
+
+#### 50 KiwiSaver Act 2006 does not apply to transferred employee
+
+The transfer of an employee's employment under [clause 49](#DLM4927160) does not constitute new employment for the purposes of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
+
+<a id="DLM4927162"></a>
+
+#### 51 Certain matters not affected by transfer of responsibilities, duties, or powers
+
+A reorganisation order does not—
+
+- (a) place a local authority or other person in breach of contract or confidence or otherwise make the local authority or other person guilty of a civil wrong; or
+- (b) give rise to a right for a person to terminate or cancel any contract or arrangement, or to accelerate the performance of an obligation; or
+- (c) place a local authority or other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of property or the disclosure of information; or
+- (d) release a surety wholly or in part from an obligation; or
+- (e) invalidate or discharge a contract or security.
+
+<a id="DLM4927163"></a>
+
+#### 52 Registers
+
+(1) The Registrar-General of Land or other person charged with the keeping of books or registers is not required solely by reason of a reorganisation order to change the name of the transferor to that of the transferee in those books or registers or other documents.
+
+(2) The presentation to the Registrar-General of Land or other person of an instrument, whether or not comprising an instrument of transfer by the transferee, is, in the absence of proof to the contrary, sufficient evidence that the property is vested in the transferee if the instrument—
+
+- (a) is executed, or purports to be executed, by the transferee; and
+- (b) is related to property held by the transferor; and
+- (c) contains a recital that the property has become vested in the transferee by virtue of a reorganisation order made under this Act.
+
+<a id="DLM4927164"></a>
+
+#### 53 Apportionment of assets and liabilities
+
+(1) If a reorganisation order does not make provision for the apportionment of the assets and liabilities of the local authorities affected by the order, the local authorities may, by agreement, determine the manner in which those assets and liabilities must be apportioned.
+
+(2) If an agreement is not entered into by the local authorities concerned within 3 months after the date of the coming into force of the reorganisation order, a local authority directly affected may apply to the Commission for an order apportioning assets and liabilities, and the Commission must make an order directing the manner in which assets and liabilities must be apportioned among the local authorities concerned.
+
+(3) For the purpose of deciding an application to the Commission under subclause (2), the Commission—
+
+- (a) must consult the Auditor-General and the local authorities directly affected; and
+- (b) may make the inquiries that it thinks fit; and
+- (c) may obtain advice from any other person who, in the opinion of the Commission, has expert knowledge concerning any aspect of the matter to be decided.
+
+(4) In the exercise of its powers under subclause (2), the Commission may identify the assets and liabilities to be transferred, and assets and liabilities to be transferred must include all amounts and items that properly ought to be treated as being of the same character, irrespective of how they may be described in the accounts or records of any local authority.
 
 (5) An order of the Commission under subclause (2) may be enforced as if it were an agreement between the local authorities concerned.
 
-(6) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), a local authority constituted under a reorganisation scheme is deemed to be the same local authority as each of the local authorities whose district, region, or functions are wholly transferred to that local authority.
+(6) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), a local authority constituted under a reorganisation order is deemed to be the same local authority as each of the local authorities whose district, region, or functions are wholly transferred to that local authority.
 
-1974 No 66 [s 37E](../1974/66-local-government-act-1974.md#DLM416424), Schedule 3B Part 3 [cls 27–31](../1974/66-local-government-act-1974.md#DLM425514); 1989 No 1 [s 29A](../1989/1-local-government-amendment-act-1989.md#DLM142099)
+<a id="DLM4927165"></a>
 
-<details><summary>Amendment history</summary>
+#### 54 Apportionment of fuel tax revenue
 
-- Schedule 3 clause 69(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+(1) Despite [Part 11](../1974/66-local-government-act-1974.md#DLM419245) of the Local Government Act 1974, the local authorities established or affected by a reorganisation order may, by agreement, determine that the proceeds of fuel tax levied under that Part are to be distributed among them other than in accordance with that Part.
 
-</details>
+(2) If agreement under subclause (1) cannot be reached within 3 months after the date on which the reorganisation order comes into force, any of those local authorities may apply to the Commission for an order determining the matter in accordance with [clause 53(2) to (5)](#DLM4927164).
 
-<a id="DLM1909069"></a>
-
-##### Payment on transfer of trading undertaking
-
-<a id="DLM175177"></a>
-
-#### 70 Apportionment of fuel tax revenue
-
-(1) This clause applies if, under an Order in Council giving effect to a proposal in a final reorganisation scheme under this Act,—
-
-- (a) any proceeds of a fuel tax levied under [Part 11](../1974/66-local-government-act-1974.md#DLM419245) of the Local Government Act 1974 are distributed among the component authorities affected by the proposal in accordance with Part 11 of that Act; and
-- (b) either—
-  - (i) a new district of a component authority is constituted comprising or including only part of another such district then existing; or
-  - (ii) the boundaries of the district of a component authority are altered by the inclusion of an area of land forming part of another such district.
-
-(2) Despite the requirement of [Part 11](../1974/66-local-government-act-1974.md#DLM419245) of the Local Government Act 1974 that those proceeds must be distributed according to the proportion that the total rate revenue of each such component authority for the immediately preceding financial year bears to the total rate revenue of all the component authorities within the meaning of Part 11 of that Act for the preceding financial year, the component authorities whose districts have respectively been increased and decreased in area and the component authority for the newly constituted district may, by agreement, determine the basis on which those proceeds are distributed among them until the expiration of the year commencing on 1 July on or after the day on which the Order in Council comes into force.
-
-(3) [Clauses 69(3) to (5)](#DLM175174) apply as if an order of the Commission under clause 69(2) were an order determining an issue under subclause (2) of this clause.
-
-(4) Nothing in this clause has the effect of altering the provisions of [Part 11](../1974/66-local-government-act-1974.md#DLM419245) of the Local Government Act 1974 in respect of the proportion of the proceeds of any tax distributed under that Part to any constituent authorities whose districts are not altered by the Order in Council or other instrument.
-
-1974 No 66 [s 37G](../1974/66-local-government-act-1974.md#DLM416435); 1977 No 109 s 2, Schedule 3B cl 59
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 clause 70 heading: amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Schedule 3 clause 70(1)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-
-</details>
+(3) An agreement under subclause (1), or an order under subclause (2), applies only to the end of the first financial year that commences after the date on which the reorganisation order comes into force.
 
 <a id="DLM175178"></a>
 
@@ -8527,9 +9626,16 @@ The High Court or a High Court Judge may, in its or the Judge's discretion, on t
 
 #### 6 Matters to be considered when constituting community
 
-In deciding whether or not to constitute a community, the territorial authority or, if appropriate, the Commission must have regard to the criteria as set out in [clause 3](#DLM174267) of Schedule 3 that apply to reorganisation proposals that the territorial authority or Commission considers appropriate in the circumstances.
+In deciding whether or not to constitute a community, the territorial authority or, if appropriate, the Commission must have regard to the criteria as set out in [clause 19](#DLM4927113) of Schedule 3 that apply to draft proposals that the territorial authority or Commission considers appropriate in the circumstances.
 
 1974 No 66 [s 101ZL](../1974/66-local-government-act-1974.md#DLM417896)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 6: amended, on 5 December 2012, by [section 37(1)(a)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900772) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 6 clause 6: amended, on 5 December 2012, by [section 37(1)(b)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900772) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM175640"></a>
 
@@ -8572,7 +9678,7 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 (1) A community may be abolished or united with another community, and the boundaries of a community may be altered, by—
 
-- (a) an Order in Council giving effect to a reorganisation scheme:
+- (a) an Order in Council made under [section 25](#DLM171834):
 - (b) the territorial authority or Commission as part of a review of the territorial authority's representation arrangements.
 
 (2) An Order in Council under this clause must fix the date on which the communities must be united or on which the boundaries are altered or on which the community or communities are abolished.
@@ -8582,6 +9688,12 @@ In deciding whether or not to constitute a community, the territorial authority 
 (4) On the date on which a community is abolished under this clause, the community board is deemed to be dissolved.
 
 1974 No 66 [s 101ZO](../1974/66-local-government-act-1974.md#DLM417906)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9(1)(a): amended, on 5 December 2012, by [section 37(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900772) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM175643"></a>
 
@@ -8713,11 +9825,17 @@ In deciding whether or not to constitute a community, the territorial authority 
 - (a) mayors, deputy mayors, chairpersons, deputy chairpersons, and members of local authorities:
 - (b) chairpersons of committees of local authorities:
 - (c) chairpersons and members of community boards:
-- (d) chairpersons of committees of community boards.
-- (e) chairpersons and members of local boards (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009):
-- (f) chairpersons of committees of local boards (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009).
+- (d) chairpersons of committees of community boards:
+- (e) chairpersons and members of local boards:
+- (f) chairpersons of committees of local boards.
 
-(2) The Remuneration Authority may do 1 or more of the following things under subclause (1):
+(2) The Remuneration Authority may also determine the remuneration, allowances, and expenses payable to the following persons, if requested to do so by a local authority:
+
+- (a) members of the local authority with specified responsibilities other than those listed in subclause (1):
+- (b) members of community boards of the local authority with specified responsibilities other than those referred to in subclause (1):
+- (c) members of local boards with specified responsibilities other than those listed in subclause (1).
+
+(3) The Remuneration Authority may do 1 or more of the following things under subclause (1) or (2):
 
 - (a) fix—
   - (i) scales of salaries:
@@ -8726,23 +9844,26 @@ In deciding whether or not to constitute a community, the territorial authority 
   - (iv) different forms of remuneration:
 - (b) prescribe—
   - (i) rules for the application of those scales, ranges, or different forms of remuneration:
-  - (ii) rules for reimbursing expenses incurred by elected members:
+  - (ii) rules for reimbursing expenses incurred by members:
 - (c) differentiate—
-  - (i) between persons occupying equivalent positions in different local authorities or community boards:
-  - (ii) between persons occupying equivalent positions in the same local authorities or community boards:
-- (d) make determinations that apply to individuals, or groups occupying equivalent positions.
+  - (i) between persons occupying equivalent positions in different local authorities, community boards, or local boards:
+  - (ii) between persons occupying equivalent positions in the same local authorities, community boards, or local boards:
+- (d) make determinations that apply to individuals, or groups, occupying equivalent positions:
+- (e) approve rules proposed by a local authority for reimbursing expenses incurred by members, subject to any conditions that the Authority thinks fit.
 
-(3) To avoid doubt,—
+(4) The Remuneration Authority may direct a local authority to make publicly available any rules it has approved under subclause (3)(e).
 
-- (a) [section 19](../1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the Remuneration Authority Act 1977 applies to determinations made under this clause; and
-- (b) a determination made under this Act or any other Act remains in force until it is superseded by a determination made under this Act.
+(5) The Remuneration Authority may issue separate determinations, at different times, for the different positions listed in subclauses (1) and (2).
 
-(4) A determination by the Remuneration Authority under this clause is a regulation under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(6) [Clause 7A](#DLM4929927) applies to determinations made under this clause.
+
+(7) A determination by the Remuneration Authority under this clause is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+(8) In this clause, **local boards** has the meaning given in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 6(1)(e): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
-- Schedule 7 clause 6(1)(f): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Schedule 7 clause 6: replaced, on 5 December 2012, by [section 38(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -8760,6 +9881,30 @@ In deciding whether or not to constitute a community, the territorial authority 
 - (d) attract and retain competent persons.
 
 (2) The criteria in subclause (1) do not prevent the Remuneration Authority from determining allowances additional to salary for attending meetings.
+
+<a id="DLM4929927"></a>
+
+#### 7A Matters applying to determinations
+
+(1) The Remuneration Authority may make a determination before or after the date on which the determination is to come into force.
+
+(2) However, a determination must not come into force earlier than the expiry date of the determination that it supersedes.
+
+(3) A determination must specify the date on which it expires.
+
+(4) Despite the expiry of a determination, it continues in force to the extent that it is not superseded by another determination.
+
+(5) The Remuneration Authority may amend a determination while it is in force.
+
+(6) Despite subclause (5), the Remuneration Authority may amend the expiry date of a determination only if the Authority is satisfied that in all the circumstances there are particular and special reasons that justify a period of less than the term originally set.
+
+(7) The Remuneration Authority must review and issue a determination for each position listed in [clause 6(1)](#DLM175653) at intervals of no more than 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 7A: inserted, on 5 December 2012, by [section 38(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM175655"></a>
 
@@ -9365,6 +10510,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 - (e) the power to appoint a chief executive; or
 - (f) the power to adopt policies required to be adopted and consulted on under this Act in association with the long-term plan or developed for the purpose of the local governance statement; or
 - (g) *\[Repealed\]*
+- (h) the power to adopt a remuneration and employment policy.
 
 (2) Nothing in this clause restricts the power of a local authority to delegate to a committee or other subordinate decision-making body, community board, or member or officer of the local authority the power to do anything precedent to the exercise by the local authority (after consultation with the committee or body or person) of any power or duty specified in subclause (1).
 
@@ -9388,6 +10534,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 - Schedule 7 clause 32(1)(d): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Schedule 7 clause 32(1)(f): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Schedule 7 clause 32(1)(g): repealed, on 7 July 2004, by [section 26(12)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 32(1)(h): inserted, on 5 December 2012, by [section 38(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Schedule 7 clause 32(3): amended, on 7 July 2004, by [section 26(13)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
@@ -9525,6 +10672,23 @@ The local authority must, in making an appointment under [section 42](#DLM171859
 - (b) must ensure that all employees maintain proper standards of integrity, conduct, and concern for the public interest.
 
 1974 No 66 [s 119F](../1974/66-local-government-act-1974.md#DLM418412)
+
+<a id="DLM4929936"></a>
+
+#### 36A Remuneration and employment policy
+
+(1) A local authority may adopt a policy that sets out the policies of the local authority in relation to—
+
+- (a) employee staffing levels; and
+- (b) the remuneration of employees.
+
+(2) A local authority must review a policy adopted under this clause at intervals of no more than 3 years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 36A: inserted, on 5 December 2012, by [section 38(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM176021"></a>
 
@@ -9819,7 +10983,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 - (a) identify the activities within the group of activities:
 - (b) identify the rationale for delivery of the group of activities (including the community outcomes to which the group of activities primarily contributes):
-- (c) outline any significant negative effects that any activity within the group of activities may have on the social, economic, environmental, or cultural well-being of the local community:
+- (c) outline any significant negative effects that any activity within the group of activities may have on the local community:
 - (d) include the information specified in [clauses 4](#DLM3419213) and [5](#DLM3419214)—
   - (i) in detail in relation to each of the first 3 financial years covered by the plan; and
   - (ii) in outline in relation to each of the subsequent financial years covered by the plan.
@@ -9833,6 +10997,12 @@ A long-term plan must, to the extent determined appropriate by the local authori
 - (e) the provision of roads and footpaths.
 
 (3) Despite subclause (2), a local authority may treat any other activities as a group of activities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 2(1)(c): amended, on 5 December 2012, by [section 39(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499299) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM3419212"></a>
 
@@ -10094,7 +11264,13 @@ An annual report must, in relation to each group of activities of the local auth
 - (a) identify the activities within the group of activities; and
 - (b) identify the community outcomes to which the group of activities primarily contributes; and
 - (c) report the results of any measurement undertaken during the year of progress towards the achievement of those outcomes; and
-- (d) describe any identified effects that any activity within the group of activities has had on the social, economic, environmental, or cultural well-being of the community.
+- (d) describe any identified effects that any activity within the group of activities has had on the community.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 23(d): amended, on 5 December 2012, by [section 39(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499299) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM3419235"></a>
 
@@ -10208,6 +11384,37 @@ An annual report must identify each reserve fund set aside by the local authorit
 (2) The report under subclause (1) must show, in relation to each person specified in that subclause, that person's total remuneration for the year.
 
 (3) To avoid doubt, subclause (2) applies to the total remuneration (including the value of any non-financial benefits) that, during the year, was paid to the person, or was payable to the person, by the local authority and any council organisation of the local authority.
+
+<a id="DLM4929940"></a>
+
+#### 32A Employee staffing levels and remuneration
+
+(1) An annual report must include a report on the number of employees who were employed by the local authority—
+
+- (a) on the last day of the financial year to which the report relates; and
+- (b) on the last day of the immediately preceding financial year.
+
+(2) For each financial year, the report must state, as at the last day of that year,—
+
+- (a) the number of full-time employees; and
+- (b) the full-time equivalent number of all other employees; and
+- (c) the number of employees receiving total annual remuneration of less than $60,000; and
+- (d) the number of employees receiving total annual remuneration of $60,000 or more, expressed in bands of $20,000.
+
+(3) However, if the number of employees in any band to which subclause (2)(d) applies is 5 or fewer, the number for that band must be combined with the next-highest band and the statement in the report in relation to that subclause must be adjusted accordingly.
+
+(4) In subclause (2), **total annual remuneration** includes the value of any non-financial benefit that, during the year, was paid to an employee, or was payable to an employee, by the local authority.
+
+(5) The report requirement in this clause applies to—
+
+- (a) the financial year ending 30 June 2013; and
+- (b) each following financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 32A: inserted, on 5 December 2012, by [section 39(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499299) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM3419244"></a>
 
@@ -10541,435 +11748,13 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 ## Schedule 15 Powers of Minister
 
-[ss 254](#DLM174076), [258](#DLM174081)
-
-<a id="DLM176404"></a>
-
-### Part 1 Ministerial reviews of local authorities
-
-<a id="DLM176405"></a>
-
-#### 1 Interpretation
-
-In this Part, unless the context otherwise requires, **review authority** means a review authority appointed under [section 254](#DLM174076).
-
-1974 No 66 [s 692L](../1974/66-local-government-act-1974.md#DLM424024)
-
-<a id="DLM1909087"></a>
-
-##### Review authorities
-
-<a id="DLM176408"></a>
-
-#### 2 Requirement to consult
-
-(1) The Minister must, before appointing a review authority, give to the persons specified in subsection (2) a written notice specifying the reasons why the Minister considers a review is or may be required and the particular matters the Minister considers should be reviewed.
-
-(2) The persons are—
-
-- (a) the local authority to which the review would relate; and
-- (b) the New Zealand Local Government Association Incorporated; and
-- (c) the New Zealand Society of Local Government Managers Incorporated.
-
-(3) The notice must invite the local authority to give to the Minister, within the period (being not less than 20 working days after the date of the notice) specified in the notice, any written comments that the local authority wishes to make about—
-
-- (a) the need for the review and the particular matters proposed to be reviewed; and
-- (b) any steps that the local authority is taking, or is intending to take, that may remove the need for a review.
-
-(4) The notice must invite also the New Zealand Local Government Association Incorporated and the New Zealand Society of Local Government Managers Incorporated to give to the Minister, within the period (being not less than 20 working days after the date of the notice) specified in the notice, any written comments that the Association or the Society wishes to make about the need for a review and the particular matters proposed to be reviewed.
-
-(5) If any matter proposed to be reviewed under this schedule is likely to be of concern to another Minister or the Auditor-General, the Minister must seek from the other Minister or the Auditor-General his or her comments on the need for a review and on the particular matters proposed to be reviewed.
-
-1974 No 66 [s 692N](../1974/66-local-government-act-1974.md#DLM424031)
-
-<a id="DLM176409"></a>
-
-#### 3 Decision in relation to reviews
-
-(1) The Minister, after considering any comments received under [clause 2](#DLM176408), may decide—
-
-- (a) that the review, as originally proposed, should proceed; or
-- (b) that the review should proceed in relation to matters different from those originally proposed; or
-- (c) that the review should proceed in relation to both the matters originally proposed and matters different from those originally proposed; or
-- (d) that the review should not proceed.
-
-(2) The Minister, on making a decision under subclause (1), must give written notice of the decision to the persons whose comments were sought under [clause 2](#DLM176408).
-
-1974 No 66 [s 692O](../1974/66-local-government-act-1974.md#DLM424034)
-
-<a id="DLM176410"></a>
-
-#### 4 Appointment of review authority
-
-The Minister may appoint 1 or more of the following persons to be a review authority to carry out a review in accordance with this schedule:
-
-- (a) the Secretary:
-- (b) the Local Government Commission:
-- (c) 1 or more persons nominated by the New Zealand Local Government Association Incorporated:
-- (d) 1 or more persons nominated by the New Zealand Society of Local Government Managers Incorporated:
-- (e) 1 or more persons with relevant expertise.
-
-1974 No 66 [s 692P](../1974/66-local-government-act-1974.md#DLM424037)
-
-<a id="DLM176411"></a>
-
-#### 5 Notice of review to be published in *Gazette*
-
-(1) If the Minister appoints a review authority, the Minister must immediately publish in the *Gazette* notice of the appointment.
-
-(2) The notice must include—
-
-- (a) the names of the person or persons appointed to be a review authority; and
-- (b) the particular matters to be reviewed; and
-- (c) the date by which the report of the review authority is to be submitted to the Minister.
-
-1974 No 66 [s 692Q](../1974/66-local-government-act-1974.md#DLM424040)
-
-<a id="DLM176412"></a>
-
-#### 6 Remuneration
-
-The Minister may provide for the payment to a person appointed under [clause 4(c), (d), or (e)](#DLM176410) of the fees that the Minister thinks fit, and may reimburse the person for expenses reasonably incurred in the course of a review.
-
-1974 No 66 [s 692R](../1974/66-local-government-act-1974.md#DLM424043)
-
-<a id="DLM176413"></a>
-
-#### 7 Status of review authority as Commission of Inquiry
-
-A review authority is a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and the provisions of that Act (except [sections 2](#DLM170877) and [11 to 15](#DLM171805)), as far as they are applicable, apply accordingly.
-
-1974 No 66 [ss 692M](../1974/66-local-government-act-1974.md#DLM424028), [692S](../1974/66-local-government-act-1974.md#DLM424046)
-
-<a id="DLM176414"></a>
-
-#### 8 Reports of review authority
-
-(1) In the course of carrying out a review, a review authority may—
-
-- (a) submit more than 1 report to the Minister:
-- (b) request the Minister to amend the particular matters to be reviewed:
-- (c) request the Minister to alter the date by which the review authority is required to report to the Minister.
-
-(2) A report by a review authority must be made to the Minister and may contain any recommendations that the review authority thinks fit, including a recommendation that the Minister—
-
-- (a) appoint, under [clause 14](#DLM176421), a commission to act in place of the local authority; or
-- (b) call, under [section 255(1)(b)](#DLM174077), a general election of the local authority.
-
-<a id="DLM176415"></a>
-
-#### 9 Action on receipt of report
-
-(1) The Minister must, on receiving a report of a review authority, refer a copy of the report to each of the persons from whom comments were invited under [clause 2](#DLM176408).
-
-(2) A person to whom a copy of a report is referred may, within 20 working days after receiving the copy, give to the Minister the person's written comments on the findings and recommendations of the report.
-
-1974 No 66 [s 692T](../1974/66-local-government-act-1974.md#DLM424049)
-
-<a id="DLM176416"></a>
-
-#### 10 Publication of report
-
-(1) The Minister must publish every report by a review authority.
-
-(2) However, if the withholding of information contained in a report by a review authority is necessary for any of the reasons specified in [section 6](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122286) or [section 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987, the Minister must not publish, as the case may require, the report or the part of the report that contains the information.
-
-1974 No 66 [s 692ZB](../1974/66-local-government-act-1974.md#DLM424074)
-
-<a id="DLM1909088"></a>
-
-##### Implementation of recommendations
-
-<a id="DLM176418"></a>
-
-#### 11 Minister may require local authority to implement recommendations
-
-(1) This section applies if the Minister, after considering a report of a review authority, any comments received under [clause 9](#DLM176415), and any other matters that the Minister considers relevant, considers that any action, omission, or practice on the part of the local authority that was a subject of the review requires rectification or alteration.
-
-(2) The Minister may, by written notice given to the local authority,—
-
-- (a) require the local authority to implement any of the recommendations in the report relating to the action, omission, or practice; and
-- (b) specify the date by which the requirement is to be implemented (being a date not less than 20 working days after the date of the notice).
-
-(3) The Minister must, before giving the notice, first obtain the views of the local authority both on the practicability of implementing the recommendations and on the time within which they may reasonably be expected to be implemented.
-
-(4) As soon as practicable after a notice is given under subclause (1), a copy of the notice must be published in the *Gazette* and publicly notified in the district or region of the local authority.
-
-1974 No 66 [s 692U](../1974/66-local-government-act-1974.md#DLM424052)
-
-<a id="DLM176419"></a>
-
-#### 12 Minister's powers if local authority fails to implement recommendations
-
-(1) This section applies if, by the date specified in a notice given under [clause 11](#DLM176418) (or any later date that may be subsequently determined by the Minister), any requirement specified in the notice has not been implemented by the local authority to the satisfaction of the Minister.
-
-(2) The Minister may—
-
-- (a) appoint a person to assist the local authority to implement the requirement to the Minister's satisfaction; or
-- (b) appoint 1 or more persons (including any officer of the Public Service) to exercise or perform all or any of the functions, responsibilities, duties, and powers of the local authority to the extent necessary to provide that the recommendations of the report are implemented.
-
-(3) A person appointed under subclause (2)(b) may exercise the functions, responsibilities, duties, and powers of a local authority as if the person were the local authority.
-
-(4) All costs, charges, and expenses incurred by the Minister under subclause (2), or by a person appointed by the Minister under subclause (2), in assisting the local authority, or exercising or performing the functions, responsibilities, duties, and powers of a local authority, are recoverable from the local authority as a debt due to the Crown or may be deducted from any money payable to the local authority by the Crown.
-
-1974 No 66 [s 692V](../1974/66-local-government-act-1974.md#DLM424055)
-
-<a id="DLM176420"></a>
-
-#### 13 Role of person appointed under clause 12(2)(a)
-
-A person appointed under [clause 12(2)(a)](#DLM176419)—
-
-- (a) must assist the local authority to implement any requirement under [clause 11(2)](#DLM176418) to the satisfaction of the Minister; and
-- (b) must report, from time to time, to the Minister on the local authority's progress in implementing the requirement; and
-- (c) if the local authority is not, in the person's opinion, making satisfactory progress in implementing the requirement, may recommend to the Minister at any time that the Minister appoint a commission under [clause 14](#DLM176421).
-
-<a id="DLM176421"></a>
-
-#### 14 Minister may appoint commission or call general election
-
-(1) The Minister may, by notice in the *Gazette*, on the recommendation of a review authority and after considering any comments received under [clause 9](#DLM176415), or on the recommendation of a person under [clause 13](#DLM176420),—
-
-- (a) appoint a commission with power to act, within the scope of its authority, in place of the local authority; or
-- (b) call a general election of the local authority in accordance with [section 255](#DLM174077); or
-- (c) both.
-
-(2) The Minister must send to the local authority a copy of a notice published under subclause (1).
-
-1974 No 66 [s 692W](../1974/66-local-government-act-1974.md#DLM424058)
-
-<a id="DLM176422"></a>
-
-#### 15 Additional provisions if general election called
-
-(1) This section applies if a general election of a local authority is called under [section 255](#DLM174077) or [clause 14](#DLM176421).
-
-(2) The *Gazette* notice must specify the date on which the general election is to be held.
-
-(3) If a general election is called but a Commissioner or commission is not appointed, the electoral officer of the local authority must, within 7 days after the *Gazette* notice, give notice of the election under [section 52](../2001/35-local-electoral-act-2001.md#DLM94326) of the Local Electoral Act 2001.
-
-(4) If a general election is called and a Commissioner or commission is appointed, the electoral officer of the local authority must initiate the process for the election under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) within a time that will enable the elected members of the local authority to take office at the end of the Commissioner's or commission's appointment.
-
-(5) The Minister may, by notice in the *Gazette*, postpone or cancel the next triennial general election of members of the local authority if the date specified under subclause (2) would occur—
-
-- (a) within 12 months before the triennial general election; or
-- (b) if a Commissioner or commission is appointed, during the term of appointment of the Commissioner or commission.
-
-<a id="DLM1909089"></a>
-
-##### Commissions
-
-<a id="DLM176424"></a>
-
-#### 16 Membership of commission
-
-(1) A commission appointed under [clause 14](#DLM176421) must consist of 1 or more suitable persons appointed by the Minister.
-
-(2) If a commission consists of 2 or more members, 1 of the members must be appointed by the Minister to be the chairperson of the commission.
-
-(3) A person appointed as a commission or as a member of a commission under [clause 14](#DLM176421) holds office during the pleasure of the Minister.
-
-(4) On the vacation of office by any person appointed as a commission or as a member of a commission, whether by death, resignation, or otherwise, the Minister may appoint a suitable person in his or her place.
-
-1974 No 66 [s 692X](../1974/66-local-government-act-1974.md#DLM424061)
-
-<a id="DLM176425"></a>
-
-#### 17 Powers of commission
-
-(1) The following provisions apply subject to the notice appointing a commission or to a subsequent *Gazette* notice by the Minister:
-
-- (a) a commission appointed under [clause 14](#DLM176421) has and may exercise, to the exclusion of the local authority, all the functions, responsibilities, duties, and powers of the local authority:
-- (b) any functions, responsibilities, duties, and powers conferred by any Act or otherwise on the mayor, chairperson, or any other member or members of the local authority, whether solely or in conjunction with any other person or persons, may be performed or exercised by the commission if the commission consists of a single person and, in any other case, may be performed or exercised by the chairperson of the commission:
-- (c) without limiting paragraphs (a) and (b), cheques drawn on any account held by the local authority at any bank that are required to be countersigned by a member or officer of the local authority are sufficiently countersigned if countersigned by the commission or by the chairperson of the commission, as the case may be.
-
-(2) *\[Repealed\]*
-
-(3) In exercising any power in accordance with subclause (2), the commission must comply, as near as is reasonably practicable in the circumstances, with the requirements relating to public notice that the local authority would have had to comply with if the power had been exercised by the special consultative procedure, or to make the bylaw.
-
-(4) Without limiting subclause (1), the commission may exercise all the powers of the local authority to set, assess, and collect rates and charges within the district or region and expend the proceeds of the rates and charges.
-
-(5) Any document that is required to be executed under the seal of the local authority may be executed under the seal and verified by the signature of the person holding office as the commission or as the chairperson of the commission, as the case may require.
-
-1974 No 66 [s 692Y](../1974/66-local-government-act-1974.md#DLM424064)
+[ss 254](#DLM174076), [258](#DLM4925967)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 15 clause 17(1)(b): amended, on 7 July 2004, by [section 28(1)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 clause 17(2): repealed, on 7 July 2004, by [section 28(2)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 clause 17(4): amended, on 7 July 2004, by [section 28(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 15: repealed, on 5 December 2012, by [section 40](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499302) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
-
-<a id="DLM176429"></a>
-
-#### 18 General provisions relating to commission
-
-(1) While a commission appointed under [clause 14](#DLM176421) is in office, all acts done by the commission in the purported exercise of the powers of the local authority concerned, whether the powers have been expressly included in the powers of the commission or not, are, except in the case of fraud, as valid as if a commission had not been appointed and the acts had been done by the local authority in the ordinary course of the conduct of its business.
-
-(2) No person appointed as a commission or as a member of a commission under [clause 14](#DLM176421) is liable for any act done or omitted to be done by him or her in good faith in the performance or intended performance of his or her functions, responsibilities, duties, or powers as a commission or as a member of a commission.
-
-(3) A person appointed as a commission or as a member of a commission under [clause 14](#DLM176421) must be paid remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly as if the commission were a statutory Board within the meaning of that Act.
-
-(4) All expenditure incurred by the commission in carrying out its functions under this Act or any other Act, including the remuneration and travelling allowances and expenses of the commission, are to be paid out of money belonging to the local authority.
-
-(5) This clause does not exclude or affect any other remedy available against a local authority, the members of the local authority, or any other person in respect of any illegal act or omission done or intended to be done by the local authority or the members of the local authority or any other person.
-
-1974 No 66 [s 692Z](../1974/66-local-government-act-1974.md#DLM424068)
-
-<a id="DLM176430"></a>
-
-#### 19 Members not to act while commission in office
-
-While a commission is in office, neither the chairperson of the local authority nor any member of the local authority may exercise or purport to exercise any power, right, or entitlement, or perform or purport to perform any function or duty conferred or imposed on it or him or her in that capacity by this or any other Act, or by any instrument or otherwise, and is not entitled to be paid in that capacity any salary, allowances, or expenses under this Act.
-
-1974 No 66 [s 692ZA](../1974/66-local-government-act-1974.md#DLM424071)
-
-<a id="DLM176431"></a>
-
-### Part 2 Commissioners for Disaster Recovery
-
-<a id="DLM176432"></a>
-
-#### 20 Interpretation
-
-In this Part, unless the context otherwise requires,—
-
-**Commissioner** means a Commissioner for Disaster Recovery appointed under [section 258(1)](#DLM174081)
-
-**Deputy Commissioner** means a Deputy Commissioner for Disaster Recovery appointed under [section 258(2)](#DLM174081).
-
-1974 No 66 [s 692A](../1974/66-local-government-act-1974.md#DLM423878)
-
-<a id="DLM176437"></a>
-
-#### 21 Area of appointment
-
-A Commissioner or Deputy Commissioner may be appointed in respect of 1 or more districts or regions of 1 or more local authorities.
-
-<a id="DLM176438"></a>
-
-#### 22 Term of appointment
-
-(1) A Commissioner or Deputy Commissioner holds office for—
-
-- (a) 3 months; or
-- (b) any shorter period specified in the notice of appointment.
-
-(2) A Commissioner or Deputy Commissioner may be reappointed from time to time.
-
-(3) A Commissioner or Deputy Commissioner may be removed from office at any time by the Minister for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Minister, or may resign his or her office by notice in writing to the Minister.
-
-1974 No 66 [s 692B(2), (3)](../1974/66-local-government-act-1974.md#DLM423885)
-
-<a id="DLM176439"></a>
-
-#### 23 Function of Commissioner
-
-The function of a Commissioner is—
-
-- (a) to restore local government administration and the services and amenities provided by the local authority or local authorities over whose district or districts or region or regions the Commissioner has been appointed; and
-- (b) to perform any other functions conferred on the Commissioner by this or any other Act.
-
-1974 No 66 [s 692D](../1974/66-local-government-act-1974.md#DLM423895)
-
-<a id="DLM176440"></a>
-
-#### 24 Commissioner to exercise and perform powers, functions, responsibilities, and duties of local authority
-
-(1) The Commissioner, in the name and on behalf of the local authority, may exercise any power and must perform all the functions and duties conferred or imposed on the local authority by this or any other Act, or by any instrument or otherwise.
-
-(2) Any powers, functions, responsibilities, or duties conferred by any Act or otherwise on the mayor, chairperson, or on any other member or members of the local authority, whether solely or in conjunction with any other person or persons, may be exercised and performed by the Commissioner.
-
-(3) The Commissioner is, in the name and on behalf of the local authority, mayor, chairperson, or any other member or members of the local authority, as the case may require, entitled to exercise all the rights and entitlements conferred in any manner on the local authority, mayor, chairperson, or any member or members of the local authority in his, her, or their capacity as chairperson or member or members of the local authority.
-
-(4) *\[Repealed\]*
-
-(5) In exercising any power in accordance with subclause (4), the Commissioner must comply, as near as is reasonably practicable in the circumstances, with the requirements relating to public notice that the local authority would have had to comply with had it used the special consultative procedure or made a bylaw.
-
-(6) Without limiting the powers conferred on a Commissioner by subclause (1), the Commissioner may exercise all the powers of the local authority to set, assess, and collect rates and charges within the district or region and expend the proceeds of the rates and charges.
-
-(7) Any document that is required to be executed under the seal of the local authority may be executed under the seal and verified by the signature of the Commissioner.
-
-1974 No 66 [s 692E](../1974/66-local-government-act-1974.md#DLM423898)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 15 clause 24(4): repealed, on 7 July 2004, by [section 28(4)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 clause 24(5): amended, on 7 July 2004, by [section 28(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Schedule 15 clause 24(6): amended, on 7 July 2004, by [section 28(6)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303940) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-
-</details>
-
-<a id="DLM176444"></a>
-
-#### 25 Powers, functions, responsibilities, and duties of Deputy Commissioner
-
-A Deputy Commissioner has the powers, functions, responsibilities, and duties of the Commissioner conferred on him or her by the Minister, and any other powers that may be delegated to the Deputy Commissioner by the Commissioner, or conferred on him or her by this or any other Act.
-
-1974 No 66 [s 692F](../1974/66-local-government-act-1974.md#DLM424002)
-
-<a id="DLM176445"></a>
-
-#### 26 Local authority and members not to act while Commissioner in office
-
-While a Commissioner is in office, the local authority, the mayor or chairperson of the local authority, and any member of the local authority may not exercise or purport to exercise any power, right, or entitlement, or perform or purport to perform any function or duty conferred or imposed on him or her in that capacity by this or any other Act, or by any instrument or otherwise.
-
-1974 No 66 [s 692H](../1974/66-local-government-act-1974.md#DLM424008)
-
-<a id="DLM176446"></a>
-
-#### 27 Appointment and function of advisory committee
-
-(1) As soon as practicable after taking office, the Commissioner must appoint—
-
-- (a) 1 or more advisory committees whose members must all be members of the local authority or local authorities whose powers, functions, responsibilities, and duties the Commissioner has been appointed to exercise and perform; and
-- (b) such officers of the local authority or local authorities as the Commissioner thinks fit.
-
-(2) The function of an advisory committee is to advise the Commissioner on any matter relating to the exercise of the Commissioner's powers, rights, or entitlements or the performance of the Commissioner's functions or duties.
-
-1974 No 66 [s 692I](../1974/66-local-government-act-1974.md#DLM424011)
-
-<a id="DLM176447"></a>
-
-#### 28 Advances and guarantees of advances to Commissioner
-
-(1) The Minister of Finance may advance to the Commissioner on behalf of the local authority out of public money, without further appropriation than this clause, such funds as the Minister thinks fit to enable the Commissioner to exercise his or her powers and perform his or her functions and duties.
-
-(2) The Minister of Finance may, from time to time, on behalf of the Crown, give in respect of any advances made to the Commissioner on behalf of the local authority a guarantee, indemnity, or security under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
-
-1974 No 66 [s 692J](../1974/66-local-government-act-1974.md#DLM424014)
-
-<a id="DLM176448"></a>
-
-#### 29 Remuneration and expenses
-
-(1) All expenditure incurred by a Commissioner or Deputy Commissioner in exercising his or her powers and performing his or her functions under this Act or any other enactment, and the remuneration, allowances, and expenses of the Commissioner, Deputy Commissioner, and members of the advisory committee are to be paid out of the funds of the local authority.
-
-(2) If a Commissioner or Deputy Commissioner has been appointed in respect of more than 1 local authority, the expenditure, remuneration, allowances, and expenses referred to in subclause (1) must be apportioned between the local authorities in the manner determined by the Commissioner.
-
-(3) There must be paid to a Commissioner, Deputy Commissioner, and every member of the advisory committee appointed under [clause 27](#DLM176446) who is not an officer of the local authority or local authorities over whose district or districts the Commissioner has been appointed—
-
-- (a) remuneration by way of salary, fees, and allowances that may be fixed from time to time by the Minister with the concurrence of the Minister of Finance; and
-- (b) travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly as if those persons were members of a statutory Board within the meaning of that Act.
-
-1974 No 66 [s 692K](../1974/66-local-government-act-1974.md#DLM424019)
-
-<a id="DLM176449"></a>
-
-#### 30 Status of Commissioner and Deputy Commissioner for Disaster Recovery
-
-No person is to be treated as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) because he or she is appointed as a Commissioner for Disaster Recovery or Deputy Commissioner for Disaster Recovery.
-
-1974 No 66 [s 692B(5)](../1974/66-local-government-act-1974.md#DLM423885)
-
-<a id="DLM176450"></a>
-
-#### 31 Liability of Commissioner and Deputy Commissioner for Disaster Recovery
-
-No person is liable for any act done or omitted to be done by him or her in good faith in the performance or intended performance of his or her functions, duties, or powers as a Commissioner for Disaster Recovery or a Deputy Commissioner for Disaster Recovery.
-
-1974 No 66 [s 692G](../1974/66-local-government-act-1974.md#DLM424005)
 
 <a id="DLM176451"></a>
 
@@ -15625,88 +16410,43 @@ This Act amends the Building Act 2004.
 - (c) the Department of Conservation:
 - (d) any employee or agent of the Department of Conservation.
 
-**Search and Surveillance Act 2012**
+**Local Government Act 2002 Amendment Act 2012**
 
-2012-04-05
+2012-12-04
 
 see section 2
 
-<a id="DLM4845914"></a>
-
 #### 1 Title
 
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4845915"></a>
+This Act is the [Local Government Act 2002 Amendment Act 2012](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499201).
 
 #### 2 Commencement
 
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
+(1) Section 21 comes into force on 12 October 2013.
 
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+#### 3 Principal Act
 
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
+This Act amends the Local Government Act 2002 (the **principal Act**).
 
-<details><summary>Amendment history</summary>
+## Part 2 Transitional provision and consequential amendments
 
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
+#### 41 Commissioners and commissions currently appointed under principal Act
 
-</details>
+A Commissioner appointed under section 255 or a commission appointed under clause 14(a) of Schedule 15 of the principal Act and in office immediately before the commencement of this section is, on and from the commencement of this section, deemed to be a Commission appointed under Part 10 of the principal Act (as replaced by section 31 of this Act), and that Part applies with all necessary modifications.
 
-<a id="DLM4845918"></a>
+#### 42 Transitional provision relating to reorganisation proposals
 
-## Part 1 General provisions
+(1) This section applies to a reorganisation proposal made under Schedule 3 of the principal Act before the commencement of Part 1 of this Act.
 
-<a id="DLM4845919"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4845920"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4845921"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4845923"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
+(2) The principal Act continues to apply to the reorganisation proposal as if Part 1 of this Act had not been enacted.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -15746,6 +16486,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Act 2002 Amendment Act 2012](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499201) (2012 No 93)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 270](../2012/24-search-and-surveillance-act-2012.md#DLM2137016), [271](../2012/24-search-and-surveillance-act-2012.md#DLM2137017)
 
