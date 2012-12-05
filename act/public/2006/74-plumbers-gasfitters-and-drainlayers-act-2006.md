@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 5 December 2012
 
 **Assent:** 4 December 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Act is administered by the Department of Building and Housing.
+The Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM396781"></a>
 
@@ -43,7 +43,7 @@ OIC (SR 2010/46) 2010-04-01
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): Plumbers, Gasfitters, and Drainlayers Act 2006 (except sections 1, 2, 28–35, 142–145, and 172) brought into force, on 1 April 2010, by the [Plumbers, Gasfitters, and Drainlayers Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md#DLM2755412) (SR 2010/46).
+- Section 2(2): the rest of the Act brought into force, on 1 April 2010, by the [Plumbers, Gasfitters, and Drainlayers Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md#DLM2755412) (SR 2010/46).
 
 </details>
 
@@ -424,11 +424,18 @@ A body corporate that is responsible for any sanitary plumbing, gasfitting, or d
 (1) If the whole or any part of the district of any local authority in which [section 15(1)](#DLM397089) or [16(1)](#DLM397090) is in force is included within the district of any other local authority, that subsection, or those subsections, ceases or cease to apply to the district or part of the district so included unless—
 
 - (a) that subsection, or those subsections, is or are in force in the district of the last-mentioned local authority; or
-- (b) the Order in Council giving effect to the relevant reorganisation scheme under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) specifies that the subsection, or those subsections, is or are to continue in force in the first-mentioned district or part of the district.
+- (b) the Order in Council under [section 25](../2002/84-local-government-act-2002.md#DLM171834) of the Local Government Act 2002 specifies that the subsection, or those subsections, is or are to continue in force in the first-mentioned district or part of the district.
 
-(2) If the whole or any part of the district of a local authority is included within the district of any other local authority to which [section 15(1)](#DLM397089) or [16(1)](#DLM397090) is in force then, unless the Order in Council giving effect to the relevant reorganisation scheme under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) otherwise provides, that subsection, or those subsections, comes or come into force in the district or part of the district so included on the date on which the relevant reorganisation scheme becomes operative.
+(2) If the whole or any part of the district of a local authority is included within the district of any other local authority to which [section 15(1)](#DLM397089) or [16(1)](#DLM397090) is in force then, unless the Order in Council under [section 25](../2002/84-local-government-act-2002.md#DLM171834) of the Local Government Act 2002 otherwise provides, that subsection, or those subsections, comes or come into force in the district or part of the district so included on the date on which the relevant reorganisation scheme becomes operative.
 
 1976 No 69 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 17(2): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM397092"></a>
 
@@ -3443,9 +3450,9 @@ Definition of **infringement notice** in [section 2(1)](../1957/87-summary-proce
 
 ### 1 General
 
-This is a reprint of the Plumbers, Gasfitters, and Drainlayers Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Plumbers, Gasfitters, and Drainlayers Act 2006. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3455,7 +3462,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3483,5 +3490,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2012 (SR 2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 [Plumbers, Gasfitters, and Drainlayers Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md#DLM2755412) (SR 2010/46)
