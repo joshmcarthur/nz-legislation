@@ -9,9 +9,9 @@ assent: "2008-08-29"
 
 # Auckland Regional Amenities Funding Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 5 December 2012
 
 **Assent:** 29 August 2008
 
@@ -111,8 +111,6 @@ In this Act, unless the context otherwise requires,—
 
 **public notice** means a notice published in 1 or more newspapers circulating in the Auckland region
 
-**reorganisation scheme** has the meaning given to it by [section 5](../../public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
-
 **revenue from rates** means revenue from all rates set under the Local Government (Rating) Act 2002 except—
 
 - (a) the part of the revenue from any general rate set under [section 13](../../public/2002/6-local-government-rating-act-2002.md#DLM132218) of that Act that is to be applied to the provision of water supply or wastewater services; and
@@ -138,6 +136,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **contributing authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 4 **district**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 4 **Electoral College**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 **reorganisation scheme**: repealed, on 5 December 2012, by [section 43](../../public/2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 4 **revenue from rates** paragraph (d): repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -1339,7 +1338,7 @@ The Funding Board may liaise, consult, and, if it considers necessary, enter int
 
 ### 1 General
 
-This is a reprint of the Auckland Regional Amenities Funding Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland Regional Amenities Funding Act 2008. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1379,5 +1378,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../../public/2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
