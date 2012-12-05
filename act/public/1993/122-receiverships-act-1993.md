@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 5 December 2012
 
 **Assent:** 28 September 1993
 
@@ -1193,17 +1193,29 @@ Every reference to a director or the directors must be read as if it were a refe
 
 #### 3 References to liquidator
 
-Every reference to a liquidator, except the reference in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commissioner appointed under [section 255](../2002/84-local-government-act-2002.md#DLM174077) or [section 258](../2002/84-local-government-act-2002.md#DLM174081) of the Local Government Act 2002 or to a commission appointed under [clause 14](../2002/84-local-government-act-2002.md#DLM176421) of Schedule 15 of that Act.
+Every reference to a liquidator, except the reference in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
 
 1974 No 123 [s 122ZM(2)(b)](../1974/66-local-government-act-1974.md#DLM418725)
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3: amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM327795"></a>
 
 #### 4 References to liquidation
 
-Every reference to a liquidation, except the references in [section 30(3)](#DLM327741), must be read as if it were a reference to the appointment of a Commissioner under [section 255](../2002/84-local-government-act-2002.md#DLM174077) or [section 258](../2002/84-local-government-act-2002.md#DLM174081) of the Local Government Act 2002 or to a commission appointed under [clause 14](../2002/84-local-government-act-2002.md#DLM176421) of Schedule 15 of that Act.
+Every reference to a liquidation, except the references in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
 
 1974 No 123 [s 122ZM(2)(c)](../1974/66-local-government-act-1974.md#DLM418725)
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 4: amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM327796"></a>
 
@@ -1330,7 +1342,7 @@ Copies of the documents required by [sections 8(3)](#DLM327714), [11(4)](#DLM327
 
 ### 1 General
 
-This is a reprint of the Receiverships Act 1993. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Receiverships Act 1993. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1370,6 +1382,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
