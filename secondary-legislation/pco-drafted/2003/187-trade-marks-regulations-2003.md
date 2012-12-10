@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2012-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 2011
+**Version as at:** 10 December 2012
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 199](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165253) of the Trade Marks Act 2002, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -52,19 +52,14 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239)
 
-**address for service** means—
+**address for service** means––
 
-- (a) a business or residential address in New Zealand; or
-- (b) a post office box in New Zealand; or
-- (c) a document exchange box in New Zealand
+- (a) a postal address in New Zealand; or
+- (b) a post office box or document exchange box in New Zealand
 
 **agent** has the meaning set out in [regulation 19](#DLM201934)
 
-**business or residential address** means a physical street address, whether in or outside New Zealand; and does not include—
-
-- (a) an electronic address:
-- (b) a post office box:
-- (c) a document exchange box
+**case management facility** means the case management facility that may be accessed through the Commissioner’s website or web services
 
 **class** means a class of goods or services according to the Nice Classification
 
@@ -72,7 +67,7 @@ In these regulations, unless the context otherwise requires,—
 
 **communication address** means any address in or outside New Zealand; and includes an electronic address
 
-**filing date** means the date when a document is received at the Patent Office or an office approved by the Commissioner, as the case may be
+**filing date** means the date when a document is received at the Patent Office or by the Commissioner, as the case may be
 
 **hearing** has the meaning set out in [regulation 122](#DLM202385)
 
@@ -84,6 +79,10 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **address for service**: replaced, on 10 December 2012, by [regulation 4(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 3 **business address or residential address**: revoked, on 10 December 2012, by [regulation 4(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 3 **case management facility**: inserted, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 3 **filing date**: replaced, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 3 **Nice Classification**: substituted, on 16 September 2011, by [section 28(2)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
@@ -100,9 +99,16 @@ In these regulations, unless the context otherwise requires,—
 
 (1) Subject to subclause (3), all documents filed with the Commissioner must be in English or Māori.
 
-(2) The Commissioner may require a person who files a document in Māori to provide the Commissioner with a verified translation into English within the time that the Commissioner specifies.
+(2) The Commissioner may require a person who files a document in Māori to provide the Commissioner with a  translation into English within the time that the Commissioner specifies.
 
-(3) A person may, if it is necessary to do so, file a document that is not in English or Māori (for example, a convention document), but the document must be accompanied by a verified translation.
+(3) A person may, if it is necessary to do so, file a document that is not in English or Māori (for example, a convention document), but the document must be accompanied by a  translation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): amended, on 10 December 2012, by [regulation 5](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860318) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 4(3): amended, on 10 December 2012, by [regulation 5](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860318) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201915"></a>
 
@@ -126,28 +132,59 @@ A document, including written evidence, or bundle of documents filed with the Co
 - (b) in the case of a body corporate, the document must be signed by a director or other principal officer, or any other person who has, to the satisfaction of the Commissioner, authority to sign:
 - (c) in the case of an unincorporated association, the document may be signed by any person who appears to the Commissioner to be duly qualified.
 
-(2) A document may be signed in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 as if that Act were in force.
+(2) A document may be signed in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 .
 
 (3) An application made in accordance with these regulations by 2 or more joint applicants, and any document required to be signed that is part of the application, must be signed by each applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 10 December 2012, by [regulation 6](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860319) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201917"></a>
 
 #### 7 Electronic documents
 
-(1) Any requirement in these regulations that a document must be in writing is satisfied if the document complies with [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 as if that Act were in force.
+(1) Any requirement in these regulations that a document must be in writing is satisfied if the document complies with [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
 
-(2) Any requirement in these regulations that a document must be filed, served, or sent is satisfied if the document is given in accordance with [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 as if that Act were in force.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 10 December 2012, by [regulation 7(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860320) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 7(2): revoked, on 10 December 2012, by [regulation 7(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860320) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Filing documents
 
 <a id="DLM201919"></a>
 
-#### 8 Place where documents may be filed
+#### 8 Information or documents must be given electronically through case management facility
 
-A document that must be filed with the Commissioner may be filed at—
+(1) In this regulation,—
 
-- (a) the Patent Office; or
-- (b) other offices approved by the Commissioner.
+**give** means issue, supply, produce, provide, file, send, serve, or give in any other way
+
+**information or document** means any evidence, application, authority, request, form, certificate, statement, notice, or any other type of information or document that—
+
+- (a) is referred to in the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations; and
+- (b) relates to any trade mark application or registration, or proceedings.
+
+(2) Any information or document that a person must or may give to the Commissioner pursuant to any provision of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations must be given to the Commissioner by means of the case management facility.
+
+(3) Despite subclause (2), if the Commissioner is satisfied that a person is unable to access the case management facility because of any exceptional circumstances beyond the person’s control, the Commissioner may approve other means by which the information or document must be given to the Commissioner.
+
+(4) Any information or document that the Commissioner must or may give to a person pursuant to any provision of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations may be given to the person by means of the case management facility.
+
+(5) If the Commissioner gives any information or document to a person by means of the case management facility, the time at which that document or information is given to the person is when the information or document becomes accessible to the person through the case management facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 10 December 2012, by [regulation 8](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860321) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201920"></a>
 
@@ -158,10 +195,14 @@ A document that must be filed with the Commissioner may be filed at—
 (2) A document is in proper form only if—
 
 - (a) it is legible; and
-- (b) it complies with the requirements of these regulations; and
+- (b) it complies with the requirements of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) and these regulations; and
 - (c) it is accompanied by the prescribed fee.
 
-(3) A document that is filed electronically is received according to the rules contained in [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 as if that Act were in force.
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 10 December 2012, by [regulation 8](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860321) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201921"></a>
 
@@ -201,9 +242,18 @@ If a document is received on a day that is not a working day, or on the day that
 - (c) [section 73](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164650):
 - (d) [section 76](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164655).
 
-(2) As soon as practicable after the court has decided the application, the party who made the application must notify the Commissioner of the result, and, if an order has been sealed, provide the Commissioner with a copy of the order.
+(2) The party who made the application must, as soon as practicable—
+
+- (a) after the court has decided the application, notify the Commissioner of the result and, if an order has been sealed, provide the Commissioner with a copy of the order; or
+- (b) after the application is withdrawn or discontinued, notify the Commissioner of that event.
 
 (3) The Commissioner may, if the Commissioner thinks it appropriate, publish any order made by the court on an application or an appeal under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): replaced, on 10 December 2012, by [regulation 9](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860328) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201926"></a>
 
@@ -213,23 +263,30 @@ If a document is received on a day that is not a working day, or on the day that
 
 #### 13 Notification of address for service
 
-The following persons must file a notice of address for service with the Commissioner:
+(1) The following persons must file a notice of address for service with the Commissioner:
 
 - (a) an applicant in an application made in accordance with these regulations:
 - (b) the owner of a trade mark registered under the Act:
-- (c) the licensee of a trade mark registered under the Act:
+- (c) an agent:
 - (d) any party to a proceeding under these regulations.
+
+(2) For the purpose of any communication with the Commissioner in the name of 2 or more persons with different addresses, the Commissioner may require 1 address for service to be filed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 10 December 2012, by [regulation 10](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860329) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201928"></a>
 
 #### 14 Notification of business or residential address
 
-The following persons must file a notice of a business or residential address with the Commissioner:
+<details><summary>Amendment history</summary>
 
-- (a) an applicant in an application made in accordance with these regulations:
-- (b) the owner of a trade mark registered under the Act:
-- (c) the licensee of a trade mark registered under the Act:
-- (d) an agent.
+- Regulation 14: revoked, on 10 December 2012, by [regulation 10](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860329) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201929"></a>
 
@@ -241,7 +298,13 @@ A person may file a notice of a communication address with the Commissioner for 
 
 #### 16 Change of address
 
-A person who has filed a notice of an address for service, business or residential address, or communication address must, if the address has changed, as soon as practicable, file a notice of change of address.
+A person who has filed a notice of an address for service or communication address must, if the address has changed, as soon as practicable, file a notice of change of address.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 10 December 2012, by [regulation 11](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860331) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201931"></a>
 
@@ -252,6 +315,21 @@ A notice of address or a notice of change of address must—
 - (a) be in writing; and
 - (b) contain the name and the new address of the person giving the notice; and
 - (c) if a trade mark will be affected by a change of address, the number of that trade mark.
+
+<a id="DLM4925447"></a>
+
+#### 17A Commissioner may require address for service to be filed
+
+The Commissioner may, for the purposes of any procedure involving the Commissioner, require the owner of a trade mark or an applicant to file an address for service if the owner or applicant—
+
+- (a) does not have an agent with a New Zealand address; and
+- (b) is not domiciled in New Zealand or does not have a real or effective industrial or commercial establishment in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 10 December 2012, by [regulation 12](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860332) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201932"></a>
 
@@ -290,24 +368,35 @@ In these regulations, unless the context otherwise requires, **agent** means a p
 
 <a id="DLM201938"></a>
 
-#### 22 Principal of agent must file authority with Commissioner in certain cases
+#### 22 Commissioner may require principal of agent to file authority with Commissioner in certain cases
 
-(1) The principal (**X**) of an agent (**A**) must file with the Commissioner—
+(1) This rule applies if—
 
-- (a) a written authority in respect of A if the Commissioner requires it, within the time specified by Commissioner:
-- (b) if X appoints a new agent in place of A, a written authority in respect of the new agent, as soon as practicable after the new agent is appointed.
+- (a) the Commissioner receives a communication from a person who refers to himself or herself in the communication as an agent (A) of a principal (X) and, at the time of the communication, the Commissioner does not have an authority in respect of A that complies with the requirements in subclause (3); or
+- (b) the Commissioner has an authority in respect of an agent that complies with the requirements in subclause (3) and the Commissioner receives a communication informing the Commissioner that the principal (X) has appointed a new agent (A).
 
-(2) The authority must—
+(2) The Commissioner may, by notice in writing, require X to file with the Commissioner, within the specified time, a written authority in respect of A.
 
-- (a) be signed by X, and not by any agent; and
-- (b) contain the information set out in subclause (3).
+(3) The written authority must—
 
-(3) The authority must contain the following information:
+- (a) be signed by X and not by any agent; and
+- (b) contain the following information:
+  - (i) A's name and address for service; and
+  - (ii) if A is authorised to act in respect of a particular trade mark, the number of the trade mark; and
+  - (iii) a statement of any limitation on the authority of A to act on X's behalf.
 
-- (a) X's name and address for service:
-- (b) A's name:
-- (c) if A is authorised to act in respect of a particular trade mark, the number of the trade mark:
-- (d) a statement of any limitation on the authority of the agent to act for X.
+(4) In subclause (2),—
+
+- (a) **specified time** means the time that the Commissioner specifies in the notice given under subclause (2); and
+- (b) the specified time must be,—
+  - (i) if X's address is in New Zealand, not less than 1 month from the date on which the Commissioner receives the communication referred to in subclause (1):
+  - (ii) if X's address is outside New Zealand, not less than 2 months from the date on which the Commissioner receives the communication referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: replaced, on 10 December 2012, by [regulation 13](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860334) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201939"></a>
 
@@ -317,9 +406,15 @@ The Commissioner may refuse to recognise a person as an agent—
 
 - (a) who is suspended from practice before the Patent Office; or
 - (b) whose name has been removed from the register of patent attorneys under [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, and has not been restored to the register; or
-- (c) whose name has been removed from or struck off the roll of barristers and solicitors under the provisions of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), and has not been restored to the roll; or
+- (c) whose name has been removed from or struck off the roll of barristers and solicitors under the provisions of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), and has not been restored to the roll; or
 - (d) who is suspended from practice as a barrister or solicitor; or
 - (e) who has been convicted of an offence specified in [Part 10](../../../act/public/1961/43-crimes-act-1961.md#DLM329883) (except [sections 293 to 305](../../../act/public/1961/43-crimes-act-1961.md#DLM330754)) of the Crimes Act 1961 or who has been convicted of an equivalent offence in another country.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(c): amended, on 10 December 2012, by [regulation 14](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860337) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201940"></a>
 
@@ -400,10 +495,16 @@ In the course of a case management conference, the Commissioner may give directi
 - (a) S's name and address for service:
 - (b) if S has an agent, the agent's name:
 - (c) the nature of the application or notice of opposition to which the claim for substitution relates:
-- (d) a description or representation (including the number or numbers) of the trade mark or marks to which the application or opposition relates:
+- (d) the application or registration number or numbers:
 - (e) a statement describing how the right or interest on which S relies for substitution is vested in S.
 
 (2) The notice must be signed by S.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1)(d): replaced, on 10 December 2012, by [regulation 15](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860338) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201950"></a>
 
@@ -421,12 +522,18 @@ In the course of a case management conference, the Commissioner may give directi
 - (a) T's name and address for service:
 - (b) if T has an agent, the agent's name:
 - (c) the nature of the application to which T's claim for intervention relates:
-- (d) a description or representation (including the number or numbers) of the trade mark or marks to which the claim for intervention relates:
+- (d) the application or registration number or numbers:
 - (e) a statement describing T's interest in the proceeding.
 
 (3) The notice must be signed by T.
 
 (4) The Commissioner may allow T to intervene on the terms and conditions (including an undertaking as to costs) that the Commissioner thinks appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(2)(d): replaced, on 10 December 2012, by [regulation 16](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860339) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Production of documents
 
@@ -595,28 +702,48 @@ An applicant for registration of a trade mark is entitled to a refund of the app
 
 #### 42 Information required in application for registration on filing
 
-The application must contain the following information when it is filed:
+(1) The application must contain the following information when it is filed:
 
-- (a) the applicant's name and address for service or, in the case of joint applicants, the name of each applicant and an address for service:
+- (a) the applicant's name and address or, in the case of joint applicants, the name and address of each applicant unless [regulation 13(2)](#DLM201927) applies:
 - (b) a clear representation of the trade mark:
 - (c) if the application is for registration of a series of trade marks, a clear representation of each trade mark in the series:
 - (d) the goods and services for which registration is required.
 
+(2) The information provided under subclause 1(a) relating to the applicant's address may also contain any or all of the following:
+
+- (a) a telephone number:
+- (b) a fax number:
+- (c) an email address:
+- (d) an alternative address.
+
+(3) In this regulation, **address** means a postal address that is sufficiently detailed to enable the Commissioner to contact the applicant at that address.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(1)(a): replaced, on 10 December 2012, by [regulation 17(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860340) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 42(2): inserted, on 10 December 2012, by [regulation 17(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860340) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 42(3): inserted, on 10 December 2012, by [regulation 17(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860340) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
 <a id="DLM201970"></a>
 
-#### 43 Additional classes may be added after filing
+#### 43 Additional classes may be added until acceptance
 
-(1) An applicant for registration of a trade mark may apply to the Commissioner for a class or classes to be added after the application has been filed.
+(1) An applicant for registration of a trade mark may, until the time the application is accepted, apply to the Commissioner for a class or classes to be added.
 
 (2) The Commissioner may allow the addition of a class if—
 
-- (a) the application for addition is made within 1 month after the application for registration is filed; and
-- (b) the application is accompanied by the fee prescribed for an application to register in 1 class; and
-- (c) the goods or services to which the additional class or classes relate are within the original specification.
+- (a) the application is accompanied by the fee prescribed for an application to register in 1 class; and
+- (b) the goods or services to which the additional class or classes relate are within the original specification.
 
-(3) The Commissioner must not allow an application for addition if the applicant has previously deleted the goods or services to which the additional class relates from the application for registration.
+(3) The Commissioner must not allow an application for addition of a class if the applicant has previously deleted the goods or services to which the additional class relates from the application for registration.
 
-(4) The Commissioner must not extend the deadline in subclause (2)(a).
+<details><summary>Amendment history</summary>
+
+- Regulation 43: replaced, on 10 December 2012, by [regulation 18](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860342) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201971"></a>
 
@@ -624,7 +751,7 @@ The application must contain the following information when it is filed:
 
 An applicant must supply the following information before the application can be accepted, and may supply it after filing the application:
 
-- (a) the applicant's business or residential address, if this is different from the address for service; and
+- (a) the applicant's address for service; and
 - (b) whether the application is for a certification or a collective trade mark; and
 - (c) the class or classes of the edition of the Nice Classification in effect at the time of the application in which registration is sought; and
 - (d) in the case of a certification trade mark, the regulations governing the use of the trade mark approved by the Commissioner; and
@@ -637,6 +764,7 @@ An applicant must supply the following information before the application can be
 
 <details><summary>Amendment history</summary>
 
+- Regulation 44(a): replaced, on 10 December 2012, by [regulation 19](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860344) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 44(c): substituted, on 16 September 2011, by [section 28(3)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
@@ -682,11 +810,18 @@ The Commissioner may request further information from an applicant that will ass
 
 (1) The Commissioner may register a trade mark that includes the name or description of goods and services for those and other goods and services, if the name or description may vary in use.
 
-(2) The Commissioner must require the applicant to undertake that the name or description will be varied if used for goods and services covered by the specification that are not the named or described goods and services.
+(2) The Commissioner may require the applicant to undertake that the name or description will be varied if used for goods and services covered by the specification that are not the named or described goods and services.
 
-(3) The undertaking must be entered on the register.
+(3) Any undertaking must be entered on the register.
 
 (4) If the applicant does not give an undertaking as required, the Commissioner may refuse to register the trade mark for goods and services that are not the named or described goods and services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(2): amended, on 10 December 2012, by [regulation 20(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860345) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 48(3): amended, on 10 December 2012, by [regulation 20(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860345) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Division
 
@@ -793,7 +928,13 @@ An application for merger must contain the following information:
 
 #### 58 Applicant may modify documents
 
-After the documents referred to in [regulation 57(2)](#DLM201989) have been filed, and within 12 months after the application for registration was filed, the applicant may modify the documents in response to any advice the Commissioner may give as to their suitability.
+After the documents referred to in [regulation 57(2)](#DLM201989) have been filed and until the application for registration is accepted, the applicant may modify the documents in response to any advice the Commissioner may give as to their suitability.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58: replaced, on 10 December 2012, by [regulation 21](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860346) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Application for registration of collective trade mark
 
@@ -824,7 +965,7 @@ An application for registration of a collective trade mark must—
 - (b) if the applicant has an agent, the agent's name and address for service:
 - (c) the name of the deceased owner or deceased applicant for registration:
 - (d) if that person had an agent, the agent's name and address for service:
-- (e) a representation or description of each trade mark to which the [section 52](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164619) application relates:
+- (e) *\[Revoked\]*
 - (f) in the case of a registered trade mark, the registration number of each trade mark to which the [section 52](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164619) application relates:
 - (g) in the case of an application for registration of a trade mark by a deceased applicant, the number of the application:
 - (h) a statutory declaration by the applicant that—
@@ -832,6 +973,12 @@ An application for registration of a collective trade mark must—
   - (ii) the applicant is a qualified person.
 
 (3) Before registering the applicant as the owner of the trade mark, the Commissioner may require the applicant to provide further evidence that the Commissioner considers necessary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(2)(e): revoked, on 10 December 2012, by [regulation 22](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860348) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201995"></a>
 
@@ -856,11 +1003,43 @@ An application for registration of a collective trade mark must—
 
 (1) Before the deadline for a response to a notice of non-compliance has expired, the applicant for registration may apply to the Commissioner for an extension.
 
-(2) The Commissioner may allow an extension, in the Commissioner's discretion, and may allow subsequent extensions.
+(2) The Commissioner may allow an extension under this regulation, in the Commissioner's discretion, and may allow subsequent extensions.
 
-(3) The Commissioner must not allow an extension if the application for extension is made after the deadline has expired.
+(3) The Commissioner must not allow an extension under this regulation if the application for extension is made after the deadline has expired.
+
+(3A) Subclause (3) overrides [regulation 62A](#DLM4926032).
 
 (4) A request by an applicant for a hearing if the Commissioner refuses an extension must be made within 10 working days after the Commissioner notifies the applicant of the refusal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62(2): amended, on 10 December 2012, by [regulation 23(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860349) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 62(3): amended, on 10 December 2012, by [regulation 23(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860349) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 62(3A): inserted, on 10 December 2012, by [regulation 23(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860349) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926032"></a>
+
+#### 62A Applicant for registration of trade mark entitled to 1 extension in certain circumstances
+
+(1) This regulation applies to any deadline for doing anything under these regulations in relation to—
+
+- (a) an application for registration of a trade mark, up until the application is accepted:
+- (b) a proposal under [regulation 71](#DLM202311) to revoke the acceptance of a trade mark.
+
+(2) If a deadline to which this regulation applies has expired, an applicant is entitled to an extension of not more than 2 months after that expiry if the applicant—
+
+- (a) applies to the Commissioner, within 2 months after that expiry, for an extension of time to do the thing; and
+- (b) at the time of application, does the thing.
+
+(3) An applicant is entitled to only 1 extension under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62A: inserted, on 10 December 2012, by [regulation 24](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860350) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM201999"></a>
 
@@ -893,10 +1072,16 @@ An application for registration of a collective trade mark must—
 
 - (a) the applicant's name:
 - (b) if the applicant has an agent, the agent's name:
-- (c) a description or representation of the trade mark:
+- (c) *\[Revoked\]*
 - (d) the application number.
 
 (3) The notification must be signed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(2)(c): revoked, on 10 December 2012, by [regulation 25](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860352) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Alteration of application for registration
 
@@ -907,16 +1092,23 @@ An application for registration of a collective trade mark must—
 (1) A request under [section 37](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164499) of the Act by an applicant for the registration of a trade mark for the alteration of the application must—
 
 - (a) be in writing; and
-- (b) contain the information set out in subclause (2).
+- (b) contain the information set out in subclause (2); and
 - (c) be signed by the applicant.
 
 (2) The request for alteration must contain the following information:
 
 - (a) the applicant's name:
 - (b) if the applicant has an agent, the agent's name:
-- (c) a description or representation of the trade mark:
+- (c) *\[Revoked\]*
 - (d) the application number:
 - (e) the correction to be made to the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(1)(b): amended, on 10 December 2012, by [regulation 26(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860353) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 66(2)(c): revoked, on 10 December 2012, by [regulation 26(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860353) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202305"></a>
 
@@ -929,7 +1121,13 @@ An application for registration of a collective trade mark must—
 - (a) specify the ground or grounds for the Commissioner's opinion; and
 - (b) advise the applicant that the applicant may require a hearing; and
 - (c) specify a period of not less than 1 month after the date of the notification for the applicant to require a hearing; and
-- (d) advise the applicant that the Commissioner will reject the request at the end of that period if the applicant has not required a hearing.
+- (d) advise the applicant that the Commissioner will, subject to any extension allowed under [regulation 62A](#DLM4926032), reject the request at the end of that period if the applicant has not required a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(2)(d): amended, on 10 December 2012, by [regulation 27](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860354) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202306"></a>
 
@@ -950,7 +1148,13 @@ The Commissioner must, as soon as practicable, hold a hearing if the applicant r
 - (a) specify the ground or grounds for rejection; and
 - (b) advise the applicant that the applicant may require a hearing; and
 - (c) specify a period of not less than 1 month after the applicant has received the notification for the applicant to require a hearing; and
-- (d) advise the applicant that the Commissioner will reject the application at the end of that period if the applicant has not required a hearing.
+- (d) advise the applicant that the Commissioner will, subject to any extension allowed under [regulation 62A](#DLM4926032), reject the application at the end of that period if the applicant has not required a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(2)(d): amended, on 10 December 2012, by [regulation 28](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860355) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202309"></a>
 
@@ -971,7 +1175,13 @@ The Commissioner must, as soon as practicable, hold a hearing if the applicant r
 - (a) specify the ground or grounds for revocation; and
 - (b) advise the applicant that the applicant may require a hearing; and
 - (c) specify a period of not less than 1 month after the applicant has received the notification for the applicant to require a hearing; and
-- (d) advise the applicant that the Commissioner will revoke acceptance at the end of that period if the applicant has not required a hearing.
+- (d) advise the applicant that the Commissioner will subject to any extension allowed under [regulation 62A](#DLM4926032), revoke acceptance at the end of that period if the applicant has not required a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(2)(d): amended, on 10 December 2012, by [regulation 29](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860356) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202312"></a>
 
@@ -1004,10 +1214,19 @@ A notice of opposition to an application for registration of a trade mark must c
 
 - (a) the name and address for service of the opponent:
 - (b) if the opponent has an agent, the agent's name:
-- (c) a description or representation of the trade mark:
+- (c) *\[Revoked\]*
 - (d) the number of the application:
 - (e) the class or classes, or the goods or services, to which the opposition relates:
-- (f) the ground or grounds of opposition.
+- (f) the ground or grounds of opposition and the provisions of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) to which those grounds relate:
+- (g) if a ground of opposition relates to [section 25](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164474) of the Act, the trade mark numbers of the earlier trade marks.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74(c): revoked, on 10 December 2012, by [regulation 30(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860357) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 74(f): replaced, on 10 December 2012, by [regulation 30(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860357) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 74(g): inserted, on 10 December 2012, by [regulation 30(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860357) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202317"></a>
 
@@ -1046,7 +1265,13 @@ If an application for registration is opposed by more than 1 opponent, the Commi
 
 #### 79 Time for sending counter-statement
 
-An applicant for registration to whom a notice of opposition has been sent must file a counter-statement to the notice with the Commissioner within 2 months after the applicant received the notice.
+An applicant for registration to whom a notice of opposition has been sent must file a counter-statement to the notice with the Commissioner within 2 months after the notice was sent to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79: amended, on 10 December 2012, by [regulation 31](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860358) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202323"></a>
 
@@ -1073,13 +1298,19 @@ The Commissioner must, as soon as practicable after a counter-statement is filed
 
 #### 82 Opponent must file evidence
 
-(1) Within 2 months after the opponent (**O**) has received a copy of the counter-statement, O must—
+(1) Within 2 months after a copy of the counter-statement is sent to the opponent (**O**), O must—
 
 - (a) file evidence in support of the opposition; or
 - (b) notify the Commissioner that O does not intend to file evidence; or
 - (c) notify the Commissioner that O withdraws the application.
 
 (2) The Commissioner must notify the applicant as soon as practicable after O has taken one of the steps under subclause (1)(b) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82(1): amended, on 10 December 2012, by [regulation 32](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860359) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202327"></a>
 
@@ -1129,12 +1360,19 @@ An application for rectification must contain the following information:
 
 - (a) the applicant's name and address for service:
 - (b) if the applicant has an agent, the agent's name:
-- (c) a description or representation of the trade mark to which the application relates:
+- (c) *\[Revoked\]*
 - (d) the number of the registration of the trade mark to which the application for rectification relates:
 - (e) the class or classes to which the application relates:
 - (f) the extent to which rectification is sought:
-- (g) the grounds for rectification:
+- (g) the grounds for rectification and the provisions of the Act to which those grounds relate:
 - (h) in the case of an application by a person who is not the owner of the trade mark, a statement of the basis on which the applicant claims to be a person who has an interest for the purposes of [section 76(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164655) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87(c): revoked, on 10 December 2012, by [regulation 33(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860360) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 87(g): amended, on 10 December 2012, by [regulation 33(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860360) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Opposition to rectification
 
@@ -1142,9 +1380,15 @@ An application for rectification must contain the following information:
 
 #### 88 Owner may oppose rectification
 
-(1) The owner of a trade mark in respect of which another person has applied for rectification may oppose the application by filing a counter-statement with the Commissioner within 2 months after receiving a copy of the application.
+(1) The owner of a trade mark in respect of which another person has applied for rectification may oppose the application by filing a counter-statement with the Commissioner within 2 months after being sent a copy of the application.
 
 (2) If the owner does not file a counter-statement within 2 months, the Commissioner must determine the application on the documents filed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(1): amended, on 10 December 2012, by [regulation 34](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860361) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202335"></a>
 
@@ -1167,13 +1411,19 @@ An application for rectification must contain the following information:
 
 #### 90 Applicant for rectification must file evidence
 
-(1) Within 2 months after receiving a copy of the counter-statement, the applicant (**A**) must—
+(1) Within 2 months after being sent a copy of the counter-statement, the applicant (**A**) must—
 
 - (a) file evidence in support of the application; or
 - (b) notify the Commissioner that A does not intend to file evidence; or
 - (c) notify the Commissioner that A withdraws the application.
 
 (2) The Commissioner must notify the owner as soon as practicable after A has taken one of the steps under subclause (1)(b) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90(1): amended, on 10 December 2012, by [regulation 35](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860362) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202338"></a>
 
@@ -1225,11 +1475,18 @@ An application for revocation must contain the following information:
 
 - (a) the applicant's name and address for service:
 - (b) if the applicant has an agent, the agent's name:
-- (c) a description or representation of the trade mark to which the application relates:
+- (c) *\[Revoked\]*
 - (d) the number of the registration of the trade mark to which the application for revocation relates:
 - (e) the class or classes or goods or services to which the application relates:
-- (f) the grounds for revocation:
+- (f) the grounds for revocation and the provisions of the Act to which those grounds relate:
 - (g) a statement of the basis on which the applicant claims to be a person aggrieved for the purposes of [section 65(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164639) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95(c): revoked, on 10 December 2012, by [regulation 36(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860363) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 95(f): amended, on 10 December 2012, by [regulation 36(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860363) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Opposition to application for revocation for non-use
 
@@ -1237,7 +1494,7 @@ An application for revocation must contain the following information:
 
 #### 96 Owner or licensee may oppose revocation by filing counter-statement and evidence of use
 
-(1) The owner or licensee of a trade mark that is the subject of an application for revocation for non-use may oppose the application by filing the following documents within 2 months after the owner or licensee received the application:
+(1) The owner or licensee of a trade mark that is the subject of an application for revocation for non-use may oppose the application by filing the following documents within 2 months after the owner or licensee has been sent the application:
 
 - (a) a counter-statement that complies with [regulation 97](#DLM202347); and
 - (b) evidence of—
@@ -1247,6 +1504,12 @@ An application for revocation must contain the following information:
 (2) If the owner or licensee does not, within the period specified, file the counter-statement and, if applicable, evidence of use of the mark, the Commissioner must determine the application on the documents filed by the applicant.
 
 (3) The Commissioner must, as soon as practicable, send a copy of the counter-statement and any supporting documents to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96(1): amended, on 10 December 2012, by [regulation 37](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860364) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202347"></a>
 
@@ -1268,7 +1531,7 @@ An application for revocation must contain the following information:
 
 #### 98 Applicant for revocation for non-use must file evidence
 
-(1) Within 2 months after receiving a copy of the counter-statement and the evidence, if any, of use of the trade mark or special circumstances of the kind referred to in [section 66(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164640) of the Act, the applicant (**A**) must—
+(1) Within 2 months after being sent a copy of the counter-statement and the evidence, if any, of use of the trade mark or special circumstances of the kind referred to in [section 66(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164640) of the Act, the applicant (**A**) must—
 
 - (a) file evidence in support of the application; or
 - (b) notify the Commissioner that A does not intend to file evidence; or
@@ -1280,6 +1543,12 @@ An application for revocation must contain the following information:
 
 - (a) A does not within the applicable deadline file evidence or notify the Commissioner that A does not intend to file evidence; or
 - (b) A notifies the Commissioner that A withdraws the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 98(1): amended, on 10 December 2012, by [regulation 38](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860365) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202350"></a>
 
@@ -1324,7 +1593,7 @@ The applicant for revocation for non-use may, if the owner or licensee has filed
 
 #### 103 Applicant for revocation on grounds other than non-use must file evidence
 
-(1) Within 2 months after receiving a copy of the counter-statement, the applicant (**A**) must—
+(1) Within 2 months after being sent a copy of the counter-statement, the applicant (**A**) must—
 
 - (a) file evidence in support of the application; or
 - (b) notify the Commissioner that A does not intend to file evidence; or
@@ -1336,6 +1605,12 @@ The applicant for revocation for non-use may, if the owner or licensee has filed
 
 - (a) A does not within the applicable deadline file evidence or notify the Commissioner that A does not intend to file evidence; or
 - (b) A notifies the Commissioner that A withdraws the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103(1): amended, on 10 December 2012, by [regulation 39](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860366) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202357"></a>
 
@@ -1376,11 +1651,18 @@ An application for a declaration of invalidity must contain the following inform
 
 - (a) the applicant's name and address for service:
 - (b) if the applicant has an agent, the agent's name:
-- (c) a description or representation of the trade mark to which the application relates:
+- (c) *\[Revoked\]*
 - (d) the number of the registration of the trade mark to which the application for a declaration of invalidity relates:
 - (e) the class or classes or goods or services to which the application relates:
-- (f) the grounds for a declaration of invalidity:
+- (f) the grounds for a declaration of invalidity and the provisions of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) to which those grounds relate:
 - (g) a statement of the basis on which the applicant claims to be a person aggrieved for the purposes of [section 73(1)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164650) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 107(c): revoked, on 10 December 2012, by [regulation 40(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860367) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 107(f): amended, on 10 December 2012, by regulation 40(2) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Opposition to application for declaration of invalidity
 
@@ -1388,11 +1670,17 @@ An application for a declaration of invalidity must contain the following inform
 
 #### 108 Owner may oppose application for declaration of invalidity by filing counter-statement
 
-(1) The owner of a trade mark that is the subject of an application to the Commissioner for a declaration of invalidity may oppose the application by filing, within 2 months after the owner received the application, a counter-statement that complies with [regulation 109](#DLM202365).
+(1) The owner of a trade mark that is the subject of an application to the Commissioner for a declaration of invalidity may oppose the application by filing, within 2 months after the owner is sent the application, a counter-statement that complies with [regulation 109](#DLM202365).
 
 (2) If the owner does not, within the period specified, file the counter-statement, the Commissioner must determine the application on the documents filed by the applicant.
 
 (3) The Commissioner must, as soon as practicable, send a copy of the counter-statement to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 108(1): amended, on 10 December 2012, by [regulation 41](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860368) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202365"></a>
 
@@ -1413,7 +1701,7 @@ An application for a declaration of invalidity must contain the following inform
 
 #### 110 Applicant for declaration of invalidity must file evidence
 
-(1) Within 2 months after receiving a copy of the counter-statement, the applicant (**A**) must—
+(1) Within 2 months after being sent a copy of the counter-statement, the applicant (**A**) must—
 
 - (a) file evidence in support of the application; or
 - (b) notify the Commissioner that A does not intend to file evidence; or
@@ -1425,6 +1713,12 @@ An application for a declaration of invalidity must contain the following inform
 
 - (a) A does not within the applicable deadline file evidence or notify the Commissioner that A does not intend to file evidence; or
 - (b) A notifies the Commissioner that A withdraws the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 110(1): amended, on 10 December 2012, by [regulation 42](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860369) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202368"></a>
 
@@ -1459,11 +1753,17 @@ An applicant for a declaration of invalidity may, if the owner has filed evidenc
 - (b) be signed by the owner; and
 - (c) contain the following information:
   - (i) the trade mark's registration number:
-  - (ii) a representation or description of the trade mark:
+  - (ii) *\[Revoked\]*
   - (iii) the owner's name:
   - (iv) if the owner has an agent, the agent's name:
   - (v) if registration is cancelled in part only, a list of the goods, services, or classes for which registration is to be cancelled:
   - (vi) if registration is cancelled in part, a copy of the amended specification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 113(2)(c)(ii): revoked, on 10 December 2012, by [regulation 43](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860370) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Application by aggrieved person for cancellation or alteration of registration
 
@@ -1487,12 +1787,18 @@ An application for cancellation or alteration of registration under [section 62]
 
 - (a) the applicant's name and address for service:
 - (b) if the applicant has an agent, the agent's name:
-- (c) a description or representation of the trade mark to which the application relates:
+- (c) *\[Revoked\]*
 - (d) the number of the registration of the trade mark to which the application relates:
 - (e) the class or classes or goods or services to which the application relates:
 - (f) the extent to which cancellation or alteration is sought:
 - (g) the grounds for cancellation or alteration:
 - (h) a statement of the basis on which the applicant claims to be an aggrieved person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 115(c): revoked, on 10 December 2012, by [regulation 44](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860371) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Opposition to cancellation or alteration
 
@@ -1500,9 +1806,15 @@ An application for cancellation or alteration of registration under [section 62]
 
 #### 116 Owner may oppose cancellation or alteration
 
-(1) The owner of a trade mark in respect of which another person has applied for cancellation or alteration of registration under [section 62](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164635), [section 63](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164636), or [section 64](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164637) of the Act may oppose the application by filing a counter-statement with the Commissioner within 2 months after receiving a copy of the application.
+(1) The owner of a trade mark in respect of which another person has applied for cancellation or alteration of registration under [section 62](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164635), [section 63](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164636), or [section 64](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164637) of the Act may oppose the application by filing a counter-statement with the Commissioner within 2 months after being sent a copy of the application.
 
 (2) If the owner does not file a counter-statement within 2 months, the Commissioner must determine the application on the documents filed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 116(1): amended, on 10 December 2012, by [regulation 45](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860372) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202378"></a>
 
@@ -1525,13 +1837,19 @@ An application for cancellation or alteration of registration under [section 62]
 
 #### 118 Applicant for cancellation or alteration must file evidence
 
-(1) Within 2 months after receiving a copy of the counter-statement, the applicant (**A**) must—
+(1) Within 2 months after being sent a copy of the counter-statement, the applicant (**A**) must—
 
 - (a) file evidence in support of the application; or
 - (b) notify the Commissioner that A does not intend to file evidence; or
 - (c) notify the Commissioner that A withdraws the application.
 
 (2) The Commissioner must notify the owner opposing the application as soon as practicable after A has taken one of the steps under subclause (1)(b) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 118(1): amended, on 10 December 2012, by [regulation 46](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860373) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202381"></a>
 
@@ -1706,6 +2024,66 @@ The following matters, additional to the matters specified in [section 182(a) to
 - (b) contain the name and communication address of the person making the request; and
 - (c) be accompanied by the prescribed fee.
 
+### Division of trade mark registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 December 2012, by [regulation 47](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860374) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926402"></a>
+
+#### 131A Owner of trade mark may apply for division of registration
+
+(1) An owner of a trade mark may apply to the Commissioner for division of registration of the trade mark.
+
+(2) An application for division must—
+
+- (a) be in writing; and
+- (b) contain the information set out in [regulation 131B](#DLM4926403).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 131A: inserted, on 10 December 2012, by [regulation 47](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860374) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926403"></a>
+
+#### 131B Information required for application for division
+
+An application for division of registration must contain the following information:
+
+- (a) the owner's name and address:
+- (b) if the owner has an agent, the agent's name:
+- (c) the registration number of the trade mark:
+- (d) in the case of division of a series of marks, the part of the series to be divided out:
+- (e) in the case of division of classes, a list of the classes to be divided out:
+- (f) in the case of division of goods or services, a list of the goods or services to be divided out:
+- (g) if the registration is subject to a proceeding filed with the Commissioner, a statement that the other party, or parties, to the proceeding have consented to the application for division.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 131B: inserted, on 10 December 2012, by [regulation 47](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860374) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926404"></a>
+
+#### 131C Effect of division of registration
+
+If the Commissioner allows an application for division of registration, the part that is divided out—
+
+- (a) is independent of the original registration:
+- (b) retains the filing date of the original registration.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 131C: inserted, on 10 December 2012, by [regulation 47](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860374) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
 ### Renewal of registration
 
 <a id="DLM202398"></a>
@@ -1738,11 +2116,13 @@ The following matters, additional to the matters specified in [section 182(a) to
 (2) The application must contain the following information:
 
 - (a) the trade mark's registration number:
-- (b) a representation or description of the trade mark:
-- (c) the owner's name and address for service:
-- (d) if the owner has an agent, the agent's name:
-- (e) the name and communication address of the person paying the renewal fee:
-- (f) if the trade mark is registered in more than 1 class, details of the class or classes for which registration is to be renewed.
+- (b) if the trade mark is registered in more than 1 class, details of the class or classes for which registration is to be renewed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 133(2): replaced, on 10 December 2012, by [regulation 48](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860379) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 ### Restoration to register
 
@@ -1765,15 +2145,14 @@ A request under [section 78(a)](../../../act/public/2002/49-trade-marks-act-2002
 - (a) be in writing; and
 - (b) be signed by the owner; and
 - (c) contain the following information:
-  - (i) the trade mark's registration number:
-  - (ii) a representation or description of the trade mark:
-  - (iii) the owner's name:
-  - (iv) if the owner has an agent, the agent's name:
-  - (v) the new name or address to be entered on the register.
+  - (i) the owner's name:
+  - (ii) if the owner has an agent, the agent's name:
+  - (iii) the new name or address to be entered on the register.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 135: substituted, on 16 September 2011, by [section 28(4)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 135(c): replaced, on 10 December 2012, by [regulation 49](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860380) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
 
@@ -1787,11 +2166,16 @@ A request under [section 78(b)](../../../act/public/2002/49-trade-marks-act-2002
 - (b) be signed by the owner; and
 - (c) contain the following information:
   - (i) the trade mark's registration number:
-  - (ii) a representation or description of the trade mark:
-  - (iii) the owner's name:
-  - (iv) if the owner has an agent, the agent's name:
-  - (v) a list of the goods, services, or classes to be struck out:
-  - (vi) if part of a class is to be struck out, a copy of the amended specification.
+  - (ii) the owner's name:
+  - (iii) if the owner has an agent, the agent's name:
+  - (iv) a list of the goods, services, or classes to be struck out:
+  - (v) if part of a class is to be struck out, a copy of the amended specification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 136(c): replaced, on 10 December 2012, by [regulation 50](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860381) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202805"></a>
 
@@ -1803,16 +2187,15 @@ A request under [section 78(c)](../../../act/public/2002/49-trade-marks-act-2002
 - (b) be signed by the owner; and
 - (c) contain the following information:
   - (i) the trade mark's registration number:
-  - (ii) a representation or description of the trade mark:
-  - (iii) the owner's name:
-  - (iv) if the owner has an agent, the agent's name:
-  - (v) the memorandum to be entered, the alteration to be made to a memorandum, or the memorandum to be removed (as the case may be).
+  - (ii) the owner's name:
+  - (iii) if the owner has an agent, the agent's name:
+  - (iv) the memorandum to be entered, the alteration to be made to the memorandum, or the memorandum to be removed (as the case may be).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 137 heading: amended, on 16 September 2011, by [section 28(5)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Regulation 137: amended, on 16 September 2011, by [section 28(6)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Regulation 137(c)(v): substituted, on 16 September 2011, by [section 28(7)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 137(c): replaced, on 10 December 2012, by [regulation 51](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860382) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
 
@@ -1828,11 +2211,19 @@ A request under [section 78(c)](../../../act/public/2002/49-trade-marks-act-2002
 
 - (a) the owner's name:
 - (b) if the owner has an agent, the agent's name:
-- (c) a description or representation of the trade mark to which the disclaimer relates:
-- (d) the application number or registration number of the trade mark to which the disclaimer relates:
-- (e) if the owner disclaims, a description of that part of the trade mark that is disclaimed.
+- (c) the application number or registration number of the trade mark to which the disclaimer relates:
+- (d) if the owner disclaims, a description of that part of the trade mark that is disclaimed.
+- (e) *\[Revoked\]*
 
 (3) The notice must be signed by the owner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 138(2)(c): replaced, on 10 December 2012, by [regulation 52](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860383) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 138(2)(d): replaced, on 10 December 2012, by [regulation 52](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860383) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 138(2)(e): revoked, on 10 December 2012, by [regulation 52](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860383) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202808"></a>
 
@@ -1872,6 +2263,81 @@ An applicant for conversion may nominate registration in additional classes if g
 
 - (a) convert the specification in the proposed form; and
 - (b) enter the date of the conversion in the register.
+
+<a id="DLM4926426"></a>
+
+## Part 15A Conversion of specification by Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Part 15A: inserted, on 10 December 2012, by [regulation 53](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860384) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926427"></a>
+
+#### 142A Application
+
+This Part—
+
+- (a) applies to any trade mark that is registered with a specification classified under Schedule 3 or 4 of the Trade Marks Regulations 1954 or any previous edition of the Nice Classification; and
+- (b) provides for the conversion of the specification of that trade mark to a classification under the Nice Classification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 142A: inserted, on 10 December 2012, by [regulation 53](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860384) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926428"></a>
+
+#### 142B Conversion process
+
+For the purpose of converting the specification of a trade mark to which this Part applies to a classification under the Nice Classification, the Commissioner may write to the owner of each trade mark registration that does not conform to the Nice Classification as at that date—
+
+- (a) informing the owner of the Commissioner's intention to convert the classification and the proposed form of that conversion; and
+- (b) requiring the owner to respond, within 1 month after the date shown on the letter (the **required date**), by either—
+  - (i) accepting the conversion; or
+  - (ii) suggesting an alternative form of conversion (which may include, without limitation, nominating registration in additional classes if goods or services classified in a single class under Schedule 3 or 4 of the Trade Marks Regulations 1954 or any previous edition of the Nice Classification fall into additional classes under the Nice Classification); and
+- (c) informing the owner that, if he or she does not respond by the required date, the classification may be converted as proposed by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 142B: inserted, on 10 December 2012, by [regulation 53](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860384) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926429"></a>
+
+#### 142C Where owner fails to respond
+
+If the owner does not respond by the required date, the Commissioner may—
+
+- (a) convert the specification as proposed by the Commissioner; and
+- (b) enter the date of the conversion in the register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 142C: inserted, on 10 December 2012, by [regulation 53](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860384) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+<a id="DLM4926430"></a>
+
+#### 142D Response by owner
+
+(1) If, by the required date, the owner responds to the Commissioner suggesting an alternative form of conversion, the Commissioner must—
+
+- (a) determine the form of conversion; and
+- (b) notify the owner of the determination.
+
+(2) If the owner disagrees with the form of conversion determined by the Commissioner, he or she may request a hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 142D: inserted, on 10 December 2012, by [regulation 53](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860384) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM202813"></a>
 
@@ -1922,18 +2388,35 @@ An applicant for conversion may nominate registration in additional classes if g
 
 - (a) the name of the person (**C**) who assigned or transmitted the trade mark:
 - (b) if C has an agent, the agent's name:
-- (c) the name, address for service, and business or residential address of the person (**D**) to whom C assigned or transmitted the trade mark:
+- (c) the name and address for service of the person (**D**) to whom C assigned or transmitted the trade mark:
 - (d) if D has an agent, the agent's name:
-- (e) a description or representation of the trade mark that has been assigned or transmitted:
+- (e) *\[Revoked\]*
 - (f) whether the assignment or transmission was full or partial:
 - (g) the date on which the assignment or transmission became effective:
 - (h) the class or classes that were assigned or transmitted:
 - (i) in the case of the assignment or transmission of some only of the goods or services within a classification, a statement of the goods or services assigned or transmitted:
 - (j) the application or registration number of the trade mark:
-- (k) a copy of the document of assignment or transmission or other documents acceptable to the Commissioner that are proof of D's title to the trade mark:
+- (k) except as provided in subclause (2), a copy of the document of assignment or transmission or other documents acceptable to the Commissioner that are proof of D's title to the trade mark:
 - (l) if the assignment or transmission has resulted in the cancellation or amendment of the registration of a licensee, a statement that the licensee has been notified of the assignment or transmission.
 
-(2) The Commissioner may require an applicant under [section 82(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164665) of the Act to provide any additional information and documents that the Commissioner considers necessary.
+(2) If the assignment or transmission of the trade mark is the result of a contract,—
+
+- (a) the Commissioner may request the applicant under [section 82(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164665) of the Act to submit with the application any one of the following documents:
+  - (i) a copy of the contract of assignment:
+  - (ii) an extract of the contract:
+  - (iii) a certificate of transfer:
+  - (iv) a transfer document; and
+- (b) a document described in paragraph (a) does not have to be certified for the purposes of the application; and
+- (c) the Commissioner may require the applicant to provide further information if the Commissioner has reasonable grounds to doubt the veracity of any information contained in the application or in any document submitted with the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 146(1)(c): amended, on 10 December 2012, by [regulation 54(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 146(1)(e): revoked, on 10 December 2012, by [regulation 54(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 146(1)(k): amended, on 10 December 2012, by [regulation 54(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 146(2): replaced, on 10 December 2012, by [regulation 54(4)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
 
 <a id="DLM4131697"></a>
 
@@ -2348,18 +2831,23 @@ All fees must be paid in New Zealand currency.
 
 [r 167](#DLM202847)
 
-| **Activity** | **Fee** <br>**($)** |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 10 December 2012, by [regulation 55](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860391) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+
+</details>
+
+|  |  |
 | --- | --- |
-| Request for search advice per class | 20.00 |
-| Request for preliminary advice per class | 20.00 |
-| Application to register a trade mark in 1 class | 100.00 |
-| Renewal of registration of a trade mark in 1 class | 250.00 |
-| Notice of opposition to registration of a trade mark | 300.00 |
-| Hearing by Commissioner for each party | 750.00 |
-| Certificates, certified copies, or extracts from register | 30.00 |
-| Photocopying — per page (by office) | 0.89 |
-| Photocopying — per page (self-service) | 0.18 |
-| Application for declaration of invalidity of registration | 300.00 |
+| **Activity** | **Fee**<br>**($)** |
+| Request for search advice per class | 40.00 |
+| Request for preliminary advice per class | 40.00 |
+| Application to register a trade mark in 1 class | 150.00 |
+| Renewal of registration of a trade mark in 1 class | 350.00 |
+| Notice of opposition to registration of a trade mark | 350.00 |
+| Hearing by Commissioner for each party | 850.00 |
+| Application for revocation of registration of trade mark | 350.00 |
+| Application for declaration of invalidity of registration | 350.00 |
 
 <a id="DLM4131908"></a>
 
@@ -2849,7 +3337,7 @@ Date of notification in *Gazette*: 7 August 2003.
 
 ### 1 General
 
-This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 10 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2889,6 +3377,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Regulations 2012](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860300) (SR 2012/336)
 
 [Trade Marks Amendment Regulations 2011](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046317) (SR 2011/342)
 
