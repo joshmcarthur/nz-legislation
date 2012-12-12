@@ -9,9 +9,9 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 12 December 2012
 
 **Assent:** 21 December 2005
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Agriculture and Foresty.
+This Act is administered by the Ministry for Primary Industries.
 
 <a id="DLM363862"></a>
 
@@ -80,6 +80,8 @@ In this Act, unless the context otherwise requires,—
 
 **disciplinary hearing** means a hearing by the Council conducted under [sections 47 to 49](#DLM364294)
 
+**health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
 **institution** means a university, veterinary college, or other institution providing tertiary education in veterinary science
 
 **judicial committee** means a judicial committee appointed under [section 83](#DLM364642)
@@ -136,6 +138,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) who is a registered person; and
 - (b) who holds a current practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **health practitioner**: inserted, on 12 December 2012, by [section 4](../2012/116-veterinarians-amendment-act-2012.md#DLM4989103) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 <a id="DLM364230"></a>
 
@@ -457,10 +465,13 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 
 (2) At the end of a period of suspension, a person's registration is immediately reinstated and the Council must reissue to the person his or her certificate of registration.
 
-(3) Subsection (1) applies in relation to the suspension of a person's registration unless the Council—
+(3) Subsection (2) applies unless the Council cancels the person's registration before the end of the period of suspension.
 
-- (a) cancels the person's registration before the end of the period of suspension; or
-- (b) reinstates the person's registration before the end of the period of suspension.
+<details><summary>Amendment history</summary>
+
+- Section 20(3): replaced, on 12 December 2012, by [section 5](../2012/116-veterinarians-amendment-act-2012.md#DLM4989123) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 ### Offences relating to registration
 
@@ -627,6 +638,26 @@ A practising certificate must state—
 A practising certificate continues in force until the close of the date of its expiry unless it is sooner cancelled or suspended under this Act.
 
 1994 No 107 s 7(2)
+
+<a id="DLM4999107"></a>
+
+#### 28A Extension of expiry date of certificate on application for new certificate
+
+(1) This section applies where—
+
+- (a) a person who is the holder of an existing practising certificate applies for a new practising certificate before the expiry of his or her existing practising certificate; and
+- (b) the application complies with [section 24(2)](#DLM364260).
+
+(2) Despite [section 28](#DLM364265), the applicant's existing practising certificate continues in force until the earlier of—
+
+- (a) the date that a new certificate is issued under [section 26(1)](#DLM364262); or
+- (b) the date that the Council notifies the applicant under [section 26(3)(d)](#DLM364262) that it is not satisfied that he or she meets the requirements for the issue of a new certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 12 December 2012, by [section 6](../2012/116-veterinarians-amendment-act-2012.md#DLM4989124) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 <a id="DLM364266"></a>
 
@@ -999,7 +1030,7 @@ In the performance and exercise of its decision-making functions and powers unde
 
 #### 48 Council has powers of Commission of Inquiry
 
-For the purposes of a disciplinary hearing, the Council has the powers of a commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) and the provisions of that Act, except [sections 11](#DLM364240) and [12](#DLM364242) (which relate to costs) apply as if the hearing were an inquiry under that Act.
+For the purposes of a disciplinary hearing, the Council has the powers of a commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) and the provisions of that Act, except [sections 11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172) and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174) (which relate to costs) apply as if the hearing were an inquiry under that Act.
 
 1994 No 107 s 35
 
@@ -1155,10 +1186,13 @@ If money payable by a specified person under [section 51(1)(i), (1)(j), or (3)](
   - (i) the name and address of the medical practitioner who is to conduct the examination; and
   - (ii) the date by which the examination is to take place (being a date not earlier than 5 working days after the notice is served on the specified person); and
 - (d) inform the specified person that—
-  - (i) he or she may attend the examination with another person who may be a support person or an observer; and
-  - (ii) he or she may refuse to undertake the examination, but that the Council may, despite the refusal, act under [section 57(1)](#DLM364609) in any event.
+  - (i) he or she may attend the examination with another person, who may be a support person or an observer; and
+  - (ii) the medical practitioner conducting the examination may consult with any other health practitioner regarding the examination; and
+  - (iii) the specified person may refuse to undertake the examination, but that the Council may, despite the refusal, act under [section 57(1)](#DLM364609) in any event.
 
 (3) Before giving a notice under this section, the Council must endeavour to consult with the specified person about the medical practitioner who is to conduct the examination.
+
+(3A) The medical practitioner conducting the examination may consult with another health practitioner who the medical practitioner considers is able to assist in the completion of the examination or in the completion of the report under subsection (4).
 
 (4) The medical practitioner must, as soon as practicable after conducting an examination, make a written report to the Council.
 
@@ -1168,6 +1202,13 @@ If money payable by a specified person under [section 51(1)(i), (1)(j), or (3)](
 - (b) give the specified person a reasonable opportunity to make submissions and be heard on the matter (either personally or by counsel or agent).
 
 1994 No 107 s 41(1)–(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2)(d): replaced, on 12 December 2012, by [section 7(1)](../2012/116-veterinarians-amendment-act-2012.md#DLM4989126) of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 55(3A): inserted, on 12 December 2012, by [section 7(2)](../2012/116-veterinarians-amendment-act-2012.md#DLM4989126) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 <a id="DLM364608"></a>
 
@@ -1618,7 +1659,13 @@ Subject to the Council's direction, a committee may regulate its own procedure.
 
 (2) An annual report must include the audited financial statements of the Council for the relevant financial year.
 
-(3) The financial year of the Council ends on 31 December in each year.
+(3) The financial year of the Council ends in each year on 31 December or any other day determined by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(3): amended, on 12 December 2012, by [section 8](../2012/116-veterinarians-amendment-act-2012.md#DLM4989127) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 <a id="DLM364646"></a>
 
@@ -1663,6 +1710,29 @@ Every matter approved or prescribed under this Act that is required to be publis
 
 - (a) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
 - (b) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<a id="DLM4999716"></a>
+
+#### 89A Notification of convictions
+
+A registrar of a court who knows that a person convicted in the court is a veterinarian must send a notice of the conviction to the Council if the conviction is for—
+
+- (a) any offence against—
+  - (i) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576); or
+  - (ii) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501); or
+  - (iii) the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663); or
+  - (iv) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
+  - (v) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); or
+  - (vi) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
+  - (vii) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
+  - (viii) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
+- (b) any other offence that is punishable by imprisonment for a term of 3 months or more.
+
+<details><summary>Amendment history</summary>
+
+- Section 89A: inserted, on 12 December 2012, by [section 9](../2012/116-veterinarians-amendment-act-2012.md#DLM4989128) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 ### Evidence
 
@@ -1738,9 +1808,15 @@ The Crown is not liable to contribute towards the payment of any debts or liabil
 
 #### 95 References to veterinarians in other enactments
 
-References in any enactment to a veterinarian or a veterinary surgeon, or registered veterinarian or veterinary surgeon, or duly qualified veterinarian or veterinary surgeon are, unless the context otherwise requires, to be read as if they were references to a veterinarian within the meaning of [section 4](#DLM363866) of this Act.
+References in any enactment to a veterinarian or a veterinary practitioner or a veterinary surgeon, or registered veterinarian or veterinary surgeon, or duly qualified veterinarian or veterinary surgeon are, unless the context otherwise requires, to be read as if they were references to a veterinarian within the meaning of [section 4](#DLM363866) of this Act.
 
 1994 No 107 s 70
+
+<details><summary>Amendment history</summary>
+
+- Section 95: amended, on 12 December 2012, by [section 10](../2012/116-veterinarians-amendment-act-2012.md#DLM4989130) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
 
 ### Service of documents
 
@@ -2160,6 +2236,31 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 The Council must appoint a Registrar for the Council on the terms and conditions it thinks fit.
 
+<a id="DLM4999729"></a>
+
+#### 20A Registrar's ability to delegate
+
+(1) The Registrar may delegate 1 or more of his or her functions, duties, or powers to 1 or more employees of the Council except a function, duty, or power delegated to the Registrar by the Council under [clause 17](#DLM364904).
+
+(2) A delegation must be in writing and may be subject to any conditions that the Registrar thinks fit.
+
+(3) A delegate may, unless the delegation provides otherwise, perform the function or duty, or exercise the power, in the same manner, subject to the same restrictions and duties, and with the same effect as if he or she were the Registrar, but may not further delegate the function, duty, or power.
+
+(4) A delegate who purports to perform or exercise a function, duty, or power under a delegation made under this clause is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of the delegation.
+
+(5) A delegation under this clause—
+
+- (a) may be revoked at will by the Registrar in writing; and
+- (b) does not prevent the Registrar from personally performing the function or duty, or exercising the power.
+
+(6) A delegation under this clause does not cease to have effect merely because the Registrar who made it ceases to hold office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20A: inserted, on 12 December 2012, by [section 11](../2012/116-veterinarians-amendment-act-2012.md#DLM4989131) of the Veterinarians Amendment Act 2012 (2012 No 116).
+
+</details>
+
 <a id="DLM364909"></a>
 
 #### 21 Council may employ employees
@@ -2283,7 +2384,7 @@ The Council, for the purpose of providing superannuation or retirement allowance
 
 ### 1 General
 
-This is a reprint of the Veterinarians Act 2005. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Veterinarians Act 2005. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2323,6 +2424,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Veterinarians Amendment Act 2012](../2012/116-veterinarians-amendment-act-2012.md#DLM4989116) (2012 No 116)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
