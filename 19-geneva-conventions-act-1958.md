@@ -9,9 +9,9 @@ assent: "1958-09-18"
 
 # Geneva Conventions Act 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/19-geneva-conventions-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/19/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/19-geneva-conventions-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/19/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 12 December 2012
 
 **Assent:** 18 September 1958
 
@@ -251,7 +251,7 @@ and if the court adjourns the trial for the purpose of enabling the requirements
 - (d) any design consisting of a white or silver cross with vertical and horizontal arms of the same length on, and completely surrounded by, a red ground, being the heraldic emblem of the Swiss Confederation, or any other design so nearly resembling that design as to be capable of being mistaken for that heraldic emblem:
 - (e) any design or wording so nearly resembling any of the emblems or designations specified in the foregoing provisions of this subsection as to be capable of being mistaken for, or, as the case may be, understood as referring to, one of those emblems.
 
-(2) If any person contravenes the foregoing provisions of this section he shall be guilty of an offence and be liable on summary conviction to a fine not exceeding $1,000 and to forfeit any goods upon or in connection with which the emblem, designation, design, or wording was used.
+(2) If any person contravenes the foregoing provisions of this section he shall be guilty of an offence and be liable on summary conviction to a fine not exceeding $10,000 and to forfeit any goods upon or in connection with which the emblem, designation, design, or wording was used.
 
 (3) The Minister of Defence or a person authorised by that Minister to give consents under this section shall not refuse to give such a consent, and shall not withdraw such a consent, except for the purpose of giving effect to the provisions of the Conventions or of the Protocols.
 
@@ -272,7 +272,7 @@ and if the court adjourns the trial for the purpose of enabling the requirements
 
 <details><summary>Amendment history</summary>
 
-- Section 8(2): amended, on 10 July 1987, by section 5(1) of the Geneva Conventions Amendment Act 1987 (1987 No 144).
+- Section 8(2): amended, on 12 December 2012, by [section 10(3)(b)](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827816) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 8(3): amended, on 10 July 1987, by section 5(2) of the Geneva Conventions Amendment Act 1987 (1987 No 144).
 
 </details>
@@ -6269,7 +6269,7 @@ The original of this Protocol, of which the Arabic, Chinese, English, French, Ru
 
 ### 1 General
 
-This is a reprint of the Geneva Conventions Act 1958. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Geneva Conventions Act 1958. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6281,7 +6281,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6309,6 +6309,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827800) (2012 No 96)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
