@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 24 December 2002
 
@@ -7759,7 +7759,6 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 | --- | --- |
 | Ashburton District Council | Local Government (Canterbury Region) Reorganisation Order 1989, *Gazette* 1989, p 2296 |
 | Auckland Council | [section 6(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009 |
-| Banks Peninsula District Council | Local Government (Canterbury Region) Reorganisation Order 1989, *Gazette* 1989, p 2296 |
 | Buller District Council | Local Government (West Coast Region) Reorganisation Order 1989, *Gazette* 1989, p 2517 |
 | Carterton District Council | Local Government (Wellington Region) Reorganisation Order 1989, *Gazette* 1989, p 2491 |
 | Central Hawke's Bay District Council | Local Government (Hawke's Bay Region) Reorganisation Order 1989, *Gazette* 1989, p 2334 |
@@ -7828,6 +7827,7 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended, on 12 December 2012, by [section 4](../2012/107-local-government-act-2002-amendment-act-no-2-2012.md#DLM4990310) of the Local Government Act 2002 Amendment Act (No 2) 2012 (2012 No 107).
 - Schedule 2 Part 2: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Schedule 2 Part 2: amended, on 1 March 2004, by [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811) of the Local Government (Tauranga City Council) Order 2003 (SR 2003/275).
 
@@ -8619,7 +8619,7 @@ This subpart applies to a final proposal that is issued under [clause 21](#DLM49
 
 - (a) a poll, under [clause 25](#DLM4927121),—
   - (i) has not been held because—
-    - (A) the reorganisation proposal does not include any of the matters specified in [section 24(1)(a), (b), (c), or (f)](#DLM4927119); or
+    - (A) the reorganisation proposal does not include any of the matters specified in [section 24(1)(a), (b), (c), or (f)](#DLM171833); or
     - (B) the requirements for a petition under [clause 24](#DLM4927119) have not been met; or
   - (ii) has been held and more than 50% of the valid votes cast in the poll are for the final proposal; and
 - (b) an Order in Council giving effect to the final proposal is to be made under [section 25(1)](#DLM171834).
@@ -16446,7 +16446,7 @@ A Commissioner appointed under section 255 or a commission appointed under claus
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -16486,6 +16486,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Act 2002 Amendment Act (No 2) 2012](../2012/107-local-government-act-2002-amendment-act-no-2-2012.md#DLM4990305) (2012 No 107)
 
 [Local Government Act 2002 Amendment Act 2012](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499201) (2012 No 93)
 
