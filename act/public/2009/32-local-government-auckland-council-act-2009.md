@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 22 September 2009
 
@@ -326,7 +326,7 @@ A local board must be established for each local board area for the purposes of�
 
 (6) To avoid doubt,—
 
-- (a) [sections 19F](../2001/35-local-electoral-act-2001.md#DLM93473) and [19H](../2001/35-local-electoral-act-2001.md#DLM93477) of the Local Electoral Act 2001 do not apply to a local board:
+- (a) [sections 19F](../2001/35-local-electoral-act-2001.md#DLM93473) and [19J](../2001/35-local-electoral-act-2001.md#DLM93481) of the Local Electoral Act 2001 do not apply to a local board:
 - (b) [sections 117](../2001/35-local-electoral-act-2001.md#DLM94773) and [117A](../2001/35-local-electoral-act-2001.md#DLM94776) of the Local Electoral Act 2001 apply to a local board.
 
 <details><summary>Amendment history</summary>
@@ -338,6 +338,7 @@ A local board must be established for each local board area for the purposes of�
 - Section 11(4): amended, on 1 November 2010, by [section 12(4)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(5): added, on 1 November 2010, by [section 12(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(6): added, on 1 November 2010, by [section 12(5)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 11(6)(a): amended, on 12 December 2012, by [section 4](../2012/108-local-government-auckland-council-amendment-act-2012.md#DLM4990409) of the Local Government (Auckland Council) Amendment Act 2012 (2012 No 108).
 
 </details>
 
@@ -3248,7 +3249,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3288,6 +3289,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Auckland Council) Amendment Act 2012](../2012/108-local-government-auckland-council-amendment-act-2012.md#DLM4990404) (2012 No 108)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
