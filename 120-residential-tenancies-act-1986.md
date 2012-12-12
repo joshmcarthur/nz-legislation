@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 12 December 2012
 
 **Assent:** 17 December 1986
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to reform and restate the law relating to residential tenancies, to define the rights and obligations of landlords and tenants of residential properties, to establish a tribunal to determine expeditiously disputes arising between such landlords and tenants, to establish a fund in which bonds payable by such tenants are to be held, and to repeal the Tenancy Act 1955 and the Rent Appeal Act 1973 and their amendments
 
@@ -155,7 +155,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 **prospective tenant** means a person to whom any other person has offered to grant a tenancy, or with whom any other person has entered into negotiations for the granting of a tenancy to that person
 
-**Registrar**, in relation to the Tribunal, means a Registrar of the Tribunal appointed under [section 72](#DLM95561); and includes a Deputy Registrar of the District Court who, by virtue of [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, is acting in the place of the Registrar
+**Registrar**, in relation to the Tribunal, means a person who holds that position under [section 72(1)](#DLM95561) or who is designated under section 72(2)
 
 **rent** means any money, goods, services, or other valuable consideration in the nature of rent to be paid or supplied under a tenancy agreement by the tenant; but does not include any sum of money payable or paid by way of bond
 
@@ -234,6 +234,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **possession order**: amended, on 1 October 2010, by [section 4(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **premises**: amended, on 1 October 2010, by [section 4(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **protected tenancy**: repealed, on 1 May 1996, by [section 2(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 2(1) **Registrar**: replaced, on 12 December 2012, by [section 4](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991307) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 2(1) **service tenancy**: substituted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Tenancy Mediator**: amended, on 1 May 1996, by [section 2(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Tenancy Officer**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -1754,7 +1755,7 @@ Residential Tenancies Act 1978–1981 s 60 (SA)
 
 Subject in the case of a subtenancy to [section 57](#DLM95524), no tenancy to which this Act applies shall terminate or be terminated otherwise than as follows:
 
-- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 58(1)(d)](#DLM95526), (da), [59](#DLM95528), or [59A](#DLM3292150) apply, by giving notice in accordance with the applicable section:
+- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 58(1)(d), (da)](#DLM95526), [59](#DLM95528), or [59A](#DLM3292150) apply, by giving notice in accordance with the applicable section:
 - (ab) on the death of a sole tenant under a tenancy agreement or a sole tenant under a boarding house tenancy agreement, in accordance with [section 50A](#DLM3280824) or [66W](#DLM3283927), as the case requires:
 - (b) by the giving of notice of a period no shorter than that required by this Act, in the case of a periodic tenancy or where provision is made in the tenancy agreement for termination by notice:
 - (c) where the tenant acquires the landlord's interest in the premises:
@@ -2356,7 +2357,7 @@ Residential Tenancies Act 1978–1981 s 80 (SA)
 
 (3) Every order of the Tribunal made under [section 55](#DLM95518) or [section 56](#DLM95522) or [section 59](#DLM95528) or [section 61](#DLM95530) terminating a tenancy shall have effect as a possession order granting possession of the premises to the landlord.
 
-(4) No possession order (including an order of a kind referred to in subsection (3)) shall be capable of being filed under [section 106](#DLM95929) more than 3 months after—
+(4) No possession order (including an order of a kind referred to in subsection (3)) shall be capable of being filed under [section 106](#DLM95929) more than 90 days after—
 
 - (a) the date of the order; or
 - (b) in the case of a conditional order under [section 55(1A)](#DLM95518) or [section 78(3)](#DLM95580) or [section 88(2)](#DLM95594) which states that it is an order to which this paragraph applies, the date on which the conditional order takes effect as a final termination order.
@@ -2365,6 +2366,7 @@ Residential Tenancies Act 1978–1981 s 80 (SA)
 
 - Section 64(2): amended, on 1 October 2010, by [section 46](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991341) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 64(4): substituted, on 1 May 1996, by [section 25](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373675) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 64(4): amended, on 12 December 2012, by [section 5](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991311) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
 </details>
 
@@ -3218,18 +3220,22 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 #### 72 Registrars
 
-(1) For each office of the Tribunal, there is a Registrar, who is the Registrar of the nearest District Court or any other officer of the Ministry of Justice that the chief executive of the Ministry of Justice designates for the purpose.
+(1) Every Registrar, and every Deputy Registrar, of a District Court is a Registrar of the Tribunal.
 
-(2) It is the responsibility of each Registrar—
+(2) In addition, employees of the Ministry of Justice who are not Registrars, or Deputy Registrars, of District Courts may be designated by the chief executive of the Ministry of Justice as Registrars of the Tribunal.
 
-- (a) to arrange, in accordance with the instructions of the chief executive of the Ministry of Justice, for the provision of any secretarial and administrative services that may be necessary for the efficient and expeditious exercise of the Tribunal’s jurisdiction at the place for which the Registrar is appointed; and
-- (b) to ensure that adequate arrangements are made, in consultation with the chief executive, for the filing and processing of all applications and other documents required or authorised to be filed under this Act in the office of the Tribunal at that place; and
-- (c) to arrange fixtures for cases to be dealt with by the Tribunal at that place; and
-- (d) to carry out, in respect of the exercise of the Tribunal’s jurisdiction at that place, the duties customarily carried out by a registrar of a judicial body.
+(3) It is the responsibility of each Registrar—
+
+- (a) to arrange, in accordance with the instructions of the chief executive of the Ministry of Justice, for the provision of any secretarial and administrative services that may be necessary for the efficient and expeditious exercise of the Tribunal's jurisdiction; and
+- (b) to ensure that adequate arrangements are made, in consultation with the chief executive, for the filing and processing of all applications and other documents required or authorised to be filed under this Act; and
+- (c) to arrange fixtures for cases to be dealt with by the Tribunal; and
+- (d) to carry out, in respect of the exercise of the Tribunal's jurisdiction, the duties customarily carried out by a registrar of a judicial body.
+
+(4) Any Registrar may, at the direction of the chief executive (given generally or in any particular case), refer a matter to another Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 1 October 2010, by [section 53](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991397) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 72: replaced, on 12 December 2012, by [section 6](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991312) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
 </details>
 
@@ -3539,11 +3545,11 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 #### 86 Filing of applications
 
-(1) Proceedings before the Tribunal are commenced by filing an application in the approved form, with any prescribed fee, at the appropriate office of the Tribunal.
+(1) Proceedings before the Tribunal are commenced by filing an application in the approved form, with any prescribed fee, at any office of the Tribunal.
 
 (2) Before the chief executive approves a proposed form for the purposes of subsection (1), the chief executive must consult with the Principal Tenancy Adjudicator about the proposed form.
 
-(3) The chief executive must determine the appropriate office of the Tribunal for the purposes of subsection (1) by specifying geographical areas for which each office is responsible.
+(3) The chief executive must determine the offices of the Tribunal for the purposes of subsection (1).
 
 (4) The chief executive may from time to time vary or replace a determination described in subsection (3).
 
@@ -3552,6 +3558,8 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 <details><summary>Amendment history</summary>
 
 - Section 86: substituted, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 86(1): amended, on 12 December 2012, by [section 7(1)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991314) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 86(3): replaced, on 12 December 2012, by [section 7(2)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991314) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
 </details>
 
@@ -3559,13 +3567,18 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 #### 87 Duties of chief executive on receipt of application
 
-(1) When an application is filed in accordance with [section 86](#DLM95591), the chief executive may refer it to a Tenancy Mediator unless, in terms of any regulations made under this Act or of any directions given by the Principal Tenancy Adjudicator, the application is of a class that is to be referred directly to the Tribunal, in which case the chief executive must refer the application to the Registrar.
+(1) When an application is filed in accordance with [section 86](#DLM95591), the chief executive may refer it to a Tenancy Mediator unless, in terms of any regulations made under this Act or of any directions given by the Principal Tenancy Adjudicator, the application is of a class that is to be referred directly to the Tribunal, in which case the chief executive must refer the application to the appropriate Registrar.
 
-(2) Despite subsection (1), if either party informs the chief executive that that party refuses to have the matter considered by a Tenancy Mediator, the chief executive must refer the application to the Registrar.
+(2) Despite subsection (1), if either party informs the chief executive that that party refuses to have the matter considered by a Tenancy Mediator, the chief executive must refer the application to the appropriate Registrar.
+
+(3) For the purposes of this section and [section 88](#DLM95594), the **appropriate Registrar** is the Registrar nearest any premises in respect of which an application is made under this Act or any other Registrar that the chief executive considers appropriate for the purposes of the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 87: substituted, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 87(1): amended, on 12 December 2012, by [section 8(1)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 87(2): amended, on 12 December 2012, by [section 8(2)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 87(3): inserted, on 12 December 2012, by [section 8(3)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
 </details>
 
@@ -3579,8 +3592,8 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 (3) If it appears to the Tenancy Mediator that it is unlikely that an agreed settlement can be reached within a reasonable time, the Tenancy Mediator—
 
-- (a) shall report accordingly to the chief executive who shall refer the application to the Registrar for determination by the Tribunal; and
-- (b) shall, wherever practicable, after consultation with the chief executive and the Registrar, inform the parties of the date on which the Tribunal is likely to be able to hear the matter.
+- (a) shall report accordingly to the chief executive who shall refer the application to the appropriate Registrar for determination by the Tribunal; and
+- (b) shall, wherever practicable, after consultation with the chief executive and the appropriate Registrar, inform the parties of the date on which the Tribunal is likely to be able to hear the matter.
 
 (4) In any case to which subsection (3)(a) applies, the Tenancy Mediator may include in his or her report to the chief executive any statement of facts agreed to by the parties, a summary of the points settled in mediation and those still requiring determination by the Tribunal, and any comments that the Tenancy Mediator may wish to make on the conduct of the parties so far as that may be relevant to the question of costs before the Tribunal in accordance with [section 102(2)(c)](#DLM95921), but shall in all respects strictly observe the provisions of [sections 89](#DLM95595) and [90](#DLM95596).
 
@@ -3595,7 +3608,9 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 <details><summary>Amendment history</summary>
 
+- Section 88(3)(a): amended, on 12 December 2012, by [section 9](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991316) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 88(3)(a): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 88(3)(b): amended, on 12 December 2012, by [section 9](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991316) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 88(3)(b): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(4): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(5): amended, on 1 October 2010, by [section 61(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -3686,7 +3701,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - (c) by delivering it to the place where the tenant now lives and giving it to any person appearing to be aged 16 years or older who appears to be residing at that place and who confirms that the tenant resides there; or
 - (d) by giving it to any solicitor or other agent of the tenant duly authorised by the tenant to receive service on his or her behalf.
 
-(3) This section overrides [section 136(1)](#DLM96407) and (2).
+(3) This section overrides [section 136(1) and (2)](#DLM96407).
 
 <details><summary>Amendment history</summary>
 
@@ -4306,7 +4321,7 @@ In this section and in [sections 112B to 112F](#DLM3285746),—
 (2) If the chief executive receives advice that the specified agency has not found contact information about the judgment debtor, the chief executive must—
 
 - (a) advise the applicant accordingly; or
-- (b) if the chief executive believes on reasonable grounds that another specified agency may hold contact information about the judgment debtor, forward the application to that specified agency, in which case [section 112C(2)](#DLM3285747) and (3) and this section apply again.
+- (b) if the chief executive believes on reasonable grounds that another specified agency may hold contact information about the judgment debtor, forward the application to that specified agency, in which case [section 112C(2) and (3)](#DLM3285747) and this section apply again.
 
 (3) If the chief executive receives advice that the specified agency believes the judgment debtor is dead, the chief executive must advise the applicant accordingly.
 
@@ -5409,7 +5424,7 @@ Whenever a question arises whether an act or omission constitutes an unlawful ac
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies Act 1986. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Residential Tenancies Act 1986. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5421,7 +5436,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5450,7 +5465,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Residential Tenancies Amendment Act 2010 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/258-residential-tenancies-amendment-act-2010-commencement-order-2010.md#DLM3168504) (SR 2010/258)
+[Residential Tenancies Amendment Act 2012](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991302) (2012 No 113)
 
 [Residential Tenancies Amendment Act 2010](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038600) (2010 No 95)
 
