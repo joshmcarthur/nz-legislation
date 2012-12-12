@@ -9,11 +9,19 @@ assent: "2012-04-05"
 
 # Ngati Porou Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/31/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/31/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 December 2012
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Office of Treaty Settlements.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -915,9 +923,15 @@ Before the parties commence preparation of a draft nga Whakahaere Takirua, they 
 
 (4) The parties and the Conservation Board may hear any other person or organisation whose views on the draft document were sought under [section 27(4)](#DLM3548958).
 
-(5) The hearing of submissions must be concluded not later than 2 months after the date specified in the notice given under [section 27(1)(b)(ii)](#DLM3548958).
+(5) The hearing of submissions must be concluded not later than 2 months after the date specified in the notice given under [section 27(1)(b)](#DLM3548958).
 
 (6) The parties must jointly prepare a summary of the submissions on the draft document and any other views on it made known to the parties under [section 27(4)](#DLM3548958).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(5): amended, on 12 December 2012, by [section 4](111-ngati-porou-claims-settlement-amendment-act-2012.md#DLM4991241) of the Ngati Porou Claims Settlement Amendment Act 2012 (2012 No 111).
+
+</details>
 
 <a id="DLM3548960"></a>
 
@@ -1650,7 +1664,7 @@ Each cultural redress property vests under [subpart 4](#DLM3548997) in the trust
 
 (2) Notification under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
 
-(3) If the reservation of a reserve site under subpart 4 is revoked in relation to—
+(3) If the reservation of a reserve site under [subpart 4](#DLM3548997) is revoked in relation to—
 
 - (a) all of the site, then the Director-General must apply in writing to the Registrar-General to remove from the computer freehold register for the site the notifications that—
   - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the site; and
@@ -1727,7 +1741,7 @@ Each cultural redress property vests under [subpart 4](#DLM3548997) in the trust
 
 #### 80 Reserves not to be mortgaged
 
-The registered proprietors of a reserve site must not mortgage, or give a security interest in, all or any part of the site that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the site is vested in the trustee under subpart 4.
+The registered proprietors of a reserve site must not mortgage, or give a security interest in, all or any part of the site that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the site is vested in the trustee under [subpart 4](#DLM3548997).
 
 <a id="DLM3549033"></a>
 
@@ -1741,7 +1755,7 @@ The registered proprietors of a reserve site must not mortgage, or give a securi
 
 #### 82 Authority for alteration of Gazetteer in respect of certain sites
 
-(1) If a site vested under subpart 4 comprised, immediately before the vesting, the whole of a reserve or conservation area and an official geographic name was assigned to the site under the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008,—
+(1) If a site vested under [subpart 4](#DLM3548997) comprised, immediately before the vesting, the whole of a reserve or conservation area and an official geographic name was assigned to the site under the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008,—
 
 - (a) that official geographic name is discontinued; and
 - (b) the Board must ensure that, as soon as reasonably practicable after the settlement date, that official geographic name is removed from the Gazetteer.
@@ -2215,8 +2229,14 @@ An RFR landowner may dispose of RFR land in accordance with—
 The Crown may dispose of RFR land in accordance with—
 
 - (a) [section 54(1)(d)](../1948/64-land-act-1948.md#DLM251706) of the Land Act 1948; or
-- (b) [section 355(3)](../1991/69-resource-management-act-1991.md#DLM239322) of the Resource Management Act 1991.
+- (b) [section 355(3)](../1991/69-resource-management-act-1991.md#DLM239322) of the Resource Management Act 1991; or
 - (c) [section 34](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213333) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(b): amended, on 12 December 2012, by [section 5](111-ngati-porou-claims-settlement-amendment-act-2012.md#DLM4991242) of the Ngati Porou Claims Settlement Amendment Act 2012 (2012 No 111).
+
+</details>
 
 <a id="DLM3549102"></a>
 
@@ -2723,7 +2743,7 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 #### 150 Application
 
-This subpart applies, by virtue of the reorganisation of the governance of Ngati Porou under subpart 1, for the purposes of the Inland Revenue Acts.
+This subpart applies, by virtue of the reorganisation of the governance of Ngati Porou under [subpart 1](#DLM3549124), for the purposes of the Inland Revenue Acts.
 
 ### Te Runanga
 
@@ -2752,7 +2772,7 @@ This subpart applies, by virtue of the reorganisation of the governance of Ngati
 
 (6) The trustee must identify the undistributed charitable amounts, using the following formula:
 
-x – y
+x − y
 
 where—
 
@@ -2772,12 +2792,18 @@ where—
 
 #### 152 Election by trustee to be Maori authority
 
-(1) If the trustee makes an election under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of the Income Tax Act 2007 to become a Maori authority, to the extent that the amount referred to in [section 151(5)](#DLM3549159) is distributed in an income year, that distribution will be—
+(1) If the trustee makes an election under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of the Income Tax Act 2007 to become a Maori authority, to the extent that the amount referred to in [section 151(6)](#DLM3549159) is distributed in an income year, that distribution will be—
 
 - (a) exempt income if the distribution is applied for a charitable purpose; or
 - (b) a taxable Maori authority distribution.
 
 (2) If this section applies, the amount must be disregarded for the purposes of [section HF 8](../2007/97-income-tax-act-2007.md#DLM1517489) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(1): amended, on 12 December 2012, by [section 6](111-ngati-porou-claims-settlement-amendment-act-2012.md#DLM4991243) of the Ngati Porou Claims Settlement Amendment Act 2012 (2012 No 111).
+
+</details>
 
 ### Relevant subsidiaries
 
@@ -3112,8 +3138,14 @@ All cultural redress properties are in the Gisborne Land District, Gisborne Dist
 | Aorangi | 751.0964 hectares, more or less, being Aorangiwai 1 and 1A. All *Gazette* 1979 page 1974. | Subject to scenic reserve referred to in [section 65(3)](#DLM3549009). |
 | Pakaturi | 328.0200 hectares, more or less, being Section 1 SO 8300, Sections 3, 4, 5, and 6, Block XIV, and Sections 10 and 11, Block XV, Tokomaru Survey District. Part transfer 81445. | Subject to scenic reserve referred to in [section 66(3)](#DLM3549010). |
 | Paraheka | 97.2400 hectares, more or less, being Sections 1 and 2, SO 8634. All *Gazette* Notice 191207.2.<br>142.0445 hectares, more or less, being Section 4, Block IV, and Sections 2, 3, 4, and 9, Block VIII, Waingaromia Survey District. All *Gazette* Notice 68269 and All *Gazette* 1974 page 946. | Subject to scenic reserve referred to in [section 67(3)](#DLM3549011). |
-| Pukeamaru | 3264.9756 hectares, more or less, being Sections 3, 4, 5, and 6, Block X, and Sections 2 and 4, Block XII, Matakaoa Survey District. Part *Gazette* 1979 page 2034.<br>250.4400 hectares, more or less, being Lots 2 and 5 DP 8030. Balance *Gazette* Notice 193663.1. | Subject to scenic reserve referred to in [section 68(4)](#DLM3549012). |
+| Pukeamaru | 3264.9756 hectares, more or less, being Sections 3, 4, 5, and 6, Block X, Section I Block XI, and Sections 2 and 4, Block XII, Matakaoa Survey District. Part *Gazette* 1979 page 2034.<br>250.4400 hectares, more or less, being Lots 2 and 5 DP 8030. Balance *Gazette* Notice 193663.1. | Subject to scenic reserve referred to in [section 68(4)](#DLM3549012). |
 | Waimahuru | 49.6752 hectares, more or less, being Section 2, Block XIII, Waipiro Survey District. Part *Gazette* 1924 page 2764.<br>215.0000 hectares, more or less, being Lot 1 DP 8481. All Computer Freehold Register GS5D/1341. | Subject to scenic reserve referred to in [section 69(4)](#DLM3549013).<br>Subject to a right of way easement specified in easement certificate 199028.1.<br>Subject to a right to store and take water specified in easement certificate 199028.2.<br>Subject to a water right (in gross) in favour of the Waiapu Hospital Board created by Transfer 35124.<br>Subject to section 206 of the Land Act 1924.<br>Subject to an unregistered concession licence (forestry right) with concession number BP-29314-OTH, dated 6 December 2010. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2: amended, on 12 December 2012, by [section 7](111-ngati-porou-claims-settlement-amendment-act-2012.md#DLM4991244) of the Ngati Porou Claims Settlement Amendment Act 2012 (2012 No 111).
+
+</details>
 
 <a id="DLM3549181"></a>
 
@@ -3171,20 +3203,49 @@ A notice by or to an RFR landowner, or an RFR holder under [subpart 5](#DLM35490
 - (a) after 5 pm on a business day; or
 - (b) on a day that is not a business day.
 
-**Legislative history**
+**Notes**
 
-2011-02-15 Introduction (Bill 270–1)
+### 1 General
 
-2011-05-17 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngati Porou Claims Settlement Act 2012. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
-2011-08-29 Reported from Māori Affairs Committee (Bill 270–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2012-02-16 Second reading
+### 2 Status of reprints
 
-2012-03-08 Committee of the whole House (Bill 270–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2012-03-29 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2012-04-05 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Office of Treaty Settlements.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Ngati Porou Claims Settlement Amendment Act 2012](111-ngati-porou-claims-settlement-amendment-act-2012.md#DLM4991234) (2012 No 111)
