@@ -9,9 +9,9 @@ assent: "2008-05-22"
 
 # New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/30/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/30/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 12 December 2012
 
 **Assent:** 22 May 2008
 
@@ -80,6 +80,8 @@ The purposes of this Act are to—
 
 In this Act, unless the context otherwise requires,—
 
+**alternative official geographic names** means any 2 or more alternative official geographic names for the same geographic feature or Crown protected area
+
 **Antarctica** has the same meaning as in [section 2(1)](../1960/47-antarctica-act-1960.md#DLM325200) of the Antarctica Act 1960
 
 **Board** means the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa continued by [section 7](#DLM1065473)
@@ -126,12 +128,13 @@ In this Act, unless the context otherwise requires,—
 **official geographic name**—
 
 - (a) means—
-  - (i) the name of a geographic feature assigned, approved, or altered by the Board and publicly notified in accordance with this Act; or
+  - (i) the name of a geographic feature assigned, approved, or altered under this Act and publicly notified in accordance with this Act; or
   - (ii) the names validated by [section 35](#DLM1065521); and
 - (b) includes—
   - (i) the name of a Crown protected area reviewed and concurred with by the Board under [subpart 3](#DLM1065506) of Part 2; and
   - (ii) a name published in the *Gazette* under the [New Zealand Geographic Board Act 1946](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md); and
-  - (iii) the place names assigned, altered, or discontinued under a Treaty of Waitangi Settlement Act enacted before the commencement of this Act
+  - (iii) the place names assigned, altered, or discontinued under a Treaty of Waitangi Settlement Act enacted before the commencement of this Act; and
+  - (iv) alternative official geographic names
 
 **place**—
 
@@ -159,6 +162,15 @@ In this Act, unless the context otherwise requires,—
 **undersea feature** means a part of the ocean floor or seabed that has measurable relief or is delimited by relief, as, for example, set out in (but not limited to) the *Guidelines for the Standardization of Undersea Feature Names* (International Hydrographic Bureau, Monaco, April 2001)
 
 **ward** has the same meaning as in [section 5](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **alternative official geographic names**: inserted, on 12 December 2012, by [section 4(1)](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990731) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 **official geographic name** paragraph (a)(i): amended, on 12 December 2012, by [section 4(2)](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990731) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 **official geographic name** paragraph (b)(iii): amended, on 12 December 2012, by [section 4(3)](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990731) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 **official geographic name** paragraph (b)(iv): inserted, on 12 December 2012, by [section 4(3)](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990731) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+
+</details>
 
 <a id="DLM1065469"></a>
 
@@ -588,6 +600,33 @@ A person making a submission on a proposal—
 
 A name assigned to, or altered for, a Crown protected area in accordance with this subpart is the official geographic name of that area.
 
+### Requirement to notify Board if name discontinued
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 December 2012, by [section 5](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990736) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+
+</details>
+
+<a id="DLM4997521"></a>
+
+#### 31A Requirement to notify Board if name of Crown protected area discontinued
+
+(1) The Minister of Conservation must, as soon as is reasonably practicable, notify the Board if the name assigned to a Crown protected area in accordance with this subpart is discontinued—
+
+- (a) because the area—
+  - (i) has ceased to be a Crown protected area; or
+  - (ii) has been included in another Crown protected area; or
+- (b) for any other reason.
+
+(2) On receipt of notification under subsection (1), the Board must remove the name of the Crown protected area from the list of official geographic names in the Gazetteer.
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 12 December 2012, by [section 5](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990736) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+
+</details>
+
 <a id="DLM1065515"></a>
 
 ## Part 3 Miscellaneous provisions
@@ -600,9 +639,17 @@ A name assigned to, or altered for, a Crown protected area in accordance with th
 
 (1) If there is an official geographic name for a geographic feature or Crown protected area, that name must be used in all official documents.
 
+(1A) If 2 or more alternative official geographic names exist for the same geographic feature or Crown protected area, the use of any 1 of those names, or all of those names, is sufficient to comply with subsection (1).
+
 (2) However, subsection (1) does not apply if an official document containing a name other than an official geographic name states that the particular name is not the official geographic name of the geographic feature or Crown protected area to which it applies.
 
 1946 No 3 [s 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1A): inserted, on 12 December 2012, by [section 6](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990739) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+
+</details>
 
 <a id="DLM1065518"></a>
 
@@ -947,9 +994,9 @@ Section 5: insert after subsection (7):
 
 ### 1 General
 
-This is a reprint of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -987,6 +1034,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012](../2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md#DLM4990748) (2012 No 110)
 
 [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md#DLM2184808) (SR 2009/196)
 
