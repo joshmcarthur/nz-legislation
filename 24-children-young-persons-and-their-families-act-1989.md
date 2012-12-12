@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 27 May 1989
 
@@ -6976,15 +6976,28 @@ the young person is, unless the information is discharged under [section 282](#D
 - (f) an order under [section 283(l)](#DLM153436) (a community work order under [section 298](#DLM153478)); or
 - (g) an order under [section 283(m)](#DLM153436) (a supervision with activity order under [section 307](#DLM153497)); or
 - (h) an order under [section 283(n)](#DLM153436) (a supervision with residence order under [section 311](#DLM154005)); or
-- (i) an intensive supervision order under [section 296G](#DLM3275488).
+- (i) an intensive supervision order under [section 296G](#DLM3275488); or
+- (j) a custody order under [section 297B(5)](#DLM3276660); or
+- (k) a custody order under [section 307(4)](#DLM153497).
 
-(2) If it is made after the commencement of this section, and does not expire sooner, the order expires when the young person in respect of whom it is made attains the age of 18 years.
+(2) The order expires (if it does not expire sooner) when the young person in respect of whom it is made attains the age of 18 years, if it is—
 
-(3) If it is made before the commencement of this section, and does not expire sooner, the order expires 6 months after the young person in respect of whom it is made attains the age of 17 years.
+- (a) an order specified in subsection (1)(a) to (i) and made on or after 1 October 2010; or
+- (b) an order specified in subsection (1)(j) or (k) and made after the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989442) comes into force.
+
+(3) The order expires (if it does not expire sooner) 6 months after the young person in respect of whom it is made attains the age of 17 years if it is an order specified in subsection (1)(a) to (i) and made before 1 October 2010.
+
+(4) The order expires under [section 108](#DLM150437) if it is an order specified in subsection (1)(j) and (k) and made before the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989442) comes into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 296: substituted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296(1)(i): amended, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
+- Section 296(1)(j): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
+- Section 296(1)(k): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
+- Section 296(2): replaced, on 12 December 2012, by [section 4(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
+- Section 296(3): replaced, on 12 December 2012, by [section 4(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
+- Section 296(4): inserted, on 12 December 2012, by [section 4(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
 
@@ -7136,11 +7149,12 @@ the young person is, unless the information is discharged under [section 282](#D
 
 (2) The court to which the breach application or, as the case may be, the variation or cancellation application has been made may, on the application of a party to the proceedings or the youth advocate, or of its own motion, make an interim suspension order that suspends the operation of the order specified in [section 296A(1) or (2)](#DLM3275478) until the court disposes of the breach application or, as the case may be, the variation or cancellation application.
 
-(3) If the court makes an interim suspension order under this section in respect of an order specified in [section 296A(1) or (2)](#DLM3275478), the court may also exercise, in respect of the young person, any power conferred by [section 238(1)(a) to (e)](#DLM152948).
+(3) If the court makes an interim suspension order under this section in respect of an order specified in [section 296A(1)](#DLM3275478), the court may also exercise, in respect of the young person, any power conferred by [section 238(1)(a) to (e)](#DLM152948).
 
 <details><summary>Amendment history</summary>
 
 - Section 296F: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296F(3): amended, on 12 December 2012, by [section 5](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989458) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
 
@@ -7400,11 +7414,15 @@ Where a court finds a charge against a young person proved, and that young perso
 
 (6) The court must not make an order under subsection (5) placing a young person in the custody of a person (other than the chief executive) or organisation unless that person or organisation consents to the making of the order.
 
-(7) A custody order under subsection (5) has the same effect as if the young person had been placed in the custody of the relevant person or organisation under an order under [section 101](#DLM150420), except that [section 365](#DLM154326) (which would empower the chief executive to place the young person in a residence established under [section 364](#DLM154320)) does not apply to the young person.
+(7) A custody order under subsection (5) has the same effect as if the young person had been placed in the custody of the relevant person or organisation under an order under [section 101](#DLM150420), except that—
+
+- (a) a custody order under subsection (5) expires under [section 296](#DLM153474) (and so generally not under [section 108](#DLM150437)); and
+- (b) [section 365](#DLM154326) (which would empower the chief executive to place the young person in a residence established under [section 364](#DLM154320)) does not apply to the young person.
 
 <details><summary>Amendment history</summary>
 
 - Section 297B: inserted, on 1 October 2010, by [section 30](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837981) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 297B(7): replaced, on 12 December 2012, by [section 6](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989459) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
 
@@ -7599,11 +7617,15 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 (5) The court must not make an order under subsection (4) placing a young person in the custody of a person (other than the chief executive) or organisation unless that person consents to the making of the order.
 
-(6) A custody order under subsection (4) has the same effect as if the young person had been placed in the custody of the relevant person or organisation under an order under [section 101](#DLM150420), except that [section 365](#DLM154326) (which would empower the chief executive to place the young person in a residence established under [section 364](#DLM154320)) does not apply to the young person.
+(6) A custody order under subsection (4) has the same effect as if the young person had been placed in the custody of the relevant person or organisation under an order under [section 101](#DLM150420), except that—
+
+- (a) a custody order under subsection (4) expires under [section 296](#DLM153474) (and so generally not under [section 108](#DLM150437)); and
+- (b) [section 365](#DLM154326) (which would empower the chief executive to place the young person in a residence established under [section 364](#DLM154320)) does not apply to the young person.
 
 <details><summary>Amendment history</summary>
 
 - Section 307: substituted, on 1 October 2010, by [section 33](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837988) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 307(6): replaced, on 12 December 2012, by [section 7](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989460) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
 
@@ -8295,10 +8317,11 @@ The court may, unless any person entitled to make representations in the proceed
 
 #### 338 Privilege for reports
 
-The provisions of [section 188](#DLM151634) shall apply with such modifications as may be necessary with respect to every report furnished to the court pursuant to [section 308C](#DLM3277608) or [section 319A](#DLM3277654) or [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058).
+The provisions of [section 188](#DLM151634) shall apply with such modifications as may be necessary with respect to every report furnished to the court pursuant to [section 296M](#DLM3275498) or [section 308C](#DLM3277608) or [section 314](#DLM154012) or [section 319A](#DLM3277654) or [section 320](#DLM154025) or [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058).
 
 <details><summary>Amendment history</summary>
 
+- Section 338: amended, on 12 December 2012, by [section 8](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989461) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 338: amended, on 1 October 2010, by [section 44](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839106) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
@@ -8309,12 +8332,14 @@ The provisions of [section 188](#DLM151634) shall apply with such modifications 
 
 The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifications as may be necessary with respect to—
 
-- (a) every report furnished to the court pursuant to [section 308C](#DLM3277608) or [section 319A](#DLM3277654) or [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058); and
-- (b) every plan furnished to the court pursuant to [section 319A](#DLM3277654) or  [section 335](#DLM154056).
+- (a) every report furnished to the court pursuant to [section 296M](#DLM3275498) or [section 308C](#DLM3277608) or [section 314](#DLM154012) or [section 319A](#DLM3277654) or [section 320](#DLM154025) or [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058); and
+- (b) every plan furnished to the court pursuant to [section 296M](#DLM3275498) or [section 319A](#DLM3277654) or  [section 335](#DLM154056).
 
 <details><summary>Amendment history</summary>
 
+- Section 339(a): amended, on 12 December 2012, by [section 9(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989462) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 339(a): amended, on 1 October 2010, by [section 45(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839107) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 339(b): amended, on 12 December 2012, by [section 9(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989462) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 339(b): amended, on 1 October 2010, by [section 45(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839107) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 </details>
@@ -8714,6 +8739,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 - (f) any child or young person who is placed in the custody of the chief executive pursuant to [section 235](#DLM152943):
 - (g) any child or young person who is ordered to be detained in the custody of the chief executive or an iwi social service or a cultural social service pursuant to [section 238(1)(d)](#DLM152948):
 - (h) any young person who is placed in the custody of the chief executive pursuant to a supervision with residence order made under [section 283(n)](#DLM153436):
+- (ha) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 297B(5)](#DLM3276660) or [307(4)](#DLM153497) (except that, under section 297B(7)(b) or 307(6)(b), [section 365](#DLM154326) does not apply to the child or young person):
 - (i) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 345](#DLM154077).
 
 <details><summary>Amendment history</summary>
@@ -8730,6 +8756,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 - Section 361(g): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 361(g): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 361(h): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 361(ha): inserted, on 12 December 2012, by [section 10](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989463) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 361(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 361(i): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
@@ -8866,7 +8893,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 (4) **Youth justice residence** in subsection (3) means a residence established and maintained under [section 364](#DLM154320) for purposes that are or include remand, the provision of custody under supervision with residence orders made under [section 283(n)](#DLM153436), or both.
 
-(5) This section is subject to [section 312](#DLM154007) (which requires the court's approval for the placement in a residence, and for the transfer between residences, of a young person placed in the chief executive's custody by an order under [section 311](#DLM154005)).
+(5) This section is subject to [sections 297B(7)(b)](#DLM3276660) and [307(6)(b)](#DLM153497) (which ensure this section does not apply to children and young persons subject to custody orders under sections 297B(5) and 307(4)) and to [section 312](#DLM154007) (which requires the court's approval for the placement in a residence, and for the transfer between residences, of a young person placed in the chief executive's custody by an order under [section 311](#DLM154005)).
 
 <details><summary>Amendment history</summary>
 
@@ -8876,6 +8903,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 365(3): added, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 365(4): added, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 365(5): added, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 365(5): amended, on 12 December 2012, by [section 11](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989464) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
 </details>
 
@@ -11422,88 +11450,11 @@ The Criminal Disclosure Act 2008.
 
 *Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53756)*.
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4838300"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4838301"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4838304"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4838305"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4838306"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4838307"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4838309"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11543,6 +11494,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989452) (2012 No 99)
 
 [Children, Young Persons, and Their Families (Indexation—Budget Measures) Amendment Act 2012](../2012/78-children-young-persons-and-their-families-indexationbudget-measures-amendment.md#DLM4766800) (2012 No 78)
 
