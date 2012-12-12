@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 4 December 1964
 
@@ -784,10 +784,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **work test**: replaced, on 1 October 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) **work test**: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **work-test married rate**: inserted, on 1 February 1999, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) **work-test married rate** paragraph (a): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) **work-test married rate** paragraph (a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **work-test married rate** paragraph (a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **work-test married rate** paragraph (a): amended, on 1 July 2001, by [section 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 3(1) **work-test married rate** paragraph (a): replaced, on 12 December 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Section 3(1) **work-test married rate** paragraph (b)(i): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **work-test married rate** paragraph (b)(i): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **work-test married rate** paragraph (b)(ii): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
@@ -8937,8 +8934,8 @@ The chief executive must take reasonable and appropriate steps to make every wor
 - (a) stating that the beneficiary has failed to comply with a specified obligation under this Act; and
 - (b) specifying the nature of that non-compliance; and
 - (c) stating that, on the basis of that non-compliance, the chief executive is reducing, suspending, or cancelling the benefit payable to the beneficiary; and
-- (d) specifying a date on which the reduction, suspension or cancellation is to take effect, and, in the case of a reduction, suspension, the nature and duration of the reduction, suspension; and
-- (e) stating that the beneficiary has 5 working days from the giving of the notice to dispute the reduction, suspension or cancellation; and
+- (d) specifying a date on which the reduction, suspension, or cancellation is to take effect, and, in the case of a reduction or suspension, the nature and duration of the reduction or suspension; and
+- (e) stating that the beneficiary has 5 working days from the giving of the notice to dispute the reduction, suspension, or cancellation; and
 - (f) advising the beneficiary to contact the department if the beneficiary wants to dispute or discuss the decision to reduce or suspend or cancel the benefit; and
 - (g) containing a clear statement of the beneficiary's right, under [section 10A](#DLM360761), to apply for a review of the decision, and of the procedure for applying for a review.
 
@@ -8952,10 +8949,8 @@ The chief executive must take reasonable and appropriate steps to make every wor
 - Section 113(2): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(2)(c): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(2)(c): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 113(2)(d): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 113(2)(d): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 113(2)(e): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 113(2)(e): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 113(2)(d): replaced, on 12 December 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
+- Section 113(2)(e): replaced, on 12 December 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Section 113(2)(f): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(2)(f): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(3): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -10486,12 +10481,15 @@ Without limiting the general power to make regulations conferred by [section 132
 
 (4) *\[Repealed\]*
 
-(5) Nothing in subsection (1) of [section 55](#DLM361935) or in [section 66](#DLM363139) or in [Schedule 9](#DLM366597) or [Schedule 10](#DLM366655) shall apply with respect to any sickness benefit that was in force on 13 September 1961 (being the date of the passing of the Social Security Amendment Act 1961) and is in force at the date of the commencement of this Act, and any such benefit may be continued as if this Act and section 6 of the Social Security Amendment Act 1961 had not been passed.
+(5) If a sickness benefit was in force on 13 September 1961 (the date of the passing of the Social Security Amendment Act 1961), and is in force at 1 April 1965 (the date of the commencement of this Act),—
+
+- (a) nothing in [section 55(1)](#DLM361935) or [66](#DLM363139) or [Schedule 9](#DLM366597) or [10](#DLM366655) applies with respect to it; and
+- (b) it may be continued as if this Act, and section 6 of the Social Security Amendment Act 1961, had not been passed.
 
 <details><summary>Amendment history</summary>
 
 - Section 135(4): repealed, on 1 October 1987, by section 3(1)(b) of the Social Security (Reciprocity with Australia) Act 1987 (1987 No 71).
-- Section 135(5): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 135(5): replaced, on 12 December 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 
 </details>
 
@@ -12526,7 +12524,7 @@ For the purposes of this schedule—
 - (b) in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
 - (c) in relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
 - (d) in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
-- (da) in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under [section 80C](#DLM364414), the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
+- (da) in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not entitled to an accommodation supplement under [section 80C](#DLM364414), the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
 - (e) in relation to a single non-beneficiary with 1 or more dependent children,—
   - (i) the appropriate maximum weekly rate of unemployment benefit; plus
   - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
@@ -12555,6 +12553,7 @@ For the purposes of this schedule—
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 October 1995, by section 40(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 12 December 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (e): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -14633,7 +14632,7 @@ On the commencement of this Part of this Act, the following cease to have effect
 
 ### 1 General
 
-This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14673,6 +14672,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security Amendment Act (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) (2012 No 114)
 
 [Social Security (Indexation—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/82-social-security-indexationbudget-measures-amendment-act-2012.md) (2012 No 82)
 
