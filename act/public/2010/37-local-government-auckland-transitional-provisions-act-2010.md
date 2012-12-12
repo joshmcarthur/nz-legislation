@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2012-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 14 June 2010
 
@@ -973,9 +973,9 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 59 Financial contributions for certain infrastructure transferred to Watercare Services Limited
 
-(1) The Auckland Council must immediately transfer to Watercare Services Limited any financial contribution (or any part of a financial contribution) that is or was required for water supply or wastewater services infrastructure and that is—
+(1) The Auckland Council must immediately transfer to Watercare Services Limited any financial contribution (or any part of a financial contribution) that is or was required for water supply or wastewater services infrastructure and—
 
-- (a) referred to in [section 58](#DLM3016740); or
+- (a) that is referred to in [section 58](#DLM3016740); or
 - (b) that the Council receives in accordance with the requirements of any plan referred to in [section 78(2)](#DLM3016781).
 
 (2) Subsection (3) applies to a financial contribution—
@@ -984,6 +984,13 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 - (b) vested in Watercare Services Limited by operation of section 37 of the Reorganisation Act.
 
 (3) Watercare Services Limited must use the financial contribution in reasonable accordance with the purposes for which the money was received by the existing local authorities or the Auckland Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1): amended, on 12 December 2012, by [section 4(1)](../2012/109-local-government-auckland-transitional-provisions-amendment-act-2012.md#DLM4990510) of the Local Government (Auckland Transitional Provisions) Amendment Act 2012 (2012 No 109).
+- Section 59(1)(a): amended, on 12 December 2012, by [section 4(2)](../2012/109-local-government-auckland-transitional-provisions-amendment-act-2012.md#DLM4990510) of the Local Government (Auckland Transitional Provisions) Amendment Act 2012 (2012 No 109).
+
+</details>
 
 <a id="DLM3016742"></a>
 
@@ -3864,7 +3871,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 5 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3904,6 +3911,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government (Auckland Transitional Provisions) Amendment Act 2012](../2012/109-local-government-auckland-transitional-provisions-amendment-act-2012.md#DLM4990505) (2012 No 109)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
