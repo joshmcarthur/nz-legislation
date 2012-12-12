@@ -9,9 +9,9 @@ assent: "1920-11-05"
 
 # Statutes Drafting and Compilation Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/46/en/2011-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/46/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2011
+**Version as at:** 12 December 2012
 
 **Assent:** 5 November 1920
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Parliamentary Counsel Office.
+
+<details><summary>Amendment history</summary>
+
+- Statutes Drafting and Compilation Act 1920: repealed, on 12 December 2012, by [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 An Act to provide for the establishment of a Parliamentary Counsel Office, and for the appointment of a Chief Parliamentary Counsel, a Compiler of Statutes, and other officers
 
@@ -67,11 +73,11 @@ There shall be 2 Departments of the Parliamentary Counsel Office—namely, the B
 
 (1) The duties of the officers of the Bill Drafting Department shall be—
 
-- (a) To draft such Government Bills as the Ministers of the Crown may direct to be prepared for the consideration of Parliament, and such amendments of such drafts as may from time to time be required by Ministers of the Crown during the passage of such Bills in Parliament:
-- (b) To supervise the printing of such Bills and amendments:
-- (c) To examine all local Bills and to report to the Prime Minister or the Attorney-General whether and to what extent the provisions of any local Bill affect the rights of the Crown or of the public, or repeal, extend, or amend the provisions of any public statute, and generally as to the form and effect of each local Bill:
-- (d) If and when so directed by the Prime Minister or the Attorney-General, to report as to the form and effect of any Bills other than local Bills introduced by private members into the House of Representatives:
-- (e) Such other duties relating to the drafting and preparation of statutes and regulations to be made under the authority of statutes as the Prime Minister or the Attorney-General may from time to time assign to be performed by the Bill Drafting Department.
+- (a) to draft such Government Bills as the Ministers of the Crown may direct to be prepared for the consideration of Parliament, and such amendments of such drafts as may from time to time be required by Ministers of the Crown during the passage of such Bills in Parliament:
+- (b) to supervise the printing of such Bills and amendments:
+- (c) to examine all local Bills and to report to the Prime Minister or the Attorney-General whether and to what extent the provisions of any local Bill affect the rights of the Crown or of the public, or repeal, extend, or amend the provisions of any public statute, and generally as to the form and effect of each local Bill:
+- (d) if and when so directed by the Prime Minister or the Attorney-General, to report as to the form and effect of any Bills other than local Bills introduced by private members into the House of Representatives:
+- (e) such other duties relating to the drafting and preparation of statutes and regulations to be made under the authority of statutes as the Prime Minister or the Attorney-General may from time to time assign to be performed by the Bill Drafting Department.
 
 (2) In addition to the duties hereinbefore referred to the Chief Parliamentary Counsel shall, if and when so directed by the Prime Minister or the Attorney-General upon the request of a local authority, revise any local Bill proposed to be promoted by such local authority.
 
@@ -81,9 +87,9 @@ There shall be 2 Departments of the Parliamentary Counsel Office—namely, the B
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1)(d) the reference to “the House of Representatives” was substituted for a reference to either House of Parliament by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950.
+- In subsection (1)(d) the reference to “the House of Representatives” was substituted for a reference to either House of Parliament by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950.
 - In subsections (2) and (3) the words “Chief Parliamentary Counsel” were substituted for the words “Law Draftsman” by section 2(2)(b) Statutes Drafting and Compilation Amendment Act 1973.
-- In subs. (4) the reference to the “Consolidated Account” was substituted for a reference to the Consolidated Revenue Account (as substituted for a reference to the Consolidated Fund by section 4(4) Public Revenues Amendment Act 1963) by section 114(6) Public Finance Act 1977. The terms Public Account and Consolidated Account were abolished by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 and should now be read as a reference to the Crown Bank Account.
+- In subs. (4) the reference to the “Consolidated Account” was substituted for a reference to the Consolidated Revenue Account (as substituted for a reference to the Consolidated Fund by section 4(4) Public Revenues Amendment Act 1963) by section 114(6) Public Finance Act 1977. The terms Public Account and Consolidated Account were abolished by [section 83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 and should now be read as a reference to the Crown Bank Account.
 
 </details>
 
@@ -93,16 +99,16 @@ There shall be 2 Departments of the Parliamentary Counsel Office—namely, the B
 
 The duties of the officers of the Compilation Department shall be—
 
-- (a) As and when directed by the Prime Minister or the Attorney-General, to compile, with their amendments, statutes, amendments whereof have been enacted, and to supervise the printing of such compilations:
-- (b) To report to the Prime Minister or the Attorney-General upon verbal or technical alterations of language which may be adopted for the purpose and in the course of any compilation:
-- (c) To consider the language and effect of the statutes, compilation whereof is directed, and to state for the consideration of the Prime Minister or the Attorney-General suggestions or proposals for the alteration of the law enacted by such statutes, or for the extension or limitation of the effect of such statutes, or for amendment of the wording of any such statute:
-- (d) Such other duties relating to the compilation of statutes and the amendment or extension or limitation of the effect of statutes enacted by Parliament as the Prime Minister or the Attorney-General may from time to time assign to be performed by the Compilation Department.
+- (a) as and when directed by the Prime Minister or the Attorney-General, to compile, with their amendments, statutes, amendments whereof have been enacted, and to supervise the printing of such compilations:
+- (b) to report to the Prime Minister or the Attorney-General upon verbal or technical alterations of language which may be adopted for the purpose and in the course of any compilation:
+- (c) to consider the language and effect of the statutes, compilation whereof is directed, and to state for the consideration of the Prime Minister or the Attorney-General suggestions or proposals for the alteration of the law enacted by such statutes, or for the extension or limitation of the effect of such statutes, or for amendment of the wording of any such statute:
+- (d) such other duties relating to the compilation of statutes and the amendment or extension or limitation of the effect of statutes enacted by Parliament as the Prime Minister or the Attorney-General may from time to time assign to be performed by the Compilation Department.
 
 <a id="DLM192003"></a>
 
 #### 6 Chief Parliamentary Counsel, and Compiler of Statutes
 
-(1) The chief officer of the Bill Drafting Department shall be called the Chief Parliamentary Counsel. There shall be appointed one or more Parliamentary Counsel. The Chief Parliamentary Counsel and the Parliamentary Counsel shall be principal officers of the Parliamentary Counsel Office.
+(1) The chief officer of the Bill Drafting Department shall be called the Chief Parliamentary Counsel. There shall be appointed 1 or more Parliamentary Counsel. The Chief Parliamentary Counsel and the Parliamentary Counsel shall be principal officers of the Parliamentary Counsel Office.
 
 (2) The chief officer of the Compilation Department shall be called the Compiler of Statutes, and shall be a principal officer of the Parliamentary Counsel Office.
 
@@ -116,7 +122,7 @@ The duties of the officers of the Compilation Department shall be—
 
 - Subsection (1) was substituted, as from 21 November 1973, by section 2(3) Statutes Drafting and Compilation Amendment Act 1973.
 - In subsections (2), (3) and (4) the words “Parliamentary Counsel Office” were substituted for the words “Law Drafting Office” by section 2(2)(a) Statutes Drafting and Compilation Amendment Act 1973.
-- The reference in the original subsection (4) to the House of Representatives was substituted for a reference to both Houses of Parliament by section [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950, and the reference to Speaker was substituted for a reference to Speakers.
+- The reference in the original subsection (4) to the House of Representatives was substituted for a reference to both Houses of Parliament by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) Legislative Council Abolition Act 1950, and the reference to Speaker was substituted for a reference to Speakers.
 - Subsection (4) was substituted, as from 1 October 1985, by section 64 Parliamentary Service Act 1985 (1985 No 128).
 - Subsection (5) was repealed, as from 21 November 1973, by section 2(2)(c) Statutes Drafting and Compilation Amendment Act 1973.
 
@@ -128,8 +134,8 @@ The duties of the officers of the Compilation Department shall be—
 
 (1) The Chief Parliamentary Counsel shall be paid—
 
-- (a) Such remuneration as is determined from time to time by the Remuneration Authority; and
-- (b) Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Minister of Finance.
+- (a) such remuneration as is determined from time to time by the Remuneration Authority; and
+- (b) such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Minister of Finance.
 
 (2) The other principal officers of the Parliamentary Counsel Office must be paid remuneration (including travelling allowances and other incidental allowances) that the Chief Parliamentary Counsel determines.
 
@@ -144,9 +150,9 @@ The duties of the officers of the Compilation Department shall be—
 <details><summary>Amendment history</summary>
 
 - Section 6A was inserted, as from 1 April 1988, by section 2 Statutes Drafting and Compilation Amendment Act 1988 (1988 No 38).
-- Section 6A was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in both places where they appear.
+- Section 6A was amended, as from 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in both places where they appear.
 - Subsections (2) and (3) were substituted, as from 25 January 2005, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Subsection (3A) was inserted, as from 25 January 2005, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Subsection (3A) was inserted, as from 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
 
@@ -172,14 +178,14 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 8A Power to authorise drafting and printing of Government Bills by Inland Revenue Department
 
-(1) Notwithstanding anything in section [4(1)](#DLM191598) of this Act, the Governor-General may from time to time by Order in Council, made on the recommendation of the Attorney-General, authorise the Inland Revenue Department—
+(1) Notwithstanding anything in [section 4(1)](#DLM191598), the Governor-General may from time to time by Order in Council, made on the recommendation of the Attorney-General, authorise the Inland Revenue Department—
 
-- (a) To draft (subject to such exceptions as may be specified in the order) such Government Bills (being Bills intended to become Acts administered by that Department) as the Minister of the Crown who is responsible for that Department may direct to be prepared for the consideration of Parliament, and such amendments of such drafts as may from time to time be required by that Minister during the passage of such Bills in Parliament; and
-- (b) To supervise the printing of the Bills and amendments referred to in paragraph [(a)](#DLM192017) of this subsection.
+- (a) to draft (subject to such exceptions as may be specified in the order) such Government Bills (being Bills intended to become Acts administered by that Department) as the Minister of the Crown who is responsible for that Department may direct to be prepared for the consideration of Parliament, and such amendments of such drafts as may from time to time be required by that Minister during the passage of such Bills in Parliament; and
+- (b) to supervise the printing of the Bills and amendments referred to in paragraph (a).
 
-(2) Any Order in Council made under subsection [(1)](#DLM192017) of this section may be at any time varied or revoked by a subsequent Order in Council.
+(2) Any Order in Council made under subsection (1) may be at any time varied or revoked by a subsequent Order in Council.
 
-(3) Every Order in Council made under subsection [(1)](#DLM192017) or subsection [(2)](#DLM192017) of this section shall be deemed to be a regulation for the purposes of The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(3) Every Order in Council made under subsection (1) or subsection (2) shall be deemed to be a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
@@ -249,24 +255,35 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 9 Repeals
 
-The enactments mentioned in the Schedule to this Act are hereby repealed.
+The enactments mentioned in the [Schedule](#DLM192020) are hereby repealed.
 
 <a id="DLM192020"></a>
 
 ## Schedule
 
-[Section 9](#DLM192019)
+[s 9](#DLM192019)
 
-- 1895, No 24—The Reprint of Statutes Act 1895.
-- 1908, No 186—The Statutes Compilation Act 1908.
-- 1913, No 9—The Amendments Incorporation Act 1913.
-- 1915, No 6—The Statutes Compilation Amendment Act 1915.
+<a id="DLM4448806"></a>
+
+#### Amendments Incorporation Act 1913 (1913 No 9)
+
+<a id="DLM4448807"></a>
+
+#### Reprint of Statutes Act 1895 (1895 No 24)
+
+<a id="DLM4448808"></a>
+
+#### Statutes Compilation Act 1908 (1908 No 186)
+
+<a id="DLM4448809"></a>
+
+#### Statutes Compilation Amendment Act 1915 (1915 No 6)
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Statutes Drafting and Compilation Act 1920. The eprint incorporates all the amendments to the Act as at 30 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Statutes Drafting and Compilation Act 1920. The eprint incorporates all the amendments to the Act as at 12 December 2012. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -275,5 +292,7 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Legislation Act 2012 (2012 No 119): [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011 (2011 No 64): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md)
