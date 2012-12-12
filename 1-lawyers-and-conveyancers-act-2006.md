@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2012-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 20 March 2006
 
@@ -4243,7 +4243,7 @@ The purpose of [sections 217 to 221](#DLM366768) is to provide for the recovery 
 
 (2) The cost to the Crown of the performance of the functions of the Legal Complaints Review Officer includes—
 
-- (a) the remuneration and allowances payable under [clause 4](#DLM368155) of Schedule 3 to the Legal Complaints Review Officer and the Deputy Legal Complaints Review Officer; and
+- (a) the remuneration and allowances payable under [clause 4](#DLM368155) of Schedule 3 to the Legal Complaints Review Officer and each Deputy Legal Complaints Review Officer; and
 - (b) the cost of the accommodation and services provided under [clause 5](#DLM368156) of Schedule 3.
 
 (3) The amount of the unanticipated cost referred to in subsection (1)(b) is not to exceed 10% of the actual and anticipated cost referred to in subsection (1)(a).
@@ -4255,6 +4255,12 @@ The purpose of [sections 217 to 221](#DLM366768) is to provide for the recovery 
 - (c) is, in the case of the New Zealand Society of Conveyancers, to be based on the number of practitioners who hold current practising certificates issued by that society.
 
 (5) The Minister must, on determining the rate of the levy, give written notice to each society of both the rate of the levy and the date by which the levy is required to be paid to the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 217(2)(a): amended, on 12 December 2012, by [section 4](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990622) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+
+</details>
 
 <a id="DLM366769"></a>
 
@@ -7602,33 +7608,57 @@ Nothing in this schedule prevents the New Zealand Law Society or the New Zealand
 
 <a id="DLM368154"></a>
 
-#### 3 Deputy Legal Complaints Review Officer
+#### 3 Deputy Legal Complaints Review Officers
 
-(1) There may, from time to time, be appointed a deputy to the person appointed as the Legal Complaints Review Officer.
+(1) There may, from time to time, be appointed 2 deputies to the person appointed as the Legal Complaints Review Officer.
 
-(2) Subject to the control of the Legal Complaints Review Officer, the Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer under this Act (including the power of delegation conferred by [clause 6](#DLM368157)).
+(2) Subject to the control of the Legal Complaints Review Officer, a Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer under this Act (including the power of delegation conferred by [clause 6](#DLM368157)).
 
-(3) The Deputy Legal Complaints Review Officer is to be appointed in the same manner as the Legal Complaints Review Officer, and [sections 190](#DLM366737) and [191](#DLM366738) and [clauses 1](#DLM368152) and [2](#DLM368153) apply to the Deputy Legal Complaints Review Officer in the same manner as they apply to the Legal Complaints Review Officer.
+(3) Each Deputy Legal Complaints Review Officer is to be appointed in the same manner as the Legal Complaints Review Officer, and [sections 190](#DLM366737) and [191](#DLM366738) and [clauses 1](#DLM368152) and [2](#DLM368153) apply to a Deputy Legal Complaints Review Officer in the same manner as they apply to the Legal Complaints Review Officer.
 
-(4) On the occurrence from any cause of a vacancy in the office of the Legal Complaints Review Officer, and in the case of the absence from duty of the person appointed as the Legal Complaints Review Officer (from whatever cause arising), and for so long as any such vacancy or absence continues, the Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer.
+(4) On the occurrence from any cause of a vacancy in the office of the Legal Complaints Review Officer, and in the case of the absence from duty of the person appointed as the Legal Complaints Review Officer (from whatever cause arising), and for so long as any such vacancy or absence continues, each Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer.
 
-(5) The fact that the Deputy Legal Complaints Review Officer exercises or performs any power, duty, or function of the Legal Complaints Review Officer is conclusive evidence of his or her authority to do so.
+(5) The fact that a Deputy Legal Complaints Review Officer exercises or performs any power, duty, or function of the Legal Complaints Review Officer is conclusive evidence of his or her authority to do so.
 
 1988 No 2 [s 8](../1988/2-police-complaints-authority-act-1988.md#DLM126251)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3 heading: amended, on 12 December 2012, by [section 6(1)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(1): amended, on 12 December 2012, by [section 6(2)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(2): amended, on 12 December 2012, by [section 6(3)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(3): replaced, on 12 December 2012, by [section 6(4)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(4): amended, on 12 December 2012, by [section 6(5)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(5): amended, on 12 December 2012, by [section 6(6)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+
+</details>
 
 <a id="DLM368155"></a>
 
 #### 4 Remuneration and allowances
 
-There is to be paid to the Legal Complaints Review Officer and the Deputy Legal Complaints Review Officer out of public money remuneration by way of fees, salary, or allowances and travelling allowances and travelling expenses in accordance with the provisions of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act are to apply accordingly as if the Legal Complaints Review Officer and the Deputy Legal Complaints Review Officer were each a member of a statutory board and the travelling were in the service of a statutory board.
+There is to be paid to the Legal Complaints Review Officer and each Deputy Legal Complaints Review Officer out of public money remuneration by way of fees, salary, or allowances and travelling allowances and travelling expenses in accordance with the provisions of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act are to apply accordingly as if the Legal Complaints Review Officer and each Deputy Legal Complaints Review Officer were each a member of a statutory board and the travelling were in the service of a statutory board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4: amended, on 12 December 2012, by [section 7](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990626) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+
+</details>
 
 <a id="DLM368156"></a>
 
 #### 5 Accommodation and services
 
-(1) The Ministry of Justice is responsible for ensuring that the Legal Complaints Review Officer and the Deputy Legal Complaints Review Officer are provided with such accommodation and such administrative and secretarial services as are approved from time to time by the Minister of Justice.
+(1) The Ministry of Justice is responsible for ensuring that the Legal Complaints Review Officer and each Deputy Legal Complaints Review Officer are provided with such accommodation and such administrative and secretarial services as are approved from time to time by the Minister of Justice.
 
-(2) If the Ministry of Justice considers that there is a need to incur, in providing the Legal Complaints Review Officer or the Deputy Legal Complaints Review Officer or both with accommodation or services, costs that have not been anticipated, that Ministry must obtain the approval of the Minister of Justice before incurring those costs.
+(2) If the Ministry of Justice considers that there is a need to incur, in providing the Legal Complaints Review Officer or a Deputy Legal Complaints Review Officer with accommodation or services, costs that have not been anticipated, that Ministry must obtain the approval of the Minister of Justice before incurring those costs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(1): amended, on 12 December 2012, by [section 8(1)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990627) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 5(2): amended, on 12 December 2012, by [section 8(2)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990627) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+
+</details>
 
 <a id="DLM368157"></a>
 
@@ -7696,7 +7726,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
 (1) This clause applies to—
 
-- (a) any person who holds, or has held, office as the Legal Complaints Review Officer or the Deputy Legal Complaints Review Officer:
+- (a) any person who holds, or has held, office as the Legal Complaints Review Officer or a Deputy Legal Complaints Review Officer:
 - (b) any person to whom any of the functions and powers of the Legal Complaints Review Officer are, or have been, delegated under this Act.
 
 (2) No person to whom this clause applies may communicate any matter that came to the knowledge of that person or the employer of that person in the course of the exercise by that person, or the employer of that person, of powers conferred by this Act on that person, or the employer of that person, in relation to any complaint made, or inquiry or investigation conducted, under this Act except—
@@ -7715,6 +7745,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 10(1)(a): amended, on 12 December 2012, by [section 9](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990628) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
 - Schedule 3 clause 10(2)(b)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 3 clause 10(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -7724,7 +7755,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
 #### 11 Legal Complaints Review Officer not personally liable
 
-A person who is the Legal Complaints Review Officer or the Deputy Legal Complaints Review Officer or an agent, employee, or delegate of the Legal Complaints Review Officer is not under any civil or criminal liability in respect of—
+A person who is the Legal Complaints Review Officer or a Deputy Legal Complaints Review Officer or an agent, employee, or delegate of the Legal Complaints Review Officer is not under any civil or criminal liability in respect of—
 
 - (a) any act done or omitted to be done in the course of performing or exercising any of that person's functions, duties, or powers under this Act or any rules made under this Act; or
 - (b) any words spoken or written at, or for the purpose of, the hearing of any inquiry or other proceedings under this Act or any rules made under this Act; or
@@ -7733,6 +7764,12 @@ A person who is the Legal Complaints Review Officer or the Deputy Legal Complain
 unless that person has acted in bad faith.
 
 1995 No 95 s 135(1); 1996 No 39 [s 12(1)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391412)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11: amended, on 12 December 2012, by [section 10](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990629) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+
+</details>
 
 <a id="DLM368163"></a>
 
@@ -8474,7 +8511,7 @@ The purpose of this Part is to amend the principal Act to—
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 3 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8514,6 +8551,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Lawyers and Conveyancers Amendment Act (No 2) 2012](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990615) (2012 No 105)
 
 [Lawyers and Conveyancers Amendment Act 2012](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765200) (2012 No 92)
 
