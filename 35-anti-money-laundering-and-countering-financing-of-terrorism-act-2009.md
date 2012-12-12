@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 12 December 2012
 
 **Assent:** 16 October 2009
 
@@ -179,7 +179,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) providing a service under a joint venture agreement, to which each member of the group is a party; or
   - (iii) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), or a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
   - (iv) related to 1 or more of the entities in subparagraph (iii) through the provision of common products or services; or
-  - (v) an entity or class of entities prescribed by regulations to be a member of a designated entity; and
+  - (v) an entity or class of entities prescribed by regulations; and
 - (e) each member of the group satisfies any conditions that may be prescribed by regulations and that apply to that member
 
 **domestic wire transfer** has the meaning set out in [section 27(7)](#DLM2140866)
@@ -365,8 +365,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **financial institution** paragraph (a)(xii): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 2 **life insurance policy**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 **designated business group** paragraph (d)(v): amended, on 12 December 2012, by [section 4](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989301) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 5 **financial institution** paragraph (a)(xii): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 **life insurance policy**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -859,8 +860,14 @@ If, in relation to a customer, a reporting entity is unable to conduct customer 
 
 (2) Subsection (1) does not apply to a facility—
 
-- (a) that has a number or other identifier allocated to it and the customer or the person who is authorised to act on behalf of the customer in respect of the facility has had their identity verified in accordance with the relevant customer due diligence requirements; or
+- (a) that has a number or other identifier allocated to it and the customer and any person who is authorised to act on behalf of the customer in respect of the facility has had their identity verified in accordance with the relevant customer due diligence requirements; or
 - (b) that has been set up for the Commissioner or for the New Zealand Security Intelligence Service for law enforcement purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(a): amended, on 12 December 2012, by [section 5](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989303) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+
+</details>
 
 <a id="DLM2140887"></a>
 
@@ -1757,11 +1764,17 @@ A reporting entity commits an offence if—
   - (i) relevant to the investigation or prosecution of any person for a money laundering offence; or
   - (ii) relevant to the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
   - (iii) relevant to the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490); or
-  - (iv) relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); and
+  - (iv) relevant to the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
   - (v) relevant to the investigation or prosecution of a serious offence within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961; and
 - (c) the reporting entity fails to report the transaction or the proposed transaction to the Commissioner as soon as practicable, but no later than 3 working days, after forming that suspicion.
 
 1996 No 9 [s 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 92(b)(iv): amended, on 12 December 2012, by [section 6](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989304) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+
+</details>
 
 <a id="DLM2140974"></a>
 
@@ -1882,7 +1895,13 @@ A person commits an offence if, without reasonable excuse, the person provides i
 
 #### 104 Time limit for prosecution of offences relating to non-compliance with AML/CFT requirements
 
-Despite anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of an offence under any of [sections 91](#DLM2140971) to [97](#DLM2140978) may be laid at any time within 3 years after the time when the matter of the information arose.
+Despite anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of an offence under any of [sections 101 to 103](#DLM2140983) may be laid at any time within 3 years after the time when the matter of the information arose.
+
+<details><summary>Amendment history</summary>
+
+- Section 104: amended, on 12 December 2012, by [section 7](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989305) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+
+</details>
 
 <a id="DLM2140987"></a>
 
@@ -2689,7 +2708,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (h) declaring a transaction or class of transactions to be, or not to be, an occasional transaction and the circumstances and conditions in which a transaction or class of transactions is to be, or not to be, an occasional transaction for the purposes of this Act:
 - (i) declaring a transfer or transaction or a class of transfers or transactions not to be a wire transfer and the circumstances and conditions in which a transfer or transaction or class of transfers or transactions is not a wire transfer for the purposes of this Act:
 - (j) declaring a person or class of persons to be, or not to be, a customer and the circumstances and conditions in which a person or class of persons is to be, or not to be, a customer for the purposes of this Act:
-- (k) declaring an entity or class of entities (whether domestic or overseas) to be a member of a specified designated business group:
+- (k) declaring an entity or class of entities (whether domestic or overseas) to be eligible for inclusion in a designated business group:
 - (l) declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act.
 
 (2) The Minister must, before making any recommendation, have regard to—
@@ -2711,6 +2730,18 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 (4) Failure to comply with subsection (3) does not affect the validity of any regulations made under this section.
 
 (5) Any regulations made under this section expire on the day that is 5 years after the date on which regulations come into force.
+
+2018-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211162) [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211350)
+
+Any regulation made under section 54 expire on the day that is 5 years after the date on which regulation come into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1)(k): amended, on 12 December 2012, by [section 8](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989306) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+
+</details>
 
 <a id="DLM2141063"></a>
 
@@ -3143,7 +3174,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3183,6 +3214,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4109800) (2012 No 98)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 201(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905)
 
