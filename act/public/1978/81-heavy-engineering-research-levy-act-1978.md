@@ -9,9 +9,9 @@ assent: "1978-10-18"
 
 # Heavy Engineering Research Levy Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 12 December 2012
 
 **Assent:** 18 October 1978
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Science and Innovation.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to authorise the levying of persons engaged in heavy engineering manufacture and related industries to provide funds for research into heavy engineering
 
@@ -122,8 +122,8 @@ as will accord with any amendments made to the Tariff.
 
 (2) The prescribed rates shall not,—
 
-- (a) in the case of levied items specified in [Schedule 2](#DLM25985), exceed $5 for each tonne of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 tonne; and
-- (b) in the case of levied items specified in [Schedule 3](#DLM25993), exceed 5 cents for each kilogram of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 kilogram.
+- (a) in the case of levied items specified in [Schedule 2](#DLM25985), exceed $20 for each tonne of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 tonne; and
+- (b) in the case of levied items specified in [Schedule 3](#DLM25993), exceed 10 cents for each kilogram of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 kilogram.
 
 (3) The rates of research levy shall be published in the *Gazette* at least 28 days before they are to come into force.
 
@@ -132,6 +132,8 @@ as will accord with any amendments made to the Tariff.
 <details><summary>Amendment history</summary>
 
 - Section 5(2): substituted, on 6 November 1986, by section 4 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
+- Section 5(2)(a): amended, on 12 December 2012, by [section 4(1)](../2012/104-heavy-engineering-research-levy-amendment-act-2012.md#DLM4990110) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
+- Section 5(2)(b): amended, on 12 December 2012, by [section 4(2)](../2012/104-heavy-engineering-research-levy-amendment-act-2012.md#DLM4990110) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
 
 </details>
 
@@ -787,7 +789,7 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 ### 1 General
 
-This is a reprint of the Heavy Engineering Research Levy Act 1978. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Heavy Engineering Research Levy Act 1978. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -827,6 +829,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Heavy Engineering Research Levy Amendment Act 2012](../2012/104-heavy-engineering-research-levy-amendment-act-2012.md#DLM4990105) (2012 No 104)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
