@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 12 December 2012
 
 **Assent:** 16 September 2008
 
@@ -594,7 +594,9 @@ The functions of the Registrar are to—
 - (a) a person who has been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding the application for a licence:
 - (b) a person who has been convicted of an offence under [sections 14](../1986/121-fair-trading-act-1986.md#DLM96911), [17](../1986/121-fair-trading-act-1986.md#DLM96942) to 22, or [24](../1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
 - (c) a person whose licence or certificate of approval has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md):
-- (d) a person whose licence has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under this Act:
+- (d) a person—
+  - (i) whose licence has, within the preceding 5 years, been cancelled under [section 54(c) to (h)](#DLM1152031); or
+  - (ii) whose licence is currently suspended under [section 110(2)(c)](#DLM1152096) or [115](#DLM1152101):
 - (e) a person subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand, within the preceding 5 years who is prohibited from acting as an agent, branch manager, or salesperson (or equivalent) in that country, State, or territory, unless the person satisfies the Authority that he or she is a fit and proper person to hold a licence:
 - (f) a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and who has been disqualified from holding a licence or whose licence has been suspended under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md):
 - (g) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
@@ -604,6 +606,12 @@ The functions of the Registrar are to—
 (2) A person is not eligible to hold an agent’s licence if he or she is an undischarged bankrupt or is subject to [subpart 4](../2006/55-insolvency-act-2006.md#DLM387707) of Part 5 of the Insolvency Act 2006.
 
 1976 No 9 [s 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1)(d): replaced, on 12 December 2012, by [section 4](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991112) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+
+</details>
 
 <a id="DLM1152010"></a>
 
@@ -669,7 +677,7 @@ If notice of an objection to an application is made the Registrar must,—
 
 - (a) is entitled to be licensed as an agent, branch manager, or salesperson under [section 36](#DLM1152008); and
 - (b) is not prohibited from being licensed as an agent, branch manager, or salesperson under [section 37](#DLM1152009); and
-- (c) if the applicant is a company, any person who will be an officer of the company if the application is granted is, by reason of his or her personal character or financial position, a proper person to be an officer of a licensee company.
+- (c) if the applicant is a company, any person who will be an officer of the company if the application is granted is, by reason of both his or her personal character and his or her financial position, a proper person to be an officer of a licensee company.
 
 (2) The Registrar, on granting the licence, must—
 
@@ -688,6 +696,12 @@ If notice of an objection to an application is made the Registrar must,—
 - (c) notify the applicant of his or her right of review by the Tribunal against the decision.
 
 1976 No 9 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1)(c): amended, on 12 December 2012, by [section 5](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991113) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+
+</details>
 
 ### Provisions relating to licences
 
@@ -1433,13 +1447,19 @@ If money payable by a person under an order by a Committee or by the Disciplinar
 (2) The Tribunal consists of—
 
 - (a) a person to act as chair of the Tribunal, who must be a barrister or solicitor with not less than 7 years’ legal experience; and
-- (b) up to 4 other members, at least one of whom must be a licensee.
+- (b) up to 5 other members, at least one of whom must be a licensee.
 
 (3) The members of the Tribunal are appointed by the Minister.
 
 (4) The Minister must consult with REINZ when making the first appointment of a licensee under subsection (2)(b).
 
 (5) The Minister must designate one of the members referred to in subsection (2)(b) as the deputy chairperson of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(2)(b): amended, on 12 December 2012, by [section 6](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991114) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+
+</details>
 
 <a id="DLM1152087"></a>
 
@@ -1983,8 +2003,14 @@ As soon as practicable after a person signs a contractual document and gives tha
 - (e) the licensee’s de facto partner:
 - (f) a child, grandchild, brother, sister, nephew, or niece of the licensee or of any person referred to in paragraphs (d) or (e):
 - (g) any other child who is being, or is to be, cared for on a continuous basis by the licensee or any person referred to in paragraph (d) or (e):
-- (h) any parent of the licensee or of any person referred to in paragraph (d) or (e):
+- (h) a grandparent, parent, uncle, or aunt of the licensee or of any person referred to in paragraph (d) or (e):
 - (i) an entity that has an interest in the licensee or an entity (not being an entity listed on the New Zealand Stock Exchange) in which the licensee has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 137(2)(h): replaced, on 12 December 2012, by [section 7](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991115) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+
+</details>
 
 <a id="DLM1152145"></a>
 
@@ -2605,7 +2631,7 @@ Section 5(1)(h): omit “any real estate agent within the meaning of the Real Es
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents Act 2008. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Real Estate Agents Act 2008. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2645,5 +2671,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Real Estate Agents Amendment Act 2012](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991105) (2012 No 112)
 
 [Real Estate Agents Amendment Act 2010](../2010/82-real-estate-agents-amendment-act-2010.md#DLM3044000) (2010 No 82)
