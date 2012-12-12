@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Dumping and Countervailing Duties Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2006-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 November 2006
+**Version as at:** 12 December 2012
 
 **Assent:** 29 November 1988
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for the imposition of dumping and countervailing duties
 
@@ -603,6 +603,49 @@ whichever is the later, unless, at that date, the goods are subject to review un
 
 </details>
 
+<a id="DLM4996500"></a>
+
+#### 14A Refund of excess anti-dumping duty paid
+
+(1) An importer may apply to the Minister for a refund of excess anti-dumping duty paid in respect of goods imported during an importation period.
+
+(2) Excess anti-dumping duty is paid if the total amount of anti-dumping duty in respect of all goods imported during the importation period exceeds the difference between—
+
+- (a) the export prices of those imported goods; and
+- (b) the normal values of those imported goods.
+
+(3) An application for a refund under subsection (1) must—
+
+- (a) be made no later than 6 months after the end of the importation period; and
+- (b) be addressed to the Secretary; and
+- (c) be in the form (if any) required by the Secretary; and
+- (d) be accompanied by the documentary evidence specified in subsection (4); and
+- (e) state the total amount of refund of excess anti-dumping duty sought for the importation period.
+
+(4) An application for a refund must be accompanied by documentary evidence of the following matters in respect of each importation of the goods into New Zealand during the importation period:
+
+- (a) the date of importation; and
+- (b) the amount of anti-dumping duty paid in respect of the goods; and
+- (c) the export price of the goods; and
+- (d) the normal value of the goods.
+
+(5) After receiving an application, the Secretary may require the applicant to provide any further information relating to the application that the Secretary considers necessary.
+
+(6) As soon as practicable after receiving an application and any further information required under subsection (5), the Secretary must provide a report to the Minister.
+
+(7) If the Minister, after considering the application and Secretary's report, is satisfied that excess anti-dumping duty has been paid by the applicant in respect of goods imported during the importation period, the Minister may require Customs to refund that excess anti-dumping duty.
+
+(8) In this section, **importation period** means a period of 6 months that—
+
+- (a) commences on 1 April and ends on 30 September in the same year; or
+- (b) commences on 1 October and ends on 31 March the following year.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 12 December 2012, by [section 4](../2012/101-dumping-and-countervailing-duties-amendment-act-2012.md#DLM4989485) of the Dumping and Countervailing Duties Amendment Act 2012 (2012 No 101).
+
+</details>
+
 <a id="DLM138358"></a>
 
 #### 15 Price undertakings
@@ -814,7 +857,7 @@ shall be carried out by the Minister of Commerce.
 
 ### 1 General
 
-This is a reprint of the Dumping and Countervailing Duties Act 1988. The reprint incorporates all the amendments to the Act as at 22 November 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dumping and Countervailing Duties Act 1988. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -854,6 +897,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Dumping and Countervailing Duties Amendment Act 2012](../2012/101-dumping-and-countervailing-duties-amendment-act-2012.md#DLM4989480) (2012 No 101)
 
 [Dumping and Countervailing Duties Amendment Act 2006](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392184) (2006 No 63)
 
