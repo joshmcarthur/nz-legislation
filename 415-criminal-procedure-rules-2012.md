@@ -1,0 +1,1710 @@
+---
+title: "Criminal Procedure Rules 2012"
+work: "secondary-legislation/pco-drafted/2012/415"
+number: "SR 2012/415"
+made: "2012-12-13"
+gazetted: "2012-12-20"
+---
+
+<a id="DLM4914716"></a>
+
+# Criminal Procedure Rules 2012
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2012-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 13th day of December 2012
+
+Present:<br>Hon Gerry Brownlee presiding in Council
+
+Pursuant to [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011, [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, and section 51C of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice, the Chief District Court Judge, and at least 2 other members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court and at least 1 was a District Court Judge), makes the following rules.
+
+**Rules**
+
+<a id="DLM4914186"></a>
+
+## Part 1 Preliminary and general provisions
+
+<a id="DLM4914720"></a>
+
+### Subpart 1 Title, commencement, objective, and interpretation
+
+<a id="DLM4914721"></a>
+
+#### 1.1 Title
+
+These rules are the Criminal Procedure Rules 2012.
+
+<a id="DLM4914722"></a>
+
+#### 1.2 Commencement
+
+These rules come into force on the first day on which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) is fully in force.
+
+2013-07-01
+
+[Criminal Procedure Rules 2012](#DLM4914716)
+
+The Criminal Procedure Act 2011 was brought fully into force by SR 2013/162 on 1 July 2013
+
+<a id="DLM4913642"></a>
+
+#### 1.3 Objective
+
+The objective of these rules is to—
+
+- (a) regulate the practice and procedure of District Courts and the High Court in the exercise of their jurisdiction under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902); and
+- (b) secure the just and timely determination of proceedings under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<a id="DLM4914723"></a>
+
+#### 1.4 Interpretation
+
+(1) In these rules, unless the context otherwise requires,—
+
+**Act** means the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
+
+**address for filing** means an address of a Registry at which documents may be filed, which address must include both a postal address and an electronic address
+
+**address for service** means a postal address, an electronic address, or any other address for service provided in accordance with [rule 2.9](#DLM4913629)
+
+**chief executive** means the chief executive of the department for the time being responsible for the administration of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
+
+**CRI** means a criminal reference number given to a proceeding by the Registry of a court
+
+**CRN** means a criminal record number for a charge
+
+**Crown organisation** has the same meaning as in [section 4](../../../act/public/2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
+
+**electronic address** includes an email or a fax address
+
+**electronic system used by the Registry** means an electronic system that is approved by the chief executive for any particular or general purpose.
+
+(2) Unless the context otherwise requires, any term or expression that is defined in the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) and used, but not defined, in these rules has the meaning given by the Act.
+
+<a id="DLM4914742"></a>
+
+### Subpart 2 Application of rules, amendment of errors, and time
+
+<a id="DLM4914743"></a>
+
+#### 1.5 Application of these rules
+
+(1) These rules apply—
+
+- (a) to proceedings to which the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) applies in a District Court or the High Court; and
+- (b) to related and incidental matters.
+
+(2) If these rules do not make provision or sufficient provision for a matter that arises in a proceeding, the court may give any directions or rulings about the matter that the court considers appropriate in the interests of justice.
+
+(3) The rules are subject to any other enactment to the contrary.
+
+<a id="DLM4914744"></a>
+
+#### 1.6 Correction of accidental slip or omission
+
+(1) This rule applies if—
+
+- (a) any judgment or order, or the reasons for any judgment or order, contain a clerical mistake or an error arising from any accidental slip or omission (whether the mistake, error, slip, or omission was made by an officer of the court or not); or
+- (b) any judgment or order is so drawn up as not to express what was actually decided and intended.
+
+(2) The court or a Registrar may correct the judgment or order, or the reasons for the judgment or order,—
+
+- (a) on the court's or Registrar's own initiative; or
+- (b) on an application made for that purpose.
+
+(3) A Registrar may correct the judgment or order, or the reasons for the judgment or order, in accordance with subclause (2) only if the judgment or order in question was made by the Registrar.
+
+<a id="DLM4914745"></a>
+
+#### 1.7 Extending and shortening time
+
+(1) The court may, at any time, extend a time set by or under these rules for doing anything in a proceeding.
+
+(2) If a time set by or under these rules for doing anything in a proceeding has not ended, the court may shorten the time.
+
+(3) A Registrar may exercise the power of the court under this rule if both the prosecutor and the defendant consent.
+
+(4) In this rule, **time set by or under these rules** includes—
+
+- (a) a period expressed in working days:
+- (b) a period expressed by reference to 1 or more events (for example, if certain action is required to be taken before trial callover).
+
+<a id="DLM4914747"></a>
+
+### Subpart 3 Exhibits
+
+<a id="DLM4914748"></a>
+
+#### 1.8 Custody, etc, of exhibits
+
+(1) A Registrar is responsible for the custody of any exhibit filed, produced, or transferred for a proceeding in that court.
+
+(2) The court may direct the Registrar—
+
+- (a) to allow a party to inspect an exhibit the custody of which is the Registrar's responsibility; or
+- (b) to release such an exhibit to a party.
+
+(3) A direction by the court under subclause (2) may be made on any terms and conditions that the court considers necessary to preserve the security and integrity of the exhibit or otherwise to preserve its evidential value.
+
+(4) An exhibit must be transferred to another court—
+
+- (a) with the appeal file; or
+- (b) if requested by that other court for the purpose of an appeal; or
+- (c) if required for the purpose of determining any proceeding in that other court.
+
+(5) An exhibit must be returned to the person or party who filed or produced it after the expiration of any appeal period in relation to the proceeding unless—
+
+- (a) the court has ordered or directed that the exhibit be released, retained, destroyed, forfeited, or confiscated; or
+- (b) the exhibit is subject to a specific statutory regime that governs the release, retention, destruction, forfeiture, or confiscation of the exhibit.
+
+<a id="DLM4914749"></a>
+
+### Subpart 4 Provisions relating to speaking in Māori or using New Zealand Sign Language, and translations into Māori
+
+<a id="DLM4914750"></a>
+
+#### 1.9 Speaking in Māori or using New Zealand Sign Language
+
+(1) Any person entitled to speak Māori under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 or to use New Zealand Sign Language under [section 7(1)](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372783) of the New Zealand Sign Language Act 2006 who intends to do so in any proceeding under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) must either—
+
+- (a) file a notice under this rule of the person’s intention to speak Māori or use New Zealand Sign Language; or
+- (b) include notice of the person’s intention to speak Māori or use New Zealand Sign Language in the case management memorandum or trial callover memorandum.
+
+(2) The person intending to speak Māori or use New Zealand Sign Language is responsible for serving a copy of the notice filed under subclause (1)(a) on every party in the proceedings.
+
+(3) Despite subclause (2), where the person intending to speak Māori or use New Zealand Sign Language is a witness, the party calling the witness is responsible for serving the notice.
+
+(4) The notice must—
+
+- (a) state the hearing or hearings at which the person intends to speak Māori or use New Zealand Sign Language; and
+- (b) be served not later than 10 working days before the hearing at which the person intends to speak Māori or use New Zealand Sign Language.
+
+(5) Failure to serve or give notice in accordance with this rule does not prevent a person from speaking Māori or using New Zealand Sign Language in a proceeding, but the proceeding may be adjourned for the purpose of arranging for a competent interpreter to be present.
+
+<a id="DLM4914751"></a>
+
+#### 1.10 Translation of documents into Māori
+
+(1) A party or person on whom a document is served may apply to the court for a translation of the document into Māori.
+
+(2) An application under subclause (1) must be made not later than 10 working days after the document to which it relates is served on the applicant.
+
+(3) The court or a Registrar may grant the application if satisfied that the party or person is unable to read the document, but could read it if it were translated into Māori.
+
+(4) Unless the court orders otherwise, every subsequent document in relation to the proceeding that must be served on that party or person will be translated into Māori after it is filed in court.
+
+(5) The court may at any time order that the translation of any document into Māori be served on any party or person whether or not an application has been made under subclause (1).
+
+(6) Any translation to which this rule applies—
+
+- (a) must be certified correct by a person holding a certificate of competency endorsed under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987; and
+- (b) must be served by a Registrar on the applicant.
+
+<a id="DLM4914188"></a>
+
+## Part 2 Rules about documents, filing, service, and applications
+
+<a id="DLM4914752"></a>
+
+### Subpart 1 Content of documents and authentication
+
+<a id="DLM4913650"></a>
+
+#### 2.1 Content of documents
+
+(1) This rule applies to any document, other than a charging document, that is required by the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or these rules to be filed, served, or issued.
+
+(2) The document must, in addition to the information required by the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or these rules, include (if known)—
+
+- (a) the name and place of the court where proceedings to which the document relates will be heard; and
+- (b) the CRI or CRN; and
+- (c) the names of the parties to the proceeding; and
+- (d) the names of the prosecutor and any lawyer or representative conducting the defendant's case; and
+- (e) the section of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or provision of the rules to which the document relates.
+
+<a id="DLM4913675"></a>
+
+#### 2.2 Authentication
+
+(1) Any document that is required by the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or these rules to be filed, served, or issued must be authenticated by the person responsible for its content.
+
+(2) The person responsible for its content authenticates the document by—
+
+- (a) signing and dating the document; or
+- (b) in the case of any document in an electronic form, any electronic means that adequately identifies that person and the date of authentication.
+
+(3) However, an affidavit or other document required to be sworn must be signed and dated.
+
+(4) In the absence of evidence to the contrary, any document is to be treated as having been authenticated in accordance with this rule.
+
+<a id="DLM4914753"></a>
+
+### Subpart 2 Filing
+
+<a id="DLM4913667"></a>
+
+#### 2.3 How to file document
+
+(1) Any document other than a charging document may be filed in the court—
+
+- (a) by delivering it to the Registry by hand; or
+- (b) by sending it to the Registry—
+  - (i) by sending it to the Registry's address for filing; or
+  - (ii) by sending it to an electronic system used by the Registry.
+
+(2) Any charging document must be filed—
+
+- (a) by delivering it to the Registry by hand; or
+- (b) by sending it to an electronic system used by the Registry.
+
+(3) If any document is filed in accordance with subclause (1)(b) or (2)(b), the document is filed when it is received by the Registry.
+
+(4) The Registry must acknowledge receipt of any document filed by a person or party sending it electronically.
+
+(5) A Registrar may require that any document filed by a person or party sending it electronically must also be filed in hard-copy form.
+
+(6) A Registrar may require that, where a copy of any affidavit or other document that is required to be sworn is filed, the original also be filed.
+
+(7) If a Registrar has any doubt as to whether any document may be accepted for filing or must be treated as filed, he or she may refer the matter to a Judge, and the Judge may give a direction disposing of the matter.
+
+<a id="DLM4914754"></a>
+
+### Subpart 3 Service of documents
+
+<a id="DLM4913638"></a>
+
+#### 2.4 Documents that must be served
+
+(1) A copy of every document filed must be served on every other party, unless subclause (2) applies.
+
+(2) It is not necessary to serve—
+
+- (a) an application for a warrant to arrest the defendant under [section 34](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360077) of the Act; or
+- (b) a notice of plea under [section 37](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865718) or [38](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act; or
+- (c) an application for a witness summons under [section 159](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360276) or [160](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360277) of the Act; or
+- (d) an application for a warrant to arrest a witness under [section 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Act.
+
+(3) Any summons requiring a person to appear in court under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) must be served on that person.
+
+(4) Service of a copy is to be treated as service of the document, unless another enactment expressly requires an original document to be served.
+
+<a id="DLM4913640"></a>
+
+#### 2.5 How to serve document
+
+(1) Any document that is required by these rules to be served may be served—
+
+- (a) by personal service; or
+- (b) by sending it to the person's address for service; or
+- (c) if no address for service has been provided, by sending it to the person’s last known postal address or place of residence or business; or
+- (d) by being left for the person at the person's place of residence with a member of the person's family living with him or her who appears to be of or over the age of 18 years; or
+- (e) by any other method agreed by the parties or approved by the court or a Registrar.
+
+(2) Any document is personally served by leaving the document with the person to be served, or, if that person does not accept it, by putting it down and bringing it to the notice of that person.
+
+(3) This rule is subject to [rules 2.6](#DLM4913631) and [2.7](#DLM4913633).
+
+<a id="DLM4913631"></a>
+
+#### 2.6 How certain documents to be served
+
+(1) This subclause applies to any—
+
+- (a) summons in respect of a category 2, 3, or 4 offence:
+- (b) application by a prosecutor for a retrial under [section 151](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360243) of the Act:
+- (c) application by a prosecutor for a retrial or rehearing under [section 177](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865762) of the Act.
+
+(2) Unless otherwise directed by a Judge or unless [rule 2.7](#DLM4913633) applies, a document to which subclause (1) applies that is required to be served on a person must be served—
+
+- (a) by personal service; or
+- (b) by being left for the person at the person's place of residence with a member of the person's family living with him or her who appears to be of or over the age of 18 years.
+
+(3) The court may direct that any document be served by personal service.
+
+(4) Subclause (3) overrides subclauses (1) and (2).
+
+<a id="DLM4913633"></a>
+
+#### 2.7 Service on lawyer, prisoner, body corporate, Crown organisation, etc
+
+(1) A document that is required to be served on a person represented by a lawyer who has provided an address for service may be served by delivering or sending it to, or by leaving it with, the lawyer, unless [rule 2.6(1) or (3)](#DLM4913631) applies or the court directs otherwise.
+
+(2) A document that is required to be served on a person may, in the following cases, be served by delivering or sending it to, or by leaving it with,—
+
+- (a) in the case of a recipient who lives or works on board a vessel (including a vessel belonging to the Royal New Zealand Navy), the person on board who is apparently in charge of the vessel:
+- (b) in the case of a recipient who is a member of the New Zealand Armed Forces, the officer apparently in command of the unit or detachment to which the recipient belongs:
+- (c) in the case of a recipient who is a prisoner, the manager or other person apparently in charge of the prison:
+- (d) in the case of a recipient who is in a youth justice residence, the manager or other person apparently in charge of the residence.
+
+(3) A document that is required to be served on a body corporate or a Crown organisation may be served—
+
+- (a) by sending it to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
+- (b) by delivering the document to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or by bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
+
+(4) However, if the body corporate to be served is a company or an overseas company in New Zealand, service must be effected in accordance with [sections 387 to 392](../../../act/public/1993/105-companies-act-1993.md#DLM323270) of the Companies Act 1993.
+
+(5) A document that is required to be served on an unincorporated society may be served by delivering or sending it to, or by leaving it with, the president, chairperson, secretary, or any similar officer of the society.
+
+<a id="DLM4914755"></a>
+
+#### 2.8 Who is responsible for serving document
+
+(1) Subject to [rule 8.11](#DLM4039442) and subclause (2), a person or party who files any document to which [rule 2.4(1)](#DLM4913638) applies is responsible for serving the document.
+
+(2) A Registrar is responsible for serving any notice of appeal or notice of application for leave to appeal.
+
+(3) If a summons is issued by the court or a Registrar under [section 33](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865716), [159](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360276), or [160](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360277) of the Act, the person or party who applied for the summons to be issued is responsible for serving the summons.
+
+(4) In the case of any other summons issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), a Registrar is responsible for serving the summons, unless [section 28](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360071) or [29](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360072) of the Act applies.
+
+(5) Any document may be served on behalf of the person or party responsible for serving that document by—
+
+- (a) any officer or employee of the person or party acting in the course of their official duties:
+- (b) any constable, if the Commissioner of Police has approved service by a constable on behalf of that person or party:
+- (c) any other person approved by the court or a Registrar in a particular case.
+
+(6) If the court or a Registrar is responsible for serving a document, it may be served by—
+
+- (a) any bailiff, officer, or Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (b) any officer, Registrar, or Sheriff within the meaning of [sections 27 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (c) any other person approved by the court or a Registrar in a particular case.
+
+(7) However, the Registrar must seek directions from a Judge specifying who is responsible for serving any documents, and the Judge may give directions for that purpose if either or both of the following apply:
+
+- (a) in the case of a private prosecution, if a Judge determines that the charging document should be accepted for filing under [section 26](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865715) of the Act:
+- (b) if the defendant is unrepresented.
+
+<a id="DLM4913629"></a>
+
+#### 2.9 Parties must provide address for service
+
+(1) The parties must, as soon as practicable after the proceedings are commenced, notify each other and the court of their address for service, which address must,—
+
+- (a) if a party has a postal address, include that postal address; and
+- (b) if a party has an email address for receiving documents while conducting proceedings under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), include that email address.
+
+(2) An address for service on a defendant may be an address provided by a lawyer representing the defendant.
+
+(3) The parties must notify each other and the court of any changes to their address for service.
+
+<a id="DLM4914756"></a>
+
+#### 2.10 Proof of service
+
+(1) The service of any document may be proved by the person who served the document—
+
+- (a) by affidavit showing the date, time, mode of service, and the identity (if known) of the person served; or
+- (b) on oath at the hearing; or
+- (c) by providing an authenticated endorsement on a copy of the document served showing the date, time, mode of service, and the identity (if known) of the person served.
+
+(2) If any document is served by sending it by mail to a postal address, the following provisions apply in the absence of proof to the contrary:
+
+- (a) evidence that the document was sent to an address that complies with [rule 2.5](#DLM4913640) is proof that service was completed; and
+- (b) the document is treated as having been served on the earlier of—
+  - (i) the third working day after the day on which it is sent by mail; or
+  - (ii) the day on which it is received.
+
+(3) If any document is served by sending it electronically, the following provisions apply in the absence of proof to the contrary:
+
+- (a) subject to paragraph (b), evidence that the document was sent to a valid address is proof that service was completed:
+- (b) evidence that the document was sent to a valid address on a day that is not a working day or after 5 pm on a working day is proof that the document was served, but the document must be treated as having been served on the next working day.
+
+<a id="DLM4914757"></a>
+
+### Subpart 4 Applications
+
+<a id="DLM4913681"></a>
+
+#### 2.11 Applications: general provisions
+
+(1) This subpart must be read subject to any requirements of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) relating to applications.
+
+(2) Evidence relied on in support of an application must be given in a manner specified in [section 83](../../../act/public/2006/69-evidence-act-2006.md#DLM393914) of the Evidence Act 2006 or, if [section 85](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011 applies, in the form of a formal statement.
+
+(3) Subject to subclauses (1) and (2), the court may grant leave for an application to be made or determined otherwise than in accordance with this subpart if it is satisfied that to do so would be consistent with the objective in [rule 1.3(b)](#DLM4913642).
+
+(4) This subpart does not apply to applications for leave to appeal.
+
+<a id="DLM4913644"></a>
+
+#### 2.12 How to make application
+
+(1) An application that is required to be in writing must be made by filing a notice of application.
+
+(2) An application of any of the following kinds must be made in writing:
+
+- (a) an application under [section 70](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360133) of the Act for an order that the defendant be tried in the High Court:
+- (b) an application under [section 78](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360141) of the Act for a pre-trial admissibility hearing in proceedings for a Judge-alone trial:
+- (c) an application under [section 90](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568012) of the Act for an oral evidence order:
+- (d) an application under [section 101](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360164) of the Act for a pre-trial order for admissibility of evidence in a jury trial:
+- (e) an application under [section 102](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360166) or [103](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360167) of the Act for a Judge-alone trial:
+- (f) an application under [section 125](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865749), [151](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360243), or [177](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865762) of the Act for a retrial:
+- (g) an application under [section 126](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865750) or [177](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865762) of the Act for a rehearing:
+- (h) an application under [section 138](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360228) of the Act for an order that 1 or more charges against a defendant be heard separately:
+- (i) an application under [section 147](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360237) of the Act for the dismissal of a charge:
+- (j) an application under [section 157](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360268) of the Act for the transfer of proceedings:
+- (k) an application under [section 180](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360310) or [181](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360312) of the Act for an order correcting an erroneous sentence:
+- (l) an application under [section 364](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360573) of the Act for a costs order:
+- (m) an application under [section 366](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360582) of the Act for an order for a bond to keep the peace:
+- (n) an application under the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462):
+- (o) an application for an order under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998 for a limited licence:
+- (p) an application under [section 106](../../../act/public/2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 for a discharge without conviction.
+
+(3) Any other application may be made orally.
+
+(4) However, the judicial officer or Registrar to whom the application is to be made may direct that—
+
+- (a) an application to which subclause (2) applies be made orally:
+- (b) an application to which subclause (3) applies be made in writing.
+
+<a id="DLM4914758"></a>
+
+#### 2.13 How to make written application
+
+A party makes a written application by filing a notice of application that—
+
+- (a) states the particulars of the applicant; and
+- (b) states the order or direction being sought; and
+- (c) states the grounds for making the application; and
+- (d) refers to any provision authorising the order or direction being sought; and
+- (e) includes the evidence the applicant relies on, unless the court directs that the evidence be filed separately, or identifies the evidence the applicant relies on if already filed; and
+- (f) states whether the application and any document attached to it is the original of the application or other document or is an amended version of the original (in which case, the version must be identified); and
+- (g) confirms whether the applicant requests an oral hearing to determine the application and, if so, includes the applicant's estimate of the length of the hearing.
+
+<a id="DLM4913646"></a>
+
+#### 2.14 How to respond to application
+
+(1) A party responds to an application that is required by or under [rule 2.12](#DLM4913644) to be made in writing by filing and serving a notice of response not later than 10 working days after the date of service of the notice of application.
+
+(2) A notice of response must state that the party responding—
+
+- (a) consents to, or does not oppose, the application; or
+- (b) opposes the application or part of the application.
+
+(3) A notice of response indicating opposition to an application must—
+
+- (a) state the particulars of the respondent; and
+- (b) state the grounds for opposing the application; and
+- (c) include the evidence the respondent relies on, unless the court directs that the evidence be filed separately, or identify the evidence the respondent relies on if already filed; and
+- (d) state whether the response and any document attached to it is the original of the response or other document or is an amended version of the original (in which case, the version must be identified); and
+- (e) confirm whether the respondent requests an oral hearing to determine the application and, if so, include the respondent's estimate of the length of the hearing.
+
+<a id="DLM4914759"></a>
+
+#### 2.15 Procedure for dealing with application
+
+(1) If a party files a notice of response stating that the party consents to, or does not oppose, the application, or no notice of response is filed within the time prescribed by [rule 2.14(1)](#DLM4913646), the court may—
+
+- (a) make the order or give the direction sought in the application or decline to do so:
+- (b) give directions relating to the determination of the application.
+
+(2) If a party files a notice of response stating that the party opposes the application and neither party has requested an oral hearing, the court may—
+
+- (a) make the order or give the direction sought in the application or decline to do so:
+- (b) give directions relating to the determination of the application.
+
+(3) If a party files a notice of response stating that the party opposes the application and an oral hearing has been requested, the court may—
+
+- (a) order that an oral hearing be held:
+- (b) give directions relating to the determination of the application, including directions for the filing of further evidence and the making of an oral evidence order.
+
+<a id="DLM4913684"></a>
+
+## Part 3 Charging documents, summonses, and warrants
+
+<a id="DLM4914760"></a>
+
+### Subpart 1 Charging documents
+
+<a id="DLM4913652"></a>
+
+#### 3.1 Charging document
+
+In addition to the information required by [sections 16](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360058) and [17](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Act, every charging document filed under [section 14](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360057) or [26](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865715) of the Act must include—
+
+- (a) the category of the offence; and
+- (b) the maximum penalty for the offence charged; and
+- (c) the date on which the defendant is to appear in court; and
+- (d) the prosecutor's address for service; and
+- (e) the court in which, in accordance with section 14(1) or (2) of the Act, the charging document is to be filed; and
+- (f) whether the charge is to be dealt with by the Youth Court in accordance with the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+<a id="DLM4914761"></a>
+
+### Subpart 2 Summonses
+
+<a id="DLM4913687"></a>
+
+#### 3.2 Summons to defendant
+
+(1) Every summons to a defendant must include—
+
+- (a) the particulars of the defendant; and
+- (b) the particulars of each charge; and
+- (c) the court and date and time at which the defendant is required to appear; and
+- (d) the consequences of failing to appear in answer to the summons; and
+- (e) the name and title or (in the case of a Crown organisation) unique identifier of the person issuing the summons; and
+- (f) the date of issue of the summons.
+
+(2) In addition to the information required by subclause (1), a summons must be accompanied by the information set out in the [Schedule](#DLM4914108).
+
+(3) For the purposes of subclause (1)(e), **unique identifier** means an identifier, used to identify a person, that is not his or her name and that—
+
+- (a) is assigned to him or her by the Crown organisation that employs or engages him or her for the purposes of its operations; and
+- (b) uniquely identifies him or her in relation to the Crown organisation.
+
+<a id="DLM4913689"></a>
+
+#### 3.3 Summons to witness
+
+(1) A summons to a witness must include—
+
+- (a) the particulars of the witness; and
+- (b) the particulars of the defendant; and
+- (c) the offence; and
+- (d) the court and date and time at which the witness is required to appear; and
+- (e) the section of the enactment under which the summons is issued; and
+- (f) details of any document or thing that the witness is required to bring with him or her; and
+- (g) the consequences of—
+  - (i) failing to appear in answer to the summons; or
+  - (ii) appearing and failing to give evidence; and
+- (h) information about—
+  - (i) a witness's right to have 1 or more support persons near him or her when giving evidence; and
+  - (ii) any fees, travelling allowances, and expenses payable to persons giving evidence; and
+- (i) the name and title of the person issuing the summons; and
+- (j) the date of issue of the summons.
+
+(2) In this rule and in [rules 3.4 to 3.6](#DLM4913648), **offence** means, as the case may be, the offence—
+
+- (a) with which the defendant has been charged; or
+- (b) of which the defendant has been convicted.
+
+<a id="DLM4914764"></a>
+
+### Subpart 3 Warrants
+
+<a id="DLM4913648"></a>
+
+#### 3.4 Warrant to arrest defendant
+
+A warrant to arrest a defendant must include—
+
+- (a) the section of the enactment under which the warrant is issued; and
+- (b) the court issuing the warrant; and
+- (c) whether the warrant is directed to every constable, or to a constable, in which case the name of that constable; and
+- (d) the particulars of the defendant; and
+- (e) the reason for the warrant being issued; and
+- (f) the offence; and
+- (g) a direction to the constable executing the warrant to bring the defendant before any court; and
+- (h) the legal authority for entering premises for the purpose of executing the warrant; and
+- (i) the name and title of the person issuing the warrant; and
+- (j) the date of issue of the warrant.
+
+<a id="DLM4913692"></a>
+
+#### 3.5 Warrant to detain defendant
+
+A warrant for the detention of a defendant in a prison must include—
+
+- (a) the section of the enactment under which the warrant is issued; and
+- (b) the court issuing the warrant; and
+- (c) the particulars of the person who is directed to detain the defendant; and
+- (d) the particulars of the defendant; and
+- (e) the offence; and
+- (f) a direction that the defendant be detained in a prison; and
+- (g) the duration of the detention; and
+- (h) a direction that the defendant be brought before the court when notified by the court to do so; and
+- (i) the name and title of the person issuing the warrant; and
+- (j) the date of issue of the warrant.
+
+<a id="DLM4913694"></a>
+
+#### 3.6 Warrant to arrest witness
+
+(1) A warrant to arrest a witness under [section 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Act must include—
+
+- (a) the section of the enactment under which the warrant is issued; and
+- (b) the court issuing the warrant; and
+- (c) whether the warrant is directed to every constable, or a constable, in which case the name of that constable; and
+- (d) the full name, address, occupation (if any), and date of birth of the witness; and
+- (e) the reason for the warrant being issued; and
+- (f) details of the proceedings and the offence; and
+- (g) a direction to the constable executing the warrant to bring the witness before any court; and
+- (h) the legal authority for entering premises for the purpose of executing the warrant; and
+- (i) the name and title of the person issuing the warrant; and
+- (j) the date of issue of the warrant.
+
+(2) A warrant to arrest and detain a witness under [section 165(3)(b)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360284) of the Act must include—
+
+- (a) the information required by subclause (1)(a), (b), (d) to (f), (i), and (j); and
+- (b) the particulars of the person who is to detain the witness; and
+- (c) the place and duration of the detention of the witness.
+
+<a id="DLM4914765"></a>
+
+#### 3.7 How to issue warrant
+
+(1) For the avoidance of doubt, any warrant issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) may be sent electronically to the person or persons to whom the warrant is directed by means of an electronic system used by the Registry.
+
+(2) For all legal purposes, the following documents must be treated as the warrant issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902):
+
+- (a) a copy of the original warrant:
+- (b) a printout, or copy of a printout, of a warrant sent in accordance with subclause (1).
+
+<a id="DLM4913696"></a>
+
+## Part 4 Procedure before trial
+
+<a id="DLM4914766"></a>
+
+### Subpart 1 Time for certain appearances
+
+<a id="DLM4914767"></a>
+
+#### 4.1 Time of second appearance
+
+(1) If initial disclosure under [section 12(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378863) of the Criminal Disclosure Act 2008 has been made to the defendant before or at the defendant's first appearance, the defendant's second appearance must be not later than,—
+
+- (a) in the case of a category 1 or 2 offence, 10 working days after the first appearance:
+- (b) in the case of a category 3 or 4 offence, 15 working days after the first appearance.
+
+(2) If initial disclosure under [section 12(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378863) of the Criminal Disclosure Act 2008 has not been made to the defendant before or at the defendant's first appearance,—
+
+- (a) the prosecutor must notify the court of the date by which initial disclosure is expected to be made; and
+- (b) the defendant’s second appearance must be not later than,—
+  - (i) in the case of a category 1 or 2 offence, 10 working days after the date notified by the prosecutor:
+  - (ii) in the case of a category 3 or 4 offence, 15 working days after the date notified by the prosecutor.
+
+(3) The date notified by the prosecutor must be not later than the expiry of the applicable date for initial disclosure as defined in [section 12(4)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378863) of the Criminal Disclosure Act 2008.
+
+<a id="DLM4914768"></a>
+
+#### 4.2 Time of case review
+
+A case review hearing must be not later than—
+
+- (a) 45 working days after the entry of a not guilty plea in all proceedings for—
+  - (i) category 4 offences:
+  - (ii) category 3 offences where the defendant has elected jury trial:
+  - (iii) any remaining proceedings that the Crown has assumed or is to assume responsibility for prior to the case review hearing in accordance with any regulations made and for the time being in force under [section 387(1)(a) to (c)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Act:
+- (b) 30 working days after the entry of a not guilty plea in all other proceedings.
+
+<a id="DLM4914769"></a>
+
+#### 4.3 Time of trial callover
+
+The trial callover must be not later than 40 working days after the proceedings are adjourned for trial callover.
+
+<a id="DLM4914770"></a>
+
+### Subpart 2 Pleas and elections
+
+<a id="DLM4913698"></a>
+
+#### 4.4 Entering plea by notice
+
+(1) This rule applies to a notice under [section 37](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865718) or [38](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act.
+
+(2) In addition to the information required by [rule 2.1](#DLM4913650), the notice must include—
+
+- (a) every plea entered and the charge to which it relates (by reference to the CRN); and
+- (b) in the case of a guilty plea entered by the defendant under [section 38(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act, any written submissions the defendant wishes to be taken into account in sentencing (regardless of whether the defendant wishes to appear); and
+- (c) in the case of a special plea entered by the defendant, the information required by [section 45(3)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360093) of the Act.
+
+(3) In the case of a guilty plea entered by the defendant under [section 38(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act, the notice may give an indication of whether the defendant wishes to appear for sentencing.
+
+(4) If a not guilty plea is entered by notice to a charge for a category 3 offence and the defendant wishes to elect jury trial in relation to that charge, the notice must record that election and the charge to which it relates (by reference to the CRN).
+
+(5) When a special plea is entered by filing a notice, a Judge may issue directions for the purpose of determining, under [section 49](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360098) of the Act, whether the plea is available, including directions about whether further evidence, submissions, or an oral hearing is required.
+
+<a id="DLM4914771"></a>
+
+### Subpart 3 Case management
+
+<a id="DLM4914100"></a>
+
+#### 4.5 Applications under section 58 or 59 of Act relating to case management procedure
+
+An application by the prosecutor or the defendant for directions under [section 58](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865731) or [59](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865732) of the Act about case management must be made not later than 10 working days after the proceedings are adjourned following the entry of a not guilty plea.
+
+<a id="DLM4914772"></a>
+
+#### 4.6 Time for filing case management memorandum
+
+The defendant in a proceeding for which a case management memorandum under [section 55](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865727) of the Act is required must file the memorandum not later than 5 working days before the date of the case review hearing.
+
+<a id="DLM4914773"></a>
+
+#### 4.7 Information about case review
+
+When a proceeding is adjourned for case review under [section 54](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865726) of the Act, a Registrar must—
+
+- (a) notify the prosecutor and any represented defendant of the following matters:
+  - (i) the date by which the defendant must file the case management memorandum; and
+  - (ii) the date of the case review hearing:
+- (b) serve a notice on any unrepresented defendant stating—
+  - (i) the matters that the defendant is required by [section 57(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Act to address at the case review hearing; and
+  - (ii) the date of the case review hearing.
+
+<a id="DLM4914774"></a>
+
+#### 4.8 Case management memorandum
+
+(1) In addition to the information required by [section 56(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865729) of the Act, every case management memorandum must include,—
+
+- (a) if the defendant intends to change his or her plea,—
+  - (i) any agreed list of previous convictions and any agreed summary of facts; and
+  - (ii) whether the defendant and the prosecutor agree to sentencing proceeding at the case review hearing; and
+  - (iii) if the defendant does not agree to sentencing proceeding at the case review hearing, the dates on which the defendant and prosecutor expect to be available for sentencing or for a disputed facts hearing (if applicable); and
+  - (iv) details of any outstanding charges that are not included in the case management memorandum and that the defendant and the prosecutor wish to be added for sentencing purposes, and the next hearing date for those charges; and
+- (b) if the defendant requests a sentence indication,—
+  - (i) the nature of the sentence indication sought, for example, the type or length (or both) of the sentence sought; and
+  - (ii) any agreed list of previous convictions and any agreed summary of facts; and
+- (c) if the defendant has been remanded in custody only until the case review hearing, whether he or she agrees to a further remand in custody or intends to apply for bail; and
+- (d) if the defendant has been remanded on bail only until the case review hearing, whether the defendant intends to apply for bail or consents to being remanded in custody; and
+- (e) any evidence that the prosecutor or the defendant wishes the court to consider in relation to any application to be made or determined at the case review hearing; and
+- (f) dates on which the prosecutor and the defendant's lawyer expect to be available for any further hearings that may be required; and
+- (g) details of any failure to engage in, or complete, case management discussions and the reasons for that failure; and
+- (h) details of any other matter that the prosecutor and defendant wish the court to address at the case review hearing.
+
+(2) If the trial procedure is the Judge-alone procedure, in addition to the information required by [section 56(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865729) of the Act, a case management memorandum must include—
+
+- (a) details of any special arrangements required for the trial, including interpreters, screens, closed-circuit television, facilities for playing video recorded interviews, and video link, and whether the parties consent to those arrangements being made, and the reasons for any objection; and
+- (b) details of any expert witness that the prosecutor or the defendant wishes to call; and
+- (c) details of any young or vulnerable witness that the prosecutor or the defendant intends to call; and
+- (d) notice of any challenge to the admissibility of any proposed evidence that the prosecutor or the defendant intends to make; and
+- (e) dates on which the prosecutor and the defendant's lawyer expect to be available for the trial.
+
+(3) If the trial procedure is the jury trial procedure, in addition to the information required by [section 56(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865729) of the Act, every case management memorandum must include the prosecutor's and the defendant's estimates of the length of trial.
+
+(4) In every case, the case management memorandum must indicate whether the [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378802) has been complied with.
+
+<a id="DLM4914775"></a>
+
+### Subpart 4 Sentence indications
+
+<a id="DLM4914102"></a>
+
+#### 4.9 Sentence indications
+
+(1) If the defendant requests a sentence indication in the case management memorandum, any written submissions that the defendant or prosecutor wishes to make and any relevant information that the defendant or prosecutor wishes to bring to the court's attention, including, but not limited to, that specified in subclause (2), must be—
+
+- (a) included in the case management memorandum; or
+- (b) filed not later than 5 working days before the date of the case review hearing.
+
+(2) In addition to the information specified in [section 61(3)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360116) of the Act, before giving a sentence indication the court may (without limitation) require that all or any of the following information be provided to the court:
+
+- (a) any charge upon which the defendant seeks a sentence indication:
+- (b) the steps taken by the prosecutor to advise any victim that a sentence indication has been sought:
+- (c) submissions from the prosecutor and defendant in relation to—
+  - (i) the appropriate type of sentence, sentence range, or quantum of sentence for the charge or charges upon which a sentence indication is sought:
+  - (ii) aggravating factors that the prosecutor contends or the defendant concedes should increase the sentence, or mitigating factors that the defendant contends or the prosecutor concedes should lower the sentence:
+  - (iii) whether the offender was on parole or bail at the time of the alleged offending:
+  - (iv) whether there are co-defendants, where the prosecutor and defendant contend that the defendant ranks in the hierarchy of defendants, and how the giving of a sentence indication may affect co-defendants:
+  - (v) whether any co-defendants have already been sentenced and, if so, the sentence received by each person:
+  - (vi) whether, if applicable, the quantum of reparation is agreed by the prosecutor and defendant:
+- (d) where available,—
+  - (i) a recent pre-sentence report:
+  - (ii) a drug and alcohol assessment:
+  - (iii) a medical report:
+  - (iv) a psychiatric report:
+  - (v) a psychological report.
+
+<a id="DLM4914776"></a>
+
+### Subpart 5 Change in court or venue
+
+<a id="DLM4914777"></a>
+
+#### 4.10 Notice of transfer of proceedings to different court or venue
+
+(1) This rule applies if a proceeding is transferred to a different court or venue under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(2) A Registrar of the court or venue from which the proceeding is transferred must serve on the parties and witnesses a notice of the transfer and any other relevant details.
+
+(3) A notice under subclause (2) must include the date and time at which, and the place at which, the defendant or witnesses must report to the court.
+
+(4) This rule is subject to [section 77](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568005) of the Act.
+
+<a id="DLM4914778"></a>
+
+### Subpart 6 Crown notices
+
+<a id="DLM4914104"></a>
+
+#### 4.11 Crown prosecution notice
+
+(1) This rule applies to notices under [section 189](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360323) of the Act.
+
+(2) The notice must include—
+
+- (a) a statement to the effect that the Crown has assumed responsibility for the prosecution of each charge specified in the notice; and
+- (b) details of each charge to which the notice relates, including each CRN; and
+- (c) details of the Crown prosecutor, including an address for service.
+
+<a id="DLM4914106"></a>
+
+#### 4.12 Other Crown notices
+
+(1) A notice filed under [section 190](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360324) of the Act to amend any charges must include—
+
+- (a) a statement to the effect that the Crown is amending the charge specified in the notice; and
+- (b) details of each charge to which the notice relates, including each CRN; and
+- (c) details of the amendment (which must meet any applicable requirements of [section 17](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Act and [rule 3.1](#DLM4913652)).
+
+(2) A notice filed under [section 191](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865766) of the Act to add any new charges must include—
+
+- (a) a statement to the effect that the Crown is adding the charges specified in the notice; and
+- (b) details of each new charge being added (which must meet any applicable requirements of [section 17](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Act and [rule 3.1](#DLM4913652)).
+
+(3) A notice filed under [section 192](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360325) of the Act to withdraw any charges must include—
+
+- (a) a statement to the effect that the Crown is withdrawing the charges specified in the notice; and
+- (b) details of each charge being withdrawn, including each CRN.
+
+<a id="DLM4914779"></a>
+
+### Subpart 7 Other notices
+
+<a id="DLM4914110"></a>
+
+#### 4.13 Notice about first appearance: unrepresented defendant
+
+(1) This rules applies to an unrepresented defendant who—
+
+- (a) is making his or her first appearance; and
+- (b) does not have any other criminal proceedings commenced against him or her, and has not been served with a summons or been released on police bail.
+
+(2) A Registrar must give the defendant a notice containing the information set out in the [Schedule](#DLM4914108).
+
+<a id="DLM4914113"></a>
+
+## Part 5 Procedure for trial
+
+<a id="DLM4914115"></a>
+
+### Subpart 1 Judge-alone trials
+
+<a id="DLM4914780"></a>
+
+#### 5.1 Application of this subpart
+
+This subpart applies if the procedure is a Judge-alone trial.
+
+<a id="DLM4914119"></a>
+
+#### 5.2 Application for pre-trial admissibility hearing
+
+(1) An application under [section 78(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360141) of the Act for the purposes of obtaining a pre-trial order to the effect that particular evidence is admissible at trial must be made not later than—
+
+- (a) at the case review hearing; or
+- (b) if full disclosure under [section 13(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378865) of the Criminal Disclosure Act 2008 has not been made at the case review hearing, 10 working days after that full disclosure has been made.
+
+(2) If subclause (1)(b) applies, the prosecutor must advise the defendant and the court of the expected date of full disclosure.
+
+<a id="DLM4914117"></a>
+
+### Subpart 2 Jury trials
+
+<a id="DLM4914781"></a>
+
+#### 5.3 Application of this subpart
+
+This subpart applies if the procedure is a jury trial.
+
+<a id="DLM4914121"></a>
+
+#### 5.4 Pre-trial applications
+
+Any pre-trial applications, including those under [sections 90](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568012), [101](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360164), [102](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360166), and [103](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360167) of the Act, must be made not later than at trial callover.
+
+<a id="DLM4914123"></a>
+
+#### 5.5 Filing of formal statements
+
+(1) The prosecutor must file the formal statements required by [section 85](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Act not later than 25 working days before the trial callover date.
+
+(2) If a video interview is to be filed as, or with, a formal statement, the prosecutor must file at the same time a transcript of the interview.
+
+<a id="DLM4914125"></a>
+
+#### 5.6 Filing of trial callover memorandum
+
+(1) The prosecutor must file the trial callover memorandum required by [section 87(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865742) of the Act not later than 15 working days before the trial callover date.
+
+(2) A defendant who is represented by a lawyer must file the trial callover memorandum required by [section 87(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865742) of the Act not later than 5 working days before the trial callover date.
+
+<a id="DLM4914127"></a>
+
+#### 5.7 Information about trial callover
+
+When a proceeding is adjourned under [section 57(3)(b)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Act for trial callover, a Registrar must—
+
+- (a) notify the prosecutor and any represented defendant of the following matters:
+  - (i) the date by which the prosecutor must file formal statements:
+  - (ii) the date by which the prosecutor’s trial callover memorandum must be filed:
+  - (iii) the date by which the defendant’s trial callover memorandum must be filed:
+  - (iv) the date of the trial callover:
+- (b) serve a notice on any unrepresented defendant stating, in addition to the matters in paragraph (a)(i), (ii), and (iv), the matters that the defendant is required by [section 89](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865743) of the Act to address at trial callover.
+
+<a id="DLM4914129"></a>
+
+#### 5.8 Information that must be contained in trial callover memorandum
+
+In addition to the information required by [section 88](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360155) of the Act, a trial callover memorandum must include—
+
+- (a) details of any applications that have been made, and whether any matter relating to an application can be determined at the trial callover hearing; and
+- (b) an indication of whether pre-trial applications are likely to require a pre-trial hearing or can be dealt with by the Judge at trial callover or trial; and
+- (c) any evidence that the prosecutor or the defendant wishes the court to consider in relation to any application to be made or determined at the trial callover; and
+- (d) details of any other matter that the prosecutor and defendant wish the court to address at the trial callover hearing; and
+- (e) details of any special arrangements required for the trial, including interpreters, screens, closed-circuit television, facilities for playing video recorded interviews, and video link, and whether the parties consent to those arrangements being made, and the reasons for any objection; and
+- (f) details of any expert witness that the prosecutor or the defendant wishes to call; and
+- (g) details of any young or vulnerable witness that the prosecutor or the defendant intends to call; and
+- (h) details of any evidence in formal statements on which the prosecutor does not intend to rely at trial; and
+- (i) notice of any challenge to the admissibility of any proposed evidence that the prosecutor or the defendant intends to make; and
+- (j) dates on which the prosecutor and the defendant's lawyer are available for the trial; and
+- (k) a summary of facts prepared by the prosecutor.
+
+<a id="DLM4914131"></a>
+
+#### 5.9 Commencing trial
+
+(1) Before the jury is empanelled, a Judge or Registrar must inform the potential jurors of the charge or charges that the defendant faces.
+
+(2) Unless a Judge has directed that the jury choose a foreperson at a different time, the jury must retire to choose a foreperson after the jurors are sworn but before the case is opened or the defendant is given in charge.
+
+(3) After the jury has been sworn, the prosecutor must provide a copy of the charge list to each juror and each defendant, and the defendant must be asked to plead to each charge on the charge list.
+
+(4) The charge list must itemise the first charge on which the defendant is charged as “charge 1” and any further charges sequentially in the same manner.
+
+(5) If there are multiple charges, the Judge may direct the manner in which the charges are put to the defendant.
+
+(6) The defendant must be given in charge to the jury after the jurors have each received a charge list.
+
+(7) After the defendant has been given in charge to the jury and an address by the Judge (if any), the trial must proceed in accordance with the requirements of [section 107](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360179) of the Act.
+
+<a id="DLM4914133"></a>
+
+## Part 6 Access to court documents
+
+<a id="DLM4037200"></a>
+
+#### 6.1 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**access** means to search, inspect, or copy under the supervision of an officer of a court
+
+**court file** means a collection of documents in the custody or control of the court that relate to a criminal proceeding
+
+**criminal proceeding**—
+
+- (a) means a proceeding under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902); and
+- (b) includes—
+  - (i) all steps in a proceeding within the meaning of paragraph (a); and
+  - (ii) the sentencing of a defendant under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); and
+  - (iii) any proceedings under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379); and
+- (c) includes any proceeding under—
+  - (i) the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903):
+  - (ii) the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817):
+  - (iii) the [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md#DLM25627):
+  - (iv) [Parts 4 to 6](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64191) of the International Crimes and International Criminal Court Act 2000:
+  - (v) the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631):
+  - (vi) any other enactment, only to the extent (if any) determined by a Judge; and
+- (d) includes any appeal or originating application to any court under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379)
+
+**document** does not include—
+
+- (a) notes by or for a judicial officer for his or her personal use; or
+- (b) any material that relates to the administration of the court
+
+**interlocutory application** has the same meaning as in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or, as the case requires, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+**originating application** has the same meaning as in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or, as the case requires, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+
+<a id="DLM4037229"></a>
+
+#### 6.2 Application
+
+(1) This Part applies to documents while they are in the custody or control of the court and until they are transferred to Archives New Zealand.
+
+(2) This Part does not require any person to prepare any document that is not in existence at the time the document is sought.
+
+<a id="DLM4037230"></a>
+
+#### 6.3 Decisions under this Part made as part of civil jurisdiction
+
+A decision made by a Judge under this Part is, for the purposes of this Part and any appeal against the decision, made in the exercise of the civil jurisdiction of the relevant court.
+
+<a id="DLM4037231"></a>
+
+#### 6.4 General right of access
+
+(1) Subject to [rule 6.9](#DLM4037240), every person has the right to access—
+
+- (a) the permanent court record under Part 7; and
+- (b) any published list providing notice of a hearing; and
+- (c) any judgment, order, or minute of the court given in a criminal proceeding, including any record of the reasons given by a judicial officer; and
+- (d) any judicial officer’s sentencing notes.
+
+(2) However, the court may direct that judgments, orders, or sentencing notes not be accessed without the permission of the court.
+
+(3) A request for access under this rule may be made orally to a Registrar, but if the request relates to a document to which subclause (2) or [rule 6.9](#DLM4037240) relates, the Registrar may require that the request be made in writing and identify the requested document and give the reasons for the request.
+
+<a id="DLM4037232"></a>
+
+#### 6.5 Right of prosecutor and defendant to access court file or documents
+
+(1) The prosecutor and the defendant in a criminal proceeding, and their lawyers, may access the court file during or after the completion of the criminal proceeding.
+
+(2) However,—
+
+- (a) a Judge may direct that the court file or any document relating to the criminal proceeding not be accessed by the prosecutor and the defendant or their lawyer without the permission of the court:
+- (b) if there is more than 1 defendant in the criminal proceeding, a defendant or the defendant's lawyer may access the court file or any document relating to the criminal proceeding only with the permission of the court.
+
+(3) A request for access under this rule may be made orally to a Registrar, but if the request relates to a document to which subclause (2) or [rule 6.9](#DLM4037240) relates, the Registrar may require that the request be made in writing and identify the requested document and give the reasons for the request.
+
+(4) If the defendant is a corporation, the right of the defendant under this rule to access the court file or any document may be exercised by a representative of the defendant who has been appointed in accordance with [section 12](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865710) of the Act.
+
+<a id="DLM4037233"></a>
+
+#### 6.6 Access to documents during proceedings
+
+(1) This rule applies in relation to a criminal proceeding under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) from the commencement of the proceeding by the filing of a charging document until all applicable appeal periods for that proceeding have expired.
+
+(2) During the period to which this rule applies, any person other than a party may access any document only by making a request for access.
+
+(3) The court may, on its own initiative or on request, direct that any document, or part of any document, relating to the proceeding not be accessed without the permission of a Judge.
+
+(4) A request for access to any document under this rule is made informally to a Registrar in writing that—
+
+- (a) identifies the requested document; and
+- (b) gives the reasons for the request.
+
+(5) The following provisions apply when a request for access to any document is made under subclause (4):
+
+- (a) a Registrar must promptly serve on the parties or their lawyers a copy of the request:
+- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 6.7](#DLM4037237)), give written notice of the objection to a Registrar, to the person who made the request, and to the other parties or their lawyer:
+- (c) on receipt of an objection, a Registrar must promptly refer the objection and the request to a Judge:
+- (d) unless the document is subject to a direction stated in subclause (3) or a restriction stated in [rule 6.9](#DLM4037240), a Registrar must promptly give the person who made the request access to the document—
+  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of [rule 6.7](#DLM4037237)); or
+  - (ii) if the parties or their lawyer earlier agree that the person be given access to the document:
+- (e) every request that relates to any document that is subject to a restriction stated in subclause (3) or in [rule 6.9](#DLM4037240) must be promptly referred to a Judge by a Registrar.
+
+(6) When a request is referred to a Judge, the matter is to be dealt with in accordance with [rule 6.10](#DLM4037244).
+
+<a id="DLM4037237"></a>
+
+#### 6.7 Meaning of relevant deadline in rule 6.6
+
+For the purposes of [rule 6.6](#DLM4037233), where a party or lawyer receives a copy of a request given to the party or lawyer under that rule, **relevant deadline** means whichever of the following times is applicable:
+
+- (a) if the copy of the request is received on a day on which a pre-trial hearing or the trial is proceeding, 3 pm on the first working day after the day on which the copy is received:
+- (b) if the copy of the request is received on any other day, 3 pm on the third working day after the day on which the copy is received.
+
+<a id="DLM4037241"></a>
+
+#### 6.8 Access to documents or court file in other cases
+
+(1) Any person other than a party may make a request in accordance with this rule to—
+
+- (a) access any document related to a criminal proceeding (except where any of [rules 6.4 to 6.6](#DLM4037231) apply); or
+- (b) access a court file.
+
+(2) A request under this rule is made informally to a Registrar in writing that—
+
+- (a) identifies the document or court file that the applicant seeks to access; and
+- (b) gives the reasons for the application.
+
+(3) When a request is received, a Registrar must refer it to a Judge and the Judge may direct that a person file an interlocutory or originating application or may deal with the matter in accordance with [rule 6.10](#DLM4037244).
+
+(4) The person requesting access must serve notice of the request on any person who, in the opinion of the Judge, may be adversely affected by the request.
+
+(5) The Judge may dispense with service of notice under subclause (4) if it would be impracticable to require notice to be served.
+
+<a id="DLM4037240"></a>
+
+#### 6.9 Restrictions on access
+
+(1) Any right or permission conferred or given by these rules to access any document, court file, or any part of the permanent court record relating to a criminal proceeding is subject to—
+
+- (a) any enactment, court order, or direction limiting or prohibiting access or publication; and
+- (b) the payment of any prescribed fees for access.
+
+(2) Without limiting the generality of subclause (1), a person may access any document of the kind described in subclause (3) only if a Judge permits the person to do so.
+
+(3) The documents are—
+
+- (a) any document containing evidence of a complainant or of a person who gives or intends to give propensity evidence:
+- (b) electronically recorded documents of interviews with a defendant:
+- (c) any document that identifies, or enables the identification of, a person if the publication of any matter relating to the person's identity (such as the person's name) is forbidden by an enactment or by an order of the court or a Registrar:
+- (d) any document received, or any record of anything said, in a proceeding while members of the public are excluded from the proceeding by an enactment or by an order of the court:
+- (e) any document containing evidence provisionally admitted into evidence and any document containing evidence that has been ruled inadmissible by the court.
+
+<a id="DLM4037244"></a>
+
+#### 6.10 Matters to be taken into account
+
+(1) A Judge may deal with any request or application that requires permission of a Judge or the court to be given on the papers or at an oral hearing, and may grant access in whole or in part and subject to any conditions the Judge thinks appropriate.
+
+(2) In determining a request or an application under this rule, the Judge must consider the nature of, and the reasons for, the application or request and take into account each of the following matters that is relevant to the application, request, or objection:
+
+- (a) the right of the defendant to a fair hearing:
+- (b) the orderly and fair administration of justice:
+- (c) the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
+- (d) the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, trials and decisions:
+- (e) the freedom to seek, receive, and impart information:
+- (f) whether any document to which the application or request relates is subject to any restriction under [rule 6.9](#DLM4037240):
+- (g) any other matter that the Judge thinks just.
+
+<a id="DLM4914135"></a>
+
+## Part 7 Permanent court record
+
+<a id="DLM4914784"></a>
+
+#### 7.1 Permanent court record to be kept for each court
+
+(1) For the purposes of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), a Registrar of a court at any place must keep a record called the permanent court record.
+
+(2) The permanent court record may be kept in electronic or hardcopy form.
+
+(3) Entries about a matter that are required to be made in the permanent court record must be made by the judicial officer who presided over the matter or by a Registrar.
+
+(4) An entry in accordance with subclause (3) or a correction under subclause (6) or (7) must be authenticated by the judicial officer or Registrar who made the entry or correction.
+
+(5) Despite subclause (4), the judicial officer who presided over the matter may authenticate any entry or correction made by a Registrar.
+
+(6) A judicial officer or Registrar may at any time correct an entry made by that person in the permanent court record, or direct that it be corrected, if satisfied that it was erroneous in any respect.
+
+(7) A Judge may at any time correct an entry in the permanent court record if the person who made the entry is not available and the Judge is satisfied that the entry was erroneous.
+
+(8) If any correction is made under subclause (6) or (7), the original entry must remain on the record.
+
+(9) The contents of the permanent court record are provable by a certified copy or extract provided by a Registrar.
+
+<a id="DLM4914785"></a>
+
+#### 7.2 Details of permanent court record
+
+The permanent court record for a court at any place must record such of the following particulars relating to each charge filed in the court as are applicable:
+
+- (1) the name and place of the court:
+- (2) the judicial officer or Registrar who presided over each hearing:
+- (3) the jurisdiction exercised:
+- (4) the particulars in relation to the name provided under [section 16(2)(e)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360058) of the Act:
+- (5) the name of any private prosecutor who commences a proceeding:
+- (6) the particulars of the defendant provided under [section 16(2)(a)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360058) of the Act:
+- (7) a description of the charge, including—
+  - (a) the enactment creating the offence; and
+  - (b) the date on which the offence was alleged to have been committed; and
+  - (c) whether the charge is a representative charge or an alternative charge; and
+  - (d) the date the charging document was filed; and
+  - (e) the date and other details of any appeal relating to the charge:
+- (8) the Attorney-General's consent to the charge being filed:
+- (9) in the case of a private prosecution, any directions and orders by a Judge relating to the filing of a charge:
+- (10) hearing dates:
+- (11) remand dates:
+- (12) pleas entered and changes of plea:
+- (13) form of trial (Judge-alone or jury trial):
+- (14) place of trial:
+- (15) any warrant issued in respect of a defendant or witness:
+- (16) the outcome of any application for bail:
+- (17) dismissal or withdrawal of a charge:
+- (18) order for a retrial or rehearing:
+- (19) transfer to a different court or venue:
+- (20) determination of the charge, including—
+  - (a) verdict (guilty or not guilty):
+  - (b) acquittal on ground of insanity:
+  - (c) substitution of one offence for another offence:
+  - (d) outcome of special pleas:
+  - (e) leave decision for any appeal:
+  - (f) stay of prosecution:
+  - (g) jury verdict, and whether unanimous or by majority:
+  - (h) deemed conviction under [section 376](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360593):
+- (21) orders made on appeal:
+- (22) warnings given under any enactment:
+- (23) suppression orders:
+- (24) costs orders:
+- (25) orders for a bond to keep the peace:
+- (26) orders made under [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Act for payment of a fine and costs in an infringement offence case:
+- (27) any other judgment or order (other than the reasons for the judgment or order).
+
+<a id="DLM4914137"></a>
+
+## Part 8 Appeals to District Court or High Court
+
+### Application, interpretation, and urgency
+
+<a id="DLM4914787"></a>
+
+#### 8.1 Application and interpretation
+
+(1) This Part applies to—
+
+- (a) every application to a District Court or to the High Court for leave to appeal to which [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act applies; and
+- (b) every appeal to a District Court or to the High Court to which [Part 6](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Act applies.
+
+(2) In this Part,—
+
+**appellant** includes an applicant for leave to appeal
+
+**respondent** includes an intended respondent.
+
+<a id="DLM4914141"></a>
+
+#### 8.2 Departure from this Part for reasons of urgency
+
+(1) In the case of any application or appeal to which this Part applies, the appeal court may on its own initiative, or on the application of a party, direct, authorise, or accept a departure from a requirement of this Part for reasons of urgency.
+
+(2) If an application for leave to appeal to which [section 223](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360389) of the Act applies is filed in any case where the High Court is the second appeal court in accordance with [section 224(a)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360390) of the Act, a Registrar must refer the application to a Judge for directions under subclause (1).
+
+### How to appeal
+
+<a id="DLM4914793"></a>
+
+#### 8.3 How to give notice of appeal or apply for leave to appeal
+
+(1) A party appeals by filing a notice of appeal.
+
+(2) If leave is required for an appeal, a party must file a notice of application for leave to appeal instead of a notice of appeal.
+
+(3) The appellant must file sufficient additional copies of the notice of appeal or notice of application for leave to appeal so that a Registrar can provide 1 copy for each other party.
+
+(4) If the appellant is filing the document electronically, there is no need for any additional copies to be filed unless the Registrar requires the notice to be filed in hard-copy form under [rule 2.3(5)](#DLM4913667).
+
+(5) The appellant need not file a notice of appeal if the appeal court gives leave to appeal or determines that leave to appeal is to be determined simultaneously with the appeal.
+
+<a id="DLM4914143"></a>
+
+#### 8.4 Information required for notice of appeal or notice of application for leave to appeal
+
+(1) A notice of appeal or notice of application for leave to appeal must include—
+
+- (a) particulars of the appellant; and
+- (b) particulars of the decision for which leave is being sought to appeal or that is being appealed, including the date and place at which it was made; and
+- (c) a copy of the decision against which the appeal is sought to be made (if available); and
+- (d) the grounds of the appeal; and
+- (e) the section of the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) relied on for appeal or to be relied on if leave is granted.
+
+(2) In addition to the information required under subclause (1), the notice must also include particulars of such of the following as are applicable:
+
+- (a) lawyer’s contact details:
+- (b) legal aid status:
+- (c) the prison at which the appellant is located:
+- (d) if there is to be an oral hearing, whether the appellant seeks leave to be present under [section 326](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360522) of the Act and, if so, why:
+- (e) whether the appeal or application for leave to appeal is out of time and, if so, the reasons for seeking an extension of time:
+- (f) if the proposed appeal relates to the admissibility of evidence at trial, the disputed evidence in question and its relevance to the trial:
+- (g) if the proposed appeal challenges the exercise of a judicial discretion, why the challenge meets the criteria for reversing the exercise of a discretion:
+- (h) if the proposed appeal challenges a factual finding in the decision to be appealed, the evidence to be relied on:
+- (i) any exhibits required for the appeal:
+- (j) in relation to a pre-trial determination, when the trial is likely to be.
+
+(3) A notice of application for leave to appeal must also include,—
+
+- (a) in the case of an application for leave to appeal to which [section 328](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360525) of the Act applies, whether the appellant seeks the application for leave to be considered at an oral hearing and any arguments in support:
+- (b) any other information relevant to whether the application should be considered at an oral hearing or on the papers.
+
+<a id="DLM4914794"></a>
+
+#### 8.5 Notice given out of time
+
+A notice that is given out of time must be treated as if it contains an application for extension of time.
+
+<a id="DLM4039438"></a>
+
+#### 8.6 Reply memorandum
+
+(1) A respondent who is served with a notice of application for leave to appeal must, not later than 5 working days after service of that notice, file and serve on the applicant a reply memorandum.
+
+(2) The respondent's reply memorandum must state—
+
+- (a) whether the respondent consents to, opposes, or does not oppose the application, and (if applicable) the reasons for opposing it; and
+- (b) whether, if the respondent opposes the application, the respondent considers the application should be heard separately from, or simultaneously with, the proposed appeal, and the reasons for that view.
+
+### Appeals involving conduct of trial lawyer or fresh evidence
+
+<a id="DLM4039403"></a>
+
+#### 8.7 Complaint against trial lawyer
+
+(1) If a ground of appeal is that there was a miscarriage of justice because of the conduct of the appellant's lawyer at the trial or sentencing (**trial lawyer**), particulars of the conduct concerned must be given in—
+
+- (a) the notice of appeal; or
+- (b) a memorandum to be filed and served by the appellant not later than 30 working days after filing the notice of appeal.
+
+(2) The appellant must, not later than 30 working days after filing the notice of appeal, file and serve on the prosecutor any affidavits that relate to the ground of appeal.
+
+(3) The prosecutor must file and serve any affidavit in reply not later than 20 working days after the service of the appellant's affidavit.
+
+(4) With the leave of the appeal court, a party who wishes to cross-examine a deponent who has sworn an affidavit on behalf of the other party must, not later than 15 working days after service of the affidavit, file and serve on the other party a notice of cross-examination specifying the deponent the party wishes to cross-examine.
+
+(5) A party on whom a notice is served under subclause (4) must—
+
+- (a) immediately advise the deponent that he or she is required for cross-examination; and
+- (b) advise the deponent of the hearing date of the appeal as soon as it is known; and
+- (c) ensure that the deponent is present at the hearing for cross-examination.
+
+(6) If the appellant wishes to waive privilege under [section 65](../../../act/public/2006/69-evidence-act-2006.md#DLM393677) of the Evidence Act 2006 in respect of communications between the appellant and the trial lawyer, the appellant must, not later than 30 working days after filing the notice of appeal, provide to the prosecutor a waiver of privilege in respect of all communications of that kind.
+
+<a id="DLM4039408"></a>
+
+#### 8.8 Fresh evidence
+
+(1) If a ground of appeal is that there was a miscarriage of justice because further evidence has become available since the trial, particulars of the further evidence must be set out in—
+
+- (a) the notice of appeal; or
+- (b) a memorandum to be filed and served by the appellant not later than 30 working days after filing the notice of appeal.
+
+(2) The appellant must, not later than 30 working days after filing the notice of appeal, file and serve on the prosecutor any affidavits that relate to the ground of appeal.
+
+(3) The affidavits must—
+
+- (a) set out the further evidence; and
+- (b) explain why the further evidence was not available at the trial and why it could not, with reasonable diligence, have been called.
+
+(4) The prosecutor must file and serve any affidavit in reply not later than 15 working days after service of the appellant's affidavit.
+
+<a id="DLM4039412"></a>
+
+#### 8.9 Deponent may be required to give evidence orally
+
+(1) This rule applies if, in an appeal based on a ground described in [rule 8.7](#DLM4039403) or [8.8](#DLM4039408), an affidavit is filed on behalf of a party (**party A**) and served on the other party (**party B**).
+
+(2) If party B requires the deponent who has sworn the affidavit to give his or her evidence orally, party B must, not later than 15 working days after service of the affidavit, file and serve on party A a notice (an **oral evidence notice**) stating that requirement.
+
+(3) If party B consents to the deponent giving his or her evidence in chief by the affidavit but requires the deponent to be cross-examined, party B must, not later than 15 working days after service of the affidavit, file and serve on party A a notice (a **cross-examination notice**) stating that requirement.
+
+(4) If party A is served with an oral evidence notice or a cross-examination notice, party A must—
+
+- (a) immediately advise the deponent that he or she is required to give his or her evidence orally or be available for cross-examination (as the case may be); and
+- (b) advise the deponent of the hearing date of the appeal as soon as it is known; and
+- (c) ensure that the deponent is present at the hearing.
+
+(5) If party B does not serve an oral evidence notice with respect to the affidavit, party A may assume that party B consents to the deponent giving his or her evidence by the affidavit.
+
+### Hearings on papers
+
+<a id="DLM4914150"></a>
+
+#### 8.10 Application for hearing on papers
+
+[Rules 8.11 to 8.13](#DLM4039442) apply if the court decides to determine an application for leave to appeal on the papers.
+
+<a id="DLM4039442"></a>
+
+#### 8.11 Period allowed for making written submissions
+
+(1) In this rule, **appointed period** means a period appointed under subclause (3).
+
+(2) For the purposes of this rule, the time allowed for making submissions begins to run on the date on which the relevant notice or material is served on the appellant or respondent.
+
+(3) The Registrar must appoint a period of not less than 20 working days within which submissions may be made by the appellant in support of the application.
+
+(4) Notice of the appointed period must be given by a Registrar to—
+
+- (a) the appellant; and
+- (b) the respondent.
+
+(5) The Registrar must send to the respondent a copy of all written submissions received by the court from the appellant within the appointed period, and the respondent may make written submissions within—
+
+- (a) 10 working days if the respondent is the Solicitor-General; or
+- (b) 20 working days in the case of any other respondent.
+
+(6) A copy of all written submissions received by the court from the respondent within the applicable period stated in subclause (5) must be sent by a Registrar to the appellant, and—
+
+- (a) the appellant may make written submissions in reply within a period of not less than 10 working days appointed by a Registrar; and
+- (b) a Registrar must send the respondent a copy of the appellant's submissions in reply.
+
+(7) The appellant and respondent must file sufficient additional copies of his or her submissions so that a Registrar can provide 1 copy for each other party.
+
+(8) If the appellant or respondent is filing the document electronically, there is no need for any additional copies to be filed unless the Registrar requires the document to be filed in hardcopy form under [rule 2.3(5)](#DLM4913667).
+
+<a id="DLM4039449"></a>
+
+#### 8.12 Timing of application on papers
+
+The court must not begin hearing an application on the papers until all the periods prescribed or directed under [rule 8.11](#DLM4039442) have expired, unless all the required documents have been received.
+
+<a id="DLM4039451"></a>
+
+#### 8.13 Change of mode of hearing
+
+(1) If the court decides to change the mode of hearing and orders a hearing involving oral submissions,—
+
+- (a) a Registrar must allocate a fixture; and
+- (b) notice of the time and place fixed for the hearing of the application must be given in accordance with [rule 8.15(3)](#DLM4913673).
+
+(2) The submissions already filed constitute the written submissions for the hearing unless the court otherwise directs.
+
+(3) If the court decides not to change the mode of hearing, it may give its decision on that matter at the same time as it gives its decision on the merits of the appeal or application.
+
+### Oral hearings
+
+<a id="DLM4914152"></a>
+
+#### 8.14 Application for oral hearing
+
+[Rules 8.15](#DLM4913673) and [8.16](#DLM4914181) apply if an oral hearing is to be held.
+
+<a id="DLM4913673"></a>
+
+#### 8.15 Notice of fixture for oral hearing
+
+(1) This rule applies to a hearing for an appeal or, if an oral hearing is to be held, for an application for leave to appeal.
+
+(2) A Registrar must allocate a fixture.
+
+(3) Notice of the time and place fixed for the hearing must be given by a Registrar to—
+
+- (a) the appellant; and
+- (b) the respondent; and
+- (c) if the appellant or the respondent is in custody and the court has granted the appellant or the respondent leave to be present at the hearing, the chief executive of the department for the time being responsible for the administration of the [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md#DLM294848).
+
+<a id="DLM4914181"></a>
+
+#### 8.16 Timing of submissions
+
+(1) The appellant must file and serve on the respondent the appellant’s written submissions on all appeal points not later than 15 working days before the hearing date.
+
+(2) In the case of an application for leave to appeal that is to be determined at an oral hearing, the submissions must include any reasons why leave should be granted.
+
+(3) The respondent must file and serve on the appellant the respondent’s written submissions on all appeal points not later than 10 working days before the hearing date.
+
+(4) However, if the appeal is against a determination in respect of bail,—
+
+- (a) the appellant’s submissions under subclause (1) must be filed and served not later than 2 working days before the hearing date; and
+- (b) the respondent’s submissions under subclause (3) must be filed and served not later than 1 working day before the hearing date.
+
+<a id="DLM4914154"></a>
+
+## Part 9 Miscellaneous provision
+
+<a id="DLM4914798"></a>
+
+#### 9.1 Revocation
+
+The [Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md) (SR 2009/134) are revoked.
+
+OIC SR 2013/162 2013-07-01
+
+[Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md)
+
+Comes into force on the first day on which the Criminal Procedure Act 2011 is fully in force, which is 1 July 2013 (as per SR 2013/162).
+
+<a id="DLM4914108"></a>
+
+## Schedule Information to accompany summonses
+
+[rr 3.2](#DLM4913687), [4.13](#DLM4914110)
+
+<a id="DLM4914799"></a>
+
+###### Appearing in court
+
+If you are charged with an offence that is not punishable by imprisonment, you may be entitled to enter a guilty plea without having to come to court. Contact your local court for more information.
+
+When you do appear in court, the judicial officer or Registrar will make a decision whether you are held in custody, on bail, or free to go (at large) until you have to come back to court.
+
+If you do not come to court when you are meant to, a warrant for your arrest may be issued.
+
+<a id="DLM4914800"></a>
+
+###### Availability of free legal advice
+
+<a id="DLM4914801"></a>
+
+###### Community law centres
+
+Your local community law centre can give initial legal advice free of charge. More information is available from the community law centre website.
+
+<a id="DLM4914802"></a>
+
+###### Duty lawyers
+
+On the day you have to come to court, you can ask to see a duty lawyer. Duty lawyers are at court and can give free legal advice to people who have been charged with an offence.
+
+<a id="DLM4914803"></a>
+
+###### Legal aid
+
+If you want a lawyer to act for you, but you think you cannot afford one, you may apply for criminal legal aid. Ask the duty lawyer, your nearest community law centre, or legal aid office how to apply. Information on legal aid is also available from the legal services website.
+
+<a id="DLM4914804"></a>
+
+###### Diversion
+
+The prosecutor who filed charges against you may operate a diversion scheme. You can ask the prosecutor whether they operate a diversion scheme and whether you will be offered diversion.
+
+<a id="DLM4914805"></a>
+
+###### Prosecution disclosure duties
+
+Before, when, or soon after you first appear in court, the prosecution must give you:
+
+- a copy of the charging document; and
+- a summary of facts (what the prosecution says happened); and
+- a summary of your right to ask for further information; and
+- the maximum penalty for the offence (and minimum penalty, if applicable); and
+- a list of any previous convictions that the prosecutor knows you have.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+<a id="DLM4914807"></a>
+
+## Explanatory note
+
+*This note is not part of the rules, but is intended to indicate their general effect.*
+
+These rules, which come into force on the first day on which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) is fully in force, regulate the practice and procedure of District Courts and the High Court in the exercise of their jurisdiction under the Criminal Procedure Act 2011 (the **Act**).
+
+*[Part 1](#DLM4914186)* relates to preliminary and general provisions. This Part includes provisions relating to the application of these rules, correcting errors, extending and shortening time, exhibits, speaking in and translating Māori, and the use of New Zealand Sign Language.
+
+*[Part 2](#DLM4914188)* sets out rules about the content of documents, authentication, the filing of documents, the service of documents, and applications.
+
+**Content of documents**
+
+The rules prescribe the content of documents that are to be filed, served, or issued under the [Act](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the rules.
+
+**Authentication**
+
+All documents must be authenticated in accordance with *[rule 2.2](#DLM4913675)*. Any document that is required to be sworn must be signed and dated.
+
+**Filing**
+
+Documents must be filed in accordance with *[rule 2.3](#DLM4913667)*.
+
+**Service**
+
+Documents that have to be served must be served in accordance with *[rules 2.4 to 2.10](#DLM4913638)*. Generally, service can be done by personal service, posting, or electronic means. There are special provisions in *[rules 2.6](#DLM4913631) and [2.7](#DLM4913633)* for certain cases.
+
+**Applications**
+
+Applications must be made in accordance with *[rules 2.11 to 2.15](#DLM4913681)*. Generally, applications are made orally or by filing a notice and must be served on all parties. However, under *[rule 2.4](#DLM4913638)*, certain applications need not be served.
+
+*[Part 3](#DLM4913684)* sets out rules about charging documents, summonses, and warrants.
+
+**Charging documents**
+
+A charging document must include the information specified in *[rule 3.1](#DLM4913652)*. This information is additional to the information specified in [sections 16](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360058) and [17](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Act.
+
+**Summonses**
+
+A summons to a defendant must include the information specified in *[rule 3.2](#DLM4913687)*.
+
+A summons to a witness must include the information specified in *[rule 3.3](#DLM4913689)*.
+
+**Warrants**
+
+A warrant to arrest a defendant must include the information specified in *[rule 3.4](#DLM4913648)*. Relevant sections of the Act are [34](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360077), [120](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360210), [121](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM4059604), [122](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM4059605), [123](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865748), [124](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360212), [130](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865754), [156](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360266), [179](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865764), and [182](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865765).
+
+A warrant to detain a defendant in a prison must include the information specified in *[rule 3.5](#DLM4913692)*. The relevant section of the Act is [section 168](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360288).
+
+A warrant to arrest a witness must include the information specified in *[rule 3.6](#DLM4913694)*. Relevant sections of the Act are [sections 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) and [165](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360284).
+
+*[Part 4](#DLM4913696)* sets out rules about the procedure before trial, including the timing of appearances, entering pleas, case management, sentence indications, changes in venue, Crown notices, and other notices.
+
+**Second appearance**
+
+If initial disclosure under [section 12(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378863) of the Criminal Disclosure Act 2008 has been made, a defendant's second appearance (for a category 1 or 2 offence) must occur not later than 10 working days after the first appearance, and (for a category 3 or 4 offence) not later than 15 working days after the first appearance.
+
+If initial disclosure has not been made, a defendant’s second appearance must occur not later than either 10 or 15 working days from the date on which initial disclosure is expected to be made (in relation to the applicable date under the [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378802)).
+
+**Case review**
+
+This must occur not later than 45 working days after the entry of a not guilty plea in the case of a category 4 offence, a category 3 offence jury trial, or where the Crown will assume responsibility for the prosecution before the case review hearing, and not later than 30 working days after the entry of a not guilty plea in other cases.
+
+**Trial callover**
+
+This must occur not later than 40 working days after the proceedings are adjourned for trial callover.
+
+**Pleas entered by notice**
+
+A notice under [section 37](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865718) or [38](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act must include the information specified in *[rule 4.4](#DLM4913698)*.
+
+**Case management**
+
+*[Rules 4.5 to 4.8](#DLM4914100)* set out additional procedural requirements for case management under [sections 54 to 59](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865726) of the Act.
+
+**Sentence indications**
+
+Before giving a sentence indication under [section 61](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360116) of the Act, the court may require any information specified in *[rule 4.9](#DLM4914102)*.
+
+**Change in court or venue**
+
+A Registrar is required to notify the parties and witnesses if a proceeding is transferred to a different court or venue.
+
+**Crown notices**
+
+Notices under [section 189 to 192](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360323) of the Act must include the information specified in *[rules 4.11](#DLM4914104) and [4.12](#DLM4914106)*.
+
+**Other notices**
+
+The *[Schedule](#DLM4914108)* contains information that *[rule 4.13](#DLM4914110)* requires a Registrar to give to an unrepresented defendant who is making his or her first appearance. (This information is also required to accompany a summons to a defendant under *[rule 3.2](#DLM4913687)*.)
+
+*[Part 5](#DLM4914113)* sets out rules about the procedure for trial. *[Subpart 1](#DLM4914115)* provides for Judge-alone trials. *[Subpart 2](#DLM4914117)* provides for jury trials and includes rules about commencing a jury trial.
+
+**Judge-alone trials**
+
+*[Rule 5.2](#DLM4914119)* provides that an application under [section 78(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360141) of the Act for a pre-trial order as to the admissibility of evidence must be made not later than at the case review hearing or, if full disclosure under [section 13(1)](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378865) of the Criminal Disclosure Act 2008 has not been made at the case review hearing, not later than 10 working days after full disclosure.
+
+**Jury trials**
+
+*[Rule 5.4](#DLM4914121)* provides that pre-trial applications must be made not later than trial callover.
+
+*[Rule 5.5](#DLM4914123)* provides that the prosecutor's formal statements must be filed not later than 25 working days before trial callover.
+
+*[Rule 5.6](#DLM4914125)* provides that the prosecutor's trial callover memorandum must be filed not later than 15 working days before trial callover.
+
+*[Rule 5.7](#DLM4914127)* imposes requirements on Registrars in relation to trial callover. Relevant sections of the Act are [sections 87 to 89](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865742).
+
+*[Rule 5.8](#DLM4914129)* specifies the information to be included in a trial callover memorandum.
+
+*[Rule 5.9](#DLM4914131)* sets out the procedure for commencing a jury trial.
+
+*[Part 6](#DLM4914133)* sets out rules about access to court documents. This Part replaces the [Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md).
+
+*[Part 7](#DLM4914135)* provides for the permanent court record.
+
+*[Part 8](#DLM4914137)* provides for criminal appeals to a District Court or the High Court.
+
+**Departure from [Part 8](#DLM4914137) for reasons of urgency**
+
+An appeal court may depart from the requirements of *[Part 8](#DLM4914137)* for reasons of urgency under *[rule 8.2](#DLM4914141)*.
+
+**Notice of application for leave to appeal and notice of appeal**
+
+The notice must include the information specified in *[rule 8.4](#DLM4914143)*.
+
+**Reply memorandum**
+
+A respondent must file and serve a reply memorandum in accordance with *[rule 8.6](#DLM4039438)*.
+
+**Complaint against trial lawyer as ground of appeal**
+
+The requirements in *[rules 8.7](#DLM4039403) and [8.9](#DLM4039412)* must be complied with.
+
+**Fresh evidence**
+
+The requirements in *[rules 8.8](#DLM4039408) and [8.9](#DLM4039412)* must be complied with.
+
+**Hearings on papers**
+
+*[Rules 8.10 to 8.13](#DLM4914150)* relate to the hearing of applications for leave to appeal on the papers.
+
+**Oral hearings**
+
+*[Rules 8.14 to 8.16](#DLM4914152)* relate to oral hearings.
+
+*[Part 9](#DLM4914154)* revokes the [Criminal Proceedings (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/134-criminal-proceedings-access-to-court-documents-rules-2009.md).
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 20 December 2012.
+
+These rules are administered by the Ministry of Justice.
