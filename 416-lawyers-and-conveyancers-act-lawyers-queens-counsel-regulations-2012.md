@@ -1,5 +1,5 @@
 ---
-title: "Lawyers and Conveyancers Act (Lawyers: Queen's Counsel) Regulations 2012"
+title: "Lawyers and Conveyancers Act (Lawyers: King's Counsel) Regulations 2012"
 work: "secondary-legislation/pco-drafted/2012/416"
 number: "SR 2012/416"
 made: "2012-12-13"
@@ -8,9 +8,11 @@ gazetted: "2012-12-20"
 
 <a id="DLM4914316"></a>
 
-# Lawyers and Conveyancers Act (Lawyers: Queen's Counsel) Regulations 2012
+# Lawyers and Conveyancers Act (Lawyers: King's Counsel) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/416/en/2012-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/416/en/2012-12-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Former title:** Lawyers and Conveyancers Act (Lawyers: Queen's Counsel) Regulations 2012
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +30,7 @@ Pursuant to [section 119](../../../act/public/2006/1-lawyers-and-conveyancers-ac
 
 #### 1 Title
 
-These regulations are the Lawyers and Conveyancers Act (Lawyers: Queen's Counsel) Regulations 2012.
+These regulations are the Lawyers and Conveyancers Act (Lawyers: King’s Counsel) Regulations 2012.
 
 <a id="DLM4914321"></a>
 
@@ -40,27 +42,27 @@ These regulations come into force on 1 February 2013.
 
 #### 3 Application
 
-(1) Regulations 4 to 8 (process, guidelines, and fee)—
+(1) [Regulations 4 to 8](#DLM4914322) (process, guidelines, and fee)—
 
-- (a) apply only in respect of an appointment of a person who will be, or is, when appointed, in the standard eligibility category (of lawyers practising independently as barristers sole) specified in section 118A(1) of the Lawyers and Conveyancers Act 2006; and therefore
-- (b) do not apply in respect of an appointment of a person who will be, or is, when appointed, a person of a kind specified in all or any of section 118A(2)(a) to (c) of the Lawyers and Conveyancers Act 2006.
+- (a) apply only in respect of an appointment of a person who will be, or is, when appointed, in the standard eligibility category (of lawyers practising independently as barristers sole) specified in [section 118A(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925001) of the Lawyers and Conveyancers Act 2006; and therefore
+- (b) do not apply in respect of an appointment of a person who will be, or is, when appointed, a person of a kind specified in all or any of [section 118A(2)(a) to (c)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925001) of the Lawyers and Conveyancers Act 2006.
 
-(2) Regulation 9 (declaration) applies only to a Queen’s Counsel who—
+(2) [Regulation 9](#DLM4914327) (declaration) applies only to a Queen’s Counsel who—
 
 - (a) is appointed to that office or rank on or after 3 December 2012; and
 - (b) has not before 1 February 2013 made the declaration required after appointment.
 
-(3) Regulation 10 (proceedings against the Crown) applies—
+(3) [Regulation 10](#DLM4914312) (proceedings against the Crown) applies—
 
 - (a) to Queen’s Counsel appointed on or after 3 December 2012; and
-- (b) in accordance with section 118C(4)(b) of the Lawyers and Conveyancers Act 2006, to Queen’s Counsel appointed before 1 August 2008; and
-- (c) in accordance with section 118D(5)(b) of the Lawyers and Conveyancers Act 2006, to Senior Counsel appointed after 31 July 2008 and before 3 December 2012.
+- (b) in accordance with [section 118C(4)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925003) of the Lawyers and Conveyancers Act 2006, to Queen’s Counsel appointed before 1 August 2008; and
+- (c) in accordance with [section 118D(5)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925004) of the Lawyers and Conveyancers Act 2006, to Senior Counsel appointed after 31 July 2008 and before 3 December 2012.
 
 <a id="DLM4914322"></a>
 
-#### 4 Appointment of Queen's Counsel
+#### 4 Appointment of King’s Counsel
 
-Every appointment of a Queen's Counsel by the Governor-General under the Royal prerogative must be made on the recommendation of the Attorney-General and with the concurrence of the Chief Justice of New Zealand.
+Every appointment of a King’s Counsel by the Governor-General under the Royal prerogative must be made on the recommendation of the Attorney-General and with the concurrence of the Chief Justice of New Zealand.
 
 <a id="DLM4914323"></a>
 
@@ -68,7 +70,7 @@ Every appointment of a Queen's Counsel by the Governor-General under the Royal p
 
 (1) The Chief Justice and the Attorney-General may issue guidelines in relation to both—
 
-- (a) the qualifications and experience that should be possessed by candidates for appointment as Queen's Counsel; and
+- (a) the qualifications and experience that should be possessed by candidates for appointment as King’s Counsel; and
 - (b) the process by which such candidates may be recommended for appointment.
 
 (2) Any guidelines of that kind—
@@ -78,23 +80,23 @@ Every appointment of a Queen's Counsel by the Governor-General under the Royal p
 
 <a id="DLM4914306"></a>
 
-#### 6 Attorney-General may call for applications for appointment as Queen's Counsel
+#### 6 Attorney-General may call for applications for appointment as King’s Counsel
 
-(1) The Attorney-General may, from time to time, call for applications from individuals who wish to be appointed as Queen's Counsel.
+(1) The Attorney-General may, from time to time, call for applications from individuals who wish to be appointed as King’s Counsel.
 
-(2) Every application for appointment as Queen's Counsel must be made in the form set out in the [Schedule](#DLM4914302).
+(2) Every application for appointment as King’s Counsel must be made in the form set out in the [Schedule](#DLM4914302).
 
 <a id="DLM4914324"></a>
 
 #### 7 Application fee
 
-Every applicant for appointment as Queen's Counsel must pay an application fee of $500.
+Every applicant for appointment as King’s Counsel must pay an application fee of $500.
 
 <a id="DLM4914325"></a>
 
 #### 8 Consultation with legal professional organisations
 
-(1) Before making a recommendation, the Attorney-General must consult, on candidates for appointment as Queen's Counsel,—
+(1) Before making a recommendation, the Attorney-General must consult, on candidates for appointment as King’s Counsel,—
 
 - (a) the New Zealand Law Society; and
 - (b) the New Zealand Bar Association.
@@ -106,19 +108,19 @@ Every applicant for appointment as Queen's Counsel must pay an application fee o
 
 <a id="DLM4914327"></a>
 
-#### 9 Declaration by Queen's Counsel
+#### 9 Declaration by King’s Counsel
 
-As soon as is reasonably practicable after appointment, every Queen's Counsel must make the following declaration, in 1 of the following forms, before a Judge of the High Court of New Zealand:
+As soon as is reasonably practicable after appointment, every King’s Counsel must make the following declaration, in 1 of the following forms, before a Judge of the High Court of New Zealand:
 
-*English form*“I \[*name*\] do declare that I will well and truly serve all those for whom I may be called upon to act in the rank of Queen's Counsel to the best of my knowledge and ability, with due respect to the law and usages of New Zealand, and mindful always of my obligations to this honourable court.”
+*English form*“I \[*name*\] do declare that I will well and truly serve all those for whom I may be called upon to act in the rank of King’s Counsel to the best of my knowledge and ability, with due respect to the law and usages of New Zealand, and mindful always of my obligations to this honourable court.”
 
-*Māori form*“E whakapuaki nei ahau, a \[*ingoa*\] kia tino pai, kia pono hoki tāku mahi mā rātou katoa ka karanga i a au hei Rōia nō te Kuīni, ki tāku mōhio tino pai rawa, ki tāku hoki e tino āhei ai, ki to whakanui anō i te ture o Niu Tīreni me ōna tikanga whakamahi, ki te whai whakaaro i ngā wā katoa ki ōku tiakanga ki tēnei kōti kahurangi.”
+*Māori form*“E whakapuaki nei ahau, a \[*ingoa*\] kia tino pai, kia pono hoki tāku mahi mā rātou katoa ka karanga i a au hei Rōia nō te Kīngi, ki tāku mōhio tino pai rawa, ki tāku hoki e tino āhei ai, ki to whakanui anō i te ture o Niu Tīreni me ōna tikanga whakamahi, ki te whai whakaaro i ngā wā katoa ki ōku tiakanga ki tēnei kōti kahurangi.”
 
 <a id="DLM4914312"></a>
 
-#### 10 Queen's Counsel may appear in proceedings against the Crown
+#### 10 King’s Counsel may appear in proceedings against the Crown
 
-Queen's Counsel may act as counsel for any person against the Crown in any proceedings, except proceedings in respect of which a general or special retainer is delivered to the Queen's Counsel for or on behalf of the Crown.
+King’s Counsel may act as counsel for any person against the Crown in any proceedings, except proceedings in respect of which a general or special retainer is delivered to the King’s Counsel for or on behalf of the Crown.
 
 <a id="DLM4914328"></a>
 
@@ -138,7 +140,7 @@ The [Lawyers and Conveyancers Act (Lawyers: Senior Counsel and Queen's Counsel) 
 
 <a id="DLM4914329"></a>
 
-### Form Application for appointment as Queen's Counsel
+### Form Application for appointment as King’s Counsel
 
 [Section 119](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366153), Lawyers and Conveyancers Act 2006
 
@@ -246,7 +248,7 @@ These regulations, which come into force on 1 February 2013, are made under the 
 - consultation with legal professional organisations; and
 - the declaration to be made as soon as is reasonably practicable after appointment.
 
-*Regulation 10* ensures that Queen's Counsel may act as counsel for any person against the Crown except in proceedings in respect of which a general or special retainer is delivered to the Queen's Counsel for or on behalf of the Crown. *Regulation 10* applies to Queen's Counsel appointed on or after 3 December 2012. Under [sections 118C(4)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925003) and [118D(5)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925004) of the Act, *regulation 10* also applies to—
+*[Regulation 10](#DLM4914312)* ensures that Queen's Counsel may act as counsel for any person against the Crown except in proceedings in respect of which a general or special retainer is delivered to the Queen's Counsel for or on behalf of the Crown. *Regulation 10* applies to Queen's Counsel appointed on or after 3 December 2012. Under [sections 118C(4)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925003) and [118D(5)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925004) of the Act, *regulation 10* also applies to—
 
 - Queen's Counsel appointed before 1 August 2008; and
 - Senior Counsel appointed after 31 July 2008 and before 3 December 2012.
