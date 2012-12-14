@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2012-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 14 December 2012
 
 **Assent:** 4 December 1964
 
@@ -5326,6 +5326,18 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 [Social Security (Rate of Young Parent Payment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/418-social-security-rate-of-young-parent-payment-order-2012.md)
 
 This order deemed expired on 21 December 2013 (1 year after it was laid before the House) unless expressly validated and confirmed before that date.
+
+2014-03-04
+
+[War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md)
+
+This order deemed expired on 1 March 2014 (1 year after it was laid before the House) unless expressly validated and confirmed before that date.
+
+2014-03-04
+
+[Social Security (Rates of Benefits and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md)
+
+This order deemed expired on 1 March 2014 (1 year after it was laid before the House) unless expressly validated and confirmed before that date.
 
 <details><summary>Amendment history</summary>
 
@@ -12853,10 +12865,16 @@ In determining the base rate in relation to a person in respect of any period th
 | --- | --- |
 |  | **$** |
 | - (1) For a single young person without dependent children. | 170.80 a week subject to clause 10 |
-| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children. | 134.64 a week subject to clause 10 |
+| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children. | 136.64 a week subject to clause 10 |
 | - (3) For any other single young person with a dependent child or children. | 293.58 a week subject to clause 10 |
 | - (4) For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. | 170.80 a week subject to clause 11 |
 | - (5) For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. | 170.80 a week subject to clause 11 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 26 clause 2: amended, on 14 December 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/418-social-security-rate-of-young-parent-payment-order-2012.md) of the Social Security (Rate of Young Parent Payment) Order 2012 (SR 2012/418).
+
+</details>
 
 <a id="DLM4686749"></a>
 
@@ -14299,7 +14317,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Social Security Amendment Act 2005.
+(1) This Act is the [Social Security Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md).
 
 (2) In this Act, the Social Security Act 1964 is called “the principal Act”.
 
@@ -14328,7 +14346,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Social Security (Social Assistance) Amendment Act 2005.
+(1) This Act is the [Social Security (Social Assistance) Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md).
 
 (2) In this Act, the Social Security Act 1964 is called “the principal Act”.
 
@@ -14364,7 +14382,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Social Security (Long-term Residential Care) Amendment Act 2006.
+This Act is the [Social Security (Long-term Residential Care) Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md).
 
 #### 2 Commencement
 
@@ -14396,7 +14414,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Social Security Amendment Act 2007.
+This Act is the [Social Security Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md).
 
 #### 2 Commencement
 
@@ -14461,13 +14479,9 @@ The validity of the making of a payment of an independent youth benefit before t
 
 see section 2
 
-<a id="DLM4705400"></a>
-
 #### 1 Title
 
-This Act is the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010.
-
-<a id="DLM4705401"></a>
+This Act is the [Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md).
 
 #### 2 Commencement
 
@@ -14479,21 +14493,15 @@ This Act is the Social Security (New Work Tests, Incentives, and Obligations) Am
 
 ### Transitional provisions
 
-<a id="DLM4705410"></a>
-
 #### 36 Transitional provision relating to personal development and employment plans
 
 Any personal development and employment plan made and in force immediately before the commencement of this Act is to be treated as an employment plan made under section 60Q of the principal Act (as amended by this Act).
-
-<a id="DLM4705411"></a>
 
 #### 37 Transitional provisions relating to job seeker agreements and job seeker development activities
 
 (1) Despite the commencement of this Act, any job seeker agreement in force before the commencement of this Act continues in force for the purpose of section 102A(1)(h) of the principal Act until the chief executive directs otherwise under that paragraph.
 
 (2) Despite the commencement of this Act, any job seeker development activity defined, and any conditions of any job seeker development activity specified, under section 110 (before its repeal by this Act) continue in force for the purpose of section 102A(1)(h) of the principal Act.
-
-<a id="DLM4705412"></a>
 
 #### 38 Transitional provisions relating to sanctions under former section 117(1)(a)
 
@@ -14506,8 +14514,6 @@ Any personal development and employment plan made and in force immediately befor
 
 (3) For the purposes of completing or imposing the sanction referred to in subsection (2), the former section 117(1)(a) continues to apply to a beneficiary to whom this section applies as if this Act had not been enacted.
 
-<a id="DLM4705414"></a>
-
 #### 39 Transitional provision relating to exemptions from the work test
 
 Every exemption from the work test granted under section 105(1) of the principal Act before the commencement of this Act and in force on that commencement must, until the exemption is varied or revoked under subsection (6) of that section, be treated as an exemption from all work test obligations.
@@ -14518,13 +14524,9 @@ Every exemption from the work test granted under section 105(1) of the principal
 
 see section 2
 
-<a id="DLM4689900"></a>
-
 #### 1 Title
 
 This Act is the [Social Security (Youth Support and Work Focus) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md).
-
-<a id="DLM4689901"></a>
 
 #### 2 Commencement
 
@@ -14534,8 +14536,6 @@ This Act is the [Social Security (Youth Support and Work Focus) Amendment Act 20
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="DLM4689902"></a>
-
 #### 3 Principal Act
 
 This Act amends the Social Security Act 1964 (the **principal Act**).
@@ -14543,8 +14543,6 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 ## Part 2 Consequential amendments, and transitional and savings provisions, taking effect on 20 August 2012
 
 ### Other consequential amendments
-
-<a id="DLM4689916"></a>
 
 #### 29 Transitional provision: entitlement to youth payment or young parent payment
 
@@ -14583,8 +14581,6 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 - (a) the sanction ceases to apply; and
 - (b) for the purposes of subsections (2) and (4), the rate of the benefit that would have been payable if the sanction had not been imposed must be treated as the rate of the benefit that the person was receiving immediately before that commencement.
 
-<a id="DLM4689917"></a>
-
 #### 30 Savings provision: domestic purposes benefit under section 27G
 
 (1) This section applies to a person who—
@@ -14596,8 +14592,6 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 - (c) is aged 18 years and has a dependent child or children.
 
 (2) A person to whom this section applies is entitled to continue to receive that benefit for so long as he or she otherwise qualifies for it as if section 10 of this Act had not been enacted.
-
-<a id="DLM4689918"></a>
 
 #### 31 Transitional arrangements for financially disadvantaged people
 
@@ -14616,8 +14610,6 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 
 ## Part 4 Consequential provisions taking effect on 15 October 2012
 
-<a id="DLM4808528"></a>
-
 #### 49 Employment plans and certain sanctions cease to have effect
 
 On the commencement of this Part of this Act, the following cease to have effect if they were in force immediately before that commencement:
@@ -14632,7 +14624,7 @@ On the commencement of this Part of this Act, the following cease to have effect
 
 ### 1 General
 
-This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 14 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14672,6 +14664,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Rate of Young Parent Payment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/418-social-security-rate-of-young-parent-payment-order-2012.md) (SR 2012/418)
 
 [Social Security Amendment Act (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) (2012 No 114)
 
