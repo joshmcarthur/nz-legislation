@@ -10,9 +10,9 @@ gazetted: "2002-09-30"
 
 # Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/329/en/2012-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/329/en/2012-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 October 2012
+**Version as at:** 14 December 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -265,8 +265,6 @@ Danfoss A/S (a company incorporated under the laws of Denmark)
 
 Jacobs Associates (a corporation incorporated under the laws of California, United States of America)
 
-PA Consulting Group Limited (a company incorporated under the laws of the United Kingdom)
-
 Talgentra Pacific Group Pty Ltd (a company incorporated under the laws of Australia)
 
 <details><summary>Amendment history</summary>
@@ -278,7 +276,7 @@ Talgentra Pacific Group Pty Ltd (a company incorporated under the laws of Austra
 - Schedule 1 Clemenger Communications Limited: inserted, on 18 November 2003, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/322-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 3) 2003 (SR 2003/322).
 - Schedule 1 Danfoss A/S: inserted, on 29 October 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/375-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2004 (SR 2004/375).
 - Schedule 1 Jacobs Associates (a corporation incorporated under the laws of California, United States of America): inserted, on 19 October 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/314-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2012 (SR 2012/314).
-- Schedule 1 PA Consulting Group Limited (a company incorporated under the laws of the United Kingdom): inserted, on 22 June 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/149-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2012 (SR 2012/149).
+- Schedule 1 PA Consulting Group Limited (a company incorporated under the laws of the United Kingdom): revoked, on 14 December 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/361-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 3) 2012 (SR 2012/361).
 - Schedule 1 PA Holdings Limited: revoked, on 12 September 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/306-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2008 (SR 2008/306).
 - Schedule 1 Talgentra Pacific Group Pty Ltd: added, on 19 December 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/451-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 4) 2008 (SR 2008/451).
 
@@ -352,7 +350,7 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 19 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 14 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -393,11 +391,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 3) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/361-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) (SR 2012/361)
+
 [Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/314-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) (SR 2012/314)
 
 Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
-
-[Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/149-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) (SR 2012/149)
 
 [Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/385-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) (SR 2009/385)
 
