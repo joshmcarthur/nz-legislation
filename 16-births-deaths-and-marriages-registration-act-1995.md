@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2012-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 19 December 2012
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -2647,6 +2647,23 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 </details>
 
+<a id="DLM4961900"></a>
+
+#### 78K Disclosure of certain information for purposes of Identity Information Confirmation Act 2012
+
+(1) Any information specified in subsection (2) in relation to an individual about whom an identity information check was carried out under [section 9](../2012/124-identity-information-confirmation-act-2012.md#DLM3136850) of the Identity Information Confirmation Act 2012 may be disclosed to an agency or intermediary (within the meaning of that Act) if the check indicates that death information or name change information is recorded for that individual.
+
+(2) The information referred to in subsection (1) is as follows:
+
+- (a) that the individual is dead:
+- (b) that name change information in relation to the individual exists.
+
+<details><summary>Amendment history</summary>
+
+- Section 78K: inserted, on 19 December 2012, by [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868) of the Identity Information Confirmation Act 2012 (2012 No 124).
+
+</details>
+
 <a id="DLM364756"></a>
 
 ## Part 10 Registrar-General and Registrars
@@ -2896,6 +2913,18 @@ This Act does not limit the provision of information under the [Statistics Act 1
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 24 January 2009, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
+
+<a id="DLM4961904"></a>
+
+#### 87AB Access to information for purposes of Identity Information Confirmation Act 2012
+
+Nothing in this Act limits access to information that is recorded under this Act if the access is for the purposes of, and in accordance with, the [Identity Information Confirmation Act 2012](../2012/124-identity-information-confirmation-act-2012.md#DLM3136800).
+
+<details><summary>Amendment history</summary>
+
+- Section 87AB: inserted, on 19 December 2012, by [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868) of the Identity Information Confirmation Act 2012 (2012 No 124).
 
 </details>
 
@@ -3333,7 +3362,7 @@ Applications under the Births, Deaths, and Marriages Registration Act 1995 made 
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 19 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3373,6 +3402,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) (2010 No 49)
 
