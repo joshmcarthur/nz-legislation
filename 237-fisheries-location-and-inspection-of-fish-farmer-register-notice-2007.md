@@ -10,15 +10,21 @@ gazetted: "2007-08-23"
 
 # Fisheries (Location and Inspection of Fish Farmer Register) Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/237-fisheries-location-and-inspection-of-fish-farmer-register-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/237-fisheries-location-and-inspection-of-fish-farmer-register-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/237-fisheries-location-and-inspection-of-fish-farmer-register-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/237/en/2008-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/237-fisheries-location-and-inspection-of-fish-farmer-register-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/237-fisheries-location-and-inspection-of-fish-farmer-register-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/237-fisheries-location-and-inspection-of-fish-farmer-register-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/237/en/2012-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2008
+**Version as at:** 21 December 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Fisheries (Location and Inspection of Fish Farmer Register) Notice 2007 is administered by the Ministry of Fisheries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Location and Inspection of Fish Farmer Register) Notice 2007: revoked, on 21 December 2012, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/419-fisheries-location-and-inspection-of-registers-notice-2012.md) of the Fisheries (Location and Inspection of Registers) Notice 2012 (SR 2012/419).
+
+</details>
 
 Pursuant to [section 186K](../../../act/public/1996/88-fisheries-act-1996.md#DLM398308) of the Fisheries Act 1996, the acting chief executive of the Ministry of Fisheries gives the following notice.
 
@@ -98,7 +104,7 @@ Date of notification in *Gazette*: 23 August 2007.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Location and Inspection of Fish Farmer Register) Notice 2007. The reprint incorporates all the amendments to the Fisheries (Location and Inspection of Fish Farmer Register) Notice 2007 as at 22 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Location and Inspection of Fish Farmer Register) Notice 2007. The reprint incorporates all the amendments to the notice as at 21 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -138,3 +144,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries (Location and Inspection of Registers) Notice 2012 (SR 2012/419): [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/419-fisheries-location-and-inspection-of-registers-notice-2012.md)
