@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/137/en/2011-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/137-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/137/en/2012-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 December 2011
+**Version as at:** 21 December 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -72,7 +72,7 @@ The [Fisheries (High Seas Fishing Notifications) Notice 2001](../2001/83-fisheri
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 May 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/101-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2010 (SR 2010/101).
+- Schedule: replaced, on 21 December 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/420-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2012 (SR 2012/420).
 
 </details>
 
@@ -80,174 +80,92 @@ The conservation and management measures adopted by the Commission for the Conse
 
 - (1) Conservation Measure 10-01 (1998): Marking of fishing vessels and fishing gear:
 - (2) Conservation Measure 10-02 (2011): Licensing and inspection obligations of Contracting Parties with regard to their flag vessels operating in the Convention Area:
-- (3) Conservation Measure 10-03 (2009): Port inspections of vessels carrying toothfish:
+- (3) Conservation Measure 10-03 (2012): Port inspections of vessels carrying toothfish:
 - (4) Conservation Measure 10-04 (2011): Automated satellite-linked Vessel Monitoring Systems (VMS):
-- (5) Conservation Measure 10-05 (2009): Catch Documentation Scheme for *Dissostichus* spp.:
+- (5) Conservation Measure 10-05 (2012): Catch Documentation Scheme for *Dissostichus* spp.:
 - (6) Conservation Measure 10-06 (2008): Scheme to promote compliance by Contracting Party vessels with CCAMLR conservation measures:
 - (7) Conservation Measure 10-07 (2009): Scheme to promote compliance by non-Contracting Party vessels with CCAMLR conservation measures:
 - (8) Conservation Measure 10-08 (2009): Scheme to promote compliance by Contracting Party nationals with CCAMLR conservation measures:
 - (9) Conservation Measure 10-09 (2011): Notification system for transhipments within the Convention Area:
-- (10) Conservation Measure 21-01 (2010): Notification that Members are considering initiating a new fishery:
-- (11) Conservation Measure 21-02 (2011): Exploratory fisheries:
-- (12) Conservation Measure 21-03 (2011): Notifications of intent to participate in a fishery for *Euphausia superba*:
-- (13) Conservation Measure 22-01 (1986): Regulation on mesh size measurement:
-- (14) Conservation Measure 22-02 (1984): Mesh size:
-- (15) Conservation Measure 22-03 (1990): Mesh size for *Champsocephalus gunnari*:
-- (16) Conservation Measure 22-04 (2010): Interim prohibition of deep-sea gillnetting:
-- (17) Conservation Measure 22-05 (2008): Restrictions on the use of bottom trawling gear in high-seas areas of the Convention Area:
-- (18) Conservation Measure 22-06 (2010): Bottom fishing in the Convention Area:
-- (19) Conservation Measure 22-07 (2010): Interim measure for bottom fishing activities subject to Conservation Measure 22-06 encountering potential vulnerable marine ecosystems in the Convention Area:
-- (20) Conservation Measure 22-08 (2009): Prohibition on fishing for *Dissostichus* spp. in depths shallower than 550 m in exploratory fisheries:
-- (20A) Conservation Measure 22-09 (2011): Protection of registered vulnerable marine ecosystems in subareas, divisions, small-scale research units, or management areas open to bottom fishing:
-- (21) Conservation Measure 23-01 (2005): Five-day Catch and Effort Reporting System:
-- (22) Conservation Measure 23-02 (1993): Ten-day Catch and Effort Reporting System:
-- (23) Conservation Measure 23-03 (1991): Monthly Catch and Effort Reporting System:
-- (24) Conservation Measure 23-04 (2000): Monthly Fine-Scale Catch and Effort Data Reporting System for Trawl, Longline and Pot Fisheries:
-- (25) Conservation Measure 23-05 (2000): Monthly Fine-Scale Biological Data Reporting System for Trawl, Longline and Pot Fisheries:
-- (26) Conservation Measure 23-06 (2010): Data Reporting System for *Euphausia superba* Fisheries:
-- (27) Conservation Measure 23-07 (2010): Daily Catch and Effort Reporting System for Exploratory Fisheries, with the exception of exploratory krill fisheries:
-- (28) Conservation Measure 24-01 (2011): The application of conservation measures to scientific research:
-- (29) Conservation Measure 24-02 (2008): Longline weighting for seabird conservation:
-- (30) Conservation Measure 25-02 (2009): Minimisation of the incidental mortality of seabirds in the course of longline fishing or longline fishing research in the Convention Area:
-- (31) Conservation Measure 25-03 (2011): Minimisation of the incidental mortality of seabirds and marine mammals in the course of trawl fishing in the Convention Area:
-- (32) Conservation Measure 26-01 (2009): General environmental protection during fishing:
-- (33) Conservation Measure 31-01 (1986): Regulation of fishing around South Georgia (Statistical Subarea 48.3):
-- (34) Conservation Measure 31-02 (2007): General measure for the closure of all fisheries:
-- (35) Conservation Measure 32-01 (2001): Fishing seasons:
-- (36) Conservation Measure 32-02 (1998): Prohibition of directed fishing for finfish in Statistical Subarea 48.1:
-- (37) Conservation Measure 32-03 (1998): Prohibition of directed fishing for finfish in Statistical Subarea 48.2:
-- (38) Conservation Measure 32-04 (1986): Prohibition of directed fishery on *Notothenia rossii* in the Peninsula area (Statistical Subarea 48.1):
-- (39) Conservation Measure 32-05 (1986): Prohibition of directed fishery on *Notothenia rossii* around South Orkneys (Statistical Subarea 48.2):
-- (40) Conservation Measure 32-06 (1985): Prohibition of directed fishery on *Notothenia rossii* around South Georgia (Statistical Subarea 48.3):
-- (41) Conservation Measure 32-07 (1999): Prohibition of directed fishery on *Gobionotothen gibberifrons*, *Chaenocephalus aceratus*, *Pseudochaenichthys georgianus*, *Lepidonotothen squamifrons* and *Patagonotothen guntheri* in Statistical Subarea 48.3:
-- (42) Conservation Measure 32-08 (1997): Prohibition of directed fishing for *Lepidonotothen squamifrons* in Statistical Division 58.4.4 (Ob and Lena Banks):
-- (43) Conservation Measure 32-09 (2011): Prohibition of directed fishing for *Dissostichus* spp. except in accordance with specific conservation measures in the 2011/12 season:
-- (44) Conservation Measure 32-10 (2002): Prohibition of directed fishing for *Dissostichus* spp. in Statistical Division 58.4.4 outside areas of national jurisdiction:
-- (45) Conservation Measure 32-11 (2002): Prohibition of directed fishing for *Dissostichus eleginoides* in Statistical Subarea 58.6:
-- (46) Conservation Measure 32-12 (1998): Prohibition of directed fishing for *Dissostichus eleginoides* in Statistical Subarea 58.7:
-- (47) Conservation Measure 32-13 (2003): Prohibition of directed fishing for *Dissostichus eleginoides* in Statistical Division 58.5.1 outside areas of national jurisdiction:
-- (48) Conservation Measure 32-14 (2003): Prohibition of directed fishing for *Dissostichus eleginoides* in Statistical Division 58.5.2 east of 79°20′E and outside the EEZ to the west of 79°20′E:
-- (49) Conservation Measure 32-15 (2003): Prohibition of directed fishing for *Dissostichus* spp. in Statistical Subarea 88.2 north of 65°S:
-- (50) Conservation Measure 32-16 (2003): Prohibition of directed fishing for *Dissostichus* spp. in Statistical Subarea 88.3:
-- (51) Conservation Measure 32-17 (2003): Prohibition of directed fishing for *Electrona carlsbergi* in Statistical Subarea 48.3:
-- (52) Conservation Measure 32-18 (2006): Conservation of sharks:
-- (53) Conservation Measure 33-01 (1995): Limitation of the by-catch of *Gobionotothen gibberifrons*, *Chaenocephalus aceratus*, *Pseudochaenichthys georgianus*, *Notothenia rossii* and *Lepidonotothen squamifrons* in Statistical Subarea 48.3:
-- (54) Conservation Measure 33-02 (2011): Limitation of by-catch in Statistical Division 58.5.2 in the 2011/12 season:
-- (55) Conservation Measure 33-03 (2011): Limitation of by-catch in new and exploratory fisheries in the 2011/12 season:
-- (56) Conservation Measure 41-01 (2011): General measures for exploratory fisheries for *Dissostichus* spp. in the Convention Area in the 2011/12 season:
-- (57) Conservation Measure 41-02 (2011): Limits on the fishery for *Dissostichus eleginoides* in Statistical Subarea 48.3 in the 2011/12 and 2012/13 seasons:
-- (58) Conservation Measure 41-03 (2011): Limits on the fishery for *Dissostichus* spp. in Statistical Subarea 48.4 in the 2011/12 fishing season:
-- (59) Conservation Measure 41-04 (2011): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Subarea 48.6 in the 2011/12 season:
-- (60) Conservation Measure 41-05 (2011): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Division 58.4.2 in the 2011/12 season:
-- (61) Conservation Measure 41-06 (2011): Limits on the exploratory fishery for *Dissostichus* spp. on Elan Bank (Statistical Division 58.4.3a) outside areas of national jurisdiction in the 2011/12 season:
-- (62) Conservation Measure 41-07 (2011): Limits on the exploratory fishery for *Dissostichus* spp. on BANZARE Bank (Statistical Division 58.4.3b) outside areas of national jurisdiction in the 2011/12 season:
-- (63) Conservation Measure 41-08 (2011): Limits on the fishery for *Dissostichus eleginoides* in Statistical Division 58.5.2 in the 2011/12 and 2012/13 seasons:
-- (64) Conservation Measure 41-09 (2011): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Subarea 88.1 in the 2011/12 season:
-- (65) Conservation Measure 41-10 (2011): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Subarea 88.2 in the 2011/12 season:
-- (66) Conservation Measure 41-11 (2011): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Division 58.4.1 in the 2011/12 season:
-- (67) Conservation Measure 42-01 (2011): Limits on the fishery for *Champsocephalus gunnari* in Statistical Subarea 48.3 in the 2011/12 season:
-- (68) Conservation Measure 42-02 (2011): Limits on the fishery for *Champsocephalus gunnari* in Statistical Division 58.5.2 in the 2011/12 season:
-- (69) Conservation Measure 51-01 (2010): Precautionary catch limitations on *Euphausia superba* in Statistical Subareas 48.1, 48.2, 48.3 and 48.4:
-- (70) Conservation Measure 51-02 (2008): Precautionary catch limitation on *Euphausia superba* in Statistical Division 58.4.1:
-- (71) Conservation Measure 51-03 (2008): Precautionary catch limitation on *Euphausia superba* in Statistical Division 58.4.2:
-- (72) Conservation Measure 51-04 (2011): General measure for exploratory fisheries for *Euphausia superba* in the Convention Area in the 2011/12 season:
-- (73) *\[Revoked\]*
-- (74) Conservation Measure 51-06 (2011): General measure for scientific observation in fisheries for *Euphausia superba*:
-- (75) Conservation Measure 51-07 (2011): Interim distribution of the trigger level in the fishery for *Euphausia superba* in Statistical Subareas 48.1, 48.2, 48.3 and 48.4:
-- (76) *\[Revoked\]*
-- (77) *\[Revoked\]*
-- (78) *\[Revoked\]*
-- (79) Conservation Measure 91-01 (2004): Procedure for according protection to CEMP sites:
-- (80) Conservation Measure 91-03 (2009): Protection of the South Orkney Islands southern shelf:
-- (80A) Conservation Measure 91-04 (2011): General framework for the establishment of CCAMLR Marine Protected Areas:
-- (81) Resolution 7/IX: Driftnet fishing in the Convention Area:
-- (82) Resolution 10/XII: Resolution on harvesting of stocks occurring both within and outside the Convention Area:
-- (83) Resolution 14/XIX: Catch Documentation Scheme: implementation by Acceding States and non-Contracting Parties:
-- (84) Resolution 15/XXII: Use of ports not implementing the Catch Documentation Scheme for *Dissostichus* spp.:
-- (85) Resolution 16/XIX: Application of VMS in the Catch Documentation Scheme:
-- (86) Resolution 17/XX: Use of VMS and other measures for the verification of CDS catch data for areas outside the Convention Area, in particular, in FAO Statistical Area 51:
-- (87) Resolution 18/XXI: Harvesting of *Dissostichus eleginoides* in areas outside of Coastal State jurisdiction adjacent to the CCAMLR Area in FAO Statistical Areas 51 and 57:
-- (88) Resolution 19/XXI: Flags of non-compliance:
-- (89) Resolution 20/XXII: Ice-strengthening standards in high-latitude fisheries:
-- (90) Resolution 22/XXV: International actions to reduce the incidental mortality of seabirds arising from fishing:
-- (91) Resolution 23/XXIII: Safety on board vessels fishing in the Convention Area:
-- (92) Resolution 25/XXV: Combating illegal, unreported and unregulated fishing in the Convention Area by the flag vessels of non-Contracting Parties:
-- (93) Resolution 27/XXVII: Use of a specific tariff classification for Antarctic krill:
-- (94) Resolution 28/XXVII: Ballast water exchange in the Convention Area:
-- (95) Resolution 29/XXVIII: Ratification of the Salvage Convention by Members of CCAMLR:
-- (96) Resolution 30/XXVIII: Climate change:
-- (97) Resolution 31/XXVIII: Best available science:
-- (97A) Resolution 32/XXIX: Prevention, deterrence and elimination of IUU fishing in the Convention Area:
-- (97B) Resolution 33/XXX: Provision of flag vessel information to Maritime Rescue Coordination Centres:
-- (97C) Resolution 34/XXX: Enhancing the safety of fishing vessels in the Convention Area:
-- (98) Text of the CCAMLR System of Inspection:
-- (99) Text of the CCAMLR Scheme of International Scientific Observation.
-
-<details><summary>Amendment history</summary>
-
-- Schedule paragraph (2): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (4): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (9): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (10): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (11): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (12): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (16): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (18): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (19): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (20A): inserted, on 9 December 2011, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (26): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (27): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (28): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (31): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (43): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (43): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (54): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (54): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (55): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (55): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (56): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (56): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (57): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (57): amended, on 9 December 2011, by [clause 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (57): amended, on 9 December 2011, by [clause 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (58): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (58): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (59): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (59): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (60): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (60): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (61): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (61): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (62): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (62): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (63): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (63): amended, on 9 December 2011, by [clause 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (63): amended, on 9 December 2011, by [clause 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (64): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (64): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (65): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (65): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (66): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (66): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (67): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (67): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (68): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (68): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (69): amended, on 5 August 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (72): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (72): amended, on 9 December 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (73): revoked, on 5 August 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (74): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (75): amended, on 9 December 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (76): revoked, on 9 December 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (77): revoked, on 5 August 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (78): revoked, on 5 August 2011, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (80A): inserted, on 9 December 2011, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (97A): inserted, on 5 August 2011, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011 (SR 2011/266).
-- Schedule paragraph (97B): inserted, on 9 December 2011, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-- Schedule paragraph (97C): inserted, on 9 December 2011, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011 (SR 2011/424).
-
-</details>
+- (10) Conservation Measure 10-10 (2012): CCAMLR compliance evaluation procedure:
+- (11) Conservation Measure 21-01 (2010): Notification that Members are considering initiating a new fishery:
+- (12) Conservation Measure 21-02 (2012): Exploratory fisheries:
+- (13) Conservation Measure 21-03 (2012): Notifications of intent to participate in a fishery for *Euphausia superba*:
+- (14) Conservation Measure 22-01 (1986): Regulation on mesh size measurement:
+- (15) Conservation Measure 22-02 (1984): Mesh size:
+- (16) Conservation Measure 22-03 (1990): Mesh size for *Champsocephalus gunnari*:
+- (17) Conservation Measure 22-04 (2010): Interim prohibition of deep-sea gillnetting:
+- (18) Conservation Measure 22-05 (2008): Restrictions on the use of bottom trawling gear in high-seas areas of the Convention Area:
+- (19) Conservation Measure 22-06 (2012): Bottom fishing in the Convention Area:
+- (20) Conservation Measure 22-07 (2010): Interim measure for bottom fishing activities subject to Conservation Measure 22-06 encountering potential vulnerable marine ecosystems in the Convention Area:
+- (21) Conservation Measure 22-08 (2009): Prohibition on fishing for *Dissostichus* spp. in depths shallower than 550 m in exploratory fisheries:
+- (22) Conservation Measure 22-09 (2012): Protection of registered vulnerable marine ecosystems in subareas, divisions, small-scale research units, or management areas open to bottom fishing:
+- (23) Conservation Measure 23-01 (2005): Five-day Catch and Effort Reporting System:
+- (24) Conservation Measure 23-02 (1993): Ten-day Catch and Effort Reporting System:
+- (25) Conservation Measure 23-03 (1991): Monthly Catch and Effort Reporting System:
+- (26) Conservation Measure 23-04 (2000): Monthly Fine-Scale Catch and Effort Data Reporting System for Trawl, Longline and Pot Fisheries:
+- (27) Conservation Measure 23-05 (2000): Monthly Fine-Scale Biological Data Reporting System for Trawl, Longline and Pot Fisheries:
+- (28) Conservation Measure 23-06 (2012): Data Reporting System for *Euphausia superba* Fisheries:
+- (29) Conservation Measure 23-07 (2012): Daily Catch and Effort Reporting System for Exploratory Fisheries, with the exception of exploratory krill fisheries:
+- (30) Conservation Measure 24-01 (2012): The application of conservation measures to scientific research:
+- (31) Conservation Measure 24-02 (2008): Longline weighting for seabird conservation:
+- (32) Conservation Measure 25-02 (2012): Minimisation of the incidental mortality of seabirds in the course of longline fishing or longline fishing research in the Convention Area:
+- (33) Conservation Measure 25-03 (2011): Minimisation of the incidental mortality of seabirds and marine mammals in the course of trawl fishing in the Convention Area:
+- (34) Conservation Measure 26-01 (2009): General environmental protection during fishing:
+- (35) Conservation Measure 31-01 (1986): Regulation of fishing around South Georgia (Statistical Subarea 48.3):
+- (36) Conservation Measure 31-02 (2007): General measure for the closure of all fisheries:
+- (37) Conservation Measure 32-01 (2001): Fishing seasons:
+- (38) Conservation Measure 32-02 (2012): Prohibition of directed fishing:
+- (39) Conservation Measure 32-09 (2012): Prohibition of directed fishing for *Dissostichus* spp. except in accordance with specific conservation measures in the 2012/13 season:
+- (40) Conservation Measure 32-18 (2006): Conservation of sharks:
+- (41) Conservation Measure 33-01 (1995): Limitation of the by-catch of *Gobionotothen gibberifrons*, *Chaenocephalus aceratus*, *Pseudochaenichthys georgianus*, *Notothenia rossii* and *Lepidonotothen squamifrons* in Statistical Subarea 48.3:
+- (42) Conservation Measure 33-02 (2012): Limitation of by-catch in Statistical Division 58.5.2 in the 2012/13 season:
+- (43) Conservation Measure 33-03 (2012): Limitation of by-catch in new and exploratory fisheries in the 2012/13 season:
+- (44) Conservation Measure 41-01 (2012): General measures for exploratory fisheries for *Dissostichus* spp. in the Convention Area in the 2012/13 season:
+- (45) Conservation Measure 41-02 (2011): Limits on the fishery for *Dissostichus eleginoides* in Statistical Subarea 48.3 in the 2011/12 and 2012/13 seasons:
+- (46) Conservation Measure 41-03 (2012): Limits on the fishery for *Dissostichus* spp. in Statistical Subarea 48.4 in the 2012/13 fishing season:
+- (47) Conservation Measure 41-04 (2012): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Subarea 48.6 in the 2012/13 season:
+- (48) Conservation Measure 41-05 (2012): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Division 58.4.2 in the 2012/13 season:
+- (49) Conservation Measure 41-06 (2012): Limits on the exploratory fishery for *Dissostichus* spp. on Elan Bank (Statistical Division 58.4.3a) outside areas of national jurisdiction in the 2012/13 season:
+- (50) Conservation Measure 41-07 (2012): Limits on the exploratory fishery for *Dissostichus* spp. on BANZARE Bank (Statistical Division 58.4.3b) outside areas of national jurisdiction in the 2012/13 season:
+- (51) Conservation Measure 41-08 (2011): Limits on the fishery for *Dissostichus eleginoides* in Statistical Division 58.5.2 in the 2011/12 and 2012/13 seasons:
+- (52) Conservation Measure 41-09 (2012): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Subarea 88.1 in the 2012/13 season:
+- (53) Conservation Measure 41-10 (2012): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Subarea 88.2 in the 2012/13 season:
+- (54) Conservation Measure 41-11 (2012): Limits on the exploratory fishery for *Dissostichus* spp. in Statistical Division 58.4.1 in the 2012/13 season:
+- (55) Conservation Measure 42-01 (2012): Limits on the fishery for *Champsocephalus gunnari* in Statistical Subarea 48.3 in the 2012/13 season:
+- (56) Conservation Measure 42-02 (2012): Limits on the fishery for *Champsocephalus gunnari* in Statistical Division 58.5.2 in the 2012/13 season:
+- (57) Conservation Measure 51-01 (2010): Precautionary catch limitations on *Euphausia superba* in Statistical Subareas 48.1, 48.2, 48.3 and 48.4:
+- (58) Conservation Measure 51-02 (2008): Precautionary catch limitation on *Euphausia superba* in Statistical Division 58.4.1:
+- (59) Conservation Measure 51-03 (2008): Precautionary catch limitation on *Euphausia superba* in Statistical Division 58.4.2:
+- (60) Conservation Measure 51-04 (2012): General measure for exploratory fisheries for *Euphausia superba* in the Convention Area in the 2012/13 season:
+- (61) Conservation Measure 51-06 (2012): General measure for scientific observation in fisheries for *Euphausia superba*:
+- (62) Conservation Measure 51-07 (2011): Interim distribution of the trigger level in the fishery for *Euphausia superba* in Statistical Subareas 48.1, 48.2, 48.3 and 48.4:
+- (63) Conservation Measure 91-01 (2004): Procedure for according protection to CEMP sites:
+- (64) Conservation Measure 91-02 (2012): Protection of the values of Antarctic Specially Managed and Protected Areas:
+- (65) Conservation Measure 91-03 (2009): Protection of the South Orkney Islands southern shelf:
+- (66) Conservation Measure 91-04 (2011): General framework for the establishment of CCAMLR Marine Protected Areas:
+- (67) Resolution 7/IX: Driftnet fishing in the Convention Area:
+- (68) Resolution 10/XII: Resolution on harvesting of stocks occurring both within and outside the Convention Area:
+- (69) Resolution 14/XIX: Catch Documentation Scheme: implementation by Acceding States and non-Contracting Parties:
+- (70) Resolution 15/XXII: Use of ports not implementing the Catch Documentation Scheme for *Dissostichus* spp.:
+- (71) Resolution 16/XIX: Application of VMS in the Catch Documentation Scheme:
+- (72) Resolution 17/XX: Use of VMS and other measures for the verification of CDS catch data for areas outside the Convention Area, in particular, in FAO Statistical Area 51:
+- (73) Resolution 18/XXI: Harvesting of *Dissostichus eleginoides* in areas outside of Coastal State jurisdiction adjacent to the CCAMLR Area in FAO Statistical Areas 51 and 57:
+- (74) Resolution 19/XXI: Flags of non-compliance:
+- (75) Resolution 20/XXII: Ice-strengthening standards in high-latitude fisheries:
+- (76) Resolution 22/XXV: International actions to reduce the incidental mortality of seabirds arising from fishing:
+- (77) Resolution 23/XXIII: Safety on board vessels fishing in the Convention Area:
+- (78) Resolution 25/XXV: Combating illegal, unreported and unregulated fishing in the Convention Area by the flag vessels of non-Contracting Parties:
+- (79) Resolution 27/XXVII: Use of a specific tariff classification for Antarctic krill:
+- (80) Resolution 28/XXVII: Ballast water exchange in the Convention Area:
+- (81) Resolution 29/XXVIII: Ratification of the Salvage Convention by Members of CCAMLR:
+- (82) Resolution 30/XXVIII: Climate change:
+- (83) Resolution 31/XXVIII: Best available science:
+- (84) Resolution 32/XXIX: Prevention, deterrence and elimination of IUU fishing in the Convention Area:
+- (85) Resolution 33/XXX: Provision of flag vessel information to Maritime Rescue Coordination Centres:
+- (86) Resolution 34/XXXI: Enhancing the safety of fishing vessels in the Convention Area:
+- (87) Text of the CCAMLR System of Inspection:
+- (88) Text of the CCAMLR Scheme of International Scientific Observation.
 
 Dated at Wellington this 11th day of May 2009.
 
@@ -261,7 +179,7 @@ Date of notification in *Gazette*: 21 May 2009.
 
 ### 1 General
 
-This is a reprint of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2009. The reprint incorporates all the amendments to the notice as at 9 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Notice 2009. The reprint incorporates all the amendments to the notice as at 21 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -302,8 +220,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/420-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (SR 2012/420)
+
 [Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/424-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (SR 2011/424)
 
 [Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/266-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (SR 2011/266)
-
-[Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Antarctic Marine Living Resources) Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/101-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (SR 2010/101)
