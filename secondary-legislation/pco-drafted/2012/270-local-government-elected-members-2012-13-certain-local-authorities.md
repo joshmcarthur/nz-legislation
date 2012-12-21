@@ -10,7 +10,13 @@ gazetted: "2012-09-06"
 
 # Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/270/en/2012-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/270/en/2012-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 December 2012
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -46,10 +52,6 @@ This determination expires on the close of 30 June 2013.
 
 In this determination, unless the context requires another meaning,—
 
-**2010 Determination** means the [Local Government Elected Members (2010/11) (Certain Local Authorities) Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md)
-
-**2010 (No 2) Determination** means the [Local Government Elected Members (2010/11) (Certain Local Authorities) Determination (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/205-local-government-elected-members-2010-11-certain-local-authorities.md)
-
 **community board** means a community board of a territorial authority
 
 **hearing time** has the meaning given by [clause 6](#DLM4711879)
@@ -76,15 +78,15 @@ In this determination, unless the context requires another meaning,—
 
 **RMA** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
-**territorial authority** means each territorial authority named in [Part 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Local Government Act 2002, except the following:
+**territorial authority** means each territorial authority named in [Part 2](../../../act/public/2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Local Government Act 2002, except the Auckland Council.
 
-- (a) Auckland Council:
-- (b) Banks Peninsula District Council:
-- (c) Matamata–Piako District Council:
-- (d) Otorohanga District Council:
-- (e) South Wairarapa District Council:
-- (f) Wairoa District Council:
-- (g) Waitaki District Council.
+<details><summary>Amendment history</summary>
+
+- Clause 4 **2010 Determination**: revoked (with effect on 1 July 2012), on 21 December 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Clause 4 **2010 (No 2) Determination**: revoked (with effect on 1 July 2012), on 21 December 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Clause 4 **territorial authority**: replaced (with effect on 1 July 2012), on 21 December 2012, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
 
 <a id="DLM4711823"></a>
 
@@ -127,28 +129,36 @@ In this determination, unless the context requires another meaning,—
 
 <a id="DLM4711841"></a>
 
-#### 7 Remuneration and allowances payable to members of regional councils
+#### 7 Remuneration, expenses, and allowances payable to members of regional councils
 
-(1) The remuneration and allowances payable to the members of a regional council are—
+(1) The remuneration, expenses, and allowances payable to the members of a regional council are—
 
 - (a) the remuneration set out in [Schedule 1](#DLM4711826); and
-- (b) the allowances payable in accordance with [clauses 9 to 11](#DLM4711828); and
+- (b) the allowances payable in accordance with [clauses 8A to 11A](#DLM4964820); and
 - (c) the resource consent hearing fees payable in accordance with [clause 12](#DLM4711815).
 
 (2) Meeting fees payable as remuneration to members of a regional council in accordance with [Schedule 1](#DLM4711815) are payable subject to any conditions set out in that schedule.
 
 (3) Despite subclause (2), meeting fees are not payable to the chairperson of a regional council.
 
+<details><summary>Amendment history</summary>
+
+- Clause 7 heading: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Clause 7(1): amended (with effect on 1 July 2012), on 21 December 2012, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Clause 7(1)(b): amended (with effect on 1 July 2012), on 21 December 2012, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
 ### Territorial authorities and community boards
 
 <a id="DLM4711843"></a>
 
-#### 8 Remuneration and allowances payable to members of territorial authorities and community boards
+#### 8 Remuneration, expenses, and allowances payable to members of territorial authorities and community boards
 
-(1) The remuneration and allowances payable to the members of a territorial authority and its community boards are—
+(1) The remuneration, expenses, and allowances payable to the members of a territorial authority and its community boards are—
 
 - (a) the remuneration set out in [Schedule 2](#DLM4711832); and
-- (b) the allowances payable in accordance with [clauses 9 to 11](#DLM4711828); and
+- (b) the allowances payable in accordance with [clauses 8A to 11A](#DLM4964820); and
 - (c) the resource consent hearing fees payable in accordance with [clause 12](#DLM4711815).
 
 (2) Meeting fees payable as remuneration to members of a territorial authority and its community boards in accordance with [Schedule 2](#DLM4711832) are payable subject to any conditions set out in that schedule.
@@ -156,6 +166,38 @@ In this determination, unless the context requires another meaning,—
 (3) Despite subclause (1), a member of a territorial authority who is appointed to a community board is not entitled to be remunerated for both positions. Instead, the remuneration for the member set out in [Schedule 2](#DLM4711832) includes both the salary and meeting fees payable to the member for holding both offices.
 
 (4) Despite subclause (2), meeting fees are not payable to the mayor of a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8 heading: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Clause 8(1): amended (with effect on 1 July 2012), on 21 December 2012, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Clause 8(1)(b): amended (with effect on 1 July 2012), on 21 December 2012, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
+### Expenses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
+<a id="DLM4964820"></a>
+
+#### 8A Expenses may be reimbursed in accordance with rules approved by Remuneration Authority
+
+(1) A local authority may reimburse members for expenses in accordance with rules approved by the Remuneration Authority.
+
+(2) A territorial authority may reimburse the members of its community boards for expenses in accordance with rules approved by the Remuneration Authority.
+
+(3) The local authority must, during the hours that its offices are open to the public, allow members of the public to inspect the rules described in subclauses (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
 
 ### Allowances
 
@@ -237,6 +279,20 @@ In this determination, unless the context requires another meaning,—
 - (b) the use of a computer and ancillary equipment:
 - (c) an Internet connection.
 
+<a id="DLM4964956"></a>
+
+#### 11A Other allowances may be paid in accordance with rules approved by Remuneration Authority
+
+(1) A local authority may pay allowances other than those set out in [clauses 10](#DLM4711889) and [11](#DLM4711891) to members and members of its community board in accordance with rules approved by the Remuneration Authority.
+
+(2) The local authority must, during the hours that its offices are open to the public, allow members of the public to inspect the rules described in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Clause 11A: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
 ### Resource consent hearing fees
 
 <a id="DLM4711815"></a>
@@ -255,13 +311,23 @@ In this determination, unless the context requires another meaning,—
 
 ### Payment of certain expenses and allowances under 2010 Determination or 2010 (No 2) Determination continued
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked (with effect on 1 July 2012), on 21 December 2012, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
 <a id="DLM4711894"></a>
 
 #### 13 Payment of certain expenses and allowances under 2010 Determination or 2010 (No 2) Determination continued
 
-(1) This determination does not supersede [clauses 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/31-local-government-elected-members-2010-11-certain-local-authorities.md) of the 2010 Determination or [clauses 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/205-local-government-elected-members-2010-11-certain-local-authorities.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/205-local-government-elected-members-2010-11-certain-local-authorities.md) of the 2010 (No 2) Determination, as the case may be.
+<details><summary>Amendment history</summary>
 
-(2) Therefore, in accordance with [section 19(3)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the Remuneration Authority Act 1977, a local authority may also reimburse a member or a member of a community board for expenses, or pay a member or a member of a community board allowances (other than allowances determined in [clauses 9 to 11](#DLM4711828) of this determination), under those clauses.
+- Clause 13: revoked (with effect on 1 July 2012), on 21 December 2012, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4711826"></a>
 
@@ -530,8 +596,8 @@ In this determination, unless the context requires another meaning,—
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 66,900 |
-| Deputy Mayor | 19,355 |
-| Councillor | 14,550 |
+| Deputy Mayor | 19,820 |
+| Councillor | 14,520 |
 
 |  |  |
 | --- | --- |
@@ -550,8 +616,8 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chair | 2,850 |
-| Member | 2,850 |
+| Chair | 2,755 |
+| Member | 2,755 |
 
 <a id="DLM4712047"></a>
 
@@ -1012,8 +1078,8 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chair | 8,028 |
-| Member | 3,880 |
+| Chair | 8,130 |
+| Member | 3,930 |
 
 <a id="DLM4712137"></a>
 
@@ -1051,7 +1117,7 @@ In this determination, unless the context requires another meaning,—
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 98,937 |
+| Mayor | 98,521 |
 | Deputy Mayor | 42,975 |
 | Committee Chair (3) | 39,895 |
 | Chair, Audit Committee | 32,229 |
@@ -1217,7 +1283,7 @@ In this determination, unless the context requires another meaning,—
 | --- | --- |
 | Mayor | 86,400 |
 | Deputy Mayor/Chair, Hearings Committee | 34,408 |
-| Committee Chair (2) | 26,905 |
+| Committee Chair (2) | 26,995 |
 | Councillor | 24,541 |
 
 |  |
@@ -1271,6 +1337,36 @@ In this determination, unless the context requires another meaning,—
 | --- |
 | **Mayoral car** |
 | N/A |
+
+<a id="DLM4964847"></a>
+
+### Matamata–Piako District Council
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Mayor | 85,542 |
+| Deputy Mayor | 24,480 |
+| Committee Chair | 24,480 |
+| Councillor | 21,288 |
+
+|  |
+| --- |
+| **Meeting fees** |
+| N/A |
+
+|  |
+| --- |
+| **Mayoral car** |
+| Private use |
+
+<a id="DLM4964851"></a>
+
+#### Matamata Community Board Morrinsville Community Board Te Aroha Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chair | 5,748 |
+| Member | 4,258 |
 
 <a id="DLM4712187"></a>
 
@@ -1371,6 +1467,53 @@ In this determination, unless the context requires another meaning,—
 | --- | --- |
 | Chair | Nil\* |
 | Member | 5,135 |
+
+|  |
+| --- |
+| \*Position filled by councillor, no additional remuneration is payable. |
+
+<a id="DLM4964853"></a>
+
+### Otorohanga District Council
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Mayor | 61,100 |
+| Deputy Mayor | 26,465 |
+| Councillor/Chair, Otorohanga Community Board | 21,588 |
+| Councillor/appointed member, Otorohanga Community Board | 19,540 |
+| Councillor/appointed member, Kawhia Community Board | 13,613 |
+| Councillor | 12,088 |
+
+|  |
+| --- |
+| **Meeting fees** |
+| N/A |
+
+|  |
+| --- |
+| **Mayoral car** |
+| N/A |
+
+<a id="DLM4964857"></a>
+
+#### Kawhia Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chair | 2,542 |
+| Deputy Chair | 2,034 |
+| Member (except member that is councillor, in which case no remuneration payable) | 1,525 |
+
+<a id="DLM4964859"></a>
+
+#### Otorohanga Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chair | Nil\* |
+| Deputy Chair | 7,952 |
+| Member (except member that is councillor, in which case no remuneration payable) | 7,452 |
 
 |  |
 | --- |
@@ -1532,12 +1675,12 @@ In this determination, unless the context requires another meaning,—
 | Mayor | 72,400 |
 | Deputy Mayor | 10,482 |
 | Committee Chair (4) | 7,715 |
-| Councillor | 5,013 |
+| Councillor | 5,031 |
 
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Conditions** |
-| $180 per day | Total maximum amount payable for all councillors for period beginning 1 July 2012 and ending 30 June 2013 must not exceed $103,269. |
+| $205 per day | Total maximum amount payable for all councillors for period beginning 1 July 2012 and ending 30 June 2013 must not exceed $103,269. |
 
 |  |
 | --- |
@@ -1561,7 +1704,7 @@ In this determination, unless the context requires another meaning,—
 | --- | --- |
 | Mayor | 101,300 |
 | Deputy Mayor | 35,363 |
-| Councillor | 30,393 |
+| Councillor | 30,363 |
 
 |  |
 | --- |
@@ -1670,13 +1813,42 @@ In this determination, unless the context requires another meaning,—
 | Chair | 4,224 |
 | Member | 2,113 |
 
+<a id="DLM4964862"></a>
+
+### South Wairarapa District Council
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Mayor | 62,100 |
+| Deputy Mayor | 24,805 |
+| Councillor | 13,522 |
+
+|  |
+| --- |
+| **Meeting fees** |
+| N/A |
+
+|  |
+| --- |
+| **Mayoral car** |
+| Mayoral use |
+
+<a id="DLM4964866"></a>
+
+#### Featherston Community Board Greytown Community Board Martinborough Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chair | 4,255 |
+| Member | 1,315 |
+
 <a id="DLM4712266"></a>
 
 ### Southland District Council
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Mayor | 95,900 |
+| Mayor | 91,751 |
 | Deputy Mayor | 31,713 |
 | Chair, Resource Management Committee | 31,188 |
 | Chair, Policy Committee | 23,428 |
@@ -1693,7 +1865,7 @@ In this determination, unless the context requires another meaning,—
 |  |
 | --- |
 | **Mayoral car** |
-| Mayoral use |
+| Full private use |
 
 <a id="DLM4712270"></a>
 
@@ -1955,10 +2127,9 @@ In this determination, unless the context requires another meaning,—
 | **Office** | **Annual salary ($)** |
 | --- | --- |
 | Mayor | 94,132 |
-| Deputy Mayor | 41,490 |
+| Deputy Mayor/Chair, Pleasant Point Community Board | 41,490 |
 | Committee Chair/Chair, Temuka Community Board | 37,310 |
-| Committee Chair (2) | 37,310 |
-| Councillor/Chair, Pleasant Point Community Board | 28,000 |
+| Committee Chair (3) | 37,310 |
 | Councillor | 28,000 |
 
 |  |
@@ -2138,6 +2309,57 @@ In this determination, unless the context requires another meaning,—
 | --- | --- |
 | Chair | 12,685 |
 | Member (except members who are councillors, in which case no remuneration payable) | 6,874 |
+
+<a id="DLM4964868"></a>
+
+### Wairoa District Council
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Mayor | 64,600 |
+| Deputy Mayor | 33,364 |
+| Councillor | 22,243 |
+
+|  |
+| --- |
+| **Meeting fees** |
+| N/A |
+
+|  |
+| --- |
+| **Mayoral car** |
+| N/A |
+
+<a id="DLM4964872"></a>
+
+### Waitaki District Council
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Mayor | 83,900 |
+| Deputy Mayor | 25,199 |
+| Councillor/Executive Committee Member (3) | 21,512 |
+| Councillor/Water Management Zone Members (2) | 20,282 |
+| Councillor | 18,439 |
+
+|  |
+| --- |
+| **Meeting fees** |
+| N/A |
+
+|  |
+| --- |
+| **Mayoral car** |
+| Mayoral use |
+
+<a id="DLM4964876"></a>
+
+#### Ahuriri Community Board Waihemo Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chair | 13,522 |
+| Member | 6,146 |
 
 <a id="DLM4712358"></a>
 
@@ -2345,6 +2567,31 @@ In this determination, unless the context requires another meaning,—
 | **Mayoral car** |
 | N/A |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Buller District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Buller District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Buller District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Hurunui District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Hurunui District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Invercargill City Council: amended (with effect on 31 July 2012), on 21 December 2012, by [clause 10(2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Manawatu District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Matamata–Piako District Council: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Otorohanga District Council: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Ruapehu District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Ruapehu District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Selwyn District Council: amended (with effect on 1 July 2012), on 21 December 2012, by [clause 10(2)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 South Wairarapa District Council: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Southland District Council: amended (with effect on 29 August 2012), on 21 December 2012, by [clause 10(2)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Southland District Council: amended (with effect on 29 August 2012), on 21 December 2012, by [clause 10(2)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Timaru District Council: amended (with effect on 18 September 2012), on 21 December 2012, by [clause 10(2)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Timaru District Council: amended (with effect on 18 September 2012), on 21 December 2012, by [clause 10(2)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Timaru District Council: amended (with effect on 18 September 2012), on 21 December 2012, by [clause 10(2)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Wairoa District Council: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+- Schedule 2 Waitaki District Council: inserted (with effect on 1 July 2012), on 21 December 2012, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012 (SR 2012/423).
+
+</details>
+
 Dated at Wellington this 4th day of September 2012.
 
 John Errington,<br>Chairman.
@@ -2356,6 +2603,10 @@ D Morcom,<br>Member.
 <a id="DLM4712399"></a>
 
 ## Explanatory memorandum
+
+**Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to:**
+
+- **Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012**
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -2373,6 +2624,57 @@ The maximum mileage rate has been kept at $0.74 per kilometre and the definition
 
 The travel time allowance and communication allowance are unchanged from last year. The resource consent meeting fees are also unchanged.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 September 2012.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012. The reprint incorporates all the amendments to the determination as at 21 December 2012, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) (SR 2012/423)
