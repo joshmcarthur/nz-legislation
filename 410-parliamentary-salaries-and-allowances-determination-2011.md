@@ -10,9 +10,9 @@ gazetted: "2011-11-10"
 
 # Parliamentary Salaries and Allowances Determination 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/410/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/410/en/2012-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 21 December 2012
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -20,7 +20,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 <details><summary>Amendment history</summary>
 
-- Parliamentary Salaries and Allowances Determination 2011: expired, on 30 June 2012, by [clause 3](#DLM4148122).
+- Parliamentary Salaries and Allowances Determination 2011: revoked (with effect on 1 July 2012), on 21 December 2012 (after expiring on 30 June 2012), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/422-parliamentary-salaries-and-allowances-determination-2012.md) of the Parliamentary Salaries and Allowances Determination 2012 (SR 2012/422).
 
 </details>
 
@@ -264,7 +264,7 @@ Date of notification in *Gazette*: 10 November 2011.
 
 ### 1 General
 
-This is a reprint of the Parliamentary Salaries and Allowances Determination 2011. The reprint incorporates all the amendments to the determination as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Salaries and Allowances Determination 2011. The reprint incorporates all the amendments to the determination as at 21 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -304,5 +304,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Parliamentary Salaries and Allowances Determination 2012 (SR 2012/422): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/422-parliamentary-salaries-and-allowances-determination-2012.md)
 
 Parliamentary Salaries and Allowances Determination 2011 (SR 2011/410): [clause 3](#DLM4148122)
