@@ -10,9 +10,9 @@ gazetted: "1990-10-25"
 
 # Railway Operator Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/315/en/1990-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/315/en/2012-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 1990
+**Version as at:** 31 December 2012
 
 Paul Reeves, Governor-General
 
@@ -42,19 +42,20 @@ Pursuant to [section 2(1)](../../../act/public/1990/105-new-zealand-railways-cor
 
 <a id="DLM142892"></a>
 
-#### 2 New Zealand Rail Limited declared to be railway operator
+#### 2 Railway operators
 
-New Zealand Rail Limited is hereby declared to be a railway operator for the purposes of the [New Zealand Railways Corporation Restructuring Act 1990](../../../act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).
+Each of the following is declared to be a railway operator for the purposes of the [New Zealand Railways Corporation Restructuring Act 1990](../../../act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630):
+
+- (a) KiwiRail Limited:
+- (b) KiwiRail Holdings Limited.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: replaced, on 31 December 2012, by [clause 4](../2012/348-railway-operator-amendment-order-2012.md#DLM4898608) of the Railway Operator Amendment Order 2012 (SR 2012/348).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM3668819"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 28 October 1990, declares New Zealand Rail Limited to be a railway operator for the purposes of the [New Zealand Railways Corporation Restructuring Act 1990](../../../act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -64,7 +65,7 @@ Date of notification in *Gazette*: 25 October 1990.
 
 ### 1 General
 
-This is a reprint of the Railway Operator Order 1990. The reprint incorporates all the amendments to the order as at 26 October 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Railway Operator Order 1990. The reprint incorporates all the amendments to the order as at 31 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -104,3 +105,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Railway Operator Amendment Order 2012](../2012/348-railway-operator-amendment-order-2012.md#DLM4898600) (SR 2012/348)
