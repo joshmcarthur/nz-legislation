@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2012-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2012-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2012
+**Version as at:** 31 December 2012
 
 **Assent:** 26 June 1975
 
@@ -1153,6 +1153,8 @@ Human Rights Commission
 
 Institutions established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
+KiwiRail Holdings Limited
+
 Kordia Group Limited
 
 Landcorp Farming Limited
@@ -1441,6 +1443,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 - Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 - Schedule 1 Part 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 - Schedule 1 Part 2 Land Corporation Limited: repealed, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
@@ -1900,7 +1903,7 @@ Wellington Regional Water Board
 
 ### 1 General
 
-This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 27 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 31 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1940,6 +1943,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507)
 
 [Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673906) (SR 2012/223)
 
