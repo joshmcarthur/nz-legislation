@@ -10,9 +10,9 @@ gazetted: "2012-05-24"
 
 # Education (2013 School Staffing) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/97/en/2012-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/97/en/2012-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2012
+**Version as at:** 31 December 2012
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -426,6 +426,40 @@ A board must not employ regular teachers to whom salary units have been allocate
 - (b) 12 salary units, if the principal grading roll is greater than 1 600.
 
 (5) For a school to which both subclauses (3) and (4) apply, the modifications provided for in those subclauses are cumulative.
+
+<a id="DLM4965900"></a>
+
+#### 17A Employment of specified resource teachers to whom leadership payments have been allocated
+
+(1) This clause applies to a board that employs 1 or more specified resource teachers.
+
+(2) A board must not employ specified resource teachers to whom leadership payments have been allocated (whether permanently or otherwise) if the total of those leadership payments would exceed the number of leadership payments calculated for the school under subclause (3).
+
+(3) The number of leadership payments referred to in subclause (2) is calculated for a school by—
+
+- (a) multiplying the number of resource teachers: learning and behaviour allocated to the school for the 2013 school year by the Secretary by 0.6; and
+- (b) adding 6 to the resulting product; and
+- (c) if the resulting sum is not a whole number,—
+  - (i) decreasing it to the nearest lower whole number, if it ends in less than 0.5; or
+  - (ii) increasing it to the nearest higher whole number, if it ends in 0.5 or greater.
+
+(4) In this clause,—
+
+**leadership payment**, for a specified resource teacher and a board, means an entitlement—
+
+- (a) to a salary element that is additional to the salary that is otherwise payable to the specified resource teacher; and
+- (b) that is allocated (whether permanently or otherwise) to the specified resource teacher by the board
+
+**specified resource teachers** means regular teachers who are—
+
+- (a) resource teachers: learning and behaviour; or
+- (b) resource teacher managers: learning and behaviour.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17A: inserted, on 31 December 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/417-education-2013-school-staffing-amendment-order-no-2-2012.md) of the Education (2013 School Staffing) Amendment Order (No 2) 2012 (SR 2012/417).
+
+</details>
 
 <a id="DLM4477612"></a>
 
@@ -1274,7 +1308,13 @@ The Secretary may exempt a board, in respect of a school it administers, from th
 - (b) because of the size or location of the school, the students of the school need to have a reading recovery teacher based at the school:
 - (c) the school provides a base from which its reading recovery teacher can serve both that school and other schools in the area.
 
-(2) The maximum number of FTTEs in respect of which an exemption under subclause (1) may be granted (on a national basis and across all primary and area schools) is 260.
+(2) The maximum number of FTTEs in respect of which an exemption under subclause (1) may be granted (on a national basis and across all primary and area schools) is 271.
+
+<details><summary>Amendment history</summary>
+
+- Clause 76(2): amended, on 31 December 2012, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/417-education-2013-school-staffing-amendment-order-no-2-2012.md) of the Education (2013 School Staffing) Amendment Order (No 2) 2012 (SR 2012/417).
+
+</details>
 
 <a id="DLM4477698"></a>
 
@@ -1508,7 +1548,7 @@ Date of notification in *Gazette*: 24 May 2012.
 
 ### 1 General
 
-This is a reprint of the Education (2013 School Staffing) Order 2012. The reprint incorporates all the amendments to the order as at 7 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (2013 School Staffing) Order 2012. The reprint incorporates all the amendments to the order as at 31 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1548,5 +1588,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (2013 School Staffing) Amendment Order (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/417-education-2013-school-staffing-amendment-order-no-2-2012.md) (SR 2012/417)
 
 [Education (2013 School Staffing) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/205-education-2013-school-staffing-amendment-order-2012.md) (SR 2012/205)
