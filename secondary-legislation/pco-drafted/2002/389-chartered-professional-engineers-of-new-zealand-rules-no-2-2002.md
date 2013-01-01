@@ -10,9 +10,9 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2012
+**Version as at:** 1 January 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -1464,7 +1464,7 @@ An assessment form for an applicant for registration or candidate for continued 
 |  |  |
 | --- | --- |
 | **Charge** | **Amount (excl GST)($)** |
-| Registration certificate charge for a certificate issued for 1 year commencing 1 January | 285 |
+| Registration certificate charge for a certificate issued for 1 year commencing 1 January | 340 |
 | Registration certificate charge for each calendar month, or part of a calendar month, for which a certificate is issued if issued for less than 1 year | 30 |
 
 <a id="DLM4235758"></a>
@@ -1495,6 +1495,12 @@ An assessment form for an applicant for registration or candidate for continued 
 | --- | --- |
 | **Charge** | **Amount (excl GST)($)** |
 | Charge for each 12-month period of abeyance | 220 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 January 2013, by [rule 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 (SR 2011/408).
+
+</details>
 
 Dated at Wellington this 3rd day of December 2002.
 
@@ -1602,7 +1608,7 @@ Date of notification in *Gazette*: 10 November 2011.
 
 ### 1 General
 
-This is a reprint of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002. The reprint incorporates all the amendments to the rules as at 1 January 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002. The reprint incorporates all the amendments to the rules as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
