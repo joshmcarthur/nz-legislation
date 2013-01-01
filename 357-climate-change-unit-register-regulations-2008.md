@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2012-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2012
+**Version as at:** 1 January 2013
 
 Anand Satyanand, Governor-General
 
@@ -64,6 +64,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) who is a member of an unincorporated body whose name is entered on a register kept for the purposes of [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act; or
 - (ab) who is a person, other than a person referred to in paragraph (a), whose name is entered on a register; or
 - (b) who is entitled to receive, or who has received, an allocation of New Zealand units free of charge in accordance with [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act; or
+- (ba) who is required to open a holding account under section 186H(2) of the Act; or
 - (c) who, if an individual,—
   - (i) is 18 years of age or older; and
   - (ii) is not—
@@ -98,10 +99,11 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **Crown holding account**: revoked, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 3(1) **qualified person** paragraph (a): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 3(1) **qualified person** paragraph (ab): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 3(1) **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **Crown holding account**: revoked, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **qualified person** paragraph (a): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **qualified person** paragraph (ab): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **qualified person** paragraph (ba): inserted, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -610,7 +612,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 18 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Unit Register) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -650,6 +652,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 [Climate Change (Unit Register) Amendment Regulations 2012](../2012/414-climate-change-unit-register-amendment-regulations-2012.md#DLM4934900) (SR 2012/414)
 
