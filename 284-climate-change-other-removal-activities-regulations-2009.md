@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2012-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2012
+**Version as at:** 1 January 2013
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -68,7 +68,7 @@ These regulations come into force on 1 January 2010.
 
 **customs point** means the point where goods are entered for export under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**destroying synthetic greenhouse gases activity** means the activity in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662872) of Part 2 of Schedule 4 of the Act of destroying hydrofluorocarbons, perfluorocarbons, or sulphur hexafluoride where any prescribed threshold is met
+**destroying synthetic greenhouse gases activity** means the activity in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662872) of Part 2 of Schedule 4 of the Act of destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold is met
 
 **destruction efficiency factor** means the percentage of a class of synthetic greenhouse gas that is destroyed and not emitted when submitted to destruction equipment
 
@@ -78,7 +78,7 @@ These regulations come into force on 1 January 2010.
 
 **excluded motor vehicle removals** means 100 tonnes of removals from exporting motor vehicles with hydrofluorocarbons or perfluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by the motor vehicles in the year, as calculated in accordance with [regulation 16(1) to (3)](#DLM3512518)
 
-**exporting synthetic greenhouse gases activity** means the activity in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662872) of Part 2 of Schedule 4 of the Act of exporting hydrofluorocarbons, perfluorocarbons, or sulphur hexafluoride, including hydrofluorocarbons, perfluorocarbons, or sulphur hexafluoride contained in goods, where any prescribed threshold is met
+**exporting synthetic greenhouse gases activity** means the activity in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662872) of Part 2 of Schedule 4 of the Act of exporting hydrofluorocarbons, perfluorocarbons, including hydrofluorocarbons or perfluorocarbons contained in goods, where any prescribed threshold is met
 
 **GWP** means global warming potential
 
@@ -104,8 +104,8 @@ These regulations come into force on 1 January 2010.
 **synthetic greenhouse gas** means—
 
 - (a) any hydrofluorocarbon (HFC); or
-- (b) any perfluorocarbon (PFC); or
-- (c) sulphur hexafluoride (SF<sub>6</sub>)
+- (b) any perfluorocarbon (PFC)
+- (c) *\[Revoked\]*
 
 **synthetic greenhouse gas charge**, in relation to pre-charged equipment or motor vehicles, means the amount of synthetic greenhouse gas contained in the equipment or motor vehicles
 
@@ -121,10 +121,12 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **class**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **customs point**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **destroying synthetic greenhouse gases activity**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **destroying synthetic greenhouse gases activity**: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3(1) **destruction efficiency factor**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **excluded goods**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **excluded motor vehicle removals**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **exporting synthetic greenhouse gases activity**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **exporting synthetic greenhouse gases activity**: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3(1) **GWP**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **in New Zealand temporarily**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **LPG**: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 5](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077118) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
@@ -132,6 +134,8 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **passing through New Zealand**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **pre-charged equipment**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **synthetic greenhouse gas**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **synthetic greenhouse gas** paragraph (b): amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 3(1) **synthetic greenhouse gas** paragraph (c): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3(1) **synthetic greenhouse gas charge**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **type**: added, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(2): added, on 1 January 2011, by [regulation 4(2)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
@@ -291,8 +295,8 @@ where—
 (1) The threshold for the exporting synthetic greenhouse gases activity is that the exportation results in at least 1 tonne of removals in a year from the exportation of synthetic greenhouse gases other than—
 
 - (a) synthetic greenhouse gases contained in excluded goods; or
-- (b) sulphur hexafluoride (including sulphur hexafluoride contained in goods) imported before 1 January 2013; or
-- (c) hydrofluorocarbon 245fa/365mfc; or
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
 - (d) excluded motor vehicle removals.
 
 (2) In subclause (1), **excluded goods** means—
@@ -314,12 +318,15 @@ where—
   - (iii) contain synthetic greenhouse gases owing solely to the use of synthetic greenhouse gases to manufacture the goods (for example, insulation foam):
 - (e) any goods exported for personal, domestic, or household use or consumption by the person exporting the goods, if the person is an individual:
 - (f) any aircraft, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system that is integrated into or powered by aircraft exported by the person (other than aircraft referred to in paragraph (a)), is 100 tonnes or more in the year of export:
-- (g) any ship, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system integrated into or powered by ships exported by the person (other than ships referred to in paragraph (a)), is 100 tonnes or more in the year of export:
-- (h) any goods containing sulphur hexafluoride, if the sulphur hexafluoride was imported in bulk, or contained in goods, or manufactured before 1 January 2013.
+- (g) any ship, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system integrated into or powered by ships exported by the person (other than ships referred to in paragraph (a)), is 100 tonnes or more in the year of export.
+- (h) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 8(1)(b): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 8(1)(c): revoked, on 1 January 2013, by [regulation 4](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923707) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Regulation 8(2)(h): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -376,16 +383,15 @@ A person must comply with [regulations 10 to 16](#DLM3512508) if the person, in 
 - (a) the constituents of each class of synthetic greenhouse gas exported in bulk by the person in the year; and
 - (b) the total number of kilograms of each class of synthetic greenhouse gas referred to in paragraph (a), as recorded at the customs point.
 
-(2) The person must not collect and record information under subclause (1) about—
+(2) The person must not collect and record information under subclause (1) about hydrofluorocarbon 245fa/365mfc.
 
-- (a) sulphur hexafluoride imported into or manufactured in New Zealand before 1 January 2013; or
-- (b) hydrofluorocarbon 245fa/365mfc.
-
-(3) Information collected and recorded under subclause (1) that relates to sulphur hexafluoride must contain evidence that the sulphur hexafluoride was imported into or manufactured in New Zealand on or after 1 January 2013.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 11(2): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 11(3): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -424,16 +430,15 @@ where—
 - (b) the number of units of each type of pre-charged equipment containing the class of synthetic greenhouse gas exported by the person in the year that were not excluded goods, as recorded at the customs point; and
 - (c) the synthetic greenhouse gas charge for the type of pre-charged equipment in grams.
 
-(2) The person must not collect and record information under subclause (1) about—
+(2) The person must not collect and record information under subclause (1) about hydrofluorocarbon 245fa/365mfc.
 
-- (a) sulphur hexafluoride imported into or manufactured in New Zealand before 1 January 2013; or
-- (b) hydrofluorocarbon 245fa/365mfc.
-
-(3) The person must also collect and record in relation to any exports of pre-charged equipment containing sulphur hexafluoride evidence that the sulphur hexafluoride contained in the pre-charged equipment was imported into or manufactured in New Zealand on or after 1 January 2013.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 13(2): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 13(3): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -612,13 +617,15 @@ A person must comply with [regulations 19](#DLM3512529) and [20](#DLM3512530) if
 - (d) the destruction efficiency factor for the class of synthetic greenhouse gas at the destruction facility; and
 - (e) an estimate of the number of kilograms of the class of synthetic greenhouse gas that are lost through handling losses between submission of the batches of chemicals containing the class of synthetic greenhouse gas to the destruction facility and the destruction of the gas.
 
-(2) The person must not collect and record information under subclause (1) about sulphur hexafluoride imported into or manufactured in New Zealand before 1 January 2013.
+(2) *\[Revoked\]*
 
-(3) Information collected and recorded under subclause (1) that relates to sulphur hexafluoride must contain evidence that the sulphur hexafluoride was imported into or manufactured in New Zealand on or after 1 January 2013.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 19: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 19(2): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 19(3): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -685,6 +692,29 @@ where—
 
 </details>
 
+### Criteria for registering as participant in relation to hydrofluorocarbons and perfluorocarbons removal activity
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2013, by [regulation 9](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923713) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+
+</details>
+
+<a id="DLM4971803"></a>
+
+#### 22 Criteria for registering as participant in relation to hydrofluorocarbon and perfluorocarbon removal activity
+
+A person who exports or destroys hydrofluorocarbons or perfluorocarbons may register as a participant in relation to an activity listed in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662872) of Part 2 of Schedule 4 of the Act if—
+
+- (a) the person is the manager of a product stewardship scheme accredited under the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800); or
+- (b) the hydrofluorocarbon or perfluorocarbon that is the subject of the activity or goods that contain the hydrofluorocarbon or perfluorocarbon that is the subject of the activity were imported on or after 1 January 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: inserted, on 1 January 2013, by [regulation 9](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923713) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+
+</details>
+
 <a id="DLM3512568"></a>
 
 ## Schedule Figures for synthetic greenhouse gases
@@ -726,8 +756,12 @@ where—
 | Per fluorocyclobutane – c-C<sub>4</sub>F<sub>8</sub> | 8 700 |
 | Per fluoropentane – C<sub>5</sub>F<sub>12</sub> | 7 500 |
 | Per fluorohexane – C<sub>6</sub>F<sub>14</sub> | 7 400 |
-| *Sulphur hexafluoride* |  |
-| SF6 | 23 900 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule table 1: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
 
 <a id="DLM3512571"></a>
 
@@ -768,7 +802,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -808,6 +842,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Other Removal Activities) Amendment Regulations 2012](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923700) (SR 2012/400)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 [Climate Change (Other Removal Activities) Amendment Regulations 2011](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077110) (SR 2011/363)
 
