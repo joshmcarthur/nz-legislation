@@ -10,9 +10,9 @@ gazetted: "2010-09-24"
 
 # Climate Change (Agriculture Sector) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/335/en/2011-12-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/335/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2012
+**Version as at:** 1 January 2013
 
 Anand Satyanand, Governor-General
 
@@ -73,8 +73,6 @@ In these regulations, unless the context otherwise requires,—
 
 **lamb** means a male or female sheep that does not have any permanent teeth
 
-**layer hen** means a bird that is kept to produce eggs for sale
-
 **milk solids** means milk-fat and protein components of raw milk (being untreated milk) from cows, heifers, or goats
 
 **ram** means an uncastrated male sheep with more than 2 permanent teeth
@@ -111,6 +109,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **deer**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
 - Regulation 3 **heifer**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
 - Regulation 3 **hind**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 3 **layer hen**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3 **milk fat**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
 - Regulation 3 **milk solids**: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
 - Regulation 3 **raw milk**: revoked, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
@@ -172,15 +171,18 @@ where—
 
 (1) This regulation applies to a participant who, in a year,—
 
-- (a) carries out the activity of slaughtering for human consumption cattle (other than calves and vealers), deer, goats, pigs, poultry (other than layer hens), or sheep; and
-- (b) is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501); but
-- (c) is not a retail butcher (as defined in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999).
+- (a) carries out the activity of slaughtering for human consumption cattle (other than calves and vealers), deer, goats, pigs, poultry, or sheep; and
+- (b) is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) for the slaughter of animals.
+- (c) *\[Revoked\]*
 
 (2) The participant must collect and record, for each animal type listed in [table 1](#DLM4855229) of the Schedule slaughtered during the year, the total number of tonnes of that animal type slaughtered for human consumption, as calculated at the slaughter point.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 7(1)(a): amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 7(1)(b): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 7(1)(c): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -190,9 +192,9 @@ where—
 
 (1) This regulation applies to a participant who, in a year,—
 
-- (a) carries out the activity of slaughtering for human consumption cattle (other than calves and vealers), deer, goats, pigs, poultry (other than layer hens), or sheep; and
-- (b) is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501); but
-- (c) is not a retail butcher (as defined in [section 4(1)](../../../act/public/1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999).
+- (a) carries out the activity of slaughtering for human consumption cattle (other than calves and vealers), deer, goats, pigs, poultry, or sheep; and
+- (b) is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) for the slaughter of animals.
+- (c) *\[Revoked\]*
 
 (2) The participant must use the following formula to calculate emissions from the activity for the year for each animal type:
 
@@ -211,6 +213,9 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 8: replaced, on 25 October 2012 (applying on and from 1 January 2012), by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) of the Climate Change (Agriculture Sector) Amendment Regulations 2012 (SR 2012/315).
+- Regulation 8(1)(a): amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 8(1)(b): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 8(1)(c): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -280,37 +285,25 @@ where—
 
 #### 13 Information required to calculate emissions from producing eggs
 
-A participant who, in a year, carries out the activity of producing eggs and is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) must record the average number of layer hens owned or controlled by the participant in a year, calculated in accordance with the following formula:
+<details><summary>Amendment history</summary>
 
-A = (B + C + D + E)/4
+- Regulation 13: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-where—
+</details>
 
-*A* is the average number of layer hens owned by or under the control of the participant in a year
-
-*B* is the number of layer hens owned by or under the control of the participant on 1 January
-
-*C* is the number of layer hens owned by or under the control of the participant on 1 April
-
-*D* is the number of layer hens owned by or under the control of the participant on 1 July
-
-*E* is the number of layer hens owned by or under the control of the participant on 1 October.
+*\[Revoked\]*
 
 <a id="DLM3253070"></a>
 
 #### 14 Method of calculating emissions from producing eggs
 
-A participant who, in a year, carries out the activity of producing eggs and is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) must use the following formula to calculate emissions from the activity for the year:
+<details><summary>Amendment history</summary>
 
-E = A × B
+- Regulation 14: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-where—
+</details>
 
-*E* is the emissions in tonnes from the production of eggs
-
-*A* is the average number of layer hens recorded under [regulation 13](#DLM3253068)
-
-*B* is 0.007 per layer hen.
+*\[Revoked\]*
 
 <a id="DLM3253072"></a>
 
@@ -353,7 +346,13 @@ An emissions return submitted by a participant required to comply with these reg
 | Deer | 21.00 |
 | Goat | 12.70 |
 | Pig | 1.76 |
-| Poultry (other than a layer hen) | 0.20 |
+| Poultry | 0.20 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table 1: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
 
 <a id="DLM4855231"></a>
 
@@ -375,7 +374,7 @@ Date of notification in *Gazette*: 24 September 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Agriculture Sector) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 25 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Agriculture Sector) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -415,6 +414,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 [Climate Change (Agriculture Sector) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) (SR 2012/315)
 
