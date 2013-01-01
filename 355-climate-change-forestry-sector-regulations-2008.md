@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2012-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 November 2012
+**Version as at:** 1 January 2013
 
 Anand Satyanand, Governor-General
 
@@ -139,7 +139,11 @@ These regulations apply on and after 1 January 2008.
     - (A) are of the same forest type; and
     - (B) were the same age when cleared; and
     - (C) were cleared in the same year; and
-    - (D) are, if the trees cleared were *Pinus radiata*, and the carbon stock change of the sub-area is required to be calculated using the tables in [Schedule 6](#DLM1633733), in one region
+    - (D) are, if the trees cleared were *Pinus radiata*, and the carbon stock change of the sub-area is required to be calculated using the tables in [Schedule 6](#DLM1633733), in one region; and
+- (c) in relation to offsetting forest land and pre-1990 offsetting forest land, means any area of 1 or more hectares—
+  - (i) that has the same forest type; and
+  - (ii) that, if the forest type is *Pinus radiata*, is in one region; and
+  - (iii) where the trees of the forest type are of the same age
 
 **timber** has the same meaning as in [section 2(1)](../../../act/public/1949/19-forests-act-1949.md#DLM255632) of the Forests Act 1949
 
@@ -173,6 +177,8 @@ These regulations apply on and after 1 January 2008.
 - Regulation 4(1) **sub-area** paragraph (b): amended, on 19 June 2011, by [regulation 4(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **sub-area** paragraph (b)(ii): substituted, on 1 September 2011, by [regulation 4(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **sub-area** paragraph (b)(iv)(D): substituted, on 1 September 2011, by [regulation 4(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **sub-area** paragraph (b)(iv)(D): amended, on 1 January 2013, by [regulation 4(1)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918708) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 4(1) **sub-area** paragraph (c): inserted, on 1 January 2013, by [regulation 4(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918708) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 4(1) **tree**: added, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(3): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
@@ -206,10 +212,11 @@ These regulations apply on and after 1 January 2008.
 
 #### 6 Mapping information
 
-If these regulations require an application, notice, or emissions return to be submitted with geospatial mapping information about an area of land referred to in that application, notice, or emissions return, the information must be provided in the format prescribed by the EPA under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
+If these regulations require an application, notice, or emissions return to be submitted with geospatial mapping information about an area of land referred to in that application, notice, or emissions return, the information must include the spatial extent of the area of land determined in accordance with the method and format specified by the EPA under [regulation 7](#DLM1633794) and must be provided in the format prescribed by the EPA under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6: amended, on 1 January 2013, by regulation 5 of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 6: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -220,6 +227,8 @@ If these regulations require an application, notice, or emissions return to be s
 
 (1) The EPA may, by notice in the *Gazette*, issue guidelines or standards in relation to the data or other information to be collected under [regulation 14](#DLM1633705), [19](#DLM1633707), [22B](#DLM3983424), or [22C](#DLM3983425).
 
+(1A) The EPA may, by notice in the *Gazette*, issue guidelines or standards that specify the method and format to be used for the purposes of determining, under [regulation 6](#DLM1633793), the spatial extent of an area of forest land.
+
 (2) The EPA may, by notice in the *Gazette*, amend or revoke a guideline or standard.
 
 (3) A participant who complies with a guideline or standard that is issued under this regulation, and is in force, is to be treated as complying with the requirements of these regulations to which the guideline or standard relates.
@@ -229,6 +238,7 @@ If these regulations require an application, notice, or emissions return to be s
 - Regulation 7 heading: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 7(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 7(1): amended, on 1 September 2011, by [regulation 5](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733306) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 7(1A): inserted, on 1 January 2013, by [regulation 6](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918712) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 7(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -311,7 +321,8 @@ If these regulations require an application, notice, or emissions return to be s
 
 - (a) is satisfied that any forest land is pre-1990 forest land; or
 - (b) records any post-1989 forest land as a carbon accounting area in respect of which there is a post-1989 forest land participant; or
-- (c) declares any pre-1990 forest land to be exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
+- (c) declares any pre-1990 forest land to be exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+- (d) notes on a register under section 186D(3) of the Act that the offsetting forest land is pre-1990 offsetting forest land.
 
 (2) If this regulation applies, the EPA must,—
 
@@ -319,29 +330,42 @@ If these regulations require an application, notice, or emissions return to be s
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+  - (iv) pre-1990 offsetting forest land; or
 - (b) if the forest land is registered or provisionally registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), give notice to the Registrar-General of Land that the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+  - (iv) pre-1990 offsetting forest land; or
 - (c) if the forest land is registered under the [Deeds Registration Act 1908](../../../act/public/1908/40-deeds-registration-act-1908.md#DLM141134), give notice to the Registrar of Deeds that the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+  - (iv) pre-1990 offsetting forest land.
 
 (3) A notice under subclause (2)—
 
 - (a) must be in form 1 of [Schedule 3](#DLM1633711); and
 - (b) may contain any additional information that the EPA thinks fit; and
-- (c) must, if any pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land constitutes part of a greater area of land contained in a record of the Maori Land Court, computer register, or deeds index, indicate that only part of the land is—
+- (c) must, if any pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, pre-1990 offsetting forest land, or exempt land constitutes part of a greater area of land contained in a record of the Maori Land Court, computer register, or deeds index, indicate that only part of the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
-  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
+  - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
+  - (iv) pre-1990 offsetting forest land.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 10(1)(c): amended, on 1 January 2013, by [regulation 7(1)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(1)(d): inserted, on 1 January 2013, by [regulation 7(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 10(2)(a)(iv): inserted, on 1 January 2013, by [regulation 7(3)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(2)(b)(iv): inserted, on 1 January 2013, by [regulation 7(4)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(2)(c)(iii): amended, on 1 January 2013, by [regulation 7(5)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(2)(c)(iv): inserted, on 1 January 2013, by [regulation 7(6)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(3)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 10(3)(c): amended, on 1 January 2013, by [regulation 7(7)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(3)(c)(iii): amended, on 1 January 2013, by [regulation 7(8)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(3)(c)(iv): inserted, on 1 January 2013, by [regulation 7(9)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 
 </details>
 
@@ -446,6 +470,82 @@ where—
 
 (3) An emissions return submitted by a pre-1990 forest land participant must record the participant's total emissions from deforestation for the emissions return period determined by adding together the emissions from each sub-area, as calculated under subclause (1).
 
+<a id="DLM4967830"></a>
+
+#### 15A Offsetting forest land applications
+
+(1) A person applying to the EPA for offsetting under section 186A of the Act must calculate carbon equivalence in accordance with [regulations 14](#DLM1633705), [15](#DLM1633726), and [16](#DLM1633719) and this regulation.
+
+(2) [Regulations 14](#DLM1633705), [15](#DLM1633726), and [16](#DLM1633719) apply in relation to the calculation of the carbon stock for each sub-area of a forest type intended to be deforested and offset with offsetting forest land as if the applicant had already deforested and was a pre-1990 forest land participant.
+
+(3) The applicant must collect and provide information as to the proposed area in hectares, region (where relevant), and forest type for each sub-area that will be planted as part of the offsetting forest land.
+
+(4) The carbon stock of a sub-area that is intended to be deforested must be calculated by using the relevant table in [Schedule 4](#DLM1633721).
+
+(5) The applicant must calculate the corresponding area of offsetting forest land required so that sub-areas and carbon stock of the offsetting forest land is equal to or greater than the total area and total carbon stock of the pre-1990 forest land that is intended to be deforested.
+
+(6) The following formula must be used to calculate the carbon stock of a sub-area of offsetting forest land:
+
+A × C = T
+
+where—
+
+*A* is the area, in hectares, of land in the sub-area
+
+*C* is the figure for carbon stock per hectare from table 1 or 2 in Schedule 6 that reflects—<br>- (a) the forest type of the sub-area; and<br>- (b) if the forest type is *Pinus radiata*, the region in which the sub-area is located; and<br>- (c) the age of the trees equal to the usual rotation period of the forest type of the pre-1990 forest land that is intended to be deforested
+
+*T* is the forest carbon stock of the sub-area in tonnes of carbon dioxide.
+
+**Example**
+
+**Example**
+
+A pre-1990 forest land owner with 100 hectares of 30-year-old radiata pine in Auckland decides to deforest that land and plant a radiata pine forest in Hawke’s Bay as offsetting forest land.
+
+**Step 1**
+
+Calculate the emissions from clearing the 30-year-old radiata pine in Auckland using table 1 of Schedule 4: 860 tonnes CO<sub>2</sub>/hectare × 100 hectares = 86 000 tonnes. Step 1 is for calculating what the emissions would be if the pre-1990 forest land in Auckland had been deforested. At step 1, deforestation has not yet occurred.
+
+**Step 2**
+
+Obtain the usual rotation period for radiata pine from regulation 15B: 28 years.
+
+**Step 3**
+
+Calculate the area of offsetting forest land required to meet carbon equivalency by dividing the estimated emissions from the pre-1990 forest land that will be deforested by the amount of carbon stock listed in table 1 of Schedule 6 that a radiata pine forest in Hawke’s Bay would store in the usual rotation period (28 years) of the deforested Auckland forest: 86 000/797 = 107.9 hectares.
+
+This means that 107.9 hectares of radiata pine forest in Hawke’s Bay is needed to meet carbon equivalency.
+
+**Step 4**
+
+Ensure that the offsetting forest land is at least equivalent in size to the area of pre-1990 forest land that is to be deforested. In this example, the area equivalency of 100 hectares is met.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 January 2013, by [regulation 8](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918714) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+
+</details>
+
+<a id="DLM4967832"></a>
+
+#### 15B Usual rotation periods for forest species
+
+The usual rotation periods for the purposes of section 186F(a) of the Act are as specified in the following table:
+
+| **Forest species** | **Description** | **Usual rotation period (years)** |
+| --- | --- | --- |
+| Radiata pine | Where the predominant forest species is radiata pine | 28 |
+| Douglas fir | Where the predominant forest species is Douglas fir | 40 |
+| Exotic softwoods | Where the predominant forest species is an exotic softwood | 45 |
+| Exotic hardwoods | Where the predominant forest species is an exotic hardwood grown on a short rotation for the purpose of producing pulp logs | 15 |
+| Exotic hardwoods | Where the predominant forest species is an exotic hardwood grown primarily for the purpose of producing saw logs | 30 |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15B: inserted, on 1 January 2013, by [regulation 8](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918714) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+
+</details>
+
 <a id="DLM1633719"></a>
 
 #### 16 Rules for application of tables in Schedule 4
@@ -497,7 +597,7 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 
     A participant has a hectare of intermingled *Pinus radiata* of 2 ages: 30-year-old trees and 15-year-old trees. The 30-year-old trees comprise 70% of the total basal area and the 15-year-old trees comprise 30% of the total basal area. The age of the trees is their basal area-weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years), which is rounded to 26 years.
 
-- (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began:
+- (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began following the change in land management that initiated the conversion of the hectare to forest land from land that was not forest land:
 - (g) if, under paragraph (f) or (fa),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
@@ -513,6 +613,7 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 - Regulation 16(d): revoked, on 1 October 2010, by [regulation 6(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 16(f): substituted, on 1 October 2010, by [regulation 6(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 16(fa): inserted, on 19 June 2011, by [regulation 8(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 16(fa): amended, on 1 January 2013, by [regulation 9](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918719) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 16(g): amended, on 19 June 2011, by [regulation 8(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 16(h): added, on 1 October 2010, by [regulation 6(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 16(h)(ii): substituted, on 19 June 2011, by [regulation 8(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
@@ -733,7 +834,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
     A participant has a hectare of intermingled *Pinus radiata* of 2 ages: 30-year-old trees and 15-year-old trees. The 30-year-old trees comprise 70% of the total basal area and the 15-year-old trees comprise 30% of the total basal area. The age of the trees is their basal area-weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years), which is rounded to 26 years.
 
-- (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began:
+- (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began following the change in land management that initiated the conversion of the hectare to forest land from land that was not forest land:
 - (g) if, under paragraph (f) or (fa),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
@@ -753,6 +854,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 - Regulation 22(d): revoked, on 1 October 2010, by [regulation 8(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 22(f): substituted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 22(fa): inserted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 22(fa): amended, on 1 January 2013, by [regulation 10](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918720) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 22(g): amended, on 1 September 2011, by [regulation 10(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(h): amended, on 1 September 2011, by [regulation 10(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(i): added, on 1 October 2010, by [regulation 8(4)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
@@ -811,6 +913,11 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
     - (B) has been collected from the plot to which the FMA information is attributed; and
   - (ii) the management and silvicultural regime of the FMA participant’s registered post-1989 forest land within the plot is consistent with the management and silvicultural regime of the FMA participant’s registered post-1989 forest land of the same forest type and age in the locality of the plot.
 
+(1A) For the first mandatory emissions return period (1 January 2008 to 31 December 2012), an FMA participant may collect the information specified in subclause (1)(c)(i) and (ii) up until the close of 31 March 2013 if,—
+
+- (a) before 31 December 2012, the participant commenced collecting the information or entered into a contract with a forestry inventory specialist to collect the information; and
+- (b) the participant provides a statutory declaration stating which of those steps the participant had taken.
+
 (2) Subject to any waiver granted under [regulation 22K](#DLM3983438), an FMA participant who submits FMA information to the EPA under subclause (1)(d) must submit FMA information for all the permanent sample plots that, at the date of submission of the FMA information, have been allocated to the FMA participant’s registered post-1989 forest land.
 
 (3) However, as long as the FMA participant complies with the requirements in subclauses (1)(c) and (d) to collect information from all the permanent sample plots on the FMA participant’s registered post-1989 forest land at least once in each mandatory emissions return period and submit it to the EPA, FMA information submitted under subclause (1)(d) may be information that has already been provided to the EPA.
@@ -822,6 +929,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 - Regulation 22B(1)(a): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22B(1)(b): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22B(1)(d): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
+- Regulation 22B(1A): inserted, on 1 January 2013, by [regulation 11](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918721) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 22B(2): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22B(3): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 
@@ -925,7 +1033,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
 (1) A post-1989 forest land participant who is an FMA participant in the first commitment period must,—
 
-- (a) if the FMA participant is required to submit an emissions return within 3 months of the end of that period under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, use the following participant-specific tables to calculate carbon stock for the purposes of the emissions return:
+- (a) if the FMA participant is required to submit an emissions return within 6 months of the end of that period under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, use the following participant-specific tables to calculate carbon stock for the purposes of the emissions return:
   - (i) a participant-specific forest carbon stock table generated from FMA information collected during the first commitment period to calculate carbon stock under [regulation 21(1)(a)(i)](#DLM1633742):
   - (ii) a participant-specific residual carbon stock table generated from FMA information collected during the first commitment period to calculate carbon stock under [regulation 21(1)(a)(ii)](#DLM1633742); and
 - (b) use the tables required to be used by a non-FMA participant under [regulation 21](#DLM1633742) to calculate carbon stock for the purposes of any emissions return submitted in respect of any part of the first commitment period other than the emissions return referred to in paragraph (a).
@@ -936,7 +1044,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
   - (i) participant-specific forest carbon stock table to calculate carbon stock under [regulation 21(1)(a)(i)](#DLM1633742):
   - (ii) participant-specific residual carbon stock table to calculate carbon stock under [regulation 21(1)(a)(ii)](#DLM1633742); and
 - (b) if the FMA participant does not yet have participant-specific tables provided by the EPA, use the tables required to be used by a non-FMA participant under [regulation 21](#DLM1633742) to calculate carbon stock for the purposes of any emissions return submitted in respect of any part of the mandatory emissions return period other than the emissions return referred to in paragraph (c); and
-- (c) if the FMA participant is required to submit an emissions return within 3 months of the end of the mandatory emissions return period under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, use the following participant-specific tables to calculate carbon stock for the purposes of the emissions return:
+- (c) if the FMA participant is required to submit an emissions return within 6 months of the end of the mandatory emissions return period under [section 189(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act, use the following participant-specific tables to calculate carbon stock for the purposes of the emissions return:
   - (i) a participant-specific forest carbon stock table generated from FMA information collected during the mandatory emissions return period to calculate carbon stock under [regulation 21(1)(a)(i)](#DLM1633742):
   - (ii) a participant-specific residual carbon stock table generated from FMA information collected during the mandatory emissions return period to calculate carbon stock under [regulation 21(1)(a)(ii)](#DLM1633742).
 
@@ -961,8 +1069,10 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 <details><summary>Amendment history</summary>
 
 - Regulation 22E: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 22E(1)(a): amended, on 1 January 2013, by [regulation 12(1)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918722) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 22E(2)(a): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22E(2)(b): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
+- Regulation 22E(2)(c): amended, on 1 January 2013, by [regulation 12(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918722) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 22E(4)(b): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22E(4)(c): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22E(4)(d): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
@@ -2069,6 +2179,7 @@ Signature:
 
 | **Age (yrs)** | **Ak** | **W/T** | **BOP** | **Gis** | **H/SNI** | **N/M** | **C/W** | **O** | **S** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 1 | 0.5 | 0.4 | 0.4 | 0.6 | 0.5 | 0.2 | 0.2 | 0.3 | 0.2 |
 | 2 | 3 | 3 | 2 | 4 | 3 | 1 | 1 | 2 | 1 |
 | 3 | 8 | 7 | 6 | 10 | 9 | 3 | 2 | 5 | 3 |
@@ -2142,6 +2253,12 @@ Signature:
 
 **W/T** means Waikato/Taupo
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table 3: amended, on 1 January 2013, by [regulation 13(1)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918723) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+
+</details>
+
 <a id="DLM1634063"></a>
 
 ### Table 4 Carbon stock per hectare in above ground residual wood and below ground roots from cleared Douglas fir, exotic softwoods, exotic hardwoods, and indigenous forest
@@ -2152,61 +2269,62 @@ Signature:
 
 | **Age (yrs)** | **Douglas**<br>**fir** | **Exotic** <br>**softwoods** | **Exotic** <br>**hardwoods** | **Indigenous** <br>**forest** |
 | --- | --- | --- | --- | --- |
-| 0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| 0 | 0 | 0.0 | 0.0 | 0 |
 | 1 | 0.1 | 0.2 | 0.1 | 0.6 |
 | 2 | 0.1 | 1 | 3 | 1.2 |
 | 3 | 0.4 | 3 | 13 | 2.5 |
-| 4 | 1 | 12 | 34 | 4.6 |
-| 5 | 2 | 26 | 48 | 8 |
-| 6 | 4 | 41 | 64 | 12 |
-| 7 | 7 | 52 | 83 | 18 |
+| 4 | 1.1 | 12 | 34 | 4.6 |
+| 5 | 2.2 | 26 | 48 | 7.8 |
+| 6 | 4.0 | 41 | 64 | 12 |
+| 7 | 6.5 | 52 | 83 | 18 |
 | 8 | 20 | 64 | 101 | 24 |
-| 9 | 31 | 73 | 119 | 30 |
-| 10 | 39 | 80 | 136 | 31 |
-| 11 | 48 | 83 | 152 | 35 |
-| 12 | 57 | 86 | 166 | 38 |
-| 13 | 67 | 90 | 178 | 42 |
-| 14 | 77 | 94 | 190 | 46 |
-| 15 | 89 | 99 | 200 | 52 |
-| 16 | 100 | 104 | 210 | 56 |
-| 17 | 112 | 110 | 219 | 61 |
-| 18 | 125 | 116 | 227 | 66 |
-| 19 | 159 | 122 | 234 | 87 |
-| 20 | 169 | 128 | 242 | 94 |
-| 21 | 187 | 134 | 248 | 104 |
-| 22 | 194 | 140 | 255 | 107 |
-| 23 | 200 | 146 | 262 | 109 |
-| 24 | 208 | 152 | 268 | 111 |
-| 25 | 216 | 157 | 274 | 114 |
-| 26 | 225 | 163 |  | 116 |
-| 27 | 233 | 168 |  | 122 |
-| 28 | 239 | 174 |  | 124 |
-| 29 | 247 | 179 |  | 125 |
-| 30 | 255 | 184 |  | 127 |
-| 31 | 265 | 190 |  | 129 |
-| 32 | 274 | 196 |  | 130 |
-| 33 | 283 | 202 |  | 131 |
-| 34 | 294 | 208 |  | 132 |
-| 35 | 303 | 213 |  | 134 |
-| 36 | 315 | 219 |  | 135 |
-| 37 | 324 | 224 |  | 136 |
-| 38 | 335 | 230 |  | 137 |
-| 39 | 342 | 235 |  | 141 |
-| 40 | 350 | 240 |  | 142 |
-| 41 | 357 | 246 |  | 142 |
-| 42 | 365 | 251 |  | 143 |
-| 43 | 373 | 256 |  | 143 |
-| 44 | 381 | 262 |  | 143 |
-| 45 | 389 | 267 |  | 144 |
-| 46 | 397 | 273 |  | 144 |
-| 47 | 405 | 278 |  | 144 |
-| 48 | 413 | 284 |  | 144 |
-| 49 | 421 | 289 |  | 145 |
-| 50 | 429 | 295 |  | 145 |
+| 9 | 33 | 73 | 119 | 32 |
+| 10 | 41 | 80 | 136 | 33 |
+| 11 | 50 | 83 | 152 | 36 |
+| 12 | 59 | 86 | 166 | 39 |
+| 13 | 69 | 90 | 178 | 43 |
+| 14 | 79 | 94 | 190 | 48 |
+| 15 | 90 | 99 | 200 | 52 |
+| 16 | 102 | 104 | 210 | 57 |
+| 17 | 114 | 110 | 219 | 62 |
+| 18 | 126 | 116 | 227 | 67 |
+| 19 | 161 | 122 | 234 | 88 |
+| 20 | 164 | 128 | 242 | 91 |
+| 21 | 169 | 134 | 248 | 94 |
+| 22 | 176 | 140 | 255 | 97 |
+| 23 | 183 | 146 | 262 | 100 |
+| 24 | 192 | 152 | 268 | 103 |
+| 25 | 202 | 157 | 274 | 106 |
+| 26 | 211 | 163 |  | 109 |
+| 27 | 223 | 168 |  | 117 |
+| 28 | 229 | 174 |  | 119 |
+| 29 | 238 | 179 |  | 121 |
+| 30 | 247 | 184 |  | 123 |
+| 31 | 257 | 190 |  | 124 |
+| 32 | 267 | 196 |  | 126 |
+| 33 | 276 | 202 |  | 128 |
+| 34 | 287 | 208 |  | 129 |
+| 35 | 297 | 213 |  | 131 |
+| 36 | 309 | 219 |  | 132 |
+| 37 | 318 | 224 |  | 133 |
+| 38 | 329 | 230 |  | 135 |
+| 39 | 338 | 235 |  | 140 |
+| 40 | 346 | 240 |  | 140 |
+| 41 | 353 | 246 |  | 141 |
+| 42 | 361 | 251 |  | 141 |
+| 43 | 369 | 256 |  | 142 |
+| 44 | 377 | 262 |  | 142 |
+| 45 | 386 | 267 |  | 142 |
+| 46 | 394 | 273 |  | 143 |
+| 47 | 402 | 278 |  | 143 |
+| 48 | 410 | 284 |  | 143 |
+| 49 | 418 | 289 |  | 144 |
+| 50 | 426 | 295 |  | 144 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 table 4: substituted, on 19 June 2011, by [regulation 14(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733360) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Schedule 6 table 4: amended, on 1 January 2013, by [regulation 13(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918723) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 
 </details>
 
@@ -2293,7 +2411,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 22 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2333,6 +2451,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918700) (SR 2012/398)
 
 [Climate Change (Forestry Sector) Amendment Regulations 2012](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807900) (SR 2012/321)
 
