@@ -10,9 +10,9 @@ gazetted: "1949-03-10"
 
 # Valuers Regulations 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/25/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/25/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 1 January 2013
 
 B C Freyberg, Governor-General
 
@@ -590,22 +590,22 @@ The costs that may be allowed by the Board of Appeal under [section 34(5)](../..
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | On application for registration | 594.00 |
+| 1 | On application for registration | 820.00 |
 | 2 | For a certificate of registration | No charge |
 | 3 | For a duplicate certificate of registration | 22.50 |
 | 4 | For a certified copy of an entry in the Register | 22.50 |
 | 5 | On application for restoration of name to the Register after removal for any reason | 202.50 |
 | 6 | On application for any alteration or addition to an entry in the Register other than the correction of any errors in publication | 22.50 |
 | 7 | For inspection of the Register | No charge |
-| 8 | For an annual practising certificate | 270.00 |
-| 9 | Annual registration fee | 305.00 |
+| 8 | For an annual practising certificate | 373.00 |
+| 9 | Annual registration fee | 421.00 |
 | 10 | For a certificate of the particulars entered on any one annual practising certificate | 22.50 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 item 1: amended, on 1 January 2010, by [regulation 4(1)](../2009/364-valuers-amendment-regulations-2009.md#DLM2544446) of the Valuers Amendment Regulations 2009 (SR 2009/364).
-- Schedule 1 item 8: amended, on 1 January 2010, by [regulation 4(2)](../2009/364-valuers-amendment-regulations-2009.md#DLM2544446) of the Valuers Amendment Regulations 2009 (SR 2009/364).
-- Schedule 1 item 9: amended, on 1 January 2010, by [regulation 4(3)](../2009/364-valuers-amendment-regulations-2009.md#DLM2544446) of the Valuers Amendment Regulations 2009 (SR 2009/364).
+- Schedule 1 item 1: amended, on 1 January 2013, by [regulation 4(1)](../2012/324-valuers-amendment-regulations-2012.md#DLM4802917) of the Valuers Amendment Regulations 2012 (SR 2012/324).
+- Schedule 1 item 8: amended, on 1 January 2013, by [regulation 4(2)](../2012/324-valuers-amendment-regulations-2012.md#DLM4802917) of the Valuers Amendment Regulations 2012 (SR 2012/324).
+- Schedule 1 item 9: amended, on 1 January 2013, by [regulation 4(3)](../2012/324-valuers-amendment-regulations-2012.md#DLM4802917) of the Valuers Amendment Regulations 2012 (SR 2012/324).
 
 </details>
 
@@ -795,11 +795,53 @@ Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 10 March 1949.
 
+**Valuers Amendment Regulations 2012**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of October 2012
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 44 of the Valuers Act 1948, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM4967408"></a>
+
+#### 1 Title
+
+These regulations are the [Valuers Amendment Regulations 2012](../2012/324-valuers-amendment-regulations-2012.md#DLM4802910).
+
+<a id="DLM4967409"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 January 2013.
+
+#### 3 Principal regulations
+
+These regulations amend the Valuers Regulations 1949 (the **principal regulations**).
+
+<a id="DLM4967410"></a>
+
+#### 5 Savings
+
+(1) A fee set out in Schedule 1 of the principal regulations that is payable before the commencement of these regulations continues to be payable at the amount set before the commencement of these regulations.
+
+(2) To avoid doubt, the fee for an annual practising certificate or the annual registration fee payable for 2013 is payable at the amount set after the commencement of these regulations even though the request for the payment of the fees is made before the commencement of these regulations.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in Gazette: 25 October 2012.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Valuers Regulations 1949. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Valuers Regulations 1949. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -840,7 +882,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Valuers Amendment Regulations 2009 (SR 2009/364)
+[Valuers Amendment Regulations 2012](../2012/324-valuers-amendment-regulations-2012.md#DLM4802910) (SR 2012/324)
 
 Public Audit Act 2001 (2001 No 10): [section 52](../../../act/public/2001/10-public-audit-act-2001.md#DLM88956)
 
