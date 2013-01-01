@@ -10,7 +10,9 @@ gazetted: "2008-11-06"
 
 # Public Lending Right for New Zealand Authors Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2008-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 4th day of November 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the National Library.
 
 Pursuant to [section 16](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1376069) of the Public Lending Right for New Zealand Authors Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -34,11 +42,13 @@ These regulations are the Public Lending Right for New Zealand Authors Regulatio
 
 #### 2 Commencement
 
-(1) These regulations come into force on 1 January 2009.
+These regulations come into force on 1 January 2009.
 
-(2) In 2009, the chief executive must do the chief executive's first updating survey.
+<details><summary>Amendment history</summary>
 
-(3) In 2010, the chief executive must do the chief executive's first triennial survey.
+- Regulation 2: replaced, on 1 January 2013, by [regulation 4](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481024) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+
+</details>
 
 <a id="DLM1702406"></a>
 
@@ -46,19 +56,17 @@ These regulations are the Public Lending Right for New Zealand Authors Regulatio
 
 In these regulations, unless the context requires another meaning,—
 
-**Act** means the Public Lending Right for New Zealand Authors Act 2008
-
-**Government Statistician** has the meaning given to it by the Statistics Act 1975
+**Act** means the [Public Lending Right for New Zealand Authors Act 2008](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1376039)
 
 **illustration** includes a photograph
 
-**National Library** has the meaning given to it by the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003
+**Statistician** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975.
 
-**recount** means a recount requested under [regulation 12(1)](#DLM1702436)
+<details><summary>Amendment history</summary>
 
-**triennial survey** means a survey described in [regulation 9(1)](#DLM1702426)
+- Regulation 3: replaced, on 1 January 2013, by [regulation 5](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481026) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 
-**updating survey** means a survey described in [regulation 9(2)](#DLM1702426) to (4).
+</details>
 
 <a id="DLM1702421"></a>
 
@@ -66,10 +74,7 @@ In these regulations, unless the context requires another meaning,—
 
 (1) For the purposes of [section 6(1)(c)](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1600321) of the Act, a publication must satisfy the condition in this regulation that applies to it.
 
-(2) A book that is intended for children must—
-
-- (a) contain at least 24 pages of text and illustrations; or
-- (b) contain at least 48 pages of text.
+(2) A book that is intended for children must contain at least 24 pages of text or text and illustrations.
 
 (3) A book that consists entirely of text that is not drama or poetry must contain at least 48 pages of text.
 
@@ -79,9 +84,17 @@ In these regulations, unless the context requires another meaning,—
 
 (6) A book that is a combination of text and illustrations must contain at least 48 pages of text and illustrations.
 
-(7) A book that appears in an annual volume must comply with whichever of subclauses (2) to (6) applies to it.
+(7) A book that is a translation must comply with whichever of subclauses (2) to (6) applies to it.
 
-(8) A book that is a translation must comply with whichever of subclauses (2) to (6) applies to it.
+(8) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): replaced, on 1 January 2013, by [regulation 6(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481034) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 4(7): replaced, on 1 January 2013, by [regulation 6(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481034) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 4(8): revoked, on 1 January 2013, by [regulation 6(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481034) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+
+</details>
 
 <a id="DLM1702422"></a>
 
@@ -90,7 +103,7 @@ In these regulations, unless the context requires another meaning,—
 For the purposes of [section 8(b)](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1600329) of the Act, the library must not be—
 
 - (a) a school library; or
-- (b) a special library in a government department named in Schedule 1 of the State Sector Act 1988; or
+- (b) a special library in a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
 - (c) a special library in a science or technology body; or
 - (d) a private library.
 
@@ -122,7 +135,7 @@ The chief executive must make payments under the scheme to the authors who are e
   - (i) a copy of the author's publishing contract; or
   - (ii) if the author has published the book wholly of his or her own accord, a statement confirming the author's eligibility to receive income from the sale of the book:
 - (j) any other information or statement necessary for the administration of the scheme:
-- (k) a declaration under the Oaths and Declarations Act 1957 about any information or statement provided by the author in the form.
+- (k) a declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) about any information or statement provided by the author in the form.
 
 (4) An author who wants to receive a payment under the scheme in a year must submit a completed registration form to the chief executive between 1 January and 30 April in that year.
 
@@ -137,11 +150,11 @@ The chief executive must make payments under the scheme to the authors who are e
 (1) A New Zealand author is entitled to payments under the scheme if—
 
 - (a) subclauses (2) and (3) are satisfied; and
-- (b) subclause (4) is satisfied, if it applies.
+- (b) subclause (5) is satisfied, if it applies.
 
 (2) The author's book must satisfy the following criteria:
 
-- (a) the number of copies of the book in New Zealand libraries must be at least 50 as determined by [regulation 10](#DLM1702427):
+- (a) the number of copies of the book in New Zealand libraries must be at least 50 as determined by a survey under [regulation 9](#DLM1702426):
 - (b) the book must have no more than 3 authors:
 - (c) the book must be published:
 - (d) the book must have been published before 31 March in the year in which its author enters his or her name in the register.
@@ -151,70 +164,70 @@ The chief executive must make payments under the scheme to the authors who are e
 - (a) must be eligible to receive a royalty payment for the book; and
 - (b) must not have assigned his or her royalty payment.
 
-(4) If the author's text is in an anthology, the author—
+(4) Subclause (5) applies if the author's work is in a publication that—
 
-- (a) must be the editor of the anthology; and
-- (b) must have written at least 48 pages of text in addition to the anthologised text.
+- (a) has an editor; and
+- (b) consists of works that—
+  - (i) are written; and
+  - (ii) are written by more than 1 author; and
+  - (iii) may be fiction or non-fiction; and
+  - (iv) may or may not contain illustrations.
+
+(5) The author—
+
+- (a) must be the editor of the publication; and
+- (b) must have written at least 48 of the pages in the publication.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(b): amended, on 1 January 2013, by [regulation 7(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 8(2)(a): amended, on 1 January 2013, by [regulation 7(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 8(4): replaced, on 1 January 2013, by [regulation 7(3)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 8(5): inserted, on 1 January 2013, by [regulation 7(3)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+
+</details>
 
 <a id="DLM1702426"></a>
 
 #### 9 How New Zealand libraries are to be surveyed or sampled
 
-(1) The chief executive must do a triennial survey of the National Library and 39 other New Zealand libraries to find out how many copies they hold of books by New Zealand authors who have entered their names in the register in the year of the triennial survey.
+(1) The number of copies of a book that is by a New Zealand author who has entered his or her name in the register and that is held by 1 or more New Zealand libraries must be determined by regular surveys of New Zealand libraries.
 
-(2) In the first year after the triennial survey, the chief executive must do an updating survey of the National Library and the 39 other New Zealand libraries to find out—
+(2) The surveys may be of—
 
-- (a) how many copies they hold of books that are by New Zealand authors who—
-  - (i) had not entered their names in the register at the time of the triennial survey; and
-  - (ii) have entered their names in the register in the year of the current updating survey; and
-- (b) how many copies they hold, in the year of the current updating survey, of books by New Zealand authors who have requested recounts.
+- (a) samples of New Zealand libraries; or
+- (b) all New Zealand libraries.
 
-(3) In the second year after the triennial survey, the chief executive must do an updating survey of the National Library and the 39 other New Zealand libraries to find out—
+(3) The chief executive must do the surveys in accordance with the advice of the Statistician on—
 
-- (a) how many copies they hold of books that are by New Zealand authors who—
-  - (i) had not entered their names in the register at the time of the triennial survey; and
-  - (ii) had not entered their names in the register at the time of the previous year's updating survey; and
-  - (iii) have entered their names in the register in the year of the current updating survey; and
-- (b) how many copies they hold, in the year of the current updating survey, of books by New Zealand authors who have requested recounts.
+- (a) how often to do the surveys; and
+- (b) the design of the surveys.
 
-(4) The updating surveys are also to find out,—
+(4) If a book is published in more than one volume because of its size, a survey must count it as a single book.
 
-- (a) in the first year after the triennial survey, how many copies the National Library and the 39 other New Zealand libraries hold of books that—
-  - (i) are by New Zealand authors who had entered their names in the register at the time of the triennial survey and have entered their names in the register in the year of the current updating survey; and
-  - (ii) were not counted in the triennial survey; and
-- (b) in the second year after the triennial survey, how many copies the National Library and the 39 other New Zealand libraries hold of books that—
-  - (i) are by New Zealand authors who had entered their names in the register at the time of the triennial survey and have entered their names in the register in the year of the current updating survey; and
-  - (ii) were not counted in the triennial survey; and
-  - (iii) were not counted in the previous year's updating survey.
+(5) If a book is published in more than one volume because each volume contains a different component, a survey must count each volume as a separate book.
 
-(5) The result of the triennial survey is used to estimate the number of copies held in New Zealand libraries of each book by each individual New Zealand author described in subclause (1).
+(6) Subclause (7) applies to a book that has been included in 3 consecutive surveys and has not shown in any of the surveys as being held in 1 or more New Zealand libraries in at least 50 copies.
 
-(6) The result of each updating survey is used to estimate the number of copies held in New Zealand libraries of each book by each individual New Zealand author described in subclause (2) or (3).
+(7) The book may be included in a survey again only if an investigation under [regulation 12(3)](#DLM1702436) establishes that there is a good reason for including the book in a survey again.
 
-(7) The result of the triennial survey plus the result of the relevant updating survey is used to estimate the number of copies held in New Zealand libraries of each book by each individual New Zealand author described in subclause (4).
+<details><summary>Amendment history</summary>
 
-(8) For the purposes of each triennial survey and the next 2 updating surveys, the 39 New Zealand libraries surveyed must be those named by the Government Statistician and must be the same 39 libraries for the 3 surveys.
+- Regulation 9: replaced, on 1 January 2013, by [regulation 8](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481036) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 
-(9) For the purposes of the estimations referred to in subclauses (5) to (7), the surveyed libraries must be given the statistical weightings provided by the Government Statistician.
-
-(10) The following provisions apply for the purpose of determining how a book by a New Zealand author is counted in a survey:
-
-- (a) if a book is published in more than one volume because of its size, it is counted as a single book:
-- (b) if a book is published in more than one volume because each volume contains a different component, each volume is counted as a separate book:
-- (c) if a book is donated to a New Zealand library, it is counted only if the chief librarian of the recipient library certifies in writing or electronically to the chief executive that—
-  - (i) the book is one that the library would have bought; and
-  - (ii) the number of copies donated is the number that the library would have bought.
+</details>
 
 <a id="DLM1702427"></a>
 
 #### 10 Number of copies
 
-The number of copies of a book by a New Zealand author who has entered his or her name in the register in a year is as follows:
+<details><summary>Amendment history</summary>
 
-- (a) for a book counted in a triennial survey whose author has not requested a recount, the number estimated under [regulation 9(5)](#DLM1702426), until the next triennial survey or until the author requests a recount:
-- (b) for a book counted in a triennial survey whose author has requested a recount, the number estimated under [regulation 9(6)](#DLM1702426), until the next triennial survey:
-- (c) for a book counted in an updating survey whose author has not requested a recount, the number of copies estimated under [regulation 9(6)](#DLM1702426) or (7), until the next triennial survey or until the author requests a recount:
-- (d) for a book counted in an updating survey because its author has requested a recount, the number estimated under [regulation 9(6)](#DLM1702426) or (7), until the next triennial survey.
+- Regulation 10: revoked, on 1 January 2013, by [regulation 9](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481038) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1702428"></a>
 
@@ -222,11 +235,11 @@ The number of copies of a book by a New Zealand author who has entered his or he
 
 (1) A payment under the scheme for a year is calculated by applying the following formula:
 
-number of copies x book rate.
+number of copies × book rate.
 
 (2) In the formula in subclause (1),—
 
-- (a) **number of copies** means the number of copies of a book by a New Zealand author for the year as determined by [regulation 10](#DLM1702427):
+- (a) **number of copies** means the number of copies of a book by a New Zealand author for the year as determined by a survey under [regulation 9](#DLM1702426):
 - (b) **book rate**  means the rate determined for the year by applying the following formula:
 
   |  |
@@ -237,40 +250,88 @@ number of copies x book rate.
 (3) In the formula in subclause (2)(b),—
 
 - (a) **funding available** means the funding available for payments to New Zealand authors under the scheme in the year:
-- (b) **total number of copies** means the total number of copies of books for which New Zealand authors are entitled to payments in the year, determined using the following results:
-  - (i) for the year of the triennial survey, the result of the triennial survey:
-  - (ii) for the first year after the triennial survey, the result of the triennial survey plus the result of the first year's updating survey:
-  - (iii) for the second year after the triennial survey, the result of the triennial survey plus the result of the first year's updating survey plus the result of the second year's updating survey.
+- (b) **total number of copies** means the total number of copies of books for which New Zealand authors are entitled to payments in the year, determined by a survey under [regulation 9](#DLM1702426).
 
 (4) If a book has 2 or 3 authors,—
 
 - (a) the payment is shared among the authors in the same proportions as the royalty payment is shared under the publishing contract; and
 - (b) an author's share is paid only if the author has entered his or her name in the register.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(a): amended, on 1 January 2013, by [regulation 10(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481039) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 11(3)(b): replaced, on 1 January 2013, by [regulation 10(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481039) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+
+</details>
+
 <a id="DLM1702436"></a>
 
 #### 12 Challenges to decisions
 
-(1) A New Zealand author who believes that the numbers of copies of his or her book or books in New Zealand libraries have increased may have a single recount for each book in the period between the relevant triennial surveys. The author must contact the chief executive to request the recount.
+(1) *\[Revoked\]*
 
 (2) A New Zealand author who believes that an error has been made in his or her payment may have the apparent error investigated. The author must contact the chief executive by 15 April in the year following the payment and must state his or her reasons for believing that there has been an error.
 
-(3) A New Zealand author who believes that any other decision affecting him or her made in the course of the scheme's administration is wrong may have the decision investigated. The author must contact the chief executive by 15 April in the year following the decision and must state his or her reasons for believing that the decision is wrong.
+(3) A New Zealand author who believes that any other decision affecting him or her made in the course of the scheme's administration should be investigated may have the decision investigated. The author must contact the chief executive by 15 April in the year following the decision and must state his or her reasons for believing that the decision should be investigated.
 
 (4) A contact with the chief executive must be made in writing or electronically.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): revoked, on 1 January 2013, by [regulation 11(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481041) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 12(3): amended, on 1 January 2013, by [regulation 11(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481041) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1702438"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations provide for the implementation of the public lending right for New Zealand authors scheme. They come into force on 1 January 2009.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 November 2008.
 
-These regulations are administered by the National Library.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Public Lending Right for New Zealand Authors Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Lending Right for New Zealand Authors Amendment Regulations 2012](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481016) (SR 2012/100)
