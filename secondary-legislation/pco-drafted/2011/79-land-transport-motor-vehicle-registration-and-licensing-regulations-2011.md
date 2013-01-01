@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 January 2013
 
 Anand Satyanand, Governor-General
 
@@ -1210,13 +1210,15 @@ In the case of a licence to be issued for a period of less than a year, the annu
 
 <a id="DLM2938423"></a>
 
-#### 72 Recovery of unpaid fees and costs of collection
+#### 72 Recovery of unpaid fees, levies, and penalties for late payment
 
-If a person fails to pay all or part of a fee to the Registrar that the person is obliged to pay under this Part, the Registrar may recover the unpaid fee and any costs of collecting the fee as a debt due to the Crown.
+(1) The Registrar may recover an unpaid fee, an accident insurance levy, a motor vehicle (synthetic greenhouse gas) levy, or a penalty for late payment from the person described in subclause (2) as a debt due to the Crown.
+
+(2) The person is a person who fails to pay all or part of a fee, an accident insurance levy, a motor vehicle (synthetic greenhouse gas) levy, or a penalty to the Registrar that the person is obliged to pay under this Part.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 72: replaced, on 1 October 2012, by [regulation 13](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687647) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 72: replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -1224,7 +1226,13 @@ If a person fails to pay all or part of a fee to the Registrar that the person i
 
 #### 73 Prescribed recipient
 
-Unless otherwise specified in these regulations, any fee or accident insurance levy payable under this Part is payable to the Registrar.
+Unless otherwise specified in these regulations, any fee, accident insurance levy, or motor vehicle (synthetic greenhouse gas) levy payable under this Part is payable to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
 
 <a id="DLM2938425"></a>
 
@@ -2067,7 +2075,7 @@ Date of notification in *Gazette*: 31 March 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2107,6 +2115,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687619)
 
