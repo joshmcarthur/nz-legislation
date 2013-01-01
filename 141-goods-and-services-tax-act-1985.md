@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2012
+**Version as at:** 1 January 2013
 
 **Assent:** 3 December 1985
 
@@ -734,6 +734,11 @@ provided that a supply of services shall, in respect of any such contract, be de
 
 (6) For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
+(6AA) For the purposes of this Act, a levy that is paid under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) is treated as if it were consideration for a supply of services in furtherance of a taxable activity carried on by—
+
+- (a) the New Zealand Transport Agency, if the levy is paid under section 228 of that Act; or
+- (b) the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011, if the levy is recovered under section 230 of that Act.
+
 (6A) For the purposes of this Act, any registration fee paid pursuant to [section 243(1)(b)(i)](../1998/110-land-transport-act-1998.md#DLM3705369) of the Land Transport Act 1998 and any licence fees paid pursuant to [section 244(2)](../1998/110-land-transport-act-1998.md#DLM3701424) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6AB) For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
@@ -905,6 +910,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 86(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 5(6AA): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 5(6A): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by [section 155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -1831,7 +1837,8 @@ by reference to the value of the goods as determined under subsection (2).
 
 - (a) the amount of the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (whether or not duty is payable under that Act); and
 - (b) the amounts of duty (if any) and tax (if any) payable on those goods under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), but not including any tax levied or charged under this Act; and
-- (c) the amount paid or payable to transport the goods to New Zealand and to insure the goods for such transport, if not already included under paragraph (a).
+- (c) the amount paid or payable to transport the goods to New Zealand and to insure the goods for such transport, if not already included under paragraph (a); and
+- (d) the amount of levy paid or payable on goods under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583).
 
 (3) Subject to this section, tax levied under subsection (1) shall be collected and paid in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
@@ -1871,6 +1878,8 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 12: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 12(1): amended, on 20 May 2010 (applying to the importation of goods on or after 1 October 2010), by [section 47(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981087) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 12(1A): inserted, on 27 September 2001, by [section 3](#DLM81823) of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
+- Section 12(2)(c): amended, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 12(2)(d): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 12(4)(a): amended, on 10 October 2000 (applying on and after 1 October 1996), by [section 91(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(4)(c): amended, on 1 October 1996, by [section 53(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 12(4)(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -6551,7 +6560,7 @@ This Part amends the Goods and Services Tax Act 1985.
 
 ### 1 General
 
-This is a reprint of the Goods and Services Tax Act 1985. The reprint incorporates all the amendments to the Act as at 2 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Goods and Services Tax Act 1985. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6591,6 +6600,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 4](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986011)
 
