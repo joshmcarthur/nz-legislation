@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2012-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2012
+**Version as at:** 1 January 2013
 
 **Assent:** 29 August 2011
 
@@ -516,6 +516,32 @@ A student loan establishment fee of $60 (or any other amount prescribed by regul
 - (c) the method by which that notification must be supplied.
 
 (4) Subsection (3)(b) and (c) apply despite [section 211](#DLM3180429).
+
+<a id="DLM4967000"></a>
+
+#### 16A Loan manager must notify Commissioner of any details held about borrower’s contact person
+
+(1) In any case where a borrower has advised the loan manager of the details of the borrower's contact person, the loan manager must notify the Commissioner of the following details, to the extent that they are available:
+
+- (a) the name of the individual:
+- (b) a postal address for the individual:
+- (c) a telephone number for the individual:
+- (d) an electronic address for the individual:
+- (e) any further information specified in regulations.
+
+(2) The Commissioner and the loan manager may, for the purpose of this section, determine by written agreement between them—
+
+- (a) the frequency with which that notification must be supplied; and
+- (b) the form in which that notification must be supplied; and
+- (c) the method by which that notification must be supplied.
+
+(3) Subsection (2)(b) and (c) apply despite [section 211](#DLM3180429).
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 1 January 2013, by [section 7](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989027) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
 
 <a id="DLM3885522"></a>
 
@@ -5817,62 +5843,11 @@ Paragraph (c)(vii) of the definition of **personal income** in [regulation 2(1)]
 
 Paragraph (c)(v) of the definition of **spousal or partner's income** in [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355): omit “within the meaning of section 2 of the Student Loan Scheme Act 1992” and substitute “as defined in section 4(1) of the Student Loan Scheme Act 2011”.
 
-**Student Loan Scheme Amendment Act 2012**
-
-2012-04-11
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003).
-
-#### 2 Commencement
-
-(1) Sections 7 and 59(2) come into force on 1 January 2013.
-
-(2) Section 55 is deemed to have come into force on 1 January 2012.
-
-(3) Section 57 comes into force on 1 April 2013 except that if a clause in Schedule 7 is, under section 2(5) of the principal Act, brought into force on a later date, any provision in section 57 that relates to that clause comes into force on that later date.
-
-(4) The rest of the Act is deemed to have come into force on 1 April 2012.
-
-## Part 1 Amendments to principal Act
-
-#### 3 Principal Act amended
-
-This Act amends the Student Loan Scheme Act 2011.
-
-#### 4 Purposes of Act
-
-The purposes of this Act are—
-
-- (a) to assess the repayment obligations of borrowers by—
-  - (i) disregarding any business or investment losses; and
-  - (ii) treating salaries and wages separately from investment and business income:
-- (b) to provide for repayment holidays to be granted by the Commissioner and to limit their term to 365 days:
-- (c) to require borrowers who apply for repayment holidays to have contact persons who may be requested to assist the Commissioner in locating borrowers:
-- (d) to make miscellaneous amendments to the principal Act.
-
-## Part 2 Transitional provision
-
-#### 59 Transitional provision
-
-(1) Until the close of 31 December 2012, the definition of **contact person** in section 193A(6) of the principal Act must be read without reference to paragraph (a) of that definition.
-
-(2) This section is repealed on 1 January 2013.
-
-2013-01-01
-
-[Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003)
-
-Section 59(2) (This section is repealed).
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 12 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
