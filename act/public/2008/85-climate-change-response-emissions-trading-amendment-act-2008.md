@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Climate Change Response (Emissions Trading) Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/85/en/2011-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/85-climate-change-response-emissions-trading-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/85/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2011
+**Version as at:** 1 January 2013
 
 **Assent:** 25 September 2008
 
@@ -35,11 +35,17 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 #### 2 Commencement
 
-(1) Sections 165 and 182 of the Climate Change Response Act 2002 (as inserted by [section 50](#DLM1131123) of this Act) come into force on a date to be appointed by the Governor-General by Order in Council on the recommendation of the Minister responsible for the administration of the Climate Change Response Act 2002 made in accordance with [section 53](#DLM1370225) of this Act.
+(1) *\[Repealed\]*
 
 (2) [Sections 77 to 80](#DLM1585523) of this Act come into force on 1 January 2009.
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): repealed, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
 
 <a id="DLM1130938"></a>
 
@@ -4322,10 +4328,13 @@ The Schedules 3 and 4 set out in the [Schedule](#DLM1131460) of this Act are add
 
 #### 53 Process to apply before offsetting provisions may be commenced
 
-The Minister responsible for the administration of this Act must—
+<details><summary>Amendment history</summary>
 
-- (a) recommend the making of the Order in Council under [section 2(1)](#DLM1582101) if satisfied that an international agreement to which New Zealand is a party has the effect of permitting any liability of New Zealand in relation to the deforestation of pre-1990 forest land in a period after 31 December 2012 to be offset by the planting of new forest land; and
-- (b) before making such a recommendation, publicly notify his or her intention to do so by publishing in the *Gazette* a notice stating that the Minister is proposing to recommend that the Order in Council be made, when the Minister proposes that the Order in Council will come into force, and that the effect of the Order in Council will be to allow offsetting in relation to the deforestation of pre-1990 forest land.
+- Section 53: repealed, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
+
+*\[Repealed\]*
 
 ### Consequential amendments
 
@@ -5282,7 +5291,7 @@ In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the 
 
 ### 1 General
 
-This is a reprint of the Climate Change Response (Emissions Trading) Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 5 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change Response (Emissions Trading) Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5322,5 +5331,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 Climate Change Response Amendment Act 2011 (2011 No 15): [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946)
