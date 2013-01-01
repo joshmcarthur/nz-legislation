@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2012-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2012
+**Version as at:** 1 January 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -151,7 +151,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) does not include any amount received by way of family tax credit under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300); and
 - (e) does not include income from work that is a pre-requisite to a course
 
-**programme** has the meaning set out in regulation 2A
+**programme** has the meaning set out in [regulation 2A](#DLM4733403)
 
 **recognised course of study**—
 
@@ -487,7 +487,7 @@ SR 1991/295 r 16
   - (i) has obtained, in the University Bursaries Examination, 3 “C” grade passes or better; or
   - (ii) has obtained, at level 3 of the National Certificate of Educational Achievement, 42 credits or more.
 
-(2) This regulation is subject to [regulations 4 to 6](#DLM259991), [12 to 16](#DLM260337), [20 to 22](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
+(2) This regulation is subject to [regulations 4 to 6](#DLM259991), [12 to 16](#DLM260337), [20](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
 
 SR 1991/295 rr 2(1), 22(1)
 
@@ -497,6 +497,7 @@ SR 1991/295 rr 2(1), 22(1)
 - Regulation 7(1)(b): substituted, on 7 October 2004, by [regulation 4(1)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286431) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 7(1A): inserted, on 16 October 2003, by [regulation 3](../2003/251-student-allowances-amendment-regulations-no-2-2003.md#DLM211973) of the Student Allowances Amendment Regulations (No 2) 2003 (SR 2003/251).
 - Regulation 7(1A)(b)(ii): amended, on 7 October 2004, by [regulation 4(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286431) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 7(2): amended, on 1 January 2013, by [regulation 13(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633931) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 7(2): amended, on 1 September 2005, by [regulation 6](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347850) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 
 </details>
@@ -517,7 +518,7 @@ SR 1991/295 rr 2(1), 22(1)
 
 (3) Despite subclause (1), no student is eligible for an independent circumstances grant if the student receives a basic grant.
 
-(4) This regulation is subject to [regulations 12 to 16](#DLM260337), [20 to 22](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
+(4) This regulation is subject to [regulations 12 to 16](#DLM260337), [20](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
 
 SR 1991/295 r 20
 
@@ -527,6 +528,7 @@ SR 1991/295 r 20
 - Regulation 8(1)(a)(ii): amended, on 1 January 2009, by [regulation 7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 8(2): revoked, on 7 October 2004, by [regulation 5(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286432) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 8(3): amended, on 7 October 2004, by [regulation 5(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286432) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 8(4): amended, on 1 January 2013, by [regulation 13(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633931) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 8(4): amended, on 1 September 2005, by [regulation 7](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347851) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 
 </details>
@@ -566,7 +568,7 @@ SR 1991/295 r 20
 
 (4A) For the purposes of paragraph (b) of the definition of parental home in subclause (4), the **area of the home occupied by the student**  is the part of the premises comprising the home that the student occupies with his or her spouse (if any) and supported children (if any).
 
-(5) This regulation is subject to [regulations 4 to 6](#DLM259991), [12 to 16](#DLM260337), [20 to 22](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
+(5) This regulation is subject to [regulations 4 to 6](#DLM259991), [12 to 16](#DLM260337), [20](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
 
 SR 1991/295 rr 34, 36
 
@@ -581,6 +583,7 @@ SR 1991/295 rr 34, 36
 - Regulation 9(3): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 9(4): replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 7](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633921) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 9(4A): inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 7](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633921) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 9(5): amended, on 1 January 2013, by [regulation 13(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633931) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 9(5): amended, on 1 September 2005, by [regulation 8(2)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347852) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 
 </details>
@@ -630,15 +633,17 @@ SR 1991/295 rr 34, 36
 
 (1A) Subclause (1)(a)(iv) is subject to [regulation 47A(a)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
 
-(2) An allowance continued by [regulation 3(a) to (e)](#DLM259987) may be paid to every student enrolled, or intending to enrol, in a course that is less than a full-time course, who would otherwise be eligible for such allowance, if—
+(2) An allowance continued by [regulation 3(a) to (c)](#DLM259987) may be paid to every student enrolled, or intending to enrol, in a recognised course of study that is less than a full-time course, who would otherwise be eligible for such an allowance, if either of the following paragraphs applies:
 
 - (a) the chief executive has, on the advice of a tertiary provider or the principal of the appropriate secondary school, approved a course of study that is less than a full-time course for that student for that year—
   - (i) because of that student's illness; or
   - (ii) for any cause that is, in the opinion of the chief executive, a sufficient cause that is outside that student's control; or
-  - (iii) where the chief executive considers such a course to be in that student's best interests; or
+  - (iii) where the chief executive considers such a course to be in that student's academic best interests:
 - (b) in the opinion of the chief executive, the student—
-  - (i) will complete that course; and
+  - (i) will, on completing that course, complete a recognised programme; and
   - (ii) is taking a course, or combination of courses, that constitutes more than half of a full-time course.
+
+(2A) For the purposes of subclause (2)(a)(iii), **academic best interests**, in relation to a student, means that the student would be likely to fail, for academic reasons, if he or she undertook a full-time course but would be likely to pass more than half of the course if he or she studied part-time.
 
 (3) No student may be awarded an allowance continued by [regulation 3(a) to (e)](#DLM259987) who—
 
@@ -657,6 +662,8 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 12(1A): inserted, on 1 October 2010, by [regulation 4(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1A): amended, immediately after 2 am on 29 November 2010, by [regulation 5(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(2): replaced, on 1 January 2013, by [regulation 8](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633926) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 12(2A): inserted, on 1 January 2013, by [regulation 8](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633926) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 
@@ -791,7 +798,7 @@ SR 1991/295 r 24
 
 #### 20 Maximum periods of allowances
 
-(1) No student is entitled (except in the circumstances described in this regulation and in [regulations 21](#DLM260358), [22](#DLM260359), and [30(3)](#DLM260378)) to receive for more than the following period allowances continued by [regulation 3](#DLM259987):
+(1) No student is entitled (except in the circumstances described in this regulation and in [regulation 30(3)](#DLM260378)) to receive for more than the following period allowances continued by [regulation 3](#DLM259987):
 
 - (a) 92 weeks, if the allowances are for any recognised course or courses of study leading to the completion of any recognised programme or programmes that are a full-time course or courses of secondary instruction:
 - (b) 200 weeks, if the allowances are for any other recognised course or courses of study.
@@ -824,6 +831,7 @@ SR 1991/295 r 24
 <details><summary>Amendment history</summary>
 
 - Regulation 20: substituted, on 1 October 2010, by [regulation 8](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184411) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 20(1): amended, on 1 January 2013, by [regulation 13(2)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633931) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 20(7A): inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 9](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633927) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 
 </details>
@@ -832,53 +840,25 @@ SR 1991/295 r 24
 
 #### 21 Payment of certain allowances for long programme of study (other than secondary instruction)
 
-(1) Where, in the opinion of the Minister of Education, the minimum period for the completion of a recognised programme (other than a full-time course of secondary instruction) is greater than 200 weeks, the Minister may approve the payment of an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of that programme for a specified period (expressed in weeks) that is, in the Minister's opinion, that minimum period.
-
-(2) Despite subclause (1), a student may not be paid an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a programme to which subclause (1) applies, on more than 1 occasion.
-
-(3) Subclauses (1) and (2) are subject to [regulation 47A(d)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
-
-SR 1991/295 r 11
-
 <details><summary>Amendment history</summary>
 
-- Regulation 21 heading: amended, on 1 October 2010, by [regulation 9(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 21(1): amended, on 1 October 2010, by [regulation 9(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 21(3): added, on 1 October 2010, by [regulation 9(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 21: revoked, on 1 January 2013, by [regulation 10](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633928) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM260359"></a>
 
 #### 22 Payment of certain allowances for further programmes of study permitted for retraining for employment, etc
 
-(1) The chief executive may approve the payment to a student of an allowance continued by [regulation 3(a) to (c)](#DLM259987) with the effect that the student may receive an allowance of that kind (as an exception to the maximum period of eligibility under [regulation 20(1)](#DLM260357)) for more than 200 weeks if—
-
-- (a) the student has received an allowance of that kind—
-  - (i) in respect of 1 or more recognised programmes (other than 1 or more full-time courses of secondary instruction); and
-  - (ii) for less than or equal to 200 weeks, or (for example, because of an earlier grant of eligibility or approval under [regulation 20(6)](#DLM260357) or [21](#DLM260358), or this subclause) for more than 200 weeks; and
-- (b) the payment is—
-  - (i) in respect of a further recognised programme (other than a full-time course of secondary instruction, or a long programme of study approved by the Minister of Education under [regulation 21](#DLM260358)); and
-  - (ii) for a specified period (expressed in weeks) that is, in the chief executive's opinion, the minimum period necessary to complete that programme.
-
-(2) Despite subclause (1), a student may not be paid an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a programme to which subclause (1)(b)(i) applies unless—
-
-- (a) the chief executive of the Ministry of Education is satisfied that it is in the national interest for the student to undertake the programme for the purposes of retraining for employment; or
-- (b) the chief executive of the Ministry of Education permits payment in any particular case or class of case.
-
-(3) Subclauses (1) and (2) are subject to [regulation 47A(e)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 22 heading: amended, on 3 July 2009, by [regulation 4(1)](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170911) of the Student Allowances Amendment Regulations (No 2) 2009 (SR 2009/191).
-- Regulation 22(1): substituted, on 3 July 2009, by [regulation 4(2)](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170911) of the Student Allowances Amendment Regulations (No 2) 2009 (SR 2009/191).
-- Regulation 22(1)(a)(i): amended, on 1 October 2010, by [regulation 10(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 22(1)(a)(ii): amended, on 1 October 2010, by [regulation 10(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 22(1)(b)(i): amended, on 1 October 2010, by [regulation 10(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 22(2): amended, on 3 July 2009, by [regulation 4(3)](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170911) of the Student Allowances Amendment Regulations (No 2) 2009 (SR 2009/191).
-- Regulation 22(3): added, on 1 October 2010, by [regulation 10(4)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 22: revoked, on 1 January 2013, by [regulation 10](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633928) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM260360"></a>
 
@@ -1796,6 +1776,18 @@ These regulations are the [Student Allowances Amendment Regulations (No 2) 2012]
 
 (3) This regulation is revoked on 1 January 2015.
 
+<a id="DLM4967319"></a>
+
+#### 13 Amendments consequential on revocation of regulations 21 and 22 and saving for approvals given under those regulations
+
+(1) *Amendment(s) incorporated in the regulations*.
+
+(2) *Amendment(s) incorporated in the regulations*.
+
+(3) Any approval given under regulation 21 or 22 (as in force immediately before their revocation by regulation 10 of these regulations) continues in effect according to its tenor.
+
+(4) Subclause (3) does not limit the Interpretation Act 1999.
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 9 August 2012.
@@ -1804,7 +1796,7 @@ Date of notification in *Gazette*: 9 August 2012.
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 6 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
