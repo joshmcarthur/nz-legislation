@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 January 2013
 
 **Assent:** 8 December 1998
 
@@ -1813,7 +1813,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 <details><summary>Amendment history</summary>
 
-- Section 25: amended, on 1 August 2011, by [section 12(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 25(1): amended, on 1 August 2011, by [section 12(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 25(2): added, on 1 August 2011, by [section 12(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 25(3): added, on 1 August 2011, by [section 12(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231172) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -10310,6 +10310,8 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - (c) a local authority, if an infringement notice is issued by an employee of the local authority or by a person acting on behalf of the local authority:
 - (d) the Registrar
 
+**motor vehicle (synthetic greenhouse gas) levy** means the levy payable under section 227(1)(a) of the Climate Change Response Act 2002
+
 **ordinary plate** means a registration plate that must be displayed on a motor vehicle unless a personalised plate or a trade plate is issued for display on the motor vehicle
 
 **personal information** means the name and address (and, in the case of an individual, the date of birth and driver licence number) and any other information about a person registered or previously registered in respect of a motor vehicle
@@ -10355,6 +10357,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - Section 233: added, on 29 June 2009, by [section 32(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 233(1) **accident insurance levy**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 233(1) **moped**: repealed, on 10 May 2011, by [section 96(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 233(1) **motor vehicle (synthetic greenhouse gas) levy**: inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) **motorcycle**: repealed, on 10 May 2011, by [section 96(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -10621,6 +10624,8 @@ The purposes of the register are to facilitate—
   - (i) the prescribed fee; and
   - (ii) an application for a licence for the motor vehicle.
 
+(1A) An application for registration of a motor vehicle must also be accompanied by the amount of the motor vehicle (synthetic greenhouse gas) levy for the motor vehicle if required under section 227(1)(a) of the Climate Change Response Act 2002.
+
 (2) The only persons who may be registered in respect of motor vehicles are—
 
 - (a) a natural person of or over 15 years of age; or
@@ -10641,6 +10646,7 @@ The purposes of the register are to facilitate—
 <details><summary>Amendment history</summary>
 
 - Section 243: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 243(1A): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -11909,7 +11915,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11949,6 +11955,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 268](../2012/24-search-and-surveillance-act-2012.md#DLM2137013)
 
