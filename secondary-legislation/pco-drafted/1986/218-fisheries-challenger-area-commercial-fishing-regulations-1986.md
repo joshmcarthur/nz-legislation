@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2011
+**Version as at:** 3 January 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -413,6 +413,40 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific coordinates are provided.
 
+(3) However, subclause (1) does not apply to a commercial fisher if the commercial fisher uses a set net only to take butterfish from any of the waters described in subclause (4).
+
+(4) The waters are—
+
+- (a) Cape Jackson to Little Waikawa Bay (Kaikanohi): all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark at Cape Jackson (at 40°59.70′S and 174°18.80′E); then
+  - (ii) proceeds due north to a point offshore (at 40°59.50′S and 174°18.80’E); then
+  - (iii) proceeds in a generally southerly direction along a line every point of which is approximately 200 metres from the mean high-water mark to a point offshore (at 41°04.14′S and 174°16.47′E); then
+  - (iv) proceeds due west to a point on the mean high-water mark at Kaikanohi (on the northern head of Little Waikawa Bay) (at 41°04.14′S and 174°16.29′E); then
+  - (v) proceeds in a generally northerly direction along the mean high-water mark of the South Island to the commencement point:
+- (b) Cooper Point to Deep Bay: all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark of Arapawa Island at the northernmost point of Cooper Point (at 41°07.07′S and 174°18.95′E); then
+  - (ii) proceeds due north to a point offshore (at 41°06.95′S and 174°18.95′E); then
+  - (iii) proceeds in a generally north-easterly then south-westerly direction along a line every point of which is approximately 200 metres from the mean high-water mark of Arapawa Island to a point offshore (at 41°13.75′S and 174°15.67′E); then
+  - (iv) proceeds due west to a point on the mean high-water mark at the easternmost point of the southern head of Deep Bay (at 41°13.75′S and 174°15.51′E); then
+  - (v) proceeds in a generally north-easterly then south-westerly direction along the mean high-water mark of Arapawa Island to the commencement point:
+- (c) Oyster Bay to Rarangi: all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark at the northernmost point of Tio Point (on the western side of Oyster Bay) (at 41°14.68′S and 174°14.78′E); then
+  - (ii) proceeds due north to a point offshore (at 41°14.55′S and 174°14.78′E); then
+  - (iii) proceeds in a generally north-easterly then southerly direction along a line every point of which is approximately 200 metres from the mean high-water mark of the South Island to a point offshore (at 41°23.49′S and 174°03.25′E); then
+  - (iv) proceeds due west to a point on the mean high-water mark at the northern end of Rarangi Beach (at 41°23.49′S and 174°03.07′E); then
+  - (v) proceeds in a generally northerly then south-westerly direction along the mean high-water mark of the South Island to the commencement point:
+- (d) Cape Campbell to Needles Point: all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark at the northernmost point of Cape Campbell (at 41°43.55′S and 174°16.57′E); then
+  - (ii) proceeds due north to a point offshore (at 41°43.43′S and 174°16.57′E); then
+  - (iii) proceeds in a south-westerly direction along a line every point of which is approximately 200 metres from the mean high-water mark of the South Island to a point offshore (at 41°52.37′S and 174°09.98′E); then
+  - (iv) proceeds due west to a point on the mean high-water mark at the easternmost point of Needles Point (at 41°52.37′S and 174°09.82′E); then
+  - (v) proceeds in a north-easterly direction along the mean high-water mark of the South Island to the commencement point:
+- (e) Brothers Islands: the waters lying inside a line every point of which is 200 metres from the mean high-water mark of all of the islands, islets, and rocks of the Brothers Islands group:
+- (f) White Rocks: the waters lying inside a line every point of which is 200 metres from the mean high-water mark of White Rocks:
+- (g) Motuara Island: the waters lying inside a line every point of which is 200 metres from the mean high-water mark of Motuara Island:
+- (h) Motungarara Island: the waters lying inside a line every point of which is 200 metres from the mean high-water mark of Motungarara Island:
+- (i) The Twins: the waters lying inside a line every point of which is 200 metres from the mean high-water mark of The Twins.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2BC: inserted, on 1 October 2008, by [regulation 6](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563514) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -421,6 +455,8 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - Regulation 2BC(1)(e): substituted, on 20 November 2008, by [regulation 4(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BC(2): amended, on 1 June 2009, by [regulation 4(a)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939307) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
 - Regulation 2BC(2): amended, on 1 June 2009, by [regulation 4(b)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939307) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
+- Regulation 2BC(3): inserted, on 3 January 2013, by [regulation 4](../2012/351-fisheries-challenger-area-commercial-fishing-amendment-regulations-2012.md#DLM4362614) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/351).
+- Regulation 2BC(4): inserted, on 3 January 2013, by [regulation 4](../2012/351-fisheries-challenger-area-commercial-fishing-amendment-regulations-2012.md#DLM4362614) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2012 (SR 2012/351).
 
 </details>
 
@@ -1232,7 +1268,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1272,6 +1308,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2012](../2012/351-fisheries-challenger-area-commercial-fishing-amendment-regulations-2012.md#DLM4362601) (SR 2012/351)
 
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
