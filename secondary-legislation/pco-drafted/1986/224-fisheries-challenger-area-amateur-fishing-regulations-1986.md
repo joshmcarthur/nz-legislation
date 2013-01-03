@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2012-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2012
+**Version as at:** 3 January 2013
 
 Paul Reeves, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -454,25 +454,30 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 #### 4AB Set net fishing prohibited in certain area from Clarence Point to Cape Jackson
 
-(1) A person must not use a set net for fishing in the waters lying within an area bounded by a line that—
+(1) A person must not use a set net for fishing in the waters from Clarence Point to Cape Jackson.
 
-- (a) commences at the mean high-water mark at Clarence Point (at 42°10.00′S and173°56.00′E); and
-- (b) then proceeds due east 4 nautical miles to a point on the Challenger fisheries management area boundary (at 42°10.00′S and 174°01.74′E); and
-- (c) then proceeds in a line 4 nautical miles from the mean high-water mark to a point on the Challenger fisheries management area boundary (at 41°11.37′S and 174°27.76′E); and
-- (d) then proceeds in a straight line to a point on the Challenger fisheries management area boundary (at 41°01.85′S and 174°25.67′E); and
-- (e) then proceeds 4 nautical miles from the mean high-water mark to a point 4 nautical miles due north of Cape Jackson light (at 40°55.62′S and 174°18.80′E); and
-- (f) then proceeds due south to Cape Jackson light (at 40°59.70′S and 174°18.80′E); and
-- (g) then proceeds in a southerly direction along the mean high-water mark to the west bank of the Wairau River (at 41°30.02′S and 174°03.65′E); and
-- (h) then proceeds in a straight line to the east bank of the Wairau River (at 41°30.05′S and 174°03.72′E); and
-- (i) then proceeds south along the line of the mean high-water mark to Clarence Point (at 42°10.00′S and 173°56.00′E).
+(1A) For the purposes of subclause (1), the **waters from Clarence Point to Cape Jackson**—
 
-(2) For the purposes of the area defined in subclause (1), a straight line joining the high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
+- (a) are the waters lying within an area bounded by a line that—
+  - (i) commences at the mean high-water mark at Clarence Point (at 42°10.00′S and 173°56.00′E); and
+  - (ii) then proceeds due east 4 nautical miles to a point on the Challenger fisheries management area boundary (at 42°10.00′S and 174°01.74′E); and
+  - (iii) then proceeds in a line 4 nautical miles from the mean high-water mark to a point on the Challenger fisheries management area boundary (at 41°11.37′S and 174°27.76′E); and
+  - (iv) then proceeds in a straight line to a point on the Challenger fisheries management area boundary (at 41°01.85′S and 174°25.67′E); and
+  - (v) then proceeds 4 nautical miles from the mean high-water mark to a point 4 nautical miles due north of Cape Jackson lighthouse (at 40°55.62′S and 174°18.80′E); and
+  - (vi) then proceeds due south to Cape Jackson lighthouse (at 40°59.70′S and 174°18.80′E); and
+  - (vii) then proceeds in a southerly direction along the mean high-water mark to the west bank of the Wairau River (at 41°30.02′S and 174°03.65′E); and
+  - (viii) then proceeds in a straight line to the east bank of the Wairau River (at 41°30.05′S and 174°03.72′E); and
+  - (ix) then proceeds south along the line of the mean high-water mark to Clarence Point (at 42°10.00′S and 173°56.00′E); but
+- (b) do not include the waters described in [regulations 4AC](#DLM1657433) and [4AAC](#DLM4972012).
+
+(2) For the purposes of the area defined in subclause (1A), a straight line joining the high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4AB: inserted, on 1 October 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
-- Regulation 4AB(1)(b): substituted, on 20 November 2008, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
-- Regulation 4AB(1)(e): substituted, on 20 November 2008, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
+- Regulation 4AB(1): replaced, on 3 January 2013, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
+- Regulation 4AB(1A): inserted, on 3 January 2013, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
+- Regulation 4AB(2): amended, on 3 January 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
 - Regulation 4AB(2): amended, on 1 June 2009, by [regulation 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/99-fisheries-challenger-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/99).
 - Regulation 4AB(2): amended, on 1 June 2009, by [regulation 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/99-fisheries-challenger-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/99).
 
@@ -480,9 +485,12 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 <a id="DLM1657433"></a>
 
-#### 4AC Exemption from prohibition in regulation 4AB
+#### 4AC Set net fishing in inner Queen Charlotte Sound
 
-(1) Despite [regulation 4AB](#DLM1657432), a person may, during the period commencing on 1 April in each year and ending on 30 September in that year (both days inclusive), use a flatfish set net in the waters described in subclause (2).
+(1) A person must not use a set net for fishing in the waters described in subclause (2) unless the set net is—
+
+- (a) a flatfish set net; and
+- (b) used during the period beginning on 1 April in each year and ending on the close of 30 September in that year.
 
 (2) The waters referred to in subclause (1) are the waters enclosed by the following co-ordinates, which are points in the inner Queen Charlotte Sound joined by a straight line extending landward (inside the Sound):
 
@@ -500,8 +508,59 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 <details><summary>Amendment history</summary>
 
 - Regulation 4AC: inserted, on 1 October 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
+- Regulation 4AC heading: replaced, on 3 January 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
+- Regulation 4AC(1): replaced, on 3 January 2013, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
 - Regulation 4AC(1): amended, on 20 November 2008, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
 - Regulation 4AC(2): amended, on 20 November 2008, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
+
+</details>
+
+<a id="DLM4972012"></a>
+
+#### 4AAC Limited prohibition on set netting in certain waters within area from Needles Point to Cape Jackson
+
+(1) A person must not use a set net in the waters described in subclause (2) unless—
+
+- (a) the set net is used in the period—
+  - (i) beginning on 3 January 2013 and ending on the close of 30 April 2013:
+  - (ii) beginning on 1 January and ending on the close of 30 April in relation to any other year; and
+- (b) the person using the set net remains, at all times, in the immediate vicinity of the set net while it is being used.
+
+(2) The waters referred to in subclause (1) are—
+
+- (a) Cape Jackson to Little Waikawa Bay (Kaikanohi): all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark at Cape Jackson (at 40°59.70′S and 174°18.80′E); and
+  - (ii) then proceeds due north to a point offshore (at 40°59.50′S and 174°18.80′E); and
+  - (iii) then proceeds in a generally southerly direction along a line every point of which is approximately 200 m from the mean high-water mark to a point offshore (at 41°04.14′S and 174°16.47′E); and
+  - (iv) then proceeds due west to a point on the mean high-water mark at Kaikanohi (on the northern head of Little Waikawa Bay) (at 41°04.14′S and 174°16.29′E); and
+  - (v) then proceeds in a generally northerly direction along the mean high-water mark of the South Island to the point of commencement:
+- (b) Cooper Point to Deep Bay: all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark of Arapawa Island at the northernmost point of Cooper Point (at 41°07.07′S and 174°18.95′E); and
+  - (ii) then proceeds due north to a point offshore (at 41°06.95′S and 174°18.95′E); and
+  - (iii) then proceeds in a generally north-easterly then south-westerly direction along a line every point of which is approximately 200 m from the mean high-water mark of Arapawa Island to a point offshore (at 41°13.75′S and 174°15.67′E); and
+  - (iv) then proceeds due west to a point on the mean high-water mark at the easternmost point of the southern head of Deep Bay (at 41°13.75′S and 174°15.51′E); and
+  - (v) then proceeds in a generally north-easterly then south-westerly direction along the mean high-water mark of Arapawa Island to the point of commencement:
+- (c) Oyster Bay to Rarangi: all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark at the northernmost point of Tio Point (on the western side of Oyster Bay) (at 41°14.68′S and 174°14.78′E); and
+  - (ii) then proceeds due north to a point offshore (at 41°14.55′S and 174°14.78′E); and
+  - (iii) then proceeds in a generally north-easterly then southerly direction along a line every point of which is approximately 200 m from the mean high-water mark of the South Island to a point offshore (at 41°23.49′S and 174°03.25′E); and
+  - (iv) then proceeds due west to a point on the mean high-water mark at the northern end of Rarangi Beach (at 41°23.49′S and 174°03.07′E); and
+  - (v) then proceeds in a generally northerly then south-westerly direction along the mean high-water mark of the South Island to the point of commencement:
+- (d) Cape Campbell to Needles Point: all that area of New Zealand fisheries waters enclosed by a line that—
+  - (i) commences at a point on the mean high-water mark at the northernmost point of Cape Campbell (at 41°43.55′S and 174°16.57′E); and
+  - (ii) then proceeds due north to a point offshore (at 41°43.43′S and 174°16.57′E); and
+  - (iii) then proceeds in a south-westerly direction along a line every point of which is approximately 200 m from the mean high-water mark of the South Island to a point offshore (at 41°52.37′S and 174°09.98′E); and
+  - (iv) then proceeds due west to a point on the mean high-water mark at the easternmost point of Needles Point (at 41°52.37′S and 174°09.82′E); and
+  - (v) then proceeds in a north-easterly direction along the mean high-water mark of the South Island to the point of commencement:
+- (e) Brothers Islands: the waters lying inside a line every point of which is 200 m from the mean high-water mark of all of the islands, islets, and rocks of the Brothers Islands group:
+- (f) White Rocks: the waters lying inside a line every point of which is 200 m from the mean high-water mark of White Rocks:
+- (g) Motuara Island: the waters lying inside a line every point of which is 200 m from the mean high-water mark of Motuara Island:
+- (h) Motungarara Island: the waters lying inside a line every point of which is 200 m from the mean high-water mark of Motungarara Island:
+- (i) The Twins: the waters lying inside a line every point of which is 200 m from the mean high-water mark of The Twins.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAC: inserted, on 3 January 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
 
 </details>
 
@@ -622,7 +681,7 @@ Notwithstanding anything in [regulation 19(1)](https://github.com/joshmcarthur/n
 
 #### 5 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 2B(8)](#DLM115545), [2D](#DLM115561), [3A(1A) and (2)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4B](#DLM115578), and [4E](#DLM115586).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 2B(8)](#DLM115545), [2D](#DLM115561), [3A(1A) and (2)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4AC](#DLM1657433), [4AAC](#DLM4972012), [4B](#DLM115578), and [4E](#DLM115586).
 
 (2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 2B(3) and (9)](#DLM115545), [2C](#DLM115558), [2E](#DLM1657423), [2F](#DLM3655530), [3A(1B)](#DLM115565), [4AA](#DLM3663108), [4AB](#DLM1657432), and [4AD](#DLM1657435).
 
@@ -643,6 +702,7 @@ Notwithstanding anything in [regulation 19(1)](https://github.com/joshmcarthur/n
 <details><summary>Amendment history</summary>
 
 - Regulation 5: substituted, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 5(1): amended, on 3 January 2013, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012 (SR 2012/350).
 - Regulation 5(1): amended, on 1 April 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 5(2): amended, on 1 April 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 5(2): amended, on 1 October 2008, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
@@ -671,7 +731,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -683,7 +743,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -711,6 +771,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/350-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2012.md) (SR 2012/350)
 
 [Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/48-fisheries-challenger-area-amateur-fishing-amendment-regulations-2012.md) (SR 2012/48)
 
