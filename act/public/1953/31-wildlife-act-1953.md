@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 3 January 2013
 
 **Assent:** 31 October 1953
 
@@ -230,7 +230,7 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **game hunting guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **human-induced mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **lease**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) **licence**  first definition: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) **licence** first definition: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **licence** second definition: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) **marine species**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **marine wildlife**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -1068,7 +1068,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 - Section 18(1)(f)(vi): amended, on 6 December 1983, by section 4(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 18(1)(g): amended, on 21 October 1959, by section 7(c) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 18(1A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 18(2)  **row boat**: amended, on 21 October 1959, by section 7(d) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 18(2) **row boat**: amended, on 21 October 1959, by section 7(d) of the Wildlife Amendment Act 1959 (1959 No 49).
 
 </details>
 
@@ -3340,6 +3340,8 @@ Silvereye (*Zosterops lateralis*)
 |  |  |  |
 | --- | --- | --- |
 | Chondrichthyes (cartilaginous fishes)— |  |  |
+|  | Carcharhiniformes (ground sharks)— |  |
+|  |  | Oceanic whitetip shark (*Carcharhinus longimanus*) |
 |  | Lamniformes (mackerel sharks)— |  |
 |  |  | Basking shark (*Cetorhinus maximus*) |
 |  |  | Deepwater nurse shark (*Odontaspis ferox*) |
@@ -3356,6 +3358,7 @@ Silvereye (*Zosterops lateralis*)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7A: amended, on 3 January 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2012/356-wildlife-oceanic-whitetip-shark-order-2012.md#DLM4894504) of the Wildlife (Oceanic Whitetip Shark) Order 2012 (SR 2012/356).
 - Schedule 7A: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011) of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
 
 </details>
@@ -3689,7 +3692,7 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 ### 1 General
 
-This is a reprint of the Wildlife Act 1953. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wildlife Act 1953. The reprint incorporates all the amendments to the Act as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3701,7 +3704,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3730,13 +3733,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Wildlife (Oceanic Whitetip Shark) Order 2012](../../../secondary-legislation/pco-drafted/2012/356-wildlife-oceanic-whitetip-shark-order-2012.md#DLM4894509) (SR 2012/356)
+
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 91](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388549)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 309](../2012/24-search-and-surveillance-act-2012.md#DLM2137090)
 
-Wildlife (Canada Goose) Order 2011 (SR 2011/128): [clauses 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506),[4](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697507)
+[Wildlife (Canada Goose) Order 2011](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697500) (SR 2011/128)
 
-Wildlife (Basking Shark) Order 2010 (SR 2010/411): [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011)
+[Wildlife (Basking Shark) Order 2010](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347005) (SR 2010/411)
 
 Wildlife Order 2010 (SR 2010/159): [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913)
 
@@ -3760,13 +3765,13 @@ Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-200
 
 Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
-Wildlife Order (No 2) 1996 (SR 1996/258): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/258-wildlife-order-no-2-1996.md)
+[Wildlife Order (No 2) 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/258-wildlife-order-no-2-1996.md) (SR 1996/258)
 
 [Wildlife Amendment Act (No 2) 1996](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407222) (1996 No 151)
 
 Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
-Wildlife Order 1996 (SR 1996/95): [clause 2](../../../secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md#DLM211055)
+[Wildlife Order 1996](../../../secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md#DLM211050) (SR 1996/95)
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 8
 
@@ -3788,9 +3793,9 @@ State Sector Act 1988 (1988 No 20): [section 88(1)](https://github.com/joshmcart
 
 Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
-Wildlife Order (No 2) 1986 (SR 1986/330): clause 3
+Wildlife Order (No 2) 1986 (SR 1986/330)
 
-Wildlife Order 1986 (SR 1986/7): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md)
+[Wildlife Order 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) (SR 1986/7)
 
 Wildlife Amendment Act 1983 (1983 No 48)
 
@@ -3818,7 +3823,7 @@ Protected Objects Act 1975 (1975 No 41): [section 24(a)](../1975/41-antiquities-
 
 Wildlife Amendment Act 1973 (1973 No 99)
 
-Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210): [clause 3](../../../secondary-legislation/pco-drafted/1973/210-wildlife-cape-barren-goose-order-1973.md#DLM39880)
+[Wildlife (Cape Barren Goose) Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) (SR 1973/210)
 
 Wildlife (Canada Goose) Order 1973 (SR 1973/2): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md)
 
@@ -3830,9 +3835,9 @@ Wildlife Amendment Act 1971 (1971 No 140)
 
 Mining Act 1971 (1971 No 25): section 247(1)
 
-Wildlife Order (No 2) 1970 (SR 1970/208): [clause 3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933)
+[Wildlife Order (No 2) 1970](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32927) (SR 1970/208)
 
-Wildlife Order 1970 (SR 1970/124): [clauses 3–5](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32576)
+[Wildlife Order 1970](../../../secondary-legislation/pco-drafted/1970/124-wildlife-order-1970.md#DLM32570) (SR 1970/124)
 
 Wildlife Amendment Act 1968 (1968 No 120)
 
@@ -3844,7 +3849,7 @@ Animals Protection Act 1960 (1960 No 30): section 21(1)
 
 Wildlife Amendment Act 1959 (1959 No 49)
 
-Wildlife (Canada Goose) Order 1959 (SR 1959/43): clause 2
+Wildlife (Canada Goose) Order 1959 (SR 1959/43)
 
 Wildlife Amendment Act 1956 (1956 No 5)
 
