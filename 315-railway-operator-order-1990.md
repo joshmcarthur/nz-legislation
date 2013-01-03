@@ -10,9 +10,9 @@ gazetted: "1990-10-25"
 
 # Railway Operator Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/315/en/2012-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/315/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2012
+**Version as at:** 3 January 2013
 
 Paul Reeves, Governor-General
 
@@ -47,11 +47,15 @@ Pursuant to [section 2(1)](../../../act/public/1990/105-new-zealand-railways-cor
 Each of the following is declared to be a railway operator for the purposes of the [New Zealand Railways Corporation Restructuring Act 1990](../../../act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630):
 
 - (a) KiwiRail Limited:
-- (b) KiwiRail Holdings Limited.
+- (b) KiwiRail Holdings Limited:
+- (c) Auckland Transport (a body corporate established by [section 38](../../../act/public/2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009):
+- (d) Greater Wellington Rail Limited.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2: replaced, on 31 December 2012, by [clause 4](../2012/348-railway-operator-amendment-order-2012.md#DLM4898608) of the Railway Operator Amendment Order 2012 (SR 2012/348).
+- Clause 2(c): inserted, on 3 January 2013, by [clause 4](../2012/349-railway-operator-amendment-order-no-2-2012.md#DLM4896391) of the Railway Operator Amendment Order (No 2) 2012 (SR 2012/349).
+- Clause 2(d): inserted, on 3 January 2013, by [clause 4](../2012/349-railway-operator-amendment-order-no-2-2012.md#DLM4896391) of the Railway Operator Amendment Order (No 2) 2012 (SR 2012/349).
 
 </details>
 
@@ -65,7 +69,7 @@ Date of notification in *Gazette*: 25 October 1990.
 
 ### 1 General
 
-This is a reprint of the Railway Operator Order 1990. The reprint incorporates all the amendments to the order as at 31 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Railway Operator Order 1990. The reprint incorporates all the amendments to the order as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -105,5 +109,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Railway Operator Amendment Order (No 2) 2012](../2012/349-railway-operator-amendment-order-no-2-2012.md#DLM4896383) (SR 2012/349)
 
 [Railway Operator Amendment Order 2012](../2012/348-railway-operator-amendment-order-2012.md#DLM4898600) (SR 2012/348)
