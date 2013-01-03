@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 3 January 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 297(1)(h)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -3850,9 +3850,11 @@ The areas referred to by name in this table are the quota management areas descr
 | MJA | Spine-tailed devil ray | *Mobula japanica* |
 | GGP | Giant grouper | *Epinephelus lanceolatus* |
 | BSK | Basking shark | *Cetorhinus maximus* |
+| OWS | Oceanic whitetip shark | *Carcharhinus longimanus* |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 2C OWS: inserted, on 3 January 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/354-fisheries-reporting-amendment-regulations-2012.md) of the Fisheries (Reporting) Amendment Regulations 2012 (SR 2012/354).
 - Schedule 3 Part 2C BSK: added, on 16 December 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/406-fisheries-reporting-amendment-regulations-no-2-2010.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2010 (SR 2010/406).
 - Schedule 3 Part 2C ODO: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
 - Schedule 3 Part 2C WSH: added, on 1 October 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/296-fisheries-reporting-amendment-regulations-2010.md) of the Fisheries (Reporting) Amendment Regulations 2010 (SR 2010/296).
@@ -4104,7 +4106,7 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4144,6 +4146,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Reporting) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/354-fisheries-reporting-amendment-regulations-2012.md) (SR 2012/354)
 
 [Fisheries (Reporting) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/406-fisheries-reporting-amendment-regulations-no-2-2010.md) (SR 2010/406)
 
