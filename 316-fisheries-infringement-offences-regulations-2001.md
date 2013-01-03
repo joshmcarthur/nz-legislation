@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2013-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 3 January 2013
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Fisheries.
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -231,21 +231,23 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 | [r 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing blue cod in breach of the size limits for the Marlborough Sounds Area | 500 |
 | [r 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking from or possessing in the Challenger (East) Area undersized blue cod | 250 |
 | [r 2E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Possessing blue cod in the Marlborough Sounds Area or Challenger (East) Area other than in a whole or gutted state | 500 |
-| r 2F | Taking blue cod from, possessing blue cod in, or possessing blue cod taken from, the Marlborough Sounds Area during the closed season | 500 |
+| [r 2F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking blue cod from, possessing blue cod in, or possessing blue cod taken from, the Marlborough Sounds Area during the closed season | 500 |
 | [r 3A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than the daily limit of scallops, but not more than 2 times that limit | 250 |
 | [r 3A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of scallops, but not more than 3 times that limit | 500 |
 | [r 3A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing scallops contrary to the regulations | 250 |
 | [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using or possessing a net with undersized mesh | 250 |
 | [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing a sand flounder that is less than 25 cm in length in the Challenger Fishery Management Area | 250 |
 | [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Finfishing at Double Cove contrary to the regulations | 250 |
-| r 4AA | Taking finfish from within the Maud Island closed area | 500 |
+| [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking finfish from within the Maud Island closed area | 500 |
 | [r 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Set netting contrary to the regulations | 250 |
 | [r 4AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using a set net in the waters described in [r 4AC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), other than a flatfish set net during the period commencing on 1 April in each year and ending on 30 September in that year | 500 |
+| [r 4AAC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using a set net in the waters described in [r 4AAC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) unless the set net is used in the period specified in r 4AAC(1)(a) and the person using the set net remains in the immediate vicinity of the set net while it is being used | 500 |
 | [r 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking finfish from within the Marlborough Sounds Area using a rod and reel line, or a hand line, with more than 2 hooks | 250 |
 | [r 4E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Longlining in Pelorus Sound contrary to the regulations | 250 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 3 January 2013, by [regulation 4](../2012/352-fisheries-infringement-offences-amendment-regulations-2012.md#DLM4901507) of the Fisheries (Infringement Offences) Amendment Regulations 2012 (SR 2012/352).
 - Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 April 2011, by [regulation 4](../2011/24-fisheries-infringement-offences-amendment-regulations-2011.md#DLM3554407) of the Fisheries (Infringement Offences) Amendment Regulations 2011 (SR 2011/24).
 - Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 16 December 2010, by [regulation 4](../2010/404-fisheries-infringement-offences-amendment-regulations-no-2-2010.md#DLM3346407) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2010 (SR 2010/404).
 - Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(1)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
@@ -640,7 +642,7 @@ Date of notification in *Gazette*: 18 October 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Infringement Offences) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Infringement Offences) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -652,7 +654,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -680,6 +682,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Infringement Offences) Amendment Regulations 2012](../2012/352-fisheries-infringement-offences-amendment-regulations-2012.md#DLM4901500) (SR 2012/352)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2011](../2011/24-fisheries-infringement-offences-amendment-regulations-2011.md#DLM3554400) (SR 2011/24)
 
