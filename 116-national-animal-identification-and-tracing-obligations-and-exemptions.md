@@ -10,7 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2012-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2013-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 January 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [section 69](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430563) of the National Animal Identification and Tracing Act 2012, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -124,9 +132,20 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
 - (d) type of NAIT location; and
 - (e) location information.
 
+(5A) The organiser of an event (such as an agricultural show or rodeo) involving any NAIT animals who is required to notify the NAIT organisation of the event and register its location (if it is not currently registered) under [section 29(3)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340) must, at least 72 hours before the event, notify the NAIT organisation of the date of the event and the address of the location of the event and register the location of the event with the NAIT organisation.
+
+(5B) The owner of a place where NAIT animals will be temporarily held during transport or droving between 2 NAIT locations who is required to register the place (if it is not currently registered) under [section 29(4)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340) must, at least 24 hours before temporarily holding animals at the place, register the place as a transit stop NAIT location with the NAIT organisation.
+
 (6) When the NAIT organisation has received the information it requires under this regulation from a PICA or PICA delegate, it must assign a number to the PICA and provide the number to the PICA.
 
 (7) When the NAIT organisation has received the information it requires under subclause (5) from an event organiser registering a NAIT location under [section 29(3)(b)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340), it must assign a number to the event location and provide the number to the event organiser.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(5A): inserted, on 10 January 2013, by [regulation 4](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923808) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 5(5B): inserted, on 10 January 2013, by [regulation 4](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923808) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
 
 <a id="DLM4479837"></a>
 
@@ -259,18 +278,26 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
   - (i) the animal's carcass was sent to an animal rendering facility:
   - (ii) the animal's carcass was disposed of at the PICA's NAIT location; and
 - (c) the Birth ID number or RFID number of the NAIT device fitted to the animal, unless the device is no longer fitted to the animal when it dies; and
-- (d) the date of death.
+- (d) the date on which the PICA first knows that the animal has died.
 
 (4) If the animal is lost, the information is—
 
 - (a) the PICA's NAIT number; and
 - (b) the fact that the animal is lost; and
-- (c) the Birth ID number or RFID number of the NAIT device fitted to the animal; and
-- (d) the date on which it was first known that the animal was lost.
+- (c) the Birth ID number or RFID number of the NAIT device fitted to the animal, if known by the PICA; and
+- (d) the date on which the PICA first knows that the animal is lost.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3)(d): replaced, on 10 January 2013, by [regulation 5(1)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923809) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 9(4)(c): amended, on 10 January 2013, by [regulation 5(2)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923809) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 9(4)(d): replaced, on 10 January 2013, by [regulation 5(3)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923809) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
 
 <a id="DLM4479841"></a>
 
-#### 10 Timing requirements authorised by section 33
+#### 10 Timing and other requirements authorised by section 33
 
 (1) A person registering under [section 27(1)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430337) as a PICA or PICA delegate must do so within 48 hours after the end of the day on which the person becomes a PICA or PICA delegate.
 
@@ -283,10 +310,21 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
 
 (4) A PICA making a declaration under [section 32](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430351) must make it—
 
-- (a) within 48 hours after the end of the day on which the animal dies, in the cases dealt with in [regulation 9(2)](#DLM4479840) and (3):
-- (b) within 48 hours after the end of the day on which it is first known that the animal is lost, in the case dealt with in [regulation 9(4)](#DLM4479840).
+- (a) within 48 hours after the end of the day on which the animal is slaughtered, in the cases dealt with in [regulation 9(2)](#DLM4479840):
+- (b) within 48 hours after the end of the day on which the PICA first knows that the animal has died, in the cases dealt with in [regulation 9(3)](#DLM4479840):
+- (c) within 48 hours after the end of the day on which the PICA first knows that the animal is lost, in the cases dealt with in [regulation 9(4)](#DLM4479840).
 
 (5) A PICA who has provided information to the NAIT organisation must comply with [section 33(b)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430355) by informing the organisation of any change to the information within 30 days after the change occurs.
+
+(6) A PICA for a NAIT location must take all reasonable steps to ensure that information the PICA provides under [section 33(a)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430355) to the NAIT organisation electronically or orally by phone is accurate and correct at the time it is provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 heading: amended, on 10 January 2013, by [regulation 6(1)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923810) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 10(4): replaced, on 10 January 2013, by [regulation 6(2)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923810) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 10(6): inserted, on 10 January 2013, by [regulation 6(3)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923810) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
 
 <a id="DLM4479842"></a>
 
@@ -385,7 +423,7 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 (3) This regulation applies to the following animal movements:
 
 - (a) movement of any NAIT animal to a place that is a meat processing facility, game estate, safari park, or zoo; and
-- (b) movement of a young fallow deer stag to a place that is a meat processing facility, game estate, safari park, zoo, or other NAIT location.
+- (b) movement of a fallow deer to a place that is a meat processing facility, game estate, safari park, zoo, or other NAIT location.
 
 **Condition on point of origin PICA**
 
@@ -403,7 +441,7 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 - (b) the destination PICA's—
   - (i) NAIT number, if the destination PICA is registered as a PICA; or
   - (ii) name, and information about the place to which the animal is being moved, if the destination PICA is not registered as a PICA; and
-- (c) the animal's approximate age, breed, gender, and markings; and
+- (c) the animal's approximate age, breed, and gender; and
 - (d) the start date of the animal movement.
 
 **Condition on destination PICA who knows facts correct**
@@ -430,12 +468,20 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 - (b) the point of origin PICA's—
   - (i) NAIT number, if the point of origin PICA is registered as a PICA; or
   - (ii) name, and information about the place from which the animal has been moved, if the point of origin PICA is not registered as a PICA; and
-- (c) the animal's approximate age, breed, gender, and markings; and
+- (c) the animal's approximate age, breed, and gender; and
 - (d) the end date of the animal movement.
 
 **Condition about fallow deer**
 
 (9) For fallow deer, it is also a condition of the exemption that the PICA provide the NAIT organisation at the end of each year in which the exemption applies with the number of fallow deer to which the exemption applies that are at the PICA's NAIT location.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(3)(b): replaced, on 10 January 2013, by [regulation 7(1)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 17(5)(c): replaced, on 10 January 2013, by [regulation 7(2)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 17(8)(c): replaced, on 10 January 2013, by [regulation 7(3)](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923811) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
 
 <a id="DLM4479854"></a>
 
@@ -560,80 +606,93 @@ The point of origin PICA and the destination PICA for a NAIT animal moved betwee
   - (iv) the country to which the animal is being exported; and
   - (v) the date on which the animal is exported.
 
+### Further provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 January 2013, by [regulation 8](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923812) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
+
+<a id="DLM4973916"></a>
+
+#### 26 Conditions relating to access to data
+
+(1) A person who is granted access to data in the NAIT information system by the administrator or the panel under [section 45](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430381) or [46](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430382) must comply with conditions imposed under [section 47(5)(a)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430383) that restrict the use to which the data may be put.
+
+(2) A person who is granted access to data in the NAIT information system by the administrator or the panel under [section 45](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430381) or [46](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430382) must comply with conditions imposed under [section 47(5)(b)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430383) that prohibit further disclosure of the data.
+
+(3) A person who is granted access to data in the NAIT information system by the administrator or the panel under [section 45](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430381) or [46](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430382) must comply with conditions imposed under [section 47(5)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430383) other than conditions referred to in paragraphs (a) to (d) of that provision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: inserted, on 10 January 2013, by [regulation 8](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923812) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
+
+<a id="DLM4973917"></a>
+
+#### 27 Offences and penalties
+
+(1) A person or organisation commits an offence if the person or organisation contravenes or fails to comply with any of [regulations 5](#DLM4479836), [6(2) and (3)](#DLM4479837), [7](#DLM4479838), [8](#DLM4479839), [9](#DLM4479840), [10](#DLM4479841), [11](#DLM4479842), [16(3) and (4)](#DLM4479852), [17(4), (6), (7), and (9)](#DLM4479853), [18(2)](#DLM4479854), [21(3), (6), and (7)](#DLM4479858), [25(2)](#DLM4479863), and [26](#DLM4973916).
+
+(2) A person or organisation that commits an offence against this regulation is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: inserted, on 10 January 2013, by [regulation 8](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923812) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM4479865"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations provide the detail of the obligations and exemptions that are necessary to enable the National Animal and Identification and Tracing (NAIT) system to work.
-
-The cumulative information that the regulations require of successive persons in charge of a NAIT animal to provide to the NAIT organisation will enable life-time traceability for the animal within New Zealand.
-
-#### Reasons for exemptions covered by regulations 12 to 25
-
-**Exemption provided for in [regulation 12](#DLM4479845)–Heifers moved between 1 July and 30 September 2012**
-
-The reason for the exemption is to enable consignments of dairy heifers that are transition animals to be exported live without being required to be fitted with a NAIT device for a limited period.
-
-**Exemption provided for in [regulation 13](#DLM4479847)–Transport operators and drovers**
-
-The reason for the exemption is that the point of origin PICA and the destination PICA are responsible for declaring the movement and it is unnecessary to involve an unregistered PICA for a transporter or drover.
-
-**Exemption provided for in [regulation 14](#DLM4479848)–Organisers of school pet days**
-
-The reason for the exemption is that an animal movement to and from a school pet day is a temporary movement.
-
-**Exemption provided for in [regulation 15](#DLM4479850)–Calves dying at meat processing facilities**
-
-The reason for the exemption is that it is unnecessary to fit a NAIT device to a calf that will die at the meat processing facility.
-
-**Exemption provided for in [regulation 16](#DLM4479852)–Transition animals**
-
-The reason for the exemption is that, during the 3-year period of the exemption, it is necessary to fit a NAIT device to a transition animal only if the animal is to be moved to another NAIT location. In that case, the PICA must decide if it is practicable to fit a NAIT device to the animal and, if it is not, such as when there is a risk of injury to the PICA, the animal may be moved only to a meat processing facility or a zoo.
-
-**Exemption provided for in [regulation 17](#DLM4479853)–Impracticable to fit device**
-
-The reason for the exemption is to accommodate the case where the PICA for an animal decides it is impracticable to fit a NAIT device to the animal and where the animal fits one of the following categories: cattle from 1 July 2015, all deer from 1 March 2016, fallow deer of any age or gender from 1 March 2013, and trophy stags from 1 March 2013.
-
-**Exemption provided for in [regulation 18](#DLM4479854)–Game estates, safari parks, or zoos**
-
-The reason for the exemption is that animals that are born, and stay, at game estates, safari parks, or zoos do not need NAIT devices.
-
-**Exemption provided for in [regulation 19](#DLM4479855)–New borns not at game estates, safari parks, or zoos**
-
-The reason for the exemption is to accommodate the animal husbandry needs of PICAs managing new born animals up to 180 days old.
-
-**Exemption provided for in [regulation 20](#DLM4479856)–Absence of device**
-
-The reason for the exemption is to accommodate PICAs regarding animals they receive without NAIT devices already fitted.
-
-**Exemption provided for in [regulation 21](#DLM4479858)–Point of origin PICAs also destination PICAs**
-
-The reason for the exemption is that it is unnecessary for a PICA who is both a point of origin PICA and a destination PICA for an animal movement from 1 NAIT location to another NAIT location to make 2 separate animal movement declarations.
-
-**Exemption provided for in [regulation 22](#DLM4479859)–Accredited entities**
-
-The reason for the exemption is that the destination PICA for the accredited entity will be required to provide a single movement declaration for an animal movement from the point of origin PICA to himself or herself as destination PICA under the terms of the entity’s accreditation.
-
-**Exemption provided for in [regulation 23](#DLM4479860)–Saleyards used as transit stops**
-
-The reason for the exemption is that the point of origin PICA and the destination PICA are responsible for declaring an animal. If, during the movement, a saleyard is used as a transit stop, it is unnecessary to involve an entity PICA operating at the saleyard or the registered PICA for the saleyard.
-
-**Exemption provided for in [regulation 24](#DLM4479861)–Chatham Islands**
-
-The reason for the exemption is to accommodate the animal husbandry needs of PICAs managing animals located at great distance from mainland New Zealand.
-
-**Exemption provided for in [regulation 25](#DLM4479863)–Live exports**
-
-The reason for the exemption is to provide for an animal exit declaration to be made at the port of export from New Zealand.
-
-The regulations come into force on 1 July 2012.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 June 2012.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a reprint of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012. The reprint incorporates all the amendments to the regulations as at 10 January 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923800) (SR 2012/397)
