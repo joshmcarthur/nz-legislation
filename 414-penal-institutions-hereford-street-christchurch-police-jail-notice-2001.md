@@ -10,15 +10,21 @@ gazetted: "2001-12-19"
 
 # Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/414/en/2001-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/414/en/2013-01-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2001
+**Version as at:** 11 January 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Department of Corrections.
+
+<details><summary>Amendment history</summary>
+
+- Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001: revoked, on 11 January 2013, by [regulation 4](../2012/358-corrections-st-asaph-street-christchurch-police-jail-notice-2012.md#DLM4909607) of the Corrections (St Asaph Street (Christchurch) Police Jail) Notice 2012 (SR 2012/358).
+
+</details>
 
 Pursuant to section 4 of the Penal Institutions Act 1954, the Minister of Corrections gives the following notice.
 
@@ -80,9 +86,9 @@ Date of notification in *Gazette*: 19 December 2001.
 
 ### 1 General
 
-This is a reprint of the Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001. The reprint incorporates all the amendments to the notice as at 20 December 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001. The reprint incorporates all the amendments to the notice as at 11 January 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -120,3 +126,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Corrections (St Asaph Street (Christchurch) Police Jail) Notice 2012 (SR 2012/358): [regulation 4](../2012/358-corrections-st-asaph-street-christchurch-police-jail-notice-2012.md#DLM4909607)
