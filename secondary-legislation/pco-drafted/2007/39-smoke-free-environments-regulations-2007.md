@@ -10,9 +10,9 @@ gazetted: "2007-03-01"
 
 # Smoke-free Environments Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/39/en/2012-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/39/en/2013-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2012
+**Version as at:** 23 January 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Smoke-free Environments Regulations 2007 are administered by the Ministry of Health.
+These regulations are administered by the Ministry of Health.
 
 Pursuant to [section 39](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224397) of the Smoke-free Environments Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -620,6 +620,63 @@ No sales to persons under the age of 18
 <details><summary>Amendment history</summary>
 
 - Regulation 26B: inserted, on 23 July 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4987200"></a>
+
+#### 26BA Provision of information inside retailer's place of business in response to request
+
+(1) This regulation specifies, for the purposes of [section 23(1)(a)(ii)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223989) of the Act, requirements in relation to product and price information provided in printed or handwritten form inside a retailer's place of business to a person who has asked to purchase a specified tobacco product or any available tobacco product.
+
+(2) The information must be printed or handwritten in black on 1 or more sheets of plain white paper that are no larger than A4 size.
+
+(3) The information must be—
+
+- (a) limited to the brand of tobacco product, the variant, the amount or quantity or size, and the price; and
+- (b) printed or handwritten in black lettering that is not larger than the typeface known as Helvetica 16 pt.
+
+(4) At the top and bottom of each page on the same side as the product and price information appears, there must be a health warning—
+
+- (a) that says—
+
+  SMOKING KILLS
+
+  Ka mate koe i te kai hikareti
+
+  :
+
+- (b) the first line of which must not be smaller than the typeface known as Helvetica 70 pt:
+- (c) the second line of which must not be smaller than the typeface known as Helvetica 40 pt.
+
+(5) At the bottom of each page, below the health warning, there must be the following information, which must not be smaller than the typeface known as Helvetica 22 pt:
+
+No sales to persons under the age of 18
+
+.
+
+(6) Each page on which the product and price information appears must have a continuous solid black border along each edge of the page.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26BA: inserted, on 23 January 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
+
+</details>
+
+<a id="DLM4987201"></a>
+
+#### 26BB Provision of information about tobacco products offered by way of automatic vending machine
+
+(1) This regulation specifies, for the purposes of [section 23(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223989) of the Act, requirements in relation to a notice for the public that is limited to identifying tobacco products and their prices and that may be displayed on the outside of an automatic vending machine that offers tobacco products for sale.
+
+(2) A notice must—
+
+- (a) contain information about tobacco products that are available only from the automatic vending machine; and
+- (b) otherwise comply with the requirements set out in [regulation 26BA(2) to (6)](#DLM4987200).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26BB: inserted, on 23 January 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/164-smoke-free-environments-amendment-regulations-2012.md) of the Smoke-free Environments Amendment Regulations 2012 (SR 2012/164).
 
 </details>
 
@@ -1416,7 +1473,7 @@ Date of notification in *Gazette*: 1 March 2007.
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Regulations 2007. The reprint incorporates all the amendments to the regulations as at 23 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Smoke-free Environments Regulations 2007. The reprint incorporates all the amendments to the regulations as at 23 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1428,7 +1485,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
