@@ -10,9 +10,9 @@ gazetted: "1976-08-26"
 
 # National Standards Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/239/en/1992-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/239/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 1992
+**Version as at:** 1 February 2013
 
 Denis Blundell, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Science and Innovation.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to the Scientific and Industrial Research Act 1974, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -50,7 +50,7 @@ In these regulations, unless the context otherwise requires,—
 
 **derived unit** means a compound unit expressed algebraically in terms of base units or supplementary units or both; and includes the derived units with the special names specified in [Part 3](#DLM52661) of the Schedule
 
-**Industrial Research Limited** means Industrial Research Limited, being a company incorporated under the Companies Act 1955 and being a Crown Research Institute within the meaning of the [Crown Research Institutes Act 1992](../../../act/public/1992/47-crown-research-institutes-act-1992.md#DLM264291)
+**Industrial Research Limited** means Industrial Research Limited, being a company incorporated under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)
 
 **instrument** means a thing, or a combination of things, by means of which a measurement of a physical quantity may be made; and includes a thing, or combination of things, by which a grading may be effected by reference to the measurement of a physical quantity
 
@@ -64,7 +64,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **Industrial Research Limited**: inserted, on 1 July 1992, by regulation 2 of the National Standards Regulations 1976, Amendment No 1 (SR 1992/163).
+- Regulation 2 **Industrial Research Limited**: replaced, on 1 February 2013, by [section 21](../../../act/public/2012/94-callaghan-innovation-act-2012.md#DLM4732765) of the Callaghan Innovation Act 2012 (2012 No 94).
 - Regulation 2 **Measurement Standards Laboratory of New Zealand**: inserted, on 1 July 1992, by regulation 2 of the National Standards Regulations 1976, Amendment No 1 (SR 1992/163).
 
 </details>
@@ -205,7 +205,7 @@ The Electrical Standards Regulations 1952 (SR 1952/154) are hereby revoked.
 | --- | --- | --- | --- |
 | Frequency | hertz | Hz | The hertz is the frequency of a periodic phenomenon of which the period is 1 second. |
 | Force | newton | N | The newton is the force that, when applied to a body having a mass of 1 kilogram, causes an acceleration of 1 metre per second per second in the direction of application of the force. |
-| Pressure and stress | Pascal | Pa | The pascal is the pressure, or compressive or tensile stress, that arises when a force of 1 newton is applied normal to, and uniformly over, an area of 1 square metre.<br>The pascal is also the shear stress that arises when a force of 1 newton is applied in the plane of, and uniformly over an area of 1 square metre. |
+| Pressure and stress | pascal | Pa | The pascal is the pressure, or compressive or tensile stress, that arises when a force of 1 newton is applied normal to, and uniformly over, an area of 1 square metre.<br>The pascal is also the shear stress that arises when a force of 1 newton is applied in the plane of, and uniformly over an area of 1 square metre. |
 | Work, energy, quantity of heat | joule | J | The joule is the work done or the energy expended when a force of 1 newton moves the point of application a distance of 1 metre in the direction of that force. |
 | Power | watt | W | The watt is the power used when work is done or energy is expended at the rate of 1 joule per second. |
 | Electric charge, quantity of electricity | coulomb | C | The coulomb is the quantity of electric charge that is transferred each second by an electric current of 1 ampere. |
@@ -256,7 +256,7 @@ Date of notification in *Gazette*: 26 August 1976.
 
 ### 1 General
 
-This is a reprint of the National Standards Regulations 1976. The reprint incorporates all the amendments to the regulations as at 1 July 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Standards Regulations 1976. The reprint incorporates all the amendments to the regulations as at 1 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -296,5 +296,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Callaghan Innovation Act 2012 (2012 No 94): [section 21](../../../act/public/2012/94-callaghan-innovation-act-2012.md#DLM4732765)
 
 National Standards Regulations 1976, Amendment No 1 (SR 1992/163)
