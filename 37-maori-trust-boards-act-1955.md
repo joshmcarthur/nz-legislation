@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2011
+**Version as at:** 1 February 2013
 
 **Assent:** 20 October 1955
 
@@ -181,15 +181,13 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 #### 6A Ngati Whatua o Orakei Maori Trust Board
 
-(1) The body corporate constituted by section 4 of the Orakei Block (Vesting and Use) Act 1978, under the name of the Ngati Whatua of Orakei Maori Trust Board, shall continue to exist and shall henceforth be known as the Ngati Whatua o Orakei Maori Trust Board.
-
-(2) Subject to the provisions of the [Orakei Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md), the provisions of this Act shall apply to the Ngati Whatua o Orakei Maori Trust Board.
-
 <details><summary>Amendment history</summary>
 
-- Section 6A: inserted, on 9 December 1991, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 (1991 No 122).
+- Section 6A: repealed, on 1 February 2013, by [section 101](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326284) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Tainui Maori Trust Board
 
@@ -1511,7 +1509,7 @@ Date of notification in *Gazette*: 9 August 2012.
 
 ### 1 General
 
-This is a reprint of the Maori Trust Boards Act 1955. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Trust Boards Act 1955. The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1551,6 +1549,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): [section 101](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326284)
 
 [Maori Trust Boards Amendment Act 2011](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009700) (2011 No 75)
 
