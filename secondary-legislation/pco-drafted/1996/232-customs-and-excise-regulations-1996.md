@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 1 February 2013
 
 Michael Hardie Boys, Governor General
 
@@ -549,10 +549,17 @@ A person to whom [section 95A](https://github.com/joshmcarthur/nz-legislation/bl
 
 The time within which entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made is—
 
-- (a) in the case of goods imported by sea, not more than 5 days before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
-- (b) in the case of goods imported by air, not more than 1 day before the date on which the goods are to be imported but within 20 working days after the date of importation of the goods:
+- (a) in the case of goods imported by sea or air, before the date on which the goods are to be imported or within 20 working days after the date of importation of the goods:
+- (b) *\[Revoked\]*
 - (c) in the case of goods removed for home consumption from a Customs controlled area licensed for the purpose described in [regulation 6(b)](#DLM220047), within 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
 - (d) in the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the chief executive in rules made under [section 288(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(a): replaced, on 1 February 2013, by [regulation 4](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909407) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+- Regulation 21(b): revoked, on 1 February 2013, by [regulation 4](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909407) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+
+</details>
 
 <a id="DLM220096"></a>
 
@@ -668,7 +675,7 @@ The following goods or classes of goods are exempt from the requirements of [sec
 
 (1) The following goods or classes of goods shall be deemed to have been entered under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 
-- (a) goods that are temporarily imported into New Zealand under the authority of a carnet de passages en douane for temporary admission issued pursuant to the Customs Convention on the ATA carnet for temporary admission, on presentation of the carnet:
+- (a) goods that are temporarily imported into New Zealand under the authority of a carnet, on presentation of the carnet:
 - (b) goods being the personal baggage or household or other effects belonging to and accompanying passengers, or crew, in any craft, and not being motor vehicles or craft of any kind and not being dutiable goods imported for the purpose of sale, exchange, or as trade samples but including any such goods that are not required to be declared on any of [forms 3](#DLM221623), [3A](#DLM221627), [4](#DLM221631), [4A](#DLM221634), [5](#DLM221637), [5A](#DLM221640), [6](#DLM221643), or [7](#DLM221646), when—
   - (i) a declaration in either [form 3](#DLM221623), [3A](#DLM221627), [4](#DLM221631), [4A](#DLM221634), [5](#DLM221637), [5A](#DLM221640), [6](#DLM221643), or [7](#DLM221646), as appropriate, is presented to a Customs officer; or
   - (ii) the goods are lawfully removed from a Customs controlled area:
@@ -676,12 +683,19 @@ The following goods or classes of goods are exempt from the requirements of [sec
 
 (2) Notwithstanding paragraph (c) of subclause (1), where the chief executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph (c), the goods will not be deemed to be entered until the document has been lodged and accepted by the chief executive.
 
+(3) In this regulation and [regulation 29(1)(ba)](#DLM220514), **carnet** means—
+
+- (a) an ATA (admission temporaire/temporary admission) carnet issued pursuant to the Customs Convention on the ATA Carnet for the Temporary Admission of Goods; or
+- (b) a carnet de passages en douane issued pursuant to the Customs Convention on the Temporary Importation of Private Road Vehicles.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 26(1)(a): replaced, on 1 February 2013, by [regulation 5(1)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 26(1)(b): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 - Regulation 26(1)(b): amended, on 1 August 1999, by [regulation 2(a)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
 - Regulation 26(1)(b)(i): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
 - Regulation 26(1)(b)(i): amended, on 1 August 1999, by [regulation 2(b)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
+- Regulation 26(3): inserted, on 1 February 2013, by [regulation 5(2)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 
 </details>
 
@@ -757,6 +771,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 - (a) bona fide gifts to persons resident outside New Zealand:
 - (b) trade samples supplied without charge to persons resident outside New Zealand:
+- (ba) goods that have satisfied all conditions of entry (including presentation of a carnet as defined in [regulation 26(3)](#DLM220504)) and that on importation were deemed to have been entered under regulation 26(1)(a):
 - (c) passenger's baggage and effects except—
   - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047); or
   - (ii) goods subject to a claim for a drawback of duty:
@@ -782,6 +797,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29(1)(ba): inserted, on 1 February 2013, by [regulation 6](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909410) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 - Regulation 29(1)(g): substituted, on 13 January 2011, by [regulation 4](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424507) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
 - Regulation 29(2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
@@ -4722,108 +4738,133 @@ Date:
 
 <a id="DLM221652"></a>
 
-### 9 Application for registration as a user of Customs computerised entry processing system
+### 9 Application for registration as user of Customs computerised entry processing system
 
 [Section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
 
 To apply for registration as a user of a Customs computerised entry processing system, give the details set out below.
 
-###### Section 1: Applicant's identification details
+###### Applicant's details
 
 Surname:
 
-Former name:
+Previous name(s):
 
-First names:
+First name(s):
 
 Other names by which you are known:
 
 Date of birth:
 
-###### Form(s) of identification
+Country of birth:
 
-(*see* “Important steps when lodging an application”)
+Gender:
 
-ID types and reference numbers: \[*specify*\]
+Occupation:
 
-###### Section 2: Applicant's contact details
+###### Identification details
 
-###### Work contact details
+Your birth certificate and 1 other form of official identification bearing your photograph are required. *See also* “Important steps when lodging an application” in the “Important information” section.
+
+Identification types and identification numbers: \[*specify*\]
+
+###### Applicant's contact details
+
+###### Work and billing contact details
 
 Company name:
 
-Mailing address:
-
 Physical address:
 
-Telephone number:
+Postal address:
+
+Contact number(s):
 
 Email address:
+
+Internet site/web address:
 
 ###### Home contact details
 
-Mailing address:
-
 Physical address:
 
-Telephone number:
+Postal address:
+
+Contact number(s):
 
 Email address:
 
-###### Section 3: Reasons for registration
+###### Reasons for registration
 
-Select whichever of the following reasons apply.
+Select whichever of the following reason(s) apply.
 
-- Importing goods for your own use
-- Exporting goods in your own name
-- Entering excisable goods
+- importing goods for your own use
+- exporting goods in your own name
+- entering excisable goods
+- reporting of craft
+- reporting of cargo
 
-Employed by or conducting business as a—
+Employed by or conducting business as—
 
-(Select whichever of the following apply.)
+- an agent/broker dealing in imports
+- a company/entity that imports goods
+- an agent/broker dealing in exports
+- a company/entity that exports goods
+- an agent/broker entering excisable goods
+- a company/entity entering excisable goods
 
-- Customs broker dealing in imports
-- Company or entity that imports goods
-- Customs broker dealing in exports
-- Company or entity that exports goods
-- Customs broker entering excisable goods
-- Company or entity entering excisable goods
+###### Client code details
 
-###### Section 4: Customs client code details
+If you are importing goods for your own use or exporting goods in your own name, or employed by or conducting business as a company/entity that imports or exports goods or a company/entity that is dealing in excisable goods, or reporting on craft or reporting on cargo (or carrying out more than 1 of those activities), state the client code(s) for all the entities in whose name you wish to lodge entries or reports: \[*client code(s)*\]
 
-If you are importing goods for your own use or exporting goods in your own name, or employed by or conducting business as a company or entity that imports or exports goods or a company or entity that is dealing in excisable goods, state the Customs client code for all the entities in whose name you wish to lodge entries: \[*Customs client code*\]
+If you are employed by or conducting business as an agent/a broker, state the name(s) or client code(s) of the agent/broker company (or companies) in whose name you wish to lodge entries or reports: \[*name(s) or client code(s)*\]
 
-If you are employed by or conducting business as a Customs broker, state the name(s) or Customs client code(s) of the broker company (or companies) in whose name you wish to lodge entries: \[*name(s) or Customs client codes*\]
+###### Transmission details
 
-###### Section 5: Transmission details
+How do you or will you transmit entries or reports to Customs?
 
-How do you or will you transmit entries to Customs?
-
-Select the method of transmission of entries to Customs.
-
-- The New Zealand Customs Service's Internet site (www.cusweb.govt.nz)
-- A commercial software package: \[*name of commercial software package*\]
+- The Trade Single Window online lodgements Internet site operated by the New Zealand Customs Service and the Ministry for Primary Industries
+- Another online lodgements Internet site
+- A commercial software package: \[*name of software package*\]
 - A system developed for your company
 
-###### Section 6: Criminal convictions
+###### Criminal convictions
+
+**Note**: Information on criminal convictions does not have to be provided if you meet the eligibility criteria of the [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md#DLM280839). Information on these criteria is available on the Ministry of Justice Internet site.
 
 Do you have any criminal convictions? Yes/No
 
-If you answered “Yes”, please list your conviction(s) (on a separate sheet of paper if necessary):
+If you answered “Yes”, please list what these are:
 
-Please provide any further information you think is relevant to your conviction(s) (on a separate sheet of paper if necessary):
+Please provide any further information you think is relevant to your conviction(s):
 
-###### Section 7: Declaration
+###### Declaration
 
-I, \[*full name, address*\], declare that the information I have provided is true, correct, and complete. I am aware of the provisions of [sections 131 to 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+\*I, \[*full name, address*\], declare that the information I have provided is true, correct, and complete in every particular. I am aware of the provisions of [sections 131 to 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-Date:
+|  |
+| --- |
+| \*Include this paragraph unless the application is provided using the Trade Single Window. |
 
-Signature of applicant:
+\*I declare that the information provided in this form is true, correct, and complete in every particular. I am aware of the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) relating to registration, access, and use of the Trade Single Window system.
+
+|  |
+| --- |
+| \*Include this paragraph if the application is provided using the Trade Single Window. |
+
+**Note**: Making a declaration that is erroneous in a material particular is an offence under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). Making a false declaration may also be an offence under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), and the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
+
+\*Date:
+
+\*Signature of applicant:
+
+|  |
+| --- |
+| \*Include the date and signature unless the application is provided using the Trade Single Window. |
 
 ###### Important information
 
-###### Important steps when lodging application
+###### Important steps when lodging an application
 
 As provided by [regulation 74(3) and (4)](#DLM221275) of the Customs and Excise Regulations 1996, your application must be supported by—
 
@@ -4831,23 +4872,38 @@ As provided by [regulation 74(3) and (4)](#DLM221275) of the Customs and Excise 
 - if you use a married name, or have legally changed your name for any other reason, a copy of your marriage certificate or other legal evidence of the name change, together with a translation into English certified by a Customs-nominated translator if that certificate or other evidence is not written in English; and
 - your passport or New Zealand driver licence or any other form of official identification bearing your photo that Customs may approve.
 
-This application and the required identification must be physically produced to a Customs officer, either at a Customs office or at some other agreed location. Customs will advise you in writing as to whether your application is granted or refused, and any conditions to which registration is subject.
+\*This application and the required identification must be physically produced to a Customs officer, either at a Customs office or at some other agreed location.
 
-###### Privacy Act 1993
+|  |
+| --- |
+| \*Include this paragraph unless the application is provided using the Trade Single Window. |
 
-The information requested on this form is collected to enable the New Zealand Customs Service to—
+\*This application and the required identification must be provided using the Trade Single Window. The New Zealand Customs Service may, in its discretion, subsequently ask you to physically produce any identification to a Customs officer, either at a Customs office or at some other agreed location.
 
-- conduct a security check on you to decide whether or not to register you to use a Customs computerised entry processing system to enter goods or report cargo, or both; and
-- verify the correctness of entries and cargo reports you may lodge for Customs purposes; and
+|  |
+| --- |
+| \*Include this paragraph if the application is provided using the Trade Single Window. |
+
+Customs will advise you as to whether your application is granted or refused and of any conditions to which registration is subject.
+
+###### Privacy statement
+
+The information that is being collected on this form will enable the New Zealand Customs Service to—
+
+- conduct a security check on you; and
+- decide whether or not to register you as a user of the Customs computerised entry processing system to enter goods, report cargo, or report craft; and
+- verify the correctness of entries, cargo reports, and craft reports you may lodge; and
 - contact you as may be required.
 
-The information in this form will be entered into a New Zealand Customs Service database. If you do not supply the information, your application may be refused, and you will not be able to enter goods or report cargo, or both, through a Customs computerised entry processing system.
+The New Zealand Customs Service and the Ministry for Primary Industries may also collect and use information in this form for border management and border-related risk management purposes under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
 
-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) provides rights of access to and correction of personal information. You may gain access to and correct this information through any office of the New Zealand Customs Service.
+The information in this form will be stored on a secure database managed by the New Zealand Customs Service and Ministry for Primary Industries.
+
+Under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), you have the right to request access to, and correction of, any personal information you have provided or that the New Zealand Customs Service or the Ministry for Primary Industries holds on you. Information may be withheld from you for the reasons (for refusal of requests) listed in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993. You may request access and correction through any office of the New Zealand Customs Service or any office of the Ministry for Primary Industries.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 9: substituted, on 23 June 2011, by [regulation 4](../2011/183-customs-and-excise-amendment-regulations-2011.md#DLM3741611) of the Customs and Excise Amendment Regulations 2011 (SR 2011/183).
+- Schedule 2 form 9: replaced, on 1 February 2013, by [regulation 7](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909411) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 
 </details>
 
@@ -12548,7 +12604,7 @@ At Wellington this 18th day of June 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 286(1)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and (2) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 286(1)(m) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -12572,7 +12628,7 @@ Date of notification in *Gazette*: 21 June 2012.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12612,6 +12668,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise Amendment Regulations (No 2) 2012](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909400) (SR 2012/402)
 
 [Customs and Excise Amendment Regulations 2012](../2012/233-customs-and-excise-amendment-regulations-2012.md#DLM4686822) (SR 2012/233)
 
