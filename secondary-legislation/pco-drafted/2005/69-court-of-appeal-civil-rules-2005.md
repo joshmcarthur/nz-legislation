@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 4 February 2013
 
 Silvia Cartwright, Governor-General
 
@@ -1145,7 +1145,7 @@ SR 2004/199 [r 37](../2004/199-supreme-court-rules-2004.md#DLM270875)
 
 #### 43 Appeal abandoned if not pursued
 
-(1) An appeal is to be treated as having been abandoned if the appellant does not apply for the allocation of a hearing date and file the case on appeal within 6 months after the appeal is brought.
+(1) An appeal is to be treated as having been abandoned if the appellant does not apply for the allocation of a hearing date and file the case on appeal within 3 months after the appeal is brought.
 
 (2) The Court, on application, may—
 
@@ -1156,7 +1156,16 @@ SR 2004/199 [r 37](../2004/199-supreme-court-rules-2004.md#DLM270875)
 
 (4) This rule overrides [rules 5(2)](#DLM319777) and [6](#DLM319778).
 
+(5) If any days in the period commencing on 25 December in one year and ending on 15 January in the next year are comprised in the 3-month period calculated in accordance with subclause (1) or subclause (3), that 3-month period is extended by the number of those days.
+
 SR 1997/180 r 10; SR 2004/199 [r 38](../2004/199-supreme-court-rules-2004.md#DLM270877)
+
+<details><summary>Amendment history</summary>
+
+- Rule 43(1): replaced, on 4 February 2013, by [rule 4(1)](../2012/404-court-of-appeal-civil-amendment-rules-2012.md#DLM4894414) of the Court of Appeal (Civil) Amendment Rules 2012 (SR 2012/404).
+- Rule 43(5): inserted, on 4 February 2013, by [rule 4(2)](../2012/404-court-of-appeal-civil-amendment-rules-2012.md#DLM4894414) of the Court of Appeal (Civil) Amendment Rules 2012 (SR 2012/404).
+
+</details>
 
 <a id="DLM320334"></a>
 
@@ -1831,7 +1840,7 @@ Date of notification in *Gazette*: 29 May 2008.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1871,6 +1880,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (Civil) Amendment Rules 2012](../2012/404-court-of-appeal-civil-amendment-rules-2012.md#DLM4894407) (SR 2012/404)
 
 [Court of Appeal (Civil) Amendment Rules 2010](../2010/392-court-of-appeal-civil-amendment-rules-2010.md#DLM3328504) (SR 2010/392)
 
