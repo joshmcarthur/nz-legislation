@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 4 February 2013
 
 Anand Satyanand, Governor-General
 
@@ -2878,9 +2878,15 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3.44.29) [HCR 6.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—time for filing defence.
 
-(3.44.30) [HCR 15.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—overseas service cases.
+(3.44.30) [HCR 15.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—overseas service cases.
 
 SR 1992/109 [rr 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [215–219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md),[223–227](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [231–236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [241–244](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [246](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [247](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.44.30: replaced, on 4 February 2013, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) of the District Courts (Case Management) Amendment Rules 2012 (SR 2012/406).
+
+</details>
 
 ### Recovery of specific property subject to security
 
@@ -2949,52 +2955,59 @@ SR 1992/109 [rr 293–298](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 3.49 Case management conferences
 
-(3.49.1) [HCR 7.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—convening of case management conferences.
+(3.49.1) [HCR 7.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—case management conferences generally.
 
-(3.49.2) [HCR 7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—matters to be considered at case management conferences for proceedings other than appeals. In applying HCR Schedule 5,—
+(3.49.2) [HCR 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—first case management conferences.
 
-- (a) disregard item 1:
-- (b) in item 3, the reference to [HCR 14.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is to be read as a reference to [rule 4.3](#DLM2300469) of these rules:
-- (c) in item 10, the reference to [HCR 7.79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is to be read as a reference to [rule 2.47](#DLM2300316) of these rules:
-- (d) disregard references to any other HCR that are not applied by these rules.
+(3.49.3) [HCR 7.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—further case management conferences.
 
-(3.49.3) [HCR 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—cancellation of conference.
+(3.49.4) [HCR 7.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—issues conferences.
 
-(3.49.4) [HCR 7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—court to seek admissions and agreements.
+(3.49.5) [HCR 7.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—pre-trial conferences.
 
-(3.49.5) [HCR 7.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of right of appeal.
+(3.49.6) [HCR 7.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—cancellation of conference.
 
-SR 1992/109 [rr 435](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [437](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [438](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(3.49.7) [HCR 7.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—limitation of right of appeal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.49: replaced, on 4 February 2013, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) of the District Courts (Case Management) Amendment Rules 2012 (SR 2012/406).
+
+</details>
 
 <a id="DLM2300424"></a>
 
 #### 3.50 Directions as to conduct of proceeding
 
-(3.50.1) [HCR 7.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—directions as to conduct of proceeding.
+<details><summary>Amendment history</summary>
 
-(3.50.2) [HCR 7.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—order may be varied at trial.
+- Rule 3.50: revoked, on 4 February 2013, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) of the District Courts (Case Management) Amendment Rules 2012 (SR 2012/406).
 
-SR 1992/109 [rr 434](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [436](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+</details>
+
+*\[Revoked\]*
 
 ### Hearing, setting down, and counsel assisting
 
 <a id="DLM2300426"></a>
 
-#### 3.51 Allocation of hearing dates and setting down dates
+#### 3.51 Allocation of hearing dates and close of pleadings dates, and counsel assisting
 
-(3.51.1) [HCR 7.13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), (3), (4), (5)—allocation of hearing dates and setting down dates.
+(3.51.1) [HCR 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—allocation of key dates.
 
-(3.51.2) [HCR 7.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—lists of proceedings.
+(3.51.2) [HCR 7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—steps after close of pleadings date restricted. The reference to [HCR 1.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) in subclause (2)(c) is to be read as a reference to [rule 1.14](#DLM2300206) of these rules.
 
-(3.51.3) [HCR 7.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—Registrar’s functions in relation to hearing dates.
+(3.51.3) [HCR 7.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—timetable and monitoring obligations.
 
-(3.51.4) [HCR 7.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—parties to keep Registrar informed.
+(3.51.4) [HCR 7.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—lists of proceedings.
 
-(3.51.5) [HCR 7.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—no steps after setting down date without leave. The reference to HCR 1.9 in subclause (3) is to be read as a reference to [rule 1.14](#DLM2300206) of these rules.
+(3.51.5) [HCR 7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—Registrar's functions in relation to hearing dates.
 
-(3.51.6) [HCR 10.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—counsel assisting.
+<details><summary>Amendment history</summary>
 
-SR1992/109 [rr 425](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [426](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [427–432](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- Rule 3.51: replaced, on 4 February 2013, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) of the District Courts (Case Management) Amendment Rules 2012 (SR 2012/406).
+
+</details>
 
 ### Interlocutory applications and orders
 
@@ -3388,29 +3401,40 @@ SR 1992/109 [r 385A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM2300446"></a>
 
-#### 3.65 Briefs of evidence
+#### 3.65 Briefs, oral evidence directions, and chronologies
 
-(3.65.1) [HCR 9.1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), (2), and (5)—scope of briefs regime.
+(3.65.1) [HCR 9.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—objective and scope. Disregard the reference in subclause (2) to the common bundle.
 
-(3.65.2) [HCR 9.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service by plaintiff of briefs.
+(3.65.2) [HCR 9.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—exchange of documents and index.
 
-(3.65.3) [HCR 9.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service by other parties of briefs of evidence in chief.
+(3.65.3) [HCR 9.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—requirements in relation to briefs.
 
-(3.65.4) [HCR 9.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—requirements in relation to briefs.
+(3.65.4) [HCR 9.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—supplementary briefs.
 
-(3.65.5) [HCR 9.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—supplementary briefs.
+(3.65.5) [HCR 9.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—exchange of chronology of facts intended to be relied upon at trial or hearing. In applying this rule,—
 
-(3.65.6) [HCR 9.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—evidence in chief at trial.
+- (a) the period in subclause (1) is replaced by a period of 15 working days after the date of the judicial directions conference:
+- (b) disregard references to the common bundle.
 
-(3.65.7) [HCR 9.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—oral evidence in chief generally not permissible.
+(3.65.6) [HCR 9.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—oral evidence directions.
 
-(3.65.8) [HCR 9.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—references to briefs not given in evidence.
+(3.65.7) [HCR 9.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—compliance with [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462).
 
-(3.65.9) [HCR 9.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—cross-examination in relation to briefs not given in evidence.
+(3.65.8) [HCR 9.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—evidence-in-chief at trial.
 
-(3.65.10) [HCR 9.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—privilege and admissibility not affected by briefs.
+(3.65.9) [HCR 9.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—briefs not given in evidence.
 
-(3.65.11) [HCR 9.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—cross-examination duties.
+(3.65.10) [HCR 9.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—privilege and admissibility not affected by briefs.
+
+(3.65.11) [HCR 9.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—cross-examination duties.
+
+(3.65.12) [HCR 9.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—plaintiff's synopsis of opening.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.65: replaced, on 4 February 2013, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) of the District Courts (Case Management) Amendment Rules 2012 (SR 2012/406).
+
+</details>
 
 <a id="DLM2300447"></a>
 
@@ -18688,7 +18712,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18728,6 +18752,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts (Case Management) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) (SR 2012/406)
 
 [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) (SR 2012/234)
 
