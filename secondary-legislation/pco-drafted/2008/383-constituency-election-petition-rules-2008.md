@@ -10,9 +10,9 @@ gazetted: "2008-10-09"
 
 # Constituency Election Petition Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/383/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/383/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 4 February 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These rules are administered by Ministry of Justice.
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 234](../../../act/public/1993/87-electoral-act-1993.md#DLM310436) of the Electoral Act 1993 and [sections 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [51D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -91,7 +91,7 @@ These rules apply to the determination of a petition under [sections 230](../../
 - (g) [rule 5.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (power to make order for security for costs):
 - (h) [rule 5.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (filing and service of statement of defence):
 - (i) [rule 5.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (requirements of a statement of defence):
-- (j) [rules 7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) to 7.18 (allocation of hearing dates and setting down dates):
+- (j) [rules 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [7.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (allocation of key dates, etc):
 - (k) [rule 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (place of trial):
 - (l) [rule 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (method of trial):
 - (m) [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (summary judgment procedure):
@@ -100,6 +100,12 @@ These rules apply to the determination of a petition under [sections 230](../../
 (2) The High Court Rules, other than the rules listed in subclause (1), and the general practice of the court apply unless they are modified by or inconsistent with the Act or these rules.
 
 1908 No 89 Schedule 2 [r 798](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (SR 1998/325)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5(1)(j): replaced, on 4 February 2013, by [rule 4](../2012/403-constituency-election-petition-amendment-rules-2012.md#DLM4895650) of the Constituency Election Petition Amendment Rules 2012 (SR 2012/403).
+
+</details>
 
 ### Petitions
 
@@ -669,7 +675,7 @@ Date of notification in *Gazette*: 9 October 2008.
 
 ### 1 General
 
-This is a reprint of the Constituency Election Petition Rules 2008. The reprint incorporates all the amendments to the rules as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Constituency Election Petition Rules 2008. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -709,5 +715,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Constituency Election Petition Amendment Rules 2012](../2012/403-constituency-election-petition-amendment-rules-2012.md#DLM4895642) (SR 2012/403)
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
