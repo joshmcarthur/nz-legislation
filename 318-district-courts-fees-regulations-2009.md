@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2012-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2012
+**Version as at:** 4 February 2013
 
 Anand Satyanand, Governor-General
 
@@ -132,16 +132,23 @@ These regulations come into force on 20 November 2009.
 
 <a id="DLM2438163"></a>
 
-#### 9 Payment of fees for determining setting down dates
+#### 9 Payment of fees for determining close of pleadings dates
 
-(1) If the setting down date for any proceeding is determined under High Court Rule [7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 3.51.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009), the fee specified in item 7 of the [Schedule](#DLM2438104) is payable by the plaintiff in that proceeding by the earlier of the following days:
+(1) If the close of pleadings date for a proceeding is determined under [High Court Rule 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 3.51.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009), the fee specified for item 7 of the [Schedule](#DLM2438104) is payable by the plaintiff in the proceeding by the earlier of the following days:
 
-- (a) the working day before the commencement of the substantive hearing; or
-- (b) the 30th working day after the setting down date for the proceeding.
+- (a) the working day before the commencement of the substantive hearing:
+- (b) the 30th working day after the close of pleadings date for the proceeding.
 
 (2) Despite subclause (1), the fee ceases to be payable if the Registrar is, before the day by which the fee must be paid, notified that the proceeding has been settled or discontinued or abandoned.
 
 (3) This regulation is subject to [regulations 5](#DLM2438106) and [6](#DLM2438108).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9 heading: amended, on 4 February 2013, by [regulation 4(1)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896322) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
+- Regulation 9(1): replaced, on 4 February 2013, by [regulation 4(2)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896322) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
+
+</details>
 
 <a id="DLM2438164"></a>
 
@@ -208,9 +215,9 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  | - (a) a notice of pursuit of claim in [form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) under [rule 2.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009; or |  |
 |  | - (b) a notice of pursuit of counterclaim in [form 6CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) under [rule 2.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 |  |
 |  | This fee includes the claim allocation process, and the Short Trial or the Judicial Settlement Conference. |  |
-| 7 | Determination of setting down date for a proceeding (other than for an interlocutory proceeding or an appeal or cross-appeal or a hearing for an undefended demand for an unliquidated amount) | 906.30 |
+| 7 | Determination of the close of pleadings date for a proceeding (other than for an interlocutory proceeding or an appeal or cross-appeal or a hearing for an undefended demand for an unliquidated amount) | 906.30 |
 | 8 | Setting down appeal or cross-appeal for hearing | 906.30 |
-| 9 | Hearing fee,—<br>- (a) in the case of a trial that is allocated on dismissal of an application for summary judgment, for each half-day or part of a half-day; and<br>- (b) in every other case, for each half-day or part of a half-day after the first half-day<br>This item applies, unless otherwise provided, in respect of the hearing of every proceeding, including the hearing of every appeal and every cross-appeal, and the hearing of every interlocutory application. | 906.30 |
+| 9 | Hearing fee,—<br>- (a) in the case of a trial that is allocated on dismissal of an application for summary judgment, for each half-day or part of a half-day; and<br>- (b) in the case of a trial that is allocated after a judicial conference, for each half-day or part of each half-day; and<br>- (c) in every other case, for each half-day or part of a half-day after the first half-day.<br>This item applies, unless otherwise provided, in respect of the hearing of every proceeding, including the hearing of every appeal and every cross-appeal, and the hearing of every interlocutory application. | 906.30 |
 | 10 | Sealing the original copy of any document (this includes filing application for judgment in [form 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), and application for judgment (for counterclaim) in [form 6CCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) | 48.30 |
 |  | However, no sealing fee is payable in respect of any order made in an interlocutory proceeding, other than an order made on a summary judgment application. |  |
 | 11 | Attendance before Registrar in inquiry or reference or examination of witnesses by Registrar under an order of the court | 404.80 |
@@ -238,7 +245,10 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 <details><summary>Amendment history</summary>
 
 - Schedule item 3(ca): inserted, on 14 June 2012, by [regulation 4(1)](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448308) of the District Courts Fees Amendment Regulations 2012 (SR 2012/84).
+- Schedule item 7: amended, on 4 February 2013, by [regulation 5(1)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896323) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
 - Schedule item 9: replaced, on 14 June 2012, by [regulation 4(2)](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448308) of the District Courts Fees Amendment Regulations 2012 (SR 2012/84).
+- Schedule item 9(b): replaced, on 4 February 2013, by [regulation 5(2)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896323) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
+- Schedule item 9(c): inserted, on 4 February 2013, by [regulation 5(2)](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896323) of the District Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/407).
 
 </details>
 
@@ -252,7 +262,7 @@ Date of notification in *Gazette*: 22 October 2009.
 
 ### 1 General
 
-This is a reprint of the District Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 14 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Fees Regulations 2009. The reprint incorporates all the amendments to the regulations as at 4 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -292,6 +302,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts Fees Amendment Regulations (No 2) 2012](../2012/407-district-courts-fees-amendment-regulations-no-2-2012.md#DLM4896314) (SR 2012/407)
 
 [District Courts Fees Amendment Regulations 2012](../2012/84-district-courts-fees-amendment-regulations-2012.md#DLM4448300) (SR 2012/84)
 
