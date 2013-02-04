@@ -10,9 +10,9 @@ gazetted: "1998-10-22"
 
 # Court of Appeal (List Election Petitions) Rules 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/326/en/2010-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/326/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2010
+**Version as at:** 4 February 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -89,7 +89,7 @@ These rules apply to the determination, under [sections 258 to 262](../../../act
 - (f) [rule 5.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (order for security of costs):
 - (g) [rule 5.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (filing and service of statement of defence):
 - (h) [rule 5.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (requirements of statement of defence):
-- (i) [rules 7.12 to 7.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (allocation of hearing dates and setting down dates):
+- (i) [rules 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [7.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (allocation of key dates, etc):
 - (j) [rule 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (venue and changing it):
 - (k) [rule 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (method of trial):
 - (l) [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (summary judgment):
@@ -98,6 +98,7 @@ These rules apply to the determination, under [sections 258 to 262](../../../act
 <details><summary>Amendment history</summary>
 
 - Rule 4: substituted, on 2 December 2010, by [rule 4](../2010/393-court-of-appeal-list-election-petitions-amendment-rules-2010.md#DLM3329214) of the Court of Appeal (List Election Petitions) Amendment Rules 2010 (SR 2010/393).
+- Rule 4(2)(i): replaced, on 4 February 2013, by [rule 4](../2012/405-court-of-appeal-list-election-petitions-amendment-rules-2012.md#DLM4894812) of the Court of Appeal (List Election Petitions) Amendment Rules 2012 (SR 2012/405).
 
 </details>
 
@@ -510,7 +511,7 @@ Date of notification in *Gazette*: 22 October 1998.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (List Election Petitions) Rules 1998. The reprint incorporates all the amendments to the rules as at 2 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (List Election Petitions) Rules 1998. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -550,6 +551,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (List Election Petitions) Amendment Rules 2012 (SR 2012/405)](../2012/405-court-of-appeal-list-election-petitions-amendment-rules-2012.md#DLM4894804)
 
 [Court of Appeal (List Election Petitions) Amendment Rules 2010](../2010/393-court-of-appeal-list-election-petitions-amendment-rules-2010.md#DLM3329207) (SR 2010/393)
 
