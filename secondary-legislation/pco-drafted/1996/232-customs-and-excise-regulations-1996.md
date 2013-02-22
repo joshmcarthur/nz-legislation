@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2013
+**Version as at:** 22 February 2013
 
 Michael Hardie Boys, Governor General
 
@@ -89,19 +89,27 @@ For the purposes of [regulation 4](#DLM220044),—
   - (i) a working day (except the day after New Year's Day, or the day on which the anniversary of the province is observed in any particular place); or
   - (ii) a Saturday,—
 
-  $72.60 per hour or portion of an hour:
+  $74.21 per hour or portion of an hour:
 
-- (b) for attendance on any other day (including the day after New Year's Day or the day on which the anniversary of the province is observed in any particular place), $81.80 per hour or portion of an hour.
+- (b) for attendance on any other day (including the day after New Year's Day or the day on which the anniversary of the province is observed in any particular place), $83.62 per hour or portion of an hour.
 
 (2) The chief executive may exempt any person or class of persons from the requirement to pay a charge under subclause (1).
 
-(3) A minimum charge of $245.40 shall be payable for the attendance of any officer on any day that is—
+(3) A minimum charge of $250.85 shall be payable for the attendance of any officer on any day that is—
 
 - (a) the day after New Year's day or the day on which the anniversary of the province is observed in any particular place; or
 - (b) not a working day; or
 - (c) not a Saturday.
 
 (4) The charges prescribed by this regulation are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(a): amended, on 22 February 2013, by [regulation 4(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 4(1)(b): amended, on 22 February 2013, by [regulation 4(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 4(3): amended, on 22 February 2013, by [regulation 4(3)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+
+</details>
 
 <a id="DLM220045"></a>
 
@@ -376,7 +384,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 
 (2) The inward cargo transaction fee is,—
 
-- (a) if the advance notice or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $352; or
+- (a) if the advance notice or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $359.82; or
 - (b) if the advance notice or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.
 
 (3) The inward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
@@ -400,6 +408,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 13A(1)(b)(ii): amended, on 1 October 2010, by [regulation 4](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167617) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
+- Regulation 13A(2)(a): amended, on 22 February 2013, by [regulation 5(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 
 </details>
 
@@ -4086,26 +4095,34 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 | **Customs controlled area** |  |  | **Annual licence fee\***<br>**($)** |
 | --- | --- | --- | --- |
-| Customs controlled area licensed for the purpose specified in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act |  |  | 675.00 |
+| Customs controlled area licensed for the purpose specified in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act |  |  | 690.00 |
 | Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act: |  |  |  |
-| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,812.50 |
+| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,875.00 |
 | (b) | where a licence is already held: |  |  |
-|  | (i) | higher | 2,812.50 |
-|  | (ii) | lower | 450.00 |
+|  | (i) | higher | 2,875.00 |
+|  | (ii) | lower | 460.00 |
 | Customs controlled area licensed for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
-| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,812.50 |
+| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,875.00 |
 | (b) | where a licence is already held: |  |  |
-|  | (i) | higher | 2,812.50 |
-|  | (ii) | lower | 450.00 |
+|  | (i) | higher | 2,875.00 |
+|  | (ii) | lower | 460.00 |
 | Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
-| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,812.50 |
+| (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,875.00 |
 | (b) | where a licence is already held: |  |  |
-|  | (i) | higher | 2,812.50 |
-|  | (ii) | lower | 450.00 |
+|  | (i) | higher | 2,875.00 |
+|  | (ii) | lower | 460.00 |
 
 |  |
 | --- |
 | \*The fees prescribed in this schedule are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034). |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 22 February 2013, by [regulation 9(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992442) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Schedule 1: amended, on 22 February 2013, by [regulation 9(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992442) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Schedule 1: amended, on 22 February 2013, by [regulation 9(3)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992442) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+
+</details>
 
 <a id="DLM221607"></a>
 
@@ -12628,7 +12645,7 @@ Date of notification in *Gazette*: 21 June 2012.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 22 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12668,6 +12685,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise Amendment Regulations 2013](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992434) (SR 2013/7)
 
 [Customs and Excise Amendment Regulations (No 2) 2012](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909400) (SR 2012/402)
 
