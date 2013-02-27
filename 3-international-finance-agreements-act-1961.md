@@ -9,17 +9,17 @@ assent: "1961-08-16"
 
 # International Finance Agreements Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 27 February 2013
 
 **Assent:** 16 August 1961
 
 **Commencement:** 16 August 1961
 
-Changes authorized by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
 
@@ -173,7 +173,7 @@ There shall be paid out of public money, without further appropriation than this
 
 #### 7 Issue of securities
 
-(1) The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Fund in conformity with [section 4](#DLM326553) of Article III of the Fund Agreement, and to the Bank in conformity with [section 12](#DLM326977) of Article V of the Bank Agreement.
+(1) The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Fund in conformity with section 4 of Article III of the Fund Agreement, and to the Bank in conformity with [section 12](#DLM326977) of Article V of the Bank Agreement.
 
 (2) The Minister is authorised by this subsection to create, and to issue to the Agency, non-negotiable, non-interest-bearing promissory notes or similar obligations, in conformity with [Article 7](#DLM1006930) of the Convention.
 
@@ -189,9 +189,9 @@ There shall be paid out of public money, without further appropriation than this
 
 #### 8 Application of certain Articles of Agreements
 
-(1) The first sentence of [section 2(b)](#DLM326558) of Article VIII of the Fund Agreement (which relates to contracts that involve the currency of any member and are contrary to the exchange control regulations of that member) shall have the force of law in New Zealand.
+(1) The first sentence of section 2(b) of Article VIII of the Fund Agreement (which relates to contracts that involve the currency of any member and are contrary to the exchange control regulations of that member) shall have the force of law in New Zealand.
 
-(2) [Sections 2 to 9](#DLM326559) of Article IX of the Fund Agreement, [sections 2 to 9](#DLM326979) of Article VII of the Bank Agreement, and [sections 2 to 9](#DLM327304) and [11](#DLM327304) of Article VI of the Corporation Agreement (which relate to status, immunities, and privileges) shall have the force of law in New Zealand.
+(2) Sections 2 to 9 of Article IX of the Fund Agreement, [sections 2 to 9](#DLM326979) of Article VII of the Bank Agreement, and [sections 2 to 9](#DLM327304) and [11](#DLM327304) of Article VI of the Corporation Agreement (which relate to status, immunities, and privileges) shall have the force of law in New Zealand.
 
 (2A) Paragraph (b) of Article XXI of the Fund Agreement (which relates to the exemption from taxation of special drawing rights and of operations and transactions in special drawing rights) shall have the force of law in New Zealand.
 
@@ -224,7 +224,33 @@ There shall be paid out of public money, without further appropriation than this
 
 </details>
 
-<a id="DLM4297000"></a>
+<a id="DLM5048200"></a>
+
+#### 10 Power to amend schedules
+
+(1) The Governor-General may, by Order in Council,—
+
+- (a) amend any schedule specified in subsection (2) to bring the text of the agreement or convention set out in that schedule up to date; and
+- (b) repeal any schedule specified in subsection (2) and substitute a new schedule setting out in an up-to-date form the text of the agreement or convention set out in the repealed schedule.
+
+(2) The schedules that may be amended, or repealed and substituted, are—
+
+- (a) [Schedule 1](#DLM326544) (which sets out the text of the Fund Agreement):
+- (b) [Schedule 2](#DLM326967) (which sets out the text of the Bank Agreement):
+- (c) [Schedule 3](#DLM326993) (which sets out the text of the Corporation Agreement):
+- (d) [Schedule 7](#DLM1006930) (which sets out the text of the Convention):
+- (e) [Schedule 1](../1966/25-international-finance-agreements-amendment-act-1966.md#DLM374533) of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Agreement Establishing the Asian Development Bank):
+- (f) [Schedule 2](../1966/25-international-finance-agreements-amendment-act-1966.md#DLM374730) of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Articles of Agreement of the International Development Association).
+
+(3) An order made under subsection (1) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 10: inserted, on 27 February 2013, by [section 4](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068708) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+</details>
+
+<a id="DLM326544"></a>
 
 ## Schedule 1 Articles of Agreement of the International Monetary Fund
 
@@ -330,7 +356,7 @@ Recognising that the essential purpose of the international monetary system is t
 
 - (a) Each member shall notify the Fund, within thirty days after the date of the second amendment of this Agreement, of the exchange arrangements it intends to apply in fulfilment of its obligations under Section 1 of this Article, and shall notify the Fund promptly of any changes in its exchange arrangements.
 - (b) Under an international monetary system of the kind prevailing on January 1, 1976, exchange arrangements may include (i) the maintenance by a member of a value for its currency in terms of the special drawing right or another denominator, other than gold, selected by the member, or (ii) co-operative arrangements by which members maintain the value of their currencies in relation to the value of the currency or currencies of other members, or (iii) other exchange arrangements of a member's choice.
-- (c) To accord with the development of the international monetary system, the Fund, by an eighty-five percent majority of the total voting power, may make provision for general exchange arrangements without limiting the right of members to have exchange arrangements of their choice consistent with the purposes of the Fund and the obligations under Section [1](#DLM326554) of this Article.
+- (c) To accord with the development of the international monetary system, the Fund, by an eighty-five percent majority of the total voting power, may make provision for general exchange arrangements without limiting the right of members to have exchange arrangements of their choice consistent with the purposes of the Fund and the obligations under Section 1 of this Article.
 
 <a id="DLM4297018"></a>
 
@@ -497,9 +523,10 @@ Whenever the Fund is of the opinion that any member is using the general resourc
   Decisions to use assets pursuant to (i) above shall be taken by a seventy percent majority of the total voting power, and decisions pursuant to (ii) and (iii) above shall be taken by an eighty-five percent majority of the total voting power.
 
 - (g) The Fund may decide, by an eighty-five percent majority of the total voting power, to transfer a part of the excess referred to in (f) above to the Investment Account for use pursuant to the provisions of Article XII, Section 6(f).
-- (h) Pending uses specified under (f) above, the Fund may invest a member's currency held in the Special Disbursement Account in marketable obligations of that member or in marketable obligations of international financial organisations. The income of investment and interest received under (f)(ii) above shall be placed in the Special Disbursement Account. No investment shall be made without the concurrence of the member whose currency is used to make the investment. The Fund shall invest only in obligations denominated in special drawing rights or in the currency used for investment.
+- (h) Pending uses specified under (f) above, the Fund may use a member’s currency held in the Special Disbursement Account for investment as it may determine, in accordance with rules and regulations adopted by the Fund by a seventy percent majority of the total voting power. The income of investment and interest received under (f)(ii) above shall be placed in the Special Disbursement Account.
 - (i) The General Resources Account shall be reimbursed from time to time in respect of the expenses of administration of the Special Disbursement Account paid from the General Resources Account by transfers from the Special Disbursement Account on the basis of a reasonable estimate of such expenses.
 - (j) The Special Disbursement Account shall be terminated in the event of the liquidation of the Fund and may be terminated prior to liquidation of the Fund by a seventy percent majority of the total voting power. Upon termination of the account because of the liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule K. Upon termination prior to liquidation of the Fund, any assets in this account shall be transferred to the General Resources Account for immediate use in operations and transactions. The Fund, by a seventy percent majority of the total voting power, shall adopt rules and regulations for the administration of the Special Disbursement Account.
+- (k) Whenever under (c) above the Fund sells gold acquired by it after the date of the second amendment of this Agreement, an amount of the proceeds equivalent to the acquisition price of the gold shall be placed in the General Resources Account, and any excess shall be placed in the Investment Account for use pursuant to the provisions of Article XII, Section 6(f). If any gold acquired by the Fund after the date of the second amendment of this Agreement is sold after April 7, 2008 but prior to the date of entry into force of this provision, then, upon the entry into force of this provision, and notwithstanding the limit set forth in Article XII, Section 6(f)(ii), the Fund shall transfer to the Investment Account from the General Resources Account an amount equal to the proceeds of such sale less (i) the acquisition price of the gold sold, and (ii) any amount of such proceeds in excess of the acquisition price that may have already been transferred to the Investment Account prior to the date of entry into force of this provision.
 
 <a id="DLM4297034"></a>
 
@@ -777,7 +804,7 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 - (c) If, at the second regular election of Executive Directors and thereafter, the members entitled to appoint Executive Directors under (b)(i) above do not include the two members, the holdings of whose currencies by the Fund in the General Resources Account have been, on the average over the preceding two years, reduced below their quotas by the largest absolute amounts in terms of the special drawing right, either one or both of such members, as the case may be, may appoint an Executive Director.
 - (d) Elections of elective Executive Directors shall be conducted at intervals of two years in accordance with the provisions of Schedule E, supplemented by such regulations as the Fund deems appropriate. For each regular election of Executive Directors, the Board of Governors may issue regulations making changes in the proportion of votes required to elect Executive Directors under the provisions of Schedule E.
-- (e) Each Executive Director shall appoint an Alternate with full power to act for him when he is not present. When the Executive Directors appointing them are present, Alternates may participate in meetings but may not vote.
+- (e) Each Executive Director shall appoint an Alternate with full power to act for him when he is not present, provided that the Board of Governors may adopt rules enabling an Executive Director elected by more than a specified number of members to appoint two Alternates. Such rules, if adopted, may only be modified in the context of the regular election of Executive Directors and shall require an Executive Director appointing two Alternates to designate: (i) the Alternate who shall act for the Executive Director when he is not present and both Alternates are present and (ii) the Alternate who shall exercise the powers of the Executive Director under (f) below. When the Executive Directors appointing them are present, Alternates may participate in meetings but may not vote.
 - (f) Executive Directors shall continue in office until their successors are appointed or elected. If the office of an elected Executive Director becomes vacant more than ninety days before the end of his term, another Executive Director shall be elected for the remainder of the term by the members that elected the former Executive Director. A majority of the votes cast shall be required for election. While the office remains vacant, the Alternate of the former Executive Director shall exercise his powers, except that of appointing an Alternate.
 - (g) The Executive Board shall function in continuous session at the principal office of the Fund and shall meet as often as the business of the Fund may require.
 - (h) A quorum for any meeting of the Executive Board shall be a majority of the Executive Directors having not less than one-half of the total voting power.
@@ -805,7 +832,9 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 #### Section 5 Voting
 
-- (a) Each member shall have two hundred fifty votes plus one additional vote for each part of its quota equivalent to one hundred thousand special drawing rights.
+- (a) The total votes of each member shall be equal to the sum of its basic votes and its quota-based votes.
+  - (i) The basic votes of each member shall be the number of votes that results from the equal distribution among all the members of 5.502 percent of the aggregate sum of the total voting power of all the members, provided that there shall be no fractional basic votes.
+  - (ii) The quota-based votes of each member shall be the number of votes that results from the allocation of one vote for each part of its quota equivalent to one hundred thousand special drawing rights.
 - (b) Whenever voting is required under Article V, Section 4 or 5, each member shall have the number of votes to which it is entitled under (a) above adjusted:
   - (i) by the addition of one vote for the equivalent of each four hundred thousand special drawing rights of net sales of its currency from the general resources of the Fund up to the date when the vote is taken, or
   - (ii) by the subtraction of one vote for the equivalent of each four hundred thousand special drawing rights of its net purchases under Article V, Section 3(b) and (f) up to the date when the vote is taken,
@@ -827,11 +856,11 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 |  |  |  |
 | --- | --- | --- |
 | (f) | (i) | The Fund may establish an Investment Account for the purposes of this subsection (f). The assets of the Investment Account shall be held separately from the other accounts of the General Department. |
-|  | (ii) | The Fund may decide to transfer to the Investment Account a part of the proceeds of the sale of gold in accordance with Article V, [Section 12(g)](#DLM326555) and, by a seventy percent majority of the total voting power, may decide to transfer to the Investment Account, for immediate investment, currencies held in the General Resources Account. The amount of these transfers shall not exceed the total amount of the general reserve and the special reserve at the time of the decision. |
-|  | (iii) | The Fund may invest a member's currency held in the Investment Account in marketable obligations of that member or in marketable obligations of international financial organizations. No investment shall be made without the concurrence of the member whose currency is used to make the investment. The Fund shall invest only in obligations denominated in special drawing rights or in the currency used for investment. |
+|  | (ii) | The Fund may decide to transfer to the Investment Account a part of the proceeds of the sale of gold in accordance with Article V, Section 12(g) and, by a seventy percent majority of the total voting power, may decide to transfer to the Investment Account, for immediate investment, currencies held in the General Resources Account. The amount of these transfers shall not exceed the total amount of the general reserve and the special reserve at the time of the decision. |
+|  | (iii) | The Fund may use a member’s currency held in the Investment Account for investment as it may determine, in accordance with rules and regulations adopted by the Fund by a seventy percent majority of the total voting power. The rules and regulations adopted pursuant to this provision shall be consistent with (vii), (viii), and (ix) below. |
 |  | (iv) | The income of investment may be invested in accordance with the provisions of this subsection (f). Income not invested shall be held in the Investment Account or may be used for meeting the expenses of conducting the business of the Fund. |
 |  | (v) | The Fund may use a member's currency held in the Investment Account to obtain the currencies needed to meet the expenses of conducting the business of the Fund. |
-|  | (vi) | The Investment Account shall be terminated in the event of liquidation of the Fund and may be terminated, or the amount of the investment may be reduced, prior to liquidation of the Fund by a seventy percent majority of the total voting power. The Fund, by a seventy percent majority of the total voting power, shall adopt rules and regulations regarding administration of the Investment Account, which shall be consistent with (vii), (viii), and (ix) below. |
+|  | (vi) | The Investment Account shall be terminated in the event of liquidation of the Fund and may be terminated, or the amount of the investment may be reduced, prior to liquidation of the Fund by a seventy percent majority of the total voting power. |
 |  | (vii) | Upon termination of the Investment Account because of liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule K, provided that a portion of these assets corresponding to the proportion of the assets transferred to this account under Article V, Section 12(g) to the total of the assets transferred to this account shall be deemed to be assets held in the Special Disbursement Account and shall be distributed in accordance with Schedule K, paragraph 2(a)(ii). |
 |  | (viii) | Upon termination of the Investment Account prior to liquidation of the Fund, a portion of the assets held in this account corresponding to the proportion of the assets transferred to this account under Article V, Section 12(g) to the total of the assets transferred to the account shall be transferred to the Special Disbursement Account if it has not been terminated, and the balance of the assets held in the Investment Account shall be transferred to the General Resources Account for immediate use in operations and transactions. |
 |  | (ix) | On a reduction of the amount of the investment by the Fund, a portion of the reduction corresponding to the proportion of the assets transferred to the Investment Account under Article V, Section 12(g) to the total of the assets transferred to this account shall be transferred to the Special Disbursement Account if it has not been terminated, and the balance of the reduction shall be transferred to the General Resources Account for immediate use in operations and transactions. |
@@ -1323,7 +1352,13 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Article V section 12(h): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article V section 12(k): inserted, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 3(e): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XII section 3(i)(v): inserted, on 1 June 1993, by section 2(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+- Schedule 1 Article XII section 5(a): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 6(f)(iii): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 6(f)(vi): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XV section 1: replaced, on 1 October 2010, by [section 2(1)](../1998/115-international-finance-agreements-amendment-act-1998.md#DLM18063) of the International Finance Agreements Amendment Act 1998 (1998 No 115).
 - Schedule 1 Article XXVI section 2(b): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 - Schedule 1 Article XXVI section 2(c): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
@@ -1546,13 +1581,19 @@ In the case of a suspension of voting rights of a member under Article XXVI, Sec
 | 1. | The member shall not: |  |  |
 |  | (a) | participate in the adoption of a proposed amendment of this Agreement, or be counted in the total number of members for that purpose, except in the case of an amendment requiring acceptance by all members under Article XXVIII(b) or pertaining exclusively to the Special Drawing Rights Department; |  |
 |  | (b) | appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or appoint, elect, or participate in the election of an Executive Director. |  |
-| 2. | The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department. |  |  |
+| 2. | The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of: (a) the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department and (b) the calculation of basic votes pursuant to Article XII, Section 5(a)(i). |  |  |
 | 3. | (a) | The Governor and Alternate Governor appointed by the member shall cease to hold office. |  |
 |  | (b) | The Councillor and Alternate Councillor appointed by the member, or in whose appointment the member has participated, shall cease to hold office, provided that, if such Councillor was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended, another Councillor and Alternate Councillor shall be appointed by such other members under Schedule D, and, pending such appointment, the Councillor and Alternate Councillor shall continue to hold office, but for a maximum of 30 days from the date of the suspension. |  |
 |  | (c) | The Executive Director appointed or elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case: |  |
 |  |  | (i) | if more than 90 days remain before the next regular election of Executive Directors, another Executive Director shall be elected for the remainder of the term by such other members by a majority of the votes cast; pending such election, the Executive Director shall continue to hold office, but for a maximum of 30 days from the date of suspension; |
 |  |  | (ii) | if not more than 90 days remain before the next regular election of Executive Directors, the Executive Director shall continue to hold office for the remainder of the term. |
 |  |  | The member shall be entitled to send a representative to attend any meeting of the Board of Governors, the Council, or the Executive Board, but not any meeting of their committees, when a request made by, or a matter particularly affecting, the member is under consideration. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Schedule L paragraph 2: replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+</details>
 
 <a id="DLM4368412"></a>
 
@@ -3896,50 +3937,23 @@ Service of any notice or process in connection with any proceeding under this An
 - 10 In determining when an elected candidate has received more than the maximum percentage of the votes, the votes of the Governor casting the largest number of votes for such candidate shall be counted first, then the votes of the Governor casting the next largest number, and so on until such percentage is reached.
 - 11 If not all the remaining Directors have been elected after the second ballot, further ballots shall be held on the same principles until all the remaining Directors are elected, provided that when only one Director remains to be elected, this Director may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the International Finance Agreements Act 1961. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International Finance Agreements Act 1961 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorized by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[International Finance Agreements Amendment Act 2013](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068700) (2013 No 4)
 
 [International Finance Agreements Amendment Act 2007](../2007/87-international-finance-agreements-amendment-act-2007.md#DLM968617) (2007 No 87)
 
