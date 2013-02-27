@@ -9,11 +9,23 @@ assent: "1975-10-08"
 
 # International Finance Agreements Amendment Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/54/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/54/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 February 2013
 
 **Assent:** 8 October 1975
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- International Finance Agreements Amendment Act 1975: repealed, on 27 February 2013, by [section 7](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068712) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+</details>
 
 An Act to amend the [International Finance Agreements Act 1961](../1961/3-international-finance-agreements-act-1961.md#DLM325998)
 
@@ -88,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM435325"></a>
 
-#### 5
+#### 5 Consequential amendment and repeal
 
 <details><summary>Amendment history</summary>
 
@@ -102,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 ## Schedule
 
-Section [2](#DLM435310)
+[Section 2](#DLM435310)
 
 <a id="DLM435328"></a>
 
@@ -792,3 +804,19 @@ Each member shall take the necessary measures, including any necessary legislati
 | United Kingdom | 1 600 |
 | United States | 5 560 |
 | Total | 20 000 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the International Finance Agreements Amendment Act 1975. The eprint incorporates all the amendments to the Act as at 27 February 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+International Finance Agreements Amendment Act 2013 (2013 No 4): [section 7](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068712)
