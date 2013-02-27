@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2012-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2012
+**Version as at:** 27 February 2013
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -2385,7 +2385,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 (3) An agreement entered into under subsection (2) may be varied by the Registrar-General and the chief executive.
 
-(4) The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive only in accordance with [Schedule 1A](#DLM364792) and an agreement entered into under subsection (2).
+(4) The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive under this section only in accordance with [Schedule 1A](#DLM364792) and an agreement entered into under subsection (2).
 
 (4A) [Sections 74](#DLM364734), [75A(2)(b)](#DLM1806039), [75B(2)](#DLM1806040), and [75D(2)](#DLM1806042) do not apply if this section applies.
 
@@ -2400,10 +2400,41 @@ In [sections 74 to 75G](#DLM364734),—
 - Section 78A heading: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(1): amended, on 24 January 2009, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(1): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(4): amended, on 27 February 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013 (2013 No 3).
 - Section 78A(4): amended, on 24 January 2009, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(4): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(4A): inserted, on 24 January 2009, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(6): added, on 24 January 2009, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
+
+<a id="DLM5048002"></a>
+
+#### 78AA Disclosure of birth information, death information, marriage information, civil union information, and name change information under approved information sharing agreement
+
+(1) The Registrar-General may share the following personal information about an identifiable individual under an approved information sharing agreement:
+
+- (a) birth information:
+- (b) death information:
+- (c) marriage information:
+- (d) civil union information:
+- (e) name change information.
+
+(2) This section does not limit [section 74](#DLM364734).
+
+(3) This section and [section 78A](#DLM364750) do not limit each other, and section 78A does not prevent the Registrar-General from entering into an information sharing agreement with any agency to share information of the kind specified in subsection (1).
+
+(4) Subsection (1) applies whether or not a non-disclosure direction is in force in respect of any or all of the personal information about an identifiable individual referred to in that subsection.
+
+(5) In this section,—
+
+**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by [section 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+
+**non-disclosure direction** means a direction made by the Registrar-General on a request under [section 75A(2)(b)](#DLM1806039) that a person's birth information, marriage information, civil union information, or name change information not be disclosed to the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 78AA: inserted, on 27 February 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013 (2013 No 3).
 
 </details>
 
@@ -2633,7 +2664,7 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 #### 78J Review of operation of sections 74 to 75G, 78F, and 78H
 
-(1) As soon as practicable after the expiry of the period of 5 years beginning on the commencement of the [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md), the Minister must—
+(1) As soon as practicable after the expiry of the period of 5 years beginning on the commencement of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008, the Minister must—
 
 - (a) review the operation of [sections 74 to 75G](#DLM364734), [78F](#DLM1806409), and [78H](#DLM1806413) since the date of that commencement; and
 - (b) prepare a report of the review that includes recommendations on whether any amendments to those sections are necessary or desirable; and
@@ -3340,7 +3371,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md).
+This Act is the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008.
 
 <a id="DLM3176501"></a>
 
@@ -3362,7 +3393,7 @@ Applications under the Births, Deaths, and Marriages Registration Act 1995 made 
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 19 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 27 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3374,7 +3405,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3403,6 +3434,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) (2013 No 3)
+
 Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) (2010 No 49)
@@ -3411,7 +3444,7 @@ Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102349)
 
-[Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) (2008 No 48)
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
