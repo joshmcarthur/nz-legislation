@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2012
+**Version as at:** 27 February 2013
 
 **Assent:** 20 December 1994
 
@@ -8244,7 +8244,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
-- (u) communicating to a person's fund provider under section 220B of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
+- (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -8323,6 +8323,18 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(7): added (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): added, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+<a id="DLM5047800"></a>
+
+#### 81A Disclosure of information under approved information sharing agreement
+
+Despite [section 81](#DLM352409), the Commissioner may supply personal information about an identifiable individual under an information sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that is for the time being in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 27 February 2013, by [section 4](../2013/2-tax-administration-amendment-act-2013.md#DLM5020507) of the Tax Administration Amendment Act 2013 (2013 No 2).
 
 </details>
 
@@ -21536,6 +21548,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tax Administration Amendment Act 2013](../2013/2-tax-administration-amendment-act-2013.md#DLM5020500) (2013 No 2)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 170(1)–(3), (5), (6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964), [171(1), (2), (4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977), [172–175](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978), [178](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985982), [182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985), [186–188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988), [194–196](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379), [199](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985998), [202–205](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986007)
 
