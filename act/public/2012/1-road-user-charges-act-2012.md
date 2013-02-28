@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2013-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 28 February 2013
 
 **Assent:** 20 February 2012
 
@@ -1607,7 +1607,7 @@ In this subpart,—
 
 (3) If a search warrant is issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, as provided for by subsection (1), the following provisions of that Act apply as far as they are applicable and with any necessary modifications:
 
-- (a) [section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016)(which relates to computer access assistance):
+- (a) [section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016) (which relates to computer access assistance):
 - (b) [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) (which relates to the disposal of things seized).
 
 (4) It is declared that a person who, under [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 (as applied by subsection (3)), has custody of any thing seized under a warrant provided for by subsection (1) may disclose any information contained in or derived from the thing only—
@@ -1704,6 +1704,12 @@ In this subpart,—
 (6) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming regulations made under subsection (1) does not, unless there is any express provision to the contrary, affect the validity or confirmation of the Order in Council.
 
 1977 No 124 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
+
+2014-01-01
+
+[Road User Charges (Rates) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/135-road-user-charges-rates-regulations-2013.md)
+
+This regulation deemed expired on the close of 31 December 2013 unless confirmed prior to that date
 
 <a id="DLM3395072"></a>
 
@@ -2266,17 +2272,9 @@ In these regulations,—
 
 (2) During that transitional period, section 5(1) of the Act must be read as if it were modified in the manner set out in the rest of this regulation.
 
-(3) The definition of **exempt vehicle** in section 5(1) is modified by inserting after subparagraph (iv) “:” and the following subparagraph:
+(3) *\[Revoked\]*
 
-> - (v) an unregistered vehicle operating under trade plates
-
-.
-
-(4) Section 5(1) is modified by replacing the definition of **permit** with:
-
-> **permit** means a permit issued by a road controlling authority under section 5 of Part 1 of the VDAM Rule for a vehicle that exceeds the mass limits prescribed in section 4 of that rule
-
-.
+(4) *\[Revoked\]*
 
 (5) Section 5(1) is modified by inserting in their appropriate alphabetical order:
 
@@ -2285,6 +2283,13 @@ In these regulations,—
 > **trade plate** has the same meaning as in section 233(1) of the Land Transport Act 1998
 
 .
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): revoked, on 28 February 2013, by the [Notice in relation to Notice of Motion to Disallow Regulations 5(3), 5(4), and 8 of the Road User Charges (Transitional Matters) Regulations 2012](../../../secondary-legislation/pco-drafted/2013/32-notice-in-relation-to-notice-of-motion-to-disallow-regulations-5-3-5-4-and-8-of.md#DLM5049900) (SR 2013/32).
+- Regulation 5(4): revoked, on 28 February 2013, by the [Notice in relation to Notice of Motion to Disallow Regulations 5(3), 5(4), and 8 of the Road User Charges (Transitional Matters) Regulations 2012](../../../secondary-legislation/pco-drafted/2013/32-notice-in-relation-to-notice-of-motion-to-disallow-regulations-5-3-5-4-and-8-of.md#DLM5049900) (SR 2013/32).
+
+</details>
 
 #### 6 Modification to section 96 of Act
 
@@ -2310,25 +2315,6 @@ In these regulations,—
 > - (a) continues to apply until the close of 31 August 2012; and
 > - (b) the heavy motor vehicle must, during the period for which the exemption continues to apply, be treated as if it were an exempt vehicle within the meaning of that term in section 5(1) of the Act.
 
-#### 8 Transitional and savings provision relating to exemption granted in respect of certain farmers' vehicles
-
-(1) This regulation applies during the transitional period beginning on 1 August 2012 and ending with the close of 30 June 2013.
-
-(2) During that transitional period, the Act must be read as if the following section were inserted after section 97A (as inserted by the modification in regulation 7):
-
-> #### 97B Transitional and savings provision relating to exemption granted in respect of certain farmers' vehicles
->
-> (1) Despite the commencement of Part 2 of this Act, the exemption in respect of farmers' vehicles used on the road only in connection with agricultural operations granted under section 4(c) of the former Act—
->
-> - (a) continues to apply in respect of light RUC vehicles until the close of 30 June 2013; and
-> - (b) light RUC vehicles to which the exemption applies must, during the period for which the exemption continues to apply, be treated as if they were an exempt vehicle within the meaning of that term in section 5(1) of the Act.
->
-> (2) In subsection (1),—
->
-> **agricultural operation** has the same meaning as in regulation 3(1) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
->
-> **farmers' vehicles used on the road only in connection with agricultural operations** means vehicles of the kind described in item 2 of the Schedule of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004.
-
 #### 9 Transitional and savings provision relating to exemption granted in respect of hubodometers
 
 (1) This regulation applies during the transitional period beginning on 1 August 2012 and ending with the close of 30 June 2013.
@@ -2343,11 +2329,66 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 14 June 2012.
 
+**Road User Charges (Transitional Exemption for Certain Farmers' Vehicles) Regulations 2013**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 25th day of February 2013
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 90(1)(a), (b), and (c) of the Road User Charges Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+#### 1 Title
+
+These regulations are the [Road User Charges (Transitional Exemption for Certain Farmers' Vehicles) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/10-road-user-charges-transitional-exemption-for-certain-farmers-vehicles.md).
+
+#### 2 Commencement
+
+These regulations come into force on 28 February 2013.
+
+2013-07-01
+
+[Road User Charges Act 2012](#DLM3394800)
+
+Compiler: Regulations 1 to 4 will need to be put into the Act as a skeleton, together with an amends note to remove the skeleton on 1 July 2013 (cf. Road User Charges (Transitional Matters) Regulations 2012 (PCO16453))
+
+#### 3 Expiry and revocation
+
+These regulations expire and are revoked on the close of 30 June 2013.
+
+#### 4 Transitional and savings provision relating to exemption granted in respect of certain farmers' vehicles
+
+(1) This regulation applies during the transitional period beginning on 28 February 2013 and ending with the close of 30 June 2013.
+
+(2) During that transitional period, the Road User Charges Act 2012 must be read as if the following section were inserted after section 97A:
+
+> #### 97B Transitional and savings provision relating to exemption granted in respect of certain farmers' vehicles
+>
+> (1) Despite the commencement of Part 2 of this Act, the exemption in respect of farmers' vehicles used on the road only in connection with agricultural operations granted under section 4(c) of the Road User Charges Act 1977—
+>
+> - (a) continues to apply in respect of light RUC vehicles until the close of 30 June 2013; and
+> - (b) light RUC vehicles to which the exemption applies must, during the period for which the exemption continues to apply, be treated as if they were an exempt vehicle within the meaning of that term in section 5(1) of the Act.
+>
+> (2) In subsection (1),—
+>
+> **agricultural operation** has the same meaning as in regulation 3(1) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
+>
+> **farmers' vehicles used on the road only in connection with agricultural operations** means vehicles of the kind described in item 2 of the Schedule of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 26 February 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Road User Charges Act 2012. The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Road User Charges Act 2012. The reprint incorporates all the amendments to the Act as at 28 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2387,6 +2428,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Road User Charges (Transitional Exemption for Certain Farmers' Vehicles) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/10-road-user-charges-transitional-exemption-for-certain-farmers-vehicles.md) (SR 2013/10)
 
 [Road User Charges (Transitional Matters) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/145-road-user-charges-transitional-matters-regulations-2012.md) (SR 2012/145)
 
