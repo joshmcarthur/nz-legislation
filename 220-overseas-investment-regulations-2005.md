@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2013-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 March 2013
 
 Silvia Cartwright, Governor-General
 
@@ -638,6 +638,26 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 
 (2) Every person is exempted from the requirement for consent provisions of the Act for a transaction that will have a result specified in [section 13(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act if every overseas person to which section 13(1) applies is exempted from the requirement for consent provisions of the Act by [regulation 34](#DLM341947) or [regulation 35](#DLM341948).
 
+### Exemptions for Australian investors from requirement for consent in respect of certain overseas investments in significant business assets
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 March 2013, by [regulation 4](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000403) of the Overseas Investment (Australia) Amendment Regulations 2013 (SR 2013/4).
+
+</details>
+
+<a id="DLM5051601"></a>
+
+#### 36A Exemptions in Schedule 5 apply
+
+The exemptions in [Schedule 5](#DLM5051606) apply to certain overseas investment transactions entered into on or after 1 March 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36A: inserted, on 1 March 2013, by [regulation 4](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000403) of the Overseas Investment (Australia) Amendment Regulations 2013 (SR 2013/4).
+
+</details>
+
 ### Applications for exemptions
 
 <a id="DLM341951"></a>
@@ -833,6 +853,215 @@ TrustPower Limited
 
 </details>
 
+<a id="DLM5051606"></a>
+
+## Schedule 5 Exemptions for Australian investors from requirement for consent in respect of certain overseas investments in significant business assets
+
+[r 36A](#DLM5051601)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 1 March 2013, by [regulation 5](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000405) of the Overseas Investment (Australia) Amendment Regulations 2013 (SR 2013/4).
+
+</details>
+
+<a id="DLM5051607"></a>
+
+#### 1 Overview of schedule
+
+(1) This schedule implements certain obligations in the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement signed at Wellington on 16 February 2011 in respect of certain investments in New Zealand significant business assets by Australian investors.
+
+(2) This clause is intended only as a guide to the general scheme and effect of this schedule.
+
+<a id="DLM5051608"></a>
+
+#### 2 Interpretation of schedule
+
+In this schedule, unless the context otherwise requires,—
+
+**Australia** does not include its external territories
+
+**Australian entity** means an enterprise located in Australia that is constituted or organised under Australian law
+
+**Australian Government** includes—
+
+- (a) the Crown in right of Australia; and
+- (b) an Australian State or territory; and
+- (c) Australian regional or local government
+
+**Australian Government investor** has the meaning set out in [clause 8](#DLM5051652)
+
+**Australian individual** means an individual who is, under Australian law,—
+
+- (a) an Australian citizen; or
+- (b) a permanent resident of Australia
+
+**Australian investor** means an Australian non-Government investor or an Australian Government investor
+
+**Australian non-Government investor** has the meaning set out in [clause 5](#DLM5051644)
+
+**branch** means an enterprise located in Australia that is constituted or organised under the law of any country other than Australia
+
+**enterprise** means any of the following, whether acting for profit or not:
+
+- (a) a body corporate:
+- (b) a trust (including a unit trust):
+- (c) a partnership:
+- (d) a sole proprietorship:
+- (e) a joint venture:
+- (f) any other unincorporated body of persons
+
+**foreign Government investor** means 1 or more of the following:
+
+- (a) the Government, or any part of the Government (including regional or local government), of a country, or a part of a country, other than Australia or New Zealand:
+- (b) an enterprise in relation to which an investor referred to in paragraph (a) has a 25% or more ownership or control interest
+
+**GDP implicit price deflator index value** has the meaning set out in [clause 9](#DLM5051655)
+
+**March 2012 value** has the meaning set out in [clause 10](#DLM5051656)
+
+**specified investor** has the meaning set out in [clause 5(2)](#DLM5051644)
+
+**threshold for Australian Government investments** has the meaning set out in [clause 7](#DLM5051649)
+
+**threshold for Australian non-Government investments** has the meaning set out in [clause 4](#DLM5051641).
+
+### Australian non-Government investments in significant business assets
+
+<a id="DLM5051640"></a>
+
+#### 3 Consent not required for certain Australian non-Government investments
+
+(1) An overseas investment in significant business assets by an Australian non-Government investor is exempt from the requirement in [section 10(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act for consent if the following conditions are met:
+
+- (a) the transaction would not be an overseas investment in significant business assets under the Act if the references in [section 13(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act to $100 million were references to the threshold for Australian non-Government investments; and
+- (b) as a result of the transaction, no overseas person or associate of an overseas person (either alone or together with its associates) acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, other than an Australian non-Government investor.
+
+(2) For the purposes of subclause (1)(b), a person (**P**) does not acquire rights or interests in securities, or establish a business, or acquire property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, only because the Australian non-Government investor (**S**) is a subsidiary of P.
+
+(3) However, subclause (2) does not apply if P is an Australian Government investor, or a foreign Government investor, with a 25% or more ownership or control interest in S.
+
+<a id="DLM5051641"></a>
+
+#### 4 Threshold for Australian non-Government investments
+
+(1) The threshold for Australian non-Government investments is—
+
+- (a) $477 million until the close of 31 December 2013:
+- (b) in each subsequent year beginning on 1 January, the greater of—
+  - (i) a new threshold calculated in accordance with subclause (2); and
+  - (ii) the previous year's threshold.
+
+(2) The new threshold for the purposes of subclause (1)(b)(i) must be calculated using the following formula (and rounded to the nearest $1 million):
+
+|  |
+| --- |
+| $477 million × GDP implicit price deflator index value |
+| March 2012 value |
+
+<a id="DLM5051644"></a>
+
+#### 5 Meaning of Australian non-Government investor
+
+(1) In this schedule, **Australian non-Government investor** means an investor that acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, as a result of an overseas investment and that—
+
+- (a) is—
+  - (i) an Australian individual; or
+  - (ii) an Australian entity or branch—
+    - (A) that carries on substantive business operations in Australia; or
+    - (B) in relation to which 1 or more specified investors, directly or indirectly, have a more than 75% ownership or control interest; and
+- (b) is not an Australian Government investor or a foreign Government investor.
+
+(2) In this clause, **specified investor** means 1 or more of the following:
+
+- (a) 1 or more Australian individuals:
+- (b) 1 or more individuals who are New Zealand citizens or who are ordinarily resident in New Zealand.
+
+(3) In this clause, a person (**A**) has a more than 75% ownership or control interest in another person (**B**) if A has—
+
+- (a) a beneficial entitlement to, or a beneficial interest in, more than 75% of B’s securities; or
+- (b) the power to control the composition of more than 75% of the governing body of B; or
+- (c) the right to exercise or control the exercise of more than 75% of the voting power at a meeting of B.
+
+(4) Despite subclause (1), a person (**C**) is not an Australian non-Government investor if C, in relation to the overseas investment,—
+
+- (a) is an agent, trustee, or representative of an overseas person that is not an Australian non-Government investor (**D**); or
+- (b) acts in any way on behalf of D; or
+- (c) is subject to D's direction, control, or influence.
+
+### Australian Government investments in significant business assets
+
+<a id="DLM5051648"></a>
+
+#### 6 Consent not required for certain Australian Government investments
+
+(1) An overseas investment in significant business assets by an Australian Government investor is exempt from the requirement in [section 10(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act for consent if the following conditions are met:
+
+- (a) the transaction would not be an overseas investment in significant business assets under the Act if the references in [section 13(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act to $100 million were references to the threshold for Australian Government investments; and
+- (b) as a result of the transaction, no overseas person or associate of an overseas person (either alone or together with its associates) acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, other than an Australian investor.
+
+(2) For the purposes of subclause (1)(b), a person (**P**) does not acquire rights or interests in securities, or establish a business, or acquire property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, only because the Australian Government investor (**S**) is a subsidiary of P.
+
+(3) However, subclause (2) does not apply if P is a foreign Government investor with a 25% or more ownership or control interest in S.
+
+<a id="DLM5051649"></a>
+
+#### 7 Threshold for Australian Government investments
+
+(1) The threshold for Australian Government investments is—
+
+- (a) $100 million until the close of 31 December 2013:
+- (b) in each subsequent year beginning on 1 January, the greater of—
+  - (i) a new threshold calculated in accordance with subclause (2); and
+  - (ii) the previous year's threshold.
+
+(2) The new amount for the purposes of subclause (1)(b)(i) must be calculated using the following formula (and rounded to the nearest $1 million):
+
+|  |
+| --- |
+| $100 million × GDP implicit price deflator index value |
+| March 2012 value |
+
+<a id="DLM5051652"></a>
+
+#### 8 Meaning of Australian Government investor
+
+(1) In this schedule, **Australian Government investor** means an investor that acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, as a result of an overseas investment and that—
+
+- (a) is—
+  - (i) the Australian Government; or
+  - (ii) an Australian entity or branch in relation to which the Australian Government has a 25% or more ownership or control interest; and
+- (b) is not a foreign Government investor.
+
+(2) Despite subclause (1), a person (**C**) is not an Australian Government investor if C, in relation to the overseas investment,—
+
+- (a) is an agent, trustee, or representative of an overseas person that is not an Australian Government investor (**D**); or
+- (b) acts in any way on behalf of D; or
+- (c) is subject to D's direction, control, or influence.
+
+### Miscellaneous provisions about indexing
+
+<a id="DLM5051655"></a>
+
+#### 9 Meaning of GDP implicit price deflator index value
+
+The GDP implicit price deflator index value to be used in the calculations in [clauses 4](#DLM5051641) and [7](#DLM5051649) is the first value published by Statistics New Zealand in the implicit price deflator table in the quarterly gross domestic product release for the most recent year ended on 31 March.
+
+<a id="DLM5051656"></a>
+
+#### 10 Meaning of March 2012 value
+
+For the purposes of [clauses 4(2)](#DLM5051641) and [7(2)](#DLM5051649), **March 2012 value** means the latest version of the GDP implicit price deflator index value for the year ended on 31 March 2012 as published by Statistics New Zealand.
+
+<a id="DLM5051658"></a>
+
+#### 11 Publication of thresholds
+
+The regulator must, each year,—
+
+- (a) publish the threshold for Australian non-Government investments and the threshold for Australian Government investments for that year on an Internet site maintained by or on behalf of the regulator; and
+- (b) notify those thresholds in the *Gazette*.
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -999,7 +1228,7 @@ Date of notification in *Gazette*: 16 December 2010.
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1011,7 +1240,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1039,6 +1268,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Overseas Investment (Australia) Amendment Regulations 2013](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM4219400) (SR 2013/4)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
