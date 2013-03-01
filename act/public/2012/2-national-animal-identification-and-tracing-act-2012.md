@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2013-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 1 March 2013
 
 **Assent:** 20 February 2012
 
@@ -64,6 +64,7 @@ Schedule 1, in relation to deer (cattle was brought into force by OIC on 1 July 
 <details><summary>Amendment history</summary>
 
 - Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the [National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113).
+- Section 2: Schedule 1 brought into force for all purposes, on 1 March 2013, by [section 2(3)(b)](#DLM3752700).
 
 </details>
 
@@ -3463,7 +3464,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 ### 1 General
 
-This is a reprint of the National Animal Identification and Tracing Act 2012. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Animal Identification and Tracing Act 2012. The reprint incorporates all the amendments to the Act as at 1 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3505,3 +3506,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113)
+
+National Animal Identification and Tracing Act 2012 (2012 No 2): [section 2(3)(b)](#DLM3752700)
