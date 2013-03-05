@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2012-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2013-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2012
+**Version as at:** 5 March 2013
 
 **Assent:** 28 August 1990
 
@@ -183,11 +183,6 @@ Title
 
 **prescribed petroleum operations** means petroleum operations prescribed for the purposes of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) by regulations made under that Act
 
-**prison**—
-
-- (a) means a prison within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); and
-- (b) includes a facility attached to a prison
-
 **publish** means—
 
 - (a) insert in any newspaper or other periodical publication printed, published, or distributed in New Zealand; or
@@ -283,7 +278,7 @@ and **advertise** has a corresponding meaning
   - (iii) a sleeping compartment, for the time being assigned to a passenger or passengers, on a train; or
   - (iv) a cabin, for the time being assigned to only 1 employee or volunteer, or to the master or owner, on a ship; or
   - (v) a sleeping compartment, for the time being assigned to only 1 employee or volunteer, on a train; or
-  - (vi) a prison cell; or
+  - (vi) *\[Repealed\]*
   - (vii) a dwellinghouse occupied by the employer.
 
 (2) For the purposes of the definition of **of the same kind** in subsection (1),—
@@ -350,8 +345,7 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **point of sale**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **pouch pack**: repealed, on 23 July 2012, by [section 7(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) **prescribed petroleum operations**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) **prison**: substituted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) **prison**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) **prison**: repealed, on 5 March 2013, by [section 48(2)](../2013/5-corrections-amendment-act-2013.md#DLM5016205) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(1) **publish** paragraph (ha): inserted, on 29 July 1997, by [section 2(2)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409915) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) **registered school**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **residential disability care institution**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -371,6 +365,7 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **variant**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **volunteer**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **workplace**: substituted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) **workplace** paragraph (e)(vi): repealed, on 5 March 2013, by [section 48(3)](../2013/5-corrections-amendment-act-2013.md#DLM5016205) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(2): added, on 11 December 2003, by [section 3(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(3): added, on 11 December 2003, by [section 3(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
@@ -499,25 +494,13 @@ An employer may permit smoking in a vehicle provided by the employer and normall
 
 #### 6A Smoking in prison cells
 
-(1) The superintendent of a prison must ensure that there is a written policy on smoking in the prison's cells, prepared for the protection of the health of employees and inmates.
-
-(2) The policy—
-
-- (a) must be based on the principles that—
-  - (i) as far as is reasonably practicable, an employee or inmate who does not smoke, or does not wish to smoke in the prison, must be protected from smoke arising from smoking in the prison's cells:
-  - (ii) unless it is not reasonably practicable to do otherwise, an inmate who does not wish to smoke in his or her cell must not be required to share it with an inmate who does wish to smoke in it; and
-- (b) must state the procedure for making complaints under this Part.
-
-(3) The superintendent—
-
-- (a) must ensure that the policy complies with subsection (2); and
-- (b) must take all reasonably practicable steps to ensure that the policy is complied with.
-
 <details><summary>Amendment history</summary>
 
-- Section 6A: inserted, on 10 December 2004, by [section 5](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235535) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 6A: repealed, on 5 March 2013, by [section 48(4)](../2013/5-corrections-amendment-act-2013.md#DLM5016205) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM223931"></a>
 
@@ -2599,7 +2582,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ### 1 General
 
-This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 23 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Smoke-free Environments Act 1990. The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2640,6 +2623,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Corrections Amendment Act 2013 (2013 No 5): [section 48](../2013/5-corrections-amendment-act-2013.md#DLM5016205)
+
 New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
 
 [Smoke-free Environments (Controls and Enforcement) Amendment Act 2011](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418502) (2011 No 53)
@@ -2657,8 +2642,6 @@ Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/jo
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
-
-Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
 Civil Aviation Amendment Act 2004 (2004 No 8): [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md)
 
