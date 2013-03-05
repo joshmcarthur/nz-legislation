@@ -9,11 +9,19 @@ assent: "2010-04-12"
 
 # Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2010-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2013-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 March 2013
 
 **Assent:** 12 April 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -48,7 +56,7 @@ The purpose of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**2013 election** means the triennial general election of members of ECan that (subject to [section 11](../2001/35-local-electoral-act-2001.md#DLM93442) of the Local Electoral Act 2001) must be held on the second Saturday in October 2013
+**2016 election** means the triennial general election of members of ECan that (subject to [section 11](../2001/35-local-electoral-act-2001.md#DLM93442) of the Local Electoral Act 2001) must be held on the second Saturday in October 2016
 
 **Canterbury region** means the region of ECan
 
@@ -62,13 +70,11 @@ The purpose of this Act is to—
 
 **Environment Canterbury** or **ECan** means the Canterbury Regional Council constituted by the Local Government (Canterbury Region) Reorganisation Order 1989 (*Gazette*, 1989, p 2296)
 
-**Hurunui WCO application** has the meaning given in [Part 2](#DLM2850503) of Schedule 2
-
 **Minister** means the Minister for the Environment
 
 **Minister of Local Government** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**next election** means the next general election of members of ECan held under [section 8](../2001/35-local-electoral-act-2001.md#DLM93439) of the Local Electoral Act 2001 after the commencement of this Act or the 2013 election, whichever occurs first
+**next election** means the next general election of members of ECan held under [section 8](../2001/35-local-electoral-act-2001.md#DLM93439) of the Local Electoral Act 2001 after the commencement of this Act or the 2016 election, whichever occurs first
 
 **permit** has the meaning given in [section 33](#DLM2850402)
 
@@ -103,6 +109,14 @@ The purpose of this Act is to—
 (4) Any term or expression that is defined in the RMA and used, but not defined, in Part 3 of this Act has the same meaning as in the RMA.
 
 (5) This Act prevails where there is any inconsistency between this Act and the RMA, the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **2016 election**: amended, on 5 March 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 4(1) **Hurunui WCO application**: repealed, on 5 March 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 4(1) **next election**: amended, on 5 March 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+
+</details>
 
 <a id="DLM2850363"></a>
 
@@ -281,6 +295,24 @@ The responsible Ministers may at any time amend the terms of reference for the c
 - (a) notify the removal or resignation of a commissioner in the *Gazette*; and
 - (b) give a copy of the notice of removal or resignation to ECan.
 
+<a id="DLM5064011"></a>
+
+#### 17A Review
+
+(1) The responsible Ministers must begin a review of ECan on 1 March 2014.
+
+(2) The review must cover—
+
+- (a) the governance structure of ECan; and
+- (b) the membership of ECan; and
+- (c) ECan's powers and functions under [Part 3](#DLM2850395).
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 5 March 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+
+</details>
+
 <a id="DLM2850379"></a>
 
 #### 18 Commissioners' remuneration and expenses
@@ -317,17 +349,31 @@ During their term of office, the commissioners constitute the governing body of 
 
 The commissioners must as soon as practicable establish a process for seeking advice from the mayors of the territorial authorities in the Canterbury region on local issues that affect the exercise of the powers, and the performance of the functions, of ECan.
 
-### 2010 election for members of ECan
+### 2010 and 2013 elections for members of ECan
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 5 March 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+
+</details>
 
 <a id="DLM2850385"></a>
 
-#### 22 2010 election for members of ECan must not be held
+#### 22 2010 and 2013 elections for members of ECan must not be held
 
-(1) The triennial general election of members of ECan that would otherwise be held on the second Saturday in October 2010 (the **2010 election**) must not be held and to that extent [section 10(2)](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001 does not apply.
+(1) The triennial general elections of members of ECan that would otherwise be held on the second Saturday in October 2010 (the **2010 election**) and in October 2013 must not be held and to that extent [section 10(2)](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001 does not apply.
 
 (2) A notice given by an electoral officer in respect of the 2010 election under [section 52](../2001/35-local-electoral-act-2001.md#DLM94326) of the Local Electoral Act 2001 is of no force or effect.
 
 (3) If a notice referred to in subsection (2) has been given before the commencement of this section, the electoral officer must as soon as practicable give public notice that the 2010 election will not be held.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 5 March 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 22(1): amended, on 5 March 2013, by [section 7(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 22(1): amended, on 5 March 2013, by [section 7(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+
+</details>
 
 ### Next election
 
@@ -834,7 +880,13 @@ The Environment Court has no jurisdiction under this subpart and no person may m
 - (a) a hearing has not commenced, the application must be returned to the Minister and [clauses 1 to 3](#DLM2850496) of Schedule 2 apply:
 - (b) a hearing has commenced, [clauses 4](#DLM2850500) and [5](#DLM2850502) of Schedule 2  apply.
 
-(2) [Part 2](#DLM2850503) of Schedule 2 applies to ECan's exercise of its powers and performance of its functions in relation to the Hurunui WCO application.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2): repealed, on 5 March 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+
+</details>
 
 <a id="DLM2850448"></a>
 
@@ -1138,148 +1190,57 @@ The expiry and repeal of the provisions of [subpart 3](#DLM2850425) of Part 3 do
 
 ### Part 2 Hurunui WCO application
 
-<a id="DLM2850504"></a>
+<details><summary>Amendment history</summary>
 
-#### 6 Interpretation
+- Schedule 2 Part 2: repealed, on 5 March 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
 
-In this Part of this schedule,—
+</details>
 
-**Hurunui report** means the report on the Hurunui WCO application by a special tribunal under [section 208](../1991/69-resource-management-act-1991.md#DLM236763) of the RMA dated 14 August 2009
+*\[Repealed\]*
 
-**Hurunui River** means the waters of that part of the Hurunui River in respect of which the Hurunui WCO application applies, namely—
+**Notes**
 
-- (a) the main stem of the upper Hurunui River and all of its lakes, tributaries and contributing waters (including hydraulically connected groundwaters), from its source in the Main Divide of the Southern Alps down to immediately above its confluence with the Mandamus River (at or about NZMS 260 M33 736238) (**Upper Hurunui Waters**); and
-- (b) the main stem of the lower Hurunui River from immediately above its confluence with the Mandamus River (at or about NZMS 260 M33 736238) down to the sea (**Lower Hurunui River**)
+### 1 General
 
-**Hurunui WCO application** means the WCO application in respect of the Hurunui River made under [section 201](../1991/69-resource-management-act-1991.md#DLM236755) of the RMA on 30 August 2007 jointly by the New Zealand Fish and Game Council, the North Canterbury Fish and Game Council, and the New Zealand Recreational Canoeing Association
+This is a reprint of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010. The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
 
-**revised application** means a revised application (if any) for a Hurunui WCO submitted under [clause 9(b)](#DLM2850369).
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-<a id="DLM2850515"></a>
+### 2 Status of reprints
 
-#### 7 Jurisdiction of Environment Court removed in relation to Hurunui WCO application
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Despite anything in the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) or any other enactment, on and from the commencement date, the Environment Court does not have jurisdiction to conduct, or to continue to conduct, an inquiry in respect of the Hurunui report.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-<a id="DLM2850516"></a>
+### 3 How reprints are prepared
 
-#### 8 Minister to forward Hurunui WCO application to ECan
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-Not later than 20 working days after the commencement day, the Minister must forward to ECan—
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-- (a) a copy of the Hurunui WCO application; and
-- (b) a copy of all submissions made to the special tribunal under [section 205](../1991/69-resource-management-act-1991.md#DLM236759) of the RMA in respect of that application.
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-<a id="DLM2850517"></a>
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-#### 9 Notice to applicant and submitters
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-As soon as practicable after ECan has received the documents from the Minister under [clause 8](#DLM2850368), ECan must give notice in writing to the applicant and the submitters that,—
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-- (a) by virtue of [section 46](#DLM2850426) and [clause 7](#DLM2850515), the Environment Court has no jurisdiction in relation to the Hurunui report; and
-- (b) the applicant may, not later than 30 working days after the date of the notice, submit a revised application to take into account the matters that must be considered under [sections 50](#DLM2850432) and [57](#DLM2850441); and
-- (c) on the expiry of that 30-working-day period, submitters may make a submission on any revised application submitted under paragraph (b); and
-- (d) ECan will consider and report on the revised application, if there is one, or otherwise on the Hurunui WCO application, in accordance with this clause and [clauses 10 to 14](#DLM2850371).
+### 5 List of amendments incorporated in this reprint (most recent first)
 
-<a id="DLM2850518"></a>
-
-#### 10 Notice to submitters
-
-As soon as practicable after the expiry of 30 working days from the date of the notice given under [clause 9](#DLM2850369), ECan must notify submitters in writing—
-
-- (a) that a revised application has been submitted, setting out—
-  - (i) a description of the revised application; and
-  - (ii) where the revised application and any relevant information held by ECan may be viewed; and
-  - (iii) in relation to any revised application, that the submitters have 30 working days in which to make a written submission on the revised application and serve it on—
-    - (A) the applicant; and
-    - (B) ECan; and
-  - (iv) that unless a submission is received in accordance with clause 9(c), ECan will consider the submission on the Hurunui WCO application made by the submitter to the special tribunal as if it were a submission made on the revised application; or
-- (b) if no revised application is received by the due date, that—
-  - (i) no revised application has been submitted; and
-  - (ii) the submissions already lodged with ECan will be considered in relation to the original application.
-
-<a id="DLM2850519"></a>
-
-##### *Process for ECan's consideration*
-
-<a id="DLM2850520"></a>
-
-#### 11 Time limits, further information, and submissions
-
-(1) The provisions of the RMA set out in subclause (2) apply to ECan's consideration of the Hurunui WCO application or any revised application as if—
-
-- (a) every reference to a consent authority were a reference to ECan; and
-- (b) every reference to an application for a resource consent were a reference to the Hurunui WCO application or any revised application; and
-- (c) every reference to a resource consent were a reference to a water conservation order in respect of the Hurunui River; and
-- (d) the reference in [section 96(6)(a)](../1991/69-resource-management-act-1991.md#DLM234329) of the RMA to the time allowed by [section 97](../1991/69-resource-management-act-1991.md#DLM234332) of that Act were a reference to the time allowed by [clause 10](#DLM2850518).
-
-(2) The provisions of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) are––
-
-- (a) [section 37](../1991/69-resource-management-act-1991.md#DLM233046) (which relates to waiver and extension of time limits); and
-- (b) [section 92](../1991/69-resource-management-act-1991.md#DLM233884) (which relates to further information that may be requested); and
-- (c) [section 96(5) and (6)](../1991/69-resource-management-act-1991.md#DLM234329) (which relate to the making of submissions); and
-- (d) [section 98](../1991/69-resource-management-act-1991.md#DLM234335) (which requires the applicant to be advised of submissions).
-
-(3) A person who makes a submission opposing the making of a WCO in respect of the Hurunui River must specify the reasons why the person considers that the proposed order is not justified in terms of [sections 50](#DLM2850432) and [57](#DLM2850441).
-
-(4) ECan may by written notice to a submitter require further information that ECan considers necessary in relation to a submission.
-
-<a id="DLM2850521"></a>
-
-#### 12 Right to make submission or be heard
-
-No person may make a submission to, or be heard by, ECan under this Part other than—
-
-- (a) the applicant; or
-- (b) persons who made a submission to the special tribunal hearing the Hurunui WCO application.
-
-<a id="DLM2850522"></a>
-
-#### 13 Hearing
-
-(1) ECan must conduct a hearing into the Hurunui WCO application or revised application.
-
-(2) [Sections 39 to 42](../1991/69-resource-management-act-1991.md#DLM233065), [99 to 100](../1991/69-resource-management-act-1991.md#DLM234338), and [101(1) to (3)](../1991/69-resource-management-act-1991.md#DLM234345) of the RMA apply with the necessary modifications to a hearing under this clause, as if every reference—
-
-- (a) to a consent authority were a reference to ECan; and
-- (b) to a resource consent were a reference to a water conservation order.
-
-(3) Without limiting the provisions referred to in subclause (2), a hearing must be held in public at a place that is near the Hurunui River, as determined by ECan.
-
-<a id="DLM2850523"></a>
-
-#### 14 Consideration and reporting by ECan
-
-(1) After receiving any information and conducting any hearing that it considers necessary, ECan must—
-
-- (a) consider the Hurunui WCO application or revised application in accordance with [section 50](#DLM2850432); and
-- (b) report on the application; and
-- (c) give notice of that report.
-
-(2) [Section 208](../1991/69-resource-management-act-1991.md#DLM236763) of the RMA applies to the report and its notification as if—
-
-- (a) every reference to a special tribunal were a reference to ECan; and
-- (b) [section 208(2)(c)](../1991/69-resource-management-act-1991.md#DLM236763) of that Act excluded the reference to the regional council.
-
-<a id="DLM2850524"></a>
-
-##### *Further transitional matters*
-
-<a id="DLM2850525"></a>
-
-#### 15 Application of provisions of subpart 3 of Part 3 to Hurunui WCO application
-
-The following provisions of [subpart 3](#DLM2850425) of Part 3 apply to the Hurunui WCO application, ECan's report on it, and to the making or declining of an order in respect of the Hurunui River as if they referred to that application, report, or order, as the case may be:
-
-- (a) [sections 52 to 55](#DLM2850435), which relate to appeals; and
-- (b) [section 56](#DLM2850440), which relates to the making or declining of an order; and
-- (c) [section 57](#DLM2850441), which provides for the scope and effect of an order; and
-- (d) [section 59](#DLM2850445), which relates to the delegation of functions, powers, and duties by ECan.
-
-**Legislative history**
-
-2010-03-30 Introduction (Bill 130–1), first reading, second reading, committee of the whole House, third reading
-
-2010-04-12 Royal assent
-
-This Act is administered by the Ministry for the Environment.
+[Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) (2013 No 6)
