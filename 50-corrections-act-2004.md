@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 5 March 2013
 
 **Assent:** 3 June 2004
 
@@ -339,10 +339,12 @@ This Act is the Corrections Act 2004.
 
 - (a) any article that could, while in the possession of any prisoner, be harmful to that prisoner or to any other person:
 - (b) any drug, alcohol, or other intoxicating substance:
+- (ba) tobacco:
+- (bb) any equipment used for smoking tobacco or any other substance:
 - (c) any electronic communication device:
 - (d) any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
 - (e) in relation to any person, any thing that may not lawfully be retained in the person's possession:
-- (f) any article or thing that is in the possession of any person in contravention or intended contravention of [section 128](#DLM296503), [section 129(a)](#DLM296504), [section 141](#DLM296517), [section 143](#DLM296520), or [section 144](#DLM296522):
+- (f) any article or thing that is in the possession of any person in contravention or intended contravention of [section 128](#DLM296503), [section 129(a)](#DLM296504), section 129(aa), [section 141](#DLM296517), [section 143](#DLM296520), or [section 144](#DLM296522):
 - (fa) any thing or substance that could be used to tamper with any sample that a prisoner is required to supply in accordance with a prescribed procedure under [section 124](#DLM296097):
 - (g) any offensive weapon within the meaning of [section 202A](../1961/43-crimes-act-1961.md#DLM329710) of the Crimes Act 1961:
 - (h) any disabling substance within the meaning of that section:
@@ -391,7 +393,10 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **prison management contract**: inserted, on 8 December 2009, by [section 4](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888317) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (a)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (b)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **unauthorised item** paragraph (ba): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) **unauthorised item** paragraph (bb): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (c): substituted, on 3 April 2009, by [section 4(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **unauthorised item** paragraph (f): amended, on 5 March 2013, by [section 4(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (fa): inserted, on 3 April 2009, by [section 4(7)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -3142,11 +3147,11 @@ Particulars of a recording of a prisoner call must not be received in evidence b
 
 #### 124 Prisoner may be required to submit to drug or alcohol test
 
-(1) An officer may, in any of the situations referred to in subsection (2), require a prisoner to submit to any prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs, consumed alcohol, or both.
+(1) An officer may, in any of the situations referred to in subsection (2) and subject to any limitations prescribed by regulations, require a prisoner to submit to any prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs, consumed alcohol, or both.
 
 (2) The situations referred to in subsection (1) are as follows:
 
-- (a) if the prison manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129](#DLM296504) or [section 130(1)](#DLM296505):
+- (a) if the prison manager suspects, on reasonable grounds, that the prisoner has committed an offence against [section 129](#DLM296504) or [section 130(1)](#DLM296505):
 - (b) if the prisoner's name has been selected under a random-testing programme established by regulations made under this Act for purposes set out in those regulations:
 - (c) if the prisoner is a voluntary participant in any programme, regime, or custodial arrangement—
   - (i) that has as one of its aims the reduction of drug and alcohol use among prisoners; and
@@ -3163,6 +3168,8 @@ Particulars of a recording of a prisoner call must not be received in evidence b
 
 <details><summary>Amendment history</summary>
 
+- Section 124(1): amended, on 5 March 2013, by [section 32(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035973) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 124(2)(a): amended, on 5 March 2013, by [section 32(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035973) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 124(2)(c)(i): amended, on 3 April 2009, by [section 20(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098342) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 124(2)(d): added, on 3 April 2009, by [section 20(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098342) of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -3252,11 +3259,12 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 
 <a id="DLM296504"></a>
 
-#### 129 Offences by prisoners relating to drugs and alcohol
+#### 129 Offences by prisoners relating to drugs, alcohol, and smoking
 
 Every prisoner commits an offence against discipline who,—
 
 - (a) without the authority of a medical officer or unless [section 79(3)](#DLM296011) applies, uses any drug or consumes alcohol (whether inside or outside a prison); or
+- (aa) smokes tobacco or any other substance inside a prison; or
 - (b) having been required under [section 124](#DLM296097) to submit to a prescribed procedure,—
   - (i) refuses to comply with the requirement; or
   - (ii) without reasonable excuse, fails to comply with the requirement; or
@@ -3266,7 +3274,9 @@ Every prisoner commits an offence against discipline who,—
 
 <details><summary>Amendment history</summary>
 
+- Section 129 heading: amended, on 5 March 2013, by [section 34(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 129(a): amended, on 3 April 2009, by [section 22](../2009/3-corrections-amendment-act-2009.md#DLM1098344) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 129(aa): inserted, on 5 March 2013, by [section 34(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -4181,6 +4191,33 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 </details>
 
+### Status of certain rules and regulations relating to smoking in prisons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 March 2013, by [section 39](../2013/5-corrections-amendment-act-2013.md#DLM5016201) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
+<a id="DLM5066217"></a>
+
+#### 179AA Status of certain rules and regulations relating to smoking in prisons
+
+(1) On and from 12 February 2013, the following rules and regulations must be treated as if they were made after [Part 3](../2013/5-corrections-amendment-act-2013.md#DLM5016204) of the Corrections Amendment Act 2013 came into force:
+
+- (a) any rule made before 12 February 2013 by a prison manager under [section 33](#DLM295437) that forbids prisoners to smoke tobacco or any other substance, or forbids prisoners to possess tobacco or any tobacco-related item; and
+- (b) [regulations 4](../../../secondary-legislation/pco-drafted/2012/310-corrections-amendment-regulations-2012.md#DLM4770207) and [6](../../../secondary-legislation/pco-drafted/2012/310-corrections-amendment-regulations-2012.md#DLM4770216) of the Corrections Amendment Regulations 2012.
+
+(2) On and from 12 February 2013, no proceedings may be brought against the Crown questioning the validity of any rules or regulations referred to in subsection (1).
+
+(3) Nothing in this section affects proceedings commenced before 12 February 2013 to the extent that any relief sought or granted in those proceedings relates only to the period before 12 February 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 179AA: inserted, on 5 March 2013, by [section 39](../2013/5-corrections-amendment-act-2013.md#DLM5016201) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
 ### Emergency management
 
 <details><summary>Amendment history</summary>
@@ -4936,7 +4973,7 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 (3) Without limiting subsection (1)(h), every report referred to in that paragraph must include—
 
 - (a) a summary of—
-  - (i) the reports forwarded to the chief executive under [section 199D(2) and (3)](#DLM2633815); and
+  - (i) the reports forwarded to the chief executive under [section 199D(1A), (2), and (3)](#DLM2633815); and
   - (ii) the reports made to the chief executive under [section 199E(3)(b)](#DLM2633816)—
 
   during the year to which the annual report relates; and
@@ -4949,6 +4986,7 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 
 - Section 190(1): amended, on 25 January 2005, by [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 190(1)(b)(i): amended, on 15 December 2005, by [section 5](../2005/97-corrections-amendment-act-2005.md#DLM361180) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 190(3)(a)(i): amended, on 5 March 2013, by [section 41](../2013/5-corrections-amendment-act-2013.md#DLM4035982) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 190(3)(a)(i): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 190(3)(a)(ii): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
@@ -5134,6 +5172,48 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 
 </details>
 
+<a id="DLM5066222"></a>
+
+#### 199AA Delegation of powers and functions of chief executive to contractor
+
+(1) Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, but subject to [section 10](#DLM295406) of this Act, the chief executive may delegate to a contractor or an employee of a contractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
+
+(2) Subject to any general or special directions given or conditions imposed by the chief executive, a contractor or an employee of a contractor to whom any functions or powers are delegated may perform those functions or exercise those powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(3) A contractor or an employee of a contractor who has been delegated any functions or powers under subsection (1) may with the prior written approval of the chief executive delegate those functions or powers to an employee of the contractor.
+
+(4) A contractor or an employee of a contractor who appears to act under a delegation is presumed to be acting in accordance with its terms and conditions in the absence of evidence to the contrary.
+
+(5) A delegation made under this section is revocable at any time in writing and until it is revoked continues in force according to its tenor, despite the fact that the chief executive by whom it was made may have ceased to hold office, and continues to have effect as if made by the successor in office of that chief executive.
+
+(6) A delegation under this section does not affect the exercise of any function or power by the chief executive or the responsibility of the chief executive for the actions of any person acting under the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 199AA: inserted, on 5 March 2013, by [section 42](../2013/5-corrections-amendment-act-2013.md#DLM4035983) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
+<a id="DLM5066225"></a>
+
+#### 199AB Delegation of powers and functions of chief executive to subcontractor
+
+(1) Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, but subject to [section 10](#DLM295406) of this Act, the chief executive may delegate to a subcontractor referred to in [section 199C](#DLM2633814) or an employee of that subcontractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
+
+(2) Subject to any general or special directions given or conditions imposed by the chief executive, a subcontractor or employee of that subcontractor to whom the functions or powers are delegated may perform those functions or exercise those powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(3) A subcontractor or an employee of a subcontractor who has been delegated any functions or powers under subsection (1) may with the prior written approval of the chief executive delegate those functions or powers to an employee of the subcontractor.
+
+(4) A subcontractor or an employee of a subcontractor who appears to act under a delegation is presumed to be acting in accordance with its terms and conditions in the absence of evidence to the contrary.
+
+(5) [Section 199AA(5) and (6)](#DLM5066222) apply to a delegation under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 199AB: inserted, on 5 March 2013, by [section 42](../2013/5-corrections-amendment-act-2013.md#DLM4035983) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
 <a id="DLM2633812"></a>
 
 #### 199A Delegation of powers and functions of contractor
@@ -5196,6 +5276,13 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1) If there is any variation of the controlling interests in a contractor, that contractor must promptly give notice of that variation to the chief executive and to the monitor appointed in respect of that prison under [section 199E(1)(a)](#DLM2633816).
 
+(1A) A contractor must, at any intervals (not exceeding 4 months) that are determined by the chief executive, report in writing to the chief executive on—
+
+- (a) the exercise of any functions, duties, or powers delegated under [sections 199AA](#DLM5066222) and [199A](#DLM2633812) to the contractor or an employee of the contractor; and
+- (b) the exercise of any functions, powers, or duties by an employee of the contractor who is an approved employee within the meaning of any regulations made under this Act.
+
+(1B) A subcontractor referred to in [section 199C](#DLM2633814) must, at any intervals (not exceeding 4 months) that are determined by the chief executive, report in writing on the exercise of any functions, duties, or powers, delegated under [section 199AB](#DLM5066225) to the subcontractor or employee of that subcontractor.
+
 (2) The manager of a contract prison must, at any intervals (not exceeding 4 months) that are determined by the chief executive, arrange for written reports on the following matters to be prepared and forwarded to the chief executive and to the monitor appointed in respect of that prison under [section 199E(1)(a)](#DLM2633816):
 
 - (a) the training provided to staff members of the prison (including the amount and quality of that training), and the level of training achieved by those staff members:
@@ -5230,6 +5317,8 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Section 199D: inserted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199D(1A): inserted, on 5 March 2013, by [section 43](../2013/5-corrections-amendment-act-2013.md#DLM4035985) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 199D(1B): inserted, on 5 March 2013, by [section 43](../2013/5-corrections-amendment-act-2013.md#DLM4035985) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -5283,6 +5372,13 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
   - (ii) any prisoner or former prisoner; or
   - (iii) any staff member or former staff member of that prison.
 
+(2A) Every contractor must ensure that any monitor has free and unfettered access to the following persons, but only during their work hours:
+
+- (a) all employees of the contractor who—
+  - (i) are not staff members of the contract prison managed by that contractor; and
+  - (ii) are exercising, in respect of that prison, the functions and powers of the chief executive or the contractor under a delegation; and
+- (b) all employees of the contractor who are approved employees (within the meaning of any regulations made under this Act).
+
 (3) Despite subsection (2), a monitor must not be given access to the medical records of any person unless that person consents to that access.
 
 1954 No 51 s 4H
@@ -5290,6 +5386,7 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Section 199F: inserted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199F(2A): inserted, on 5 March 2013, by [section 44](../2013/5-corrections-amendment-act-2013.md#DLM4035986) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -5315,7 +5412,7 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 - (h) the procedures in place to assess—
   - (i) the suitability of persons for appointment or engagement under [section 11(2) and (4)](#DLM295408) in the prison; and
   - (ii) the ongoing suitability of persons so appointed or engaged:
-- (i) the matters in respect of which the monitor is entitled to receive a report under [section 199D(2) or (3)](#DLM2633815).
+- (i) the matters in respect of which the monitor is entitled to receive a report under [section 199D(1A), (2), and (3)](#DLM2633815).
 
 (2) Without limiting [section 199E(3)](#DLM2633816), a monitor appointed in respect of a contract prison under section 199E(1)(a) may, at the request of the chief executive or on the monitor's own initiative, investigate any matter relating to that prison, or any prisoner in that prison, and report to the chief executive the results of that examination.
 
@@ -5328,6 +5425,7 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Section 199G: inserted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199G(1)(i): amended, on 5 March 2013, by [section 45](../2013/5-corrections-amendment-act-2013.md#DLM4035987) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -5523,6 +5621,7 @@ Regulations made under section 200(1)(c) may include (without limitation) provis
   - (ii) prescribing how any samples obtained from procedures may be analysed, stored, or both:
   - (iii) providing for the disposal of samples obtained from a prescribed procedure:
   - (iv) regulating access to, and the use and disclosure of, information obtained from the analysis of such samples, and providing for the destruction of such information:
+- (ma) prescribing limitations on when a prisoner may be required to submit to a prescribed procedure under [section 124](#DLM296097):
 - (n) providing for random-testing programmes, including (without limitation)—
   - (i) prescribing the purposes for which random-testing programmes may be established:
   - (ii) prescribing the principles under which random-testing programmes must operate:
@@ -5531,6 +5630,12 @@ Regulations made under section 200(1)(c) may include (without limitation) provis
   - (v) providing for the general administration of random-testing programmes.
 
 1954 No 51 s 45(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 202(ma): inserted, on 5 March 2013, by [section 46](../2013/5-corrections-amendment-act-2013.md#DLM4777720) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM297125"></a>
 
@@ -6453,23 +6558,15 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 see section 2
 
-<a id="DLM2642700"></a>
-
 #### 1 Title
 
-This Act is the [Corrections (Contract Management of Prisons) Amendment Act 2009](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888300).
-
-<a id="DLM2642701"></a>
+This Act is the Corrections (Contract Management of Prisons) Amendment Act 2009.
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="DLM2642702"></a>
-
 ## Part 2 Transitional provision and consequential amendments
-
-<a id="DLM2642703"></a>
 
 #### 7 Transitional matters
 
@@ -6477,88 +6574,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) Despite subsection (1), the contractor and the chief executive, in the name and on behalf of the Crown, may make any arrangements that they consider necessary or desirable to determine the respective liabilities of the Crown and the contractor in relation to any matter referred to in subsection (1).
 
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-<a id="DLM4851824"></a>
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-<a id="DLM4851825"></a>
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-<a id="DLM4851828"></a>
-
-## Part 1 General provisions
-
-<a id="DLM4851829"></a>
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-<a id="DLM4851830"></a>
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-<a id="DLM4851831"></a>
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-<a id="DLM4851833"></a>
-
-#### 351 Transitional provision relating to provisions brought into force under section 2
-
-(1) Despite any amendment in Part 5 of this Act,—
-
-- (a) where an application has been made under an authorising Act before the relevant commencement, and the application is not finally determined before that date, the provisions of that Act continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (b) those provisions continue to apply to a continuing warrant and to any matter relating to the warrant in all respects as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted; and
-- (c) those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
-
-(2) Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
-
-(3) In this section,—
-
-**authorising Act** means an Act amended by Part 5
-
-**continuing warrant** means a warrant or other authority issued under an authorising Act—
-
-- (a) before the relevant commencement; or
-- (b) on or after that date on an application made before that date
-
-**relevant commencement**, in relation to an authorising Act, means the commencement of a provision in Part 5 that amends an authorising Act.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6599,13 +6619,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Corrections Amendment Act 2013](../2013/5-corrections-amendment-act-2013.md#DLM4035902) (2013 No 5)
+
 Search and Surveillance Act 2012 (2012 No 24): [section 324](../2012/24-search-and-surveillance-act-2012.md#DLM2137118)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [Corrections (Use of Court Cells) Amendment Act 2009](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581000) (2009 No 60)
 
-[Corrections (Contract Management of Prisons) Amendment Act 2009](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888300) (2009 No 59)
+Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
