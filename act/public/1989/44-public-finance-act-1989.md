@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2012-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2012
+**Version as at:** 8 March 2013
 
 **Assent:** 26 July 1989
 
@@ -5753,6 +5753,14 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 
 </details>
 
+Mighty River Power Limited
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 8 March 2013, by [section 8(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+
+</details>
+
 <a id="DLM163731"></a>
 
 ## Schedule 6 Crown entities required to prepare statements of intent
@@ -5852,7 +5860,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 27 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 8 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5892,6 +5900,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
 
 [Public Finance (The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674110) (SR 2012/222)
 
