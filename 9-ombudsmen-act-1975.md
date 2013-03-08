@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2013
+**Version as at:** 8 March 2013
 
 **Assent:** 26 June 1975
 
@@ -1187,8 +1187,6 @@ Meridian Energy Limited
 
 Meteorological Service of New Zealand Limited
 
-Mighty River Power Limited
-
 Mortality review committees
 
 Museum of New Zealand Te Papa Tongarewa Board
@@ -1474,7 +1472,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 1 Part 2 Meridian Energy Limited: inserted, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Part 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 3](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165477) of the State-Owned Enterprises Order 1992 (SR 1992/181).
-- Schedule 1 Part 2 Mighty River Power Limited: inserted, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+- Schedule 1 Part 2 Mighty River Power Limited: repealed, on 8 March 2013, by [section 6(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Part 2 Mortality review committees: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Museum of New Zealand Te Papa Tongarewa Board: inserted, on 1 July 1992, by [section 36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 - Schedule 1 Part 2 National Animal Ethics Advisory Committee: inserted, on 1 January 2000, by [section 195](../1999/142-animal-welfare-act-1999.md#DLM51966) of the Animal Welfare Act 1999 (1999 No 142).
@@ -1906,7 +1904,7 @@ Wellington Regional Water Board
 
 ### 1 General
 
-This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 8 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1956,6 +1954,8 @@ State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [c
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 89](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388546)
 
 [Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/251-ombudsmen-act-schedule-1tamaki-redevelopment-company-limited-order-2012.md#DLM4693007) (SR 2012/251)
+
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 6](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323)
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
 
