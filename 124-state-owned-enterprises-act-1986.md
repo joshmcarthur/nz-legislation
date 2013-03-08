@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2012-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2012
+**Version as at:** 8 March 2013
 
 **Assent:** 18 December 1986
 
@@ -599,7 +599,7 @@ shall be transferred to a State enterprise pursuant to [section 23(1)(a)](#DLM98
 
 (1) Before a District Land Registrar issues a certificate of title in respect of any land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act, the District Land Registrar shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
 
-(2) Where any land that has been vested in a State enterprise pursuant to [section 24(1)](#DLM98075) and for which no certificate of title has been issued in the name of that enterprise, is to be transferred to any other person, the District Land Registrar shall, before issuing a certificate of title, either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land and any other matters that the District Land Registrar considers appropriate.
+(2) Where any land that has been vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act and for which no certificate of title has been issued in the name of that enterprise, is to be transferred to any other person, the District Land Registrar shall, before issuing a certificate of title, either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land and any other matters that the District Land Registrar considers appropriate.
 
 (3) A certificate in accordance with subsection (1) or subsection (2) shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated therein.
 
@@ -945,8 +945,6 @@ Meridian Energy Limited
 
 Meteorological Service of New Zealand Limited
 
-Mighty River Power Limited
-
 New Zealand Post Limited
 
 New Zealand Railways Corporation
@@ -986,7 +984,7 @@ Transpower New Zealand Limited
 - Schedule 1 MCS Limited: repealed, on 1 July 2010, by [section 16(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261085) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Schedule 1 Meridian Energy Limited: inserted, on 16 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282623) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165476) of the State-Owned Enterprises Order 1992 (SR 1992/181).
-- Schedule 1 Mighty River Power Limited: inserted, on 16 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282634) of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+- Schedule 1 Mighty River Power Limited: repealed, on 8 March 2013, by [section 4(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326320) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 National Provident Management Company Limited: repealed, on 17 April 1992, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 New Zealand Forestry Corporation Limited: repealed, on 31 May 1996, by clause 2 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Schedule 1 New Zealand Liquid Fuels Investment Limited: repealed, on 29 June 1990, by [section 2(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210985) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
@@ -1040,8 +1038,6 @@ Meridian Energy Limited
 
 Meteorological Service of New Zealand Limited
 
-Mighty River Power Limited
-
 New Zealand Post Limited
 
 Quotable Value Limited
@@ -1078,7 +1074,7 @@ Transpower New Zealand Limited
 - Schedule 2 MCS Limited: repealed, on 1 July 2010, by [section 16(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261085) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Schedule 2 Meridian Energy Limited: inserted, on 16 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282623) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165476) of the State-Owned Enterprises Order 1992 (SR 1992/181).
-- Schedule 2 Mighty River Power Limited: inserted, on 16 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282634) of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+- Schedule 2 Mighty River Power Limited: repealed, on 8 March 2013, by [section 5(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326321) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 2 National Provident Management Company Limited: repealed, on 10 December 1991, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 2 New Zealand Forestry Corporation Limited: repealed, on 31 May 1996, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Schedule 2 New Zealand Liquid Fuels Investment Limited: repealed, on 29 June 1990, by [section 2(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210985) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
@@ -2333,8 +2329,6 @@ see section 1
 
 This Act expires and is deemed to have been repealed on the close of the day that is 2 years after the date on which this Act receives the Royal assent unless an Order in Council is made under section 1(2) bringing all or any of the provisions of this Act into force before the close of that day.
 
-<a id="DLM3909782"></a>
-
 #### 3 Provision for Meteorological Service of New Zealand Limited to cease to be State enterprise
 
 (1) *Amendment(s) incorporated in the Act(s)*.
@@ -2394,7 +2388,7 @@ This Act comes into force on 1 June 2002.
 
 ### 1 General
 
-This is a reprint of the State-Owned Enterprises Act 1986. The reprint incorporates all the amendments to the Act as at 31 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State-Owned Enterprises Act 1986. The reprint incorporates all the amendments to the Act as at 8 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2406,7 +2400,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2435,6 +2429,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[State-Owned Enterprises Amendment Act 2012](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326306) (2012 No 44)
+
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 3](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898506)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
@@ -2445,7 +2441,7 @@ State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [c
 
 State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17): [clause 5(2), (3)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426136)
 
-[State-Owned Enterprises Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (2004 No 116)
+[State-Owned Enterprises Amendment Act 2004](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333202) (2004 No 116)
 
 State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md)
 
