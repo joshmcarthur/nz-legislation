@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 29 March 2013
 
 **Assent:** 29 August 2011
 
@@ -72,7 +72,7 @@ The purposes of this Act are to—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**adjusted net income** has the meaning given to it in [section 88A](#DLM4425718)
+**adjusted net income** has the meaning given to it in [section 73](#DLM3180163)
 
 **annual gross income** has the same meaning as in [section BC 2](../2007/97-income-tax-act-2007.md#DLM1512333) of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
 
@@ -113,11 +113,13 @@ where—
 - (b) any unpaid amount; and
 - (c) any interest calculated and accrued under [section 135(1)](#DLM3818804)
 
-**declaration of pre-taxed income** means a declaration in accordance with [section 74](#DLM3180169)
+**declaration of adjusted net income** means a declaration in accordance with [section 74](#DLM3180169)
 
 **employer** has the same meaning as in paragraphs (a) and (b) of the definition of **employer** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **employer or PAYE intermediary** means an employer or a person acting as a PAYE intermediary for the employer
+
+**end-of-year repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, assessed in accordance with [sections 76](#DLM3180171) and [76A](#DLM5120517) and calculated in accordance with [section 77](#DLM3180173) or [78](#DLM3180175)
 
 **excess repayment** has the meaning given to it in [section 119](#DLM3885557)
 
@@ -129,10 +131,7 @@ where—
 
 **inform** has the meaning given to it in [section 210](#DLM3180426)
 
-**interim payment** means the amount that a borrower is obliged to pay towards, as applicable,—
-
-- (a) the next tax year's pre-taxed repayment obligation in accordance with [section 82](#DLM3885534) or [83](#DLM3885540) and [section 84](#DLM3180195) or [85](#DLM3180197); or
-- (b) the next tax year's other income repayment obligation in accordance with [section 95](#DLM3885541) or [96](#DLM3885548) and [section 97](#DLM3180226) or [98](#DLM3180229)
+**interim payment** means the amount that a borrower is obliged to pay towards the next tax year's end-of-year repayment obligation in accordance with [section 82](#DLM3885534) or [83](#DLM3885540) and [section 84](#DLM3180195) or [85](#DLM3180197)
 
 **late filing penalty** means a penalty imposed under [section 155](#DLM3180331)
 
@@ -165,7 +164,13 @@ where—
 
 **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
 
-**net pre-taxed income** has the meaning given to it in [section 73](#DLM3180163)
+**new borrower**, in relation to a tax year, means—
+
+- (a) a person who becomes a borrower for the first time under the student loan scheme in the period starting on 1 January of the tax year and ending on the close of the last day of the tax year; or
+- (b) a person to whom all of the following apply:
+  - (i) the person had been a borrower under the student loan scheme before the tax year; and
+  - (ii) the person fully repaid his or her loan before the start of the tax year; and
+  - (iii) in the period starting on 1 January of the tax year and ending on the close of the last day of the tax year, the person again became a borrower under the student loan scheme
 
 **New Zealand-based** has the meaning given to it in [section 22](#DLM3180084)
 
@@ -176,13 +181,6 @@ where—
 **notify** has the meaning given to it in [section 211](#DLM3180429)
 
 **notify a person in writing** has the meaning given to it in [section 212](#DLM3180431)
-
-**other income**, in relation to a tax year, means,—
-
-- (a) if a borrower is required to file a return of income for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income:
-- (b) if a borrower is required to provide details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260) for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income
-
-**other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, calculated in accordance with [section 90](#DLM3180205) or [91](#DLM3180206)
 
 **overseas-based** has the meaning given to it in [section 23](#DLM3180085)
 
@@ -202,8 +200,6 @@ where—
 - (d) salary or wages from employment as a casual agricultural employee, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (e) salary or wages from employment as an election day worker, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**pre-taxed repayment obligation** means the repayment obligation of a New Zealand-based borrower for the pre-taxed income the borrower derives for a tax year, calculated in accordance with [section 77](#DLM3180173) or [78](#DLM3180175)
-
 **primary employment earnings** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, except that it—
 
 - (a) includes an extra pay paid to the borrower in the pay period; but
@@ -217,17 +213,12 @@ where—
 
 **regulations** means regulations made under this Act
 
-**remaining repayment** means the amount that a borrower is obliged to pay towards, as applicable,—
-
-- (a) a pre-taxed repayment obligation in accordance with [section 80](#DLM3180179) and [section 81](#DLM3180186) or [85](#DLM3180197):
-- (b) an other income repayment obligation in accordance with [section 93](#DLM3180210) and [section 94](#DLM3180217) or [98](#DLM3180229)
-
 **repayment obligation** means the requirements of so much of the following as applies to a borrower for a particular tax year:
 
 - (a) standard deductions:
 - (b) Commissioner deductions for the purposes set out in [section 49(1)(a)](#DLM2494100):
-- (c) pre-taxed repayment obligation:
-- (d) other income repayment obligation:
+- (c) an end-of-year repayment obligation:
+- (d) *\[Repealed\]*
 - (e) overseas-based repayment obligation
 
 **repayment percentage** means 10% or any other rate prescribed by regulations
@@ -284,27 +275,36 @@ where—
 
 **tax year** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**terminal payment** means the amount that a borrower is obliged to pay in relation to an end-of-year repayment obligation in accordance with [section 80](#DLM3180179) and [section 81](#DLM3180186) or [85](#DLM3180197)
+
 **unpaid amount** has the meaning given to it in [section 5](#DLM3885511).
 
-(2) A reference to a borrower—
-
-- (a) **estimating his or her pre-taxed repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her pre-taxed repayment obligation for a tax year in accordance with [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007, as applied by [section 86](#DLM3180198) and [Schedule 3](#DLM3180467) of this Act; and
-- (b) **estimating his or her other income repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her other income repayment obligation for a tax year in accordance with [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007, as applied by [section 99](#DLM3180230) and [Schedule 4](#DLM3180469) of this Act.
+(2) A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007, as applied by [section 86](#DLM3180198) and [Schedule 4](#DLM3180469) of this Act.
 
 1992 No 141 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AE(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **adjusted net income**: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(7)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **consolidated loan balance** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **consolidated loan balance** paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **declaration of adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **end-of-year repayment obligation**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **interim payment**: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **net income**: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) **net pre-taxed income**: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(7)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) **other income** paragraph (a): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) **other income** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) **other income repayment obligation**: amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(4)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **net pre-taxed income**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **new borrower**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **other income**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **other income repayment obligation**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **pre-taxed repayment obligation**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **remaining repayment**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **repayment obligation** paragraph (c): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(6)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **repayment obligation** paragraph (d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(6)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **significant over-deduction**: amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(5)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **special deduction rate** paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(6)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **terminal payment**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(8)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -314,7 +314,7 @@ where—
 
 (1) In this Act, **unpaid amount**, in relation to a borrower, means each of the following to the extent that it, and any late payment interest that has been added to it under [section 139(2)](#DLM3885565), has not been paid on or before its due date and has not been decreased, reduced, or written off by the Commissioner:
 
-- (a) a remaining repayment:
+- (a) a terminal payment:
 - (b) an interim payment default:
 - (c) an overseas-based instalment default:
 - (d) a consolidated loan balance that is payable as a result of a demand made under a loan contract:
@@ -335,12 +335,20 @@ where—
 **interim payment default** means, as applicable,—
 
 - (a) the lesser of—
-  - (i) the difference between 105% of a borrower's pre-taxed repayment obligation or other income repayment obligation for an immediately preceding tax year and the amount of interim payments made for a tax year; and
-  - (ii) the difference between a borrower's pre-taxed repayment obligation or other income repayment obligation for a tax year and the amount of interim payments made for that tax year; and
+  - (i) the difference between 105% of a borrower's end-of-year repayment obligation for an immediately preceding tax year and the amount of interim payments made for a tax year; and
+  - (ii) the difference between a borrower's end-of-year repayment obligation for a tax year and the amount of interim payments made for that tax year; and
   - (iii) the difference between the amount of a borrower's interim payments last notified by the Commissioner as due by the third instalment date for a tax year and the amount of the interim payments made for that tax year:
 - (b) the amount of any instalment of an interim payment due after the third instalment date that is not paid on or before the due date
 
 **overseas-based instalment default** means an instalment of an overseas-based borrower's repayment obligation for a tax year that must be paid in accordance with [section 112](#DLM3180257) or [115(1)(d)](#DLM3180261).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) **interim payment default** paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) **interim payment default** paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180067"></a>
 
@@ -659,7 +667,7 @@ SR 2010/341 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) A borrower ceases to be New Zealand-based if that borrower becomes overseas-based.
 
-1992 No 141 [s 38AB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2)
+1992 No 141 [s 38AB(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <a id="DLM3180085"></a>
 
@@ -718,7 +726,7 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 
 (2) Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, [clauses 2 to 11 of Schedule 1](#DLM3180453).
 
-1992 No 141 [ss 38AE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (3A)–(7A), (9), [38AJ(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (7)
+1992 No 141 [ss 38AE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (3A)–(7A), (9), [38AJ(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(1)–(3), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -811,7 +819,7 @@ If the Commissioner treats a borrower as being physically in New Zealand under [
 
 (1) If a borrower—
 
-- (a) is New Zealand-based, the repayment obligations in [subparts 1 to 3](#DLM3180098) apply to that borrower:
+- (a) is New Zealand-based, the repayment obligations in [subparts 1](#DLM3180098) and [2](#DLM3180161) apply to that borrower:
 - (b) is overseas-based, the repayment obligations in [subpart 4](#DLM3180237) apply to that borrower.
 
 (2) [Subpart 5](#DLM3180259) applies to a borrower who—
@@ -820,27 +828,45 @@ If the Commissioner treats a borrower as being physically in New Zealand under [
 - (b) is both New Zealand-based and overseas-based during a tax year; or
 - (c) is overseas-based but derives salary or wages from New Zealand.
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 11](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682941) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
 <a id="DLM3180097"></a>
 
-#### 32 Interrelationship between subparts 1 to 3
+#### 32 Interrelationship between subparts 1 and 2
 
 (1) This section applies to New Zealand-based borrowers.
 
 (2) If a borrower derives only salary or wages, [subpart 1](#DLM3180098) applies to that borrower.
 
-(3) If a borrower derives only pre-taxed income, [subpart 2](#DLM3180161) applies to that borrower.
+(3) If a borrower derives only income other than salary or wages, [subpart 2](#DLM3180161) applies to that borrower.
 
-(4) If a borrower derives only other income, [subpart 3](#DLM3180200) applies to that borrower.
+(4) If a borrower derives income from salary or wages and income other than from salary or wages, [subparts 1](#DLM3180098) and [2](#DLM3180161) both apply to that borrower.
 
-(5) If a borrower derives salary or wages, and pre-taxed income, [subparts 1](#DLM3180098) and [2](#DLM3180161) both apply to the borrower.
+(5) *\[Repealed\]*
 
-(6) If a borrower derives salary or wages, and other income, [subparts 1](#DLM3180098) and [3](#DLM3180200) both apply to the borrower.
+(6) *\[Repealed\]*
 
-(7) If a borrower derives pre-taxed income and other income, [subpart 3](#DLM3180200) applies to the borrower (and [subpart 2](#DLM3180161) does not apply).
+(7) *\[Repealed\]*
 
-(8) If a borrower derives salary or wages, pre-taxed income, and other income, [subparts 1](#DLM3180098) and [3](#DLM3180200) both apply to the borrower (and [subpart 2](#DLM3180161) does not apply).
+(8) *\[Repealed\]*
 
 (9) This section is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Section 32 heading: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 32(3): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 32(4): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 32(5): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 32(6): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 32(7): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 32(8): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 12(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682942) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180098"></a>
 
@@ -979,7 +1005,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 (4) Nothing in this section limits [section 36](#DLM3180104), [37](#DLM3180105), or [39](#DLM3834508).
 
-1992 No 141 [ss 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2), [20A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+1992 No 141 [ss 19(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [20A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1003,7 +1029,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 (4) Nothing in this section limits [section 36](#DLM3180104), [37](#DLM3180105), or [38](#DLM3834507).
 
-1992 No 141 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2)
+1992 No 141 [s 19(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1098,7 +1124,7 @@ In [sections 42](#DLM2652601) to 48,—
 - (a) take reasonable care in making the estimate; and
 - (b) revise the estimate if, at some time in the quarter, the amount estimated is no longer fair and reasonable.
 
-2007 No 97 [s RC 7(2)](../2007/97-income-tax-act-2007.md#DLM1519814), (4)
+2007 No 97 [s RC 7(2), (4)](../2007/97-income-tax-act-2007.md#DLM1519814)
 
 <a id="DLM3180122"></a>
 
@@ -1208,7 +1234,7 @@ The special deduction rate applies until the earlier of—
 
 (3) The additional deduction rate specified under subsection (2)(a) must be 5% or less.
 
-1992 No 141 [s 20A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (2)
+1992 No 141 [s 20A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1232,7 +1258,7 @@ The special deduction rate applies until the earlier of—
 
 (3) Nothing in [section 49](#DLM2494100) or this section limits the application of [sections 147 to 153](#DLM2543900) (concerning hardship relief).
 
-1992 No 141 [s 20A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (5)–(7)
+1992 No 141 [s 20A(3), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1326,8 +1352,8 @@ In [sections 54 to 60](#DLM3885532),—
 - (a) is a full-time student in a tax year (**year A**); and
 - (b) reasonably expects that the annual repayment threshold for year A will not be exceeded by his or her—
   - (i) gross income from salary or wages; and
-  - (ii) in the case of a borrower to whom subpart 2 applies, net pre-taxed income; and
-  - (iii) in the case of a borrower to whom subpart 3 applies, adjusted net income.
+  - (ii) in the case of a borrower to whom [subpart 2](#DLM3180161) applies, adjusted net income.
+  - (iii) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
 (2) The borrower may obtain an exemption from future standard deductions for an exemption period by making a declaration in accordance with [section 55](#DLM3180140).
@@ -1335,6 +1361,8 @@ In [sections 54 to 60](#DLM3885532),—
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(b): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 22](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989032) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 54(1)(b)(ii): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 54(1)(b)(iii): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 54(1)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 22](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989032) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -1586,392 +1614,38 @@ Salary or wage deductions are in addition to amounts of tax for PAYE income paym
 
 <a id="DLM3180161"></a>
 
-### Subpart 2 New Zealand-based borrowers' repayment obligations for pre-taxed income
+### Subpart 2 Repayment obligations for New Zealand-based borrowers with income other than, or as well as, salary or wages
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180162"></a>
 
 #### 72 Application of this subpart
 
-This subpart applies to New Zealand-based borrowers—
+This subpart applies to the following New Zealand-based borrowers, other than new borrowers:
 
-- (a) who derive $1,500 or more of net pre-taxed income (as defined in [section 73](#DLM3180163)) for a tax year; and
-- (b) whose income from net pre-taxed income and salary or wages (if any) for that tax year is $1,500 or more above the annual repayment threshold; and
-- (c) who do not derive other income for that tax year.
-
-<a id="DLM3180163"></a>
-
-#### 73 Meaning of net pre-taxed income
-
-(1) In this [Act](#DLM3179903), **net pre-taxed income**, in relation to a borrower for a tax year, means the amount calculated in accordance with the formula—
-
-a = b – c
-
-where—
-
-*a* is the borrower’s net pre-taxed income for the tax year
-
-*b* is the borrower’s pre-taxed income (as defined in [section 4(1)](#DLM3179936)) for the tax year
-
-*c* is the borrower’s allowable expenses for the tax year.
-
-(2) However, the pre-taxed income and allowable expenses for any investment activity for a tax year are ignored when calculating a borrower's net pre-taxed income for that tax year if, treating the borrower as having only the pre-taxed income and allowable expenses of that activity, the borrower would have a net loss for that year.
-
-(3) For the purposes of applying subsection (2), 2 or more investment activities may be treated as a single activity if the Commissioner considers that those investment activities are of a kind that are normally carried on in association with each other.
-
-(4) For the purposes of applying subsection (2), as modified by subsection (3), allowable expenses that relate to an asset used in carrying on 2 or more investment activities must be appropriately apportioned between those activities on the basis of the use of that asset in those activities.
-
-(5) In this section,—
-
-**allowable expenses** means—
-
-- (a) expenditure or interest for which a person is allowed a deduction under [section DB 3](../2007/97-income-tax-act-2007.md#DLM1513576), [DB 5](../2007/97-income-tax-act-2007.md#DLM1513582), or [DB 6](../2007/97-income-tax-act-2007.md#DLM1513584) of the Income Tax Act 2007:
-- (b) a premium under a policy of income protection insurance for which a person is allowed a deduction under [section DA 1](../2007/97-income-tax-act-2007.md#DLM1513555) of the Income Tax Act 2007
-
-**investment activity** has the same meaning as in [section MB 3(5)](../2007/97-income-tax-act-2007.md#DLM1518463) of the Income Tax Act 2007.
-
-2007 No 97 [s MB 3](../2007/97-income-tax-act-2007.md#DLM1518463)
+- (a) borrowers who derive $1,500 or more of adjusted net income for a tax year and who have income from adjusted net income and salary or wages (if any) for that tax year of $1,500 or more above the annual repayment threshold:
+- (b) borrowers to whom paragraph (a) does not apply in relation to a tax year and who—
+  - (i) have been required to pay interim payments for that tax year; or
+  - (ii) have been issued a default assessment for an end-of-year repayment obligation under [section 106](../1994/166-tax-administration-act-1994.md#DLM354673) of the Tax Administration Act 1994 for that tax year.
 
 <details><summary>Amendment history</summary>
 
-- Section 73: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 25](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989034) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 72: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
-### Declaration of pre-taxed income and assessment of pre-taxed repayment obligation
+<a id="DLM3180163"></a>
 
-<a id="DLM3180169"></a>
+#### 73 Meaning of adjusted net income
 
-#### 74 Declaration of pre-taxed income
+(1) In this Act, **adjusted net income** means a borrower's income calculated in accordance with the formula—
 
-(1) If this subpart applies to a borrower, the borrower must make a declaration of pre-taxed income.
-
-(2) The declaration of pre-taxed income must be made—
-
-- (a) by notifying the Commissioner in a manner acceptable to the Commissioner; and
-- (b) on or before—
-  - (i) 7 July in the tax year following the tax year in which the pre-taxed income was derived; or
-  - (ii) if the borrower has received an extension of time to make the declaration in accordance with [section 75](#DLM3180170), the date on which the borrower is required to make the declaration; or
-  - (iii) if the Commissioner has granted a borrower an extension of time to make the declaration (other than in accordance with [section 75](#DLM3180170)), the date on which the borrower is required to make the declaration as specified by the Commissioner.
-
-<a id="DLM3180170"></a>
-
-#### 75 Extension of time for making declaration of pre-taxed income
-
-A borrower may apply to the Commissioner for an extension of time for the making of a declaration of pre-taxed income in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
-
-- (a) the reference to “the due date required under this section” were a reference to “the due date required under [section 74(2)(b)(i)](#DLM3180169) of the Student Loan Scheme Act 2011”; and
-- (b) every reference to a taxpayer were a reference to a borrower; and
-- (c) every reference to a return or a return of income were a reference to a declaration of pre-taxed income.
-
-<a id="DLM3180171"></a>
-
-#### 76 Commissioner to assess borrower's pre-taxed repayment obligation
-
-(1) The Commissioner must assess the amount (if any) of a borrower's pre-taxed repayment obligation for a tax year as soon as practicable after the borrower makes his or her declaration of pre-taxed income.
-
-(2) In making the assessment, the Commissioner may have regard to—
-
-- (a) the borrower's declaration of pre-taxed income; and
-- (b) any other information that the Commissioner considers to be relevant.
-
-(3) The assessment must be made in accordance with this subpart and the loan contract.
-
-(4) [Section 203](#DLM3180414) applies if there is an inconsistency between this subpart and the loan contract.
-
-(5) The Commissioner must, as soon as practicable after making the assessment, notify the borrower in writing of—
-
-- (a) the borrower's pre-taxed repayment obligation for the tax year; and
-- (b) the due dates (if any) on or before which the pre-taxed repayment obligation must be paid (*see* [sections 81](#DLM3180186), [84](#DLM3180195), and [85](#DLM3180197)); and
-- (c) the amounts (if any) that must be paid on or before those due dates.
-
-1992 No 141 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-### Calculation of pre-taxed repayment obligation
-
-<a id="DLM3180173"></a>
-
-#### 77 Calculation of borrower's pre-taxed repayment obligation if salary or wages are less than annual repayment threshold
-
-(1) Subsection (2) applies if, in relation to a tax year,—
-
-- (a) this subpart applies to a borrower; and
-- (b) the gross income that the borrower derived from salary or wages is less than the annual repayment threshold.
-
-(2) The borrower's pre-taxed repayment obligation for the tax year must be calculated in accordance with the formula—
-
-a = b × (c − d)
-
-where—
-
-*a* is the borrower's pre-taxed repayment obligation for the tax year
-
-*b* is the repayment percentage
-
-*c* is the income that the borrower derives from net pre-taxed income and from salary or wages for the tax year
-
-*d* is the annual repayment threshold.
-
-(3) If the borrower's pre-taxed repayment obligation for the tax year is zero or less, the borrower has no pre-taxed repayment obligation for the tax year.
-
-<a id="DLM3180175"></a>
-
-#### 78 Calculation of borrower's pre-taxed repayment obligation if salary or wages are equal to or more than annual repayment threshold
-
-(1) Subsection (2) applies if, in relation to a tax year,—
-
-- (a) this subpart applies to a borrower; and
-- (b) the gross income that the borrower derived from salary or wages is equal to or more than the annual repayment threshold.
-
-(2) The borrower's pre-taxed repayment obligation for the tax year must be calculated in accordance with the formula—
-
-a = b × c
-
-where—
-
-*a* is the borrower's pre-taxed repayment obligation for the tax year
-
-*b* is the repayment percentage
-
-*c* is the income that the borrower derives from net pre-taxed income for the tax year.
-
-### Payment of pre-taxed repayment obligation
-
-<a id="DLM3180178"></a>
-
-#### 79 Payment of pre-taxed repayment obligation
-
-(1) A borrower whose pre-taxed repayment obligation for a tax year is greater than zero must pay remaining repayments—
-
-- (a) calculated in accordance with [section 80](#DLM3180179):
-- (b) on or before the due dates determined in accordance with [section 81](#DLM3180186) or [85](#DLM3180197).
-
-(2) Subsection (3) applies to a borrower if—
-
-- (a) the borrower's pre-taxed repayment obligation for a tax year is $1,000 or more; or
-- (b) the borrower has not made a declaration of pre-taxed income for a tax year and the amount of the borrower's pre-taxed income repayment obligation for the immediately preceding tax year was $1,000 or more.
-
-(3) A borrower must also pay interim payments for the next tax year—
-
-- (a) calculated in accordance with [section 82](#DLM3885534) or [83](#DLM3885540):
-- (b) on or before the due dates determined in accordance with [section 84](#DLM3180195) or [85](#DLM3180197).
-
-(4) However, a borrower is not liable to make interim repayments for a tax year if the borrower's pre-taxed repayment obligation for that year is less than $1,000.
-
-1992 No 141 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3180179"></a>
-
-#### 80 Calculation of remaining repayments for tax year
-
-(1) Subsections (2) and (3) apply—
-
-- (a) if a borrower has a pre-taxed repayment obligation for a tax year of less than $1,000; or
-- (b) if—
-  - (i) a borrower has a pre-taxed repayment obligation for a tax year that is $1,000 or more, but less than $16,000; and
-  - (ii) that borrower has not estimated his or her pre-taxed repayment obligation for that tax year.
-
-(2) The amount of each of a borrower's remaining repayments (for the borrower's pre-taxed repayment obligation for the tax year) is the same and must be calculated in accordance with the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| a = |  | (b − c) − (d − c) |
-|  | e |  |
-
-where—
-
-*a* is the amount of each of the borrower's remaining repayments
-
-*b* is the borrower's pre-taxed repayment obligation for the tax year
-
-*c* is the amount of the borrower's interim payments for the tax year calculated in accordance with [section 82](#DLM3885534) or [83](#DLM3885540)
-
-*d* is the sum of any amounts that satisfy (so far as they extend) the borrower's pre-taxed repayment obligation for the tax year
-
-*e* is,—<br>- (a) for a borrower who has a pre-taxed repayment obligation for the tax year of less than $1,000, 1; or<br>- (b) for all other borrowers, the number of due dates the borrower has for the next tax year determined in accordance with [section 81(4)](#DLM3180186).
-
-(3) However,—
-
-- (a) if the sum of (b − c) is less than zero, then it must be treated as if it were zero; and
-- (b) if the sum of (d − c) is less than zero, then it must be treated as if it were zero; and
-- (c) if a is not divisible into equal amounts, then the final remaining repayment carries the difference.
-
-(4) If subsections (2) and (3) do not apply, then the amount of each of a borrower's remaining repayments (for the borrower's pre-taxed repayment obligation for the tax year) may vary and must be calculated separately in accordance with the formula—
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | a = | b | − d |
-| c |  |  |  |
-
-where—
-
-*a* is the amount of the borrower's remaining repayment
-
-*b* is the borrower's pre-taxed repayment obligation for the tax year
-
-*c* is the number of due dates the borrower has for the tax year determined in accordance with [section 81(5)](#DLM3180186)
-
-*d* is the amount that, as at the due date of the remaining repayment, has been used to satisfy (so far as it extends) the interim payment due on the same date.
-
-1992 No 141 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3180186"></a>
-
-#### 81 Due dates for payment of remaining repayments
-
-(1) Subsection (2) applies if a borrower—
-
-- (a) has a pre-taxed repayment obligation for a tax year that is less than $1,000; or
-- (b) does not have to make interim payments for a tax year.
-
-(2) The borrower must pay 1 remaining repayment on or before the date in column B, D, or F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that—
-
-- (a) corresponds to the month of the borrower's balance date; and
-- (b) immediately follows the date on which the borrower is required to file his or her declaration of pre-taxed income for the tax year.
-
-(3) Subsection (4) applies if—
-
-- (a) a borrower has a pre-taxed repayment obligation for a tax year that is $1,000 or more, but less than $16,000; and
-- (b) that borrower has not estimated his or her pre-taxed repayment obligation for that tax year.
-
-(4) The borrower—
-
-- (a) must make the same number of remaining repayments for a tax year (**tax year A**) as the number of interim payment dates the borrower has for tax year A; but
-- (b) must pay a remaining repayment on or before each of the interim payment dates that immediately follow the date on which the borrower is required to file his or her declaration of pre-taxed income for tax year A, even though this may require those payments to be made in tax year A and in the tax year following tax year A.
-
-(5) If subsections (2) and (4) do not apply, a borrower must pay a remaining repayment for a tax year on or before—
-
-- (a) each of the interim payment dates for the same tax year; or
-- (b) if the borrower does not have to make interim payments for the tax year, each of the interim payment dates that would have applied for the tax year if the borrower had to make interim payments for the tax year.
-
-(6) In this section, **interim payment dates** means the dates determined in accordance with [section 84](#DLM3180195) or [85](#DLM3180197) on which a borrower must pay his or her interim payments.
-
-1992 No 141 [s 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3885534"></a>
-
-#### 82 Calculation of interim payments for next tax year
-
-(1) If a borrower has not estimated his or her pre-taxed repayment obligation for a tax year and the borrower's uplifted pre-taxed repayment obligation for the tax year is less than $16,000, then the amount of each of the borrower's interim payments for the tax year may vary and must be calculated separately in accordance with the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| a = b × | c | − e |
-| d |  |  |
-
-where—
-
-*a* is the amount of the borrower's interim payment
-
-*b* is the amount of the borrower's uplifted pre-taxed repayment obligation for the tax year
-
-*c* is a number reflecting which of the interim payments for the tax year is being calculated (for example, 2 if the second interim payment for the tax year is being calculated)
-
-*d* is the total number of interim payment due dates the borrower has for the tax year
-
-*e* is the aggregate amount of all of the borrower's interim payments for the tax year that were due before the interim payment being calculated.
-
-(2) If a borrower has estimated his or her pre-taxed repayment obligation for a tax year or the borrower's uplifted pre-taxed repayment obligation for the tax year is $16,000 or more, the amount of each of the borrower's interim payments for the tax year is calculated in accordance with the formula—
-
-|  |  |  |
-| --- | --- | --- |
-|  | a = | b |
-| c |  |  |
-
-where—
-
-*a* is the amount of the borrower's interim payment
-
-*b* is, as applicable,—<br>- (a) the amount of the borrower's estimated pre-taxed repayment obligation for the tax year; or<br>- (b) the amount of the borrower's uplifted pre-taxed repayment obligation for the tax year
-
-*c* is the total number of interim payment due dates the borrower has for the tax year.
-
-(3) For the purposes of this section, the total number of interim payment due dates a borrower has is determined by reference to the number of interim payments the borrower must make as determined in accordance with [section 84](#DLM3180195) or [85](#DLM3180197).
-
-(4) If the total amount of the borrower's interim payments calculated in accordance with subsection (1) or (2) for a tax year is not divisible into equal amounts, then the final interim payment carries the difference.
-
-(5) In this section, **uplifted pre-taxed repayment obligation**—
-
-- (a) means—
-  - (i) the amount of the borrower's pre-taxed repayment obligation for the immediately preceding tax year multiplied by 105%; or
-  - (ii) if the borrower did not make a declaration of pre-taxed income for the immediately preceding tax year, the amount of the borrower's pre-taxed repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
-- (b) the amount calculated in accordance with paragraph (a) must not exceed the sum of the borrower's loan balance on 1 April of the relevant tax year plus any loan advances made or charged to the borrower for that tax year after that date.
-
-1992 No 141 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3885540"></a>
-
-#### 83 Commissioner may assess interim payments if declaration for preceding year not made
-
-(1) The Commissioner may assess a borrower's interim payments for a tax year in the manner set out in [section RC 6(3)](../2007/97-income-tax-act-2007.md#DLM1519812) of the Income Tax Act 2007 if the borrower did not make a declaration of pre-taxed income for the immediately preceding tax year.
-
-(2) [Section 82](#DLM3885534) does not apply if the Commissioner makes an assessment in accordance with subsection (1).
-
-<a id="DLM3180195"></a>
-
-#### 84 Due dates for payment of interim payments
-
-(1) If a borrower is in a transitional year, the borrower must pay an interim payment on or before each of the dates on which the borrower's provisional tax for that tax year is due in accordance with the provisional tax rules.
-
-(2) If a borrower is not in a transitional year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date.
-
-(3) In this section, **transitional year** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
-
-<a id="DLM3180197"></a>
-
-#### 85 Commissioner's powers in relation to due dates
-
-(1) The Commissioner may determine the dates on or before which a borrower must pay his or her remaining repayments or interim payments for a tax year if—
-
-- (a) the borrower requests the Commissioner to determine the borrower's due dates; or
-- (b) the Commissioner considers it necessary or appropriate in the circumstances.
-
-(2) The dates determined by the Commissioner under subsection (1) may differ from the dates specified in [sections 81](#DLM3180186) and [84](#DLM3180195).
-
-(3) If the Commissioner determines the dates on or before which a borrower must pay his or her remaining repayments or interim payments for a tax year,—
-
-- (a) the Commissioner must, as soon as practicable, notify the borrower in writing—
-  - (i) of that fact; and
-  - (ii) of the dates determined by the Commissioner; and
-- (b) the amount of those remaining repayments or interim payments must be calculated by reference to those dates.
-
-(4) This section overrides [sections 81](#DLM3180186) and [84](#DLM3180195).
-
-1992 No 141 [s 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3180198"></a>
-
-#### 86 Interim payments to be paid in same manner as provisional tax
-
-Subject to [Schedule 3](#DLM3180467),—
-
-- (a) interim payments for a borrower's pre-taxed repayment obligation for a tax year are payable in the same manner as provisional tax; and
-- (b) a borrower must comply with the requirements of the provisional tax rules.
-
-1992 No 141 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3180199"></a>
-
-#### 87 Consequence of failure to meet repayment obligations
-
-A borrower may be liable to pay late payment interest if the borrower does not meet his or her repayment obligations under this subpart (*see* [section 139(1)](#DLM3885565)).
-
-<a id="DLM3180200"></a>
-
-### Subpart 3 New Zealand-based borrowers' repayment obligations for other income
-
-<a id="DLM3180201"></a>
-
-#### 88 Application of this subpart
-
-This subpart applies to New Zealand-based borrowers who derive other income.
-
-<a id="DLM4425718"></a>
-
-#### 88A Meaning of adjusted net income
-
-(1) In this [Act](#DLM3179903), **adjusted net income** means a borrower's income calculated in accordance with the formula—
-
-a = b – c
+a = b − c
 
 where—
 
@@ -1987,36 +1661,70 @@ where—
 
 (4) For the purposes of applying subsection (2), as modified by subsection (3), deductions that relate to an asset used in carrying on 2 or more business or investment activities must be appropriately apportioned between those activities on the basis of the use of that asset in those activities.
 
-(5) In this section,—
+(5) Subsections (2) to (4) do not apply to a borrower whose only income for the tax year is from pre-taxed income, or pre-taxed income and salary and wages.
+
+(6) In this section,—
 
 **business** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **investment activity** has the same meaning as in [section MB 3(5)](../2007/97-income-tax-act-2007.md#DLM1518463) of the Income Tax Act 2007.
 
-2007 No 97 [s MB 3(2)](../2007/97-income-tax-act-2007.md#DLM1518463)
-
 <details><summary>Amendment history</summary>
 
-- Section 88A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 26](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989042) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 73: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
-### Assessment of other income repayment obligation
+<a id="DLM3180169"></a>
 
-<a id="DLM3180203"></a>
+#### 74 Declaration of adjusted net income
 
-#### 89 Commissioner to assess borrower's other income repayment obligation
+(1) If this subpart applies to a borrower and the borrower is not required to file a return of his or her income for the tax year or provide details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260), the borrower must make a declaration of the borrower's adjusted net income.
 
-(1) The Commissioner must assess the amount (if any) of a borrower's other income repayment obligation for a tax year as soon as practicable after the borrower provides—
+(2) The declaration of adjusted net income must be made—
+
+- (a) by notifying the Commissioner in a manner acceptable to the Commissioner; and
+- (b) on or before—
+  - (i) 7 July in the tax year following the tax year in which the adjusted net income was derived; or
+  - (ii) if the borrower has received an extension of time to make the declaration in accordance with [section 75](#DLM3180170), the date on which the borrower is required to make the declaration; or
+  - (iii) if the Commissioner has granted the borrower an extension of time to make the declaration (other than in accordance with [section 75](#DLM3180170)), the date on which the borrower is required to make the declaration as specified by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 74: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180170"></a>
+
+#### 75 Extension of time for making declaration of adjusted net income
+
+A borrower may apply to the Commissioner for an extension of time for the making of a declaration of adjusted net income in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
+
+- (a) the reference to “the due date required under this section” were a reference to “the due date required under section 74(2)(b)(i) of the Student Loan Scheme Act 2011”; and
+- (b) every reference to a taxpayer were a reference to a borrower; and
+- (c) every reference to a return or a return of income were a reference to a declaration of adjusted net income.
+
+<details><summary>Amendment history</summary>
+
+- Section 75: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180171"></a>
+
+#### 76 Commissioner to assess borrower's end-of-year repayment obligation
+
+(1) The Commissioner must assess the amount (if any) of a borrower's end-of-year repayment obligation for a tax year as soon as practicable after the borrower provides—
 
 - (a) his or her return of income for that tax year; or
-- (b) details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260).
+- (b) details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260); or
+- (c) his or her declaration of adjusted net income.
 
 (2) In making the assessment, the Commissioner may have regard to—
 
-- (a) a return of income; and
-- (b) the details of a borrower's annual gross income and annual total deductions provided to the Commissioner under [section 114](#DLM3180260); and
-- (c) any other information that the Commissioner considers to be relevant.
+- (a) any document provided under subsection (1):
+- (b) any other information that the Commissioner considers to be relevant.
 
 (3) The assessment must be made in accordance with this subpart and the loan contract.
 
@@ -2024,30 +1732,46 @@ where—
 
 (5) The Commissioner must, as soon as practicable after making the assessment, notify the borrower in writing of—
 
-- (a) the borrower's other income repayment obligation for the tax year; and
-- (b) the due dates (if any) on or before which the other income repayment obligation must be paid (*see* [sections 94](#DLM3180217), [97](#DLM3180226), and [98](#DLM3180229)); and
-- (c) the amounts (if any) that must be paid on or before those due dates.
+- (a) the borrower's end-of-year repayment obligation; and
+- (b) the due dates, if any, on or before which the end-of-year repayment obligation must be paid (*see* [sections 81](#DLM3180186), [84](#DLM3180195), and [85](#DLM3180197)); and
+- (c) the amounts, if any, that must be paid on or before those due dates.
 
 1992 No 141 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
-### Calculation of other income repayment obligations
+<details><summary>Amendment history</summary>
 
-<a id="DLM3180205"></a>
+- Section 76: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-#### 90 Calculation of borrower's other income repayment obligation where salary or wages below threshold
+</details>
+
+<a id="DLM5120517"></a>
+
+#### 76A Commissioner must assess borrowers to whom section 72(b) applies as having zero repayment obligation
+
+If the Commissioner is satisfied that a borrower meets the criteria in [section 72(b)](#DLM3180162), the Commissioner must assess the borrower as having a zero end-of-year repayment obligation for that tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 76A: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180173"></a>
+
+#### 77 Calculation of borrower's end-of-year repayment obligation if salary or wages less than annual repayment threshold
 
 (1) Subsection (2) applies if, in relation to a tax year,—
 
 - (a) this subpart applies to a borrower; and
 - (b) the gross income that the borrower derived from salary or wages is less than the annual repayment threshold.
 
-(2) The borrower’s other income repayment obligation for the tax year must be calculated in accordance with the formula—
+(2) The borrower's end-of-year repayment obligation for the tax year must be calculated in accordance with the formula—
 
-a = b × (c – d)
+a = b × (c − d)
 
 where—
 
-*a* is the borrower’s other income repayment obligation for the tax year
+*a* is the borrower's end-of-year repayment obligation for the tax year
 
 *b* is the repayment percentage
 
@@ -2055,30 +1779,30 @@ where—
 
 *d* is the annual repayment threshold.
 
-(3) If the borrower’s other income repayment obligation for the tax year is zero or less, the borrower has no other income repayment obligation for the tax year.
+(3) If the borrower's end-of-year repayment obligation for the tax year is zero or less, the borrower has no end-of-year repayment obligation for the tax year.
 
 <details><summary>Amendment history</summary>
 
-- Section 90: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 27](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989049) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 77: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
-<a id="DLM3180206"></a>
+<a id="DLM3180175"></a>
 
-#### 91 Calculation of borrower's other income repayment obligation where salary or wages equal to or above threshold
+#### 78 Calculation of borrower's end-of-year repayment obligation where salary or wages equal to or more than annual repayment threshold
 
 (1) Subsection (2) applies if, in relation to a tax year,—
 
 - (a) this subpart applies to a borrower; and
 - (b) the gross income that the borrower derived from salary or wages is equal to or more than the annual repayment threshold.
 
-(2) The borrower’s other income repayment obligation for the tax year must be calculated in accordance with the formula—
+(2) The borrower’s end-of-year repayment obligation for the tax year must be calculated in accordance with the formula—
 
 a = b × c
 
 where—
 
-*a* is the borrower’s other income repayment obligation for the tax year
+*a* is the borrower’s end-of-year repayment obligation for the tax year
 
 *b* is the repayment percentage
 
@@ -2086,146 +1810,91 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 91: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 27](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989049) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 78: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
-### Payment of other income repayment obligations
+<a id="DLM3180178"></a>
 
-<a id="DLM3180209"></a>
+#### 79 Payment of end-of-year repayment obligation
 
-#### 92 Payment of other income repayment obligations
+(1) A borrower whose end-of-year repayment obligation for a tax year is greater than zero must pay a terminal payment—
 
-(1) A borrower whose other income repayment obligation for a tax year is greater than zero must pay remaining repayments—
-
-- (a) calculated in accordance with [section 93](#DLM3180210):
-- (b) on or before the due dates determined in accordance with [section 94](#DLM3180217) or [98](#DLM3180229).
+- (a) calculated in accordance with [section 80](#DLM3180179):
+- (b) on or before the due date under [section 81](#DLM3180186) or a due date determined by the Commissioner under [section 85](#DLM3180197).
 
 (2) Subsection (3) applies to a borrower if—
 
-- (a) the borrower's other income repayment obligation for a tax year is $1,000 or more; or
-- (b) the borrower has not provided a return of income or details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260) for a tax year (*see* [section 89](#DLM3180203)) and the amount of the borrower's other income repayment obligation for the immediately preceding tax year was $1,000 or more.
+- (a) the borrower's end-of-year repayment obligation for a tax year is $1,000 or more; or
+- (b) the borrower has not made a declaration of adjusted net income for a tax year, provided a return of income, or provided details of his or her annual gross income and annual gross deductions under [section 114](#DLM3180260) for a tax year, and the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
 
 (3) A borrower must also pay interim payments for the next tax year—
 
-- (a) calculated in accordance with [section 95](#DLM3885541) or [96](#DLM3885548):
-- (b) on or before the due dates determined in accordance with [section 97](#DLM3180226) or [98](#DLM3180229).
+- (a) calculated in accordance with [section 82](#DLM3885534) or [83](#DLM3885540):
+- (b) on or before the due dates determined in accordance with [section 84](#DLM3180195) or [85](#DLM3180197).
 
-(4) However, a borrower is not liable to make interim repayments for a tax year if the borrower's other income repayment obligation for that year is less than $1,000.
-
-1992 No 141 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3180210"></a>
-
-#### 93 Calculation of remaining repayments for tax year
-
-(1) Subsections (2) and (3) apply—
-
-- (a) if a borrower has an other income repayment obligation for a tax year of less than $1,000; or
-- (b) if—
-  - (i) a borrower has an other income repayment obligation for a tax year that is $1,000 or more, but less than $16,000; and
-  - (ii) that borrower has not estimated his or her other income repayment obligation for that tax year.
-
-(2) The amount of each of a borrower's remaining repayments (for the borrower's other income repayment obligation for the tax year) is the same and must be calculated in accordance with the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| a = |  | (b − c) − (d − c) |
-|  | e |  |
-
-where—
-
-*a* is the amount of each of the borrower's remaining repayments
-
-*b* is the borrower's other income repayment obligation for the tax year
-
-*c* is the total amount of the borrower's interim payments for the tax year calculated in accordance with [section 95](#DLM3885541) or [96](#DLM3885548)
-
-*d* is the sum of any amounts that satisfy (so far as they extend) the borrower's other income repayment obligation for the tax year
-
-*e* is,—<br>- (a) for a borrower who has an other income repayment obligation for the tax year of less than $1,000, 1; or<br>- (b) for all other borrowers, the number of due dates the borrower has for the next tax year determined in accordance with [section 94(4)](#DLM3180217).
-
-(3) However,—
-
-- (a) if the sum of (b − c) is less than zero, then it must be treated as if it were zero; and
-- (b) if the sum of (d − c) is less than zero, then it must be treated as if it were zero; and
-- (c) if a is not divisible into equal amounts, then the final remaining repayment carries the difference.
-
-(4) If subsections (2) and (3) do not apply, then the amount of each of a borrower's remaining repayments (for the borrower's other income repayment obligation for the tax year) may vary and must be calculated separately in accordance with the formula—
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | a = | b | − d |
-| c |  |  |  |
-
-where—
-
-*a* is the amount of the borrower's remaining repayment
-
-*b* is the borrower's other income repayment obligation for the tax year
-
-*c* is the number of due dates the borrower has for the tax year determined in accordance with [section 94(5)](#DLM3180217)
-
-*d* is the amount that, as at the due date of the remaining repayment, has been used to satisfy (so far as it extends) the interim payment due on the same date.
-
-1992 No 141 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
-
-<a id="DLM3180217"></a>
-
-#### 94 Due dates for payment of remaining repayments
-
-(1) Subsection (2) applies if a borrower—
-
-- (a) has an other income repayment obligation for a tax year that is less than $1,000; or
-- (b) does not have to make interim payments for a tax year.
-
-(2) The borrower must pay 1 remaining repayment on or before the date in column B, D, or F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that—
-
-- (a) corresponds to the month of the borrower's balance date; and
-- (b) immediately follows the date on which the borrower is required to file his or her return of income, or his or her notification of gross income and deductions under [section 114](#DLM3180260) or [114A](#DLM4425766), for the tax year.
-
-(3) Subsection (4) applies if—
-
-- (a) a borrower has an other income repayment obligation for a tax year that is $1,000 or more, but less than $16,000; and
-- (b) that borrower has not estimated his or her other income repayment obligation for that tax year.
-
-(4) The borrower—
-
-- (a) must make the same number of remaining repayments for a tax year (**tax year A**) as the number of interim payment dates the borrower has for tax year A; but
-- (b) must pay a remaining repayment on or before each of the interim payment dates that immediately follow the date on which the borrower is required to file his or her return of income, or his or her notification of gross income and deductions under [section 114](#DLM3180260) or [114A](#DLM4425766), for tax year A, even though this may require those payments to be made in tax year A and in the tax year following tax year A.
-
-(5) If subsections (2) and (4) do not apply, a borrower must pay a remaining repayment for a tax year on or before—
-
-- (a) each of the interim payment dates for the same tax year; or
-- (b) if the borrower does not have to make interim payments for the tax year, each of the interim payment dates that would have applied for the tax year if the borrower had to make interim payments for the tax year.
-
-(6) In this section, **interim payment dates** means the dates determined in accordance with [section 97](#DLM3180226) or [98](#DLM3180229) on which a borrower must pay his or her interim payments.
-
-1992 No 141 [s 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+(4) However, a borrower is not liable to make interim payments for a tax year if the borrower's end-of-year repayment obligation for that year is less than $1,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 94(2)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 28(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337313) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 94(4)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 28(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337313) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 79: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
-<a id="DLM3885541"></a>
+<a id="DLM3180179"></a>
 
-#### 95 Calculation of interim payments for next tax year
+#### 80 Calculation of terminal payment for tax year
 
-(1) If a borrower has not estimated his or her other income repayment obligation for a tax year and the borrower's uplifted other income repayment obligation for the tax year is less than $16,000, then the amount of each of the borrower's interim payments for the tax year may vary and must be calculated separately in accordance with the formula—
+(1) The amount of a borrower's terminal payment for the tax year must be calculated in accordance with the formula—
 
-|  |  |  |
-| --- | --- | --- |
-| a = b × | c | − e |
-| d |  |  |
+a = (b – c) – (d – c)
+
+where—
+
+*a* is the amount of the borrower's terminal payment
+
+*b* is the borrower's end-of-year repayment obligation for the tax year
+
+*c* is the amount of the borrower's interim payments for the tax year in accordance with [section 82](#DLM3885534) or [83](#DLM3885540)
+
+*d* is the sum of any amounts that satisfy (so far as they extend) the borrower's end-of-year repayment obligation for the tax year.
+
+(2) However,—
+
+- (a) if the sum of (b − c) is less than zero, then it must be treated as if it were zero; and
+- (b) if the sum of (d − c) is less than zero, then it must be treated as if it were zero.
+
+<details><summary>Amendment history</summary>
+
+- Section 80: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180186"></a>
+
+#### 81 Due date for terminal payment
+
+A borrower must pay his or her terminal payment on or before the borrower's **terminal tax date**, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, for the tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3885534"></a>
+
+#### 82 Calculation of interim payments for next tax year
+
+(1) The amount of each of the borrower's interim payments for the tax year may vary and must be calculated separately in accordance with the formula—
+
+a = b × (c ÷ d) − e
 
 where—
 
 *a* is the amount of the borrower's interim payment
 
-*b* is the amount of the borrower's uplifted other income repayment obligation for the tax year
+*b* is, as applicable,—<br>- (i) the amount of the borrower's estimated end-of-year repayment obligation for the tax year; or<br>- (ii) the amount of the borrower's uplifted end-of-year repayment obligation for the tax year
 
 *c* is a number reflecting which of the interim payments for the tax year is being calculated (for example, 2 if the second interim payment for the tax year is being calculated)
 
@@ -2233,108 +1902,324 @@ where—
 
 *e* is the aggregate amount of all of the borrower's interim payments for the tax year that were due before the interim payment being calculated.
 
-(2) If a borrower has estimated his or her other income repayment obligation for a tax year or the borrower's uplifted other income repayment obligation for the tax year is $16,000 or more, the amount of each of the borrower's interim payments for the tax year is calculated in accordance with the formula—
+(2) For the purposes of this section, the total number of interim payment due dates a borrower has is determined by reference to the number of interim payments the borrower must make as determined in accordance with [section 84](#DLM3180195) or [85](#DLM3180197).
 
-|  |  |  |
-| --- | --- | --- |
-|  | a = | b |
-| c |  |  |
-
-where—
-
-*a* is the amount of the borrower's interim payment
-
-*b* is, as applicable,—<br>- (a) the amount of the borrower's estimated other income repayment obligation for the tax year; or<br>- (b) the amount of the borrower's uplifted other income repayment obligation for the tax year
-
-*c* is the total number of interim payment due dates the borrower has for the tax year.
-
-(3) For the purposes of this section, the total number of interim payment due dates a borrower has is determined by reference to the number of interim payments the borrower must make as determined in accordance with [section 97](#DLM3180226) or [98](#DLM3180229).
-
-(4) If the total amount of the borrower's interim payments calculated in accordance with subsection (1) or (2) for a tax year is not divisible into equal amounts, then the final interim payment carries the difference.
-
-(5) In this section, **uplifted other income repayment obligation**—
+(3) In this section, **uplifted end-of-year repayment obligation**—
 
 - (a) means—
-  - (i) the amount of the borrower's other income repayment obligation for the immediately preceding tax year multiplied by 105%; or
-  - (ii) if the borrower did not provide a return of income or details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260) for the immediately preceding tax year (*see* [section 89](#DLM3180203)), the amount of the borrower's other income repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
+  - (i) the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year multiplied by 105%; or
+  - (ii) if the borrower did not make a declaration of adjusted net income for the immediately preceding tax year, the amount of the borrower's end-of-year repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
 - (b) the amount calculated in accordance with paragraph (a) must not exceed the sum of the borrower's loan balance on 1 April of the relevant tax year plus any loan advances made or charged to the borrower for that tax year after that date.
+
+(4) For the purposes of subsection (3)(b), the borrower's loan balance on 1 April of the relevant tax year must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 1992 No 141 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
-<a id="DLM3885548"></a>
+<details><summary>Amendment history</summary>
 
-#### 96 Commissioner may assess interim payments if information for preceding year not provided
+- Section 82: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-(1) The Commissioner may assess a borrower's interim payments for a tax year in the manner set out in [section RC 6(3)](../2007/97-income-tax-act-2007.md#DLM1519812) of the Income Tax Act 2007 if the borrower did not provide, for the immediately preceding tax year (*see* [section 89](#DLM3180203)),—
+</details>
+
+<a id="DLM3885540"></a>
+
+#### 83 Commissioner may assess interim payments if information for preceding year not provided
+
+(1) The Commissioner may assess a borrower's interim payments for a tax year in the manner set out in [section RC 6(3)](../2007/97-income-tax-act-2007.md#DLM1519812) of the Income Tax Act 2007 if, for the immediately preceding tax year, the borrower did not provide—
 
 - (a) his or her return of income; or
-- (b) details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260).
+- (b) details of his or her annual gross income and annual total deductions under [section 114](#DLM3180260); or
+- (c) his or her declaration of adjusted net income under [section 74](#DLM3180170).
 
-(2) [Section 95](#DLM3885541) does not apply if the Commissioner makes an assessment in accordance with subsection (1).
+(2) [Section 82](#DLM3885534) does not apply if the Commissioner makes an assessment in accordance with subsection (1).
 
-<a id="DLM3180226"></a>
+<details><summary>Amendment history</summary>
 
-#### 97 Due dates for payment of interim payments
+- Section 83: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180195"></a>
+
+#### 84 Due dates for payment of interim payments
 
 (1) A borrower must pay an interim payment for a tax year on or before each of the dates on which the borrower must pay his or her provisional tax for that tax year in accordance with the provisional tax rules.
 
 (2) However,—
 
 - (a) if a borrower uses a GST ratio to determine his or her provisional tax for a tax year and that year is not a transitional year for the borrower, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date:
-- (b) if a borrower uses a GST ratio to determine his or her provisional tax for a tax year and that year is a transitional year for the borrower, the due dates for the payment of the borrower's interim payments are every second date in the table headed “GST ratio provisional taxpayers” in Part B of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date except that—
-  - (i) if the borrower only has 1 payment date, the borrower only has 1 due date; and
+- (b) if a borrower uses a GST ratio to determine his or her provisional tax for a tax year and that year is a transitional year for the borrower, the due dates for the payment of the borrower's interim payments are every second date in the table headed “**GST ratio provisional taxpayers**” in Part B of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date, except that—
+  - (i) if the borrower has only 1 payment date, the borrower has only 1 due date; and
   - (ii) if the borrower has an odd number of payment dates, then the last payment date does not apply to the borrower:
-- (c) if a borrower does not pay provisional tax for a tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date:
-- (d) if a borrower pays provisional tax on a 6-monthly basis for the 2012–13 tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date.
+- (c) if a borrower does not pay provisional tax for a tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of Schedule 3 of the Income Tax Act 2007 that correspond to the month of the borrower's balance date:
+- (d) if a borrower pays provisional tax on a 6-monthly basis for the 2012–2013 tax year, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date.
 
-(3) In this section, **GST ratio** and **transitional year** have the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(3) In this section, **GST ratio** and **transitional year** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
-(4) Subsection (2)(d) is repealed on the close of 31 March 2014.
+<details><summary>Amendment history</summary>
 
-2014-04-01
+- Section 84: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-[Student Loan Scheme Act 2011](#DLM3179903)
+</details>
 
-Subsection (2)(d) is repealed on the close of 31 March 2014
+<a id="DLM3180197"></a>
+
+#### 85 Commissioner's powers in relation to due dates
+
+(1) The Commissioner may determine the dates on or before which a borrower must pay his or her terminal payment or interim payments for a tax year if—
+
+- (a) the borrower requests the Commissioner to determine the borrower's terminal payment due date or interim payment due dates; or
+- (b) the Commissioner considers it necessary or appropriate in the circumstances.
+
+(2) The dates determined by the Commissioner under subsection (1) may differ from the dates specified in [section 81](#DLM3180186) or [84](#DLM3180195).
+
+(3) If the Commissioner determines the dates on or before which a borrower must pay his or her terminal payment or interim payments for a tax year,—
+
+- (a) the Commissioner must, as soon as practicable, notify the borrower in writing—
+  - (i) of that fact; and
+  - (ii) of the dates determined by the Commissioner; and
+- (b) the amount of the terminal payment or the interim payments must be calculated by reference to those dates.
+
+(4) This section overrides [sections 81](#DLM3180186) and [84](#DLM3180195).
+
+1992 No 141 [s 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180198"></a>
+
+#### 86 Interim payments to be paid in same manner as provisional tax
+
+Subject to [Schedule 4](#DLM3180469),—
+
+- (a) interim payments for a borrower's end-of-year repayment obligation for a tax year are payable in the same manner as provisional tax; and
+- (b) a borrower must comply with the requirements of the provisional tax rules.
+
+1992 No 141 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180199"></a>
+
+#### 87 Consequence of failure to meet repayment obligations
+
+A borrower may be liable to pay late payment interest if the borrower does not meet his or her repayment obligations under this subpart (*see* [section 139(1)](#DLM3885565)).
+
+<details><summary>Amendment history</summary>
+
+- Section 87: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180200"></a>
+
+### Subpart 3 New Zealand-based borrowers' repayment obligations for other income
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, pursuant to [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180201"></a>
+
+#### 88 Application of this subpart
+
+<details><summary>Amendment history</summary>
+
+- Section 88: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4425718"></a>
+
+#### 88A Meaning of adjusted net income
+
+<details><summary>Amendment history</summary>
+
+- Section 88A: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+### Assessment of other income repayment obligation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180203"></a>
+
+#### 89 Commissioner to assess borrower's other income repayment obligation
+
+<details><summary>Amendment history</summary>
+
+- Section 89: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+### Calculation of other income repayment obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180205"></a>
+
+#### 90 Calculation of borrower's other income repayment obligation where salary or wages below threshold
+
+<details><summary>Amendment history</summary>
+
+- Section 90: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3180206"></a>
+
+#### 91 Calculation of borrower's other income repayment obligation where salary or wages equal to or above threshold
+
+<details><summary>Amendment history</summary>
+
+- Section 91: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+### Payment of other income repayment obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180209"></a>
+
+#### 92 Payment of other income repayment obligations
+
+<details><summary>Amendment history</summary>
+
+- Section 92: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3180210"></a>
+
+#### 93 Calculation of remaining repayments for tax year
+
+<details><summary>Amendment history</summary>
+
+- Section 93: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3180217"></a>
+
+#### 94 Due dates for payment of remaining repayments
+
+<details><summary>Amendment history</summary>
+
+- Section 94: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3885541"></a>
+
+#### 95 Calculation of interim payments for next tax year
+
+<details><summary>Amendment history</summary>
+
+- Section 95: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3885548"></a>
+
+#### 96 Commissioner may assess interim payments if information for preceding year not provided
+
+<details><summary>Amendment history</summary>
+
+- Section 96: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3180226"></a>
+
+#### 97 Due dates for payment of interim payments
+
+<details><summary>Amendment history</summary>
+
+- Section 97: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3180229"></a>
 
 #### 98 Commissioner's powers in relation to due dates
 
-(1) The Commissioner may determine the dates on or before which a borrower must pay his or her remaining repayments or interim payments for a tax year if—
+<details><summary>Amendment history</summary>
 
-- (a) the borrower requests the Commissioner to determine the borrower's due dates; or
-- (b) the Commissioner considers it necessary or appropriate in the circumstances.
+- Section 98: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-(2) The dates determined by the Commissioner under subsection (1) may differ from the dates specified in [sections 94](#DLM3180217) and [97](#DLM3180226).
+</details>
 
-(3) If the Commissioner determines the dates on or before which a borrower must pay his or her remaining repayments or interim payments for a tax year,—
-
-- (a) the Commissioner must, as soon as practicable, notify the borrower in writing—
-  - (i) of that fact; and
-  - (ii) of the dates determined by the Commissioner; and
-- (b) the amount of those remaining repayments or interim payments must be calculated by reference to those dates.
-
-(4) This section overrides [sections 94](#DLM3180217) and [97](#DLM3180226).
-
-1992 No 141 [s 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+*\[Repealed\]*
 
 <a id="DLM3180230"></a>
 
 #### 99 Interim payments to be paid in same manner as provisional tax
 
-Subject to [Schedule 4](#DLM3180469),—
+<details><summary>Amendment history</summary>
 
-- (a) interim payments for a borrower's other income repayment obligation for a tax year are payable in the same manner as provisional tax; and
-- (b) a borrower must comply with the requirements of the provisional tax rules.
+- Section 99: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-1992 No 141 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3180231"></a>
 
 #### 100 Consequence of failure to meet repayment obligations
 
-A borrower may be liable to pay late payment interest if the borrower does not meet his or her repayment obligations under this subpart (*see* [section 139(1)](#DLM3885565)).
+<details><summary>Amendment history</summary>
+
+- Section 100: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+*\[Repealed\]*
 
 ### Reduction of deduction rate for borrower with lower repayment obligation
 
@@ -2613,17 +2498,23 @@ where—
 
 (5) In this section, **loan balance** means,—
 
-- (a) for the first tax year during a period when [section 110](#DLM3180250) applies to a borrower, the borrower's loan balance on the date on which that section first applies to the borrower in that period; and
+- (a) for the first tax year during a period when [section 110](#DLM3180250) applies to a borrower, the sum determined by—
+  - (i) including the borrower's loan balance on the day on which that section first applies to the borrower in that period; and
+  - (ii) subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day; and
 - (b) for each subsequent tax year (**year A**) during that period, the sum determined by—
   - (i) including the amount of the borrower's loan balance on 31 March in the year prior to year A (the **previous year**); and
   - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
-  - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
+  - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year; and
+  - (iv) subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 1992 No 141 [ss 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 111(5)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 16(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(5)(b)(iii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 16(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 111(5)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by [section 32](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337314) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 111(5)(b)(iv): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 16(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2638,13 +2529,19 @@ where—
 
 (2) If the total amount payable is not divisible into equal amounts, then the final payment carries the difference.
 
-(3) However, a borrower’s overseas-based repayment obligation for a tax year must be paid by the borrower in instalments as determined by the Commissioner if any repayment holiday granted to the borrower under [section 107B](#DLM4425737) or continued under [section 108A(2)](#DLM4425752) ends part-way through the tax year.
+(3) However, the Commissioner may determine the dates on or before which a borrower must pay instalments of his or her overseas-based repayment obligations, and the amount of those instalments, if the Commissioner considers it necessary or appropriate in the circumstances.
+
+(4) If the Commissioner makes a determination under subsection (3), the Commissioner must, as soon as practicable, notify the borrower in writing—
+
+- (a) of that fact; and
+- (b) of the dates and the amounts determined by the Commissioner.
 
 1992 No 141 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 112(3): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 33](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989064) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 112(3): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 17](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682983) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 112(4): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 17](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682983) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2668,12 +2565,18 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 (3) The borrower must notify the Commissioner at the time when, if the borrower were a New Zealand resident, he or she would have had to provide—
 
-- (a) a declaration of pre-taxed income; or
+- (a) a declaration of adjusted net income; or
 - (b) a return of income for a tax year.
 
 (4) The Commissioner may require the borrower to provide evidence of the borrower's annual gross income and annual total deductions.
 
 1992 No 141 [s 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 18](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682984) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM4425766"></a>
 
@@ -2699,8 +2602,8 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 (1) If a borrower is both New Zealand-based and overseas-based during a tax year,—
 
-- (a) [subparts 1 to 3](#DLM3180098) apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the **New Zealand-based period**), except that, for the purposes of [subparts 2](#DLM3180161) and [3](#DLM3180200), the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
-- (b) only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under [subparts 1 to 3](#DLM3180098); and
+- (a) [subparts 1](#DLM3180098) and [2](#DLM3180161) apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the **New Zealand-based period**), except that, for the purposes of subpart 2, the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
+- (b) only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under [subparts 1](#DLM3180098) and [2](#DLM3180161); and
 - (c) [section 110(4)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); and
 - (d) the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
@@ -2710,6 +2613,8 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 115(1)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 35](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989065) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -2788,8 +2693,8 @@ In this Part, unless the context otherwise requires,—
   - (i) a significant over-deduction; or
   - (ii) a standard deduction or Commissioner deduction for the purposes set out in [section 49(1)(a)](#DLM2494100) made (in accordance with [section 116](#DLM3180262)) from the salary or wages an overseas-based borrower derives from New Zealand; and
 - (c) any Commissioner deductions for the purposes set out in [section 49(1)(a)](#DLM2494100) that were deducted in the tax year; and
-- (d) any other income repayment obligations for the tax year; and
-- (e) any pre-taxed repayment obligation for the tax year; and
+- (d) any end-of-year repayment obligation for the tax year; and
+- (e) *\[Repealed\]*
 - (f) any overseas-based repayment obligation for the tax year; and
 - (g) any amount that must be paid by a borrower in accordance with a written notification under [section 52](#DLM3180135) for the tax year; and
 - (h) penalties imposed under [subpart 3](#DLM3180329) of Part 4
@@ -2814,6 +2719,8 @@ In this Part, unless the context otherwise requires,—
 
 - Section 119(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 38(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989067) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 119(3) **total obligations**: replaced (with effect on 1 April 2012), on 12 April 2012, by [section 38(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989067) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 119(3) **total obligations** paragraph (d): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 119(3) **total obligations** paragraph (e): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 119(3) **total payments** paragraph (a): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 38(3)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989067) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -2957,7 +2864,7 @@ In this Part, unless the context otherwise requires,—
 - (a) 1 or more excess repayments are made for a tax year; and
 - (b) a final excess repayment was made for the same tax year.
 
-1992 No 141 [s 45F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (5)
+1992 No 141 [s 45F(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <a id="DLM3885562"></a>
 
@@ -3096,7 +3003,7 @@ where—
 
 The amount of loan interest calculated on a borrower's loan balance must be reduced to zero for each day that the borrower is New Zealand-based.
 
-1992 No 141 [ss 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), 38AK
+1992 No 141 [ss 38AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <a id="DLM3818807"></a>
 
@@ -3193,24 +3100,34 @@ No interest is payable on—
 (1) The Commissioner may refrain from—
 
 - (a) issuing a notice of assessment in relation to a repayment obligation that is payable by a borrower for a tax year if the amount payable is less than $20; or
-- (b) issuing a notice of assessment if the total amount of a borrower's remaining repayments for a tax year is less than $20; or
-- (c) collecting a repayment obligation that is payable by a borrower for a tax year if the amount payable is less than $20; or
-- (d) collecting 1 or more remaining repayments that are payable by a borrower for a tax year if the total amount of the borrower's remaining repayments payable for the tax year is less than $20; or
+- (b) *\[Repealed\]*
+- (c) collecting a repayment obligation (or part of a repayment obligation) that is payable by a borrower for a tax year if the amount payable is less than $20; or
+- (d) *\[Repealed\]*
 - (e) collecting, and may write-off, any amount that is payable by an employer or PAYE intermediary for any period under this Act if the amount payable is $20 or less.
 
 (2) The Commissioner may refrain from collecting payment of a repayment obligation (or part of a repayment obligation) if that repayment obligation (or part of a repayment obligation)—
 
-- (a) is more than $20 but less than $334; and
+- (a) is $20 or more but less than $334; and
 - (b) has not been paid by the due date (as that term is defined in [section 5(2)](#DLM3885511)).
 
 (3) Any amount that the Commissioner refrains from collecting—
 
-- (a) under subsection (1)(c) or (d) is not written off, and remains part of the borrower's loan balance:
+- (a) under subsection (1)(c) is written off:
 - (b) under subsection (2) is not written off, and is added to the borrower's loan balance.
 
 (4) This section applies despite anything to the contrary in this Act.
 
 1992 No 141 [ss 51(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 144(1)(b): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)(c): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 24(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682990) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)(d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(2)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 24(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682990) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 24(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682990) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180316"></a>
 
@@ -3312,7 +3229,7 @@ No interest is payable on—
 
 (2) The special deduction rate certificate revokes all other special deduction rate certificates previously issued in relation to the borrower under [section 45](#DLM3180126) or [148](#DLM3180320).
 
-1992 No 141 [s 20A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (6)
+1992 No 141 [s 20A(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3366,7 +3283,7 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 - (a) require the borrower to take any action that is required to reverse the effects of the hardship relief that was granted to the borrower:
 - (b) reinstate all or part of the repayment obligation that would have applied to the borrower if hardship relief had not been granted to the borrower, and require payment of any amount that would have been due during the relevant tax year.
 
-1992 No 141 [s 55D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (3)
+1992 No 141 [s 55D(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 ### Instalment arrangements
 
@@ -3412,17 +3329,14 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 
 (4) A borrower is not liable to pay a late filing penalty under both this section and under [section 139A](../1994/166-tax-administration-act-1994.md#DLM356114) of the Tax Administration Act 1994 for the same declaration.
 
-(5) In this section and [section 156](#DLM3180333), **declaration** means—
-
-- (a) a declaration of pre-taxed income:
-- (b) a notification of a borrower's annual gross income and annual total deductions under [section 114](#DLM3180260).
+(5) In this section, **declaration** means a declaration of adjusted net income.
 
 1994 No 166 [s 139A](../1994/166-tax-administration-act-1994.md#DLM356114)
 
 <details><summary>Amendment history</summary>
 
 - Section 155(3): amended (with effect on 1 April 2012), on 12 April 2012, by [section 45(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989072) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 155(5): amended (with effect on 1 April 2012), on 12 April 2012, by [section 45(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989072) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 155(5): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 26](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682992) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -3433,14 +3347,16 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 A borrower who is liable to pay a late filing penalty must pay that penalty on or before the later of the following dates:
 
 - (a) the date that is 60 days after the date of the notification or notice given to the borrower under [section 155(1)](#DLM3180331):
-- (b) if the borrower does not have an extension of time to make a declaration under [section 75](#DLM3180170) or [114A](#DLM4425766), the date in column B of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date:
-- (c) if the borrower does have an extension of time to make a declaration under [section 75](#DLM3180170) or [114A](#DLM4425766), the date in column F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date.
+- (b) if the borrower does not have an extension of time to make a declaration under [section 75](#DLM3180170), the date in column B of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date:
+- (c) if the borrower does have an extension of time to make a declaration under [section 75](#DLM3180170), the date in column F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date.
 
 1994 No 166 [s 142](../1994/166-tax-administration-act-1994.md#DLM356638)
 
 <details><summary>Amendment history</summary>
 
+- Section 156(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 27](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682994) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 156(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 46](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337322) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 156(c): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 27](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682994) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 156(c): amended (with effect on 1 April 2012), on 12 April 2012, by [section 46](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337322) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -3457,10 +3373,16 @@ In this section and [sections 158 to 161](#DLM3180342),—
 
 **repayment obligation shortfall**, for a tax year, means the difference between the effect of—
 
-- (a) a borrower's income tax position on his or her other income repayment obligation for the tax year; and
+- (a) a borrower's income tax position on his or her end-of-year repayment obligation for the tax year; and
 - (b) the correct tax position on that repayment obligation for the tax year
 
 **shortfall penalty** means a penalty imposed under any of [sections 141A to 141E](../1994/166-tax-administration-act-1994.md#DLM356427) of the Tax Administration Act 1994 for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 157 **repayment obligation shortfall** paragraph (a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180342"></a>
 
@@ -3870,10 +3792,10 @@ A challenge under this subpart may be made only by or on behalf of the person to
 
 (1) This section applies if a borrower—
 
-- (a) derives pre-taxed income, other income, or both; and
+- (a) derives adjusted net income; and
 - (b) that income is for a period other than 12 months as a result of the borrower changing his or her balance date for the purposes of income tax.
 
-(2) For the purposes of calculating the borrower's repayment obligations under [subparts 2](#DLM3180161) and [3](#DLM3180200) of Part 2, the annual repayment threshold is calculated in accordance with the formula—
+(2) For the purposes of calculating the borrower's repayment obligations under [subpart 2](#DLM3180161) of Part 2, the annual repayment threshold is calculated in accordance with the formula—
 
 |  |  |
 | --- | --- |
@@ -3890,19 +3812,35 @@ where—
 
 1992 No 141 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 190(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 190(2): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
 <a id="DLM3180385"></a>
 
 #### 191 Limit on repayment obligation for pay period or tax year
 
 (1) If a borrower derives only salary or wages for a tax year, the borrower's repayment obligation for a pay period in that tax year must not exceed the amount of the borrower's loan balance on the last day of the month in which the pay period falls.
 
-(2) If a borrower derives pre-taxed income or other income for a tax year, the borrower's pre-taxed repayment obligation or other income repayment obligation for that tax year must not exceed the amount of the borrower's loan balance on the last day of that tax year.
+(2) If a borrower derives adjusted net income for a tax year, the borrower's end-of-year repayment obligation for that tax year must not exceed the amount of the borrower's loan balance on the last day of that tax year.
 
 (3) [Section 111(2)](#DLM3180255) applies to overseas-based borrowers.
+
+(3A) For the purposes of subsections (1) and (2), the amount of the borrower's loan balance on the day referred to in each of those provisions must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 (4) This section applies despite anything to the contrary in this Act.
 
 1992 No 141 [s 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 191(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 191(3A): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 34(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683003) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180386"></a>
 
@@ -4008,7 +3946,7 @@ A salary or wage deduction or payment received by the Commissioner in respect of
 (4) Other than for the purposes set out in subsection (3),—
 
 - (a) a salary or wage deduction is credited on the last day of the month in which the deduction is made; and
-- (b) a payment made by a New Zealand-based borrower (excluding a salary or wage deduction) for a tax year is credited at the time when the Commissioner assesses the borrower's pre-taxed repayment obligation or other income repayment obligation for that tax year; and
+- (b) a payment made by a New Zealand-based borrower (excluding a salary or wage deduction) for a tax year is credited at the time when the Commissioner assesses the borrower's end-of-year repayment obligation for that tax year; and
 - (c) a payment made by an overseas-based borrower (excluding a salary or wage deduction) is credited on the date it is received by the Commissioner.
 
 1992 No 141 [ss 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
@@ -4017,6 +3955,7 @@ A salary or wage deduction or payment received by the Commissioner in respect of
 
 - Section 195(3): amended (with effect on 1 April 2012), on 12 April 2012, by [section 49(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337325) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 195(3A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 49(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337325) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 195(4)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -4116,14 +4055,20 @@ The Commissioner must, as soon as practicable,—
 
 #### 202 Provisions of Tax Administration Act 1994 and Income Tax Act 2007 to apply to this Act
 
-[Sections 21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and 114 of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and [RM 6](../2007/97-income-tax-act-2007.md#DLM1520424), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
+[Sections 21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and [RM 6](../2007/97-income-tax-act-2007.md#DLM1520424), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
 
 - (a) every reference to a taxpayer or a person were a reference to a borrower; and
 - (b) every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
 - (c) every reference to income tax were a reference to a repayment obligation; and
-- (d) every reference to a return were a reference to, as applicable, a declaration of pre-taxed income or a notification of a borrower's annual gross income and annual total deductions under [section 114](#DLM3180260).
+- (d) every reference to a return were a reference to, as applicable, a declaration of adjusted net income or a notification of a borrower's annual gross income and annual total deductions under [section 114](#DLM3180260).
 
 1992 No 141 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 202(d): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180412"></a>
 
@@ -4622,7 +4567,7 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 
 (2) In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
-1992 No 141 [s 38AJ(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (4)
+1992 No 141 [s 38AJ(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <a id="DLM3180461"></a>
 
@@ -4645,7 +4590,7 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 - (b) is based in a country other than New Zealand; and
 - (c) is registered by an appropriate education authority in that country.
 
-1992 No 141 [s 38AJA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (4), (6)
+1992 No 141 [s 38AJA(2), (4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <a id="DLM3180463"></a>
 
@@ -4661,7 +4606,7 @@ A borrower who makes an application under [section 25(1)(i)](#DLM3180088) must�
   - (v) cannot be completed in New Zealand; and
 - (b) provide the Commissioner with evidence from the borrower's New Zealand tertiary education provider verifying that the borrower's study meets the requirements of paragraph (a).
 
-1992 No 141 [s 38AJA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), (4)
+1992 No 141 [s 38AJA(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <a id="DLM3180464"></a>
 
@@ -4727,60 +4672,52 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 [s 86](#DLM3180198)
 
-<a id="DLM3961806"></a>
+<details><summary>Amendment history</summary>
 
-##### Interim payments for pre-taxed income to be paid in same manner as provisional tax
+- Schedule 3: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 41](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683010) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3180469"></a>
+
+## Schedule 4 Application of provisional tax rules for purposes of section 86
+
+[ss 4(2)](#DLM3179936), [86](#DLM3180198)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 42](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683011) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM3961808"></a>
+
+##### Interim payments for adjusted net income to be paid in same manner as provisional tax
 
 - 1 The provisional tax rules apply for the purposes of [section 86](#DLM3180198), as far as applicable and with all necessary modifications, as if—
   - (a) every reference to provisional tax were a reference to the amount of interim payments payable by a borrower; and
   - (b) every reference to a person, a person liable to pay provisional tax, or a provisional taxpayer were a reference to a borrower; and
-  - (c) every reference to residual income tax were a reference to the amount of the pre-taxed repayment obligation; and
-  - (d) every reference to income tax were a reference to a pre-taxed repayment obligation; and
+  - (c) every reference to residual income tax were a reference to the amount of an end-of-year repayment obligation; and
+  - (d) every reference to income tax were a reference to an end-of-year repayment obligation; and
   - (e) every reference to an instalment were a reference to an interim payment; and
-  - (f) every reference to a return of income were a reference to a declaration of pre-taxed income; and
+  - (f) every reference to a return of income were a reference to,—
+    - (i) for a borrower who is required to make a declaration of their adjusted net income, that declaration; and
+    - (ii) for a borrower who is required to notify the Commissioner of the borrower's annual gross income and annual total deductions under [section 114](#DLM3180260) of this Act, that notification; and
   - (g) every reference to $2,500 or less (being the threshold below which a person is not required to make provisional tax payments during the year) were a reference to the $1,000 threshold in [section 79](#DLM3180178); and
-  - (h) every reference to [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) or to an amount calculated under section RC 10 were a reference to [section 82](#DLM3180198) of this Act or to the amount of a borrower's interim payments calculated in accordance with [section 82](#DLM3885534) of this Act; and
-  - (i) the reference in [section RC 9(9)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 to interest calculated under [section 120KC](../1994/166-tax-administration-act-1994.md#DLM355313) of the Tax Administration Act 1994 were a reference to late payment interest calculated under s[ection 139](#DLM3885565) of this Act.
+  - (h) every reference to [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007 or to an amount calculated under section RC 10 of the Income Tax Act 2007 were a reference to [section 82](#DLM3885534) of this Act or to the amount of a borrower's interim payments calculated in accordance with section 82 of this Act; and
+  - (i) the reference in [section RC 9(9)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 to interest calculated under [section 120KC](../1994/166-tax-administration-act-1994.md#DLM355313) of the Tax Administration Act 1994 were a reference to late payment interest calculated under [section 139](#DLM3885565) of this Act.
 - 2 However,—
-  - (a) [sections LB 2](../2007/97-income-tax-act-2007.md#DLM1517917), [RC 3](../2007/97-income-tax-act-2007.md#DLM1519805), [RC 4](../2007/97-income-tax-act-2007.md#DLM1519807), [RC 5(6)](../2007/97-income-tax-act-2007.md#DLM1519810) and (8), [RC 7(6)](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 8](../2007/97-income-tax-act-2007.md#DLM1519816), [RC 11](../2007/97-income-tax-act-2007.md#DLM1519833), [RC 15 to RC 19](../2007/97-income-tax-act-2007.md#DLM1519844), [RC 24](../2007/97-income-tax-act-2007.md#DLM1519886), [RC 28 to RC 35](../2007/97-income-tax-act-2007.md#DLM1519896), [RC 37 to RC 39](../2007/97-income-tax-act-2007.md#DLM1519920), [RZ 3](../2007/97-income-tax-act-2007.md#DLM1520553), and [RZ 5B](../2007/97-income-tax-act-2007.md#DLM1799310) of the Income Tax Act 2007, and the definition of early-payment discount in [section RC 40](../2007/97-income-tax-act-2007.md#DLM1519926) of that Act do not apply to an interim payment; and
+  - (a) [sections LB 2](../2007/97-income-tax-act-2007.md#DLM1517917), [RC 3](../2007/97-income-tax-act-2007.md#DLM1519805), [RC 4](../2007/97-income-tax-act-2007.md#DLM1519807), [RC 5(6) and (8)](../2007/97-income-tax-act-2007.md#DLM1519810), [RC 7(6)](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 8](../2007/97-income-tax-act-2007.md#DLM1519816), [RC 11](../2007/97-income-tax-act-2007.md#DLM1519833), [RC 15 to RC 19](../2007/97-income-tax-act-2007.md#DLM1519844), [RC 24](../2007/97-income-tax-act-2007.md#DLM1519886), [RC 28 to RC 35](../2007/97-income-tax-act-2007.md#DLM1519896), [RC 37 to RC 39](../2007/97-income-tax-act-2007.md#DLM1519920), [RZ 3](../2007/97-income-tax-act-2007.md#DLM1520553), and [RZ 5B](../2007/97-income-tax-act-2007.md#DLM1799310) of the Income Tax Act 2007, and the definition of early-payment discount in [section RC 40](../2007/97-income-tax-act-2007.md#DLM1519926) of that Act, do not apply to an interim payment; and
   - (b) [section RC 5(2)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
-    - (i) applies only if the borrower's pre-taxed repayment obligation for the second preceding tax year is $1,000 or more; and
+    - (i) applies only if the borrower's end-of-year repayment obligation for the second preceding tax year is $1,000 or more; and
     - (ii) applies as if the calculation in that section were a reference to the calculation in [section 82](#DLM3885534) of this Act; and
-  - (c) [section RC 5(3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
-    - (i) applies only if the borrower's pre-taxed repayment obligation for the second preceding tax year is $1,000 or more; and
-    - (ii) for a declaration of pre-taxed income for the immediately preceding tax year, or an estimate of the pre-taxed repayment obligation, that is not filed by the due date for payment of the final interim payment, applies as if the borrower has filed a statement showing an estimate of the pre-taxed repayment obligation for that tax year equal to the total amount of interim payments paid by the borrower on or before that date.
+  - (c) for a borrower required to either make a declaration of adjusted net income or notify the Commissioner of the borrower's annual gross income and annual total deductions under [section 114](#DLM3180260) of this Act, [section RC 5(3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
+    - (i) applies only if the borrower's end-of-year repayment obligation for the second preceding tax year is $1,000 or more; and
+    - (ii) for a declaration of adjusted net income or a notification of the borrower's annual gross income and annual total deductions under [section 114](#DLM3180260) of this Act for the immediately preceding tax year, or an estimate of the end-of-year repayment obligation, that is not filed by the due date for payment of the final interim payment, applies as if the borrower has filed a statement showing an estimate of the end-of-year repayment obligation for that tax year equal to the total amount of interim payments paid by the borrower on or before that date.
 
 |  |
 | --- |
-| Compare: 1992 No 141 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) |
-
-<a id="DLM3180469"></a>
-
-## Schedule 4 Application of provisional tax rules for purposes of section 99
-
-[s 99](#DLM3180230)
-
-<a id="DLM3961808"></a>
-
-##### Interim payments for other income to be paid in same manner as provisional tax
-
-- 1 The provisional tax rules apply for the purposes of [section 99](#DLM3180230), as far as applicable and with all necessary modifications, as if—
-  - (a) every reference to provisional tax were a reference to the amount of interim payments payable by a borrower; and
-  - (b) every reference to a person, a person liable to pay provisional tax, or a provisional taxpayer were a reference to a borrower; and
-  - (c) every reference to residual income tax were a reference to the amount of the other income repayment obligation; and
-  - (d) every reference to income tax were a reference to an other income repayment obligation; and
-  - (e) every reference to an instalment were a reference to an interim payment; and
-  - (f) every reference to [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) or to an amount calculated under section RC 10 were a reference to [section 95](#DLM3885541) of this Act or to the amount of a borrower's interim payments calculated in accordance with [section 95](#DLM3885541) of this Act; and
-  - (g) the reference in [section RC 9(9)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 to interest calculated under [section 120KC](../1994/166-tax-administration-act-1994.md#DLM355313) of the Tax Administration Act 1994 were a reference to late payment interest calculated under [section 139](#DLM3885565) of this Act.
-- 2 However,—
-  - (a) [sections LB 2](../2007/97-income-tax-act-2007.md#DLM1517917), [RC 3](../2007/97-income-tax-act-2007.md#DLM1519805), [RC 4](../2007/97-income-tax-act-2007.md#DLM1519807), [RC 5(6)](../2007/97-income-tax-act-2007.md#DLM1519810) and (8), [RC 7(6)](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 8](../2007/97-income-tax-act-2007.md#DLM1519816), [RC 11](../2007/97-income-tax-act-2007.md#DLM1519833), [RC 15 to RC 19](../2007/97-income-tax-act-2007.md#DLM1519844), [RC 24](../2007/97-income-tax-act-2007.md#DLM1519886), [RC 28 to RC 35](../2007/97-income-tax-act-2007.md#DLM1519896), [RC 37 to RC 39](../2007/97-income-tax-act-2007.md#DLM1519920), [RZ 3](../2007/97-income-tax-act-2007.md#DLM1520553), and [RZ 5B](../2007/97-income-tax-act-2007.md#DLM1799310) of the Income Tax Act 2007, and the definition of early-payment discount in [section RC 40](../2007/97-income-tax-act-2007.md#DLM1519926) of that Act, do not apply to an interim payment; and
-  - (b) [section RC 5(2)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
-    - (i) applies only if the borrower's other income repayment obligation for the second preceding tax year is $1,000 or more; and
-    - (ii) applies as if the calculation in that section were a reference to the calculation in [section 95](#DLM3885541) of this Act.
-
-|  |
-| --- |
-| Compare: 1992 No 141 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) |
+| Compare: 1992 No 141 s 28 |
 
 <a id="DLM3180471"></a>
 
@@ -4969,8 +4906,12 @@ If an employer or PAYE intermediary pays an amount to a borrower by way of salar
 
 (1) This clause applies if—
 
-- (a) a borrower has entered into an instalment arrangement with the Commissioner on or before 31 March 2012 in relation to an amount (the **instalment amount**) that must be paid under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md); and
-- (b) some of the payments that are required under the instalment arrangement must be paid on or after 1 April 2012.
+- (a) a borrower—
+  - (i) has entered into an instalment arrangement with the Commissioner on or before 31 March 2012 in relation to an amount (the **instalment amount**) that must be paid under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md); and
+  - (ii) some of the payments that are required under the instalment arrangement must be paid on or after 1 April 2012; or
+- (b) a borrower—
+  - (i) has entered into an instalment arrangement with the Commissioner under this Act between 1 April 2012 and 31 March 2013 (inclusive) in relation to an amount (the **instalment amount**) that must be paid under this Act; and
+  - (ii) some of the payments that are required under the instalment arrangement must be paid on or after 1 April 2013.
 
 (2) If all of the payments that are required under the instalment arrangement are paid on or before their due date,—
 
@@ -4982,6 +4923,12 @@ If an employer or PAYE intermediary pays an amount to a borrower by way of salar
 - (a) unpaid instalment amounts with a due date before 1 April 2012 are subject to the late payment penalties that apply to that amount under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) until the close of 31 March 2012; and
 - (b) unpaid instalment amounts with a due date before 1 April 2012 that remain unpaid on or after that date are subject to late payment interest under this Act from 31 March 2012; and
 - (c) unpaid instalment amounts with a due date on or after 1 April 2012 are subject to late payment interest under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 12(1): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 43(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3885573"></a>
 
@@ -5006,10 +4953,17 @@ If an employer or PAYE intermediary pays an amount to a borrower by way of salar
 - (b) with all necessary modifications; and
 - (c) despite any difference in terminology between this Act and the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
 
-(3) For example, the other income payments that are due for the 2012–13 tax year under this Act must be determined—
+(3) For example, the interim payments that are due for the 2012–13 tax year under this Act must be determined—
 
 - (a) by reference to residual repayment obligations for the 2011–12 tax year under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md); and
-- (b) as if references to other income repayment obligations in this Act were references to residual repayment obligations for the 2011–12 tax year under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
+- (b) as if references to end-of-year repayment obligations in this Act were references to residual repayment obligations for the 2011–12 tax year under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 14(3): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Schedule 6 clause 14(3)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180492"></a>
 
@@ -5847,7 +5801,7 @@ Paragraph (c)(v) of the definition of **spousal or partner's income** in [regula
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 29 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5887,6 +5841,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Student Loan Scheme Amendment Act 2013](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682901) (2013 No 10)
 
 [Student Loan Scheme Amendment Act 2012](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989003) (2012 No 32)
 
