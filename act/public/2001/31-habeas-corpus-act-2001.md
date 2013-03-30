@@ -9,9 +9,9 @@ assent: "2001-05-25"
 
 # Habeas Corpus Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 30 March 2013
 
 **Assent:** 25 May 2001
 
@@ -111,7 +111,7 @@ An application to challenge the legality of a person's detention may be made by 
 
 A defendant may be described in an application by reference only to the defendant's office if the defendant is—
 
-- (a) the prison manager of a prison in which the detained person is alleged to be illegally detained; or
+- (a) the chief executive of the department for the time being responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), if the detained person is alleged to be illegally detained in a corrections prison; or
 - (b) the Commissioner of Police, if the detained person is alleged to be illegally detained in Police custody except following the exercise of powers under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1441347); or
 - (c) the chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1441347), if the detained person is alleged to be illegally detained in custody following the exercise of powers under that Act; or
 - (d) the chief executive of the New Zealand Customs Service, if the detained person is alleged to be illegally detained in the custody of the New Zealand Customs Service; or
@@ -119,7 +119,7 @@ A defendant may be described in an application by reference only to the defendan
 
 <details><summary>Amendment history</summary>
 
-- Section 8(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 8(a): replaced, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 4](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290409) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 - Section 8(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 8(c): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 8(d): amended, on 26 May 2001, pursuant to [section 294(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -130,7 +130,7 @@ A defendant may be described in an application by reference only to the defendan
 
 #### 9 Urgency
 
-(1) An application for a writ of habeas corpus must be given precedence over all other matters before the High Court.
+(1) An application for a writ of habeas corpus must be given precedence over all other matters before the High Court unless a Judge of that court considers that the circumstances require otherwise.
 
 (2) Judges and employees of the Ministry of Justice must ensure that every application, including any interlocutory application, is disposed of as a matter of priority and urgency.
 
@@ -138,6 +138,7 @@ A defendant may be described in an application by reference only to the defendan
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1): amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 5](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290410) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 - Section 9(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -227,12 +228,17 @@ A defendant may be described in an application by reference only to the defendan
 
 (1) If the defendant fails to establish that the detention of the detained person is lawful, the High Court must grant as a matter of right a writ of habeas corpus ordering the release of the detained person from detention.
 
+(1A) Despite subsection (1), the High Court may refuse an application for the issue of the writ, without requiring the defendant to establish that the detention of the detained person is lawful, if the court is satisfied that—
+
+- (a) [section 15(1)](#DLM91793) applies; or
+- (b) an application for the issue of a writ of habeas corpus is not the appropriate procedure for considering the allegations made by the applicant.
+
 (2) A Judge dealing with an application must enquire into the matters of fact and law claimed to justify the detention and is not confined in that enquiry to the correction of jurisdictional errors; but this subsection does not entitle a Judge to call into question—
 
 - (a) a conviction of an offence by a court of competent jurisdiction, the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007, or a disciplinary officer acting under [Part 5](../1971/53-armed-forces-discipline-act-1971.md#DLM403082) of the Armed Forces Discipline Act 1971; or
 - (b) a ruling as to bail by a court of competent jurisdiction.
 
-(3) A Judge must determine an application by—
+(3) Subject to [section 13(2)](#DLM91789), a Judge must determine an application by—
 
 - (a) refusing the application for the issue of the writ; or
 - (b) issuing the writ ordering the release from detention of the detained person.
@@ -243,7 +249,21 @@ A defendant may be described in an application by reference only to the defendan
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1A): inserted, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 6(1)](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290413) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 - Section 14(2)(a): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 14(3): amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 6(2)](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290413) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
+
+</details>
+
+<a id="DLM5119110"></a>
+
+#### 14A Application for writ is civil proceeding under Courts (Remote Participation) Act 2010
+
+To avoid doubt, an application for a writ of habeas corpus is a civil proceeding for the purposes of the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote-participation-act-2010.md#DLM2600700).
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 7](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290414) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 
 </details>
 
@@ -294,9 +314,9 @@ A defendant may be described in an application by reference only to the defendan
 
 #### 17 Urgency in hearing appeals
 
-(1) An appeal under this Act must be given precedence over all other matters before the Court of Appeal.
+(1) An appeal under this Act must be given precedence over all other matters before the Court of Appeal unless that court or a Judge of that court considers that the circumstances require otherwise.
 
-(1A) The following must be given precedence over all other matters before the Supreme Court:
+(1A) The following must be given precedence over all other matters before the Supreme Court unless that court or a Judge of that court considers that the circumstances require otherwise:
 
 - (a) an application for leave to appeal against a decision of the Court of Appeal on an appeal under this Act:
 - (b) an application for leave to appeal under paragraph (a) or paragraph (b) of [section 16(1A)](#DLM91796):
@@ -307,7 +327,9 @@ A defendant may be described in an application by reference only to the defendan
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 8(1)](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290416) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 - Section 17(1A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 17(1A): amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 8(2)](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290416) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 - Section 17(2): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -345,11 +367,12 @@ It is declared for the avoidance of doubt that all writs of habeas corpus other 
 
 (1) Rules not inconsistent with this Act may be made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 regulating the practice and procedure of the High Court and the Court of Appeal and the Supreme Court in relation to applications under this Act.
 
-(2) Without limiting subsection (1), rules may be made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 that amend the form in the [Schedule](#DLM92210) or revoke the form and substitute a new one.
+(2) Without limiting subsection (1), rules may be made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 that amend the form in the [Schedule](#DLM92210) or replace the form.
 
 <details><summary>Amendment history</summary>
 
 - Section 20(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 20(2): replaced, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 9](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290417) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 
 </details>
 
@@ -383,7 +406,7 @@ To: \[*name, place of residence, and occupation of the defendant, or other perso
 
 **We command you** immediately to discharge and release from custody and detention \[*full name*\] (who may be called by another name).
 
-Witness the Chief Justice of Our High Court of New Zealand this  \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_
+Witness the Judge of the High Court of New Zealand this  \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_
 
 <a id="DLM2511606"></a>
 
@@ -399,11 +422,17 @@ Witness the Chief Justice of Our High Court of New Zealand this  \_\_\_\_  day o
 
 Take notice that if you wilfully fail to comply with this writ of habeas corpus the High Court will be moved as soon as counsel can be heard for an order committing you to prison for your contempt.
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 10](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290418) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Habeas Corpus Act 2001. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Habeas Corpus Act 2001. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -443,6 +472,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Habeas Corpus Amendment Act 2013](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290400) (2013 No 9)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
