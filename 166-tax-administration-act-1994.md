@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2013
+**Version as at:** 30 March 2013
 
 **Assent:** 20 December 1994
 
@@ -624,7 +624,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (vii) subject to paragraph (b), a civil penalty:
   - (viii) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
   - (ix) financial support (as defined in section 2(1) of the Child Support Act 1991):
-  - (x) a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
+  - (x) an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
   - (xi) a tax credit under [section 41A](#DLM351302):
   - (xii) is a tax prescribed in [section 173D](#DLM357939):
   - (xiii) the amount of a subsidy payable under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007 to a listed PAYE intermediary:
@@ -659,7 +659,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (vii) *\[Repealed\]*
   - (viii) financial support, as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
   - (viiib) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
-  - (ix) a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011)
+  - (ix) an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011)
 
 **tax advice document** is defined in [section 20B(3)](#DLM350419)
 
@@ -840,7 +840,7 @@ under the tax law
 - Section 3(1) **deferrable tax**: amended, on 1 April 2003, by [section 82(7)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **deferrable tax** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **deficient tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(14)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **Deputy Commissioner of Inland Revenue** or **Deputy Commissioner**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 3(1) **Deputy Commissioner of Inland Revenue** or  **Deputy Commissioner**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **determination**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **determination of loss**: repealed, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(b) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **determination of loss carried forward**: repealed, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(c) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -1008,7 +1008,7 @@ under the tax law
 - Section 3(1) **second PAYE period**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **second payment period**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **secondary employment earnings**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **security**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by [section 3(55)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1)  **security**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by [section 3(55)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **separated person**: repealed, on 17 October 2002 (applying on 1 December 2002), by [section 73(6)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **settlement**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **settlor**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1032,6 +1032,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(v)(A): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax** paragraph (a)(viii): substituted, on 1 April 2008, by [section 14(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (a)(x): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 3(1) **tax** paragraph (a)(x): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) **tax** paragraph (a)(xi): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax** paragraph (a)(xi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (a)(xii): added, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
@@ -1054,6 +1055,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (d)(vii): repealed, on 27 March 2001 (applying on first day of 2001–02 income year), by [section 44(5)(b)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 3(1) **tax** paragraph (d)(viiib): inserted, on 1 April 2008, by [section 14(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107177) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **tax** paragraph (d)(ix): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 3(1) **tax** paragraph (d)(ix): amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) **tax advice document**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax advisor**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax agent**: substituted, on 19 December 2007, by [section 188(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -4041,7 +4043,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <details><summary>Amendment history</summary>
 
-- Section 32B: repealed, on 1 April 2011, by [section 132](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186457) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 32B: repealed, on 1 April 2011, by [section 132](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186457) of the  Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -4053,7 +4055,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <details><summary>Amendment history</summary>
 
-- Section 32C: repealed, on 1 April 2011, by [section 133](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186458) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 32C: repealed, on 1 April 2011, by [section 133](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186458) of the  Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -5414,7 +5416,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 43A(2)(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(d): added, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the  Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(d)(iib): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 26(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -8314,7 +8316,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(o): amended, on 21 December 2004, by [section 91(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326263) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)(p): substituted, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(q): added, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81(4)(r): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81(4)(r): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the  Financial Markets Authority Act 2011 (2011 No 5).
 - Section 81(4)(s): added, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -8887,7 +8889,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 **earnings as a shareholder-employee** has the meaning given to it by [section 15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645) of the Accident Compensation Act 2001
 
-**earnings as an employee, employer, private domestic worker,** and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
+**earnings as an employee, employer, private domestic worker,**  and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
 
 <details><summary>Amendment history</summary>
 
@@ -10398,7 +10400,7 @@ that question shall be determined, for the purposes of ascertaining the income o
 - Section 91AA(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(2)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by [section 109(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326291) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by [section 109(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326291) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004  (2004 No 111).
 - Section 91AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(6): amended, on 7 September 2010, by [section 142(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546395) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(6): amended, on 7 September 2010, by [section 142(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546395) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -17934,7 +17936,7 @@ Every person who under this Act pays any tax for or on behalf of any other perso
 
 <details><summary>Amendment history</summary>
 
-- Section 165AA: repealed, on 1 April 2011, by [section 173](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186460) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 165AA: repealed, on 1 April 2011, by [section 173](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186460) of the  Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
 
@@ -20630,6 +20632,8 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 
 [Stamp Duty Abolition Act 1999](../1999/61-stamp-duty-abolition-act-1999.md#DLM29365)
 
+[Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
 [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)
 
 Tax Administration Act 1994
@@ -20638,6 +20642,7 @@ Tax Administration Act 1994
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Schedule: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule: amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
@@ -21548,6 +21553,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029)
 
 [Tax Administration Amendment Act 2013](../2013/2-tax-administration-amendment-act-2013.md#DLM5020500) (2013 No 2)
 
