@@ -9,9 +9,9 @@ assent: "2012-04-11"
 
 # Student Loan Scheme Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/32/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/32/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 30 March 2013
 
 **Assent:** 11 April 2012
 
@@ -39,9 +39,15 @@ This Act is the Student Loan Scheme Amendment Act 2012.
 
 (2) [Section 55](#DLM4337331) is deemed to have come into force on 1 January 2012.
 
-(3) [Section 57](#DLM3989082) comes into force on 1 April 2013 except that if a clause in [Schedule 7](../2011/62-student-loan-scheme-act-2011.md#DLM3885577) is, under [section 2(5)](../2011/62-student-loan-scheme-act-2011.md#DLM3179932) of the principal Act, brought into force on a later date, any provision in [section 57](#DLM3989082) that relates to that clause comes into force on that later date.
+(3) *\[Repealed\]*
 
 (4) The rest of the Act is deemed to have come into force on 1 April 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): repealed, on 30 March 2013, by [section 51(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683028) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3989013"></a>
 
@@ -64,12 +70,6 @@ Section 55 is deemed to have come into force on 1 January 2012. The rest of the 
 [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)
 
 Section 7 and 59(2).
-
-2013-04-01
-
-[Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)
-
-Section 57.
 
 <a id="DLM3989015"></a>
 
@@ -768,47 +768,13 @@ Clause 1 of [Schedule 2](../2011/62-student-loan-scheme-act-2011.md#DLM3180465) 
 
 #### 57 Schedule 7 amended
 
-(1) [Schedule 7](../2011/62-student-loan-scheme-act-2011.md#DLM3885577) is amended by inserting the following clause before clause 1:
+<details><summary>Amendment history</summary>
 
-> #### 1AA Interpretation
->
-> The definition of **consolidated loan balance** in section 4(1) is amended by repealing paragraphs (b) and (c) and substituting the following paragraph:
->
-> > - (b) any unpaid amount
->
-> .
+- Section 57: repealed (without coming into force), on 30 March 2013, by [section 51(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683028) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-(2) [Schedule 7](../2011/62-student-loan-scheme-act-2011.md#DLM3885577) is amended by repealing clause 2 and substituting the following clause:
+</details>
 
-> #### 2 Overseas-based borrower's standard and Commissioner deductions satisfy overseas-based repayment obligation
->
-> Section 117 is amended by adding the following subsection:
->
-> > (4) In relation to the tax year starting on 1 April 2013, and every subsequent year, this section overrides section 194A(1) and (2).
-
-(3) [Schedule 7](../2011/62-student-loan-scheme-act-2011.md#DLM3885577) is amended by inserting the following clause after clause 4:
-
-> #### 4A Transitional provisions relating to late payment interest
->
-> (1) Subclause (2) applies to any interim payments payable by a borrower for the tax year starting 1 April 2012 if 1 or more of those interim payments are due before the commencement of clause 4 of this schedule and 1 or more of those interim payments are due after that commencement.
->
-> (2) In relation to interim payments to which this subclause applies, the term **unpaid amount** in sections 139 to 141 (as substituted by clause 4 of this schedule) is (despite section 5 as substituted by clause 1 of this schedule) taken to refer to an interim payment default (within the meaning of section 5 as in force before the commencement of clause 1 of this schedule) that has not been paid on or before the due date determined by section 5 (as so in force) and that has not been decreased, reduced, or written off by the Commissioner.
->
-> (3) Subclause (4) applies to any instalments of an overseas-based repayment obligation payable by a borrower for the tax year starting 1 April 2012 if 1 or more of those instalments are due before the commencement of clause 4 of this schedule and 1 or more of those instalments are due after that commencement.
->
-> (4) In relation to instalments of an overseas-based repayment obligation to which this subclause applies, the term **unpaid amount** in sections 139 to 141 (as substituted by clause 4 of this schedule) is (despite section 5 as substituted by clause 1 of this schedule) taken to refer to an overseas-based instalment default (within the meaning of section 5(2) as in force before the commencement of clause 1 of this schedule) that has not been paid on or before the due date determined by section 5(2) (as so in force) and that has not been decreased, reduced, or written off by the Commissioner.
->
-> (5) Subclause (6) applies to any remaining repayments payable by a borrower for the tax year starting 1 April 2012 if 1 or more of those remaining repayments are due before the commencement of clause 4 of this schedule and 1 or more of those remaining repayments are due after that commencement.
->
-> (6) In relation to remaining repayments to which this subclause applies, the term **unpaid amount** in sections 139 to 141 (as substituted by clause 4 of this schedule) is (despite section 5 as substituted by clause 1 of this schedule) taken to refer to the aggregate of those remaining repayments that have not been paid on or before the due date for the final of those remaining repayments and that have not been decreased, reduced, or written off by the Commissioner.
-
-(4) [Section 146(1)(a)](../2011/62-student-loan-scheme-act-2011.md#DLM3818800), as substituted by clause 6 of [Schedule 7](../2011/62-student-loan-scheme-act-2011.md#DLM3885577), is repealed and the following paragraph substituted:
-
-> - (a) if late payment interest has been added to a borrower's unpaid amount under section 141; and
-
-.
-
-(5) [Section 146(3)(b)](../2011/62-student-loan-scheme-act-2011.md#DLM3818800), as substituted by clause 6 of Schedule 7, is amended by omitting “if the late payment interest has been added to the borrower's unpaid amount under section 141(2),”.
+*\[Repealed\]*
 
 <a id="DLM3989083"></a>
 
@@ -823,6 +789,12 @@ The item relating to [section 81(4)(g) and (gb)](../1994/166-tax-administration-
 <a id="DLM3989084"></a>
 
 ## Part 2 Transitional provision
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 1 January 2013, pursuant to [section 59(2)](#DLM3989085).
+
+</details>
 
 <a id="DLM3989085"></a>
 
@@ -846,7 +818,7 @@ Section 59(2) (This section is repealed).
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Amendment Act 2012. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Amendment Act 2012. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -886,5 +858,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 51(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683028)
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 59(2)](#DLM3989085)
