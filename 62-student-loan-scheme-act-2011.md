@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2013
+**Version as at:** 30 March 2013
 
 **Assent:** 29 August 2011
 
@@ -43,9 +43,15 @@ This Act is the Student Loan Scheme Act 2011.
 
 (4) [Sections 51](#DLM3180134) and [52](#DLM3180135) come into force on 1 April 2013.
 
-(5) [Schedule 7](#DLM3885577) comes into force on 1 April 2013 unless, before that date, the Governor-General by Order in Council appoints a later date; and 1 or more orders may be made bringing different clauses of Schedule 7 into force on different later dates.
+(5) *\[Repealed\]*
 
 (6) The rest of this Act comes into force on 1 April 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(5): repealed, on 30 March 2013, by [section 5](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682916) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3179933"></a>
 
@@ -329,7 +335,7 @@ where—
   - (ii) for any instalment of an interim payment due after the third instalment date, the date specified by the Commissioner as the due date; and
 - (b) in relation to an overseas-based instalment default, means—
   - (i) the last day of the tax year; or
-  - (ii) if the Commissioner has determined the instalments that must be paid under [section 112(3)](#DLM3180257) or [115(1)(d)](#DLM3180261), the dates determined by the Commissioner; and
+  - (ii) if the Commissioner has determined the instalments that must be paid under [section 112(3)](#DLM3180257), [115(1)(d)](#DLM3180261), or [115A](#DLM5135853), the final date determined by the Commissioner; and
 - (c) in all other cases, has its ordinary meaning
 
 **interim payment default** means, as applicable,—
@@ -340,13 +346,15 @@ where—
   - (iii) the difference between the amount of a borrower's interim payments last notified by the Commissioner as due by the third instalment date for a tax year and the amount of the interim payments made for that tax year:
 - (b) the amount of any instalment of an interim payment due after the third instalment date that is not paid on or before the due date
 
-**overseas-based instalment default** means an instalment of an overseas-based borrower's repayment obligation for a tax year that must be paid in accordance with [section 112](#DLM3180257) or [115(1)(d)](#DLM3180261).
+**overseas-based instalment default** means the sum of the instalments of an overseas-based borrower's repayment obligations for a tax year that must be paid in accordance with [subparts 4](#DLM3180237) and [5](#DLM3180259) of Part 2.
 
 <details><summary>Amendment history</summary>
 
 - Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) **due date** paragraph (b)(ii): replaced, on 30 March 2013, by [section 7(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) **interim payment default** paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) **interim payment default** paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) **overseas-based instalment default**: replaced, on 30 March 2013, by [section 7(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -392,6 +400,18 @@ where—
 This Act binds the Crown.
 
 1992 No 141 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<a id="DLM5135811"></a>
+
+#### 8A Application of provisions of Act
+
+[Schedule 6](#DLM3180475) contains application, savings, and transitional provisions that affect this Act's other provisions as from time to time amended, repealed, and replaced (*see* [section 220](#DLM3180443)).
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 30 March 2013, by [section 8](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004204) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180071"></a>
 
@@ -490,10 +510,17 @@ A student loan establishment fee of $60 (or any other amount prescribed by regul
 (1) A borrower may cancel his or her loan contract by—
 
 - (a) formally notifying the loan manager of the cancellation within 7 working days of the date on which the borrower's loan entitlement letter was issued; and
-- (b) returning any loan advance received by the borrower under the loan contract to the loan manager within a time frame set by the loan manager; and
-- (c) paying any interest accrued on any loan advance received by the borrower under the loan contract to the loan manager within a time frame set by the loan manager.
+- (b) returning any loan advance received by the borrower under the loan contract to the loan manager within a time frame set by the loan manager.
+- (c) *\[Repealed\]*
 
 (2) If a borrower cancels his or her loan contract in accordance with subsection (1), the loan manager must waive the student loan establishment fee charged under [section 14](#DLM3553401).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(b): amended, on 30 March 2013, by [section 9(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682939) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 15(1)(c): repealed, on 30 March 2013, by [section 9(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682939) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180077"></a>
 
@@ -781,7 +808,15 @@ If the Commissioner treats a borrower as being physically in New Zealand under [
 - (a) the borrower becomes overseas-based:
 - (b) the borrower becomes aware that he or she will be overseas-based.
 
+(3) *See* [section 193C](#DLM5135888) concerning the obligation on a borrower if there is a change in any of the contact details provided to the Commissioner under this section.
+
 1992 No 141 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): inserted, on 30 March 2013, by [section 10](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682940) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180093"></a>
 
@@ -1558,7 +1593,7 @@ If the Commissioner receives a request in accordance with [section 65](#DLM31801
 - (a) identifies that a significant over-deduction has been made in relation to a borrower; or
 - (b) determines (in accordance with [section 66](#DLM3180154)) that a significant over-deduction has been made in relation to a borrower.
 
-(2) The Commissioner must, as soon as practicable, notify the borrower in writing—
+(2) The Commissioner must, as soon as practicable, notify the borrower—
 
 - (a) that a significant over-deduction has been made in relation to the borrower; and
 - (b) of the amount of the over-deduction; and
@@ -1574,6 +1609,7 @@ If the Commissioner receives a request in accordance with [section 65](#DLM31801
 
 <details><summary>Amendment history</summary>
 
+- Section 67(2): amended, on 30 March 2013, by [section 13](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682943) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 67(2)(d): amended (with effect on 1 April 2012), on 12 April 2012, by [section 24(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989033) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 67(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 24(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989033) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
@@ -2439,7 +2475,10 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 
 #### 110 Repayment obligations of overseas-based borrowers
 
-(1) This section applies to an overseas-based borrower who is not, or is no longer, entitled to a repayment holiday under [section 107B](#DLM4425737) or [108A(2)](#DLM4425752).
+(1) This section applies to an overseas-based borrower who—
+
+- (a) is not or is no longer entitled to a repayment holiday under [section 107B](#DLM4425737) or [108A(2)](#DLM4425752); and
+- (b) has not had his or her overseas-based repayment obligation reassessed under [section 115A](#DLM5135853).
 
 (2) If the borrower's consolidated loan balance is less than $1,000, the borrower's repayment obligation for a tax year (or, if applicable, part of a tax year) during which this section applies to the borrower is the amount of the borrower's consolidated loan balance.
 
@@ -2466,8 +2505,8 @@ where—
 
 (6) In this section, **consolidated loan balance** means,—
 
-- (a) for the first tax year during a period when this section applies to a borrower, the borrower's consolidated loan balance on the date on which this section first applies to the borrower in that period; and
-- (b) for each subsequent tax year (**year A**) during that period, the sum determined by—
+- (a) if a borrower was not overseas-based at the start of the tax year, the borrower's consolidated loan balance on the date on which the borrower became overseas-based; and
+- (b) if a borrower was overseas-based at the start of the tax year (**year A**), the sum determined by—
   - (i) including the amount of the borrower's consolidated loan balance on 31 March in the year prior to year A (the **previous year**); and
   - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
   - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year.
@@ -2476,8 +2515,9 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 110(1): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 31(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989063) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 110(6)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by [section 31(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989063) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 110(1): replaced, on 30 March 2013, by [section 15(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682976) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 110(6)(a): replaced, on 30 March 2013, by [section 15(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682976) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 110(6)(b): replaced, on 30 March 2013, by [section 15(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682976) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2498,10 +2538,10 @@ where—
 
 (5) In this section, **loan balance** means,—
 
-- (a) for the first tax year during a period when [section 110](#DLM3180250) applies to a borrower, the sum determined by—
-  - (i) including the borrower's loan balance on the day on which that section first applies to the borrower in that period; and
+- (a) if a borrower was not overseas-based at the start of the tax year, the sum determined by—
+  - (i) including the borrower's loan balance on the day on which the borrower became overseas-based; and
   - (ii) subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day; and
-- (b) for each subsequent tax year (**year A**) during that period, the sum determined by—
+- (b) if a borrower was overseas-based at the start of the tax year (**year A**), the sum determined by—
   - (i) including the amount of the borrower's loan balance on 31 March in the year prior to year A (the **previous year**); and
   - (ii) including the amount of any annual administration fee charged under [section 189](#DLM3180381) for the previous year; and
   - (iii) subtracting any 10% bonus the borrower is entitled to under [Part 3](#DLM3180268) for an excess repayment for the previous year; and
@@ -2511,10 +2551,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 111(5)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 16(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 111(5)(b)(iii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 16(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 111(5)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by [section 32](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337314) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 111(5)(b)(iv): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 16(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(4): replaced, on 30 March 2013, by [section 16(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(5): replaced, on 30 March 2013, by [section 16(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682979) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2607,7 +2645,7 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 - (c) [section 110(4)](#DLM3180250) or [111](#DLM3180255) (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in [section 106](#DLM3180239)); and
 - (d) the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
-(2) Subsection (1) applies despite anything to the contrary in this Act.
+(2) Subsection (1) applies despite anything to the contrary in this Act, except as provided in [section 115A](#DLM5135853).
 
 1992 No 141 [ss 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
@@ -2616,6 +2654,40 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 - Section 115(1)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 35](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989065) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 115(2): amended, on 30 March 2013, by [section 19](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682985) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM5135853"></a>
+
+#### 115A Reassessment of borrower's overseas-based repayment obligations in year of return to New Zealand
+
+(1) The Commissioner may reassess a borrower's overseas-based repayment obligation if the borrower notifies the Commissioner—
+
+- (a) that the borrower has returned to New Zealand; and
+- (b) that he or she intends to become New Zealand-based; and
+- (c) of the specific date from which he or she expects to become New Zealand-based.
+
+(2) The borrower must notify the Commissioner of any other information that the Commissioner may reasonably require for the purposes of either or both of the following:
+
+- (a) establishing any of the matters in subsection (1):
+- (b) the reassessment.
+
+(3) If the Commissioner reassesses a borrower's overseas-based repayment obligation under this section,—
+
+- (a) the reassessment must be made in accordance with [section 115](#DLM3180261), as if the borrower were New Zealand-based from the date notified by the borrower under subsection (1)(c); and
+- (b) [section 109(6) and (7)](#DLM3180248) apply to the reassessment as if it were an assessment under that section.
+
+(4) Despite the reassessment of a borrower's overseas-based repayment obligation under this section, the borrower continues to be treated as an overseas-based borrower for all other purposes (for example, interest continues to be calculated in accordance with the borrower's overseas-based status) until the borrower becomes New Zealand-based.
+
+(5) The Commissioner may review a reassessment of a borrower's overseas-based repayment obligation made under this section if—
+
+- (a) the borrower does not become New Zealand-based; or
+- (b) the borrower becomes New Zealand-based from a date that is different from the expected date notified to the Commissioner under subsection (1)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 30 March 2013, by [section 20](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682986) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -2729,10 +2801,10 @@ In this Part, unless the context otherwise requires,—
 
 #### 120 Commissioner must notify borrower of excess repayment
 
-(1) Subsection (2) applies if—
+(1) Subsection (2) applies if [subpart 2](#DLM3180161) of Part 2 applies to a borrower and—
 
-- (a) an excess repayment is made for a borrower; or
-- (b) upon investigation by the Commissioner of a borrower's repayment obligation for a prior tax year, the Commissioner is satisfied that—
+- (a) an excess repayment is made for the borrower; or
+- (b) upon investigation by the Commissioner of the borrower's repayment obligation for a prior tax year, the Commissioner is satisfied that—
   - (i) the repayment obligation assessed by the Commissioner is incorrect; and
   - (ii) as a result, an excess repayment has been made.
 
@@ -2747,6 +2819,12 @@ In this Part, unless the context otherwise requires,—
 (3) Subsection (2) does not apply if the excess repayment is $5 or less.
 
 1992 No 141 [s 58A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1): replaced, on 30 March 2013, by [section 21](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682988) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180275"></a>
 
@@ -2925,11 +3003,21 @@ The Commissioner must, in all material that provides information about 10% bonus
 - (a) refunded (*see* [sections 199](#DLM3180408) and [200](#DLM3180409)); or
 - (b) used to satisfy a future repayment obligation of the borrower.
 
-(2) To exercise a choice under subsection (1), the borrower must notify the Commissioner in a manner acceptable to the Commissioner within 6 months after the date on which the borrower was notified of the excess repayment in accordance with [section 120](#DLM3180274).
+(2) To exercise a choice under subsection (1), the borrower must notify the Commissioner in a manner acceptable to the Commissioner within 6 months after whichever is the latest of the following:
+
+- (a) the date on which the borrower was notified of the excess repayment in accordance with [section 120](#DLM3180274):
+- (b) the day after the end of the tax year to which the excess repayment relates:
+- (c) the day after the due date of the final instalment of the borrower's overseas-based repayment obligation.
 
 (3) A choice made by the borrower to receive a refund of an excess repayment is irrevocable.
 
 1992 No 141 [ss 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): replaced, on 30 March 2013, by [section 22](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682989) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180289"></a>
 
@@ -2953,7 +3041,7 @@ Except as provided in this Part, no interest is payable on a consolidated loan b
 
 (1) A borrower is liable to pay loan interest on his or her loan balance for each day that the borrower has a loan balance.
 
-(2) Loan interest must be calculated in accordance with the formula—
+(2) Loan interest must be calculated in accordance with the formula (except as provided in subsection (3))—
 
 |  |  |
 | --- | --- |
@@ -2967,6 +3055,15 @@ where—
 *b* is the borrower's loan balance on the relevant day
 
 *c* is the base interest rate.
+
+(3) If a tax year includes an extra day because of a leap year, the reference to 365 in the formula in subsection (2) must be treated as if it were a reference to 366.
+
+<details><summary>Amendment history</summary>
+
+- Section 134(2): amended, on 30 March 2013, by [section 23(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004208) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 134(3): inserted, on 30 March 2013, by [section 23(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004208) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3818804"></a>
 
@@ -3293,13 +3390,19 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 
 (1) An application for entry into an instalment arrangement—
 
-- (a) may be made at any time in relation to an unpaid amount; and
+- (a) may be made at any time in relation to an unpaid amount or an amount that is not yet due; and
 - (b) must be made in accordance with [section 177(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358340) of the Tax Administration Act 1994.
 
 (2) [Sections 177(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358340) and (3) to (5), [177A](../1994/166-tax-administration-act-1994.md#DLM358350), [177B](../1994/166-tax-administration-act-1994.md#DLM358355), and [177CA](../1994/166-tax-administration-act-1994.md#DLM358361) of the Tax Administration Act 1994 apply to an application under subsection (1) and to an instalment arrangement granted as a result of that application, as far as applicable and with all necessary modifications, as if—
 
 - (a) every reference to a taxpayer included a borrower; and
 - (b) every reference to tax included an unpaid amount.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1)(a): amended, on 30 March 2013, by [section 25](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682991) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180329"></a>
 
@@ -3417,17 +3520,26 @@ where—
 
 <a id="DLM3180346"></a>
 
-#### 160 Notification of student loan shortfall penalty
+#### 160 Notification and payment obligations if Commissioner imposes student loan shortfall penalty
 
-(1) If the Commissioner imposes a student loan shortfall penalty on a borrower, the Commissioner must notify the borrower in writing.
+(1) This section applies if the Commissioner imposes a student loan shortfall penalty on a borrower.
 
-(2) The notification must specify—
+(2) The Commissioner must notify the borrower in writing of—
 
 - (a) the amount of the student loan shortfall penalty and the reasons for its imposition; and
-- (b) the date on or before which the student loan shortfall penalty must be paid (which must be 30 days or more after the date of the notification); and
-- (c) the amount of the repayment obligation shortfall that remains due and payable and that that amount is subject to late payment interest.
+- (b) the date on or before which the student loan shortfall penalty must be paid (which must be at least 30 days after the date of the notification).
 
-(3) The borrower must pay the student loan shortfall penalty on or before the date specified in the notification.
+(3) The Commissioner must also notify the borrower in writing of the amount of the repayment obligation shortfall that remains due and payable and that that amount is subject to late payment interest.
+
+(4) The Commissioner may notify the borrower of the information required under subsection (2) and the information required under subsection (3) in 2 separate notices.
+
+(5) The borrower must pay the student loan shortfall penalty on or before the date specified in the notice given under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 160: replaced, on 30 March 2013, by [section 28](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004209) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180347"></a>
 
@@ -3435,11 +3547,17 @@ where—
 
 (1) Subsection (2) applies if—
 
-- (a) a borrower challenges a shortfall penalty; and
+- (a) a borrower disputes or challenges a shortfall penalty; and
 - (b) as a result, the shortfall penalty is reduced or removed; and
 - (c) the shortfall penalty was the basis for the Commissioner imposing a student loan shortfall penalty on the borrower under [section 159](#DLM3180344).
 
 (2) The Commissioner must, as appropriate, reduce or remove the borrower's student loan shortfall penalty to reflect the decision that was made in relation to the shortfall penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 161(1)(a): amended, on 30 March 2013, by [section 29](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682995) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 ### Offences
 
@@ -3615,7 +3733,13 @@ The loan manager must, as soon as practicable, notify the Commissioner (in the m
 
 1992 No 141 [s 69A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
-### Rights to challenge
+### Rights to challenge and challenge procedures
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 March 2013, by [section 30](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682996) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180366"></a>
 
@@ -3624,6 +3748,18 @@ The loan manager must, as soon as practicable, notify the Commissioner (in the m
 A person may challenge a matter under this subpart only after the dispute process applied by [section 173](#DLM3180364) has been concluded in relation to that matter.
 
 1992 No 141 [s 69A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<a id="DLM5135876"></a>
+
+#### 174A Part 8A of Tax Administration Act 1994 applies to challenges under this Act
+
+The procedures under [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 apply, with all necessary modifications, to a challenge of a matter under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 174A: inserted, on 30 March 2013, by [section 31](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682998) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180367"></a>
 
@@ -3693,6 +3829,18 @@ A borrower whose repayment obligation has been assessed under [section 51](#DLM3
 
 1992 No 141 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="DLM5135880"></a>
+
+#### 182A Challenge to decision concerning repayment holiday
+
+A borrower may challenge a decision by the Commissioner under [section 107B](#DLM4425737) not to grant the borrower a repayment holiday, on the ground that the decision is not fair and reasonable.
+
+<details><summary>Amendment history</summary>
+
+- Section 182A: inserted, on 30 March 2013, by [section 32](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683000) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
 <a id="DLM3180373"></a>
 
 #### 183 Challenge to interest charged
@@ -3751,15 +3899,13 @@ A challenge under this subpart may be made only by or on behalf of the person to
 
 #### 188 Commissioner's decision on challenges
 
-(1) After considering a challenge under this subpart, the Commissioner may—
+<details><summary>Amendment history</summary>
 
-- (a) allow the challenge in full; or
-- (b) allow the challenge in part; or
-- (c) disallow the challenge.
+- Section 188: repealed, on 30 March 2013, by [section 33](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683002) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
-(2) The Commissioner must formally notify the person who made the challenge as soon as practicable after the Commissioner has made a decision about the challenge.
+</details>
 
-(3) This section applies despite anything to the contrary in [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994.
+*\[Repealed\]*
 
 <a id="DLM3180379"></a>
 
@@ -3823,7 +3969,7 @@ where—
 
 #### 191 Limit on repayment obligation for pay period or tax year
 
-(1) If a borrower derives only salary or wages for a tax year, the borrower's repayment obligation for a pay period in that tax year must not exceed the amount of the borrower's loan balance on the last day of the month in which the pay period falls.
+(1) If a borrower derives salary or wages for a tax year, the borrower's repayment obligation for a pay period in that tax year must not exceed the amount of the borrower's loan balance on the last day of the month in which the pay period falls.
 
 (2) If a borrower derives adjusted net income for a tax year, the borrower's end-of-year repayment obligation for that tax year must not exceed the amount of the borrower's loan balance on the last day of that tax year.
 
@@ -3837,6 +3983,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 191(1): amended, on 30 March 2013, by [section 34(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683003) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 191(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 191(3A): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 34(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683003) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
@@ -3911,6 +4058,18 @@ If this Act does not specify a date by which an amount payable under this Act is
 <details><summary>Amendment history</summary>
 
 - Section 193B: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 48](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989074) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
+</details>
+
+<a id="DLM5135888"></a>
+
+#### 193C Changes relating to contact details of borrower
+
+If there is a change in any of the borrower's contact details, the borrower must promptly notify the Commissioner of the changed details.
+
+<details><summary>Amendment history</summary>
+
+- Section 193C: inserted, on 30 March 2013, by [section 35](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683004) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -4100,7 +4259,13 @@ The Commissioner must, as soon as practicable,—
 
 - (a) whether or not the Commissioner is the lender under the loan contract or a person on whom the loan contract confers the right or power; and
 - (b) despite [section 203](#DLM3180414) or anything in the loan contract or any other Act; and
-- (c) whether the loan contract was signed before or after the date on which this section comes into force.
+- (c) whether the loan contract was signed before, on, or after the date on which this section comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 204(3)(c): amended, on 30 March 2013, by [section 36](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683006) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180415"></a>
 
@@ -4171,10 +4336,11 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 #### 208 Disclosure of information between Inland Revenue Department and New Zealand Customs Service for information-matching purposes
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the New Zealand Customs Service for the purpose of establishing an information-matching programme to assist the Commissioner to verify—
+(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the New Zealand Customs Service for the purpose of establishing an information-matching programme to assist the Commissioner to—
 
-- (a) whether borrowers are New Zealand-based or overseas-based:
-- (b) whether borrowers are New Zealand residents for the purposes of this Act.
+- (a) verify whether borrowers are New Zealand-based or overseas-based; and
+- (b) verify whether borrowers are New Zealand residents; and
+- (c) locate, when they enter or leave New Zealand, borrowers who are in **serious default** (within the meaning of [section 280G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) in relation to student loans.
 
 (2) For the purpose of this section, the Commissioner may provide to the chief executive of the New Zealand Customs Service any of the following information that is held by the Inland Revenue Department:
 
@@ -4191,6 +4357,12 @@ A loan contract entered into by a borrower (whether before or after the commence
 (4) Subsection (2) applies despite any obligation as to secrecy or other restriction imposed by any enactment or otherwise on the disclosure of information.
 
 1992 No 141 [s 62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 208(1): replaced, on 30 March 2013, by [section 37](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683007) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180424"></a>
 
@@ -4282,7 +4454,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (a) prescribing the amount of the annual repayment threshold, or a means by which it may be calculated or ascertained:
 - (b) specifying charitable organisations for the purposes of the definition of charity in [section 4(1)](#DLM3179936):
 - (c) prescribing the repayment percentage, or a means by which it may be calculated or ascertained:
-- (d) specifying further information requirements in accordance with [section 10(2)(d)](#DLM3180076), [13(i)](#DLM3553400), or [16(2)(a)(viii)](#DLM3180077):
+- (d) specifying further information requirements in accordance with [sections 10(2)(d)](#DLM3180076), [13(i)](#DLM3553400), [16(2)(a)(viii)](#DLM3180077), [16A(1)(e)](#DLM4967000), or [107A(2)(e)](#DLM4427510):
 - (e) prescribing the amount of a student loan establishment fee charged under [section 14](#DLM3553401), or a means by which it may be calculated or ascertained:
 - (f) prescribing the amount of a threshold or the amount of a repayment obligation that is to apply in place of those set out in [section 110(2) to (4)](#DLM3180250):
 - (g) prescribing the level of unpaid amount on which a borrower is liable to pay late payment interest under [section 139(1)](#DLM3885565), or a means by which it may be calculated or ascertained:
@@ -4290,6 +4462,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (i) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 1992 No 141 [s 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 215(d): replaced, on 30 March 2013, by [section 38](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683008) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3180438"></a>
 
@@ -4377,17 +4555,28 @@ see 218(2) above
 
 <a id="DLM3180443"></a>
 
-#### 220 Savings and transitional provisions
+#### 220 Application, savings, and transitional provisions
 
-This Act is subject to the savings and transitional provisions set out in [Schedule 6](#DLM3180475).
+(1) The application, savings, and transitional provisions set out in [Schedule 6](#DLM3180475) have effect for the purposes of this Act.
+
+(2) The application, savings, and transitional provisions relating to this Act and the amendment Acts specified in the first column of the following table are set out in the Parts of [Schedule 6](#DLM3180475) specified in the second column of the table:
+
+| **Principal Act and Amendment Acts**<br>*Principal Act*<br>Principal Act as enacted | **Part of Schedule 6**<br>[Part 1](#DLM5136044) |
+| --- | --- |
+| *Amendment Acts* |  |
+| Provisions relating to Student Loan Scheme Amendment Act 2013 | [Part 2](#DLM5136045) |
+
+<details><summary>Amendment history</summary>
+
+- Section 220: replaced, on 30 March 2013, by [section 39](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004211) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 ### Consequential amendments and repeals
 
 <a id="DLM3787600"></a>
 
 #### 221 Amendments to this Act
-
-This Act is amended in the manner, and is subject to the transitional provisions, set out in [Schedule 7](#DLM3885577).
 
 2013-04-01
 
@@ -4397,9 +4586,11 @@ Commencement date for Schedule 7 (unless brought into force earlier by OIC).
 
 <details><summary>Amendment history</summary>
 
-- Section 221: amended (with effect on 1 April 2012), on 12 April 2012, by [section 52](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337327) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 221: repealed, on 30 March 2013, by [section 40](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683009) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3180445"></a>
 
@@ -4734,9 +4925,25 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 <a id="DLM3180475"></a>
 
-## Schedule 6 Savings and transitional provisions
+## Schedule 6 Application, savings, and transitional provisions
 
-[s 220](#DLM3180443)
+[ss 8A](#DLM5135811), [220](#DLM3180443)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 heading: replaced, on 30 March 2013, by [section 43(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM5136044"></a>
+
+## Part 1 Provisions relating to principal Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 1 heading: inserted, on 30 March 2013, by [section 43(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 ### Savings provisions
 
@@ -4758,6 +4965,31 @@ The provisions of this schedule apply despite—
 (2) All obligations or requirements in relation to a matter under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) relating to the tax year ending on 31 March 2012 or an earlier tax year continue to apply, even if that obligation or requirement arises on or after 1 April 2012.
 
 (3) Any action that is taken in relation to a matter under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) relating to the tax year ending on 31 March 2012 or an earlier tax year must be taken under the Student Loan Scheme Act 1992, even if that action is taken on or after 1 April 2012.
+
+<a id="DLM5136018"></a>
+
+#### 2A Commissioner must not collect amount assessed as repayment obligation of certain borrowers for 2011–2012 tax year
+
+(1) The purpose of this clause is to ensure that the substantive effect of the provisions of the [Student Loan Scheme Act 2011 (Transitional Provisions) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/271-student-loan-scheme-act-2011-transitional-provisions-regulations-2012.md) continues, including beyond 1 April 2015, in respect of borrowers to whom those regulations applied before they were revoked by [section 53](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004227) of the Student Loan Scheme Amendment Act 2013.
+
+(2) This clause applies if—
+
+- (a) a person became a borrower under the student loan scheme for the first time in the period starting on 1 January 2012 and ending on the close of 31 March 2012; or
+- (b) a person is a person to whom all of the following apply:
+  - (i) the person had been a borrower under the student loan scheme before the 2011–2012 tax year; and
+  - (ii) the person fully repaid his or her loan before the start of the 2011–2012 tax year; and
+  - (iii) the person again became a borrower under the student loan scheme in the period starting on 1 January 2012 and ending on the close of 31 March 2012.
+
+(3) Despite [clause 2](#DLM3180478), any other provision of this Act, and anything in the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md),—
+
+- (a) the Commissioner must refrain from collecting the amount that the Commissioner assesses, under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, as the borrower's repayment obligation for the 2011–2012 tax year; and
+- (b) the amount that the Commissioner refrains from collecting under paragraph (a) is not written off and remains part of the borrower's loan balance.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2A: inserted, on 30 March 2013, by [section 43(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 ### Transitional provisions
 
@@ -4806,17 +5038,13 @@ The provisions of this schedule apply despite—
 
 #### 6 Small amounts of unpaid and uncollected repayment obligations
 
-(1) The following are added to a borrower's loan balance under this Act:
-
-- (a) any amount that the Commissioner has refrained from collecting from a borrower in accordance with [section 51(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 and that remains unpaid on the close of 31 March 2012; and
-- (b) a default amount that is not subject to a penalty under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 or late payment interest under [section 139(1)](#DLM3885565) of this Act and that remains unpaid on the close of 31 March 2013.
+(1) Any amount that the Commissioner has refrained from collecting from the borrower in accordance with [section 51(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 and that remains unpaid on the close of 31 March 2012 is added to a borrower's loan balance under this Act.
 
 (2) This clause overrides [clause 5](#DLM3180482).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 6(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 56(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989081) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Schedule 6 clause 6(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 56(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989081) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 6 clause 6(1): replaced, on 30 March 2013, by [section 43(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -4975,6 +5203,70 @@ Unless the context otherwise requires, all references in an enactment or documen
 - (b) the student loan scheme under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) must be read as a reference to the student loan scheme under this Act; and
 - (c) a student loan under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) must be read as a reference to a student loan under this Act; and
 - (d) a borrower under the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) must be read as a reference to a borrower under this Act.
+
+<a id="DLM5136045"></a>
+
+## Part 2 Transitional provision relating to Student Loan Scheme Amendment Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 2 heading: inserted, on 30 March 2013, by [section 43(6)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM5136031"></a>
+
+#### 16 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Student Loan Scheme Amendment Act 2013](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682901)
+
+**principal Act** means the Student Loan Scheme Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 16: inserted, on 30 March 2013, by [section 43(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="DLM5136037"></a>
+
+#### 17 Regulations for transitional purposes
+
+(1) In this clause, **transition** means the transition to the changes made by the amendment Act.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing transitional provisions for the purpose of facilitating or ensuring an orderly transition.
+
+(3) Regulations made under this clause may—
+
+- (a) provide that, subject to such conditions as may be specified in the regulations, 1 or more provisions (including definitions) of the amendment Act do not apply, or apply with modifications or additions:
+- (b) provide that, subject to such conditions as may be specified in the regulations, 1 or more provisions repealed, amended, or revoked by the amendment Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
+- (c) provide for any other matter necessary to facilitate or ensure an orderly transition.
+
+(4) The Minister must not recommend the making of regulations unless the Minister is satisfied that the regulations—
+
+- (a) are reasonably necessary for the purpose of facilitating or ensuring an orderly transition; and
+- (b) are consistent with the purposes of the principal Act.
+
+(5) Regulations made under this clause must include a date on which the regulations are revoked, and that date must be the earlier of—
+
+- (a) 3 years after the date on which they are made; and
+- (b) the close of 31 March 2018.
+
+(6) This clause is repealed on 1 April 2018.
+
+2018-04-01
+
+[Student Loan Scheme Act 2011](#DLM3179903)
+
+Schedule 6 clause 17 is repealed on 1 April 2018 by subclause (6)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 17: inserted, on 30 March 2013, by [section 43(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
 
 <a id="DLM3885577"></a>
 
@@ -5801,7 +6093,7 @@ Paragraph (c)(v) of the definition of **spousal or partner's income** in [regula
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 29 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
