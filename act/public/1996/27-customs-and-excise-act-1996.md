@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2012-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2012
+**Version as at:** 30 March 2013
 
 **Assent:** 4 June 1996
 
@@ -8771,13 +8771,19 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 **identifying information** means the information set out in [section 208(2)](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 that identifies a borrower
 
-**officer of the Department** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+**officer of the Department** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**serious default** means the state of having an unpaid amount due and owing under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and satisfying criteria established in a manner to be determined by the Commissioner
+
+**unpaid amount** has the meaning given to it by [section 5](../2011/62-student-loan-scheme-act-2011.md#DLM3885511) of the Student Loan Scheme Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 280G: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 280G **borrower**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 280G **identifying information**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280G **serious default**: inserted, on 30 March 2013, by [section 47](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683020) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 280G **unpaid amount**: inserted, on 30 March 2013, by [section 47](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683020) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -8785,11 +8791,11 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 #### 280H Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 2011
 
-(1) The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purpose of assisting the Commissioner to verify—
+(1) The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purposes of assisting the Commissioner to—
 
-- (a) whether borrowers are New Zealand-based or overseas-based for the purposes of the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
-- (b) whether borrowers are New Zealand residents for the purposes of that Act.
-- (c) *\[Repealed\]*
+- (a) verify whether borrowers are New Zealand-based or overseas-based for the purposes of the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
+- (b) verify whether borrowers are New Zealand residents for the purposes of that Act:
+- (c) locate, when they enter or leave New Zealand, borrowers who are in serious default in relation to a student loan.
 
 (2) For the purpose of this section, the Commissioner may supply any identifying information to the chief executive.
 
@@ -8800,7 +8806,8 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 - (a) the borrower's name:
 - (b) the borrower's date of birth:
 - (c) the borrower's tax file number:
-- (d) the time and date on which the borrower arrived in, or, as the case may be, departed from, New Zealand.
+- (d) the time and date on which the borrower arrived in, or, as the case may be, departed from, New Zealand:
+- (e) information provided by the borrower when arriving in or, as the case may be, departing from New Zealand.
 
 (5) The chief executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
 
@@ -8812,9 +8819,8 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 - Section 280H: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 280H heading: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280H(1)(a): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280H(1)(b): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280H(1)(c): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1): replaced, on 30 March 2013, by [section 48(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683025) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 280H(4)(e): inserted, on 30 March 2013, by [section 48(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683025) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -8822,12 +8828,12 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 #### 280I Direct access to arrival and departure information for purposes of Student Loan Scheme Act 2011
 
-(1) The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to verify—
+(1) The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to—
 
-- (a) whether borrowers are New Zealand-based or overseas-based for the purposes of the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
-- (b) whether borrowers are New Zealand residents for the purposes of that Act:
-- (c) for the purposes of that Act, whether borrowers are in New Zealand.
-- (d) *\[Repealed\]*
+- (a) verify whether borrowers are New Zealand-based or overseas-based for the purposes of the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903):
+- (b) verify whether borrowers are New Zealand residents for the purposes of that Act:
+- (c) verify whether borrowers are in New Zealand for the purposes of that Act:
+- (d) locate, when they enter or leave New Zealand, borrowers who are in serious default in relation to a student loan.
 
 (2) The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
@@ -8859,10 +8865,7 @@ In [sections 280H](#DLM380144) and [280I](#DLM380146), unless the context otherw
 
 - Section 280I: inserted, on 28 March 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 280I heading: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(a): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(b): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(d): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280I(1): replaced, on 30 March 2013, by [section 49](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683026) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
 
@@ -11683,7 +11686,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 24 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11723,6 +11726,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Amendment Act 2013 (2013 No 10): [sections 47–49](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683020)
 
 [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) (2012 No 77)
 
