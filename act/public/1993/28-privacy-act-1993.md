@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2013
+**Version as at:** 30 March 2013
 
 **Assent:** 17 May 1993
 
@@ -3082,7 +3082,10 @@ and the adverse action shall not be taken until the expiration of those 5 workin
 
 and the other adverse action must not be taken until expiration of those 5 working days.
 
-(1C) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under [section 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(1C) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to—
+
+- (a) unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under [section 280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
+- (b) financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under [section 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
 (2) Nothing in subsection (1) or subsection (1A) or subsection (1B) prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
@@ -3128,7 +3131,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - Section 103(1A): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): inserted, on 1 April 2005, by [section 24(2)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 103(1C): inserted, on 8 August 2008, by [section 297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172336) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 103(1C): replaced, on 30 March 2013, by [section 50](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683027) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 103(2): amended, on 1 April 2005, by [section 24(3)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(2A): inserted, on 10 April 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
@@ -4667,7 +4670,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 27 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4707,6 +4710,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 50](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683027)
 
 [Privacy Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) (2013 No 1)
 
@@ -4770,7 +4775,7 @@ Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7(2), 
 
 Limited Partnerships Act 2008 (2008 No 1): [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172335), [298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337)
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
