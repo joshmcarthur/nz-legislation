@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2012-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2012
+**Version as at:** 1 April 2013
 
 C W M Norrie, Governor-General
 
@@ -946,12 +946,12 @@ and who in either case—
 - (d) receives all or part of his disablement pension in respect of the amputation of all or part of a limb; or
 - (e) is otherwise unfit to travel alone—
 
-may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $24.51 a week.
+may, at the Secretary's discretion, be granted a travelling allowance or allowances in respect of the combined personal expenses of himself and his escort (if any) not exceeding $24.66 a week.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44: replaced (with effect on 1 April 1984), on 17 March 1986, by regulation 5(1) of the War Pensions Regulations 1956, Amendment No 25 (SR 1986/43).
-- Regulation 44: amended, on 1 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Regulation 44: amended, on 1 April 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
 
 </details>
 
@@ -1353,18 +1353,22 @@ In this schedule the term **public holiday** means Christmas Day, Boxing Day, Ne
 |  |  |  | **Per year**<br>**($)** |
 | --- | --- | --- | --- |
 | 1 | Rates for orphan children and children of veteran's pensioners— |  |  |
-|  | (a) | secondary school students | 888.00 |
-|  | (b) | full-time students of institutions as defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | 1,053.72 |
-|  | (c) | part-time students of such institutions | 221.98 |
+|  | (a) | secondary school students | 893.42 |
+|  | (b) | full-time students of institutions as defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 | 1,060.15 |
+|  | (c) | part-time students of such institutions | 223.33 |
 | 2 | Rates in other cases— |  |  |
-|  | (a) | secondary school students | 443.97 |
-|  | (b) | full-time students of such institutions | 526.84 |
-|  | (c) | part-time students of such institutions | 221.98 |
+|  | (a) | secondary school students | 446.68 |
+|  | (b) | full-time students of such institutions | 530.05 |
+|  | (c) | part-time students of such institutions | 223.33 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 paragraph 1: amended, on 1 April 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
-- Schedule 6 paragraph 2: amended, on 1 April 2012, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Schedule 6 item 1(a): amended, on 1 April 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
+- Schedule 6 item 1(b): amended, on 1 April 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
+- Schedule 6 item 1(c): amended, on 1 April 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
+- Schedule 6 item 2(a): amended, on 1 April 2013, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
+- Schedule 6 item 2(b): amended, on 1 April 2013, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
+- Schedule 6 item 2(c): amended, on 1 April 2013, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
 
 </details>
 
@@ -1394,13 +1398,13 @@ In this schedule the term **public holiday** means Christmas Day, Boxing Day, Ne
 
 | **Class of applicant** | **Amount**<br> **($)** | **Period after which loan may be written off**<br> **(Years)** |
 | --- | --- | --- |
-| - (1) Any applicant who is in receipt of a war pension for permanent disablement in respect of—<br>- (a) amputation of both legs; or<br>- (b) paraplegia or other equivalent loss of function of both legs | 18,216.69 | 5 |
-| - (2) In any other case where the applicant is in receipt of a war pension in respect of a permanent locomotive disability assessed at 85% or more of total disablement | 8,198.04 | 2 |
+| - (1) Any applicant who is in receipt of a war pension for permanent disablement in respect of—<br>- (a) amputation of both legs; or<br>- (b) paraplegia or other equivalent loss of function of both legs | 18,327.81 | 5 |
+| - (2) In any other case where the applicant is in receipt of a war pension in respect of a permanent locomotive disability assessed at 85% or more of total disablement | 8,248.05 | 2 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 paragraph 1: amended, on 1 April 2012, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
-- Schedule 8 paragraph 2: amended, on 1 April 2012, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Schedule 8 item 1: amended, on 1 April 2013, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
+- Schedule 8 item 2: amended, on 1 April 2013, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
 
 </details>
 
@@ -1456,21 +1460,21 @@ In this schedule the term **public holiday** means Christmas Day, Boxing Day, Ne
 
 | **Decorations** | **Allowances (per week)**<br>**($)** |
 | --- | --- |
-| The Conspicuous Gallantry Medal (Flying) | 30.53 |
-| The Conspicuous Gallantry Medal (Navy) | 30.53 |
-| The Distinguished Conduct Medal | 30.53 |
-| The Distinguished Flying Cross | 30.53 |
-| The Distinguished Flying Medal | 30.53 |
-| The Distinguished Service Cross | 30.53 |
-| The Distinguished Service Medal | 30.53 |
-| The Distinguished Service Order | 30.53 |
-| The Military Cross | 30.53 |
-| The Military Medal | 30.53 |
-| The Victoria Cross | 30.53 |
+| The Conspicuous Gallantry Medal (Flying) | 30.72 |
+| The Conspicuous Gallantry Medal (Navy) | 30.72 |
+| The Distinguished Conduct Medal | 30.72 |
+| The Distinguished Flying Cross | 30.72 |
+| The Distinguished Flying Medal | 30.72 |
+| The Distinguished Service Cross | 30.72 |
+| The Distinguished Service Medal | 30.72 |
+| The Distinguished Service Order | 30.72 |
+| The Military Cross | 30.72 |
+| The Military Medal | 30.72 |
+| The Victoria Cross | 30.72 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10: amended, on 1 April 2012, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Schedule 10: amended, on 1 April 2013, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
 
 </details>
 
@@ -1486,11 +1490,11 @@ In this schedule the term **public holiday** means Christmas Day, Boxing Day, Ne
 
 </details>
 
-In every case, $2,135.59.
+In every case, $2,148.62.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11: amended, on 1 April 2012, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) of the War Pensions Amendment Regulations 2012 (SR 2012/25).
+- Schedule 11: amended, on 1 April 2013, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) of the War Pensions Amendment Regulations 2013 (SR 2013/31).
 
 </details>
 
@@ -1504,7 +1508,7 @@ Date of notification in *Gazette*: 2 February 1956.
 
 ### 1 General
 
-This is a reprint of the War Pensions Regulations 1956. The reprint incorporates all the amendments to the regulations as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the War Pensions Regulations 1956. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1545,7 +1549,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[War Pensions Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/25-war-pensions-amendment-regulations-2012.md) (SR 2012/25)
+[War Pensions Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/31-war-pensions-amendment-regulations-2013.md) (SR 2013/31)
 
 [War Pensions Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/86-war-pensions-amendment-regulations-no-2-2010.md) (SR 2010/86)
 
