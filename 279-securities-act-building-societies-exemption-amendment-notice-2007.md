@@ -10,9 +10,21 @@ gazetted: "2007-09-20"
 
 # Securities Act (Building Societies) Exemption Amendment Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/279/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/279-securities-act-building-societies-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/279/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2013
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Building Societies) Exemption Amendment Notice 2007: revoked, on 1 April 2013, pursuant to [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/56-securities-act-building-societies-exemption-notice-2013.md) of the Securities Act (Building Societies) Exemption Notice 2013 (SR 2013/56).
+
+</details>
 
 Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -132,22 +144,38 @@ Chairperson.
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette*,—
 
-- • amends the Securities Act (Building Societies) Exemption Notice 2002 (the **principal notice**); and
-- • revokes the Securities Act (Canterbury Building Society) Exemption Notice 2004.
+- amends the Securities Act (Building Societies) Exemption Notice 2002 (the **principal notice**); and
+- revokes the Securities Act (Canterbury Building Society) Exemption Notice 2004.
 
 The main effect of the amendments to the principal notice is to exempt, subject to conditions, a designated building society from sections 33(3) and 53 to 53F of the Securities Act 1978 and regulations 3(3) and 7A(1) of the Securities Regulations 1983 in respect of a registered prospectus that relates only to an offer of certain building society shares to members who already hold shares of the designated building society. The notice also—
 
-- • extends the expiry of the principal notice for 5 years; and
-- • amends the list of designated building societies named in the Schedule of the principal notice.
+- extends the expiry of the principal notice for 5 years; and
+- amends the list of designated building societies named in the Schedule of the principal notice.
 
 The Securities Commission considers that the amendments and revocation are appropriate because—
 
-- • it considers that the principal notice is based on sound policy and continues to be relied on by a number of building societies:
-- • building society shares are participatory securities in terms of the Securities Act 1978. However, the Commission recognises that some of those building society shares have the characteristics of equity securities. The principal notice allows a prospectus in respect of building society shares that have such characteristics to contain the information usually required in a prospectus for equity securities. The amendment to the principal notice extends the effect of the exemption to allow a prospectus or investment statement relating to a rights issue in respect of building society shares to contain similar disclosures to those required to be contained in a short form prospectus or investment statement for equity securities:
-- • the Commission considers this exemption should be available to all designated building societies rather than requiring each individual building society to seek an individual exemption:
-- • the Securities Act (Canterbury Building Society) Exemption Notice 2004 is no longer required, given the incorporation of the amendments into the principal notice:
-- • the amendments to the Schedule of the principal notice reflect changes to the relevant designated building societies that have occurred since the notice was given.
+- it considers that the principal notice is based on sound policy and continues to be relied on by a number of building societies:
+- building society shares are participatory securities in terms of the Securities Act 1978. However, the Commission recognises that some of those building society shares have the characteristics of equity securities. The principal notice allows a prospectus in respect of building society shares that have such characteristics to contain the information usually required in a prospectus for equity securities. The amendment to the principal notice extends the effect of the exemption to allow a prospectus or investment statement relating to a rights issue in respect of building society shares to contain similar disclosures to those required to be contained in a short form prospectus or investment statement for equity securities:
+- the Commission considers this exemption should be available to all designated building societies rather than requiring each individual building society to seek an individual exemption:
+- the Securities Act (Canterbury Building Society) Exemption Notice 2004 is no longer required, given the incorporation of the amendments into the principal notice:
+- the amendments to the Schedule of the principal notice reflect changes to the relevant designated building societies that have occurred since the notice was given.
 
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 20 September 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Building Societies) Exemption Amendment Notice 2007. The eprint incorporates all the amendments to the notice as at 1 April 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Building Societies) Exemption Notice 2013 (SR 2013/56): [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/56-securities-act-building-societies-exemption-notice-2013.md)
