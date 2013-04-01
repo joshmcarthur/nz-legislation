@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 1 April 2013
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -1427,49 +1427,79 @@ where—
 
 (2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 
-### Importing sulphur hexafluoride
+### Using sulphur hexafluoride in electrical switchgear
 
 <details><summary>Amendment history</summary>
 
-- Heading: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Heading: replaced, on 1 April 2013, by [regulation 4](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922607) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
 
 </details>
 
 <a id="DLM3513333"></a>
 
-#### 44A Application of regulations 44B to 44F
+#### 44A Application of regulations 44B and 44C
+
+A person must comply with [regulations 44B](#DLM3513334) and [44C](#DLM3513335) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of Schedule 3 of the Act of operating electrical switchgear that uses sulphur hexafluoride.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44A: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 44A: replaced, on 1 April 2013, by [regulation 4](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922607) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM3513334"></a>
 
-#### 44B Collection and recording of information for purpose of calculating emissions from importing sulphur hexafluoride
+#### 44B Collection and recording of information for calculating emissions from use of sulphur hexafluoride in pre-charged equipment
+
+(1) The person must collect and record information in relation to electrical switchgear that uses sulphur hexafluoride and that is operated by the person in the year.
+
+(2) The information is—
+
+- (a) the total amount (in kilograms) of sulphur hexafluoride that is added into the electrical switchgear in the year; and
+- (b) the capacity for sulphur hexafluoride (in kilograms) of the electrical switchgear; and
+- (c) in relation to electrical switchgear that is installed in the year, the total amount (in kilograms) of sulphur hexafluoride in the electrical switchgear immediately before it is installed; and
+- (d) in relation to electrical switchgear that ceases to be operated in the year, the total amount of sulphur hexafluoride (in kilograms) in the electrical switchgear immediately after it ceases to be operated.
+
+(3) If the person is required to collect and record information under this regulation in the year beginning on 1 January 2013 and ending with the close of 31 December 2013, the information must relate to that period.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44B: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 44B: replaced, on 1 April 2013, by [regulation 4](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922607) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM3513335"></a>
 
-#### 44C Collection of information for purpose of calculating emissions from importing bulk sulphur hexafluoride
+#### 44C Method of calculating emissions from use of sulphur hexafluoride
+
+Emissions in relation to an item of electrical switchgear that uses sulphur hexafluoride and is operated by the person in the year must be calculated in accordance with the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| TE = |  | GWP × \[(A – (Σ (B – C)) + (Σ (D – E))\] |
+|  | 1000 |  |
+
+where—
+
+*A* is the total number of kilograms of sulphur hexafluoride that is added into the electrical switchgear after it is installed in the year as recorded under [regulation 44B](#DLM3513334)
+
+*B* is,—<br>- (a) if the item of electrical switchgear was installed in the year, the capacity of the item; or<br>- (b) otherwise, zero
+
+*C* is,—<br>- (a) if the item of electrical switchgear was installed in the year, the total number of kilograms of sulphur hexafluoride in the item immediately before it is installed; or<br>- (b) otherwise, zero
+
+*D* is,—<br>- (a) if the item of electrical switchgear ceases to be operated in the year, the capacity of the item; or<br>- (b) otherwise, zero
+
+*E* is,—<br>- (a) if the item of electrical switchgear ceases to be operated by the person in the year, the total number of kilograms of sulphur hexafluoride in the item immediately after it ceases to be operated; or<br>- (b) otherwise, zero
+
+*GWP* is the GWP figure for sulphur hexafluoride in table 1 of [Schedule 2A](#DLM3514634)
+
+*TE* is the total emissions in tonnes for operating electrical switchgear.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44C: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 44C: replaced, on 1 April 2013, by [regulation 4](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922607) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM3513336"></a>
 
@@ -2550,58 +2580,71 @@ In this schedule—
 
 <a id="DLM3514037"></a>
 
-### Table 1 GWP figures of individual synthetic greenhouse gases
+### Table 1 Figures for synthetic greenhouse gases
 
-| **Gas** | **GWP figure** |
-| --- | --- |
-| *Hydro fluorocarbons* |  |
-| HFC-23 | 11 700 |
-| HFC-32 | 650 |
-| HFC-41 | 150 |
-| HFC-43–10mee | 1 300 |
-| HFC-125 | 2 800 |
-| HFC-134 | 1 000 |
-| HFC-134a | 1 300 |
-| HFC-143 | 300 |
-| HFC-143a | 3 800 |
-| HFC-152a | 140 |
-| HFC-227ea | 2 900 |
-| HFC-236fa | 6 300 |
-| HFC-245ca | 560 |
-| *Per fluorocarbons* |  |
-| Per fluoromethane – CF<sub>4</sub> | 6 500 |
-| Per fluoroethane – C<sub>2</sub>F<sub>6</sub> | 9 200 |
-| Per fluoropropane – C<sub>3</sub>F<sub>8</sub> | 7 000 |
-| Per fluorobutane – C<sub>4</sub>F<sub>10</sub> | 7 000 |
-| Per fluorocyclobutane – c-C<sub>4</sub>F<sub>8</sub> | 8 700 |
-| Per fluoropentane – C<sub>5</sub>F<sub>12</sub> | 7 500 |
-| Per fluorohexane – C<sub>6</sub>F<sub>14</sub> | 7 400 |
-| PFC-218 | 7 000 |
+| **Gas** | **Chemical formula** | **GWP**<br>**figure** |
+| --- | --- | --- |
+| *Hydrofluorocarbons* |  |  |
+| HFC-23 | CHF<sub>3</sub> | 14 800 |
+| HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 675 |
+| HFC-41 | CH<sub>3</sub>F | 92 |
+| HFC-125 | CHF<sub>2</sub>CF<sub>3</sub> | 3 500 |
+| HFC-134 | CHF<sub>2</sub>CHF<sub>2</sub> | 1 100 |
+| HFC-134a | CH<sub>2</sub>FCF<sub>3</sub> | 1 430 |
+| HFC-143 | CH<sub>2</sub>FCHF<sub>2</sub> | 353 |
+| HFC-143a | CH<sub>3</sub>CF<sub>3</sub> | 4 470 |
+| HFC-152 | CH<sub>2</sub>FCH<sub>2</sub>F | 53 |
+| HFC-152a | CH<sub>3</sub>CHF<sub>2</sub> | 124 |
+| HFC-161 | CH<sub>3</sub>CH<sub>2</sub>F | 12 |
+| HFC-227ea | CF<sub>3</sub>CHFCF<sub>3</sub> | 3 220 |
+| HFC-236cb | CH<sub>2</sub>FCF<sub>2</sub>CF<sub>3</sub> | 1 340 |
+| HFC-236ea | CHF<sub>2</sub>CHFCF<sub>3</sub> | 1 370 |
+| HFC-236fa | CF<sub>3</sub>CH<sub>2</sub>CF<sub>3</sub> | 9 810 |
+| HFC-245ca | CH<sub>2</sub>FCF<sub>2</sub>CHF<sub>2</sub> | 693 |
+| HFC-245fa | CHF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 1 030 |
+| HFC-365mfc | CH<sub>3</sub>CF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 794 |
+| HFC-43-10mee | CF<sub>3</sub>CHFCHFCF<sub>2</sub>CF<sub>3</sub> | 1 640 |
+| *Perfluorocarbons* |  |  |
+| PFC-14 (perfluoromethane) | CF<sub>4</sub> | 7 390 |
+| PFC-116 (perfluoroethane) | C<sub>2</sub>F<sub>6</sub> | 12 200 |
+| PFC-218 (perfluoropropane) | C<sub>3</sub>F<sub>8</sub> | 8 830 |
+| PFC-318 (perfluorocyclobutane) | c-C<sub>4</sub>F<sub>8</sub> | 10 300 |
+| PFC-3-1-10 (perfluorobutane) | C<sub>4</sub>F<sub>10</sub> | 8 860 |
+| PFC-4-1-12 (perfluoropentane) | C<sub>5</sub>F<sub>12</sub> | 9 160 |
+| PFC-5-1-14 (perfluorohexane) | C<sub>6</sub>F<sub>14</sub> | 9 300 |
+| PFC-9-1-18 | C<sub>10</sub>F<sub>18</sub> | 7 500 |
+| Sulphur hexafluoride | SF<sub>6</sub> | 22 800 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A table 1: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Schedule 2A table 1: replaced, on 1 April 2013, by [regulation 5](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922613) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
 
 </details>
 
 <a id="DLM3514039"></a>
 
-### Table 2 GWP figures for classes of hydro fluorocarbons or per fluorocarbons
+### Table 2 GWP figures for classes of hydrofluorocarbons or perfluorocarbons
 
-| **Class**<br>*GWP* | **Type of hydro fluorocarbon**<br>**HFC-23**<br>*11 700* | **HFC-32**<br>*650* | **HFC-125**<br>*2 800* | **HFC-134a**<br>*1 300* | **HFC-143a**<br>*3 800* | **HFC-152a**<br>*140* | **Type of per fluorocarbon**<br>**PFC-218**<br>*7 000* | **Other gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
+| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-23**<br>*14 800* | **HFC-32**<br>*675* | **HFC-125**<br>*3 500* | **HFC-134a**<br>*1 430* | **HFC-143a**<br>*4 470* | **HFC-152a**<br>*124* | **Type of per-**<br>**fluorocarbon**<br>**PFC-218**<br>*8 830* | **Other**<br>**gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R23 | 100% |  |  |  |  |  |  |  | 11 700 |
-| R134a |  |  |  | 100% |  |  |  |  | 1 300 |
-| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 2 730 |
-| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 260 |
-| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 530 |
-| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 1 940 |
-| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 1 730 |
-| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 1 770 |
-| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 770 |
-| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 1 960 |
-| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 2 530 |
-| R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 300 |
+| R23 | 100% |  |  |  |  |  |  |  | 14 800 |
+| R134a |  |  |  | 100% |  |  |  |  | 1 430 |
+| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 3 440 |
+| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 920 |
+| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 770 |
+| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 2 300 |
+| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 2 090 |
+| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 2 050 |
+| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
+| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
+| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
+| R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A table 2: replaced, on 1 April 2013, by [regulation 5](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922613) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
+
+</details>
 
 <a id="DLM3514041"></a>
 
@@ -2688,7 +2731,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2728,6 +2771,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922600) (SR 2012/401)
 
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
