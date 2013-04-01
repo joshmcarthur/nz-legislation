@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 1 April 2013
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -350,6 +350,18 @@ A person must comply with [regulations 10 to 16](#DLM3512508) if the person, in 
 
 </details>
 
+<a id="DLM5127707"></a>
+
+#### 9A Collection of information in relation to synthetic greenhouse gases for period in calendar year 2013
+
+If the person is required to collect and record information under [regulations 11](#DLM3512509), [13](#DLM3512513), and [15](#DLM3512517) in the year beginning on 1 January 2013 and ending with the close of 31 December 2013, the information must relate to that period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 1 April 2013, by [regulation 8](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923711) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+
+</details>
+
 <a id="DLM3512508"></a>
 
 #### 10 Collection of information for calculating removals from exporting synthetic greenhouse gases
@@ -383,14 +395,14 @@ A person must comply with [regulations 10 to 16](#DLM3512508) if the person, in 
 - (a) the constituents of each class of synthetic greenhouse gas exported in bulk by the person in the year; and
 - (b) the total number of kilograms of each class of synthetic greenhouse gas referred to in paragraph (a), as recorded at the customs point.
 
-(2) The person must not collect and record information under subclause (1) about hydrofluorocarbon 245fa/365mfc.
+(2) *\[Revoked\]*
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
-- Regulation 11(2): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 11(2): revoked, on 1 April 2013, by [regulation 5](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923708) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
 - Regulation 11(3): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -430,14 +442,14 @@ where—
 - (b) the number of units of each type of pre-charged equipment containing the class of synthetic greenhouse gas exported by the person in the year that were not excluded goods, as recorded at the customs point; and
 - (c) the synthetic greenhouse gas charge for the type of pre-charged equipment in grams.
 
-(2) The person must not collect and record information under subclause (1) about hydrofluorocarbon 245fa/365mfc.
+(2) *\[Revoked\]*
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
-- Regulation 13(2): replaced, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 13(2): revoked, on 1 April 2013, by [regulation 6](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923709) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
 - Regulation 13(3): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -487,11 +499,12 @@ where—
 
 (3) The person must collect and record, for each category of motor vehicle in respect of which the person wishes to use the default charge method to calculate removals from synthetic greenhouse gases contained in any refrigeration, air conditioning, or other system integrated into or powered by the motor vehicles, the total number of motor vehicles in that category exported by the person in the year that were not excluded goods, as recorded at the customs point.
 
-(4) The person must not collect and record information under subclause (2) or (3) about hydrofluorocarbon 245fa/365mfc.
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 15(4): revoked, on 1 April 2013, by [regulation 7](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923710) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
 
 </details>
 
@@ -729,58 +742,58 @@ A person who exports or destroys hydrofluorocarbons or perfluorocarbons may regi
 
 <a id="DLM3512569"></a>
 
-### Table 1 GWP figures of individual synthetic greenhouse gases
+### Table 1 Figures for synthetic greenhouse gases
 
-| **Gas** | **GWP**<br>**figure** |
-| --- | --- |
-| *Hydrofluorocarbons* |  |
-| HFC-23 | 11 700 |
-| HFC-32 | 650 |
-| HFC-41 | 150 |
-| HFC-43–10mee | 1 300 |
-| HFC-125 | 2 800 |
-| HFC-134 | 1 000 |
-| HFC-134a | 1 300 |
-| HFC-143 | 300 |
-| HFC-143a | 3 800 |
-| HFC-152a | 140 |
-| HFC-227ea | 2 900 |
-| HFC-236fa | 6 300 |
-| HFC-245ca | 560 |
-| *Perfluorocarbons* |  |
-| PFC-218 | 7 000 |
-| Per fluoromethane – CF<sub>4</sub> | 6 500 |
-| Per fluoroethane – C<sub>2</sub>F<sub>6</sub> | 9 200 |
-| Per fluoropropane – C<sub>3</sub>F<sub>8</sub> | 7 000 |
-| Per fluorobutane – C<sub>4</sub>F<sub>10</sub> | 7 000 |
-| Per fluorocyclobutane – c-C<sub>4</sub>F<sub>8</sub> | 8 700 |
-| Per fluoropentane – C<sub>5</sub>F<sub>12</sub> | 7 500 |
-| Per fluorohexane – C<sub>6</sub>F<sub>14</sub> | 7 400 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule table 1: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-
-</details>
+| **Gas** | **Chemical formula** | **GWP**<br>**figure** |
+| --- | --- | --- |
+| *Hydrofluorocarbons* |  |  |
+| HFC-23 | CHF<sub>3</sub> | 14 800 |
+| HFC-32 | CH<sub>2</sub>F<sub>2</sub> | 675 |
+| HFC-41 | CH<sub>3</sub>F | 92 |
+| HFC-125 | CHF<sub>2</sub>CF<sub>3</sub> | 3 500 |
+| HFC-134 | CHF<sub>2</sub>CHF<sub>2</sub> | 1 100 |
+| HFC-134a | CH<sub>2</sub>FCF<sub>3</sub> | 1 430 |
+| HFC-143 | CH<sub>2</sub>FCHF<sub>2</sub> | 353 |
+| HFC-143a | CH<sub>3</sub>CF<sub>3</sub> | 4 470 |
+| HFC-152 | CH<sub>2</sub>FCH<sub>2</sub>F | 53 |
+| HFC-152a | CH<sub>3</sub>CHF<sub>2</sub> | 124 |
+| HFC-161 | CH<sub>3</sub>CH<sub>2</sub>F | 12 |
+| HFC-227ea | CF<sub>3</sub>CHFCF<sub>3</sub> | 3 220 |
+| HFC-236cb | CH<sub>2</sub>FCF<sub>2</sub>CF<sub>3</sub> | 1 340 |
+| HFC-236ea | CHF<sub>2</sub>CHFCF<sub>3</sub> | 1 370 |
+| HFC-236fa | CF<sub>3</sub>CH<sub>2</sub>CF<sub>3</sub> | 9 810 |
+| HFC-245ca | CH<sub>2</sub>FCF<sub>2</sub>CHF<sub>2</sub> | 693 |
+| HFC-245fa | CHF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 1 030 |
+| HFC-365mfc | CH<sub>3</sub>CF<sub>2</sub>CH<sub>2</sub>CF<sub>3</sub> | 794 |
+| HFC-43-10mee | CF<sub>3</sub>CHFCHFCF<sub>2</sub>CF<sub>3</sub> | 1 640 |
+| *Perfluorocarbons* |  |  |
+| PFC-14 (perfluoromethane) | CF<sub>4</sub> | 7 390 |
+| PFC-116 (perfluoroethane) | C<sub>2</sub>F<sub>6</sub> | 12 200 |
+| PFC-218 (perfluoropropane) | C<sub>3</sub>F<sub>8</sub> | 8 830 |
+| PFC-318 (perfluorocyclobutane) | c-C<sub>4</sub>F<sub>8</sub> | 10 300 |
+| PFC-3-1-10 (perfluorobutane) | C<sub>4</sub>F<sub>10</sub> | 8 860 |
+| PFC-4-1-12 (perfluoropentane) | C<sub>5</sub>F<sub>12</sub> | 9 160 |
+| PFC-5-1-14 (perfluorohexane) | C<sub>6</sub>F<sub>14</sub> | 9 300 |
+| PFC-9-1-18 | C<sub>10</sub>F<sub>18</sub> | 7 500 |
 
 <a id="DLM3512571"></a>
 
-### Table 2 GWP figures for classes hydrofluorocarbons or perfluorocarbons
+### Table 2 GWP figures for classes of hydrofluorocarbons or perfluorocarbons
 
-| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-23**<br>*11 700* | **HFC-32**<br>*650* | **HFC-125**<br>*2 800* | **HFC-134a**<br>*1 300* | **HFC-143a**<br>*3 800* | **HFC-152a**<br>*140* | **Type of perfluorocarbon**<br>**PFC-218**<br>*7 000* | **Other gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
+| **Class**<br>*GWP* | **Type of hydrofluorocarbon**<br>**HFC-****23**<br>*14 800* | **HFC-****32**<br>*675* | **HFC-125**<br>*3 500* | **HFC-134a**<br>*1 430* | **HFC-143a**<br>*4 470* | **HFC-152a**<br>*124* | **Type of perfluorocarbon**<br>**PFC-218**<br>*8 830* | **Other**<br>**gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R23 | 100% |  |  |  |  |  |  |  | 11 700 |
-| R134a |  |  |  | 100% |  |  |  |  | 1 300 |
-| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 2 730 |
-| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 260 |
-| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 530 |
-| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 1 940 |
-| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 1 730 |
-| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 1 770 |
-| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 770 |
-| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 1 960 |
-| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 2 530 |
-| R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 300 |
+| R23 | 100% |  |  |  |  |  |  |  | 14 800 |
+| R134a |  |  |  | 100% |  |  |  |  | 1 430 |
+| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 3 440 |
+| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 920 |
+| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 770 |
+| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 2 300 |
+| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 2 090 |
+| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 2 050 |
+| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
+| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
+| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
+| R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
 
 <a id="DLM3512573"></a>
 
@@ -792,6 +805,13 @@ A person who exports or destroys hydrofluorocarbons or perfluorocarbons may regi
 | Trucks | 1 200 |
 | Buses and off-engine refrigerated trucks and trailers | 2 500 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule table 1: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Schedule table 2: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -802,7 +822,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
