@@ -9,11 +9,13 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2013
+**Version as at:** 1 April 2013
 
 **Assent:** 1 November 2007
+
+**Commencement:** see section A 2
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -5503,6 +5505,8 @@ amount , IFRS 4 , income , income year , insurer , life insurer , outstanding cl
 - Section CS 1: repealed, on 1 April 2011, by [section 12](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186400) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
+
+*\[Repealed\]*
 
 ### Exclusions
 
@@ -55092,7 +55096,11 @@ company , foreign PIE equivalent , investor , life fund PIE , life insurance pol
 - (a) the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it; and:
 - (b) the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified investor rates of those investors in the group.
 
-arrangement , investor , investor class , notified investor rate , pay
+**Supplementary dividends**
+
+(5) For the purposes of this section, the payment of a supplementary dividend that is attributed to a notified foreign investor, or would be attributed to them in the absence of [section HM 44B(2)](#DLM4021032), is disregarded.
+
+arrangement , investor , investor class , notified investor rate , pay , supplementary dividend
 
 2007 No 97 s HL 5B(2), (3)
 
@@ -55101,9 +55109,12 @@ arrangement , investor , investor class , notified investor rate , pay
 - Section HM 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 5(4)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 86(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123512) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 5(4)(b): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 53(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819637) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 5(5) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 88(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505145) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 5(5): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 88(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505145) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 5 list of defined terms **investor interest**: repealed (with effect on 1 April 2010), on 21 December 2010, by [section 86(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123512) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 5 list of defined terms **notified investor rate**: inserted (with effect on 1 April 2010), on 29 August 2011, by [section 53(2)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819637) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 5 list of defined terms **notified tax rate**: repealed (with effect on 1 April 2010), on 29 August 2011, by [section 53(2)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819637) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 5 list of defined terms **supplementary dividend**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 88(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505145) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -55520,6 +55531,10 @@ associated person , investor , investor interest
 - (a) the proceeds are category B income:
 - (b) for a single investor class, the only income that the class derives is income under [section CC 3](#DLM1512512) (Financial arrangements).
 
+**Supplementary dividends**
+
+(4) For the purposes of this section, the payment of a supplementary dividend that is attributed to a notified foreign investor, or would be attributed to them in the absence of [section HM 44B(2)](#DLM4021032), is disregarded.
+
 category B income , income , investor class , investor interest , life fund PIE , notified foreign investor , PIE , portfolio investment , supplementary dividend
 
 2007 No 97 s HL 5C
@@ -55529,6 +55544,8 @@ category B income , income , investor class , investor interest , life fund PIE 
 - Section HM 17: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 17(3) heading: replaced, on 2 November 2012, by [section 93(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 17(3): replaced, on 2 November 2012, by [section 93(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 17(4) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 93(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 17(4): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 93(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 17 list of defined terms **income**: inserted, on 2 November 2012, by [section 93(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 17 list of defined terms **investor class**: inserted, on 2 November 2012, by [section 93(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 17 list of defined terms **notified foreign investor**: inserted, on 2 November 2012, by [section 93(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985876) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -56113,7 +56130,7 @@ assessable income – deductions.
 
 (3) In the formula in subsection (2),—
 
-- (a) **assessable income** is the total amount of the PIE's assessable income attributed to the class for the attribution period in the manner referred to in subsection (8), including any tax credits received for the income:
+- (a) **assessable income** is the total amount of the PIE's assessable income attributed to the class for the attribution period in the manner referred to in subsection (8), including any tax credits received for the income but not including the amount of any supplementary dividends:
 - (b) **deductions** is the total amount of the PIE’s expenditure or loss for which the PIE is allowed a deduction that is—
   - (i) incurred by the PIE in deriving the assessable income referred to in paragraph (a); and
   - (ii) attributed to the class for the attribution period.
@@ -56157,6 +56174,7 @@ amount , assessable income , attribution period , deduction , formation loss , i
 
 - Section HM 35: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 35(3)(a): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 94(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123517) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 35(3)(a): amended, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 99(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505154) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 35(8)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 94(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123517) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -56230,11 +56248,31 @@ amount , attribution period , deduction , income , investor interest , multi-rat
 - (c) the item **credits for fees** in the formula in subsection (2) is treated as zero:
 - (d) if the result given by the formula is negative, the result is treated as zero.
 
-amount , assessable income , attributed PIE income , attribution period , foreign investment PIE , income tax liability , investor class , notified foreign investor taxable amount
+**Treatment of certain transitional residents**
+
+(5) For the purposes of this section, a transitional resident who has chosen under [section HM 55D(9)](#DLM4025511) to use the specified prescribed investor rate is treated as if they were a notified foreign investor.
+
+**When subsection (7) applies**
+
+(6) Subsection (7) applies for the purposes of [section HM 35](#DLM2888783) for a notified foreign investor (a **qualifying investor**) in a foreign investment PIE who meets the requirements of [section LP 2(1)(a)](#DLM1518282) (Tax credits for supplementary dividends). It overrides subsections (2) and (3), and for the purposes of the calculation of amounts attributed to them, the qualifying investors are treated as a separate class.
+
+**Assessable income and supplementary dividends**
+
+(7) For the purposes of [section HM 35(3)(a)](#DLM2888783), the assessable income of the PIE is the total amount of the PIE's assessable income attributed to the class of qualifying investors for the attribution period, including any supplementary dividends to which the qualifying investors are entitled.
+
+amount , assessable income , attributed PIE income , attribution period , foreign investment PIE , income tax liability , investor class , notified foreign investor , prescribed investor rate taxable amount, transitional resident
 
 <details><summary>Amendment history</summary>
 
 - Section HM 35C: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 69(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819658) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 35C(5) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 101(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C(5): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 101(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C(6) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 101(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C(6): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 101(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C(7) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 101(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C(7): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 101(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C list of defined terms **prescribed investor rate**: inserted, on 1 April 2013, by [section 101(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C list of defined terms **transitional resident**: inserted, on 1 April 2013, by [section 101(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505155) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -56244,7 +56282,7 @@ amount , assessable income , attributed PIE income , attribution period , foreig
 
 **Calculating amount**
 
-(1) The amount of attributed PIE income or attributed PIE loss for an income year for an investor  in a multi-rate PIE is the total of the amounts calculated using the formula in subsection (2) for—
+(1) The amount of attributed PIE income or attributed PIE loss for an income year for an investor in a multi-rate PIE is the total of the amounts calculated using the formula in subsection (2) for—
 
 - (a) each attribution period in the income year; and
 - (b) each day in the attribution period; and
@@ -56307,7 +56345,7 @@ amount , attributed PIE income , attributed PIE loss , attribution period , inco
 
 **Relationship with section CS 1**
 
-(3) For the purposes of subsection (1), income derived under section CS 1 (Withdrawals) by a multi-rate PIE that is a superannuation fund is treated as income in which no investor has an investor interest.
+(3) *\[Repealed\]*
 
 income , investor , investor class , multi-rate PIE
 
@@ -56317,7 +56355,8 @@ income , investor , investor class , multi-rate PIE
 
 - Section HM 37: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 37(3) heading: added, on 1 April 2011, by [section 96(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HM 37(3): added, on 1 April 2011, by [section 96(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 37(3) heading: repealed, on 1 April 2013, pursuant to [section 96(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 37(3): repealed, on 1 April 2013, by [section 96(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 37 list of defined terms **investor interest**: repealed, on 1 April 2011, by [section 68(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186414) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -56607,28 +56646,50 @@ foreign investment PIE , income tax liability , income year , multi-rate PIE , n
 - (a) a foreign investment PIE—
   - (i) derives a dividend that is not fully imputed from a company resident in New Zealand; and
   - (ii) pays an amount that represents some or all of the amount of the dividend to a notified foreign investor in the PIE by the date on which the PIE is required to pay its income tax liability under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803), as applicable; and
-- (b) the PIE chooses to calculate and pay the tax liability in relation to the amount under subpart RF (Withholding tax on non-resident passive income).
+- (b) the PIE chooses to calculate and pay the tax liability in relation to the amount under [subpart RF](#DLM1520307) (Withholding tax on non-resident passive income).
+
+**When this section also applies: supplementary dividends**
+
+(1B) This section also applies when—
+
+- (a) a foreign investment PIE—
+  - (i) derives a dividend with imputation credits attached from a company resident in New Zealand together with a related supplementary dividend; and
+  - (ii) has, as an investor, a notified foreign investor who meets the requirements of [section LP 2(1)(a)](#DLM1518282) (Tax credits for supplementary dividends); and
+  - (iii) pays the investor an amount that represents the total amount of the dividend and supplementary dividend that would be attributed to the investor in the absence of subsection (2); and
+  - (iv) pays the amount by the date on which the PIE is required to pay its income tax liability under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803), as applicable; and
+- (b) the PIE chooses to calculate and pay the tax liability in relation to the amount under [subpart RF](#DLM1520307).
 
 **Excluding amount from calculation**
 
-(2) In determining the net amount for notified foreign investors under [sections HM 35](#DLM2888783) and [HM 36](#DLM2888787), to the extent to which the amount represents an unimputed portion of the dividend, the amount is not included in—
+(2) In determining the net amount for notified foreign investors under [sections HM 35](#DLM2888783) and [HM 36](#DLM2888787), to the extent to which the amount represents either an unimputed portion of the dividend, or a dividend together with a related supplementary dividend, as applicable, the amount is not included in—
 
 - (a) the item **assessable income** in [section HM 35(3)](#DLM2888783):
 - (b) the item **income** in [section HM 36(3)](#DLM2888787).
 
 **Non-resident passive income**
 
-(3) The NRWT rules apply to the amount paid to the extent to which the amount represents an unimputed portion of the dividend.
+(3) The NRWT rules apply to the amount paid to the extent to which the amount represents either an unimputed portion of the dividend, or a dividend together with a related supplementary dividend, as applicable.
 
 **Relationship with section CX 56B**
 
 (4) Despite [section CX 56B](#DLM2891825) (Distributions to investors in multi-rate PIEs), the amount is not excluded income of the notified foreign investor.
 
-amount , company , dividend , excluded income , foreign investment PIE , imputation credit , income tax liability , multi-rate PIE , non-resident passive income , notified foreign investor , NRWT rules , pay , resident in New Zealand
+**Relationship with section HM 35(8)**
+
+(5) When a foreign investment PIE derives a dividend and related supplementary dividend as described in subsection (1B), the allocation rule set out in [section HM 35(8)](#DLM2888783) does not apply. The dividend and related supplementary dividend are treated as having been allocated on the date on which ownership of the shares determines a legal entitlement to the dividend.
+
+amount , company , dividend , excluded income , foreign investment PIE , imputation credit , income tax liability , multi-rate PIE , non-resident passive income , notified foreign investor , NRWT rules , pay , resident in New Zealand , supplementary dividend
 
 <details><summary>Amendment history</summary>
 
 - Section HM 44B: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 74(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819665) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 44B(1B) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 103(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 44B(1B): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 103(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 44B(2): amended, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 103(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 44B(3): amended, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 103(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 44B(5) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 103(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 44B(5): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 103(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 44B list of defined terms **supplementary dividend**: inserted, on 1 April 2013, by [section 103(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505156) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -56868,6 +56929,21 @@ income tax , income tax liability , investor , multi-rate PIE , provisional tax 
 - (c) **investor's percentage** is the percentage to which the investor is entitled of a distribution by the PIE to the investor class:
 - (d) **days in period** is the number of days in the attribution period.
 
+**Supplementary dividends and foreign investment PIEs**
+
+(5) For the purposes of this section and for a payment of a dividend and related supplementary dividend to a foreign investment PIE, the dividend is treated as if it were divided into separate dividends as follows:
+
+- (a) a dividend of an amount that represents the part to which the notified foreign investors in the PIE who meet the requirements of [section LP 2(1)(a)](#DLM1518282) (Tax credits for supplementary dividends) are entitled; and
+- (b) a dividend of an amount that represents the remaining part to which all investors other than those referred to in paragraph (a) are entitled.
+
+**Imputation credits: first part**
+
+(6) The imputation credits for the dividend referred to in subsection (5)(a) are treated as attached to that part as if it were a separate dividend.
+
+**Imputation credits: second part**
+
+(7) The imputation credits for the dividend referred to in subsection (5)(b) are treated as attached to that part as if it were a separate dividend not payable to a non-resident.
+
 amount , attribution period , foreign investment PIE , imputation credit , investor , investor class , multi-rate PIE , notified foreign investor , pay , PIE , supplementary dividend , tax credit
 
 2007 No 97 ss HL 29(3)–(5), [YA 1](#DLM1520575) “portfolio class fraction”, “portfolio investor interest fraction”
@@ -56876,6 +56952,12 @@ amount , attribution period , foreign investment PIE , imputation credit , inves
 
 - Section HM 50: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 50(1): replaced, on 2 November 2012, by [section 104(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(5) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 104(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(5): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 104(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(6) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 104(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(6): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 104(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(7) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 104(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(7): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 104(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 50 list of defined terms **foreign investment PIE**: inserted, on 2 November 2012, by [section 104(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 50 list of defined terms **notified foreign investor**: inserted, on 2 November 2012, by [section 104(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 50 list of defined terms **supplementary dividend**: inserted, on 2 November 2012, by [section 104(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985882) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -57198,6 +57280,38 @@ amount , foreign investment PIE , foreign investment variable rate PIE , foreign
 <details><summary>Amendment history</summary>
 
 - Section HM 55F: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 79(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819673) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+<a id="DLM5138319"></a>
+
+#### HM 55FB Notified foreign investors and tax credits for supplementary dividends
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a foreign investment PIE has an investment consisting of shares in a company resident in New Zealand; and
+- (b) a notified foreign investor in the PIE is a non-resident who meets the requirements of [section LP 2(1)(a)](#DLM1518282) (Tax credits for supplementary dividends); and
+- (c) the company has declared a dividend to be paid on a later date.
+
+**Notification by PIE**
+
+(2) The PIE must notify the company of the investors referred to in subsection (1)(b) who have an investor interest in the PIE on the date on which ownership of the shares determines a legal entitlement to the dividend. The PIE must provide the information before the date of payment of the dividend.
+
+**Sufficient information**
+
+(3) The information provided by the PIE about the investor must be sufficient to enable the calculation and payment of a supplementary dividend to the PIE in relation to the investor.
+
+**Calculation and payment of supplementary dividend**
+
+(4) The company must use the information provided by the PIE in calculating and paying the supplementary dividend.
+
+company , dividend , foreign investment PIE , investor interest , non-resident , notified foreign investor , pay , resident in New Zealand , share , supplementary dividend
+
+<details><summary>Amendment history</summary>
+
+- Section HM 55FB: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 107(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505157) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -60959,39 +61073,23 @@ available tax loss , income year , life insurer , net income , policyholder base
 
 ### Subpart IV Treatment of certain supplementary dividends
 
+<details><summary>Amendment history</summary>
+
+- Subpart IV: repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by [section 73(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586201) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
 <a id="DLM1517840"></a>
 
 #### IV 1 Supplementary dividend holding companies
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a supplementary dividend holding company derives a supplementary dividend in a tax year.
+- Section IV 1: repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by [section 73(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586201) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-**Limit on amount**
+</details>
 
-(2) If the company has a tax loss that is a tax loss component under [section IA 2(4)](#DLM1517687) (Tax losses), and is entitled to use the amount under [section IA 3](#DLM1517691), [IA 4](#DLM1517693), [IC 5](#DLM1517730), [IS 3](#DLM1517828), or [IS 4](#DLM1517830) (which relate to a company’s use of tax losses), the maximum amount that it may use must be no more than the amount calculated using the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| net income | − | credits + supplementary dividends |
-|  | tax rate. |  |
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **net income** is the company’s net income for the tax year:
-- (b) **credits** is the total amount of non-refundable tax credits and convertible credits that the company has available under [Part L](#DLM1517891) (Tax credits and other credits) to use in reducing its income tax liability:
-- (c) **supplementary dividends** is the total amount of supplementary dividends that the company derives in the tax year:
-- (d) **tax rate** is the relevant basic tax rate applying in the tax year.
-
-**Calculating credits under Part L**
-
-(4) Subsection (2) does not affect the calculation under [Part L](#DLM1517891) of the non-refundable tax credits and convertible credits of a supplementary dividend holding company.
-
-amount , basic tax rate , convertible credit , income tax liability , net income , non-refundable tax credit , supplementary dividend , supplementary dividend holding company , tax loss , tax loss component , tax year
-
-2004 No 35 s [IF 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1517848"></a>
 
@@ -64495,6 +64593,10 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
   - (i) the non-resident has less than a 10% direct voting interest in the company; and
   - (ii) the post-treaty tax rate for the dividend and the related supplementary dividend is 15% or more; or
 - (b) *\[Repealed\]*
+- (c) a foreign investment PIE if—
+  - (i) a notified foreign investor (a **qualifying investor**) in the PIE meets the requirements of paragraph (a); and
+  - (ii) an amount representing the dividend and the related supplementary dividend is attributed to the qualifying investor, or would be attributed to them in the absence of [section HM 44B(2)](#DLM4021032) (NRWT calculation option); and
+  - (iii) the PIE notifies the company under [section HM 55FB](#DLM5138319) (Notified foreign investors and tax credits for supplementary dividends), providing the relevant information on those qualifying investors who have an entitlement to the dividend and related supplementary dividend.
 
 **Amount of credit**
 
@@ -64509,9 +64611,17 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
 
 (3) In the formula, **attached imputation credit** is the imputation credit that would, in the absence of this subpart, be attached to the dividend.
 
+**When dividends derived by foreign investment PIEs**
+
+(3B) For the purposes of subsection (1)(c) and the calculation of the amount of the credit, the following apply in relation to a qualifying investor in a foreign investment PIE:
+
+- (a) the item **attached imputation credit** in the formula is the imputation credit that would, in the absence of this subpart, be attached to the portion of the dividend attributed to the investor:
+- (b) the relevant amount of the dividend and related supplementary dividend is treated as if it were paid by the company directly to the investor:
+- (c) the investor's voting interest in the company is treated as if it were a direct voting interest.
+
 **Limitation on use of credit**
 
-(4) A company that is a supplementary dividend holding company may choose under [section LA 2](#DLM1517895) or LA 4 (which relate to the satisfaction of the company’s income tax liability) to limit the amount of a tax credit for a tax year. The reduced amount must not be less than the amount of supplementary dividends that the company derives for the income year corresponding to the tax year.
+(4) *\[Repealed\]*
 
 **Meaning of year of payment**
 
@@ -64531,11 +64641,16 @@ amount , associated person , company , consolidated group , corresponding income
 
 - Section LP 2(1)(a): substituted, on 1 February 2010, by [section 78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(1)(b): repealed, on 1 April 2011, by [section 78(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(1)(c): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505162) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LP 2(2): amended, on 1 April 2011, by [section 78(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 88(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186430) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 91(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981172) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LP 2(2) formula: amended (with effect from 1 April 2008), on 29 May 2008, by [section 32(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328065) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LP 2(2) formula: amended, on 1 April 2008, by [section 450(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172746) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 2(3B) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505162) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LP 2(3B): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505162) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LP 2(4) heading: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), pursuant to [section 78(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(4): repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 78(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(5) heading: repealed, on 1 April 2011, pursuant to [section 78(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(5): repealed, on 1 April 2011, by [section 78(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6) heading: repealed, on 1 April 2011, by [section 78(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -64675,123 +64790,49 @@ beneficiary income , company , distribution , dividend , pay , share , supplemen
 
 #### LP 7 Requirements for supplementary dividend holding companies
 
-**When this section and sections LP 8 and LP 9 apply**
+<details><summary>Amendment history</summary>
 
-(1) This section, and [sections LP 8](#DLM1518308) and [LP 9](#DLM1518315), apply for an income year when a company—
+- Section LP 7: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 79(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586204) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-- (a) is a supplementary dividend holding company when it derives a dividend and a related supplementary dividend; and
-- (b) is not part of the same consolidated group as the company paying the dividends, as described in [section LP 2(1)(b)](#DLM1518282).
+</details>
 
-**When requirements no longer met**
-
-(2) The company must notify each company from which it may derive a supplementary dividend if it no longer meets the requirements set out in the definition of **supplementary dividend holding company**.
-
-company , consolidated group , dividend , income year , notify , pay , supplementary dividend , supplementary dividend holding company
-
-2004 No 35 s [LE 3(1), (3), (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518308"></a>
 
 #### LP 8 Relationship with exempt income rules
 
-**What this section applies to**
-
-(1) This section applies to a supplementary dividend holding company that derives a dividend and related supplementary dividend in an income year when, but for this section, both dividends would be exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group).
-
-**Income**
-
-(2) The supplementary dividend holding company derives assessable income equal to an amount calculated using the formula—
-
-|  |
-| --- |
-| attached credit + dividend |
-| tax rate. |
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **attached credit** is the imputation credit attached to the dividend:
-- (b) **dividend** is the supplementary dividend related to the dividend:
-- (c) **tax rate** is the basic rate of income tax set out in [schedule 1, part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
-
-**Treatment of imputation credit**
-
-(4) The imputation credit referred to in subsection (3) is assessable income of the supplementary dividend holding company for the income year for the purposes of [section LE 1](#DLM1518026) (Tax credits for imputation credits).
-
-(5) [Section OZ 12](#DLM1632283) (Tax credits for non-resident investors) may apply to modify subsection (3)(c).
-
-amount , assessable income , dividend , exempt income , imputation credit , income tax , income year , supplementary dividend , supplementary dividend holding company
-
-2004 No 35 s [LE 3(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LP 8(2) formula: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 8(3)(c): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LP 8(5): added, on 1 April 2008, by [section 452](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172748) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 8: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 80(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518315"></a>
 
 #### LP 9 Relationship with RWT rules
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies to a supplementary dividend holding company that derives a dividend and related supplementary dividend in an income year.
+- Section LP 9: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 81(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586207) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-**When rules do not apply**
+</details>
 
-(2) The RWT rules do not apply to the dividend or the related supplementary dividend to the extent to which the amount is no more than the amount calculated under [section LP 8(2)](#DLM1518308). The RWT rules do not apply to the imputation credit referred to in that section.
-
-amount , dividend , imputation credit , income year , RWT rules , supplementary dividend , supplementary dividend holding company
-
-2004 No 35 s [LE 3(7), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518317"></a>
 
 #### LP 10 Limitation on deductions
 
-**Limitation on total annual deductions**
-
-(1) Despite [section BD 4](#DLM1512373) (Allocation of deductions to particular income years), the annual total deduction of a supplementary dividend holding company under [section BC 3](#DLM1512336) (Annual total deduction) for a tax year must not be more than an amount calculated using the formula—
-
-|  |  |  |
-| --- | --- | --- |
-| company's income | − | total credit's + supplementary dividends |
-|  | tax rate. |  |
-
-**Definition of items in formula**
-
-(2) In the formula,—
-
-- (a) **company’s income** is the supplementary dividend holding company’s income for the income year that corresponds to the tax year:
-- (b) **total credits** is the supplementary dividend holding company’s total amount of tax credits that are non-refundable tax credits, tax credits for imputation credits, and tax credits for foreign dividend payment (FDP) credits for the income year that corresponds to the tax year:
-- (c) **supplementary dividends** is the total amount of supplementary dividends derived by the supplementary dividend holding company for the income year that corresponds to the tax year:
-- (d) **tax rate** is the basic rate of income tax set out in [schedule 1, part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
-
-**Tax loss components**
-
-(3) A deduction that would, in the absence of subsection (1), be allocated to the tax year is a tax loss component that may be carried forward under [Part I](#DLM1517683) (Treatment of tax losses) if the relevant requirements of that Part are met.
-
-**Calculating credits under this Part**
-
-(4) Subsection (1) does not affect the calculation of the amount of a supplementary dividend holding company’s tax credit under this Part.
-
-amount , annual total deduction , corresponding income year , deduction , FDP credit , imputation credit , income , income tax , income year , non-refundable tax credit , supplementary dividend , supplementary dividend holding company , tax credit , tax loss component , tax year
-
-2004 No 35 ss [LE 3(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LP 10(1): amended (with effect on 1 April 2008), on 7 September 2010, by [section 89(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LP 10(1) formula: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 89(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LP 10(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by [section 89(3)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LP 10(2)(c): amended (with effect on 1 April 2008), on 7 September 2010, by [section 89(3)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546341) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LP 10(2)(d): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 10: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 82(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586208) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518325"></a>
 
@@ -65308,12 +65349,13 @@ amount , increase in savings , interest , pay , RWT , special home ownership acc
 This Part identifies the tax credits to which a person is entitled—
 
 - (a) under the family scheme for a tax year, *see* [subparts MA to MF](#DLM1518407) and [MZ](#DLM1518621) (which relate to working for families tax credits):
-- (b) under the superannuation savings scheme for a year beginning on 1 July and ending on 30 June, *see* [subpart MK](#DLM1518599) (Tax credits for KiwiSaver schemes and complying superannuation funds):
-- (c) for a redundancy payment, *see* [subpart ML](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172820) (Tax credits for redundancy payments).
+- (b) under the superannuation savings scheme for a year beginning on 1 July and ending on 30 June, *see* [subpart MK](#DLM1518599) (Tax credits for KiwiSaver schemes and complying superannuation funds).
+- (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section MA 1: substituted, on 1 April 2008, by [section 453](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172749) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 1(c): repealed, on 1 April 2013, by [section 6](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691721) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
 
@@ -67038,7 +67080,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $22,568:
+- (a) **prescribed amount** is $22,724:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -67062,11 +67104,7 @@ amount , civil union partner , de facto partner , entitlement period , full-time
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2012 (applying for the 2012–13 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/404-income-tax-minimum-family-tax-credit-order-2011.md) of the Income Tax (Minimum Family Tax Credit) Order 2011 (SR 2011/404).
-- Section ME 1(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 62(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981109) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section ME 1(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 62(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981109) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section ME 1(3)(a): amended, on 1 April 2010 (applying for the 2010–11 tax year and later), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md) of the Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367).
-- Section ME 1(3)(a): amended, on 1 April 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) of the Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384).
+- Section ME 1(3)(a): amended, on 1 April 2013 (applying in respect of the 2013–14 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) of the Income Tax (Minimum Family Tax Credit) Order 2012 (SR 2012/325).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -67318,6 +67356,8 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1772211"></a>
 
 #### MF 4C Calculation of instalments: 1 October 2008 to 31 March 2009
@@ -67327,6 +67367,8 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 - Section MF 4C: repealed, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 63(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3018812"></a>
 
@@ -68063,7 +68105,7 @@ employee , private domestic worker , salary or wages
 
 <details><summary>Amendment history</summary>
 
-- Subpart ML: inserted, on 1 April 2008, by [section 490](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172819) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+- Subpart ML: repealed, on 1 April 2013, by [section 10](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691725) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
 
@@ -68071,80 +68113,37 @@ employee , private domestic worker , salary or wages
 
 #### ML 1 What this subpart does
 
-**Redundancy payments**
-
-(1) This subpart provides a tax credit for a person who derives a redundancy payment before 1 October 2011 for loss of employment.
-
-**Exclusions**
-
-(2) Despite subsection (1), no tax credit arises for a redundancy payment—
-
-- (a) related to—
-  - (i) retirement from employment:
-  - (ii) loss of seasonal employment arising from the normal seasonal work cycle:
-  - (iii) a contract of employment for a fixed term or for the duration of a project:
-  - (iv) employment for a period following notice of termination of employment:
-- (b) paid—
-  - (i) to a director of a company by the company or a person associated with the company:
-  - (ii) to a person by a person associated with them:
-  - (iii) by a person to an employee who has been paid a redundancy payment by a person associated with the person.
-
-1988 version provisions , associated person , company , director , employee , employment , pay , tax credit
-
-2004 No 35 s [KC 6(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section ML 1: inserted, on 1 April 2008, by [section 490](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172819) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
-- Section ML 1(1): amended (with effect on 1 April 2011), on 24 May 2011, by [section 8](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691723) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
-- Section ML 1(1): amended, on 1 October 2010, by [section 10](../2010/27-taxation-budget-measures-act-2010.md#DLM2981025) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section ML 1(2)(b)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 369](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ML 1(2)(b)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 369](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ML 1(2)(b)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 369](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ML 1: repealed, on 1 April 2013, by [section 10](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691725) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172823"></a>
 
 #### ML 2 Tax credit for redundancy payments
 
-**Tax credit**
-
-(1) A person who derives a redundancy payment before 1 October 2011 has a tax credit of an amount equal to 6 cents for every complete dollar of total redundancy payments derived by them before 1 October 2011. It does not matter whether—
-
-- (a) a redundancy payment is paid in a lump sum or by instalment:
-- (b) the total redundancy payments relate to 1 or more occasions of redundancy of the person.
-
-**Maximum amount**
-
-(2) Despite subsection (1), the maximum credit that the person has for each occasion of redundancy is $3,600.
-
-amount redundancy payment, tax credit
-
 <details><summary>Amendment history</summary>
 
-- Section ML 2: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 370](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400918) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ML 2(1): amended (with effect on 1 April 2011), on 24 May 2011, by [section 9](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691724) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
-- Section ML 2(1): amended (with effect on 1 October 2010), on 21 December 2010, by [section 116](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425645) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ML 2(1): amended, on 1 October 2010, by [section 11](../2010/27-taxation-budget-measures-act-2010.md#DLM2981026) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section ML 2: repealed, on 1 April 2013, by [section 10](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691725) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172825"></a>
 
 #### ML 3 Payment by Commissioner
 
-The person referred to in [section ML 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172823) must apply under [section 41B](../1994/166-tax-administration-act-1994.md#DLM1189140) of the Tax Administration Act 1994 to the Commissioner for payment of the tax credit.
-
-Commissioner , pay , tax credit
-
-2004 No 35 s [KC 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section ML 3: inserted, on 1 April 2008, by [section 490](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172819) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+- Section ML 3: repealed, on 1 April 2013, by [section 10](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691725) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518621"></a>
 
@@ -83476,6 +83475,8 @@ amount of tax , employer , employer's superannuation cash contribution , ESCT ru
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1520189"></a>
 
 ### Subpart RE Withholding tax on resident passive income (RWT)
@@ -84819,6 +84820,7 @@ amount of tax , non-resident passive income , NRWT , pay
 - (d) a fully imputed dividend; or
 - (e) an amount of a dividend that is fully credited for FDP.
 - (f) *\[Repealed\]*
+- (g) an amount paid by a foreign investment PIE to a notified foreign investor under [section HM 44B](#DLM4021032) (NRWT calculation option) to the extent to which the amount represents the fully imputed portion of a dividend and the related supplementary dividend derived by the PIE.
 
 **Calculation of amount of tax**
 
@@ -84826,7 +84828,7 @@ amount of tax , non-resident passive income , NRWT , pay
 
 dividend payment × 0.3.
 
-amount of tax , dividend , FDP , fully imputed , investment society dividend , non-resident passive income , pay , supplementary dividend
+amount of tax , dividend , FDP , foreign investment PIE , fully imputed , investment society dividend , non-resident passive income , notified foreign investor , pay , supplementary dividend
 
 2004 No 35 s [NG 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -84834,9 +84836,12 @@ amount of tax , dividend , FDP , fully imputed , investment society dividend , n
 
 - Section RF 8(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 128(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 8(1)(f): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 128(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 8(1)(g): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 150(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505166) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 8 list of defined terms **CTR additional dividend**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 128(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 8 list of defined terms **foreign investment PIE**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 150(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505166) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 8 list of defined terms **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 128(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 8 list of defined terms **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 532](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178717) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 8 list of defined terms **notified foreign investor**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 150(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505166) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -85319,6 +85324,8 @@ non-resident , NRWT , pay , retirement scheme contribution , retirement scheme c
 - Section RG 5: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 540(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401102) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1520399"></a>
 
@@ -89295,7 +89302,7 @@ In this Act, unless the context requires otherwise,—
 
 **fully imputed**,—
 
-- (a) for the purposes of [sections CB 26](#DLM1512473), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), and [RF 10](#DLM1520345) (which relate to distributions by PIEs and certain dividends), means the amount calculated under section [RF 9(2)](#DLM1520331) (When dividends fully imputed or fully credited):
+- (a) for the purposes of [sections CB 26](#DLM1512473), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), [RF 10](#DLM1520345), and [schedule 6](#DLM2918738), table 1B (which relate to distributions by PIEs and certain dividends), means the amount calculated under [section RF 9(2)](#DLM1520331) (When dividends fully imputed or fully credited):
 - (b) for the purposes of [sections CW 15](#DLM1513178), [HA 14](#DLM1517158), [HA 16](#DLM1517172), and [HA 19](#DLM1517178) (which relate to dividends paid by qualifying companies), means the amount calculated under [section HA 15(2)](#DLM1517160) (Fully imputed distributions)
 
 **fund provider**, for a person and a KiwiSaver scheme or a complying superannuation fund of which they are a member, means the trustees of the scheme or fund
@@ -90996,7 +91003,8 @@ In this Act, unless the context requires otherwise,—
 - (a) a multi-rate PIE:
 - (b) a listed PIE:
 - (c) a benefit fund PIE:
-- (d) a life fund PIE
+- (d) a life fund PIE:
+- (e) a foreign investment PIE that is either a foreign investment zero-rate PIE or a foreign investment variable-rate PIE
 
 **portfolio investment-linked life fund** means a separate identifiable fund forming part of a life insurer, that—
 
@@ -92018,13 +92026,7 @@ In this Act, unless the context requires otherwise,—
 - (c) is derived by the person; and
 - (d) is equal in amount to the tax credit calculated, for the first dividend, under [section LP 2(2)](#DLM1518282) (Tax credits for supplementary dividends)
 
-**supplementary dividend holding company** in relation to a company (the **subsidiary**), means a company—
-
-- (a) that is resident in New Zealand; and
-- (b) that has notified the subsidiary within the previous 7 years that it is a supplementary dividend company, and has not revoked the notice; and
-- (c) that has a purpose, in maintaining the notice, of directly or indirectly enabling the payment of a supplementary dividend to a non-resident; and
-- (d) in which 1 or more voting interests are held by non-residents; and
-- (e) that derives dividends that are not excluded income or exempt income other than income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from equity)
+**supplementary dividend holding company**
 
 **supply** is defined in [section GC 14](#DLM1517114) (Definitions for [sections GC 6 to GC 13](#DLM1517090)) for the purposes of [sections GC 6](#DLM1517090), [GC 9](#DLM1517099) and [GC 10](#DLM1517103) (which relate to transfer pricing arrangements)
 
@@ -92715,6 +92717,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **formation loss**: inserted, on 1 April 2010, by [section 557(83)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2013, by [section 154(18)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 117(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92965,6 +92968,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **portfolio entity tax liability**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio investment**: inserted, on 1 April 2010, by [section 557(155)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio investment entity**: substituted, on 1 April 2010, by [section 557(155)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **portfolio investment entity** paragraph (e): inserted, on 1 April 2013, by [section 154(29)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **portfolio investment-linked life fund**: inserted, on 1 July 2008, by [section 550(42)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **portfolio investor allocated income**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio investor allocated loss**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -93103,7 +93107,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **substituting debenture**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(204)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **superannuation scheme** paragraph (ii): repealed, on 1 April 2008, by [section 135(7)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **superannuation scheme** paragraph (a)(iv): amended, on 2 November 2012, by [section 154(38)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 **supplementary dividend holding company** paragraph (e): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(32)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **supplementary dividend holding company**: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(30)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **supporting asset base**: inserted, on 1 July 2010, by [section 557(205)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(206)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender value**: inserted, on 1 July 2010, by [section 557(207)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95960,25 +95964,25 @@ The shoulder references for this schedule are the following sections:
 
 <a id="DLM1523234"></a>
 
-#### 1 **“M”, “ME”, and “ML”** tax codes: payments for weekly pay periods
+#### 1 “M” and “ME” tax codes: payments for weekly pay periods
 
 The basic tax rate amount for a payment of salary or wages is set by applying the Commissioner’s weekly PAYE table to the amount, using the employee’s tax code, if—
 
 - (a) the payment is for a weekly pay period (including the case of [section RD 3](#DLM1519941) applying); and
-- (b) the employee has notified their employer that the employee’s tax code is “M”, “ME”, or “ML” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994.
+- (b) the employee has notified their employer that the employee’s tax code is “M” or “ME” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part A clause 1 heading: amended, on 1 April 2009, by [section 37(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Schedule 2 part A clause 1(b): amended, on 1 April 2009, by [section 37(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Schedule 2 part A clause 1 heading: amended, on 1 April 2013, by [section 8(1)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482532) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Schedule 2 part A clause 1(b): amended, on 1 April 2013, by [section 8(1)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482532) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
 
 <a id="DLM1523235"></a>
 
-#### 2 **“M”, “ME”, and “ML”** tax codes: payments for pay periods longer than a week
+#### 2 “M” and “ME” tax codes: payments for pay periods longer than a week
 
-If an employee has notified their employer that the employee’s tax code is “M”, “ME”, or “ML” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
+If an employee has notified their employer that the employee’s tax code is “M” or “ME” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -95991,8 +95995,8 @@ If an employee has notified their employer that the employee’s tax code is “
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part A clause 2 heading: amended, on 1 April 2009, by [section 37(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Schedule 2 part A clause 2: amended, on 1 April 2009, by [section 37(4)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Schedule 2 part A clause 2 heading: amended, on 1 April 2013, by [section 8(2)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482532) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Schedule 2 part A clause 2: amended, on 1 April 2013, by [section 8(2)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482532) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Schedule 2 part A clause 2 formula: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 123(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -96788,17 +96792,19 @@ A foreign investment variable-rate PIE must apply the prescribed investor rates 
 | **Row** | **Amounts** | **Prescribed rate** |
 | --- | --- | --- |
 | 1 | To the extent to which it is not fully imputed, a dividend derived from a company resident in New Zealand attributed to an investor who does not reside in a country with which New Zealand has a double tax agreement. | 0.3000 |
-| 2 | An amount other than an amount referred to in rows 1, 3 to 5, and 7, that has a source in New Zealand. | 0.2800 |
+| 2 | An amount other than an amount referred to in rows 1, 3 to 7, and 9 that has a source in New Zealand. | 0.2800 |
 | 3 | To the extent to which it is not fully imputed, a dividend derived from a company resident in New Zealand attributed to an investor who resides in a country with which New Zealand has a double tax agreement. | 0.1500 |
-| 4 | Interest derived under a financial arrangement, being an amount referred to in the definition of **interest**, paragraph (a) or (b), that has a source in New Zealand and is calculated under subpart EW. | 0.0144 |
-| 5 | A fully imputed dividend derived from a company resident in New Zealand. | 0.0000 |
-| 6 | A foreign-sourced amount. | 0.0000 |
-| 7 | An amount derived under a financial arrangement that has a source in New Zealand other than an amount of interest referred to in row 4. | 0.0000 |
+| 4 | A fully imputed dividend derived from a company resident in New Zealand in relation to which a supplementary dividend is paid. | 0.1500 |
+| 5 | A supplementary dividend. | 0.1500 |
+| 6 | Interest derived under a financial arrangement, being an amount referred to in the definition of interest, paragraph (a) or (b), that has a source in New Zealand and is of an amount calculated under [subpart EW](#DLM1515229). | 0.0144 |
+| 7 | A fully imputed dividend derived from a company resident in New Zealand, other than a dividend in relation to which a supplementary dividend is paid. | 0.0000 |
+| 8 | A foreign-sourced amount. | 0.0000 |
+| 9 | An amount derived under a financial arrangement that has a source in New Zealand other than an amount of interest referred to in row 4. | 0.0000 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 1B: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 137(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819747) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Schedule 6 table 1B row 2: amended (with effect on 1 April 2012), on 2 November 2012, by [section 163(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985956) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Schedule 6 table 1B: replaced, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 163(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985956) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -97464,7 +97470,7 @@ expenditure related to the acquisition of land
 
 **Minimum contributions**
 
-- (7) The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 2% of gross **salary or wages** (as defined in [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006).
+- (7) The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 3% of gross **salary or wages** (as defined in [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006).
 
 **Funding benefits**
 
@@ -97476,6 +97482,7 @@ expenditure related to the acquisition of land
 
 <details><summary>Amendment history</summary>
 
+- Schedule 28: amended, on 1 April 2013 (applying for the payments of salary or wages for pay periods beginning on or after that date), by [section 166(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985958) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 28: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 28: amended (with effect on 1 April 2009), on 6 October 2009, by [section 587](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178929) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 28: amended, on 1 April 2009, by [section 57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765014) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -97627,6 +97634,8 @@ Akha Rescue Ministry Charitable Trust
 
 Alhay Buhay Foundation Trust
 
+Aotearoa Development Cooperative
+
 Amnesty International
 
 Bangladesh Flood Appeal Trust
@@ -97658,6 +97667,8 @@ Cure Kids
 Cyclone Ofa Relief Fund
 
 Cyclone Val Relief Fund
+
+Deepavali Charitable Trust
 
 DIPS’N Charitable Trust (International)
 
@@ -97721,6 +97732,8 @@ Operation Restore Hope Charitable Trust
 
 Operation Vanuatu Charitable Trust
 
+Orphans of Nepal
+
 Partners Relief and Development NZ
 
 Plan New Zealand
@@ -97738,6 +97751,8 @@ Ruel Foundation
 Sampoerna Foundation Limited
 
 Save the Children New Zealand (and its branches)
+
+School Aid: Global Partnerships Through Schools
 
 Sport and Recreation New Zealand
 
@@ -97819,10 +97834,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 <details><summary>Amendment history</summary>
 
+- Schedule 32 **Aotearoa Development Cooperative**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Bright Hope International Trust**: repealed, on 6 October 2009, by [section 589(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Childfund New Zealand Limited**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Christian Children's Fund of New Zealand Limited (CCFNZ)**: repealed, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Cure Kids**: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 124(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546376) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 32 **Deepavali Charitable Trust**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Education Aid for International Development Trust Board**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Global Hope**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Hamlin Charitable Fistula Hospitals Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -97837,10 +97854,12 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **New Zealand Good Samaritan Heart Mission to Samoa Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **NZ-Iraqi Relief Charitable Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Operation Restore Hope Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 32 **Orphans of Nepal**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(c)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Partners Relief and Development NZ**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Queen Elizabeth II Diamond Jubilee Trust**: inserted (with effect on 31 May 2012), on 2 November 2012, by [section 168(1)(d)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **RNZWCS Limited**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(d)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Ruel Foundation**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(e)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule 32 **School Aid: Global Partnerships Through Schools**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Te Tuao Tawahi: Volunteer Service Abroad Incorporated**: inserted, on 21 December 2010, by [section 139(1)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 32 **Tender Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **The Band Aid Box**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -116927,7 +116946,7 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 ### 1 General
 
-This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 8 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -116970,7 +116989,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508)
 
-Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 6](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985819), [7](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985820), [8](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985823), [9](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985824), [10](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985827), [11](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985829), [12](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691300), [13](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691303), [16](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985833), [18](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505100), [19](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505101), [20](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691304), [21](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985836), [23](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985840), [24(1)–(4), (6)–(7)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691307), [25(1)–(4), (6)–(7)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691308), [27](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505105), [28](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691309), [29](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691310), [30](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985844), [31](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505106), [32](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985845), [33](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505107), [35](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691313), [36](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691314), [37](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505111), [38](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505112), [39](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985846), [40](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691315), [41](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691316), [42(1)–(9)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317), [43(1)–(6), (7)–(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323), [44](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325), [45](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985848), [46](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691327), [47](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985849), [48](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691328), [49](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691329), [50](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691330), [51](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985850), [52](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691331),[53](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505113), [54](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985851), [55](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985854), [56](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691335), [57](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691336), [58](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691339), [59](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691342), [60](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691345), [61](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691348), [63](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691351), [64](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691352), [65](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691355), [66](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985856), [68](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505115), [69](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985857), [70](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985858), [71](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691358), [72](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985860), [73](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691359), [76](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691363), [78](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985862), [79](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985863), [80](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118), [81](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985864), [82](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985865), [83](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505131), [84](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985866), [85(1)–(9)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985867), [86](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985871), [89](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505146), [90](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985874), [91](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985875), [94](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985877), [97](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985878), [98](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985879), [100](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985880), [111](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505160), [112](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505161), [114](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691364), [115](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985889), [116](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691365), [117](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985890), [120](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891), [122](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985893), [123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894), [124](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985895), [125](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985896), [126(1)–(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897), [127(1)–(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898), [128](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505163), [129](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985899), [131](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985901), [132](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985902), [133](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691367), [134](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985903), [136](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985905), [139](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985907), [140(1)–(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985908), [141](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985910), [142](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985911), [143](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985914), [144](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985915), [145](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985916), [146](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691368), [147](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917), [148](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985918), [151](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985920), [152](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985921), [153](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505167), [154(2)–(12), (14), (17), (19)–(20), (22), (27)–(28), (30)–(33),(37), (39)–(40), (42)–(44)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925), [155](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505202), [156(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985949), [158](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505203), [162(1)–(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985954), [163(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985956), [168(1)(d)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961)
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 2](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985816)
+
+Income Tax (Minimum Family Tax Credit) Order 2012 (SR 2012/325): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md)
 
 Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): [section 3](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307)
 
@@ -116980,23 +117001,21 @@ Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section
 
 State-Owned Enterprises Amendment Act 2012 (2012 No 44): [sections 10(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327), [11(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328)
 
-Taxation (Budget Measures) Act 2012 (2012 No 38): [sections 4](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [5](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) [6](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513), [7](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518)
+Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 1](../2012/38-taxation-budget-measures-act-2012.md#DLM4482511)
 
-Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Sections 3–16](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324010), [17](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324024), [18–138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324025)
-
-Income Tax (Minimum Family Tax Credit) Order 2011 (SR 2011/404): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/404-income-tax-minimum-family-tax-credit-order-2011.md)
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Part 1](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324009)
 
 Income Tax (Family Tax Credit) Order 2011 (SR 2011/403): [clause 3](../../../secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md#DLM4136816)
 
 Local Government Borrowing Act 2011 (2011 No 77): [section 14](../2011/77-local-government-borrowing-act-2011.md#DLM3620730)
 
-Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 4–5](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819601), [7](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945701), [9(3), (5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819603), [11–13](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945702), [17–20](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945106), [21(1), (3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819613), [22–35](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819616), [37(1), (3), (5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819623), [39–43](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819625), [44(1), (3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819627), [45(1), (3), (4), (6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826), [46–50](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388827), [53](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819637), [54(1), (5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819638), [59(1)–(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388829), [65](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819654), [71](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388831), [80(1), (3), (4)–(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388832), [81](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388833), [88–89](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388836), [91](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819698), [92(1)-(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819699), [93](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819702), [94(1)–(12)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819703), [95](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819704), [96(1)–(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819705), [97(1)–(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819706), [98–104](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819707), [106(1)–(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819712), [107–110](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819713), [112–124](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388851), [130(2)–(3), (5)–(6), (8)–(10), (13)–(20)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867), [131–135](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388870), [136(1)–(9)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875), [138–140](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877)
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [Part 1](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388812)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
-Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [sections 4](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691713), [5](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691718), [7–9](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722), [11(2)](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691726)
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [Part 1](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691711)
 
-Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [sections 6](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012), [7](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013), [8–14](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741014)
+Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [sections 6–14](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
@@ -117008,7 +117027,7 @@ Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financ
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 26–95](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425503), [96(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618),[97–114](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521),[116–141](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425645), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [Part 2](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123480), [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
 
 Governor-General Act 2010 (2010 No 122): [sections 22–25](../2010/122-governor-general-act-2010.md#DLM2999144)
 
@@ -117018,29 +117037,25 @@ Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](..
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 4–40](../2010/27-taxation-budget-measures-act-2010.md#DLM2981015) [59](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [60](../2010/27-taxation-budget-measures-act-2010.md#DLM2981107), [61](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108), [62](../2010/27-taxation-budget-measures-act-2010.md#DLM2981109), [63](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [64](../2010/27-taxation-budget-measures-act-2010.md#DLM2981121), [65](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122), [66](../2010/27-taxation-budget-measures-act-2010.md#DLM2981123), [67](../2010/27-taxation-budget-measures-act-2010.md#DLM2981124), [68](../2010/27-taxation-budget-measures-act-2010.md#DLM2981125), [69](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126), [70](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127), [71](../2010/27-taxation-budget-measures-act-2010.md#DLM2981128), [72](../2010/27-taxation-budget-measures-act-2010.md#DLM2981131), [75](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [76](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144), [77](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149), [78](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150), [79](../2010/27-taxation-budget-measures-act-2010.md#DLM2981151), [80](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152), [81–94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157), [96(2)–(5), (7)–(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182), [97–99](../2010/27-taxation-budget-measures-act-2010.md#DLM2981200)
+Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 4–40](../2010/27-taxation-budget-measures-act-2010.md#DLM2981015) [59–61](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [63–72](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [75–94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [96(2)–(5), (7)–(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182), [97–99](../2010/27-taxation-budget-measures-act-2010.md#DLM2981200)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [74–77](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)–(3), (5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [83–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263), [118(2)–(20), (22)-(29), (31)–(36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [119–121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586226), [122](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123–126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633)
-
-Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md)
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [Part 1](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226512)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 4–594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 1](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400112)
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 4–22](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826010), [29– 31](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034)
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 4–22](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826010), [29–31](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 5–14](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764923), [19](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [20](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950), [21](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764957), [22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764958), [29(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973) [33](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979), [34](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764980), [35](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764981), [36](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982), [37](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984), [52–57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765005)
-
-Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 5–14](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764923), [19–22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [29(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973) [33–36](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979), [52–57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765005)
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 68–76](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131356)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 5–8](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018), [13–16](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328037), [20–52](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050)
 
-Taxation (Limited Partnerships) Act 2008 (2008 No 2): [sections 4–26](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185008)
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): [Part 1](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185006)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 123–137](110-taxation-kiwisaver-act-2007.md#DLM1107388)
 
