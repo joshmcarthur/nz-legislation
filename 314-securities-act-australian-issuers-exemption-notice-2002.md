@@ -10,15 +10,21 @@ gazetted: "2002-09-30"
 
 # Securities Act (Australian Issuers) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/314-securities-act-australian-issuers-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/314-securities-act-australian-issuers-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/314-securities-act-australian-issuers-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/314/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/314-securities-act-australian-issuers-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/314-securities-act-australian-issuers-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/314-securities-act-australian-issuers-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/314/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2012
+**Version as at:** 1 April 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Australian Issuers) Exemption Notice 2002: revoked, on 1 April 2013 (after expiring on 31 March 2013), by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md) of the Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013 (SR 2013/58).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -229,11 +235,43 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 30 September 2002.
 
+**Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013**
+
+Pursuant to sections 70B and 70D of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+<a id="DLM5131404"></a>
+
+#### 1 Title
+
+This notice is the [Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md).
+
+<a id="DLM5131405"></a>
+
+#### 2 Commencement
+
+This notice comes into force on the day after the date of its notification in the *Gazette*.
+
+<a id="DLM5131406"></a>
+
+#### 5 Transitional provision relating to 2002 notice
+
+(1) If, before the close of 31 March 2013, an Australian issuer offered equity securities or debt securities of which the Australian issuer is the issuer in reliance on the 2002 notice, the Australian issuer and every person acting on its behalf may continue to rely on the 2002 notice in respect of equity securities or debt securities (as if the 2002 notice continued in force after 31 March 2013).
+
+(2) However, this clause does not permit equity securities or debt securities to be offered in reliance on the 2002 notice after 31 December 2013.
+
+Dated at Wellington this 25th day of March 2013.
+
+Sue Brown,<br>Head of Primary Regulatory Operations.
+
+Date of notification in *Gazette*: 28 March 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Australian Issuers) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Australian Issuers) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -273,6 +311,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Australian Issuers—Transitional Provision) Exemption Notice 2013 (SR 2013/58): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/58-securities-act-australian-issuerstransitional-provision-exemption-notice-2013.md)
 
 Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
 
