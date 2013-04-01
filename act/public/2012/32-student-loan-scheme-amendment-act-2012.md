@@ -9,9 +9,9 @@ assent: "2012-04-11"
 
 # Student Loan Scheme Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/32/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/32-student-loan-scheme-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/32/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2013
+**Version as at:** 1 April 2013
 
 **Assent:** 11 April 2012
 
@@ -547,7 +547,13 @@ The following section is inserted after [section 114](../2011/62-student-loan-sc
 
 #### 37 Interpretation
 
-The definition of **10% bonus** in [section 118](../2011/62-student-loan-scheme-act-2011.md#DLM3180269) is amended by omitting “124(2), or 125(2)” and substituting “or 124(2)”.
+<details><summary>Amendment history</summary>
+
+- Section 37: repealed, on 1 April 2013, by [section 10(3)](39-student-loan-scheme-budget-measures-amendment-act-2012.md#DLM4489616) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3989067"></a>
 
@@ -588,13 +594,25 @@ The definition of **10% bonus** in [section 118](../2011/62-student-loan-scheme-
 
 #### 39 Section 125 repealed
 
-[Section 125](../2011/62-student-loan-scheme-act-2011.md#DLM3180281) is repealed.
+<details><summary>Amendment history</summary>
+
+- Section 39: repealed, on 1 April 2013, by [section 10(3)](39-student-loan-scheme-budget-measures-amendment-act-2012.md#DLM4489616) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3989069"></a>
 
 #### 40 Consequences of refund or credit to next tax year
 
-[Section 129(2)](../2011/62-student-loan-scheme-act-2011.md#DLM3180284) is repealed.
+<details><summary>Amendment history</summary>
+
+- Section 40: repealed, on 1 April 2013, by [section 10(3)](39-student-loan-scheme-budget-measures-amendment-act-2012.md#DLM4489616) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4337320"></a>
 
@@ -818,7 +836,7 @@ Section 59(2) (This section is repealed).
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Amendment Act 2012. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Amendment Act 2012. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -860,5 +878,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 51(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683028)
+
+Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39): [section 10](39-student-loan-scheme-budget-measures-amendment-act-2012.md#DLM4489616)
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 59(2)](#DLM3989085)
