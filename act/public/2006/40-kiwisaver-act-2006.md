@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2012
+**Version as at:** 1 April 2013
 
 **Assent:** 6 September 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Inland Revenue Department and the Ministry of Economic Development.
+This Act is administered by the Inland Revenue Department and the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM378375"></a>
 
@@ -1745,13 +1745,14 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (1) The **contribution rate**, in relation to an employee and to an employer and to each payment of salary or wages, is—
 
-- (a) 2% of the employee's gross salary or wages, if––
+- (a) 3% of the employee's gross salary or wages, if––
   - (i) [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee on or after 1 April 2009 and the employee has not given his or her employer a notice under subsection (2); or
   - (ii) [section 66A](#DLM1233453) applied in respect of the employee immediately before 1 April 2009; or
+  - (iii) the employee is on a 2% contribution rate immediately before the first pay period that starts on or after 1 April 2013 because they chose 2% under subsection (2); or
 - (ab) 4% of the employee's gross salary or wages, if [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee before 1 April 2009 and the employee has not given his or her employer a notice under paragraph (b); or
 - (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-(2) Despite subsection (1), the employee may choose a contribution rate of 2%, 4%, or 8% of their gross salary or wages by giving notice to their employer of the rate they choose.
+(2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, or 8% of their gross salary or wages by giving notice to their employer of the rate they choose.
 
 (3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
@@ -1760,8 +1761,11 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 <details><summary>Amendment history</summary>
 
 - Section 64(1)(a): substituted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(1)(a): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 64(1)(a)(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 721](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 64(2): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -2534,8 +2538,8 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 (4) **CEC rate** is, for the payment of gross salary or wages,—
 
 - (a) 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
-- (b) 2%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2009.
-- (c) *\[Repealed\]*
+- (b) 2%, if the payment of gross salary or wages is made for a pay period that starts on or before 31 March 2013, excluding a pay period to the extent to which paragraph (a) applies to it:
+- (c) 3%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2013, excluding a pay period that paragraph (b) applies to.
 - (d) *\[Repealed\]*
 
 (5) **Other contributions** is the total of amounts that the employer pays or credits in relation to the employee for the period to which the payment of gross salary or wages relates, to the extent to which the amounts are—
@@ -2570,8 +2574,8 @@ member’s contribution × vesting percentage.
 <details><summary>Amendment history</summary>
 
 - Section 101D: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4)(b): substituted, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101D(4)(c): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(b): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 234(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 101D(4)(c): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 234(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 101D(4)(d): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(5)(b)(i): amended, on 1 May 2011, by [section 10](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638154) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by [section 726(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401731) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -7014,7 +7018,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 2 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7055,9 +7059,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–230](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232), [232, 233](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986036), [235–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505237)
-
-KiwiSaver Amendment Act 2011 (2011 No 8): [sections 63](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638473), [64](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638474)
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
