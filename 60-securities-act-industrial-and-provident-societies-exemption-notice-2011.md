@@ -10,15 +10,21 @@ gazetted: "2011-03-24"
 
 # Securities Act (Industrial and Provident Societies) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/60-securities-act-industrial-and-provident-societies-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/60-securities-act-industrial-and-provident-societies-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/60-securities-act-industrial-and-provident-societies-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/60/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/60-securities-act-industrial-and-provident-societies-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/60-securities-act-industrial-and-provident-societies-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/60-securities-act-industrial-and-provident-societies-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/60/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2012
+**Version as at:** 1 April 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Industrial and Provident Societies) Exemption Notice 2011: revoked, on 1 April 2013, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/64-securities-act-industrial-and-provident-societies-exemption-notice-2013.md) of the Securities Act (Industrial and Provident Societies) Exemption Notice 2013 (SR 2013/64).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -209,7 +215,7 @@ J Diplock,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+- **Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012**
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 30 September 2012, replaces the [Securities Act (Industrial and Provident Societies) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) (the **2002 notice**).
 
@@ -234,17 +240,52 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+- **Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 March 2011.
 
+**Securities Act (Industrial and Provident Societies) Exemption Notice 2013**
+
+Pursuant to section 70B of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+#### 1 Title
+
+This notice is the [Securities Act (Industrial and Provident Societies) Exemption Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/64-securities-act-industrial-and-provident-societies-exemption-notice-2013.md).
+
+#### 2 Commencement
+
+This notice comes into force on 1 April 2013.
+
+#### 17 Transitional provisions
+
+(1) The exemption in clause 5(b) from section 37A(1)(c) of the Act does not apply to a prospectus that was registered before 25 March 2011.
+
+(2) If, before 1 July 2010, a society offered specified participatory securities or specified debt securities in reliance on the Securities Act (Industrial and Provident Societies) Exemption Notice 2002 under a prospectus that was registered before that date, the society may continue to rely on that notice in respect of securities offered under that prospectus (as if that notice continued in force after 31 March 2011).
+
+(3) If, on or before 31 March 2011, a society offered specified participatory securities or specified debt securities in reliance on the Securities Act (Industrial and Provident Societies) Exemption Notice 2002 and the Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010 under a prospectus that is registered on or before that date, the society may continue to rely on those notices in respect of securities offered under that prospectus (as if both of those notices continued in force after 31 March 2011).
+
+(4) If, on or before 31 March 2013, a society offered specified participatory securities or specified debt securities in reliance on the Securities Act (Industrial and Provident Societies) Exemption Notice 2011 under a prospectus that is registered on or before that date, the society may continue to rely on that notice in respect of securities offered under that prospectus (as if that notice continued in force after 31 March 2013).
+
+(5) However, subclauses (2) to (4)—
+
+- (a) cease to apply to a prospectus on an amendment being made to the prospectus for the purpose of preventing it from being false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances; and
+- (b) apply after 31 October 2011 to a prospectus that relates to specified debt securities only if the prospectus contains all of the information and other matters specified in clause 4 of Schedule 2 of the Regulations that are applicable.
+
+Dated at Wellington this 26th day of March 2013.
+
+Sue Brown,<br>Head of Primary Regulatory Operations.
+
+Date of notification in *Gazette*: 28 March 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Industrial and Provident Societies) Exemption Notice 2011. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Industrial and Provident Societies) Exemption Notice 2011. The reprint incorporates all the amendments to the notice as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -256,7 +297,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -284,5 +325,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Industrial and Provident Societies) Exemption Notice 2013 (SR 2013/64): [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/64-securities-act-industrial-and-provident-societies-exemption-notice-2013.md)
 
 Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
