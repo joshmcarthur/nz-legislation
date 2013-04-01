@@ -10,15 +10,21 @@ gazetted: "2011-03-24"
 
 # Securities Act (Financial Institutions) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/62-securities-act-financial-institutions-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/62-securities-act-financial-institutions-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/62-securities-act-financial-institutions-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/62/en/2012-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/62-securities-act-financial-institutions-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/62-securities-act-financial-institutions-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/62-securities-act-financial-institutions-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/62/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2012
+**Version as at:** 1 April 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Financial Institutions) Exemption Notice 2011: revoked, on 1 April 2013, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/59-securities-act-deposit-takers-exemption-notice-2013.md) of the Securities Act (Deposit Takers) Exemption Notice 2013 (SR 2013/59).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -188,7 +194,7 @@ J Diplock,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+- **Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012**
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 30 September 2012, replaces the [Securities Act (Financial Institutions) Exemption Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/113-securities-act-financial-institutions-exemption-notice-2007.md) (the **2007 notice**).
 
@@ -210,17 +216,41 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- **[Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)**
+- **Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 March 2011.
 
+**Securities Act (Deposit Takers) Exemption Notice 2013**
+
+Pursuant to section 70B of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+#### 1 Title
+
+This notice is the [Securities Act (Deposit Takers) Exemption Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/59-securities-act-deposit-takers-exemption-notice-2013.md).
+
+#### 2 Commencement
+
+This notice comes into force on 1 April 2013.
+
+#### 17 Transitional provision
+
+If, on or before 31 March 2013, an issuer offered debt securities in reliance on the Securities Act (Financial Institutions) Exemption Notice 2011 under a registered prospectus, the issuer may continue to rely on that notice in respect of securities offered under that prospectus as if that notice continued in force after 31 March 2013.
+
+Dated at Wellington this 25th day of March 2013.
+
+Sue Brown,<br>Head of Primary Regulatory Operations.
+
+Date of notification in *Gazette*: 28 March 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Financial Institutions) Exemption Notice 2011. The reprint incorporates all the amendments to the notice as at 28 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Financial Institutions) Exemption Notice 2011. The reprint incorporates all the amendments to the notice as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -260,5 +290,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Deposit Takers) Exemption Notice 2013 (SR 2013/59): [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/59-securities-act-deposit-takers-exemption-notice-2013.md)
 
 Securities Act (Extension of Term, Amendment, and Transitional Provision) Exemption Notice 2012 (SR 2012/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/294-securities-act-extension-of-term-amendment-and-transitional-provision-exemption.md)
