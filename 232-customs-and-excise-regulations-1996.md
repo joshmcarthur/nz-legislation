@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 February 2013
+**Version as at:** 2 April 2013
 
 Michael Hardie Boys, Governor General
 
@@ -3806,7 +3806,11 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 (3) An applicant to become a registered user of a Customs computerised entry processing system must provide personal identification of the following kinds:
 
 - (a) his or her birth certificate; and
-- (b) a passport, or New Zealand driver's licence, or any other form of official identification bearing a photo of the applicant that is acceptable to the chief executive as a comparable form of official identification.
+- (b) any of the following:
+  - (i) a passport:
+  - (ii) a New Zealand driver licence:
+  - (iii) a current electronic identity credential issued to the applicant (if applicable in terms of the [Electronic Identity Verification Act 2012](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777800)):
+  - (iv) any other form of official identification bearing a photo of the applicant that is acceptable to the chief executive as a comparable form of official identification.
 
 (4) If the applicant is making the application in a name that is different from that on his or her birth certificate, the applicant must provide—
 
@@ -3824,6 +3828,7 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 
 - Regulation 74(2): substituted, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 - Regulation 74(3): added, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 74(3)(b): replaced, on 2 April 2013, by [section 76](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
 - Regulation 74(4): added, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 - Regulation 74(5): added, on 1 December 2004, by [regulation 10](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295697) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
@@ -12645,7 +12650,7 @@ Date of notification in *Gazette*: 21 June 2012.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 22 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 2 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12687,6 +12692,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Customs and Excise Amendment Regulations 2013](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992434) (SR 2013/7)
+
+Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
 
 [Customs and Excise Amendment Regulations (No 2) 2012](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909400) (SR 2012/402)
 
