@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 2 April 2013
 
 **Assent:** 24 October 1957
 
@@ -9603,6 +9603,10 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | [221A](../1993/87-electoral-act-1993.md#DLM310409) |  | Electoral advertisements |
 |  |  | [222](../1993/87-electoral-act-1993.md#DLM310414) |  | Procurement of voting by unqualified voters |
 | Electoral Referendum Act 2010 |  | [66(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) |  | Contravening requirement for referendum advertisement to include promoter statement |
+| Electronic Identity Verification Act 2012 |  | [60](../2012/123-electronic-identity-verification-act-2012.md#DLM1777905) |  | Offences relating to Service information and material |
+|  |  | [61](../2012/123-electronic-identity-verification-act-2012.md#DLM1777906) |  | Offence relating to improper issue |
+|  |  | [62](../2012/123-electronic-identity-verification-act-2012.md#DLM1777907) |  | Offences relating to improper access and use |
+|  |  | [63](../2012/123-electronic-identity-verification-act-2012.md#DLM1777908) |  | Offences involving statements or documentation |
 | Films, Videos, and Publications Classification Act 1993 |  | [124(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) |  | Offences involving knowledge in relation to objectionable publications |
 |  |  | [127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) |  | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
 |  |  | [131A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) |  | Offences relating to possession of objectionable publications and involving knowledge |
@@ -9757,6 +9761,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 2 April 2013, by [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
 - Schedule 1 Part 2: amended, on 1 October 2012, by [section 337(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137151) of the Search and Surveillance Act 2012 (2012 No 24).
 - Schedule 1 Part 2: amended, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1 Part 2: amended, on 17 August 2011, by [section 7(2)](../2011/60-adoption-amendment-act-2011.md#DLM3314954) of the Adoption Amendment Act 2011 (2011 No 60).
@@ -10813,7 +10818,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Act 1957. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Act 1957. The reprint incorporates all the amendments to the Act as at 2 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10853,6 +10858,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 337](../2012/24-search-and-surveillance-act-2012.md#DLM2137151)
 
