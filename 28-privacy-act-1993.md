@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2013
+**Version as at:** 2 April 2013
 
 **Assent:** 17 May 1993
 
@@ -4168,6 +4168,7 @@ Documents held by local authorities and containing authorities for the carrying 
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | [Sections 280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
 | [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | [Sections 128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) | [Sections 263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
+| [Electronic Identity Verification Act 2012](../2012/123-electronic-identity-verification-act-2012.md#DLM1777800) | [Section 39](../2012/123-electronic-identity-verification-act-2012.md#DLM1798206) |
 | [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) | [Section 68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
 | [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) | [Sections 294](../2009/51-immigration-act-2009.md#DLM1441042), [295](../2009/51-immigration-act-2009.md#DLM1441050), [298](../2009/51-immigration-act-2009.md#DLM1441073), [299](../2009/51-immigration-act-2009.md#DLM1441080), and [300](../2009/51-immigration-act-2009.md#DLM2391009) |
 | [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) | [Sections 120](../2003/12-motor-vehicle-sales-act-2003.md#DLM188912) to [123](../2003/12-motor-vehicle-sales-act-2003.md#DLM188915) |
@@ -4178,6 +4179,7 @@ Documents held by local authorities and containing authorities for the carrying 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 2 April 2013, by [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
 - Schedule 3: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule 3: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule 3: amended, on 20 May 2010, by [section 78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
@@ -4670,7 +4672,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 2 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4714,6 +4716,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 50](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683027)
 
 [Privacy Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) (2013 No 1)
+
+Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
 
 Wine Amendment Act 2012 (2012 No 70): [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000)
 
