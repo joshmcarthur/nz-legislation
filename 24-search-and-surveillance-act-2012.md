@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 2 April 2013
 
 **Assent:** 5 April 2012
 
@@ -4064,6 +4064,26 @@ OIC SR 2012/229 2012-10-01
 
 [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200)
 
+<a id="DLM5135123"></a>
+
+#### 239A Amendments to Electronic Identity Verification Act 2012
+
+(1) This section amends the [Electronic Identity Verification Act 2012](123-electronic-identity-verification-act-2012.md#DLM1777800).
+
+(2) In [section 25](../1957/87-summary-proceedings-act-1957.md#DLM311391), replace “A District Court Judge or Justice or Community Magistrate or Registrar who is not a constable may issue a search warrant under the Summary Proceedings Act 1957” with “An issuing officer may issue a search warrant under the Search and Surveillance Act 2012”.
+
+2014-04-01
+
+[Electronic Identity Verification Act 2012](123-electronic-identity-verification-act-2012.md#DLM1777800)
+
+Refer to s2(2), and s2(3). The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates. To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 239A: inserted, on 2 April 2013, by [section 76](123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
+
+</details>
+
 ### Amendments to Extradition Act 1999
 
 <a id="DLM2136973"></a>
@@ -6746,7 +6766,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 ### 1 General
 
-This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 2 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6786,5 +6806,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electronic Identity Verification Act 2012 (2012 No 123): [section 76](123-electronic-identity-verification-act-2012.md#DLM1777925)
 
 [Search and Surveillance Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686441) (SR 2012/229)
