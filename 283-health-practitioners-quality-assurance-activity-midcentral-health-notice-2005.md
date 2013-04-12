@@ -10,9 +10,9 @@ gazetted: "2005-10-20"
 
 # Health Practitioners (Quality Assurance Activity: MidCentral Health) Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/283-health-practitioners-quality-assurance-activity-midcentral-health-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/283-health-practitioners-quality-assurance-activity-midcentral-health-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/283-health-practitioners-quality-assurance-activity-midcentral-health-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/283/en/2010-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/283-health-practitioners-quality-assurance-activity-midcentral-health-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/283-health-practitioners-quality-assurance-activity-midcentral-health-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/283-health-practitioners-quality-assurance-activity-midcentral-health-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/283/en/2013-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2010
+**Version as at:** 12 April 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -22,7 +22,7 @@ This notice is administered by the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Health Practitioners (Quality Assurance Activity: MidCentral Health) Notice 2005: expired, on 10 October 2010, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Health Practitioners (Quality Assurance Activity: MidCentral Health) Notice 2005: revoked, on 12 April 2013 (after expiring on 10 October 2010), by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/102-health-practitioners-quality-assurance-activitymidcentral-dhb-notice-2013.md) of the Health Practitioners (Quality Assurance Activity—MidCentral DHB) Notice 2013 (SR 2013/102).
 
 </details>
 
@@ -109,7 +109,7 @@ Date of notification in *Gazette*: 20 October 2005.
 
 ### 1 General
 
-This is a reprint of the Health Practitioners (Quality Assurance Activity: MidCentral Health) Notice 2005. The reprint incorporates all the amendments to the notice as at 10 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Practitioners (Quality Assurance Activity: MidCentral Health) Notice 2005. The reprint incorporates all the amendments to the notice as at 12 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -149,5 +149,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health Practitioners (Quality Assurance Activity—MidCentral DHB) Notice 2013 (SR 2013/102): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/102-health-practitioners-quality-assurance-activitymidcentral-dhb-notice-2013.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
