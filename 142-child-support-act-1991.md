@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2012-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2013-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 August 2012
+**Version as at:** 17 April 2013
 
 **Assent:** 18 December 1991
 
@@ -270,6 +270,18 @@ and **social security beneficiary** means a person who is in receipt of one of t
 #### 3 Act to bind the Crown
 
 Subject to [section 186](#DLM257035), this Act shall bind the Crown.
+
+<a id="DLM5151155"></a>
+
+#### 3A Transitional and savings provisions relating to amendments to this Act
+
+[Schedule 1](#DLM5151105) contains transitional and savings provisions (relating to amendments made to this Act on or after 1 April 2014) that affect other provisions of this Act (*see* [section 276](#DLM5151103)).
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 17 April 2013, by [section 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
 
 <a id="DLM253511"></a>
 
@@ -8042,6 +8054,115 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 
 </details>
 
+<a id="DLM5151103"></a>
+
+#### 276 Transitional and savings provisions relating to amendments to Act
+
+The transitional and savings provisions set out in [Schedule 1](#DLM5151105), which relate to amendments to this Act that come into force on and after 1 April 2014, have effect for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 276: inserted, on 17 April 2013, by [section 31](../2013/12-child-support-amendment-act-2013.md#DLM4837653) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM5151105"></a>
+
+## Schedule 1 Transitional and savings provisions relating to amendments to Act made on or after 1 April 2014
+
+[ss 3A](#DLM5151155), [276](#DLM5151103)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 17 April 2013, by [section 32](../2013/12-child-support-amendment-act-2013.md#DLM4837655) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM5151106"></a>
+
+#### 1 Definitions
+
+In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise requires,—
+
+**commencement date** means 1 April 2014 (which is the date on which [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) (except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655)) of the Child Support Amendment Act 2013 comes into force)
+
+**new assessment** means a formula assessment made or applied for under the new provisions and applying after the commencement date to the child support year ending on 31 March 2015
+
+**new formula** means the formula assessment as provided for by the new provisions
+
+**new provisions** means the provisions of this Act as amended by [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013; and references to **new section** and **new Part** have a corresponding meaning
+
+**old assessment** means a formula assessment made or applied for under the old provisions
+
+**old formula** means the formula assessment as provided for under the old provisions
+
+**old provisions** means the provisions of this Act as they are immediately before [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013 comes into force; and references to **old section** and **old Part** have a corresponding meaning.
+
+<a id="DLM5151125"></a>
+
+#### 2 New provisions treated as if in force for certain purposes
+
+(1) This clause applies for the purpose of ensuring that, at the start of the child support year commencing 1 April 2014, the annual rate of child support payable under the new formula has been ascertained in relation to every person who is or will be subject to a formula assessment on the commencement date.
+
+(2) For the purpose described in subclause (1),—
+
+- (a) the new provisions apply as if they were in force; and
+- (b) the Commissioner may exercise any powers under the new provisions, and take any steps necessary, to enable that purpose to be achieved.
+
+(3) However, until the commencement date, nothing in the new provisions affects an old assessment, and no new assessment may take effect.
+
+<a id="DLM5151126"></a>
+
+#### 3 Determinations made under old provisions
+
+(1) If a determination relating to an old assessment has been made under [Part 6A](#DLM255138) or [Part 6B](#DLM255179) before the commencement date, the Commissioner must apply that determination when making any new assessment, but only if the determination relates to an element in the new formula.
+
+(2) If the determination does not relate to an element in the new formula, the determination must be disregarded when making the new assessment.
+
+<a id="DLM5151127"></a>
+
+#### 4 Application for determination under old provisions
+
+If a review or an application for a review under [Part 6A](#DLM255138) or [Part 6B](#DLM255179) has been commenced but not completed by the commencement date, the Commissioner must, on and after the commencement date, act on the basis that,—
+
+- (a) to the extent that the review or application applies to an old assessment, the old provisions apply; and
+- (b) to the extent that the review or application applies to a new assessment, the new provisions apply.
+
+<a id="DLM5151128"></a>
+
+#### 5 Objections, appeals, and applications under old Parts 6 and 7
+
+(1) An objection, appeal, or application relating to an old assessment may be lodged under and in accordance with old [Part 6](#DLM255120) or [7](#DLM255315) before or after the commencement date, in which case the matter must be dealt with and completed on the basis of the old provisions.
+
+(2) An appeal or application relating to a new assessment may be lodged either before the commencement date under and in accordance with old [Part 7](#DLM255315), or after the commencement date under and in accordance with new Part 7; but, in either case, the appeal or application must not be dealt with until after the commencement date, and must then be dealt with and completed on the basis of the new provisions.
+
+<a id="DLM5151129"></a>
+
+#### 6 Orders made by court
+
+Where an order of the court made under old [section 106](#DLM255352) or [109](#DLM255362) affects, or will affect, a new formula assessment applying to a person, the Commissioner must act on the basis of that order in relation to any period after the commencement date to which the order applies.
+
+<a id="DLM5151130"></a>
+
+#### 7 Application for variation of court orders
+
+After the commencement date, if any person applies for a variation of a court order that was made under old [section 106](#DLM255352), the application must be dealt with and completed on the basis that a new assessment applies to the parties.
+
+<a id="DLM5151131"></a>
+
+#### 8 Transitional regulations
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for either or both of the following purposes:
+
+- (a) prescribing how the new provisions and the old provisions must be applied or modified in order to ensure that notices of assessment for new formula assessments are given before the commencement date to all those to whom the new assessment will apply:
+- (b) prescribing assumptions that may be made concerning any element of the new formula, in order to ensure that new formula assessments are given before the commencement date, but any such assumption must be subject to correction by any party to whom it relates or applies.
+
+(2) Regulations made under this clause must include a date on which the regulations are repealed, and that date must be no later than 3 years after the date on which they are made.
+
+(3) The Minister may recommend the making of regulations under this clause only if satisfied that the regulations are consistent with the purposes of this Act and [clauses 1 to 7](#DLM5151106) of this schedule, and are necessary or desirable for the orderly implementation of [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013.
+
+(4) This clause expires and is repealed on 1 April 2016.
+
 **Child Support Amendment Act 1992**
 
 1992-03-13
@@ -8610,7 +8731,7 @@ Every objection made under Part 6 of the principal Act before the commencement o
 
 ### 1 General
 
-This is a reprint of the Child Support Act 1991. The reprint incorporates all the amendments to the Act as at 20 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Child Support Act 1991. The reprint incorporates all the amendments to the Act as at 17 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8622,7 +8743,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -8650,6 +8771,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702) (2013 No 12)
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
