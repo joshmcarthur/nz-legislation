@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 17 April 2013
 
 **Assent:** 4 December 1964
 
@@ -4452,6 +4452,20 @@ provided also that, where the chief executive is of the opinion that a person ap
 
 (1A) Where the chief executive is considering granting an emergency benefit on the grounds of hardship under subsection (1), the chief executive must first consider whether to grant a sickness benefit under [section 54A](#DLM361911) or an unemployment benefit under [section 90](#DLM365149) or a youth payment under [section 161](#DLM4686076) or a young parent payment under [section 167](#DLM4686083).
 
+(1B) This subsection applies to a person if, after the commencement of this subsection and before 15 July 2013, the person is aged 65 years old or older and is receiving a benefit under this Act that is not—
+
+- (a) a domestic purposes benefit for care of the sick or infirm; or
+- (b) an emergency benefit; or
+- (c) an invalid’s benefit; or
+- (d) temporary additional support.
+
+(1C) The chief executive may cancel the benefit being received by a person to whom subsection (1B) applies and grant the person instead an emergency benefit payable at the same rate of benefit as the benefit the person was receiving.
+
+(1D) In exercising the power given by subsection (1C), the chief executive is not required to—
+
+- (a) exercise discretion; or
+- (b) determine whether the person would meet the requirements in subsection (1) for an emergency benefit.
+
 (2) The rate of the emergency benefit shall, in each case, be in the discretion of the chief executive, but, except in any case where the beneficiary is receiving medical or other treatment, shall not exceed the rate to which the beneficiary would be entitled if he were qualified to receive such other benefit as in the opinion of the chief executive is analogous to the emergency benefit.
 
 (3) Every emergency benefit shall commence on such date and shall be continued for such period and subject to such conditions as the chief executive in each case determines.
@@ -4480,6 +4494,9 @@ provided also that, where the chief executive is of the opinion that a person ap
 - Section 61(1A): inserted, on 1 October 1998, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1A): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61(1A): amended, on 1 July 2001, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(1B): inserted, on 17 April 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1C): inserted, on 17 April 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1D): inserted, on 17 April 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(3): amended, on 6 September 1971, by section 2(2) of the Social Security Amendment Act 1971 (1971 No 8).
@@ -5721,12 +5738,14 @@ being a payment made to the person or to some other person on behalf of or for t
 
 #### 69C Disability allowance
 
-(1) Subject to subsections (2) to (4), the chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in [Schedule 19](#DLM367136), to or on account of—
+(1) The chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in [Schedule 19](#DLM367136), to or on account of—
 
 - (a) any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, a youth payment, or a young parent payment, or a related emergency benefit payable under [section 61](#DLM362536); or
 - (b) *\[Repealed\]*
 - (c) any person whose income, including the income of the person's spouse or partner and any New Zealand superannuation or veteran's pension payable to the person or the person's spouse or partner, is less than the appropriate amount in [Part 3](#DLM367720) of Schedule 31; or
 - (d) the dependent spouse or partner or dependent child of any person referred to in paragraphs (a) to (c).
+
+(1A) Subsection (1) is subject to subsections (2) to (4) and (7A) to (7E) of this section, and to regulations under [section 132AD](#DLM5156449).
 
 (2) A disability allowance is not payable to or on account of any such person unless the chief executive is satisfied that the disability of the person—
 
@@ -5775,6 +5794,38 @@ the chief executive shall grant a special disability allowance at the rate speci
 
 and that the person would otherwise have been entitled to receive a disability allowance since the date of the original application, the chief executive must grant a disability allowance to that person commencing on the date of the original application.
 
+(7A) This subsection applies to a person if—
+
+- (a) any additional expenses arising from a disability relate to the supply of any goods or services to the person or a member of the person's family; and
+- (b) all or a specified part of a disability allowance is granted in respect of the supply of the goods or services; and
+- (c) those goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the person resides) under a contract entered into with the chief executive under [section 125AA](#DLM5156429).
+
+(7B) If subsection (7A) applies to a person,—
+
+- (a) the person must, for every supply of the goods or services after a nomination given to the person by the chief executive has come into force and while it remains in force, purchase the goods or services from a preferred supplier specified in that nomination and at the price determined by the contract under [section 125AA](#DLM5156429) with that supplier; and
+- (b) the chief executive must, despite subsections (1) to (7), pay all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services to that supplier in consideration of the supply of the goods or services to the person or the person's family member.
+
+(7BA) A nomination under subsection (7B)(a)—
+
+- (a) may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
+- (b) may from time to time be amended, revoked, or revoked and replaced by the chief executive, to recognise changes in preferred suppliers or preferred supply contracts ending without also being replaced.
+
+(7BB) However, if the person’s net total benefit payments due to be paid on a pay day (after deducting any redirection under [section 82(3)](#DLM364441) or reduction or deduction required to be made from the person’s benefit payments for another purpose (for example, under an attachment order or a deduction notice)) are less than the amount required to pay the preferred supplier on that pay day, the chief executive—
+
+- (a) is not required by subsection (7B)(b) to pay to the preferred supplier on that pay day all, or the specified part, of the person’s disability allowance due on that pay day; but
+- (b) may pay the amount due to the preferred supplier on 1 or more later pay days from amounts of disability allowance or other benefit payments due to the person on those 1 or more later pay days.
+
+(7BC) Non-payment, or deferred payment, under subsection (7BB) does not reduce any amounts due to the preferred supplier from the person under, or make the chief executive or the Crown liable for breaching, the person's contract of purchase.
+
+(7C) However, if the disability allowance granted to the person to whom subsection (7A) applies is granted at the maximum appropriate rate specified in [Schedule 19](#DLM367136), the chief executive may, in the chief executive's discretion, determine in writing that, despite subsection (7B),—
+
+- (a) all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services must be paid to the person for use only to purchase any 1 or more of the goods or services that the person chooses and that are goods or services in respect of the supply of which the disability allowance is granted; and
+- (b) if the goods or services that the person chooses and purchases under paragraph (a) are goods or services supplied by the nominated preferred supplier under the contract entered into with the chief executive under [section 125AA](#DLM5156429), then the person must purchase them from that supplier at the price determined by that contract.
+
+(7D) No appeal under this Act lies against any chief executive's decision under subsections (7B) to (7C).
+
+(7E) Subsections (7A) to (7D) are subject to (preferred supplier transitional provisions) directions under [section 125AA(5)](#DLM5156429).
+
 (8) In this section,—
 
 **disability** has the meaning ascribed to it by [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993
@@ -5790,6 +5841,7 @@ and that the person would otherwise have been entitled to receive a disability a
 
 - Section 69C: inserted, on 10 October 1975, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
 - Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(1): amended, on 17 April 2013, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 69C(1)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -5801,6 +5853,7 @@ and that the person would otherwise have been entitled to receive a disability a
 - Section 69C(1)(c): amended, on 1 April 2005, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 69C(1)(c): amended (with effect on 1 July 1995), on 17 September 1997, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(1)(d): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(1A): inserted, on 17 April 2013, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(2): replaced (with effect on 1 July 1995), on 17 September 1997, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(2)(b)(ii): replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -5829,6 +5882,14 @@ and that the person would otherwise have been entitled to receive a disability a
 - Section 69C(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(7): inserted (with effect on 1 July 1995), on 17 September 1997, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69C(7A): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7B): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7BA): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7BB): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7BC): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7C): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7D): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7E): inserted, on 17 April 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(8): inserted (with effect on 1 July 1995), on 17 September 1997, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(8) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(8) **registered health professional**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -7333,6 +7394,23 @@ provided that for good cause the chief executive may, in the chief executive's d
 
 (6A) Despite subsection (3), if the immediate needs of the beneficiary relate to the supply of any goods or services to the beneficiary or a member of the beneficiary's family, the chief executive may pay the whole or any part of an advance payment of a benefit under subsection (6) to the supplier of the goods or services.
 
+(6AA) This subsection applies to the beneficiary if—
+
+- (a) the immediate needs of the beneficiary relate to the supply of any goods or services to the beneficiary or a member of the beneficiary's family; and
+- (b) the goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the beneficiary resides) under a contract entered into with the chief executive under [section 125AA](#DLM5156429).
+
+(6AB) If subsection (6AA) applies to the beneficiary, the beneficiary must purchase the goods or services from a preferred supplier nominated by the chief executive at the price determined by the contract under [section 125AA](#DLM5156429) with that supplier, and—
+
+- (a) the amount of the advance payment of benefit for purchasing the goods or services is the lesser of—
+  - (i) the price so determined; and
+  - (ii) the maximum amount of advance payment of benefit that is available to the beneficiary for that purpose; and
+- (b) the chief executive must, despite subsections (3), (6), and (6A), pay the advance payment of the benefit to that supplier in consideration of the supply of the goods or services to the beneficiary or the beneficiary's family member.
+
+(6AC) A nomination under subsection (6AB) of a preferred supplier—
+
+- (a) may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
+- (b) may from time to time be amended, revoked, or revoked and replaced by the chief executive, to recognise changes in preferred suppliers or preferred supply contracts ending without also being replaced.
+
 (6B) The chief executive may, in circumstances prescribed by regulations made under [section 132K](#DLM3204112), require a beneficiary who applies for an advance payment of a benefit under subsection (6), or the beneficiary's spouse or partner, or both, to undertake to the satisfaction of the chief executive a budgeting activity of a kind specified in regulations made under section 132K.
 
 (6C) Subsection (6D) applies in respect of an applicant for an advance payment of a benefit under subsection (6) if the chief executive is satisfied that—
@@ -7345,6 +7423,16 @@ provided that for good cause the chief executive may, in the chief executive's d
 
 (6E) Subsections (6B) to (6D) do not apply to the advance payment of a youth support payment, or to the advance payment of any other benefit payable to a person receiving a youth support payment.
 
+(6F) This subsection applies to a beneficiary if—
+
+- (a) the chief executive has under [section 125AA](#DLM5156429) entered into a contract with a preferred supplier for the supply of goods or services (for example, electricity, gas, or telecommunications); and
+- (b) the beneficiary to obtain the advantage of that supply at the price determined by that contract requests the chief executive in writing to pay, for a period identified by the chief executive, an agreed amount or agreed portion of the benefit payments payable to the beneficiary to the preferred supplier in consideration of the supply of those goods or services to the beneficiary or a member of the beneficiary's family.
+
+(6G) If subsection (6F) applies to a beneficiary,—
+
+- (a) the chief executive may, despite subsection (3), act on the beneficiary's written request under subsection (6F), and accordingly pay the preferred supplier for the identified period the agreed amount or agreed portion of the benefit payments payable to the beneficiary in consideration of the supply of those goods or services to the beneficiary or the beneficiary's family member; and
+- (b) the beneficiary cannot withdraw from the redirection arrangement arising from that request unless the chief executive, in his or her discretion, considers a withdrawal during the identified period is justified by special circumstances established to the chief executive's satisfaction.
+
 (7) Unless the chief executive in any particular case otherwise determines, it shall be a condition of every benefit that the applicant or beneficiary shall—
 
 - (a) supply the department with particulars of an existing account held by the applicant or beneficiary with—
@@ -7356,7 +7444,7 @@ provided that for good cause the chief executive may, in the chief executive's d
 
 and every instalment of the benefit may be paid by the chief executive into such account or in respect of such membership, as the case may be.
 
-(8) This section is subject to [section 179](#DLM4686202).
+(8) This section is subject to [section 179](#DLM4686202), and subsections (6) to (6AB), (6F), and (6G) of this section are subject to (preferred supplier transitional provisions) directions under [section 125AA(5)](#DLM5156429).
 
 <details><summary>Amendment history</summary>
 
@@ -7379,16 +7467,22 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 82(6): amended, on 17 September 1997, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(6): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 82(6A): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 82(6AA): inserted, on 17 April 2013, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(6AB): inserted, on 17 April 2013, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(6AC): inserted, on 17 April 2013, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(6B): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6C): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6D): inserted, on 27 September 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6E): inserted, on 20 August 2012, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 82(6F): inserted, on 17 April 2013, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(6G): inserted, on 17 April 2013, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(7): replaced, on 26 October 1988, by section 21(1) of the Social Security Amendment Act (No 2) 1988 (1988 No 147).
 - Section 82(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(7): amended, on 1 April 1990, by [section 14(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 82(7)(a)(iii): amended, on 1 October 1998, by[section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(7)(c): amended, on 1 October 1998, by[section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(8): inserted, on 20 August 2012, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 82(8): amended, on 17 April 2013, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9492,6 +9586,27 @@ The chief executive may do either or both of the following things:
 
 (1B) As soon as practicable after approving a welfare programme pursuant to subsection (1)(d), the Minister must publish in the *Gazette* and lay before the House of Representatives a copy of the programme.
 
+(1BA) This subsection applies to an applicant for special assistance under a welfare programme approved by the Minister under subsection (1)(d) if—
+
+- (a) any special assistance under the programme relates to the supply of any goods or services to the applicant or a member of the applicant's family; and
+- (b) the goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the applicant resides) under a contract entered into with the chief executive under [section 125AA](#DLM5156429).
+
+(1BB) If subsection (1BA) applies to an applicant for special assistance under a welfare programme approved by the Minister under subsection (1)(d), the applicant must purchase the goods or services from a preferred supplier nominated by the chief executive at the price determined by the contract under [section 125AA](#DLM5156429) with that supplier, and—
+
+- (a) the amount of the special assistance granted under subsection (1)(d) for purchasing those goods or services is the lesser of—
+  - (i) the price so determined; and
+  - (ii) the maximum amount for purchasing those goods or services available under the welfare programme concerned; and
+- (b) the chief executive must pay that special assistance to that supplier in consideration of the supply of the goods or services to the applicant or the applicant's family member.
+
+(1BBA) A nomination under subsection (1BB) of a preferred supplier—
+
+- (a) may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
+- (b) may from time to time be amended, revoked, or revoked and replaced by the chief executive, to recognise changes in preferred suppliers or preferred supply contracts ending without also being replaced.
+
+(1BC) No appeal under this Act lies against any chief executive's decision under subsection (1BB)(b).
+
+(1BD) Subsections (1BA) to (1BC) are subject to (preferred supplier transitional provisions) directions under [section 125AA(5)](#DLM5156429).
+
 (1C) There must from time to time be paid out of a Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under [section 61CF](#DLM362587).
 
 (2) This subsection applies to a payment made to a person out of a Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if—
@@ -9532,6 +9647,11 @@ The chief executive may do either or both of the following things:
 - Section 124(1A)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1A)(b): amended, on 1 April 2005, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 124(1B): inserted, on 17 September 1997, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 124(1BA): inserted, on 17 April 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BB): inserted, on 17 April 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BBA): inserted, on 17 April 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BC): inserted, on 17 April 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BD): inserted, on 17 April 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(1C): inserted, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2): replaced, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2A): inserted, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
@@ -9540,17 +9660,49 @@ The chief executive may do either or both of the following things:
 
 </details>
 
-<a id="DLM365803"></a>
-
-#### 124A Payment of supplementary assistance may be deemed an advance
+### Preferred suppliers of goods or services for beneficiaries or others
 
 <details><summary>Amendment history</summary>
 
-- Section 124A: repealed, on 2 July 1975, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md) of the Social Security Amendment Act 1975 (1975 No 123).
+- Heading: inserted, on 17 April 2013, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM5156429"></a>
+
+#### 125AA Preferred supply of goods or services for beneficiaries or others
+
+(1) The Minister may from time to time, by written direction, determine the goods or services, or classes, descriptions, or kinds of goods or services, contracts for the supply of which may be entered into under subsection (3) (**specified goods or services**).
+
+(2) A determination under subsection (1) must be in respect of goods or services, or classes, descriptions, or kinds of goods or services, for all or any of the following (and for no other) purposes:
+
+- (a) to meet additional expenses arising from a disability by way of a disability allowance, under [section 69C(7B)](#DLM363196):
+- (b) to satisfy the immediate needs of a beneficiary by way of an advance payment of a benefit under [section 82(6) and (6A)](#DLM364441):
+- (c) for supply of goods or services to a beneficiary by way of a redirection of some of the beneficiary's benefit payments, under [section 82(6G)](#DLM364441):
+- (d) to meet particular needs of a person by way of special assistance under a welfare programme under [section 124(1)(d)](#DLM365476), under [section 124(1BB)](#DLM365476).
+
+(3) The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **preferred supplier**) for the supply of specified goods or services (as defined in subsection (1))—
+
+- (a) by the preferred supplier; and
+- (b) for purchase by beneficiaries, other persons identified by the department, or both.
+
+(4) **Goods or services**, in this section and in [sections 69C(7B)](#DLM363181), [82(6AB) and (6G)](#DLM364441), and [124(1BB)](#DLM365476), includes goods and services.
+
+(5) The Minister may, from time to time, give to the chief executive under [section 5](#DLM360741) general or special directions setting out transitional or savings provisions that apply—
+
+- (a) to persons receiving assistance under this Act in respect of goods or services that would be affected by a contract with a preferred supplier in respect of those goods or services; and
+- (b) at, or within a specified period after, the time or times when a contract under subsection (3) (including, without limitation, one that varies or replaces all or any of an earlier contract of that kind) takes effect.
+
+(6) Directions under subsection (5)—
+
+- (a) override [sections 69C(7A) to (7D)](#DLM363196), [82(6) to (6AB)](#DLM364441), [82(6F) and (6G)](#DLM364441), and [124(1BA) to (1BC)](#DLM365476); and
+- (b) must, in accordance with [section 5(1)](#DLM360741), be complied with by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 125AA: inserted, on 17 April 2013, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM365805"></a>
 
@@ -10212,6 +10364,36 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 132AC(2): repealed, on 24 August 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 132AC(3): repealed, on 24 August 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 132AC(4): repealed, on 24 August 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+
+</details>
+
+<a id="DLM5156449"></a>
+
+#### 132AD Regulations on use of disability allowance to fund specified expenses
+
+(1) The Governor-General may, by Order in Council, make regulations relating to the use of a disability allowance to fund specified expenses.
+
+(2) Any such regulations may (without limiting subsection (1)) do all or any of the following:
+
+- (a) specify classes, descriptions, or kinds of expenses that must not be funded by way of a disability allowance:
+- (b) specify classes, descriptions, or kinds of expenses that may be funded by way of a disability allowance only to an extent specified in the regulations, or only subject to compliance with conditions specified in the regulations, or both:
+- (c) provide for transitional and savings provisions relating to use of a disability allowance to fund specified expenses.
+
+(3) Any such regulations that do what is stated in subsection (2)(b) may specify the maximum extent to which expenses may be funded by way of a disability allowance in ways that are or include using all or any of the following:
+
+- (a) maximum funded proportions of all or any of the expenses concerned:
+- (b) maximum funded amounts for all or any specified expenses, specified periods, or both:
+- (c) maximum numbers, frequencies, or both, of grants for all or any specified expenses.
+
+(4) Transitional or savings provisions under subsection (2)(c) may, without limitation, provide for all or any of the following:
+
+- (a) separate transitional or savings provisions for all or any specified people to or on account of whom a disability allowance is payable immediately before the commencement of this section:
+- (b) separate transitional or savings provisions for all or any specified expenses to which the regulations apply (when they, or any regulations amending them or made under subsection (2)(c), come into force):
+- (c) specified transitional or savings provisions to have effect at a time, or on the occurrence of an event (for example, at the end of any existing contractual arrangements), specified in any general or special directions given to the chief executive in writing by the Minister under [section 5](#DLM360741).
+
+<details><summary>Amendment history</summary>
+
+- Section 132AD: inserted, on 17 April 2013, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -14630,7 +14812,7 @@ On the commencement of this Part of this Act, the following cease to have effect
 
 ### 1 General
 
-This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 17 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -14670,6 +14852,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) (2013 No 13)
 
 [Social Security (Rates of Benefits and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) (SR 2013/19)
 
