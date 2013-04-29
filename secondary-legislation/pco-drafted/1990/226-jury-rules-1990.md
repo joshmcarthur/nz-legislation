@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 29 April 2013
 
 Paul Reeves, Governor-General
 
@@ -195,6 +195,8 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 #### 8 Preparation of final panel in both manual selection and electronic selection courts
 
+(1AA) The jury list information about a person named on a jury list and on a panel that must be included on the panel (and that therefore is the panel information for the purposes of [sections 2](../../../act/public/1981/23-juries-act-1981.md#DLM44604) and [13(1A)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) of the Act) is prescribed by this rule as all jury list information about the person except for the person's address.
+
 (1) The Registrar must check every provisional panel, and must delete from it the name of any person to whom any of paragraphs (a) to (e) of [section 12A(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44699) of the Act applies.
 
 (2) The final jury panel is the provisional panel as modified by any deletions made under subclause (1).
@@ -206,6 +208,7 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 <details><summary>Amendment history</summary>
 
 - Rule 8: substituted, on 30 July 2000, by [rule 3](../2000/100-jury-amendment-rules-2000.md#DLM4999) of the Jury Amendment Rules 2000 (SR 2000/100).
+- Rule 8(1AA): inserted, on 29 April 2013, by [rule 4](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074619) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
 - Rule 8(3): substituted, on 4 October 2010, by [rule 7](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126142) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
 
 </details>
@@ -267,11 +270,12 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 (1) The Registrar must consider the application promptly, and inform the applicant of the Registrar's decision as soon as practicable, if a person summoned for jury service applies to the Registrar to—
 
 - (a) defer that person's jury service under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) of the Act; or
-- (b) be excused from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+- (b) be excused from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) of the Act; or
+- (c) have cancelled under [section 15A(3)](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) of the Act the person's permanent excusal under section 15A(2) of the Act.
 
 (2) Nothing in this rule limits or affects the Registrar's powers under [sections 14C(4)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) and [15(1B)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
 
-(3) If the Registrar declines the application, the Registrar must inform the applicant promptly of the applicant's right of appeal against that decision under [section 14C(2)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act or, as the case requires, [section 15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+(3) If the Registrar declines the application, the Registrar must inform the applicant promptly of the applicant's right of appeal against that decision under [section 14C(2)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act or, as the case requires, [section 15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A(5)](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) of the Act.
 
 (4) If the applicant wishes to appeal, the applicant may—
 
@@ -282,12 +286,18 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 (6) No summoned person's liability to attend at the appointed time, or liability to serve as a juror, is limited or affected by this rule or merely because the person has—
 
-- (a) made an application under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) or [15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act; or
-- (b) exercised a right of appeal under [section 14C(2)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) or [15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) of the Act.
+- (a) made an application under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) or [15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) of the Act; or
+- (b) exercised a right of appeal under [section 14C(2)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) or [15(4)](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A(5)](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 11: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 11(1)(b): amended, on 29 April 2013, by [rule 5(1)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074621) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 11(1)(b): amended, on 29 April 2013, by [rule 5(2)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074621) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 11(1)(c): inserted, on 29 April 2013, by [rule 5(3)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074621) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 11(3): amended, on 29 April 2013, by [rule 5(4)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074621) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 11(6)(a): amended, on 29 April 2013, by [rule 5(5)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074621) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 11(6)(b): amended, on 29 April 2013, by [rule 5(6)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074621) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
 
 </details>
 
@@ -301,13 +311,15 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 - (a) the person's full name, address, occupation, and date of birth, and details of the summons:
 - (b) details, recorded in accordance with [section 14C(1)(a)](../../../act/public/1981/23-juries-act-1981.md#DLM3297212) of the Act, of the exercise of the power under [section 14B(1)](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) to permit deferral of jury service in respect of the summons:
-- (c) details of any excusal from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act.
+- (c) details of any excusal from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act, and details of any cancellation under section 15A(3) of the Act of any former permanent excusal under section 15A(2) of the Act.
 
 (3) The Registrar must keep the record for at least 2 years after it was most recently compiled.
 
 <details><summary>Amendment history</summary>
 
 - Rule 12: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 12(2)(c): amended, on 29 April 2013, by [rule 6(a)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074623) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 12(2)(c): amended, on 29 April 2013, by [rule 6(b)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074623) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
 
 </details>
 
@@ -319,7 +331,7 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 
 - (a) has been summoned for jury service; and
 - (b) has not been permitted to defer his or her jury service under [section 14B](../../../act/public/1981/23-juries-act-1981.md#DLM3297211) of the Act; and
-- (c) has not been excused from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act; and
+- (c) has not been excused from jury service under [section 15](../../../act/public/1981/23-juries-act-1981.md#DLM44805) or [15A](../../../act/public/1981/23-juries-act-1981.md#DLM5165316) or [16](../../../act/public/1981/23-juries-act-1981.md#DLM44808) of the Act, or has had cancelled under section 15A(3) of the Act his or her former permanent excusal under section 15A(2) of the Act; and
 - (d) has not had his or her summons discharged under [section 16AA](../../../act/public/1981/23-juries-act-1981.md#DLM44810) of the Act.
 
 (2) The Registrar must prepare a separate jury card in respect of each juror to whom this rule applies and place the cards in a suitable receptacle, to be known as the principal ballot box.
@@ -327,6 +339,8 @@ Every request for a jury list made by the chief executive to the Electoral Commi
 <details><summary>Amendment history</summary>
 
 - Rule 13: substituted, on 4 October 2010, by [rule 10](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126118) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 13(1)(c): amended, on 29 April 2013, by [rule 7(a)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074625) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
+- Rule 13(1)(c): amended, on 29 April 2013, by [rule 7(b)](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074625) of the Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013 (SR 2013/43).
 
 </details>
 
@@ -677,7 +691,7 @@ Date of notification in *Gazette*: 6 September 1990.
 
 ### 1 General
 
-This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 29 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -717,6 +731,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074627) (SR 2013/43)
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 62](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367709)
 
