@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2012-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2012
+**Version as at:** 29 April 2013
 
 Silvia Cartwright, Governor-General
 
@@ -83,7 +83,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **business address or residential address**: revoked, on 10 December 2012, by [regulation 4(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 3 **case management facility**: inserted, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 3 **filing date**: replaced, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
-- Regulation 3 **Nice Classification**: substituted, on 16 September 2011, by [section 28(2)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 3 **Nice Classification**: replaced, on 16 September 2011, by [section 28(2)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -114,7 +114,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Form of documents filed in proceeding
 
-A document, including written evidence, or bundle of documents filed with the Commissioner in a proceeding under the Act or these regulations must contain the following information:
+A document, including written evidence, or bundle of documents filed with the Commissioner in a proceeding under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations must contain the following information:
 
 - (a) the name and address for service of the person filing the document:
 - (b) if that person has an agent, the agent's name:
@@ -196,11 +196,12 @@ A document, including written evidence, or bundle of documents filed with the Co
 
 - (a) it is legible; and
 - (b) it complies with the requirements of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) and these regulations; and
-- (c) it is accompanied by the prescribed fee.
+- (c) it is accompanied by the prescribed fee, if any.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9: replaced, on 10 December 2012, by [regulation 8](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860321) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 9(2)(c): amended, on 29 April 2013, by [regulation 4](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075070) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 
 </details>
 
@@ -229,13 +230,47 @@ If a document is received on a day that is not a working day, or on the day that
 - (c) details of the application, notice, or document to be amended:
 - (d) details of the amendment.
 
+(3) A request to amend a document that is a pleading within the meaning of [regulation 11A(1)](#DLM5164604) must comply with this regulation and regulation 11A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3): inserted, on 29 April 2013, by [regulation 5](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075071) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
+<a id="DLM5164604"></a>
+
+#### 11A Request to amend pleadings
+
+(1) In this regulation, **pleading** means—
+
+- (a) a notice of opposition; or
+- (b) an application for rectification or revocation, declaration of invalidity, cancellation, or alteration; or
+- (c) a counter-statement.
+
+(2) A request under [section 194](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165244) of the Act to amend a pleading must, in addition to complying with [regulation 11](#DLM201923), be made prior to the hearing to which the pleading relates.
+
+(3) If a request to amend a pleading is made,—
+
+- (a) the Commissioner must, on receipt of the request, notify the opposite party of the request; and
+- (b) the opposite party may make submissions on the request within a time specified by the Commissioner; and
+- (c) the Commissioner must, after considering those submissions (if any), notify the parties of the decision that the Commissioner intends to make on the request.
+
+(4) If the Commissioner intends to allow an amendment to a pleading described in subclause (1)(a) or (b), the Commissioner must give the opposite party an opportunity to file, within a time specified by the Commissioner, an amended counter-statement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 29 April 2013, by [regulation 6](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075039) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
 ### Notice of application to court
 
 <a id="DLM201925"></a>
 
 #### 12 Notice to Commissioner of application to court
 
-(1) A person who applies to the court under the following sections of the Act must, as soon as practicable, serve the application on the Commissioner:
+(1) A person who applies to the court under the following sections of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) must, as soon as practicable, serve the application on the Commissioner:
 
 - (a) [section 62](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164635):
 - (b) [section 65](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164639):
@@ -247,7 +282,7 @@ If a document is received on a day that is not a working day, or on the day that
 - (a) after the court has decided the application, notify the Commissioner of the result and, if an order has been sealed, provide the Commissioner with a copy of the order; or
 - (b) after the application is withdrawn or discontinued, notify the Commissioner of that event.
 
-(3) The Commissioner may, if the Commissioner thinks it appropriate, publish any order made by the court on an application or an appeal under the Act.
+(3) The Commissioner may, if the Commissioner thinks it appropriate, publish any order made by the court on an application or an appeal under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239).
 
 <details><summary>Amendment history</summary>
 
@@ -266,7 +301,7 @@ If a document is received on a day that is not a working day, or on the day that
 (1) The following persons must file a notice of address for service with the Commissioner:
 
 - (a) an applicant in an application made in accordance with these regulations:
-- (b) the owner of a trade mark registered under the Act:
+- (b) the owner of a trade mark registered under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239):
 - (c) an agent:
 - (d) any party to a proceeding under these regulations.
 
@@ -313,8 +348,15 @@ A person who has filed a notice of an address for service or communication addre
 A notice of address or a notice of change of address must—
 
 - (a) be in writing; and
-- (b) contain the name and the new address of the person giving the notice; and
-- (c) if a trade mark will be affected by a change of address, the number of that trade mark.
+- (b) contain the name and the new address of the person giving the notice.
+- (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(b): amended, on 29 April 2013, by [regulation 7(1)](#DLM201917) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 17(c): revoked, on 29 April 2013, by [regulation 7(2)](#DLM201917) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM4925447"></a>
 
@@ -448,6 +490,25 @@ If the Commissioner refuses to recognise a person as an agent, the Commissioner 
 - (a) if it complies with this regulation; and
 - (b) when it is received by the Commissioner.
 
+<a id="DLM5164615"></a>
+
+#### 25A Notice of revocation of authority may be given by agent
+
+(1) An agent (**A**) of a principal (**X**) may give written notice to the Commissioner of the revocation of A's authority as X's agent.
+
+(2) The notice must be signed by the agent and contain the information described in [regulation 25(3)(a) to (d)](#DLM201941).
+
+(3) Notice to the Commissioner of the revocation by the agent of the agent's authority is effective—
+
+- (a) if it complies with this regulation; and
+- (b) when it is received by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25A: inserted, on 29 April 2013, by [regulation 8](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075041) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
 <a id="DLM201942"></a>
 
 ## Part 4 Commissioner's control of proceedings
@@ -458,17 +519,64 @@ If the Commissioner refuses to recognise a person as an agent, the Commissioner 
 
 #### 26 Commissioner may require parties to attend case management conference
 
-(1) At any stage in a proceeding the Commissioner may require the parties to attend a conference to review the proceeding and the steps that have been or must still be taken.
+(1) At any stage in a proceeding, the Commissioner may, for the purpose of securing the just, speedy, and inexpensive determination of the proceeding,—
+
+- (a) require the parties to attend a case management conference to review the proceeding and the steps that have been or must still be taken; and
+- (b) give directions at the case management conference that are consistent with the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) and these regulations.
+
+(1A) Without limiting the generality of the directions that may be given under subclause (1)(b), the Commissioner may—
+
+- (a) fix the time by which a step in the proceeding must be taken; and
+- (b) specify the steps that must be taken to prepare the proceeding for a hearing; and
+- (c) direct how the hearing of the proceeding is to be conducted; and
+- (d) in accordance with [regulation 35C](#DLM5164684), require parties to use their best endeavours to agree on how confidential information is to be treated.
 
 (2) The Commissioner must give each party notice of the conference at least 10 working days before the conference.
 
 (3) The parties may attend in person or by a telecommunication link that is acceptable to the Commissioner.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): replaced, on 29 April 2013, by [regulation 9](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075043) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 26(1A): inserted, on 29 April 2013, by [regulation 9](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075043) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
 <a id="DLM201945"></a>
 
-#### 27 Commissioner may give directions
+#### 27 Parties must comply with Commissioner's directions at case management conference
 
-In the course of a case management conference, the Commissioner may give directions for the future conduct of the proceeding that are consistent with the Act and these regulations.
+(1) All parties to a proceeding must comply with the directions given by the Commissioner at a case management conference.
+
+(2) If a party (**party** **A**) persistently or repeatedly fails to comply with a direction given by the Commissioner at a case management conference (**persistent or repeated non-compliance**),—
+
+- (a) the Commissioner must, as soon as practicable,—
+  - (i) request party A to provide an explanation for the party's persistent or repeated non-compliance to the Commissioner and to the opposite party within a time specified by the Commissioner; and
+  - (ii) in that request, advise party A of the effect of subclause (5); and
+- (b) the opposite party may provide comments on the explanation to the Commissioner within a time specified by the Commissioner; and
+- (c) after considering the explanation (if any) and comments from the opposite party (if any), the Commissioner must—
+  - (i) consider whether party A has a reasonable excuse for the party's persistent or repeated non-compliance; and
+  - (ii) notify both parties of the decision that the Commissioner intends to make.
+
+(3) The notification referred to in subclause (2)(c)(ii) must also—
+
+- (a) advise the parties that either party may require a hearing; and
+- (b) specify a period during which a party may require a hearing, being a period of not less than 10 working days after the party has received the notification.
+
+(4) The Commissioner must, as soon as practicable, hold a hearing if a party requires it, and in that case the Commissioner must make a decision only after holding a hearing.
+
+(5) If the Commissioner's decision is that party A has not satisfied the Commissioner that the party has a reasonable excuse for the party's persistent or repeated non-compliance,—
+
+- (a) the Commissioner must notify both parties of the decision as soon as practicable; and
+- (b) party A must not take any further step in the proceeding on and from the date of the notification.
+
+(6) For the purpose of subclause (2), it is irrelevant that a failure by a party to comply with a direction is different in any way from a previous or subsequent failure by the party to comply with that direction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: replaced, on 29 April 2013, by [regulation 10](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075045) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Halt in proceedings
 
@@ -541,12 +649,75 @@ In the course of a case management conference, the Commissioner may give directi
 
 #### 31 Commissioner may require production of documents
 
-(1) At any stage in a proceeding under the Act or these regulations, the Commissioner may require a party by notice in writing or by direction made at a case management conference to—
+(1) At any stage in a proceeding under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations, the Commissioner may require a party by notice in writing or by direction made at a case management conference to do either of the following things within a time specified by the Commissioner:
 
 - (a) file copies of documents with the Commissioner:
 - (b) provide other parties to the proceeding with copies of documents.
 
 (2) The Commissioner may give a notice or make a direction under subclause (1) on the Commissioner's own initiative or on the application of any party to the proceeding.
+
+(3) If a party (**party A**) persistently or repeatedly fails to comply with a notice given or direction made by the Commissioner under subclause (1) (**persistent or repeated non-compliance**),—
+
+- (a) the Commissioner must, as soon as practicable,—
+  - (i) request party A to provide an explanation for the party's persistent or repeated non-compliance to the Commissioner and to the opposite party within a time specified by the Commissioner; and
+  - (ii) in that request, advise party A of the effect of subclause (6); and
+- (b) the opposite party may provide comments on the explanation to the Commissioner within a time specified by the Commissioner; and
+- (c) after considering the explanation (if any) and comments from the opposite party (if any), the Commissioner must—
+  - (i) consider whether party A has a reasonable excuse for the party's persistent or repeated non-compliance; and
+  - (ii) notify both parties of the decision that the Commissioner intends to make.
+
+(4) The notification referred to in subclause (3)(c)(ii) must also—
+
+- (a) advise the parties that either party may require a hearing; and
+- (b) specify a period during which a party may require a hearing, being a period of not less than 10 working days after the party has received the notification.
+
+(5) The Commissioner must, as soon as practicable, hold a hearing if a party requires it, and in that case, the Commissioner must make a decision only after holding a hearing.
+
+(6) If the Commissioner's decision is that party A has not satisfied the Commissioner that the party has a reasonable excuse for the party's persistent or repeated non-compliance,—
+
+- (a) the Commissioner must notify both parties of the decision as soon as practicable; and
+- (b) party A must not take any further step in the proceeding on and from the date of the notification.
+
+(7) For the purpose of subclause (3), it is irrelevant that a failure by a party to comply with a notice or direction is different in any way from a previous or subsequent failure by the party to comply with that notice or direction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 29 April 2013, by [regulation 11(1)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075047) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 31(3): inserted, on 29 April 2013, by [regulation 11(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075047) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 31(4): inserted, on 29 April 2013, by [regulation 11(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075047) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 31(5): inserted, on 29 April 2013, by [regulation 11(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075047) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 31(6): inserted, on 29 April 2013, by [regulation 11(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075047) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 31(7): inserted, on 29 April 2013, by [regulation 11(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075047) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
+### Consolidation of proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 April 2013, by [regulation 12](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075049) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
+<a id="DLM5164660"></a>
+
+#### 31A Commissioner may consolidate proceedings
+
+The Commissioner may require that 2 or more proceedings be consolidated on terms that the Commissioner thinks just, or may require them to be heard at the same time or one after the other, or may require any of them to be halted until after the determination of any other of them, if the Commissioner is satisfied—
+
+- (a) that a common question of law or fact arises in both or all of them; or
+- (b) that the proceedings relate to—
+  - (i) identical trade marks; or
+  - (ii) trade marks with the same, or related, owners; or
+- (c) that for any other reason it is desirable to require consolidation of proceedings under this regulation.
+
+1908 No 89 Schedule 2 [rr 10.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [10.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31A: inserted, on 29 April 2013, by [regulation 12](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075049) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Extension of time
 
@@ -554,9 +725,19 @@ In the course of a case management conference, the Commissioner may give directi
 
 #### 32 Commissioner may extend time
 
-(1) The Commissioner may, if satisfied in a particular case that there are genuine and exceptional circumstances that justify an extension of time, extend the time specified by these regulations for a step to be taken, except where these regulations stipulate that time must not be extended.
+(1) The Commissioner may, except where these regulations stipulate that time must not be extended, extend the time specified by these regulations for a step to be taken for a period not exceeding 3 months if the Commissioner is satisfied that the extension is reasonable in the circumstances.
 
-(2) In extending the time for a step to be taken, the Commissioner may stipulate the terms and conditions on which the extension is granted.
+(2) The Commissioner may, except where these regulations stipulate that time must not be extended, extend the time specified by these regulations for a step to be taken for any period (whether or not in addition to the period specified in subclause (1)) specified by the Commissioner if the Commissioner is satisfied that there are genuine and exceptional circumstances that justify the extension.
+
+(3) In extending the time for a step to be taken, the Commissioner may stipulate the terms and conditions on which the extension is granted.
+
+(4) If more than 1 extension is granted under subclause (1) in relation to a step to be taken, the total period of those extensions must not exceed 3 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: replaced, on 29 April 2013, by [regulation 13](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075051) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Evidence
 
@@ -564,7 +745,7 @@ In the course of a case management conference, the Commissioner may give directi
 
 #### 33 Party filing evidence must copy evidence to opposite party
 
-A party who files evidence with the Commissioner under the Act or these regulations must, as soon as practicable, send a copy of the evidence to the opposite party and any party intervening.
+A party who files evidence with the Commissioner under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations must, as soon as practicable, send a copy of the evidence to the opposite party and any party intervening.
 
 <a id="DLM201957"></a>
 
@@ -575,14 +756,23 @@ A party who files evidence with the Commissioner under the Act or these regulati
 - (a) an opposition to registration of a trade mark:
 - (b) an application for rectification of the register:
 - (c) an application for revocation of the registration of a trade mark:
-- (d) an application for a declaration of the invalidity of the registration of a trade mark.
+- (d) an application for a declaration of the invalidity of the registration of a trade mark:
+- (e) an application for cancellation or alteration of a registration.
 
-(2) A party to a proceeding may not file evidence after the evidence in reply has been filed, unless that party has applied to the Commissioner for permission to file it and the Commissioner allows it.
+(2) A party to a proceeding must not file evidence after the prescribed time unless the party has applied to the Commissioner for permission to file it and the Commissioner allows it.
 
-(3) The Commissioner must allow the evidence to be filed only if—
+(3) The Commissioner may allow the evidence to be filed only if—
 
 - (a) the Commissioner considers that there are genuine and exceptional circumstances that justify filing the evidence; or
 - (b) the evidence could not have been filed earlier.
+
+(4) In this regulation, **prescribed time** means, in relation to a proceeding to which this regulation applies, the time prescribed in these regulations by which the evidence or type of evidence must be filed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: replaced, on 29 April 2013, by [regulation 14](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075053) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM201958"></a>
 
@@ -598,7 +788,7 @@ A party who files evidence with the Commissioner under the Act or these regulati
 
 - (a) P's name and address for service:
 - (b) if P has an agent, the agent's name:
-- (c) the nature of the evidence:
+- (c) the nature of the evidence and whether it is evidence in chief or evidence strictly in reply:
 - (d) an explanation why the evidence could not have been filed earlier:
 - (e) any other ground or grounds for making the application.
 
@@ -613,7 +803,55 @@ A party who files evidence with the Commissioner under the Act or these regulati
 - (c) specify a period of not less than 1 month after the date of notification for a party to require a hearing; and
 - (d) advise the parties that the Commissioner will decide the application at the end of that period if a party has not required a hearing.
 
-(6) The Commissioner must, as soon as practicable, hold a hearing if a party requires it, and in that case must decide the application only after holding a hearing.
+(6) The Commissioner must, as soon as practicable, hold a hearing if the applicant requests it unless regulation 122(3) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2)(c): amended, on 29 April 2013, by [regulation 15(1)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075082) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 35(6): replaced, on 29 April 2013, by [regulation 15(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075082) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
+<a id="DLM5164682"></a>
+
+#### 35A Right to file evidence in reply if evidence in chief permitted out of time
+
+If a party is permitted under [regulations 34](#DLM201957) and [35](#DLM201958) to file evidence in chief out of time, the opposite party may file evidence strictly in reply within 1 month after the date of being notified by the Commissioner that the evidence out of time will be admitted in the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35A: inserted, on 29 April 2013, by [regulation 16](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075055) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
+<a id="DLM5164683"></a>
+
+#### 35B Evidence from another proceeding
+
+(1) The Commissioner may in a proceeding, at the request of a party to the proceeding, accept evidence that the party has filed with the Commissioner in an earlier or existing proceeding.
+
+(2) Any evidence that is accepted for filing under subclause (1) does not have to comply with [regulation 5(c)](#DLM201915).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35B: inserted, on 29 April 2013, by [regulation 16](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075055) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
+
+<a id="DLM5164684"></a>
+
+#### 35C Commissioner may require parties to use best endeavours to reach confidentiality agreement
+
+The Commissioner may require the parties to a proceeding to use their best endeavours—
+
+- (a) to agree on how evidence that is considered confidential (whether by the party filing the evidence or by the Commissioner) is to be treated in the proceeding; and
+- (b) to reach an agreement within a time specified by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35C: inserted, on 29 April 2013, by [regulation 16](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075055) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Vexatious applications
 
@@ -635,7 +873,13 @@ A party who files evidence with the Commissioner under the Act or these regulati
 - (c) specify a period of not less than 10 working days after the applicant has received the notification for the applicant to require a hearing; and
 - (d) advise the applicant that the Commissioner will refuse the application at the end of that period if the applicant has not required a hearing.
 
-(4) The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it.
+(4) The Commissioner must, as soon as practicable, hold a hearing if a party requires it, unless [regulation 122(3)](#DLM202385) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(4): replaced, on 29 April 2013, by [regulation 17](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075086) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM201961"></a>
 
@@ -659,9 +903,15 @@ An application for preliminary advice or a search of the register must contain t
 
 - (a) the applicant's name and communication address:
 - (b) a clear representation of the trade mark:
-- (c) a statement of the goods or services for which it is proposed to register the trade mark:
+- (c) a statement of the goods or services and the class of goods or services for which it is proposed to register the trade mark:
 - (d) a transliteration of any foreign characters in the trade mark:
 - (e) a translation of any foreign words in the trade mark.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(c): amended, on 29 April 2013, by [regulation 18](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075087) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM201964"></a>
 
@@ -765,7 +1015,7 @@ An applicant must supply the following information before the application can be
 <details><summary>Amendment history</summary>
 
 - Regulation 44(a): replaced, on 10 December 2012, by [regulation 19](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860344) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
-- Regulation 44(c): substituted, on 16 September 2011, by [section 28(3)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 44(c): replaced, on 16 September 2011, by [section 28(3)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
 </details>
 
@@ -995,7 +1245,7 @@ An application for registration of a collective trade mark must—
 - (a) responding to the notice; or
 - (b) amending the application.
 
-(2) After each response or amendment by the applicant, the Commissioner may issue a further notice if the application still does not comply with the requirements of the Act, and on each occasion may extend the deadline specified under subclause (1).
+(2) After each response or amendment by the applicant, the Commissioner may issue a further notice if the application still does not comply with the requirements of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239), and on each occasion may extend the deadline specified under subclause (1).
 
 <a id="DLM201998"></a>
 
@@ -1007,7 +1257,7 @@ An application for registration of a collective trade mark must—
 
 (3) The Commissioner must not allow an extension under this regulation if the application for extension is made after the deadline has expired.
 
-(3A) Subclause (3) overrides [regulation 62A](#DLM4926032).
+(3A) *\[Revoked\]*
 
 (4) A request by an applicant for a hearing if the Commissioner refuses an extension must be made within 10 working days after the Commissioner notifies the applicant of the refusal.
 
@@ -1015,7 +1265,7 @@ An application for registration of a collective trade mark must—
 
 - Regulation 62(2): amended, on 10 December 2012, by [regulation 23(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860349) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 62(3): amended, on 10 December 2012, by [regulation 23(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860349) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
-- Regulation 62(3A): inserted, on 10 December 2012, by [regulation 23(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860349) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 62(3A): revoked, on 29 April 2013, by [regulation 19](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075088) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 
 </details>
 
@@ -1131,9 +1381,15 @@ An application for registration of a collective trade mark must—
 
 <a id="DLM202306"></a>
 
-#### 68 Commissioner must hold hearing if required
+#### 68 Commissioner must hold hearing
 
-The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it, and in that case must decide whether to reject the request for alteration only after hearing the applicant.
+The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it unless [regulation 122(3)](#DLM202385) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68: replaced, on 29 April 2013, by [regulation 20](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075089) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Rejection of application for registration
 
@@ -1158,9 +1414,15 @@ The Commissioner must, as soon as practicable, hold a hearing if the applicant r
 
 <a id="DLM202309"></a>
 
-#### 70 Commissioner must hold hearing if required
+#### 70 Commissioner must hold hearing
 
-The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it, and in that case must decide whether to reject the application for registration only after hearing the applicant.
+The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it unless [regulation 122(3)](#DLM202385) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70: replaced, on 29 April 2013, by [regulation 21](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075091) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Revocation of acceptance
 
@@ -1175,19 +1437,26 @@ The Commissioner must, as soon as practicable, hold a hearing if the applicant r
 - (a) specify the ground or grounds for revocation; and
 - (b) advise the applicant that the applicant may require a hearing; and
 - (c) specify a period of not less than 1 month after the applicant has received the notification for the applicant to require a hearing; and
-- (d) advise the applicant that the Commissioner will subject to any extension allowed under [regulation 62A](#DLM4926032), revoke acceptance at the end of that period if the applicant has not required a hearing.
+- (d) advise the applicant that the Commissioner will, subject to any extension allowed under [regulation 62A](#DLM4926032), revoke acceptance at the end of that period if the applicant has not required a hearing.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 71(2)(d): amended, on 29 April 2013, by [regulation 22](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075093) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 - Regulation 71(2)(d): amended, on 10 December 2012, by [regulation 29](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860356) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
 
 <a id="DLM202312"></a>
 
-#### 72 Commissioner must hold hearing if required
+#### 72 Commissioner must hold hearing
 
-The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it, and in that case must decide whether to revoke acceptance of the application only after hearing the applicant.
+The Commissioner must, as soon as practicable, hold a hearing if the applicant requires it unless [regulation 122(3)](#DLM202385) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72: replaced, on 29 April 2013, by [regulation 23](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075094) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM202313"></a>
 
@@ -1239,7 +1508,13 @@ A notice of opposition to an application for registration of a trade mark must c
 - (a) by up to 1 month, without the applicant's consent; and
 - (b) by up to 2 months, with the applicant's consent.
 
-(3) The Commissioner must not extend the deadline after the deadline has expired.
+(3) The Commissioner must not extend the deadline if the request for extension is received after the deadline has expired.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(3): replaced, on 29 April 2013, by [regulation 24](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075096) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM202318"></a>
 
@@ -1501,13 +1776,14 @@ An application for revocation must contain the following information:
   - (i) the use of the mark; or
   - (ii) special circumstances of the kind referred to in [section 66(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164640) of the Act.
 
-(2) If the owner or licensee does not, within the period specified, file the counter-statement and, if applicable, evidence of use of the mark, the Commissioner must determine the application on the documents filed by the applicant.
+(2) If the owner or licensee does not, within the period specified, file the counter-statement and, if applicable, evidence of use of the mark or of the special circumstances, the Commissioner must determine the application on the documents filed by the applicant.
 
 (3) The Commissioner must, as soon as practicable, send a copy of the counter-statement and any supporting documents to the applicant.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 96(1): amended, on 10 December 2012, by [regulation 37](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860364) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 96(2): replaced, on 29 April 2013, by [regulation 25](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075097) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 
 </details>
 
@@ -1531,7 +1807,7 @@ An application for revocation must contain the following information:
 
 #### 98 Applicant for revocation for non-use must file evidence
 
-(1) Within 2 months after being sent a copy of the counter-statement and the evidence, if any, of use of the trade mark or special circumstances of the kind referred to in [section 66(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164640) of the Act, the applicant (**A**) must—
+(1) Within 2 months after being sent a copy of the counter-statement and the evidence of use of the trade mark or special circumstances of the kind referred to in [section 66(2)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164640) of the Act, the applicant (**A**) must—
 
 - (a) file evidence in support of the application; or
 - (b) notify the Commissioner that A does not intend to file evidence; or
@@ -1546,6 +1822,7 @@ An application for revocation must contain the following information:
 
 <details><summary>Amendment history</summary>
 
+- Regulation 98(1): amended, on 29 April 2013, by [regulation 26](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075098) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 - Regulation 98(1): amended, on 10 December 2012, by [regulation 38](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860365) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
@@ -1568,11 +1845,17 @@ The applicant for revocation for non-use may, if the owner or licensee has filed
 
 #### 101 Owner or licensee may oppose revocation by filing counter-statement
 
-(1) The owner or licensee of a trade mark that is the subject of an application for revocation on grounds other than non-use may oppose the application by filing, within 2 months after the owner or licensee received the application, a counter-statement that complies with [regulation 102](#DLM202354).
+(1) The owner or licensee of a trade mark that is the subject of an application for revocation on grounds other than non-use may oppose the application by filing, within 2 months after the application is sent by the Commissioner, a counter-statement that complies with [regulation 102](#DLM202354).
 
 (2) The Commissioner must, as soon as practicable, send a copy of the counter-statement to the applicant.
 
 (3) If the owner or licensee does not, within 2 months after the owner or licensee received the application, file the counterstatement the Commissioner must determine the application on the documents filed by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 101(1): amended, on 29 April 2013, by [regulation 27](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075099) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM202354"></a>
 
@@ -1670,7 +1953,7 @@ An application for a declaration of invalidity must contain the following inform
 
 #### 108 Owner may oppose application for declaration of invalidity by filing counter-statement
 
-(1) The owner of a trade mark that is the subject of an application to the Commissioner for a declaration of invalidity may oppose the application by filing, within 2 months after the owner is sent the application, a counter-statement that complies with [regulation 109](#DLM202365).
+(1) The owner of a trade mark that is the subject of an application to the Commissioner for a declaration of invalidity may oppose the application by filing, within 2 months after the owner has been sent the application, a counter-statement that complies with [regulation 109](#DLM202365).
 
 (2) If the owner does not, within the period specified, file the counter-statement, the Commissioner must determine the application on the documents filed by the applicant.
 
@@ -1678,7 +1961,7 @@ An application for a declaration of invalidity must contain the following inform
 
 <details><summary>Amendment history</summary>
 
-- Regulation 108(1): amended, on 10 December 2012, by [regulation 41](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860368) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 108(1): amended, on 29 April 2013, by [regulation 28](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075100) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 
 </details>
 
@@ -1886,15 +2169,30 @@ An applicant for cancellation or alteration may, if the owner has filed evidence
 (1) A hearing may be—
 
 - (a) a hearing by appearance, that is, the appearance of a party before the Commissioner, whether in person or by telecommunication link acceptable to the Commissioner; or
-- (b) a hearing by submissions, that is, the consideration by the Commissioner of written submissions made by a party without an appearance.
+- (b) a hearing by submissions, that is, the consideration by the Commissioner of written submissions made by a party without an appearance; or
+- (c) a hearing on the papers, that is, a review of all the documents already submitted in the proceeding.
 
-(2) A party may elect whether to be heard by appearance or submissions.
+(2) A party may, subject to subclause (3), elect whether to be heard by appearance, by submissions, or on the papers.
+
+(3) If the Commissioner considers that a party has persistently or repeatedly failed, without reasonable excuse, to attend a hearing or to agree to a hearing date, the Commissioner may, in his or her discretion,—
+
+- (a) direct a hearing on the papers; or
+- (b) treat the request for a hearing as withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 122(1)(b): replaced, on 29 April 2013, by [regulation 29(1)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075058) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 122(1)(c): inserted, on 29 April 2013, by [regulation 29(1)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075058) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 122(2): replaced, on 29 April 2013, by [regulation 29(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075058) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 122(3): inserted, on 29 April 2013, by [regulation 29(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075058) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM202386"></a>
 
 #### 123 Hearing before exercise of Commissioner's discretion
 
-(1) A person (**Y**) who claims that the proposed exercise by the Commissioner of a power under the Act or the regulations will adversely affect Y must, if Y requires an opportunity to be heard before the power is exercised, file with the Commissioner a notice of a requirement to be heard.
+(1) A person (**Y**) who claims that the proposed exercise by the Commissioner of a power under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or the regulations will adversely affect Y must, if Y requires an opportunity to be heard before the power is exercised, file with the Commissioner a notice of a requirement to be heard.
 
 (2) The notice must—
 
@@ -1952,7 +2250,15 @@ An applicant for cancellation or alteration may, if the owner has filed evidence
 - (a) in the case of a hearing by appearance, not less than 10 working days before the date set for the hearing:
 - (b) in the case of a hearing by submissions, when the party files the submissions with the Commissioner.
 
+(2A) In the case of a hearing required under [regulation 123](#DLM202386), the fee must accompany the filing of the notice of requirement to be heard.
+
 (3) The Commissioner must refund a hearing fee paid by a party who withdraws from the hearing if the Commissioner receives notice of withdrawal not less than 5 working days before the date set for the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 126(2A): inserted, on 29 April 2013, by [regulation 30](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075101) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM202390"></a>
 
@@ -1980,7 +2286,7 @@ An applicant for cancellation or alteration may, if the owner has filed evidence
 
 <a id="DLM202394"></a>
 
-#### 129 Additional contents of the register
+#### 129 Additional contents of register
 
 The following matters, additional to the matters specified in [section 182(a) to (f)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165222) of the Act, must be entered on the register for each trade mark:
 
@@ -1990,10 +2296,19 @@ The following matters, additional to the matters specified in [section 182(a) to
 - (d) if the registration is made with the consent of the owner of another registered trade mark or an applicant for registration,—
   - (i) an entry of “By consent”; and
   - (ii) the registration number of the other trade mark or the application for registration, as the case may be:
-- (e) where applicable, a statement that the trade mark was registered on the basis of evidence of use or distinctiveness:
+- (e) where applicable, a statement that the trade mark was registered on—
+  - (i) the basis of evidence of use or distinctiveness; or
+  - (ii) the basis of honest concurrent use with another registration or application that has priority:
 - (f) the date when the registration is due to expire:
 - (g) any undertaking that must be entered on the register under these regulations:
 - (h) the date of conversion of a specification, if applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129 heading: amended, on 29 April 2013, by [regulation 31(1)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075061) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+- Regulation 129(e): replaced, on 29 April 2013, by [regulation 31(2)](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075061) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 <a id="DLM202395"></a>
 
@@ -2016,13 +2331,19 @@ The following matters, additional to the matters specified in [section 182(a) to
 (1) The Commissioner must, on the request of any person, provide that person with any of the following documents:
 
 - (a) a certified copy of any entry in the register of trade marks:
-- (b) a certified copy of, or an extract from, any register, public document, or record that must be kept under the Act or these regulations.
+- (b) a certified copy of, or an extract from, any register, public document, or record that must be kept under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations.
 
 (2) A request for a document referred to in subclause (1) must—
 
 - (a) be in writing; and
 - (b) contain the name and communication address of the person making the request; and
-- (c) be accompanied by the prescribed fee.
+- (c) be accompanied by the prescribed fee, if any.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 131(2)(c): amended, on 29 April 2013, by [regulation 32](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075102) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
+
+</details>
 
 ### Division of trade mark registration
 
@@ -2151,7 +2472,7 @@ A request under [section 78(a)](../../../act/public/2002/49-trade-marks-act-2002
 
 <details><summary>Amendment history</summary>
 
-- Regulation 135: substituted, on 16 September 2011, by [section 28(4)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Regulation 135: replaced, on 16 September 2011, by [section 28(4)](../../../act/public/2011/71-trade-marks-amendment-act-2011.md#DLM2290131) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Regulation 135(c): replaced, on 10 December 2012, by [regulation 49](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860380) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
@@ -2396,8 +2717,8 @@ If the owner does not respond by the required date, the Commissioner may—
 - (h) the class or classes that were assigned or transmitted:
 - (i) in the case of the assignment or transmission of some only of the goods or services within a classification, a statement of the goods or services assigned or transmitted:
 - (j) the application or registration number of the trade mark:
-- (k) except as provided in subclause (2), a copy of the document of assignment or transmission or other documents acceptable to the Commissioner that are proof of D's title to the trade mark:
-- (l) if the assignment or transmission has resulted in the cancellation or amendment of the registration of a licensee, a statement that the licensee has been notified of the assignment or transmission.
+- (k) except as provided in subclause (2), a copy of the document of assignment or transmission or other documents acceptable to the Commissioner that are proof of D's title to the trade mark.
+- (l) *\[Revoked\]*
 
 (2) If the assignment or transmission of the trade mark is the result of a contract,—
 
@@ -2414,6 +2735,7 @@ If the owner does not respond by the required date, the Commissioner may—
 - Regulation 146(1)(c): amended, on 10 December 2012, by [regulation 54(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 146(1)(e): revoked, on 10 December 2012, by [regulation 54(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 146(1)(k): amended, on 10 December 2012, by [regulation 54(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 146(1)(l): revoked, on 29 April 2013, by [regulation 33](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075103) of the Trade Marks Amendment Regulations 2013 (SR 2013/49).
 - Regulation 146(2): replaced, on 10 December 2012, by [regulation 54(4)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860390) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
@@ -2685,7 +3007,7 @@ A notice under [section 155C](../../../act/public/2002/49-trade-marks-act-2002.m
 
 #### 160C Form of application by Customs officer for order to produce documents
 
-An application by a Customs officer under section 155D of the Act for an order to produce documents under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of the Act must be in [form 2](#DLM4129915) of Schedule 3.
+An application by a Customs officer under [section 155D](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124753) of the Act for an order to produce documents under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of the Act must be in [form 2](#DLM4129915) of Schedule 3.
 
 <details><summary>Amendment history</summary>
 
@@ -2697,7 +3019,7 @@ An application by a Customs officer under section 155D of the Act for an order t
 
 #### 160D Form of order to produce documents under section 155E of Act
 
-An order to produce documents under section 155E of the Act must be in form 3 of Schedule 3.
+An order to produce documents under [section 155E](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124756) of the Act must be in [form 3](#DLM4129916) of Schedule 3.
 
 <details><summary>Amendment history</summary>
 
@@ -2737,7 +3059,7 @@ A search warrant issued to a Customs officer under [section 155G](../../../act/p
 
 #### 161 Advertisement by Commissioner
 
-The Commissioner must advertise information that is required by the Act to be advertised in the format, manner, and frequency that the Commissioner thinks appropriate.
+The Commissioner must advertise information that is required by the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) to be advertised in the format, manner, and frequency that the Commissioner thinks appropriate.
 
 <a id="DLM202840"></a>
 
@@ -2746,7 +3068,7 @@ The Commissioner must advertise information that is required by the Act to be ad
 (1) The Commissioner must,—
 
 - (a) in the case of a decision by the Commissioner at the conclusion of a proceeding, notify all the parties to the proceeding in writing:
-- (b) in the case of the Commissioner's exercise of any other discretionary power under the Act or the regulations, notify the party or parties affected in writing.
+- (b) in the case of the Commissioner's exercise of any other discretionary power under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or the regulations, notify the party or parties affected in writing.
 
 (2) For the purpose of an appeal under [section 170](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165205) of the Act, a decision is given—
 
@@ -2801,21 +3123,21 @@ The Trade Marks (Border Protection and Transitional Applications) Regulations 19
 
 #### 168 Commissioner may refuse to take step before fee paid
 
-(1) The Commissioner may refuse to take any step under the Act or regulations in respect of which a fee is payable unless the fee is first paid.
+(1) The Commissioner may refuse to take any step under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or regulations in respect of which a fee is payable unless the fee is first paid.
 
-(2) The Commissioner may refuse to accept any application, notice, or request under the Act or these regulations in respect of which a fee is payable unless the fee is first paid.
+(2) The Commissioner may refuse to accept any application, notice, or request under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations in respect of which a fee is payable unless the fee is first paid.
 
 <a id="DLM202849"></a>
 
 #### 169 Requirement that prescribed fee accompany document to be filed
 
-Subject to the provisions of the Act, a requirement in these regulations that the prescribed fee must accompany a document to be filed with the Commissioner is satisfied if the party filing the document has, before filing the document, made an arrangement acceptable to the Commissioner for payment of the fee.
+Subject to the provisions of the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239), a requirement in these regulations that the prescribed fee must accompany a document to be filed with the Commissioner is satisfied if the party filing the document has, before filing the document, made an arrangement acceptable to the Commissioner for payment of the fee.
 
 <a id="DLM202850"></a>
 
 #### 170 Form of payment
 
-(1) A fee payable under the Act or these regulations must be paid in a form that is acceptable to the Commissioner.
+(1) A fee payable under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) or these regulations must be paid in a form that is acceptable to the Commissioner.
 
 (2) The Commissioner must, from time to time, publish a statement of acceptable forms of payment.
 
@@ -3038,7 +3360,7 @@ Signature:
 
 ###### To the Chief Executive of the New Zealand Customs Service
 
-\[*Insert full name and address of registered owner or registered licensee of trade mark*\], of  \_\_\_\_  is \[*insert whether registered owner or registered licensee*\] of trade mark No  \_\_\_\_ in Class  \_\_\_\_
+\[*Insert full name and address of registered owner or registered licensee of trade mark*\], of \[*specify*\] is \[*insert whether registered owner or registered licensee*\] of trade mark No \[*number*\] in Class \[*specify*\]
 
 A copy of the registration of the mark is attached to this notice.
 
@@ -3048,21 +3370,21 @@ This notice is in force for the period \[*insert period that is not longer than 
 
 Details of the person and business or residential address for the service of any notice are:
 
-Name:  \_\_\_\_
+Name:
 
-Business/residential address:  \_\_\_\_
+Business/residential address:
 
-Postal Address:  \_\_\_\_
+Postal Address:
 
-Telephone No:  \_\_\_\_
+Telephone No:
 
-Facsimile No:  \_\_\_\_
+Facsimile No:
 
-Email:  \_\_\_\_
+Email:
 
-Dated this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
+Date:
 
-\[*signature*\]
+Signature:
 
 <a id="DLM4131913"></a>
 
@@ -3072,7 +3394,7 @@ Dated this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
 
 </details>
 
@@ -3146,7 +3468,7 @@ Chief executive, New Zealand Customs Service
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 1: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 1: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
 
 </details>
 
@@ -3181,7 +3503,7 @@ Before me: \[*full name, signature*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 2: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 2: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
 
 </details>
 
@@ -3230,7 +3552,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 3: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 3: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
 
 </details>
 
@@ -3267,7 +3589,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 4: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 4: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
 
 </details>
 
@@ -3323,7 +3645,7 @@ Name of issuing officer:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 5: added, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
+- Schedule 3 form 5: inserted, on 7 October 2011, by [regulation 7](../2011/342-trade-marks-amendment-regulations-2011.md#DLM4046311) of the Trade Marks Amendment Regulations 2011 (SR 2011/342).
 
 </details>
 
@@ -3337,7 +3659,7 @@ Date of notification in *Gazette*: 7 August 2003.
 
 ### 1 General
 
-This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 10 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Regulations 2003. The reprint incorporates all the amendments to the regulations as at 29 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3349,7 +3671,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3377,6 +3699,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Regulations 2013](../2013/49-trade-marks-amendment-regulations-2013.md#DLM5075063) (SR 2013/49)
 
 [Trade Marks Amendment Regulations 2012](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860300) (SR 2012/336)
 
