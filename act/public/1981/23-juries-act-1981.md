@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 29 April 2013
 
 **Assent:** 3 September 1981
 
@@ -51,7 +51,14 @@ In this Act, unless the context otherwise requires,—
 
 **jury district** means a district constituted under [section 5](#DLM44660)
 
+**jury list information**, in relation to a person named on a jury list, means the information about the person that is included on the list in accordance with the jury rules
+
 **jury rules** means the rules made under [section 35](#DLM44843)
+
+**litigant in person** means, in relation to proceedings that are due to be heard during the week for which the jurors on a panel are summoned to attend for jury service, a person who—
+
+- (a) is a party to the proceedings; but
+- (b) for the proceedings is not represented by a barrister or solicitor, or is represented only by a barrister or solicitor appointed under, and performing only the function stated in, [section 14AC](#DLM5165356)
 
 **mental disorder**, in relation to any person, means an abnormal state of mind (whether of a continuous or an intermittent nature) that is—
 
@@ -61,11 +68,21 @@ In this Act, unless the context otherwise requires,—
 
 **panel** means a panel of jurors compiled under [section 13](#DLM44801)
 
+**panel information**, in relation to a person named on a jury list and on a panel, means the jury list information about the person that must be included on the panel in accordance with the jury rules
+
 **party** includes, in criminal cases, the Crown or other prosecutor
 
 **prison** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **probation officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985
+
+**protected particulars**, in relation to a person named on a jury list and on a panel, means the jury list information about the person that is not panel information about the person
+
+**public prosecution** means criminal proceedings against a defendant for an offence and commenced by or on behalf of—
+
+- (a) the Crown (including, without limitation, by a person who is, and is acting in his or her capacity as, a Crown solicitor, an employee or officer of a government department, or a Police employee); or
+- (b) a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
+- (c) a statutory public body or board (including, without limitation, a local authority)
 
 **Registrar** means a Registrar of the High Court; and includes a Deputy Registrar of that court; and, in relation to a jury district constituted under [section 5(2)](#DLM44660), means the Registrar and a Deputy Registrar of the District Court in that district
 
@@ -86,13 +103,18 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Electoral Commission**: inserted, on 1 July 2012, by [section 57(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 **general electoral district** and **Maori electoral district**: repealed, on 30 July 2000, by [section 3(2)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 **intellectual disability**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2 **jury list information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2 **litigant in person**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 **mental disorder**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2 **mentally disordered**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2 **panel information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2 **physical disability**: repealed, on 10 September 2008, by [section 5(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 2 **pre-release hostel**: repealed, on 1 October 1985, by section 23(1) of the Penal Institutions Amendment Act 1985 (1985 No 123).
 - Section 2 **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2 **probation officer**: amended, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 2 **protected particulars**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2 **public prosecution**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 **traffic officer**: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
@@ -169,13 +191,13 @@ Every person who is currently registered as an elector in accordance with the [E
 The following persons are not qualified to serve on any jury in any court on any occasion:
 
 - (a) any one who, at any time, has been sentenced to imprisonment for life or for a term of 3 years or more, or to preventive detention:
-- (b) any one who, at any time within the preceding 5 years, has been sentenced to imprisonment for a term of 3 months or more, or to corrective training.
+- (b) any one who, at any time within the preceding 5 years, has been sentenced to imprisonment for a term of 3 months or more, or to home detention for a period that is, or is more than, 3 months.
 
 1908 No 90 s 5; 1948 No 15 s 35; 1963 No 141 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 7(b): amended, on 30 July 2000, by [section 4](../2000/2-juries-amendment-act-2000.md#DLM53422) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 7(b): amended, on 29 April 2013, by [section 5](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608414) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
 
@@ -201,6 +223,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - (haa) *\[Repealed\]*
 - (ha) a party to a prison management contract entered into under [section 198(1)](../2004/50-corrections-act-2004.md#DLM297118) of the Corrections Act 2004 or to a security contract entered into under [section 166](../2004/50-corrections-act-2004.md#DLM296556) of the Corrections Act 2004; or
 - (hb) a security officer within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
+- (hc) a person who, under [section 15A](#DLM5165316), is excused by the Registrar from attending as a juror in any court on any occasion (unless the person's permanent excusal is cancelled under section 15A(3)):
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
 - (k) persons with an intellectual disability.
@@ -224,6 +247,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(ha): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 8(hb): inserted, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(hb): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 8(hc): inserted, on 29 April 2013, by [section 6](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608415) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 8(i): repealed, on 10 September 2008, by [section 5(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 8(j): repealed, on 30 July 2000, by [section 6(3)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(k): added, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -339,6 +363,8 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 (1) Where jury trials are to be held in any court, the Registrar must compile a panel from the jury list, using the method determined in accordance with the jury rules, containing a sufficient number of jurors, and must summon those jurors to attend the court for the purposes of the trials.
 
+(1A) The Registrar must ensure that the only jury list information about a person that is included on the panel is the panel information about the person.
+
 (2) The Registrar shall, before issuing any such summons, take all reasonable steps to ensure that the name of any person referred to in [section 7](#DLM44671) or [section 8](#DLM44673) is struck off the panel.
 
 (3) Every person who is summoned for jury service shall be liable to serve until the end of the week for which that person was summoned.
@@ -348,8 +374,9 @@ A jury list remains current until it is replaced by a new list provided by the E
 - (a) the Registrar has, following an application under [section 14B](#DLM3297211), permitted the person to defer that person's jury service and—
   - (i) the person is summoned under a replacement summons issued under [section 14C(1)(c)](#DLM3297212) (in which case the person is liable to serve until the end of the week for which the person is summoned under the replacement summons); or
   - (ii) the Registrar has served on the person a written notice under [section 14C(1)(d)](#DLM3297212) (in which case the person is no longer liable to serve as a juror as a result of the summons in respect of which the application under [section 14B](#DLM3297211) was made); or
-- (b) the Registrar has, under [section 15](#DLM44805), excused the person from jury service; or
-- (c) a Judge has, under [section 16](#DLM44808), excused the person from jury service; or
+- (b) the Registrar has, under [section 15](#DLM44805), excused the person from jury service on a particular occasion; or
+- (ba) the Registrar has, under [section 15A](#DLM5165316), excused the person from jury service permanently (unless the person's permanent excusal is cancelled under section 15A(3) before the person is summoned for jury service); or
+- (c) a Judge has, under [section 16](#DLM44808), excused the person from jury service on a particular occasion; or
 - (d) a Judge has, under [section 16AA](#DLM44810), discharged the summons of the person.
 
 (4) Despite subsections (3) and (3A), every juror who is sworn to try a case that continues beyond the end of the week for which the juror was summoned shall be bound to continue to serve until the determination of the case or until lawfully discharged by the court.
@@ -359,7 +386,11 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 13(1): substituted, on 30 July 2000, by [section 8](../2000/2-juries-amendment-act-2000.md#DLM53432) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 13(1A): inserted, on 29 April 2013, by [section 16](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608439) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A): inserted, on 4 October 2010, by [section 11(2)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 13(3A)(b): amended, on 29 April 2013, by [section 7(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 13(3A)(ba): inserted, on 29 April 2013, by [section 7(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 13(3A)(c): amended, on 29 April 2013, by [section 7(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608416) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(4): amended, on 4 October 2010, by [section 11(3)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
@@ -371,29 +402,33 @@ A jury list remains current until it is replaced by a new list provided by the E
 (1) The Registrar must comply with a request to make a copy of a panel available for inspection by or on behalf of an eligible person if the request is made—
 
 - (a) by or on behalf of that eligible person; and
-- (b) at a time not earlier than 7 days before the commencement of the week for which the jurors on the panel are summoned to attend for jury service.
+- (b) at a time not earlier than 7 days (being days on which the office of the court is open for business) before the commencement of the week for which the jurors on the panel are summoned to attend for jury service.
 
 (1A) In subsection (1), **eligible person** means—
 
 - (a) a barrister or solicitor acting for a party to proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service; or
-- (b) a person who is a party to proceedings that are due to be heard during that week and who is not represented by a barrister or solicitor; or
-- (c) the Crown or other prosecutor in criminal proceedings that are due to be heard during that week; or
-- (d) a constable.
+- (b) a person who is a party to proceedings that are due to be heard during that week and is a litigant in person; or
+- (c) the Crown or other prosecutor in criminal proceedings that are due to be heard during that week (whether or not those proceedings are a public prosecution); or
+- (d) a Police employee who is performing a function of the Police in respect of, but is not personally concerned in the facts of, or closely connected with a party or witness or prospective witness in, proceedings that are due to be heard during that week.
 
 (2) The court may allow any other person to inspect and copy a copy of the panel at any time during the period referred to in subsection (1).
 
 (3) *\[Repealed\]*
 
-(4) In this section the term **days** means days on which the office of the court is open for business.
+(4) *\[Repealed\]*
 
 1908 No 90 ss 98, 99
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): substituted, on 25 December 2008, by [section 9(1)](../2008/40-juries-amendment-act-2008.md#DLM1379220) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14(1)(b): amended, on 29 April 2013, by [section 17(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 14(1A): inserted, on 25 December 2008, by [section 9(1)](../2008/40-juries-amendment-act-2008.md#DLM1379220) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 14(1A) (d): amended, on 25 December 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 14(1A)(b): replaced, on 29 April 2013, by [section 17(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14(1A)(c): replaced, on 29 April 2013, by [section 17(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14(1A)(d): replaced, on 29 April 2013, by [section 17(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 14(3): repealed, on 25 December 2008, by [section 9(2)](../2008/40-juries-amendment-act-2008.md#DLM1379220) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14(4): repealed, on 29 April 2013, by [section 17(3)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608440) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
 
@@ -429,6 +464,82 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 25 December 2008, by [section 10](../2008/40-juries-amendment-act-2008.md#DLM1379222) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
+<a id="DLM5165352"></a>
+
+#### 14AB Inspection of protected particulars of jury list information excluded from panel
+
+(1) The Registrar must comply with a request to make a copy of protected particulars excluded from a panel under [section 13(1A)](#DLM44801) available for inspection by an eligible person if the request is made—
+
+- (a) by that eligible person; and
+- (b) at a time not earlier than 7 days (being days on which the office of the court is open for business) before the commencement of the week for which the jurors on the panel are summoned to attend for jury service.
+
+(2) In subsections (1) and (4), **eligible person** means—
+
+- (a) a barrister or solicitor acting for a party to proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service; or
+- (b) a barrister or solicitor appointed under [section 14AC](#DLM5165356) and acting in respect of a request under subsection (1) for a party to proceedings that are due to be heard during that week and who is a litigant in person; or
+- (c) the Crown or other prosecutor in criminal proceedings that are due to be heard during that week and that are a public prosecution; or
+- (d) a Police employee who is performing a function of the Police in respect of, but is not personally concerned in the facts of, or closely connected with a party or witness or prospective witness in, proceedings that are due to be heard during that week.
+
+(3) A barrister or solicitor to whom a copy of protected particulars is made available under subsections (1) and (2)(a) or (b) must use the copy or any copies of it (the **document**) to help the party referred to in subsection (2)(a) or (b) to exercise rights of challenge under [sections 23 to 26](#DLM44825).
+
+(4) However, an eligible person (despite subsection (3)),—
+
+- (a) must not show the document or disclose all or any of its contents to a person (in this subsection called a **prohibited person**) who is not a person of one of the following kinds:
+  - (i) an eligible person:
+  - (ii) a Judge, a Registrar, or a member of the court registry staff; and
+- (b) must not leave the document in the possession of a prohibited person; and
+- (c) must take all reasonable steps to ensure that the document and all or any of its contents are not copied by a prohibited person.
+
+(5) Every person who, in connection with proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service, receives, or makes a copy or copies of, a copy of protected particulars must (despite subsection (3)) return the copy or copies to the Registrar or a member of the court registry staff as soon as practicable after the case is opened or the defendant is given in charge.
+
+(6) However, subsection (5) does not apply to—
+
+- (a) the Registrar or a member of the court registry staff; and
+- (b) any other person if the court or a Judge, in the court’s or Judge’s discretion and on a written application for the purpose, orders that the other person need not return the copy or copies.
+
+(7) A breach of subsection (4) or (5) may be dealt with as contempt of court.
+
+<details><summary>Amendment history</summary>
+
+- Section 14AB: inserted, on 29 April 2013, by [section 18](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608441) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+
+</details>
+
+<a id="DLM5165356"></a>
+
+#### 14AC Counsel to inspect protected particulars, and exercise rights of challenge, for litigant in person
+
+(1) On a request for the purpose by or on behalf of a party, the Registrar must appoint a barrister or solicitor to act for the party in respect of a request under [section 14AB(1)](#DLM5165352) if the party—
+
+- (a) is a party to proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service; and
+- (b) is a litigant in person who wishes to have, but does not have, a barrister or solicitor appointed under this section to perform the function stated in subsection (2).
+
+(2) The only function of a barrister or solicitor appointed under this section is to exercise rights of challenge under [sections 23 to 26](#DLM44825) for the litigant in person by requesting under [section 14AB(1)](#DLM5165352), and acting on the basis of, a copy of protected particulars excluded from a panel under [section 13(1A)](#DLM44801).
+
+(3) Subsection (2) is subject to [section 14AB(4) and (5)](#DLM5165352).
+
+(4) Fees for professional services provided, and reasonable expenses incurred, by the barrister or solicitor in performing that function—
+
+- (a) must, after a bill for them is submitted, be determined by the Registrar in accordance with any currently in force relevant general directions under subsection (5); and
+- (b) are payable out of public money appropriated by Parliament for the purpose.
+
+(5) The chief executive may from time to time give written general directions as to how the Registrar must determine under subsection (4)(a) the fees and expenses.
+
+(6) The general directions are in force until revoked or revoked and replaced in writing, and may (without limitation) require the Registrar, unless satisfied in a particular case that a specified exception applies, to determine the fees and expenses using specified, or specified ranges of, rates or amounts.
+
+(7) The ranges, rates, or amounts may differ according to—
+
+- (a) the time spent and the complexity of the proceedings:
+- (b) the barrister's or solicitor's level of experience:
+- (c) whether professional services are provided in a specified number of proceedings during a specified period:
+- (d) any other factors the chief executive thinks relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 14AC: inserted, on 29 April 2013, by [section 18](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608441) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
 
@@ -475,19 +586,40 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 (2) If the Registrar declines an application under [section 14B](#DLM3297211), the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
 
-(3) The acceptance of an application under [section 14B](#DLM3297211) in respect of a summons does not prevent an application under [section 15](#DLM44805) or [16](#DLM44808) in respect of a replacement summons under subsection (1)(d) of this section.
+(3) The acceptance of an application under [section 14B](#DLM3297211) in respect of a summons does not prevent an application under [section 15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) in respect of a replacement summons under subsection (1)(d) of this section.
 
 (4) The Registrar may, if the Registrar thinks fit, treat an application under [section 14B](#DLM3297211) as if it were an application for excusal under [section 15(1)](#DLM44805) and, if the Registrar does so, the application must be determined accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 14C: inserted, on 4 October 2010, by [section 11(1)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14C(3): amended, on 29 April 2013, by [section 8](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM4639100) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+
+</details>
+
+<a id="DLM5165307"></a>
+
+#### 14D Deferral of, or excusal from, jury service of person subject to home detention for less than 3 months
+
+(1) This section applies to a Registrar who becomes aware from information available to the Registrar that a person summoned to attend as a juror on an occasion is—
+
+- (a) an offender on whom a court has imposed a sentence of home detention for a period of less than 3 months; and
+- (b) summoned to serve in a week during which the person will be subject to the sentence of home detention.
+
+(2) The Registrar must, despite any provision of this Act to the contrary,—
+
+- (a) permit the person to defer the person's attendance to serve as a juror under [section 14B](#DLM3297211) to a date after the person has ceased to be subject to the sentence of home detention; or
+- (b) excuse that person from serving as a juror on that occasion under [section 15](#DLM44805).
+
+<details><summary>Amendment history</summary>
+
+- Section 14D: inserted, on 29 April 2013, by [section 9](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608417) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
 
 <a id="DLM44805"></a>
 
-#### 15 Registrar may excuse from jury service
+#### 15 Registrar's discretion and duty to excuse from jury service on particular occasion
 
 (1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending on that occasion.
 
@@ -499,14 +631,14 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 (1B) The Registrar may, if the Registrar thinks fit, treat an application under this section as if it were an application for deferral under [section 14B](#DLM3297211) and, if the Registrar does so, the application must be determined accordingly.
 
-(2) A person summoned to attend as a juror on any occasion shall, on application to the Registrar, be excused by the Registrar from attending on that occasion if that person—
+(2) The Registrar must excuse a person summoned to attend as a juror on an occasion from attending on that occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that the person—
 
 - (a) is a practising member of a religious sect or order that holds service as a juror to be incompatible with its tenets; or
-- (aa) is of or over the age of 65; or
+- (aa) is of or over the age of 65 years; or
 - (b) has served, or (having been summoned) has attended for service, as a juror at any time within the preceding period of 2 years; or
 - (c) has been excused from jury service for a period that has not yet expired.
 
-(3) In respect of any application under this section, the Registrar may require such evidence in support as the Registrar may reasonably think necessary to determine the application.
+(3) The Registrar may ask a person to provide evidence in support of an application under this section if the Registrar reasonably thinks that evidence of that kind is necessary in order to determine the application.
 
 (4) If the Registrar declines an application under this section, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
 
@@ -514,29 +646,65 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 <details><summary>Amendment history</summary>
 
+- Section 15 heading: amended, on 29 April 2013, by [section 10(1)(a)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 15 heading: amended, on 29 April 2013, by [section 10(1)(b)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(1): substituted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(1A): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(1B): inserted, on 4 October 2010, by [section 12(1)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(2): amended, on 29 April 2013, by [section 10(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(2)(aa): inserted, on 30 July 2000, by [section 9(2)](../2000/2-juries-amendment-act-2000.md#DLM53433) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 15(3): amended, on 4 October 2010, by [section 12(3)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(2)(aa): amended, on 29 April 2013, by [section 10(3)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 15(3): replaced, on 29 April 2013, by [section 10(4)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608419) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 15(4): amended, on 4 October 2010, by [section 12(4)](../2008/40-juries-amendment-act-2008.md#DLM1379229) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
+<a id="DLM5165316"></a>
+
+#### 15A Registrar's discretion and duty to excuse from jury service permanently
+
+(1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending in any court on any occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that, because of the person's disability or state of health, the person would not, if required to attend as a juror in any court on any occasion, be able to perform a juror's duties satisfactorily.
+
+(2) The Registrar must excuse a person summoned to attend as a juror on an occasion from attending in any court on any occasion if satisfied, on a written application for the purpose made by or on behalf of the person, that the person is of or over the age of 65 years.
+
+(3) The Registrar must cancel a person's permanent excusal under subsection (2) promptly after receiving a written application for the purpose made by or on behalf of the person.
+
+(4) The Registrar may ask a person to provide evidence in support of an application under this section if the Registrar reasonably thinks that evidence of that kind is necessary in order to determine the application.
+
+(5) If the Registrar declines an application under this section, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 29 April 2013, by [section 11](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608420) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
 
 <a id="DLM44808"></a>
 
-#### 16 Judge may excuse from jury service
+#### 16 Judge's discretion to excuse from jury service on particular occasion
 
-A Judge, on application made to him by or on behalf of any person summoned to attend as a juror on any occasion in the court in which the Judge sits, may excuse that person from attending on that occasion—
+(1) A Judge may in accordance with this section excuse a person summoned to attend as a juror on any occasion in the court in which the Judge sits from attending on that occasion.
 
-- (a) on any ground on which the Registrar could have excused that person under [section 15](#DLM44805), whether or not the Registrar had declined to excuse that person under that section or to permit that person to defer jury service under [section 14B](#DLM3297211):
-- (b) where the panel has been compiled in respect of 1 trial only, if the Judge is satisfied that the person is personally concerned in the facts of the case, or is closely connected with one of the parties or with one of the prospective witnesses:
-- (c) if the Judge is satisfied that the person objects to jury service on grounds of conscience, whether or not of a religious character.
+(2) The person may be excused only on an application for the purpose made by or on behalf of the person.
+
+(3) The Judge may excuse the person from attending on that occasion if—
+
+- (a) the panel that was used in summoning the person to attend as a juror has been compiled in respect of 1 trial only; and
+- (b) the Judge is satisfied that the person is personally concerned in the facts of the case, or is closely connected with one of the parties or with one of the prospective witnesses.
+
+(4) The Judge may excuse the person from attending on that occasion if satisfied of either of the following:
+
+- (a) a ground on which the Registrar could have excused that person under [section 15](#DLM44805); or
+- (b) that the person objects to jury service on grounds of conscience, whether or not of a religious character.
+
+(5) Subsection (4)(a) applies whether or not the Registrar has declined to do either or both of the following:
+
+- (a) permit the person to defer jury service under [section 14B](#DLM3297211):
+- (b) excuse the person from attending as a juror (whether on that occasion, or in any court on any occasion) under [section 15](#DLM44805) or [15A](#DLM5165316).
 
 <details><summary>Amendment history</summary>
 
-- Section 16(a): substituted, on 17 December 1985, by section 2 of the Juries Amendment Act 1985 (1985 No 181).
-- Section 16(a): amended, on 4 October 2010, by [section 11(4)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 16: replaced, on 29 April 2013, by [section 11](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608420) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
 
@@ -1121,13 +1289,15 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
 - (b) in relation to jury panels, prescribing—
   - (i) the method, methods, or the specifications of the method, by which panels must be compiled from jury lists:
   - (ii) the powers and duties of registrars and other persons:
+  - (iii) what jury list information about each person named on a jury list and on a panel must be included on the panel:
 - (c) in relation to the summoning of jurors, prescribing—
   - (i) the form or forms to be used to summons jurors:
   - (ii) the method or methods of service of summonses:
   - (iii) the minimum period of notice that must be given in a summons:
-- (d) prescribing the method or methods by which either or both of the following applications can be made:
+- (d) prescribing the method or methods by which any or all of the following applications can be made:
   - (i) an application under [section 14B](#DLM3297211) for deferral of jury service:
-  - (ii) an application under [section 15](#DLM44805) or [16](#DLM44808) to be excused from jury service:
+  - (ii) an application under [section 15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) to be excused from jury service:
+  - (iii) an application under [section 15A(3)](#DLM5165316) for cancellation of an excusal under section 15A(2):
 - (da) prescribing the method or methods of service for a written notice under [section 14C(1)(d)](#DLM3297212):
 - (e) requiring a record to be kept of all jurors who are summoned to attend the court; and prescribing the form and manner in which that record is to be compiled:
 - (f) prescribing the method, methods, or the specifications of the method, for selecting a jury:
@@ -1155,8 +1325,12 @@ Where a jury is directed to be summoned under [Part 2](https://github.com/joshmc
 - Section 35(1)(a): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(a)(iii): amended, on 1 July 2012, by [section 57(7)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 35(1)(b): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(b)(iii): inserted, on 29 April 2013, by [section 19](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608447) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(c): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(d): substituted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 35(1)(d): amended, on 29 April 2013, by [section 12(1)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608423) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 35(1)(d)(ii): amended, on 29 April 2013, by [section 12(2)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608423) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 35(1)(d)(iii): inserted, on 29 April 2013, by [section 12(3)](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608423) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(da): inserted, on 4 October 2010, by [section 11(5)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 35(1)(e): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(f): substituted, on 30 July 2000, by [section 15(1)](../2000/2-juries-amendment-act-2000.md#DLM53441) of the Juries Amendment Act 2000 (2000 No 2).
@@ -1177,6 +1351,43 @@ For the purposes of the first compilation of jury lists after 1 January 1982,—
 
 - (a) [section 9(1)](#DLM44689) shall apply as if for the words “1 November in every year” there were substituted the words “1 March 1982”:
 - (b) [section 10(1)](#DLM44693) shall apply as if for the words “1 December” there were substituted the words “1 May”.
+
+<a id="DLM5165322"></a>
+
+#### 36A Purpose and application of 2012 amendments on jury service
+
+(1) The purpose of [Part 1](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608412) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 is to amend this Act so that it—
+
+- (a) disqualifies from jury service a person who, at any time within the preceding 5 years, has been sentenced to home detention for a period that is, or is more than, 3 months; and
+- (b) requires a person on whom a court has imposed a sentence of home detention for a period of less than 3 months and who is summoned to serve as a juror on an occasion in a week during which he or she will be subject to the sentence to be permitted to defer that person's attendance to serve as a juror to a date after the person has ceased to be subject to the sentence, or to be excused from serving as a juror on that occasion; and
+- (c) ensures that the Registrar has a discretion or duty to excuse a person summoned to attend as a juror on any occasion from attending not only on that occasion, but also in any court on any occasion, and also that a person who the Registrar has excused from jury service permanently is no longer, unless that permanent excusal is cancelled, qualified and liable to serve as a juror.
+
+(2) The amendments made to this Act by a provision of that Part apply only to a person's attendance to serve as a juror on an occasion after that provision's commencement, but apply to any such attendance even if that person was summoned to attend, sentenced to home detention, or both, before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 29 April 2013, by [section 13](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608424) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+
+</details>
+
+<a id="DLM5165368"></a>
+
+#### 36B Purpose and application of 2012 amendments on protection of particulars of jury list information
+
+(1) The purpose of [Part 2](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608426) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 is to amend this Act so that it—
+
+- (a) helps to maintain jurors' privacy, safety, and security by protecting particulars of jury list information; but also
+- (b) ensures that parties to proceedings have available to them processes, and enough information, to enable them to exercise effectually their rights under this Act to challenge persons selected as jurors.
+
+(2) This Act applies to panels compiled before the commencement of that Part as if that Part had not been enacted.
+
+(3) “Defendant” in [section 14AB(5)](#DLM5165352) (as inserted by that Part) must, until the commencement of [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) and the [Schedule](../2011/90-juries-amendment-act-2011.md#DLM4058511) of the Juries Amendment Act 2011, be read as “accused”.
+
+<details><summary>Amendment history</summary>
+
+- Section 36B: inserted, on 29 April 2013, by [section 20](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608448) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+
+</details>
 
 <a id="DLM44849"></a>
 
@@ -1339,7 +1550,7 @@ This Act is the [Juries Amendment Act 2008](../2008/40-juries-amendment-act-2008
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 29 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1379,6 +1590,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608400) (2012 No 75)
 
 [Juries Amendment Act 2011](../2011/90-juries-amendment-act-2011.md#DLM4058503) (2011 No 90)
 
