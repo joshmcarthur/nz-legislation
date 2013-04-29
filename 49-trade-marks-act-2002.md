@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 29 April 2013
 
 **Assent:** 4 December 2002
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM164243"></a>
 
@@ -1351,20 +1351,37 @@ After the actual date of registration of a trade mark, the Commissioner may,—
 
 (1) A trade mark is assignable and transmittable in respect of all or some of the goods or services for which it is registered.
 
-(2) A person to whom title to the trade mark is assigned or transmitted must apply to the Commissioner—
+(2) If title to a trade mark is assigned or transmitted after the date the trade mark is registered, either of the following persons may apply to the Commissioner to register the new owner’s title:
 
-- (a) for registration of the person's title if assignment or transmission is after the actual date of registration; or
-- (b) to change the name of the applicant on the application if assignment or transmission is before the actual date of registration.
+- (a) the person registered as the owner of the trade mark:
+- (b) the person to whom the trade mark has been assigned or transmitted.
 
-(3) In the case of assignments or transmissions after the actual date of registration, the Commissioner, on proof of the person's title,—
+(3) On proof of the new owner’s title, the Commissioner—
 
-- (a) must register the person as the owner of the trade mark in relation to the goods or services in respect of which the assignment or transmission has effect; and
+- (a) must register the new owner as the owner of the trade mark in relation to the goods or services in respect of which the assignment or transmission has effect; and
 - (b) may issue a replacement certificate of registration in the name of the new owner; and
-- (c) must cause any assignment, transmission, or other document produced in evidence of title, or a copy of those documents, to be filed for public record.
+- (c) must cause any assignment, transmission, or other document produced in evidence of title, or a copy of any of those documents, to be filed for public record.
 
-(4) In the case of applications, the Commissioner must, on proof of the person's title, change the name of the applicant on the application and cause any assignment, transmission, or other document produced in evidence of title, or a copy of those documents, to be filed for public record.
+(4) If title to a trade mark is assigned or transmitted before the actual date of registration, either of the following persons may apply to the Commissioner to change the name of the applicant on the application:
+
+- (a) the applicant for registration of the trade mark:
+- (b) the person to whom the trade mark has been assigned or transmitted.
+
+(5) On proof of the new owner’s title, the Commissioner must—
+
+- (a) change the name of the applicant on the application; and
+- (b) cause any assignment, transmission, or other document produced in evidence of title, or a copy of any of those documents, to be filed for public record.
 
 1953 No 66 s 34(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 82(2): replaced, on 29 April 2013, by [section 11](../2011/71-trade-marks-amendment-act-2011.md#DLM2290045) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 82(3): replaced, on 29 April 2013, by [section 11](../2011/71-trade-marks-amendment-act-2011.md#DLM2290045) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 82(4): replaced, on 29 April 2013, by [section 11](../2011/71-trade-marks-amendment-act-2011.md#DLM2290045) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 82(5): inserted, on 29 April 2013, by [section 11](../2011/71-trade-marks-amendment-act-2011.md#DLM2290045) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
 
 ### Licensees
 
@@ -4477,7 +4494,7 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 ### 1 General
 
-This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 29 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
