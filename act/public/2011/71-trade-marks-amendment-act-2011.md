@@ -9,9 +9,9 @@ assent: "2011-09-15"
 
 # Trade Marks Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/71-trade-marks-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/71-trade-marks-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/71-trade-marks-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/71/en/2011-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/71-trade-marks-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/71-trade-marks-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/71-trade-marks-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/71/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 2011
+**Version as at:** 29 April 2013
 
 **Assent:** 15 September 2011
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -42,6 +42,7 @@ This Act is the Trade Marks Amendment Act 2011.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 18 and 23 brought into force, on 7 October 2011, by the [Trade Marks Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/341-trade-marks-amendment-act-2011-commencement-order-2011.md#DLM4045700) (SR 2011/341).
+- Section 2(2): section 11 brought into force, on 29 April 2013, by the [Trade Marks Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/48-trade-marks-amendment-act-2011-commencement-order-2013.md#DLM5075705) (SR 2013/48).
 
 </details>
 
@@ -1269,7 +1270,7 @@ The following section is inserted after [section 199](../2002/49-trade-marks-act
 
 ### 1 General
 
-This is a reprint of the Trade Marks Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 7 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trade Marks Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 29 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1309,5 +1310,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/48-trade-marks-amendment-act-2011-commencement-order-2013.md#DLM5075705) (SR 2013/48)
 
 [Trade Marks Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/341-trade-marks-amendment-act-2011-commencement-order-2011.md#DLM4045700) (SR 2011/341)
