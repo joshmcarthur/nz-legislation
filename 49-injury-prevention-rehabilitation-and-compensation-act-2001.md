@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2013
+**Version as at:** 1 May 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -23,7 +23,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -10241,11 +10241,11 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 (3) The minimum weekly earnings are—
 
 - (a) for a person under 18 years of age, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly wage under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for a person aged 18 years or older to whom [section 4(1)(c)](../1983/115-minimum-wage-act-1983.md#DLM74414) of that Act does not apply; or
+  - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
   - (ii) 125% of the rate for a single person under the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 - (b) for a person 18 years of age or over, the amount as at 1 July each year which is the greater of—
-  - (i) the minimum weekly wage under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for a person aged 18 years or older to whom section 4(1)(c) of that Act does not apply; or
+  - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
   - (ii) 125% of the rate for a single person over the age of 18 years of invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 
@@ -10270,9 +10270,9 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 42(1)(c): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 42(2): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 42(3): substituted, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 42(3)(a)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 42(3)(a)(i): replaced, on 1 May 2013, by [section 6(2)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
 - Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
-- Schedule 1 clause 42(3)(b)(i): substituted, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 42(3)(b)(i): replaced, on 1 May 2013, by [section 6(3)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
 - Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(5): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(6): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -12716,7 +12716,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12758,6 +12758,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018)
+
+Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8): [section 6](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
