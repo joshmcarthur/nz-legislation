@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2013-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 May 2013
 
 **Assent:** 16 December 1983
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend the law relating to minimum wages
 
@@ -71,42 +71,102 @@ This Act shall bind the Crown.
 
 <a id="DLM74414"></a>
 
-#### 4 Prescription of minimum wages
+#### 4 Prescribed minimum adult rate of wages
 
-(1) The Governor-General may, by Order in Council, prescribe the minimum rate of wages payable to—
+(1) The Governor-General may, by Order in Council, prescribe a minimum adult rate of wages payable to workers—
 
-- (a) workers—
-  - (i) who are 16 years of age or older; and
-  - (ii) to whom neither paragraph (b) nor (c) applies:
-- (b) workers who are new entrants, being workers who are 16 or 17 years of age except workers—
-  - (i) who have completed 3 months or 200 hours of employment, whichever is the shorter; or
-  - (ii) who are supervising or training other workers; or
-  - (iii) to whom paragraph (c) applies:
-- (c) 1 or more classes of workers—
-  - (i) defined in the order; and
-  - (ii) who are employed under contracts of service under which they are required to undergo training, instruction, or examination for the purpose of becoming qualified for the occupation to which their contract of service relates.
+- (a) who are aged 16 years or older; and
+- (b) to whom any other minimum rate of wages prescribed under [section 4A](#DLM5174301) or [4B](#DLM5174309) does not apply.
 
-(2) A minimum rate of wages prescribed under subsection (1) may be prescribed as—
-
-- (a) a monetary amount; or
-- (b) a percentage of any other minimum rate prescribed under subsection (1).
-
-(3) However, a minimum rate prescribed for the purposes of subsection (1)(b) must not be less than 80% of any rate prescribed for the purposes of subsection (1)(a).
-
-(4) In subsection (1)(b)(i), **employment**—
-
-- (a) includes employment undertaken with more than 1 employer; and
-- (b) includes any employment undertaken before the commencement of the [Minimum Wage (New Entrants) Amendment Act 2007](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967906); but
-- (c) does not include any employment undertaken before a new entrant turns 16 years of age.
-
-1945 No 44 s 2(2); 1952 No 18 s 2(1)
+(2) A rate prescribed under subsection (1) must be prescribed as a monetary amount.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): substituted, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
-- Section 4(2): substituted, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
-- Section 4(3): added, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
-- Section 4(4): added, on 1 April 2008, by [section 5](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967914) of the Minimum Wage (New Entrants) Amendment Act 2007 (2007 No 37).
+- Section 4: replaced, on 1 May 2013, by [section 4](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+
+</details>
+
+<a id="DLM5174301"></a>
+
+#### 4A Prescribed minimum starting-out rates of wages
+
+(1) The Governor-General may, by Order in Council, prescribe 1 or more minimum starting-out rates of wages payable to 1 or more classes of workers who—
+
+- (a) are aged 16, 17, 18, or 19 years; and
+- (b) are not involved in supervising or training other workers; and
+- (c) are defined in the order by reference to the age (or range of ages) of the workers and 1 or more of the following factors:
+  - (i) the length of time, being a period of not less than 6 months, that the workers have been continuously paid 1 or more specified social security benefits (the **continuous social assistance period**):
+  - (ii) the length of time, being a period of not more than 6 months, that the workers have been in continuous employment with—
+    - (A) any employer (excluding, if the order defines the class of workers by reference to the factor specified in subparagraph (i), any employment undertaken by the worker before the continuous social assistance period):
+    - (B) the worker's current employer:
+  - (iii) that the workers are employed under contracts of service that require the workers to undergo training, instruction, or examination (as specified in the order) for the purpose of becoming qualified for the occupation to which their contracts of service relate.
+
+(2) A rate prescribed under subsection (1) must not be less than 80% of the minimum adult rate prescribed under [section 4](#DLM74414) and may be prescribed as—
+
+- (a) a monetary amount; or
+- (b) a percentage of the minimum adult rate.
+
+(3) If a minimum starting-out rate is prescribed under subsection (1) by reference to a factor specified in subsection (1)(c)(i) or (ii) (or both), an employer of a worker to whom that rate applies—
+
+- (a) may pay the worker in accordance with that rate only until the earlier of—
+  - (i) the date on which the worker has completed 6 months' continuous employment (or any shorter period of continuous employment specified in the order) with any employer or the worker's current employer (as the case requires):
+  - (ii) the day before the date on which the worker ceases to satisfy one or both of the criteria in subsection (1)(a) and (b); and
+- (b) then must pay the worker no less than the minimum adult rate prescribed under [section 4](#DLM74414).
+
+(4) To avoid doubt, if more than 1 minimum starting-out rate prescribed under subsection (1) applies to a worker, only the higher or the highest rate applies.
+
+(5) For the purposes of subsection (1)(c)(i), a worker is to be treated as having been continuously paid a specified social security benefit—
+
+- (a) whether or not the benefit has been reduced due to any sanction imposed under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or for any other reason:
+- (b) during any period when the benefit was suspended under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for any reason.
+
+(6) In this section,—
+
+**continuous employment**, in relation to a worker,—
+
+- (a) means a continuous period of employment starting on the worker's first day of work; and
+- (b) includes any employment undertaken by the worker before—
+  - (i) the worker turns 16:
+  - (ii) the commencement of the [Minimum Wage (Starting-out Wage) Amendment Act 2013](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752301)
+
+**continuously paid 1 or more specified social security benefits**, in relation to a worker to whom an Order in Council made under subsection (1)(c)(i) applies, includes any time spent by the worker on 1 or more specified social security benefits before the worker reached the age defined in the order
+
+**specified social security benefit** means any of the following benefits paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+
+- (a) domestic purposes benefit:
+- (b) emergency benefit:
+- (c) independent youth benefit:
+- (d) invalid's benefit:
+- (e) sickness benefit:
+- (f) unemployment benefit:
+- (g) widow's benefit:
+- (h) young parent payment:
+- (i) youth payment.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 May 2013, by [section 4](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+
+</details>
+
+<a id="DLM5174309"></a>
+
+#### 4B Prescribed minimum training rate of wages
+
+(1) The Governor-General may, by Order in Council, prescribe a minimum training rate payable to 1 or more classes of workers who—
+
+- (a) are aged 20 years or older; and
+- (b) are not involved in supervising or training other workers; and
+- (c) are employed under contracts of service under which they are required to undergo training, instruction, or examination (as specified in the order) for the purpose of becoming qualified for the occupation to which their contract of service relates.
+
+(2) A rate prescribed under subsection (1) must not be less than 80% of the minimum adult rate prescribed under [section 4](#DLM74414) and may be prescribed as—
+
+- (a) a monetary amount; or
+- (b) a percentage of the minimum adult rate.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 1 May 2013, by [section 4](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
 
 </details>
 
@@ -114,13 +174,14 @@ This Act shall bind the Crown.
 
 #### 5 Annual review of minimum wages
 
-(1) The Minister of Labour shall, in each year ending on 31 December, review any minimum rate prescribed pursuant to [section 4](#DLM74414).
+(1) The Minister of Labour shall, in each year ending on 31 December, review any minimum rate prescribed pursuant to [section 4](#DLM74414), [4A](#DLM5174301), or [4B](#DLM5174309).
 
 (2) Following a review under subsection (1), the Minister may, whether in that year or subsequently, make recommendations to the Governor-General regarding the adjustments that should be made to that minimum rate.
 
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 1 August 1987, by section 3 of the Minimum Wage Amendment Act 1987 (1987 No 83).
+- Section 5(1): amended, on 1 May 2013, by [section 5](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752323) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
 
 </details>
 
@@ -392,11 +453,47 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 An under-rate worker's permit granted under the principal Act and in force immediately before the commencement of this Act continues in force and is to be treated as if it had been issued under section 8 of the principal Act as inserted by this Act.
 
+**Minimum Wage (Starting-out Wage) Amendment Act 2013**
+
+2013-03-25
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Minimum Wage (Starting-out Wage) Amendment Act 2013](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752301).
+
+#### 2 Commencement
+
+This Act comes into force on 1 May 2013.
+
+#### 3 Principal Act
+
+This Act amends the Minimum Wage Act 1983 (the **principal Act**).
+
+## Part 2 Miscellaneous provisions
+
+#### 7 Transitional and savings provision relating to minimum new entrant rate
+
+(1) This section applies to a worker who, immediately before the commencement of this Act, was entitled to be paid wages by his or her employer in accordance with the minimum new entrant rate prescribed in clause 5 of the Minimum Wage Order 2013.
+
+(2) On and after the commencement of this Act,—
+
+- (a) the worker is entitled to be paid the higher of—
+  - (i) the minimum new entrant rate as if this Act had not been passed:
+  - (ii) the highest minimum starting-out rate prescribed under section 4A of the principal Act (as inserted by this Act) for workers aged 16 or 17 years; and
+- (b) after completing 3 months or 200 hours of employment (whichever is completed first), the worker is entitled to be paid at the minimum adult rate prescribed under section 4 of the principal Act (as replaced by this Act).
+
+(3) In subsection (2), **employment** includes employment undertaken by the worker—
+
+- (a) before or after the commencement of this Act:
+- (b) with more than 1 employer.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Minimum Wage Act 1983. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Minimum Wage Act 1983. The reprint incorporates all the amendments to the Act as at 1 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -408,7 +505,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -436,6 +533,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Minimum Wage (Starting-out Wage) Amendment Act 2013](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752301) (2013 No 8)
 
 [Minimum Wage (New Entrants) Amendment Act 2007](../2007/37-minimum-wage-new-entrants-amendment-act-2007.md#DLM967906) (2007 No 37)
 
