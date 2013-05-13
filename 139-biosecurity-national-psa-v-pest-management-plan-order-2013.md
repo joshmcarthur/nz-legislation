@@ -10,7 +10,7 @@ gazetted: "2013-05-16"
 
 # Biosecurity (National Psa-V Pest Management Plan) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/139/en/2013-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/139/en/2013-05-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +20,7 @@ At Wellington this 13th day of May 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 66](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315701) of the Biosecurity Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries given after being satisfied of the matters in [section 65](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315399) of that Act, makes the following order.
+Pursuant to [section 66](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315701) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries given after being satisfied of the matters in [section 65](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315399) of that Act, makes the following order.
 
 **Order**
 
@@ -70,9 +70,9 @@ This order comes into force on 17 May 2013.
 
 **Psa-V** means the virulent form of *Pseudomonas syringae* pv *actinidiae*
 
-**Psa-V orchard management plan** means an orchard management plan required under [clause 13](#DLM5179548)
+**Psa-V orchard management plan** means an orchard management plan required under [clause 14](#DLM5179549)
 
-**Psa-V risk management plan** means a risk management plan required under [clause 14](#DLM5179549)
+**Psa-V risk management plan** means a risk management plan required under [clause 15](#DLM5179550)
 
 **recovery region** means a geographic area that is—
 
@@ -467,4 +467,4 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 16 May 2013.
 
-This order is administered by the Ministry of Primary Industries.
+This order is administered by the Ministry for Primary Industries.
