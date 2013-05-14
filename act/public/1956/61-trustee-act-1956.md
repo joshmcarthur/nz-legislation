@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2013-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 14 May 2013
 
 **Assent:** 25 October 1956
 
@@ -1612,13 +1612,30 @@ then, subject to the provisions of subsection (3), the trustee desirous of being
 
 (3) The court may, upon any such application, make an order appointing some proper person as trustee in place of the trustee so desirous of being discharged from his trust, and direct any accounts and inquiries to be made, and make an order discharging the trustee from the trust and from all liability in respect thereof, and may make such order as to costs or otherwise as it thinks fit, and may exercise any of the powers contained in [Part 5](#DLM305525); and the person who upon the making of the order becomes trustee shall have the same rights and powers as he would have had if appointed by judgment in an action duly instituted.
 
-(4) If on any such application the court thinks proper to appoint Public Trust to be trustee instead of the retiring trustee, it shall be the duty of Public Trust to undertake the trust.
+(4) If the court, on an application under subsection (2) by a trustee other than a securities trustee, appoints Public Trust as the replacement trustee, Public Trust must accept the appointment.
+
+(5) On an application under subsection (2) by a securities trustee for the appointment of Public Trust as the replacement trustee, the court may appoint Public Trust, and Public Trust must accept the appointment, only if—
+
+- (a) the retiring trustee has failed to obtain a replacement trustee after making reasonable endeavours to do so; and
+- (b) it is impracticable or difficult to obtain a replacement trustee without an order under this section; and
+- (c) the retiring trustee indemnifies Public Trust for its reasonable fees and expenses incurred in undertaking the appointment; and
+- (d) the retiring trustee has provided security to the satisfaction of the court for its indemnity under paragraph (c).
+
+(6) For the purposes of subsection (5)(a), and without limiting the meaning of reasonable endeavours, a retiring trustee has not made reasonable endeavours to obtain a replacement trustee if it has not both—
+
+- (a) undertaken to indemnify the proposed replacement trustee for its reasonable fees and expenses in undertaking the appointment; and
+- (b) offered adequate security for its indemnity.
+
+(7) In subsections (4) and (5), **securities trustee** means a person appointed as a trustee in respect of a security (and, for this purpose, **security** and **trustee** have the same meanings as in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the Securities Trustees and Statutory Supervisors Act 2011).
 
 1908 No 200 s 102
 
 <details><summary>Amendment history</summary>
 
-- Section 46(4): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 46(4): replaced, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
+- Section 46(5): inserted, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
+- Section 46(6): inserted, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
+- Section 46(7): inserted, on 14 May 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) of the Trustee (Public Trust) Amendment Act 2013 (2013 No 21).
 
 </details>
 
@@ -2980,15 +2997,11 @@ Signed at: \[*place, date*\]
 
 see section 1(1)
 
-<a id="DLM4640336"></a>
-
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Trustee Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md), and shall be read together with and deemed part of the Trustee Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 October 1988.
-
-<a id="DLM4640339"></a>
 
 #### 15 Certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended
 
@@ -3012,21 +3025,15 @@ shall be read and construed as if the power or requirement referred to paragraph
 
 see section 2
 
-<a id="DLM4640307"></a>
-
 #### 1 Title
 
 (1) This Act is the [Trustee Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/23-trustee-amendment-act-2005.md).
 
 (2) In this Act, the Trustee Act 1956 is called “the principal Act”.
 
-<a id="DLM4640308"></a>
-
 #### 2 Commencement
 
 This Act comes into force on 26 April 2005.
-
-<a id="DLM4640309"></a>
 
 #### 3 Application
 
@@ -3034,11 +3041,33 @@ This Act comes into force on 26 April 2005.
 
 (2) The amendments made to section 42(1)(b) of the principal Act by section 5 apply in respect of any trust coming into operation under section 42 of the principal Act, even if the trust came into operation before the commencement of this Act.
 
+**Trustee (Public Trust) Amendment Act 2013**
+
+2013-05-13
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Trustee (Public Trust) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act
+
+This Act amends the Trustee Act 1956 (the **principal Act**).
+
+#### 5 Transitional provision
+
+Nothing in the amendment made under section 4 affects any proceeding commenced before section 4 comes into force, and any such proceeding must be decided as if the amendment had not been made.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Trustee Act 1956. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Act 1956. The reprint incorporates all the amendments to the Act as at 14 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3050,7 +3079,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3078,6 +3107,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trustee (Public Trust) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/21-trustee-public-trust-amendment-act-2013.md) (2013 No 21)
 
 Trustee (Prescribed Rate of Interest) Order 2011 (SR 2011/178): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/178-trustee-prescribed-rate-of-interest-order-2011.md)
 
