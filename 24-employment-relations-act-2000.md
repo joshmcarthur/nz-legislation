@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2013-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 14 May 2013
 
 **Assent:** 19 August 2000
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Department of Labour.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 <a id="DLM58320"></a>
 
@@ -3815,7 +3815,7 @@ The object of this Part is—
   - (iii) in breaking their employment agreements; or
   - (iv) in refusing or failing to accept engagement for work in which they are usually employed; or
   - (v) in reducing their normal output or their normal rate of work; and
-- (b) is due to a combination, agreement, common understanding, or concerted action, whether express or implied, made or entered into by the employees.
+- (b) is due to a combination, agreement, common understanding, or concerted action, whether express or, as the case requires, implied, made or entered into by the employees.
 
 (2) In this Act, **strike** does not include an employees' meeting authorised—
 
@@ -3826,6 +3826,12 @@ The object of this Part is—
 (3) In this Act, **to strike** means to become a party to a strike.
 
 1991 No 22 s 61
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1)(b): amended, on 14 May 2013, by [section 6](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257201) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+
+</details>
 
 <a id="DLM59970"></a>
 
@@ -3847,6 +3853,58 @@ The object of this Part is—
 1991 No 22 s 62
 
 ### Lawfulness of strikes and lockouts
+
+<a id="DLM5198900"></a>
+
+#### 82A Requirement for union to hold secret ballot before strike
+
+(1) This section applies to—
+
+- (a) a union that—
+  - (i) is bound by a current collective agreement; or
+  - (ii) will be bound by a proposed collective agreement; and
+- (b) members of that union who are employees who are or have been in the employment of the same employer or of different employers and who—
+  - (i) are or were bound (as the case may be) by the current collective agreement referred to in paragraph (a)(i); or
+  - (ii) will be bound (as the case may be) by the proposed collective agreement referred to in paragraph (a)(ii).
+
+(2) Before a strike may proceed under this Part,—
+
+- (a) the union must hold, in accordance with its rules, a secret ballot of its members who are employed by the same or different employers (as the case may be) and who would become a party to the strike; and
+- (b) the result of the secret ballot must be in favour of the strike.
+
+(3) For the purposes of subsection (2)(b), the result of a secret ballot is determined by a simple majority of the members of the union who are entitled to vote and who do vote.
+
+(4) As soon as is reasonably practicable after the conclusion of the secret ballot under subsection (2), the union must notify the result of the ballot to the members of the union who were entitled to vote.
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 14 May 2013, by [section 7](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257202) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+
+</details>
+
+<a id="DLM5198901"></a>
+
+#### 82B Terms of question for secret ballot
+
+The question to be voted on in a secret ballot for the purposes of [section 82A](#DLM5198900) is whether the member of the union is in favour of the strike.
+
+<details><summary>Amendment history</summary>
+
+- Section 82B: inserted, on 14 May 2013, by [section 7](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257202) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+
+</details>
+
+<a id="DLM5198902"></a>
+
+#### 82C When requirement for secret ballot does not apply
+
+[Sections 82A](#DLM5198900) and [82B](#DLM5198901) do not apply if the proposed strike is lawful under [section 84](#DLM59975) (which relates to lawful strikes on the grounds of safety or health).
+
+<details><summary>Amendment history</summary>
+
+- Section 82C: inserted, on 14 May 2013, by [section 7](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257202) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
+
+</details>
 
 <a id="DLM59974"></a>
 
@@ -3892,6 +3950,7 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 
 (1) Participation in a strike or lockout is unlawful if the strike or lockout—
 
+- (aa) in the case of a strike, takes place in contravention of [section 82A](#DLM5198900); or
 - (a) occurs while a collective agreement binding the employees participating in the strike or affected by the lockout is in force, unless subsection (2) applies; or
 - (b) occurs during bargaining for a proposed collective agreement that will bind the employees participating in the strike or affected by the lockout, unless—
   - (i) at least 40 days have passed since the bargaining was initiated; and
@@ -3915,6 +3974,7 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 
 <details><summary>Amendment history</summary>
 
+- Section 86(1)(aa): inserted, on 14 May 2013, by [section 8](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257206) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
 - Section 86(1)(da): inserted, on 1 December 2004, by [section 35](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316423) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -9401,8 +9461,6 @@ see section 2
 
 (2) In this Act, the Employment Relations Act 2000 is called “the principal Act”.
 
-<a id="DLM2098516"></a>
-
 ## Part 1 Preliminary provisions
 
 #### 2 Commencement
@@ -9703,7 +9761,7 @@ The purpose of this Act is to require unions to hold a secret ballot vote of the
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 14 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
