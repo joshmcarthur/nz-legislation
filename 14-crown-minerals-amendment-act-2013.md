@@ -9,11 +9,19 @@ assent: "2013-04-19"
 
 # Crown Minerals Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/14/en/2013-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/14/en/2013-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 May 2013
 
 **Assent:** 19 April 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -107,7 +115,7 @@ Repeal the cross-heading above section 2.
 >
 > **continental shelf** has the same meaning as in section 2(1) of the Continental Shelf Act 1964
 >
-> **existing privilege** means any of the following that were in force at the close of 30 September 1991:
+> **existing privilege** means any of the following:
 >
 > - (a) any mining privilege granted under Part 4 of the Mining Act 1971:
 > - (b) any mining privilege or licence referred to in section 136(b) and (c) of the Mining Act 1971:
@@ -161,7 +169,7 @@ Repeal the cross-heading above section 2.
 >
 > **Tier 2 permit** has the meaning given by section 2B(2)
 >
-> **underground gas storage facility** means a natural reservoir into which petroleum, mined from land outside the area of the permit in which the reservoir is situated, is injected in a gaseous state for subsequent extraction
+> **underground gas storage facility** means a natural reservoir into which petroleum is injected in a gaseous state for subsequent extraction
 >
 > **work programme** means a programme of work to be undertaken by a permit holder in relation to the holder's permit
 
@@ -259,6 +267,13 @@ Repeal the cross-heading above section 2.
 
 (16) Repeal [section 2(2) and (3)](../1991/70-crown-minerals-act-1991.md#DLM242543).
 
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 21 May 2013, by [section 7(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200124) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 9(1): amended, on 21 May 2013, by [section 7(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200124) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
+
 <a id="DLM4756182"></a>
 
 #### 10 New sections 2A to 2D inserted
@@ -332,10 +347,16 @@ Replace [section 5](../1991/70-crown-minerals-act-1991.md#DLM246098) with:
 > - (b) to grant permits, grant changes to permits, and revoke permits:
 > - (c) to prepare minerals programmes:
 > - (d) to co-operate with regulatory agencies that perform functions in relation to Crown owned minerals (including under section 90E):
-> - (e) to collect and disclose information in connection with mineral reserves and mineral production in order to—
+> - (e) to collect and disclose information in connection with mineral resources and mineral production in order to—
 >   - (i) promote informed investment decisions about mineral exploration and production; and
 >   - (ii) improve the working of related markets:
 > - (f) any other functions conferred on him or her by or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 21 May 2013, by [section 8](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200129) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756189"></a>
 
@@ -548,6 +569,27 @@ Replace section 23 with:
 >
 > Any person or persons may apply to the chief executive for a permit in respect of a mineral in land, whether or not there is a minerals programme for the mineral.
 
+<a id="DLM5218700"></a>
+
+#### 20A Section 24 amended (Allocation by public tender)
+
+(1) After [section 24(2)(c)](../1991/70-crown-minerals-act-1991.md#DLM246327), insert:
+
+> - (ca) that each tender must include an application that complies with section 29A(1) and be accompanied by sufficient information in relation to the permit offered for the Minister to satisfy himself or herself of the matters set out in section 29A(2) or the matters required under section 29B, as the case may be; and
+> - (cb) that, if the tender is to be considered in accordance with section 29B, the tender must include a statement to that effect; and
+
+.
+
+(2) After [section 24(4)](../1991/70-crown-minerals-act-1991.md#DLM246327), insert:
+
+> (4A) To avoid doubt, tenders must be assessed by the Minister in accordance with this section and the criteria in section 29A or in section 29B, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 21 May 2013, by [section 4](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200114) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
+
 <a id="DLM4756207"></a>
 
 #### 21 Section 25 replaced (Grant of permit)
@@ -630,7 +672,7 @@ After [section 28](../1991/70-crown-minerals-act-1991.md#DLM246335), insert:
 
 <a id="DLM4756212"></a>
 
-#### 24 New section 29A and cross-heading inserted
+#### 24 New sections 29A and 29B and cross-heading inserted
 
 After [section 29](../1991/70-crown-minerals-act-1991.md#DLM246336), insert:
 
@@ -669,6 +711,44 @@ After [section 29](../1991/70-crown-minerals-act-1991.md#DLM246336), insert:
 >
 > - (a) whether the permit holder or permit operator is required to obtain any permit, consent, or other permission under any health and safety or environmental legislation:
 > - (b) the granting to the permit holder or permit operator of any permit, consent, or other permission necessary under any health and safety or environmental legislation by any government agency, consent authority, or Minister responsible for the administration of that legislation.
+>
+> (5) This section is subject to section 29B.
+>
+> #### 29B Process for considering application under public tender for conditional exploration permit
+>
+> (1) This section applies if—
+>
+> - (a) a Tier 1 permit for exploration is offered for allocation by public tender under section 24(1); and
+> - (b) a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
+> - (c) the proposed work programme provided with the tender contains an exploration drilling committal date.
+>
+> (2) If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in section 29A(2)(b) and (d) only in relation to work that will be undertaken before the exploration drilling committal date.
+>
+> (3) If a permit is granted in accordance with this section,—
+>
+> - (a) work cannot be undertaken after the exploration drilling committal date unless, before that date,—
+>   - (i) the Minister has, upon application by the permit holder, satisfied himself or herself of the matters set out in section 29A(2)(b) and (d) in relation to that work; and
+>   - (ii) the permit holder has committed, in accordance with the permit, to drilling for exploration purposes; and
+> - (b) the requirements of paragraph (a) are a condition of the permit.
+>
+> (4) For the purposes of subsection (3),—
+>
+> - (a) section 29A(3) and (4) apply for the purposes of the Minister satisfying himself or herself; and
+> - (b) section 29A(2) to (4) must be read with all necessary modifications.
+>
+> (5) In this section,—
+>
+> **exploration drilling committal date** means the point in a work programme at which a permit holder must commit to drilling for exploration purposes or surrender the permit
+>
+> **work** means work to be undertaken under a work programme for a permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 21 May 2013, by [section 5(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200116) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 24: amended, on 21 May 2013, by [section 5(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200116) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 24: amended, on 21 May 2013, by [section 5(3)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200116) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756217"></a>
 
@@ -745,6 +825,8 @@ Replace [section 33](../1991/70-crown-minerals-act-1991.md#DLM246344) with:
 > - (a) an annual period to which annual reports must apply, which may vary for different classes or kinds of Tier 2 permit:
 > - (b) a time by which annual reports must be provided, which may vary for different classes or kinds of Tier 2 permit.
 >
+> (4) The first report to be provided under subsection (1) must relate to the period of 12 months ending with 31 December 2014.
+>
 > #### 33D Annual review meeting for holders of Tier 1 permits
 >
 > (1) The chief executive may require the holder of a Tier 1 permit to attend, once in each permit year, a review meeting for the purposes of—
@@ -760,6 +842,12 @@ Replace [section 33](../1991/70-crown-minerals-act-1991.md#DLM246344) with:
 > - (b) attended by at least 1 representative of the permit operator who has sufficient seniority, expertise, and knowledge to enable full discussion of the work programme and conditions of the permit.
 >
 > (4) Any person other than those referred to in subsections (1) and (2) may attend a review meeting only with the consent of the permit holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 21 May 2013, by [section 9](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200130) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756222"></a>
 
@@ -1010,7 +1098,12 @@ Replace [sections 37](../1991/70-crown-minerals-act-1991.md#DLM246355) and [38](
 > - (b) paying any money the permit holder owes to the Crown under this Act; and
 > - (c) providing information and records as required by the permit, this Act, or the regulations.
 
-(2) In [section 40(2)](../1991/70-crown-minerals-act-1991.md#DLM246361), after “is in order”, insert “and, in the case of a partial surrender, the Minister has approved the area to be surrendered under subsection (7A)”.
+(2) Replace [section 40(2)](../1991/70-crown-minerals-act-1991.md#DLM246361) with:
+
+> (2) Unless the Minister considers it is in the interests of the Crown to acquire the permit for the purposes of reallocation or otherwise (in which case the permit vests in the Crown as if it were personal property), the surrender—
+>
+> - (a) must be accepted by the chief executive if everything is in order and, in the case of a partial surrender, the Minister has approved the area to be surrendered under subsection (7A); and
+> - (b) takes effect when the chief executive accepts it.
 
 (3) After [section 40(2)](../1991/70-crown-minerals-act-1991.md#DLM246361), insert:
 
@@ -1018,7 +1111,7 @@ Replace [sections 37](../1991/70-crown-minerals-act-1991.md#DLM246355) and [38](
 
 (4) Replace [section 40(3)](../1991/70-crown-minerals-act-1991.md#DLM246361) with:
 
-> (3) For the purposes of subsections (5) and (6), if a permit becomes the property of the Minister under this section,—
+> (3) For the purposes of subsections (5) and (6), if a permit vests in the Crown under this section,—
 >
 > - (a) the permit is deemed to have been surrendered under this section; and
 > - (b) the date on which the permit is deemed to have been surrendered,—
@@ -1028,6 +1121,13 @@ Replace [sections 37](../1991/70-crown-minerals-act-1991.md#DLM246355) and [38](
 (5) After [section 40(7)](../1991/70-crown-minerals-act-1991.md#DLM246361), insert:
 
 > (7A) The Minister may approve the area to be surrendered, with or without amendment, as he or she thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): replaced, on 21 May 2013, by [section 10(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200131) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 32(4): amended, on 21 May 2013, by [section 10(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200131) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756235"></a>
 
@@ -1134,7 +1234,7 @@ Replace [section 41](../1991/70-crown-minerals-act-1991.md#DLM246363) with:
 >   - (i) comply with, and give proper effect to, the work programme for the permit; and
 >   - (ii) comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
 > - (b) if the change of operator relates to a Tier 1 permit for exploration or mining, if the Health and Safety Regulator—
->   - (i) is satisfied that any requirements of the Health and Safety in Employment Act 1992, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been met; and
+>   - (i) is satisfied that any requirements of the Health and Safety in Employment Act 1992, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
 >   - (ii) has advised the chief executive that it is so satisfied.
 >
 > #### 41D General provisions relating to transfers, dealings, and changes of permit operator
@@ -1149,6 +1249,12 @@ Replace [section 41](../1991/70-crown-minerals-act-1991.md#DLM246363) with:
 >
 > - (a) the conditions of the permit; and
 > - (b) the conditions of the Minister's consent on the transfer of the participating interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 21 May 2013, by [section 11](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200132) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM5081544"></a>
 
@@ -1361,7 +1467,7 @@ Replace [sections 90](../1991/70-crown-minerals-act-1991.md#DLM246773) and [90A]
 >
 > #### 90A Disclosure of information
 >
-> (1) The Minister, an appropriate Minister, the chief executive, or any enforcement officer must not disclose any information provided under or for the purposes of any of sections 23A, 24, 32, 35, 35A, 36, 41, 41A, 41B, 41C, 61B, 61C, 90, and 99F unless—
+> (1) The Minister, an appropriate Minister, the chief executive, or any enforcement officer must not disclose any information provided under or for the purposes of any of sections 23A, 24, 32, 33A to 33D, 35, 35A, 36 to 38, 41 to 41C, 42, 42A, 46, 61, 61B, 61C, 90, 99E, and 99F unless—
 >
 > - (a) the disclosure is for the purposes of, or in connection with, the performance or exercise of any function, duty, or power conferred or imposed by or under this Act on the Minister, the chief executive, or any enforcement officer; or
 > - (b) the information is publicly available; or
@@ -1375,9 +1481,9 @@ Replace [sections 90](../1991/70-crown-minerals-act-1991.md#DLM246773) and [90A]
 >
 > (3) All disclosures that are made under subsection (1)(a) to an external adviser to the Minister must be made on a confidential basis.
 >
-> #### 90B Disclosure and publication of mineral reserves and mineral production information
+> #### 90B Disclosure and publication of mineral resources and mineral production information
 >
-> (1) Every holder of a permit must provide to the chief executive all information in connection with mineral reserves and mineral production that is prescribed as information that must be provided under this section.
+> (1) Every holder of a permit must provide to the chief executive all information in connection with mineral resources and mineral production that is prescribed as information that must be provided under this section.
 >
 > (2) The information must be provided in accordance with the regulations.
 >
@@ -1428,7 +1534,7 @@ Replace [sections 90](../1991/70-crown-minerals-act-1991.md#DLM246773) and [90A]
 >
 > (3) The Minister may provide to the Environmental Protection Authority (established by section 7 of the Environmental Protection Authority Act 2011) and to any consent authority any information, or a copy of any document, that the Minister—
 >
-> - (a) holds in relation to the matters referred to in section 29A(2)(d); and
+> - (a) holds in relation to the matters referred to in section 29A(2)(d) (whether obtained under section 24, 29A, or 29B); and
 > - (b) considers may assist—
 >   - (i) the Environmental Protection Authority in the performance or exercise of its functions, duties, or powers under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 or the Resource Management Act 1991; or
 >   - (ii) a consent authority in the performance or exercise of its functions, duties, or powers under the Resource Management Act 1991.
@@ -1474,6 +1580,15 @@ Replace [sections 90](../1991/70-crown-minerals-act-1991.md#DLM246773) and [90A]
 > - (d) the disclosure is made in connection with proceedings, or any investigation or inquiry for proceedings, for an offence against this Act or any other enactment; or
 > - (e) the disclosure is required by another enactment; or
 > - (f) the disclosure is required by a court of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 43: amended, on 21 May 2013, by [section 6](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200122) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 43: amended, on 21 May 2013, by [section 12(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200133) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 43: amended, on 21 May 2013, by [section 12(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200133) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 43: amended, on 21 May 2013, by [section 12(3)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200133) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756270"></a>
 
@@ -1610,7 +1725,7 @@ After [section 99](../1991/70-crown-minerals-act-1991.md#DLM246793), insert:
 >
 > #### 99B Powers of enforcement officers
 >
-> (1) Any enforcement officer, specifically authorised in writing by the Minister to do so, may at all reasonable times go on, into, under, or over any place or structure, except a dwelling house or marae, for the purpose of determining whether a permit, this Act, or the regulations are being complied with.
+> (1) Any enforcement officer, specifically authorised in writing by the Minister to do so, may at all reasonable times go on, into, under, or over any place or structure, except a dwellinghouse or marae, for the purpose of determining whether a permit, this Act, or the regulations are being complied with.
 >
 > (2) If the owner or occupier of a place subject to inspection is not present at the time of the inspection, the enforcement officer must leave in a prominent position at the place, or attached to a structure on the place, a written notice showing the date and time of the inspection and the name of the officer carrying out the inspection.
 >
@@ -1641,7 +1756,7 @@ After [section 99](../1991/70-crown-minerals-act-1991.md#DLM246793), insert:
 >
 > (1) A person referred to in subsection (2) may carry out an audit of records, kept by or on behalf of the chief executive or a permit holder, for the purpose of obtaining information about the following matters and reporting that information to the chief executive:
 >
-> - (a) the calculation of mineral reserves by a permit holder undertaking mining activities:
+> - (a) the calculation of mineral resources by a permit holder undertaking mining activities:
 > - (b) the calculation and payment of the correct amount of royalties due by a permit holder:
 > - (c) the calculation and payment of any other money payable to the Crown:
 > - (d) compliance with any prescribed requirement to keep or provide records or other information.
@@ -1798,6 +1913,13 @@ After [section 99](../1991/70-crown-minerals-act-1991.md#DLM246793), insert:
 > - (a) a refund is required to be paid to the permit holder, section 99I(5) and (6) apply, with any necessary modifications:
 > - (b) a further amount is required to be paid by the permit holder, the permit holder must pay the amount to the chief executive within 20 working days after the date on which the final decision is made, including any interest calculated in accordance with section 99J.
 
+<details><summary>Amendment history</summary>
+
+- Section 52: amended, on 21 May 2013, by [section 13(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200134) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 52: amended, on 21 May 2013, by [section 13(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200134) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
+
 <a id="DLM4756296"></a>
 
 #### 53 Section 100 amended (Offences)
@@ -1844,7 +1966,11 @@ After [section 101](../1991/70-crown-minerals-act-1991.md#DLM246797), insert:
 >
 > **master** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 >
-> **offshore area** means any area within the territorial sea or exclusive economic zone that is on or above the continental shelf
+> **offshore area** means any area that is—
+>
+> - (a) within the territorial sea; or
+> - (b) within the exclusive economic zone; or
+> - (c) on or above the continental shelf
 >
 > **permitted prospecting, exploration, or mining activity** means an activity authorised under a prospecting, exploration, or mining permit
 >
@@ -1915,6 +2041,12 @@ After [section 101](../1991/70-crown-minerals-act-1991.md#DLM246797), insert:
 > - (a) every constable:
 > - (b) every person in command of a ship of the New Zealand Defence Force:
 > - (c) every person acting under the command of a person described in paragraph (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 55: amended, on 21 May 2013, by [section 14](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200135) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756298"></a>
 
@@ -2065,12 +2197,18 @@ After [section 105](../1991/70-crown-minerals-act-1991.md#DLM247303), insert:
 >
 > (5) For the purposes of subsection (1)(c), a chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
 >
-> (6) Nothing in this section applies to material proposed to be incorporated by reference described in section 105C(1).
+> (6) Nothing in this section applies to material proposed to be incorporated by reference described in section 105C(1)(a).
 >
 > (7) In this section, **proposed material** means—
 >
 > - (a) the material itself:
 > - (b) an accurate translation in an official New Zealand language of the material, if the material is not in an official New Zealand language.
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 21 May 2013, by [section 15](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200139) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 ### Repeals, consequential amendments, and transitional provisions
 
@@ -2160,7 +2298,7 @@ OIC SR 2013/121 2013-05-24
 >
 > ss 1B, 106
 >
-> ## Part 1
+> ## Part 1 Provisions relating to Crown Minerals Amendment Act 2013
 >
 > #### 1 Interpretation
 >
@@ -2180,7 +2318,7 @@ OIC SR 2013/121 2013-05-24
 >
 > #### 2 Permit holder must notify Minister of operator
 >
-> (1) This clause applies to a permit holder that, immediately before the commencement of the Amendment Act**,** comprises 2 or more permit participants.
+> (1) This clause applies to a permit holder that, immediately before the commencement of the Amendment Act, comprises 2 or more permit participants.
 >
 > (2) No later than 5 December 2013, the permit holder must—
 >
@@ -2267,12 +2405,17 @@ OIC SR 2013/121 2013-05-24
 >
 > (3) A permit granted in respect of an application to which this clause applies has effect as if granted under the principal Act (as amended by the Amendment Act).
 >
-> #### 7 Current petroleum exploration permit holders' rights to extension of duration of permit
+> #### 7 Petroleum exploration permit holders' rights to extension of duration of permit
 >
-> Despite new section 35(4), an existing exploration permit for petroleum may be extended—
+> (1) Despite new section 35(4), a specified permit may be extended—
 >
 > - (a) for a period not exceeding 15 years from the commencement date of the permit in accordance with new section 36(1) to (4); and
 > - (b) under new section 35A.
+>
+> (2) In this clause, **specified permit** means—
+>
+> - (a) a permit granted in respect of an application to which clause 6 applies; and
+> - (b) an existing exploration permit for petroleum.
 >
 > #### 8 Relinquishment obligation
 >
@@ -2318,6 +2461,8 @@ OIC SR 2013/121 2013-05-24
 >
 > (4) Despite subclause (1), no extension of the duration of a mining privilege may be granted on an application for a variation of conditions under section 103D of the Mining Act 1971 made after 5 pm on 19 September 2002.
 >
+> (5) Despite subclause (1), a section of the principal Act (whether a new or an old section) applies to each existing privilege, in the manner provided in the section, if the section in whole or in part expressly relates to or provides for an existing privilege.
+>
 > #### 13 Operators for existing privileges
 >
 > (1) New section 27 applies to each existing privilege as if the existing privilege were a permit and the holder or holders of the privilege were permit participants, except that the person designated by the existing privilege holder as the permit operator under that section may be someone other than a holder of the existing privilege.
@@ -2327,11 +2472,16 @@ OIC SR 2013/121 2013-05-24
 > - (a) notify the Minister of which person is responsible, on behalf of the privilege holder, for the day-to-day management of activities under the privilege; and
 > - (b) provide the chief executive with the name and contact details of that person.
 >
-> (3) For the purposes of the principal Act, the person notified to the Minister is, on and from the date of notification, the permit operator for the existing privilege.
+> (3) For the purposes of the principal Act, the person notified to the Minister is, on and from the date of notification, the permit operator for the existing privilege, unless the permit operator is subsequently changed in accordance with new section 41C.
+>
+> (4) For the purposes of subclause (3), new section 41C applies to each existing privilege—
+>
+> - (a) as if the existing privilege were a permit and the holder of the privilege a permit holder and, for the purpose of that section, new sections 2B to 2D also apply:
+> - (b) but the person proposed to become the new operator may be someone other than a holder of the existing privilege.
 >
 > #### 14 New sections apply to existing privileges
 >
-> (1) New sections 33A and 33B apply to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder.
+> (1) New sections 33A, 33B, 90D, and 90E apply to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder.
 >
 > (2) New sections 33C, 33D, and 90 apply to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder and, for the purpose of those sections, new sections 2B to 2D also apply.
 >
@@ -2426,7 +2576,8 @@ OIC SR 2013/121 2013-05-24
 > (1) Subclause (2) applies in relation to the lodging of data and reports in respect of every existing privilege that is—
 >
 > - (a) a prospecting licence or mining licence granted under the Petroleum Act 1937:
-> - (b) a licence granted under the Mining Act 1971 or the Coal Mines Act 1979.
+> - (b) a licence granted under the Mining Act 1971 or the Coal Mines Act 1979:
+> - (c) an authorisation given, an agreement entered into, or a grant of rights under the Iron and Steel Industry Act 1959, or an existing right referred to in section 5 of that Act.
 >
 > (2) Despite clause 12(1), from the commencement of the Amendment Act, the holder of an existing privilege is only required to comply with the requirements of the principal Act (as amended by the Amendment Act) for the lodging of data and reports in respect of the licence that would apply if the licence were the equivalent kind of prospecting, mining, or exploration permit, as the case may be.
 >
@@ -2465,6 +2616,17 @@ OIC SR 2013/121 2013-05-24
 >
 > - (a) on the date of the commencement of the Amendment Act; and
 > - (b) under and compliant with new section 28A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 21 May 2013, by [section 16(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200140) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Schedule 1: amended, on 21 May 2013, by [section 16(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200140) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Schedule 1: amended, on 21 May 2013, by [section 16(3)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200140) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Schedule 1: amended, on 21 May 2013, by [section 16(4)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200140) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Schedule 1: amended, on 21 May 2013, by [section 16(5)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200140) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Schedule 1: amended, on 21 May 2013, by [section 16(6)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200140) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756355"></a>
 
@@ -2566,6 +2728,20 @@ OIC SR 2013/121 2013-05-24
 > | Coal | $1,250,000 | – | 200 000 tonnes |
 > | Ironsand | $1,250,000 | – | 500 000 tonnes |
 > | Metallic mineral | $1,250,000 | – | 500 000 tonnes of ore |
+> | Platinum group metals | $1,250,000 | $50,000 | – |
+>
+> In this schedule,—
+>
+> **metallic mineral** does not include gold, silver, ironsand, or platinum group metals
+>
+> **platinum group metals** means iridium, osmium, palladium, platinum, rhodium, and ruthenium.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 21 May 2013, by [section 17(1)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200144) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Schedule 3: amended, on 21 May 2013, by [section 17(2)](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200144) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
 
 <a id="DLM4756375"></a>
 
@@ -2655,7 +2831,7 @@ In [section 39(9)](../1991/70-crown-minerals-act-1991.md#DLM246358), replace “
 
 #### [Section 40](../1991/70-crown-minerals-act-1991.md#DLM246361)
 
-In [section 40(2), (8), (9), and (10)](../1991/70-crown-minerals-act-1991.md#DLM246361), replace “Secretary” with “chief executive”.
+In [section 40(8), (9), and (10)](../1991/70-crown-minerals-act-1991.md#DLM246361), replace “Secretary” with “chief executive”.
 
 In [section 40(9)](../1991/70-crown-minerals-act-1991.md#DLM246361), replace “District Land Registrar” with “Registrar-General of Land”.
 
@@ -2791,6 +2967,12 @@ In [section 100(4)](../1991/70-crown-minerals-act-1991.md#DLM246795), replace �
 
 In [section 105(1)(gb)](../1991/70-crown-minerals-act-1991.md#DLM247303), replace “Secretary” with “chief executive”.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 21 May 2013, by [section 18](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200150) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+</details>
+
 <a id="DLM5081618"></a>
 
 ## Schedule 5 Consequential amendments to other Acts
@@ -2907,7 +3089,7 @@ In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), in
 
 > |  |  |  |  |  |  |  |
 > | --- | --- | --- | --- | --- | --- | --- |
-> | Crown Minerals Amendment Act 2013 |  | 99B |  | Enforcement officer authorised by Minister may inspect place or structure (other than dwelling house or marae) to determine whether permit, Crown Minerals Act 1991, or regulations made under that Act being complied with. |  | All (except sections 118 and 119) |
+> | Crown Minerals Amendment Act 2013 |  | 99B |  | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, Crown Minerals Act 1991, or regulations made under that Act being complied with. |  | All (except sections 118 and 119) |
 > |  | 99C |  | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against Crown Minerals Act 1991 or regulations made under that Act. |  | All (except sections 118 and 119 in the case of an enforcement officer) |  |
 
 <a id="DLM5081641"></a>
@@ -2922,12 +3104,55 @@ In [section 20(2)](../1941/12-soil-conservation-and-rivers-control-act-1941.md#D
 
 In [section 326D(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292858), delete “Part 1 of”.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2013-04-11 Divided from the Crown Minerals (Permitting and Crown Land) Bill (Bill 70–2) as Bill 70–3A
+- Schedule 5: amended, on 21 May 2013, by [section 19](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200151) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
 
-2013-04-16 Third reading
+</details>
 
-2013-04-19 Royal assent
+**Notes**
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 1 General
+
+This is a reprint of the Crown Minerals Amendment Act 2013. The reprint incorporates all the amendments to the Act as at 21 May 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals Amendment Act 2013 Amendment Act 2013](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200101) (2013 No 23)
