@@ -10,7 +10,9 @@ gazetted: "2013-04-26"
 
 # Crown Minerals (Petroleum) Amendment Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/127-crown-minerals-petroleum-amendment-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/127-crown-minerals-petroleum-amendment-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/127-crown-minerals-petroleum-amendment-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/127/en/2013-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/127-crown-minerals-petroleum-amendment-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/127-crown-minerals-petroleum-amendment-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/127-crown-minerals-petroleum-amendment-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/127/en/2013-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 May 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 22nd day of April 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -99,12 +107,15 @@ Replace [regulations 7 to 9](../2007/138-crown-minerals-petroleum-regulations-20
 
 > #### 7 Form of documents if not prescribed by chief executive
 >
-> (1) This regulation applies if any information, document, or other thing—
->
-> - (a) is required to be provided in a form prescribed by the chief executive; and
-> - (b) no such form has been prescribed.
+> (1) This regulation applies if any information, document, or other thing must be provided in a form prescribed by the chief executive and no such form has been prescribed.
 >
 > (2) The information, document, or other thing must nevertheless be provided in a form and in a manner acceptable to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 23 May 2013, by [regulation 4](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209327) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
 
 <a id="DLM5156526"></a>
 
@@ -253,9 +264,36 @@ Revoke [regulation 18](../2007/138-crown-minerals-petroleum-regulations-2007.md#
 
 <a id="DLM5156542"></a>
 
-#### 24 Regulation 24 revoked (Application for permit holder to transfer, lease, or otherwise deal with permit)
+#### 24 Regulation 24 replaced (Application for permit holder to transfer, lease, or otherwise deal with permit)
 
-Revoke [regulation 24](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438037).
+Replace [regulation 24](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438037) with:
+
+> #### 24 Application and notices to transfer, deal with, etc, permit
+>
+> (1) This regulation applies to the following applications and notices:
+>
+> - (a) an application to transfer all or part of a participating interest in a permit under section 41 of the Act:
+> - (b) a notice of change of control of a permit participant or a guarantor under section 41A of the Act:
+> - (c) an application for consent to a dealing with the permit under section 41B of the Act:
+> - (d) an application for consent to a change of permit operator under section 41C of the Act.
+>
+> (2) An application or a notice must—
+>
+> - (a) be signed by the permit holder or permit participant, as the case may be; and
+> - (b) be in the form prescribed by the chief executive.
+>
+> (3) The application or notice must be accompanied by—
+>
+> - (a) the prescribed fee or evidence of it having been paid; and
+> - (b) the information required under section 41, 41A, 41B, or 41C of the Act, as the case may be.
+>
+> (4) The application or notice and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 23 May 2013, by [regulation 5](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209330) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
 
 <a id="DLM5156543"></a>
 
@@ -446,7 +484,7 @@ Replace [regulations 38 to 43](../2007/138-crown-minerals-petroleum-regulations-
 >
 > - (a) be in the form prescribed by the chief executive; and
 > - (b) include a summary of as much of the information described in Part 1 of Schedule 6 as is applicable to the permit in that year; and
-> - (c) be accompanied by the cumulative, annual, and monthly oil, condensate (C5+), gas (methane and ethane), liquefied petroleum gas (propane and butane), and water production figures (by field) from any appraisal activities.
+> - (c) provide the information required in relation to item 6 of Part 1 of Schedule 6 in accordance with the Petroleum Resources Management System.
 >
 > (3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
 >
@@ -457,12 +495,8 @@ Replace [regulations 38 to 43](../2007/138-crown-minerals-petroleum-regulations-
 > (2) The report must—
 >
 > - (a) be in the form prescribed by the chief executive; and
-> - (b) subject to subclause (3), include the information described in Part 2 of Schedule 6; and
-> - (c) be accompanied by the following information:
->   - (i) the cumulative gas and water injection volumes since reservoir and well injection commenced; and
->   - (ii) for each well, reservoir, and field,—
->     - (A) oil, condensate (C5+), gas (methane and ethane), liquefied petroleum gas (propane and butane) and water production figures; and
->     - (B) the corresponding calorific values for the oil, condensate (C5+), gas (methane and ethane), and liquefied petroleum gas (propane and butane).
+> - (b) subject to subclause (3), include the information described in Part 2 of Schedule 6.
+> - (c) *\[Revoked\]*
 >
 > (3) The status report required in relation to item 18 of Part 2 of Schedule 6 must—
 >
@@ -480,7 +514,7 @@ Replace [regulations 38 to 43](../2007/138-crown-minerals-petroleum-regulations-
 > (2) The report must—
 >
 > - (a) be in the form prescribed by the chief executive; and
-> - (b) include the information described in items 1 to 6, 8 to 10, 12 to 16, 18, and 20 of Part 2 of Schedule 6.
+> - (b) include the information described in items 1 to 6, 8 to 10, 12 to 16, 19 to 21, and 23 of Part 2 of Schedule 6.
 >
 > (3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
 >
@@ -517,7 +551,7 @@ Replace [regulations 38 to 43](../2007/138-crown-minerals-petroleum-regulations-
 >
 > #### 43 Reports and other documents required on revocation of permit
 >
-> (1) Subclause (2) applies to a permit holder if the permit concerned is revoked under section 39(1) of the Act.
+> (1) Subclause (2) applies to a permit holder if the permit concerned is revoked under section 39 of the Act.
 >
 > (2) The permit holder must supply to the chief executive—
 >
@@ -533,7 +567,7 @@ Replace [regulations 38 to 43](../2007/138-crown-minerals-petroleum-regulations-
 > - (a) applies to surrender part of the permit under section 40(1) of the Act or as otherwise required by the conditions of the permit; or
 > - (b) relinquishes part of the permit area by operation of any of sections 35A to 35C of the Act.
 >
-> (2) The permit holder must supply to the chief executive a list of the documents required to be supplied to the chief executive under this Part, and indicate the documents that relate to—
+> (2) The permit holder must supply to the chief executive a list of the documents required to be supplied to the chief executive under these regulations, and indicate the documents that relate to—
 >
 > - (a) the entire permit area:
 > - (b) the permit area surrendered or relinquished:
@@ -549,6 +583,17 @@ Replace [regulations 38 to 43](../2007/138-crown-minerals-petroleum-regulations-
 >
 > - (a) the land is excluded from the permit by the operation of any of sections 35A to 35C of the Act or the permit; or
 > - (b) the relevant part of the permit is surrendered under section 40 of the Act or otherwise required by the conditions of the permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35: amended, on 23 May 2013, by [regulation 6(1)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209333) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 35: amended, on 23 May 2013, by [regulation 6(2)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209333) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 35: amended, on 23 May 2013, by [regulation 6(3)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209333) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 35: amended, on 23 May 2013, by [regulation 6(4)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209333) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 35: amended, on 23 May 2013, by [regulation 6(5)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209333) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 35: amended, on 23 May 2013, by [regulation 6(6)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209333) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
 
 <a id="DLM5156567"></a>
 
@@ -618,23 +663,37 @@ In [regulation 48(1)](../2007/138-crown-minerals-petroleum-regulations-2007.md#D
 
 <a id="DLM5156575"></a>
 
-#### 42 Regulation 50 amended (Core samples (other than sidewall core samples)
+#### 42 Regulation 50 amended (Core samples (other than sidewall core samples))
 
 In [regulation 50(1)](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438080), after “120”, insert “working”.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 42 heading: amended, on 23 May 2013, by [regulation 7](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209334) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
+
 <a id="DLM5156576"></a>
 
-#### 43 New regulation 51A inserted (Application of regulations 50 and 51 to core samples cut through reservoir formation interval limited to coal seam gas wells)
+#### 43 New regulation 51A inserted (Application of regulations 50 and 51 to coal seam gas operations)
 
-After [regulation 51](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438081), insert:
+After regulation 51, insert:
 
-> #### 51A Application of regulations 50 and 51 to core samples cut through reservoir formation interval limited to coal seam gas wells
+> #### 51A Application of regulations 50 and 51 to coal seam gas operations
 >
-> Regulations 50 and 51 only apply to core (including sidewall core) samples that are cut though a reservoir formation interval if the well concerned—
+> Despite regulations 50 and 51, a permit holder for a coal seam gas drilling operation must supply the core samples and sidewall core samples required under those regulations only in the following circumstances:
 >
-> - (a) is being drilled as part of coal seam gas drilling operations; and
-> - (b) is not the first well drilled in a drilling programme; and
-> - (c) is being drilled within 2 km of, and within 10 years after the drilling of, the first well drilled in the drilling programme.
+> - (a) the well concerned is being drilled as part of the coal seam gas drilling operation; and
+> - (b) the well encounters a reservoir formation interval; and
+> - (c) the well is—
+>   - (i) the first well drilled as part of the drilling programme for the operation that has encountered a reservoir formation interval; or
+>   - (ii) the well is more than 2 km from the first well drilled as part of the drilling programme that has encountered a reservoir formation interval.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: replaced, on 23 May 2013, by [regulation 8](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209335) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
 
 <a id="DLM5156578"></a>
 
@@ -666,7 +725,7 @@ Replace [Parts 5](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM43
 >
 > #### 54 Publication of information supplied to chief executive
 >
-> (1) The chief executive may, but is not obliged to, publish all or any of the information described in items 1, 17, and 18 (other than 18(e)), 21, and 23 of Part 2 of Schedule 6.
+> (1) The chief executive may, but is not obliged to, publish all or any of the information described in item 6 of Part 1 of Schedule 6 and items 1, 17, and 18 (other than 18(e)), 21, and 23 of Part 2 of Schedule 6.
 >
 > (2) Information published under this regulation may be—
 >
@@ -676,6 +735,12 @@ Replace [Parts 5](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM43
 > #### 55 Transitional provision
 >
 > No permit holder is required to comply with the obligation to provide a half-year report for the period 1 January to 30 May 2013 imposed by the principal regulations before the commencement of the Crown Minerals (Petroleum) Amendment Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46: amended, on 23 May 2013, by [regulation 9](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209338) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
 
 <a id="DLM5156585"></a>
 
@@ -779,12 +844,26 @@ Replace [Schedule 2](../2007/138-crown-minerals-petroleum-regulations-2007.md#DL
 > #### 9
 >
 > The iwi engagement report required under section 33C of the Act.
+>
+> #### 10
+>
+> All cumulative, annual, and monthly oil, condensate (C5+), gas (methane and ethane), liquefied petroleum gas (propane and butane), and water production figures (by field) from any appraisal activities.
 
 (5) In [Schedule 6](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438318), replace the Part 2 heading with:
 
 > ## Part 2 Information to be included in annual report under regulation 39
 
 .
+
+(5A) In [Schedule 6](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438318), Part 2, replace item 1 with:
+
+> #### 1
+>
+> For each well, reservoir, and field,—
+>
+> - (a) the calculated daily and monthly production rates for oil, condensate (C5+), liquefied petroleum gas (propane and butane), gas (methane and ethane), and water; and
+> - (b) the measured daily and monthly production rates for oil, condensate (C5+), liquefied petroleum gas (propane and butane), gas (methane and ethane), and water; and
+> - (c) the cumulative and yearly oil, condensate (C5+), liquefied petroleum gas (propane and butane), gas (methane and ethane), and water production figures, and the corresponding calorific values for the oil, condensate (C5+), liquefied petroleum gas (propane and butane), and gas (methane and ethane).
 
 (6) In [Schedule 6](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438318), Part 2, item 17, replace “half-year” with “year”.
 
@@ -814,8 +893,20 @@ Replace [Schedule 2](../2007/138-crown-minerals-petroleum-regulations-2007.md#DL
 > #### 23
 >
 > A report of minimum, average, and maximum daily and hourly system deliverability for gas using the installed infrastructure.
+>
+> #### 24
+>
+> The cumulative gas and water injection volumes since reservoir and well injection commenced.
 
 (9) In [Schedule 6](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438318), in the Part 3 heading, replace “half-yearly” with “annual”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(4): amended, on 23 May 2013, by [regulation 10(1)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209339) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 52(5A): inserted, on 23 May 2013, by [regulation 10(2)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209339) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+- Regulation 52(8): amended, on 23 May 2013, by [regulation 10(3)](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209339) of the Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013 (SR 2013/152).
+
+</details>
 
 <a id="DLM5156602"></a>
 
@@ -966,30 +1057,53 @@ Revoke [Schedule 9](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5156635"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 24 May 2013, amend the [Crown Minerals (Petroleum) Regulations 2007](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM437862).
-
-The amendments result from the following:
-
-- a review of the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) regime; and
-- the enactment of the [Crown Minerals Amendment Act 2013](../../../act/public/2013/14-crown-minerals-amendment-act-2013.md#DLM4756102); and
-- the development of the Minerals Programme for Petroleum 2013.
-
-The most significant amendments are to:
-
-- change the reporting requirements from half-yearly to annual reporting periods:
-- change the notice periods in relation to activities under the permit (for example, the notice periods in relation to well-drilling operations, well-testing operations, and well completion):
-- require permit holders to provide notice of the commencement of well-stimulation operations:
-- enhance the reporting and disclosure requirements in relation to petroleum reserves and resources:
-- remove the provisions relating to royalty returns (now located in the Crown Minerals (Royalties for Petroleum) Regulations 2013).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 April 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Crown Minerals (Petroleum) Amendment Regulations 2013. The reprint incorporates all the amendments to the regulations as at 23 May 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals (Petroleum) Amendment Regulations 2013 Amendment Regulations 2013](152-crown-minerals-petroleum-amendment-regulations-2013-amendment-regulations-2013.md#DLM5209319) (SR 2013/152)
