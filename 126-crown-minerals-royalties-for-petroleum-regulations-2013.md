@@ -10,7 +10,9 @@ gazetted: "2013-04-26"
 
 # Crown Minerals (Royalties for Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/126/en/2013-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/126/en/2013-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 May 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 22nd day of April 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 105](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) and 105A of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
@@ -55,10 +63,16 @@ These regulations come into force on 24 May 2013.
 - (b) petroleum permits to which clause 4 of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act applies; or
 - (c) petroleum exploration or mining permits granted after the commencement of these regulations that are in exchange for a permit to which clause 4 of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act applies.
 
-(3) Despite subclause (2), [Part 3](#DLM5156903) of these regulations applies to petroleum permits to which subclause (2)(b) or (c) applies, except that any term used in that Part and defined in these regulations must be read—
+(3) Despite subclause (2), [Part 3](#DLM5156903) of these regulations applies to petroleum permits to which subclause (2)(b) or (c) applies, except that terms used in that Part and defined in these regulations must be read—
 
 - (a) as those terms are defined in the relevant minerals programme for the permit concerned; or
 - (b) if the terms are not defined in that minerals programme, as those terms are defined in the [Crown Minerals (Petroleum) Regulations 2007](../2007/138-crown-minerals-petroleum-regulations-2007.md#DLM437862) before the commencement of the Crown Minerals (Petroleum) Regulations Amendment Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(3): amended, on 23 May 2013, by [regulation 4](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210742) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156993"></a>
 
@@ -119,7 +133,7 @@ These regulations come into force on 24 May 2013.
 **fixed asset**—
 
 - (a) means land, buildings, machinery, and equipment; and
-- (b) includes land, buildings, machinery, or equipment owned or utilised by a permit holder by virtue of a finance lease that is expected to be used during more than 1 reporting period and is expected to benefit future operations
+- (b) includes land, buildings, machinery, and equipment owned or utilised by a permit holder by virtue of a finance lease that is expected to be used during more than 1 reporting period and is expected to benefit future operations
 
 **form prescribed by the chief executive** includes, where applicable, also in the manner prescribed by the chief executive
 
@@ -150,10 +164,14 @@ These regulations come into force on 24 May 2013.
   - (i) the actual land purchase price or twice the rating valuation of the land at the commencement date of the mining permit, whichever is the lesser; or
   - (ii) if the land is purchased after the commencement date of the mining permit, the actual purchase price or twice the rating valuation of the land at the date of purchase, whichever is the lesser
 
+**Minister** means the Minister of Energy and Resources
+
 **natural gas** means—
 
 - (a) all gaseous hydrocarbons produced from wells, including wet gas and residual gas remaining after the extraction of condensate from wet gas; and
 - (b) all liquid hydrocarbons other than condensate extracted from wet gas and sold as natural gas liquids, for example, liquefied petroleum gas
+
+**net allowable APR deductions** means allowable APR deductions less capital proceeds
 
 **net forward** has the meaning given in [regulation 18](#DLM5156926)
 
@@ -184,6 +202,8 @@ These regulations come into force on 24 May 2013.
 **onshore** means anywhere that is the landward side of the mean high-water mark
 
 **operating and capital overhead allowance** has the meaning given in [regulation 24](#DLM5156931)
+
+**operating loss** has the meaning given in [regulation 25(1)](#DLM5156933)
 
 **operating losses and capital costs carried forward** means the costs described in [regulation 25](#DLM5156933)
 
@@ -222,6 +242,15 @@ These regulations come into force on 24 May 2013.
 
 - (a) the generally accepted usage of that term in the international oil and gas industry; and
 - (b) if applicable, any specific reference in the interpretations set out in Regulation S-X 210.4-10 of the United States Securities and Exchange Commission titled “Financial Accounting and Reporting for Oil and Gas Producing Activities pursuant to the Federal securities laws and the Energy Policy and Conservation Act of 1975”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **fixed asset** paragraph (b): amended, on 23 May 2013, by [regulation 5(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 4(1) **Minister**: inserted, on 23 May 2013, by [regulation 5(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 4(1) **net allowable APR deductions**: inserted, on 23 May 2013, by [regulation 5(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 4(1) **operating loss**: inserted, on 23 May 2013, by [regulation 5(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156919"></a>
 
@@ -289,9 +318,15 @@ These regulations come into force on 24 May 2013.
 
 (2) **Production costs** do not include exploration costs, development costs, indirect costs, decommissioning costs, or non-allowable costs.
 
-(3) If support equipment or facilities serve petroleum producing activities on 2 or more mining permits or existing privileges, or serve transportation, refining, and marketing activities after the point of valuation, the chief executive and the permit holder must, before the filing of the first royalty return, agree on the allocation of all common production costs between the permits or between different facets of the permit holder’s business, but the total of those allocated costs must not exceed the total cost to be allocated.
+(3) If support equipment or facilities serve petroleum producing activities on 2 or more mining permits or existing privileges, or serve transportation, refining, and marketing activities after the point of valuation, the chief executive and the permit holder must, before the filing of the first annual royalty return, agree on the allocation of all common production costs between the permits or between different facets of the permit holder’s business, but the total of those allocated costs must not exceed the total cost to be allocated.
 
 (4) If a third party utilises a permit holder’s production facilities or any other fixed assets of the permit holder and the permit holder generates revenue as a result, that revenue must be deducted from any claims for production costs up to the total deduction claimed for those production costs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3): amended, on 23 May 2013, by [regulation 6](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210751) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156942"></a>
 
@@ -351,13 +386,18 @@ These regulations come into force on 24 May 2013.
 - (a) in the opinion of the Minister, has been unavoidably lost (including gas that is flared for safety reasons or as part of a testing programme approved by the Minister as part of a petroleum exploration or mining permit work programme); or
 - (b) has been mined or otherwise recovered from its natural condition, but—
   - (i) has been returned to a natural reservoir (for example, gas that is re-injected into the well from which it was recovered); or
-  - (ii) has been removed from an approved underground petroleum storage facility, if the permit holder has previously paid the Crown a royalty on the petroleum; or
-  - (iii) if in a gaseous state, has been re-injected into a designated storage facility that lies within the same permit area.
+  - (ii) *\[Revoked\]*
+  - (iii) if in a gaseous state, has been injected into an underground gas storage facility that lies within the same permit area (until such time as petroleum is extracted and a royalty becomes payable under subclause (1)).
 
-(3) For the purposes of subclause (1)(a), natural gas must be treated as sold when—
+(3) *\[Revoked\]*
 
-- (a) the gas is sold from a designated storage facility that lies within the same permit area; or
-- (b) the gas is produced and then sold and stored in a designated gas storage facility, including an underground gas storage facility for the permit.
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2)(b)(ii): revoked, on 23 May 2013, by [regulation 7(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210752) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 12(2)(b)(iii): replaced, on 23 May 2013, by [regulation 7(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210752) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 12(3): revoked, on 23 May 2013, by [regulation 7(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210752) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156948"></a>
 
@@ -391,7 +431,7 @@ These regulations come into force on 24 May 2013.
 
 #### 15 Royalty payable on underground gas storage facility
 
-(1) The holder of a mining permit that includes an underground gas storage facility must pay a one-off *ad valorem* royalty of 5% of the estimated value of the original gas in the underground gas storage facility.
+(1) The holder of a mining permit that includes an underground gas storage facility must pay a one-off *ad valorem* royalty of 5% of the estimated value of the original gas in the underground gas storage facility if any of the gas that is injected into the facility is mined from land outside the area of the permit.
 
 (2) The royalty must be paid—
 
@@ -403,6 +443,12 @@ These regulations come into force on 24 May 2013.
 (4) The holder of a mining permit that includes an underground gas storage facility must also pay, for each reporting period, an *ad valorem* royalty of 5% of the sales value of any liquid petroleum extracted from the underground gas storage facility.
 
 (5) In this regulation, **original gas** means the economically recoverable gas in an underground gas storage facility before injection of gas from another permit area. The amount and value of the original gas must be determined by an independent expert who has specialist knowledge in reserves estimation and who is acceptable to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): amended, on 23 May 2013, by [regulation 8](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210753) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156983"></a>
 
@@ -455,14 +501,14 @@ where—
 
 (2) In the case of a take or pay contract or a forward sales contract,—
 
-- (a) the sale of petroleum must be included in the gross sales revenues at the actual date on which the petroleum is physically transferred to the purchaser; and
+- (a) the sale of petroleum must be included in the gross sales revenues at the date of delivery; and
 - (b) the sales price is the price received under the contract.
 
 (3) If any of the sales prices for the petroleum have been denominated in a foreign currency, the sales price to be used for calculating gross sales revenues must be translated into New Zealand dollars at the sell rate obtained. If sale proceeds are not immediately translated into New Zealand dollars, but are retained in a foreign currency, the exchange rate to be used is the mid-point between the buy and sell rates for the foreign currency on the date of sale, set by a major New Zealand registered bank.
 
-(4) Foreign currency gains and losses are non-allowable costs.
+(4) *\[Revoked\]*
 
-(5) If any gross sales revenues amount have not been determined on a fully arm’s length basis (for example, pursuant to a contract between related parties), the permit holder must value the petroleum using an arm’s length value, as approved by the Minister in accordance with [regulation 31](#DLM5156950).
+(5) If any gross sales revenues amount has not been determined on an arm’s length basis (for example, pursuant to a contract between related parties), the permit holder must value the petroleum using an arm’s length value, as approved by the Minister in accordance with [regulation 31](#DLM5156950).
 
 (6) The value of petroleum not sold, but for which royalty is payable, must be determined using an arm’s length value, as determined by the Minister in accordance with [regulation 31](#DLM5156950).
 
@@ -472,6 +518,8 @@ where—
 - (b) payments received in respect of a take or pay contract that are not recompensed with delivery of petroleum at a later date before the expiry of the permit.
 
 (8) In this regulation,—
+
+**date of delivery** means the actual date petroleum is physically delivered to a purchaser or a purchaser's agent (as in free on board sales)
 
 **forward sales contract**—
 
@@ -484,19 +532,35 @@ where—
 
 (9) For the purposes of subclause (3), **date of sale** means the date on which the sale is deemed to have occurred in accordance with GAAP.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(a): amended, on 23 May 2013, by [regulation 9(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210754) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 17(4): revoked, on 23 May 2013, by [regulation 9(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210754) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 17(5): amended, on 23 May 2013, by [regulation 9(3)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210754) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 17(8) **date of delivery**: inserted, on 23 May 2013, by [regulation 9(4)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210754) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
+
 <a id="DLM5156926"></a>
 
 #### 18 Netbacks and net forwards
 
 (1) A **netback** or a **net forward** is that portion of the sale price of petroleum that represents the cost (if any) to the permit holder of transporting, storing, and processing the petroleum between the point of valuation and the point of sale.
 
-(2) For the purposes of determining a netback or net forward, the permit holder may deduct the costs of operating dedicated transportation, storage, loading, and processing facilities (including insurance and depreciation of fixed assets involved) between the point of valuation and the point of sale.
+(2) For the purposes of determining a netback or net forward, the permit holder may deduct from gross sales revenues the costs of operating dedicated transportation, storage, loading, and processing facilities (including insurance and depreciation of fixed assets involved) between the point of valuation and the point of sale.
 
-(3) If any of the costs of transporting, storing, and processing are not considered to have been charged on a fully arm’s length basis (for example, if they have been determined pursuant to a contract between related parties), the permit holder must calculate the netbacks or net forwards using an arm’s length value, as approved by the Minister in accordance with [regulation 31](#DLM5156950).
+(3) If any of the costs of transporting, storing, and processing are not considered to have been charged on an arm’s length basis (for example, if they have been determined pursuant to a contract between related parties), the permit holder must calculate the netbacks or net forwards using an arm’s length value, as approved by the Minister in accordance with [regulation 31](#DLM5156950).
 
 (4) A netback amount must not exceed the gross sales revenues amount.
 
 (5) The capital costs of any owned transportation, storage, or processing assets are non-allowable costs and must not be used in determining a netback or net forward.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): amended, on 23 May 2013, by [regulation 10(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210757) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 18(3): amended, on 23 May 2013, by [regulation 10(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210757) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156938"></a>
 
@@ -523,7 +587,7 @@ where—
 
 #### 20 Calculation of accounting profits
 
-(1) For each reporting period, **accounting profits** (the excess of net sales revenues over the total allowable APR deductions) must be calculated in accordance with the following formula:
+(1) For each reporting period, **accounting profits** (the excess of net sales revenues over the net allowable APR deductions) must be calculated in accordance with the following formula:
 
 p = r − (a − c)
 
@@ -549,16 +613,27 @@ where—
 
 (3) For the purposes of calculating the allowable APR deductions, all costs are to be included as incurred.
 
+(3A) If capital proceeds exceed allowable APR deductions, the excess must be carried forward as a gain on disposal and applied against allowable APR deductions in subsequent reporting periods until it is fully written off.
+
 (4) Allowable APR deductions claimed must be reduced by any revenue generated by the permit holder from tangible assets for which a deduction has already been claimed up to the total deduction claimed for that tangible asset.
 
-(5) If the royalties due in a reporting period are the provisional accounting profits royalty, the royalties are provisional pending the calculation of the total decommissioning costs for the duration of the permit concerned. Once decommissioning costs carried back are taken into account (in accordance with [regulation 26](#DLM5156917)) the final accounting profits royalty must be determined.
+(5) Royalties due in a reporting period are **provisional accounting profits royalties**, pending the calculation of the total decommissioning costs for the duration of the permit concerned. Once decommissioning costs carried back are taken into account (in accordance with [regulation 26](#DLM5156917)) the final accounting profits royalty must be determined.
 
-(6) In subclause (5), **provisional accounting profits royalty** is the excess of net sales revenues over the allowable APR deductions, other than decommissioning costs carried back.
+(6) *\[Revoked\]*
 
 (7) To avoid doubt,—
 
 - (a) only those costs specified in subclause (2) as allowable APR deductions may be deducted when calculating accounting profits for accounting profits royalty purposes; and
 - (b) in accordance with [regulation 30](#DLM5156956), no deduction may be made more than once in respect of any amount expended.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 23 May 2013, by [regulation 11(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210758) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 20(3A): inserted, on 23 May 2013, by [regulation 11(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210758) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 20(5): replaced, on 23 May 2013, by [regulation 11(3)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210758) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 20(6): revoked, on 23 May 2013, by [regulation 11(4)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210758) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5158721"></a>
 
@@ -620,26 +695,28 @@ Decommissioning costs are an allowable APR deduction only once the actual decomm
 
 (2) Decommissioning costs carried back may be claimed as an allowable APR deduction in respect of any period or periods for which provisional accounting profit royalties were paid.
 
-(3) In the final royalty return in which decommissioning costs carried back are entered, the permit holder must provide a schedule setting out all tangible assets that have been included in previous royalty returns as capital costs.
+(3) For the purposes of the final royalty return, after the deduction of any ongoing monitoring costs, capital proceeds must be subtracted from the decommissioning costs carried back.
 
-(4) The schedule under subclause (3) must list—
+(4) The subsequent balance must be divided over each reporting period of the life of the permit and allocated equally over each of those periods.
 
-- (a) each land parcel, item of equipment, and other tangible asset and its original cost; and
-- (b) the means by which each tangible asset has been or will be disposed of, whether by sale, transfer, or scrapping; and
-- (c) the actual or estimated proceeds from the dispositions; and
-- (d) the reporting period in which each tangible asset that has been sold or transferred has been accounted for as capital proceeds.
+(5) Final accounting profits must be calculated for each reporting period with the allowable APR deductions for each reporting period adjusted to incorporate capital proceeds.
 
-(5) The **decommissioning costs carried back** are calculated by deducting from the decommissioning costs specified in the final royalty return such of the following as are applicable:
+(6) If there is an operating loss in any of the reporting periods, the operating loss may be carried forward in accordance with [regulation 25](#DLM5156933).
 
-- (a) the proceeds of any tangible assets, the cost of which has previously been claimed as an allowable APR deduction:
-- (b) any income received from tangible assets, including any proceeds from hire, rent, or lease of the asset:
-- (c) insurance reimbursement resulting from loss or damage to tangible assets, to the limit of the original cost of the tangible assets, except where the reimbursement is from tangible assets previously accounted for as capital proceeds.
+(7) In subclause (3), **ongoing monitoring costs** means the costs related to any ongoing monitoring required from the permit holder under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), the amount of which the chief executive has agreed with the permit holder. In agreeing an amount, any bond or monetary deposit held by a local authority for that purpose may be taken into account.
 
-(6) If tangible assets, either in whole or in part, the cost of which has previously been claimed as an allowable APR deduction, have been transferred to or in respect of any another exploration or mining permit without being sold, the sale of the assets must be treated as having occurred, with the proceeds of sale being the arm’s length value of the whole or part of the assets.
+(8) *\[Revoked\]*
 
-(7) Subclause (6) does not apply to tangible assets previously accounted for as capital proceeds.
+<details><summary>Amendment history</summary>
 
-(8) For those reporting periods to which decommissioning costs are carried back, accounting profits must be redetermined in accordance with [regulation 20](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246322) and the final royalties payable for those periods must be redetermined in accordance with [regulation 14](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246316).
+- Regulation 26(3): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 26(4): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 26(5): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 26(6): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 26(7): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 26(8): revoked, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156915"></a>
 
@@ -647,16 +724,27 @@ Decommissioning costs are an allowable APR deduction only once the actual decomm
 
 (1) **Capital proceeds** are proceeds resulting—
 
-- (a) from the sale of tangible assets, the cost of which has previously been claimed as an allowable APR:
-- (b) from insurance reimbursement resulting from loss of or damage to tangible assets (to the limit of the original cost of the tangible assets):
-- (c) proceeds of sale calculated in accordance with subclause (2) in respect of tangible assets to which that subclause applies.
+- (a) from the hire, lease, or rent of tangible assets:
+- (b) from the sale of tangible assets, the cost of which has previously been claimed as an allowable APR:
+- (c) from insurance reimbursement resulting from loss of or damage to tangible assets (to the limit of the original cost of the tangible assets):
+- (d) from proceeds of sale calculated in accordance with subclause (2) in respect of tangible assets to which that subclause applies.
 
 (2) If tangible assets, either in whole or in part, the cost of which has previously been claimed as an allowable APR, have been transferred to or in respect of another exploration or mining permit without being sold, the sale of the assets must be treated as having occurred, with the proceeds of sale being the arm’s length value of the whole or part of the assets, as the case may be.
 
-(3) For land access costs to which subclause (1)(a) applies, the original value of the land is the lesser of—
+(3) If the total gain from capital proceeds exceeds allowable APR deductions, the excess must be carried forward and applied against allowable APR deductions in subsequent reporting periods until it is fully written off.
+
+(4) For the purposes of calculating the capital proceeds from the sale of land, the original value of the land for royalty purposes is the lesser of—
 
 - (a) the actual land purchase price of that land; and
 - (b) twice the rating valuation of that land at the commencement date of the permit or at the date on which the land was purchased, whichever occurred later.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): replaced, on 23 May 2013, by [regulation 13(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210761) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 27(3): replaced, on 23 May 2013, by [regulation 13(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210761) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 27(4): inserted, on 23 May 2013, by [regulation 13(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210761) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5158733"></a>
 
@@ -670,8 +758,8 @@ If any of the production costs, indirect costs, decommissioning costs, explorati
 
 (1) If a permit holder wishes to claim a deduction for exploration costs referred to in [regulation 22](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246325), the initial amount of those costs must be agreed with the chief executive before—
 
-- (a) the filing of the first royalty return where the accounting profits royalty is required to be calculated; or
-- (b) in the case of exploration costs relating to an extension to a mining permit, the filing of the first royalty return after the extension is approved.
+- (a) the filing of the first annual royalty return where the accounting profits royalty is required to be calculated; or
+- (b) in the case of exploration costs relating to an extension to a mining permit, the filing of the first annual royalty return after the extension is approved.
 
 (2) If the permit holder is a joint venture, a partnership, or otherwise made up of 2 or more permit participants, and any of the parties wishes to claim a deduction for exploration costs referred to in [regulation 22](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246325), the permit participant concerned must identify the permits under which the exploration costs were incurred.
 
@@ -684,6 +772,13 @@ If any of the production costs, indirect costs, decommissioning costs, explorati
 - (c) the request is made at the time of the granting of the first mining permit.
 
 (5) Permit holders must keep detailed records of all exploration costs for each permit and for each reporting period in order to make a claim for those costs to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1)(a): amended, on 23 May 2013, by [regulation 14](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210763) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 29(1)(b): amended, on 23 May 2013, by [regulation 14](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210763) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5156956"></a>
 
@@ -705,7 +800,7 @@ Even if an amount expended by a permit holder falls under more than 1 category o
 - (a) the technical specification of the petroleum produced:
 - (b) the point of sale and the point of valuation for the permit:
 - (c) the nature of the market for the petroleum being sold or transferred or the asset or service being purchased or acquired:
-- (d) the average price of any petroleum sold at arm’s length by the permit holder during the reporting period:
+- (d) the average price of any petroleum sold at arm’s length by the permit holder during the reporting period concerned:
 - (e) the terms of relevant contracts or agreements and the quantities specified in those contracts or agreements:
 - (f) the provisions of relevant contracts or agreements relating to variation or renegotiation of prices:
 - (g) the state of the market for the petroleum product concerned at the time the prices in the relevant contracts or agreements were set:
@@ -713,13 +808,20 @@ Even if an amount expended by a permit holder falls under more than 1 category o
 - (i) costs paid for similar assets or services elsewhere in arm’s length transactions:
 - (j) prices recommended by international associations of governments of countries producing the petroleum product concerned:
 - (k) any provisions in joint venture operating agreements that relate to transactions between related parties:
-- (l) declarations made to the Inland Revenue Department for the purposes of fringe benefit tax.
+- (l) declarations made to the Commissioner of Inland Revenue for the purposes of fringe benefit tax.
 
 (3) In determining an appropriate value, the Minister may also take into consideration that petroleum used as a process fuel, or otherwise exchanged or removed from a permit without sale, may have a lesser value than a similar product being marketed.
 
 (4) In determining arm’s length value, the Minister may seek advice from experts.
 
 (5) The Minister's determination is final.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(2)(d): amended, on 23 May 2013, by [regulation 15(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210764) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 31(2)(l): amended, on 23 May 2013, by [regulation 15(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210764) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5158735"></a>
 
@@ -802,15 +904,17 @@ An interim royalty return must include—
   - (vii) the closing stocks; and
   - (viii) any allowable netbacks or net forwards; and
 - (b) a calculation of the *ad valorem* royalty for the reporting period; and
-- (c) a calculation of any allowable APR deductions and the provisional accounting profits royalty for the reporting period that includes the following information:
+- (c) a calculation of any net allowable APR deductions and the provisional accounting profits royalty for the reporting period that includes the following information:
   - (i) production costs; and
   - (ii) capital costs; and
   - (iii) indirect costs; and
   - (iv) decommissioning costs; and
   - (v) the operating and capital overhead allowance; and
   - (vi) the operating losses and capital costs carried forward from the previous reporting period; and
+  - (vii) capital proceeds; and
 - (d) a statement of the royalty payable for the reporting period; and
-- (e) a declaration signed by the permit holder stating that the annual royalty return is correct.
+- (e) the permit number; and
+- (f) a declaration signed by the permit holder stating that the annual royalty return is correct.
 
 (2) Despite subclause (1), the information specified in paragraph (c) of that subclause is not required to be included in the return if—
 
@@ -820,25 +924,43 @@ An interim royalty return must include—
 
 (3) Despite subclause (1), a statement supplied under paragraph (a) of that subclause may comprise a summation of any net sales revenue details if the permit holder has already supplied an interim royalty return in accordance with [regulation 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) that covers the period to which the annual royalty return relates.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1)(c): amended, on 23 May 2013, by [regulation 16(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210765) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 37(1)(c)(vii): inserted, on 23 May 2013, by [regulation 16(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210765) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 37(1)(e): replaced, on 23 May 2013, by [regulation 16(3)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210765) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 37(1)(f): inserted, on 23 May 2013, by [regulation 16(3)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210765) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
+
 <a id="DLM5158740"></a>
 
 #### 38 Final royalty return: contents
 
 A final royalty return must include—
 
-- (a) the information required for an annual royalty return as specified in [regulation 37](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355); and
-- (b) details of any allowable APR deductions (other than decommissioning costs or decommissioning costs carried back) that the permit holder is claiming for the return, including—
+- (a) the information required for an annual royalty return as specified in [regulation 37(1)(a) to (c)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355); and
+- (b) details of any net allowable APR deductions (other than decommissioning costs or decommissioning costs carried back) that the permit holder is claiming for the return, including—
   - (i) production costs; and
   - (ii) capital costs; and
   - (iii) indirect costs; and
   - (iv) decommissioning costs; and
   - (v) the operating and capital overhead allowance; and
   - (vi) the operating losses and capital costs carried forward from all previous reporting periods; and
+  - (vii) capital proceeds; and
 - (c) details of the decommissioning costs carried back and any recapture of capital expenditure deductions; and
 - (d) a calculation of the *ad valorem* royalty and final accounting profits royalty for any reporting period over the life of the permit for which provisional accounting profits were paid; and
 - (e) a statement of any refund or overpayment of provisional accounting profits royalty claimed; and
 - (f) a statement of the royalty payable for the reporting period (if any); and
 - (g) a declaration signed by the permit holder stating that the final royalty return is correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(a): amended, on 23 May 2013, by [regulation 17(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210766) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 38(b): amended, on 23 May 2013, by [regulation 17(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210766) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 38(b)(vii): inserted, on 23 May 2013, by [regulation 17(3)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210766) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5158741"></a>
 
@@ -849,7 +971,7 @@ A final royalty return must include—
 (2) A royalty return may comprise separate returns from each permit participant detailing each participant's share of the following:
 
 - (a) net sales revenues (in accordance with [regulation 37(1)(a)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355); and
-- (b) allowable APR deductions (in accordance with [regulation 37(1)(c)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355); and
+- (b) net allowable APR deductions (in accordance with [regulation 37(1)(c)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355); and
 - (c) royalty liability (in accordance with [regulation 37(1)(d)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355); and
 - (d) if a final royalty return,—
   - (i) decommissioning costs carried back; and
@@ -867,6 +989,12 @@ A final royalty return must include—
 
 - (a) a separate annual royalty return for the balance of the current reporting period starting from the day after the date of transfer of the participating interest; and
 - (b) if applicable, any separate interim royalty returns for the same period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(2)(b): amended, on 23 May 2013, by [regulation 18](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210767) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+
+</details>
 
 <a id="DLM5158742"></a>
 
@@ -940,28 +1068,53 @@ Each royalty return must be accompanied by a statement, in the form prescribed b
 
 Michael Webster, <br>for Clerk of the Executive Council.
 
-<a id="DLM5158747"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 24 May 2013, provide for the calculation and payment of, and reporting requirements relating to, petroleum mining royalties.
-
-*[Regulations 1](#DLM5156973) and [2](#DLM5156975)* relate to the Title and commencement.
-
-*[Part 1](#DLM5156977)* concerns preliminary matters. It specifies which of these regulations apply to various petroleum exploration and petroleum mining permits. None of these regulations apply to petroleum prospecting permits. Amongst other things, *Part 1* also defines terms that are used in these regulations.
-
-*[Part 2](#DLM5156979)* concerns royalties for petroleum and contains 2 subparts.
-
-*[Subpart 1](#DLM5156981)* specifies when royalties are payable and the rates of royalties. Royalties are payable on the sale, use, exchange, removal, storage, and flaring of petroleum or gas. The rates of royalties payable differ depending on various specified circumstances.
-
-*[Subpart 2](#DLM5156983)* sets out how to calculate the various revenues, profits, and deductions that are used to determine royalties under these regulations.
-
-*[Part 3](#DLM5156903)* sets out the reporting periods for royalties, the timing of returns and payments that must be made, circumstances in which a refund may be paid, and reports and records that must be kept to verify royalty calculations. It also provides a transitional arrangement for permits that exist on the commencement of the [Crown Minerals Amendment Act 2013](../../../act/public/2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) that have a reporting period other than a calendar year.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 April 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Crown Minerals (Royalties for Petroleum) Regulations 2013. The reprint incorporates all the amendments to the regulations as at 23 May 2013, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210734) (SR 2013/151)
