@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2013
+**Version as at:** 24 May 2013
 
 **Assent:** 22 July 1991
 
@@ -11508,6 +11508,8 @@ On and from the date on which the relevant PHT requirement comes into force, no 
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM236094"></a>
 
 ### Subpart 3 Order in which applications by existing consent holders are to be processed
@@ -13748,7 +13750,7 @@ the Minister may recommend that the order be amended, and the Governor-General m
 
 <a id="DLM236787"></a>
 
-#### 218 Meaning of **subdivision of land**
+#### 218 Meaning of subdivision of land
 
 (1) In this Act, the term **subdivision of land** means—
 
@@ -19379,7 +19381,7 @@ then the total amount of geothermal water which the holder of those permits shal
 - (aa) refund or remission of rentals, the Minister:
 - (b) all other conditions and provisions, the consent authority concerned.
 
-(5) Subsections (2) to (7) of [section 108](70-crown-minerals-act-1991.md#DLM247316) of the Crown Minerals Act 1991, with all necessary modifications, shall apply in respect of every water permit or coastal permit to which this section applies, as if references in those subsections to an existing privilege were references to such a water permit or such a coastal permit, as the case may require.
+(5) Clause 15(2) to (6) of [Schedule 1](70-crown-minerals-act-1991.md#DLM247367) of the Crown Minerals Act 1991, with all necessary modifications, shall apply in respect of every water permit or coastal permit to which this section applies, as if references in those subsections to an existing privilege were references to such a water permit or such a coastal permit, as the case may require.
 
 (6) Where a permit resulting from a licence under the Geothermal Energy Act 1953 would, but for this subsection, not expire by the 35th anniversary of the date of commencement of this Act, the permit shall be deemed to include a condition to the effect that it finally expires on the 35th anniversary of the date of commencement of this Act, and that condition shall have effect in place of any other provision as to duration.
 
@@ -19390,6 +19392,7 @@ then the total amount of geothermal water which the holder of those permits shal
 - Section 387(1): amended, on 7 July 1993, by [section 180(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 387(4)(aa): inserted, on 2 September 1996, by [section 21](../1996/160-resource-management-amendment-act-1996.md#DLM407480) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 387(5): replaced, on 1 October 1991, by section 2(2) of the Crown Minerals Amendment Act 1991 (1991 No 102).
+- Section 387(5): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 387(6): inserted, on 7 July 1993, by [section 180(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 387(7): inserted, on 7 July 1993, by [section 180(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303710) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -23441,7 +23444,7 @@ see section 2
 
 (1) Sections 18 to 23 come into force on the day after the date on which this Act receives the Royal assent.
 
-(2) The rest of this Act comes into force on 1August 2003.
+(2) The rest of this Act comes into force on 1 August 2003.
 
 ## Part 2 Amendments and repeals of other enactments, transitional provisions, and savings
 
@@ -23860,7 +23863,7 @@ The amendments made by this Act apply to a national policy statement whether the
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23900,6 +23903,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157)
 
