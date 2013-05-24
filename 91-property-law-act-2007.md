@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 24 May 2013
 
 **Assent:** 4 October 2007
 
@@ -5742,9 +5742,15 @@ In this subpart,—
 
 - (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); or
-- (c) [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991.
+- (c) the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 1952 No 51 [ss 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [129A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 325(6)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM969578"></a>
 
@@ -5847,9 +5853,15 @@ In determining an application for an order under [section 328](#DLM969585), the 
 
 - (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); or
-- (c) [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991.
+- (c) the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 1952 No 51 [s 129B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 330(5)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM969588"></a>
 
@@ -6036,9 +6048,15 @@ This subpart applies to—
 
 - (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); or
-- (c) [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991.
+- (c) the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 [Partition Act 1539](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1539/1-partition-act-1539.md), 31 Hen 8, c 1 (Imp); [Partition Act 1540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/32-partition-act-1540.md), 32 Hen 8, c 32 (Imp); 1952 No 51 [ss 140–143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 339(6)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM969600"></a>
 
@@ -8487,7 +8505,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8527,6 +8545,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
