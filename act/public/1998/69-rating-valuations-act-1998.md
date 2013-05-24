@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Rating Valuations Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 24 May 2013
 
 **Assent:** 23 June 1998
 
@@ -89,7 +89,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** means a territorial authority or regional council
 
-**minerals** includes all minerals, metals, coal, oil, kauri gum, clay, stone, gravel, sand, precious stones, and water; and includes petroleum within the meaning of [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991
+**minerals** includes all minerals, metals, coal, oil, kauri gum, clay, stone, gravel, sand, precious stones, and water; and includes petroleum within the meaning of [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -133,6 +133,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **improvements**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 **improvements** paragraph (a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 **local authority**: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **minerals**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2 **occupier**: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 **owner**: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 **ratepayer**: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
@@ -1609,7 +1610,7 @@ This Act is the Local Government (Rating) Act 2002.
 
 ### 1 General
 
-This is a reprint of the Rating Valuations Act 1998. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rating Valuations Act 1998. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1649,6 +1650,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
