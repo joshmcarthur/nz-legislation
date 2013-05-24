@@ -2,16 +2,16 @@
 title: "Forestry Encouragement Act 1962"
 work: "act/public/1962/20"
 number: "1962 No 20"
-assent: "1962-11-08"
+assent: "1962-11-07"
 ---
 
 <a id="DLM339607"></a>
 
 # Forestry Encouragement Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/20-farm-forestry-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/20-farm-forestry-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/20-farm-forestry-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/20/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/20-farm-forestry-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/20-farm-forestry-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/20-farm-forestry-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/20/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 24 May 2013
 
 **Former title:** Farm Forestry Act 1962
 
@@ -61,7 +61,7 @@ This Act may be cited as the Forestry Encouragement Act 1962.
 
 **forestry encouragement agreement** includes a farm forestry agreement entered into in accordance with this Act before the passing of the Forestry Encouragement Amendment Act 1965
 
-**lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment, including a permit within the meaning of [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991; and **lessee** has a corresponding meaning
+**lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment, including a permit within the meaning of [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991; and **lessee** has a corresponding meaning
 
 **Minister** means the Minister of Forests
 
@@ -72,6 +72,7 @@ This Act may be cited as the Forestry Encouragement Act 1962.
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **forestry encouragement agreement**: inserted, on 28 October 1965, by section 6(2) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
+- Section 2(1) **lease**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **lease**: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -132,10 +133,10 @@ provided that no such agreement shall be entered into with the lessee of any lan
 
 - (a) by delivering it to the person to whom it has to be given; or
 - (b) by leaving it at the usual or last known place of abode in New Zealand of that person; or
-- (c) by sending it by post in a registered letter addressed to that person at his usual or last known place of abode in New Zealand.
+- (c) by sending it by post in a registered letter addressed to that person at his usual or last known place of abode in New Zealand; or
 - (d) by delivering or leaving it at or sending it by registered post to the registered office in the case of a company or the principal office or place of business in the case of a local authority or other body, whether corporate or unincorporate.
 
-(7) Any forestry encouragement agreement which varies supplements or is in substitution for an earlier forestry encouragement agreement (whether that agreement is registered or not) may be registered under this section.
+(7) Any forestry encouragement agreement that varies, supplements, or is in substitution for an earlier forestry encouragement agreement (whether that agreement is registered or not) may be registered under this section.
 
 (7A) For the purpose of [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, every forestry encouragement agreement shall be deemed to create an interest in the land to which it relates.
 
@@ -288,7 +289,7 @@ provided that, in the case of Maori freehold land within the meaning of the Maor
 
 ### 1 General
 
-This is a reprint of the Forestry Encouragement Act 1962. The reprint incorporates all the amendments to the Act as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Forestry Encouragement Act 1962. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -328,6 +329,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
