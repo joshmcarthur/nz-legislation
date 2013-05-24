@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Crown Minerals (Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2009-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2009
+**Version as at:** 24 May 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -50,11 +50,9 @@ These regulations come into force on 1 July 2007.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**accounting profits royalty** means an accounting profits royalty calculated in accordance with the relevant minerals programme
-
 **Act** means the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535)
 
-*ad valorem* **royalty** means an *ad valorem* royalty calculated in accordance with the relevant minerals programme
+**calendar year** means a period of 12 months ending with 31 December
 
 **co-ordinates** means—
 
@@ -71,16 +69,14 @@ These regulations come into force on 1 July 2007.
 
 **enclave** means an area of land within the boundaries of a permit area or proposed permit area which, for the purposes of the permit or proposed permit, is to be treated as being excluded from the permit area or proposed permit area
 
+**form prescribed by the chief executive** includes, where applicable, also in the manner prescribed by the chief executive
+
 **gas**—
 
 - (a) means all gaseous petroleum capable of being produced from wells; and
 - (b) includes wet gas and residual gas remaining after the extraction of condensate from wet gas
 
-**half-year** means the 6-month period ending on the last day of June or December in each calendar year
-
 **map** has the meaning set out in [regulation 4](#DLM438007)
-
-**net sales revenue** means net sales revenue calculated in accordance with the relevant minerals programme
 
 **particulars** means a person's full name, address for service, email address, and contact telephone number
 
@@ -91,11 +87,11 @@ These regulations come into force on 1 July 2007.
 - (a) in relation to an application for a permit, means the unbroken area (bounded by defined lines and any coastline, sovereign, territorial, or other boundary) to which the application relates; and
 - (b) in any other case, means the unbroken area (bounded by defined lines and any coastline, sovereign, territorial, or other boundary) in relation to which the permit holder concerned has been granted a permit
 
+**Petroleum Resources Management System** means the system of that name developed and published by the Society of Petroleum Engineers and available on the Society's Internet site
+
 **prescribed fee** means the fee payable under the [Crown Minerals (Petroleum Fees) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md)
 
-**quarter-year** means the 3-month period ending on the last day of March, June, September, or December in each calendar year
-
-**reference number**, in relation to a permit, means any unique identifying number for the permit that the Secretary may allocate to it for the purposes of [section 91](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246782) of the Act
+**reference number**, in relation to a permit, means any unique identifying number for the permit that the chief executive may allocate to it for the purposes of [section 91](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246782) of the Act
 
 **survey** means a survey, investigation, or specialised study undertaken in relation to a permit area or samples from a permit area
 
@@ -106,11 +102,23 @@ These regulations come into force on 1 July 2007.
 - (a) means a borehole drilled for the purpose of exploring for, appraising, or obtaining petroleum; and
 - (b) includes a borehole producing or associated with producing petroleum.
 
+(1A) For the purposes of these regulations, a **discovery** is established in the circumstances where there are significant moveable hydrocarbons present in the drilling column resulting from exploration or appraisal well-drilling, or well-stimulation, and the moveable hydrocarbons are related to a subsurface deposit that can be established through testing, sampling, or logging.
+
 (2) Unless the context otherwise requires, any term used but not defined in these regulations, but defined in the Act, has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **accounting profits royalty**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **ad valorem royalty**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **calendar year**: inserted, on 24 May 2013, by [regulation 4(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **form prescribed by the chief executive**: inserted, on 24 May 2013, by [regulation 4(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **half-year**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **net sales revenue**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 - Regulation 3(1) **permit**: inserted, on 11 June 2009, by [regulation 4](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020937) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
+- Regulation 3(1) **Petroleum Resources Management System**: inserted, on 24 May 2013, by [regulation 4(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **quarter-year**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **reference number**: amended, on 24 May 2013, by [regulation 47(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1A): inserted, on 24 May 2013, by [regulation 4(3)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
 </details>
 
@@ -153,9 +161,23 @@ In these regulations, unless the context otherwise requires, **map**,—
 
 (2) For the purposes of these regulations, turning points must be described using the official geodetic datum for the time being approved by the Surveyor-General.
 
+(3) For the purposes of these regulations, turning points must be rounded to the nearest minute.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): inserted, on 24 May 2013, by [regulation 5](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156521) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438012"></a>
 
-## Part 1 Documents, prescribed forms, and related matters
+## Part 1 Matters relating to documents and other required information
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 24 May 2013, by [regulation 6](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156522) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438013"></a>
 
@@ -166,59 +188,73 @@ In these regulations, unless the context otherwise requires, **map**,—
 - (a) each person; or
 - (b) a person authorised to sign on behalf of each person.
 
-(2) A document required to be signed by a permit holder under these regulations must, if the permit holder is more than 1 person, be signed by—
+(2) A document required to be signed by a permit holder under these regulations must, if the permit holder comprises 2 or more permit participants, be signed by—
 
-- (a) each person; or
-- (b) a person authorised to sign on behalf of each person.
+- (a) each permit participant; or
+- (b) a person authorised to sign on behalf of each permit participant.
 
 (3) A document that is required to be signed under these regulations may be signed in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): replaced, on 24 May 2013, by [regulation 7](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156523) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438014"></a>
 
-#### 7 Address of Secretary for sending of documents and things
+#### 7 Form of documents if not prescribed by chief executive
 
-A permit holder who is required to send to the Secretary any document or thing under these regulations must send it to the address—
+(1) This regulation applies if any information, document, or other thing must be provided in a form prescribed by the chief executive and no such form has been prescribed.
 
-- (a) supplied to the permit holder by the Secretary when the permit was granted; or
-- (b) notified from time to time by the Secretary in writing to the permit holder.
+(2) The information, document, or other thing must nevertheless be provided in a form and in a manner acceptable to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 24 May 2013, by [regulation 8](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156524) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 ### Format requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 8](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156524) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438016"></a>
 
 #### 8 Written documents
 
-A requirement in these regulations that a document must be in writing is met if—
+<details><summary>Amendment history</summary>
 
-- (a) the document is provided electronically; and
-- (b) it is readily accessible so as to be usable for subsequent reference.
+- Regulation 8: revoked, on 24 May 2013, by [regulation 8](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156524) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM438017"></a>
 
 #### 9 Documents must be provided to Secretary electronically
 
-(1) All documents to be provided to the Secretary under these regulations must—
+<details><summary>Amendment history</summary>
 
-- (a) be sent electronically; and
-- (b) be readily accessible so as to be usable for subsequent reference.
+- Regulation 9: revoked, on 24 May 2013, by [regulation 8](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156524) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-(2) All raw data and processed data to be provided to the Secretary under these regulations must be—
+</details>
 
-- (a) provided in a digital form acceptable to the Secretary; and
-- (b) accompanied by metadata that complies with accepted industry standards.
-
-(3) All spatial information (including any elevations) to be provided to the Secretary under these regulations, whether embedded in documents or as separate digital data, must identify the datum and, if applicable, projection used.
-
-(4) This regulation is subject to [regulations 10](#DLM438018) and [12](#DLM438020).
+*\[Revoked\]*
 
 <a id="DLM438018"></a>
 
 #### 10 Headers for digital seismic survey data
 
-Digital data collected from a seismic survey that is to be provided to the Secretary under [regulation 44(3)(e)](#DLM438071) must be provided with the following information in the headers:
+Digital data collected from any seismic survey must include in the headers—
 
 - (a) the survey name:
-- (b) the line name:
+- (b) the line name for two-dimensional surveys or in-line range for three-dimensional surveys:
 - (c) the date the data was acquired:
 - (d) the acquisition company (including the name of the vessel or crew) and the acquisition parameters of the survey:
 - (e) the processing information, including—
@@ -227,86 +263,140 @@ Digital data collected from a seismic survey that is to be provided to the Secre
   - (iii) the gain curve; and
   - (iv) the bandpass filter; and
   - (v) the polarity and phase:
+  - (vi) the details of the legal person (not an individual) that undertook the processing:
+  - (vii) the year of processing:
+  - (viii) the seismic reference datum:
+  - (ix) the data type (stack or gather):
 - (f) the projection, datum, spheroid, and co-ordinate units:
 - (g) the sample interval:
-- (h) the shot-to-trace relationship:
+- (h) the shot-to-trace relationship for two-dimensional surveys:
 - (i) the trace length:
 - (j) the trace header format:
-- (k) the trace header byte locations for line number, common depth point, and shot point numbers, and station locations:
-- (l) for three-dimensional surveys, the corner points.
+- (l) for two-dimensional data, the trace header byte locations for shot points, common depth points, or station locations, and the X and Y co-ordinate locations:
+- (k) for three-dimensional data, the trace header byte locations for in-line and crossline numbers, and the X and Y co-ordinate locations:
+- (m) for three-dimensional surveys, the corner points:
+- (n) if data was processed, how it was processed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: replaced, on 24 May 2013, by [regulation 9](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156526) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438019"></a>
 
 #### 11 Form specified or described on website is acceptable to Secretary
 
-(1) A document is in a form acceptable to the Secretary if it is provided in a form that is specified or described on a Ministry of Economic Development website.
+<details><summary>Amendment history</summary>
 
-(2) If no form is specified or described on a Ministry of Economic Development website, the document must be provided in accordance with [regulation 9(1)](#DLM438017).
+- Regulation 11: revoked, on 24 May 2013, by [regulation 10](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156528) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-(3) Subclause (2) is for the avoidance of doubt.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM438020"></a>
 
 #### 12 Secretary may dispense with regulation 9 requirements
 
-In any particular case, the Secretary may at his or her absolute discretion dispense with 1 or more of the requirements of [regulation 9](#DLM438017).
+<details><summary>Amendment history</summary>
+
+- Regulation 12: revoked, on 24 May 2013, by [regulation 10](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156528) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+*\[Revoked\]*
 
 ### Extensions and exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 11](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156529) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438022"></a>
 
 #### 13 Permit holder may apply for extension of time within which document or thing must be provided
 
-(1) A permit holder may apply to the Secretary, in writing, to extend the period of time within which the permit holder must provide to the Secretary any document or thing under these regulations.
+(1) A permit holder may apply to the chief executive, in writing, to extend the period of time within which the permit holder must provide to the chief executive any document or thing under these regulations.
 
-(2) The Secretary must—
+(2) The chief executive must—
 
 - (a) grant the application (on any terms that he or she thinks fit); or
 - (b) reject the application.
 
-(3) This regulation does not apply to any document or thing to be provided under [regulation 45](#DLM438073), [54](#DLM438085), [55](#DLM438087), or [56](#DLM438088).
+(3) This regulation does not apply to any document or thing to be provided under [regulation 45](#DLM438073).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 13(2): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 13(3): amended, on 24 May 2013, by [regulation 12](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156530) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438023"></a>
 
 #### 14 Permit holder may apply for exemption from requirement to provide document or thing
 
-(1) A permit holder may apply to the Secretary, in writing, for an exemption from providing to the Secretary any document or thing required to be provided by the permit holder to the Secretary under these regulations.
+(1) A permit holder may apply to the chief executive, in writing, for an exemption from providing to the chief executive any document or thing required to be provided by the permit holder to the chief executive under these regulations.
 
-(2) The Secretary must—
+(2) The chief executive must—
 
 - (a) grant the application if he or she is satisfied that it is not reasonable or practicable for the permit holder to provide the document or thing; or
 - (b) reject the application.
 
-(3) This regulation does not apply to any document or thing to be provided under [regulation 45](#DLM438073), [54](#DLM438085), [55](#DLM438087), or [56](#DLM438088).
+(3) This regulation does not apply to any document or thing to be provided under [regulation 45](#DLM438073).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 14(2): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 14(3): amended, on 24 May 2013, by [regulation 13](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156531) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 ### Prescribed forms
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 14](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156532) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438025"></a>
 
 #### 15 Prescribed forms
 
-(1) The prescribed forms for the purposes of [section 23(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act are as follows:
+<details><summary>Amendment history</summary>
 
-- (a) for a prospecting permit, [form 1](#DLM438300) of Schedule 1 and the information required under [regulation 17(2)(b)](#DLM438030):
-- (b) for an exploration permit (unless allocated by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act), [form 1](#DLM438300) of Schedule 1 and the information required under [regulation 18(2)(b)](#DLM438031):
-- (c) for a mining permit (unless allocated by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act), [form 1](#DLM438300) of Schedule 1 and the information required under [regulation 19(2)(b)](#DLM438032).
+- Regulation 15: revoked, on 24 May 2013, by [regulation 14](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156532) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-(2) The prescribed form for the purposes of [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act is [form 2](#DLM438304) of Schedule 1 and the information required under [regulation 29(2)](#DLM438046).
+</details>
 
-(3) The prescribed forms for the purposes of [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act are as follows:
-
-- (a) for the transfer or lease of a permit, [form 3](#DLM438307) of Schedule 1 and the information required under [regulation 24(2)](#DLM438037):
-- (b) for any other dealing with a permit, [form 3](#DLM438307) of Schedule 1 and the information required under [regulation 24(4)](#DLM438037).
-
-(4) The prescribed form for the purposes of [section 83(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Act is [form 4](#DLM438309) of Schedule 1.
+*\[Revoked\]*
 
 ### Prescribed information
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 15](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156533) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438027"></a>
 
-#### 16 Prescribed information for purposes of section 90A(1) of Act
+#### 16 Prescribed information for purposes of section 90B(1) of Act
 
-The information provided under [regulation 39(2)(b)](#DLM438062) that relates to [clauses 17 and 18](#DLM1329602) of Part 2 of Schedule 6 is prescribed information for the purposes of [section 90A(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246779) of the Act.
+The information provided under [regulation 39(2)(b)](#DLM438062) that relates to items 1, 17, 18, 21, and 23 of [Part 2](#DLM1193121) of Schedule 6 is prescribed information for the purposes of [section 90B(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5231035) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16 heading: amended, on 24 May 2013, by [regulation 16(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156534) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 16: amended, on 24 May 2013, by [regulation 16(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156534) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438028"></a>
 
@@ -318,44 +408,52 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 
 #### 17 Application for prospecting permit
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for a prospecting permit must be in [form 1](#DLM438300) of Schedule 1 and signed by the applicant.
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for a prospecting permit must be in the form prescribed by the chief executive and signed by the applicant.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 1](#DLM1191603) of Schedule 2.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 24 May 2013, by [regulation 17](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156535) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 17(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438031"></a>
 
 #### 18 Application for exploration permit (unless allocated by public tender)
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for an exploration permit must be in [form 1](#DLM438300) of Schedule 1 and signed by the applicant.
+<details><summary>Amendment history</summary>
 
-(2) The application must be accompanied by—
+- Regulation 18: revoked, on 24 May 2013, by [regulation 18](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156536) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-- (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information described in [Part 2](#DLM1191604) of Schedule 2.
+</details>
 
-(3) This regulation does not apply to any process by which a permit is offered for allocation by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act.
+*\[Revoked\]*
 
 <a id="DLM438032"></a>
 
 #### 19 Application for mining permit (unless allocated by public tender)
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for a mining permit must be in [form 1](#DLM438300) of Schedule 1 and signed by the applicant.
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for a mining permit must be in the form prescribed by the chief executive and signed by the applicant.
 
 (2) The application must be accompanied by—
 
-- (a) the prescribed fee or evidence of it having been paid; and
-- (b) a statement of the technical qualifications and financial resources of the applicant; and
-- (c) a map of the permit area; and
-- (d) the particulars of the operator or proposed operator of the permit; and
-- (e) a report that—
-  - (i) sets out the reserves and proposed work programme for the development of the field concerned; and
-  - (ii) includes the information described in [Schedule 3](#DLM438315); and
-- (f) if the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit.
+- (a) the prescribed fee or evidence that it has been paid; and
+- (b) the information described in [Part 2](#DLM1191604) of Schedule 2.
 
 (3) This regulation does not apply to any process by which a permit is offered for allocation by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 24 May 2013, by [regulation 19(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156537) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 19(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 19(2): replaced, on 24 May 2013, by [regulation 19(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156537) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438033"></a>
 
@@ -365,21 +463,29 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the reference number of the permit concerned; and
-- (c) a map showing the boundaries of the area of land for which the extension is sought in relation to the existing permit area; and
-- (d) a statement of the reasons why, in the permit holder's opinion, the Minister should extend the area to which the permit relates that includes a discussion of any proposed amendments to the current work programme for the permit.
+- (c) a report that includes the information described in—
+  - (i) [subpart 1](#DLM5228580) of Part 3 of Schedule 2, if the application is to extend the area of land to which a permit relates following a discovery; or
+  - (ii) [subpart 2](#DLM5228583) of Part 3 of Schedule 2, if the application is to extend the area of land for an exploration permit and no discovery has been made.
+- (d) *\[Revoked\]*
 
-(2) The application and accompanying material must be lodged with the Secretary.
+(2) The application and accompanying material must be lodged with the chief executive.
 
-(3) For the purposes of subclause (1)(c), the boundaries of the area of land for which the extension is sought must be located and defined on the map by—
+(3) *\[Revoked\]*
 
-- (a) lines of latitude or longitude, if practicable to do so; or
-- (b) straight line edges between turning points, in any other case.
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1)(c): replaced, on 24 May 2013, by [regulation 20(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156538) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 20(1)(d): revoked, on 24 May 2013, by [regulation 20(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156538) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 20(2): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 20(3): revoked, on 24 May 2013, by [regulation 20(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156538) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438034"></a>
 
 #### 21 Application to extend duration of exploration permit (unless for purpose of discovery appraisal)
 
-(1) An application to the Minister under [section 37(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act to extend the duration of an exploration permit must be signed by the permit holder and accompanied by—
+(1) An application to the Minister under [clause 7](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5239327) of Schedule 1 of the Act to extend the duration of an exploration permit must be signed by the permit holder and accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the reference number of the permit concerned; and
@@ -389,42 +495,59 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
   - (i) its objectives; and
   - (ii) a discussion of any options proposed for surrender of the permit and when they may be exercised.
 
-(2) The application and accompanying material must be lodged with the Secretary.
+(2) The application and accompanying material must be lodged with the chief executive.
 
 (3) For the purposes of subclause (1)(d), the boundaries of the area of land to which the extension relates must be located and defined on the map by—
 
 - (a) lines of latitude or longitude, if practicable to do so; or
 - (b) straight line edges between turning points, in any other case.
 
-(4) This regulation does not apply to an application to extend the duration of an exploration permit for the purpose of appraising a discovery.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): amended, on 24 May 2013, by [regulation 21(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156539) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 21(4): revoked, on 24 May 2013, by [regulation 21(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156539) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438035"></a>
 
 #### 22 Application to extend duration of exploration permit for purpose of discovery appraisal
 
-(1) An application to the Minister under [section 37(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act to extend the duration of an exploration permit for the purpose of appraising a discovery must be signed by the permit holder and accompanied by—
+(1) An application to the Minister under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act to extend the duration of an exploration permit for the purpose of appraising a discovery must be signed by the permit holder and accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the reference number of the permit concerned; and
-- (c) a statement of the duration of the extension sought; and
-- (d) a map of the existing permit area showing the boundaries of the area of land within it to which the extension of duration relates; and
-- (e) a statement setting out the proposed work programme for the appraisal, including its objectives; and
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
 - (f) subject to subclause (4), a report that includes the information described in [Schedule 4](#DLM438316).
 
-(2) The application and accompanying material must be lodged with the Secretary.
+(2) The application and accompanying material must be lodged with the chief executive.
 
-(3) For the purposes of subclause (1)(d), the boundaries of the area of land to which the extension relates must be located and defined on the map by—
-
-- (a) lines of latitude or longitude, if practicable to do so; or
-- (b) straight line edges between turning points, in any other case.
+(3) *\[Revoked\]*
 
 (4) A report for the purposes of subclause (1)(f) is not required to include all of the information described in [Schedule 4](#DLM438316) if—
 
-- (a) the permit holder concerned asks the Secretary, in writing, for permission to omit from the report certain information described in the schedule; and
-- (b) the Secretary grants the request, in writing, on the grounds that he or she is satisfied that—
+- (a) the permit holder concerned asks the chief executive, in writing, for permission to omit from the report certain information described in that schedule; and
+- (b) the chief executive grants the request, in writing, on the grounds that he or she is satisfied that—
   - (i) the permit holder does not have the information; or
   - (ii) the permit holder does not have the information in an appropriate form; or
   - (iii) it would be unreasonable to require the permit holder to provide the information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 24 May 2013, by [regulation 22(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156540) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(1)(c): revoked, on 24 May 2013, by [regulation 22(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156540) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(1)(d): revoked, on 24 May 2013, by [regulation 22(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156540) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(1)(e): revoked, on 24 May 2013, by [regulation 22(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156540) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(2): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(3): revoked, on 24 May 2013, by [regulation 22(3)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156540) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(4)(a): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 22(4)(b): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438036"></a>
 
@@ -434,64 +557,49 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the reference number of the permit concerned; and
-- (c) a statement of the duration of the extension sought; and
-- (d) a statement of the reasons why, in the permit holder's opinion, the Minister should extend the duration of the permit that includes information on the following matters:
-  - (i) the work programme to be carried out during the proposed extension period and its objectives; and
-  - (ii) the results of activities undertaken by the permit holder in the permit area to date; and
-  - (iii) the geology and petroleum potential of the permit area; and
-  - (iv) details of any modifications to the existing work programme, production schedule, or proposed level of expenditure required to deplete the field; and
-- (e) an explanation as to why the discovery to which the permit relates cannot be economically depleted before the current permit expires; and
-- (f) a report that includes so much of the information described in [regulation 19(2)(e)](#DLM438032) as relates to an application under this regulation.
+- (c) the information described in [Part 4](#DLM5228590) of Schedule 2; and
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
+- (f) a report that includes so much of the information described in [Part 2](#DLM5228574) of Schedule 2 as relates to an application under this regulation.
 
-(2) The application and accompanying material must be lodged with the Secretary.
-
-<a id="DLM438037"></a>
-
-#### 24 Application for permit holder to transfer, lease, or otherwise deal with permit
-
-(1) An application to the Minister under [section 41(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act for the Minister's consent to an agreement that transfers or leases a permit must be—
-
-- (a) in [form 3](#DLM438307) of Schedule 1; and
-- (b) signed by the permit holder; and
-- (c) lodged with the Secretary.
-
-(2) An application under subclause (1) must be accompanied by—
-
-- (a) the prescribed fee or evidence of it having been paid; and
-- (b) the reference number of the permit concerned; and
-- (c) the name of the permit holder; and
-- (d) the particulars of any proposed new operator of the permit; and
-- (e) the particulars of any proposed new permit holder for the permit; and
-- (f) if any proposed new permit holder is a New Zealand company, the address of its registered office and the unique number assigned to the company on its incorporation (commonly referred to as its Companies Office number); and
-- (g) if any proposed new permit holder is 2 or more persons, an explanation of each person's proposed interest in the permit; and
-- (h) a statement setting out the reasons why, in the permit holder's opinion, the Minister should consent to the agreement being entered into that includes details of the technical qualifications and financial resources of any proposed new permit holder; and
-- (i) an executed copy of the agreement that requires the Minister's consent.
-
-(3) An application to the Minister under [section 41(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act for the Minister's consent to an agreement to otherwise deal with a permit must be—
-
-- (a) in [form 3](#DLM438307) of Schedule 1; and
-- (b) signed by the permit holder; and
-- (c) lodged with the Secretary.
-
-(3A) If the permit holder is more than 1 person, [regulation 6(2)](#DLM438013) is satisfied, for the purposes of subclause (3) of this regulation, if the application is signed by the permit holder to whom the dealing directly relates.
-
-(4) An application under subclause (3) must be accompanied by—
-
-- (a) the prescribed fee or evidence of it having been paid; and
-- (b) the reference number of the permit concerned; and
-- (c) the name of the permit holder; and
-- (d) a statement setting out the reasons why, in the permit holder's opinion, the Minister should consent to the dealing; and
-- (e) an executed copy of the agreement that requires the Minister's consent.
-
-(5) For the purposes of this regulation, **otherwise deal with a permit** includes—
-
-- (a) creating any interest in or affecting any existing or future permit (other than by a transfer or lease of a permit); or
-- (b) transferring or otherwise dealing, either directly or indirectly, with any interest in or affecting any existing or future permit (other than by a transfer or lease of a permit); or
-- (c) imposing any obligation on the permit holder which relates to or affects the production of petroleum from the land to which the permit relates or the proceeds of the production (other than by a transfer or lease of the permit).
+(2) The application and accompanying material must be lodged with the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24(3A): inserted, on 11 June 2009, by [regulation 5](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020940) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
+- Regulation 23(1)(c): replaced, on 24 May 2013, by [regulation 23(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156541) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 23(1)(d): revoked, on 24 May 2013, by [regulation 23(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156541) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 23(1)(e): revoked, on 24 May 2013, by [regulation 23(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156541) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 23(1)(f): amended, on 24 May 2013, by [regulation 23(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156541) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 23(2): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM438037"></a>
+
+#### 24 Application and notices to transfer, deal with, etc, permit
+
+(1) This regulation applies to the following applications and notices:
+
+- (a) an application to transfer all or part of a participating interest in a permit under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act:
+- (b) a notice of change of control of a permit participant or a guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
+- (c) an application for consent to a dealing with the permit under [section 41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466) of the Act:
+- (d) an application for consent to a change of permit operator under [section 41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act.
+
+(2) An application or a notice must—
+
+- (a) be signed by the permit holder or permit participant, as the case may be; and
+- (b) be in the form prescribed by the chief executive.
+
+(3) The application or notice must be accompanied by—
+
+- (a) the prescribed fee or evidence of it having been paid; and
+- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act, as the case may be.
+
+(4) The application or notice and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 24 May 2013, by [regulation 24](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156542) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
 </details>
 
@@ -502,7 +610,7 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 (1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act for his or her consent to amend 1 or more conditions of a permit must—
 
 - (a) be in writing and signed by the permit holder concerned; and
-- (b) be lodged with the Secretary; and
+- (b) be lodged with the chief executive; and
 - (c) include the following information:
   - (i) the reference number of the permit; and
   - (ii) details of the proposed amendment or amendments to the permit conditions; and
@@ -513,18 +621,26 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) any other information relevant to the application (including any maps, diagrams, cross-sections, or reports).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(b): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438040"></a>
 
 #### 26 Application for consent to flare or vent petroleum
 
-(1) A permit holder may apply to the Secretary, in writing, for consent to flare or vent petroleum.
+(1) A permit holder may apply to the chief executive, in writing, for consent to flare or vent petroleum.
 
 (2) The application must include the following information:
 
 - (a) the extent to which the proposal complies with the requirements of [regulations 35](#DLM438054) and [36](#DLM438056); and
 - (b) the location of the installation and facilities concerned, including their proximity to any gas-gathering system; and
 - (c) a statement that all reasonable and economical alternatives to flaring or venting have been examined and eliminated (with supporting data attached); and
-- (d) a statement of the impact of any flaring restrictions on the net present value of the mining operation; and
+- (d) the effect of any flaring restriction on the net present value of a development option using a discount rate of 3%; and
+- (da) the effect of any flaring restriction on the net present value of a development option using a discount rate of 10%; and
+- (db) a statement of the value of the information to be derived from well-testing operations in terms of design of development plans that will maximise economic recovery; and
 - (e) if relevant, information about whether any well shut-in may—
   - (i) cause reservoir damage; or
   - (ii) hamper reservoir performance; or
@@ -532,32 +648,51 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 
 (3) In subclause (2)(e), **well shut-in** includes a well shut-in that is necessary to avoid wasting gas while any facilities in relation to the well are installed.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 26(2)(d): replaced, on 24 May 2013, by [regulation 25](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156543) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 26(2)(da): inserted, on 24 May 2013, by [regulation 25](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156543) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 26(2)(db): inserted, on 24 May 2013, by [regulation 25](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156543) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438042"></a>
 
-#### 27 Secretary may grant consent to flare or vent petroleum with conditions
+#### 27 Chief executive may grant consent to flare or vent petroleum with conditions
 
-(1) The Secretary may grant an application under [regulation 26(1)](#DLM438040) with any conditions that he or she thinks fit.
+(1) The chief executive may grant an application under [regulation 26(1)](#DLM438040) with any conditions that he or she thinks fit.
 
-(2) Without limiting subclause (1), the Secretary may impose conditions in respect of 1 or more of the following matters:
+(2) Without limiting subclause (1), the chief executive may impose conditions in respect of 1 or more of the following matters:
 
 - (a) permissible flare size:
 - (b) ensuring the operation and maintenance of the facilities concerned are carried out in a manner that minimises flaring or venting:
 - (c) requiring the permit holder to prepare a report on options available to reduce or minimise flaring or venting (which must include options for the collection and use of the gas produced):
-- (d) implementing, to the satisfaction of the Secretary, reservoir management practices to conserve reservoir energy:
+- (d) implementing, to the satisfaction of the chief executive, reservoir management practices to conserve reservoir energy:
 - (e) establishing maximum annual total gas plant flaring or venting limits for production and process facilities:
 - (f) restricting the number of flaring or venting events in any 6-month period:
 - (g) keeping accurate records of all flaring or venting events, including the date, time, duration, and (as far as practicable) volume of petroleum flared or vented:
-- (h) making available to the Secretary, on his or her request,—
+- (h) making available to the chief executive, on his or her request,—
   - (i) the records kept under paragraph (g); or
   - (ii) daily production testing reports; or
   - (iii) the records kept under paragraph (g) and daily production testing reports:
 - (i) restricting the circumstances in which flaring or venting may be carried out.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 27 heading: amended, on 24 May 2013, by [regulation 47(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 27(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 27(2): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 27(2)(d): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 27(2)(h): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438043"></a>
 
 #### 28 Application for appointment of arbitrator in relation to access arrangement
 
-An application to the Secretary for the appointment of an arbitrator under [section 64(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246727) of the Act must include—
+An application to the chief executive for the appointment of an arbitrator under [section 64(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246727) of the Act must include—
 
 - (a) the reference number of the permit to which the access arrangement relates (if applicable); and
 - (b) a map and description of the land over which the arbitrator is to determine the access arrangement (**access land**); and
@@ -568,13 +703,19 @@ An application to the Secretary for the appointment of an arbitrator under [sect
   - (ii) the proposed mining operations to be undertaken in relation to the access arrangement and the timing of them; and
   - (iii) the potential effects of the mining operations on the access land and its owner or any occupier of it.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 28: amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 ### Notices
 
 <a id="DLM438046"></a>
 
 #### 29 Notice of surrender of permit
 
-(1) A notice to the Secretary under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act of the surrender of a permit or part of a permit must be in [form 2](#DLM438304) of Schedule 1 and signed by the permit holder.
+(1) A notice to the chief executive under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act of the surrender of a permit or part of a permit must be in the form prescribed by the chief executive and signed by the permit holder.
 
 (2) The notice must be accompanied by—
 
@@ -586,44 +727,89 @@ An application to the Secretary for the appointment of an arbitrator under [sect
 - (a) lines of latitude or longitude, if practicable to do so; or
 - (b) straight line edges between turning points, in any other case.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1): amended, on 24 May 2013, by [regulation 26](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156544) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 29(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438047"></a>
 
 #### 30 Notice of access arrangement
 
 A notice to the Registrar-General of Land of an access arrangement for the purposes of [section 83(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Act must be—
 
-- (a) in [form 4](#DLM438309) of Schedule 1; and
+- (a) in the form prescribed by the chief executive; and
 - (b) signed by the permit holder or applicant for the permit concerned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(a): amended, on 24 May 2013, by [regulation 27](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156545) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438048"></a>
 
 #### 31 Notice of intention to carry out geochemical, gravity, magnetic, or seismic survey
 
-(1) A permit holder must give the Secretary notice if the permit holder intends to carry out a geochemical, gravity, magnetic, or seismic survey in the permit area concerned.
+(1) A permit holder must give the chief executive notice if the permit holder intends to carry out a geochemical, gravity, magnetic, or seismic survey in the permit area concerned.
 
 (2) The notice must—
 
-- (a) be given before the survey commences; and
+- (a) be given at least 15 working days before the survey commences or (if that is not possible) be given as soon as practicable before the survey commences together with the reasons for the non-compliance with the notice period; and
 - (b) state the reference number of the permit to which the notice relates; and
 - (c) set out the details of the survey; and
 - (d) include a map of the area to be surveyed.
+
+(3) At least 3 months before undertaking the proposed survey or (if that is not possible) as soon as practicable before the survey commences, the permit holder must provide to the chief executive the proposed or preferred name for the survey.
+
+(4) If the chief executive considers that a name provided under subclause (3) is the same as or substantially similar to an existing survey name, the chief executive may require the permit holder to provide a new name.
+
+(5) A permit holder must comply with a request under subclause (4) before the survey commences.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 31(2)(a): replaced, on 24 May 2013, by [regulation 28(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156546) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 31(3): inserted, on 24 May 2013, by [regulation 28(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156546) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 31(4): inserted, on 24 May 2013, by [regulation 28(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156546) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 31(5): inserted, on 24 May 2013, by [regulation 28(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156546) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438049"></a>
 
 #### 32 Notice of intention to carry out well-drilling operations
 
-(1) A permit holder must give the Secretary notice if the permit holder intends to carry out well-drilling operations in the permit area concerned.
+(1) A permit holder must give the chief executive notice if the permit holder intends to carry out well-drilling operations in the permit area concerned.
 
 (2) The notice must—
 
-- (a) be given before the drilling commences; and
+- (a) be given at least 15 working days before the well-drilling operations commence or (if that is not possible) be given as soon as practicable before the well-drilling operations commence together with the reasons for the non-compliance with the notice period; and
 - (b) include details of the proposed drilling, including, for each well, the information described in [Schedule 5](#DLM438317).
+
+(3) At least 3 months before undertaking the proposed well-drilling operations or (if that is not possible) as soon as practicable before the well-drilling commences, the permit holder must provide to the chief executive the proposed or preferred name of the well.
+
+(4) If the chief executive considers that a name provided under subclause (3) is the same as or substantially similar to an existing well name, the chief executive may require the permit holder to provide a new name.
+
+(5) A permit holder must comply with a request under subclause (4) before the well-drilling operations commence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 32(2)(a): replaced, on 24 May 2013, by [regulation 29(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156547) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 32(3): inserted, on 24 May 2013, by [regulation 29(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156547) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 32(4): inserted, on 24 May 2013, by [regulation 29(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156547) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 32(5): inserted, on 24 May 2013, by [regulation 29(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156547) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438050"></a>
 
 #### 33 Notice of completion of well producing, or associated with producing, petroleum
 
-(1) A permit holder must give the Secretary notice that a well producing, or associated with producing, petroleum has been completed, as soon as practicable after its completion.
+(1) A permit holder must give the chief executive notice that a well producing, or associated with producing, petroleum has been completed, as soon as practicable and not later than 20 working days after its completion.
 
 (2) The notice must—
 
@@ -631,11 +817,18 @@ A notice to the Registrar-General of Land of an access arrangement for the purpo
 - (b) provide full details of the method of completion and the equipment used; and
 - (c) state whether the well is capable of production.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1): amended, on 24 May 2013, by [regulation 30](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156548) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 33(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438051"></a>
 
 #### 34 Notice of suspension of well-drilling operations
 
-(1) A permit holder must give the Secretary notice that any well-drilling operations have been suspended, as soon as practicable after the drilling is suspended.
+(1) A permit holder must give the chief executive notice that any well-drilling operations have been suspended, as soon as practicable and not later than 20 working days after the drilling is suspended.
 
 (2) The notice must—
 
@@ -645,6 +838,136 @@ A notice to the Registrar-General of Land of an access arrangement for the purpo
 - (d) state the status of the well; and
 - (e) provide full details of the well-drilling operations at the time the drilling was suspended.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1): amended, on 24 May 2013, by [regulation 31](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156549) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 34(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5224485"></a>
+
+#### 34A Notice of discovery
+
+(1) A permit holder must give the chief executive notice of the discovery of a hydrocarbon accumulation as soon as practicable and not later than 20 working days after the date of the discovery.
+
+(2) A notice of discovery must—
+
+- (a) identify the well concerned by name and number; and
+- (b) provide the depth of discovery and the interpreted formation the discovery was made in; and
+- (c) provide gross and net pay of the discovery in total vertical depth; and
+- (d) identify the nature of the hydrocarbons discovered; and
+- (e) provide interpreted porosity, permeability, and water saturation for the discovery formation; and
+- (f) if interpreted, provide the column height for the discovery formation.
+
+(3) For the purposes of this regulation, significant moveable hydrocarbons exist for the purposes of a discovery if there is evidence of a sufficient quantity of petroleum to justify further appraisal activities.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34A: inserted, on 24 May 2013, by [regulation 32](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156550) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5224486"></a>
+
+#### 34B Notices of well-stimulation operations
+
+(1) A permit holder must give the chief executive notice of the commencement of well-stimulation operations (including hydraulic fracturing) at least 10 working days or (if that is not possible) as soon as practicable before the operations commence.
+
+(2) A notice of commencement of well-stimulation operations must—
+
+- (a) identify the well concerned by name and number; and
+- (b) provide the name of the legal person (not an individual) that will be conducting the work; and
+- (c) state the purpose of the operations; and
+- (d) provide full details of the method of stimulation and the equipment to be used; and
+- (e) if the notice is provided less than 10 working days before the well-stimulation operations commence, be accompanied by the reasons for the non-compliance with the notice period.
+
+(3) A permit holder must give the chief executive notice of the conclusion of well-stimulation operations as soon as practicable and not later than 10 working days after the date on which the operations concluded.
+
+(4) A notice of conclusion of well-stimulation operations must—
+
+- (a) identify the well concerned by name and number; and
+- (b) confirm who conducted the operations; and
+- (c) confirm the method of stimulation and equipment used in the operations; and
+- (d) include a statement of the outcome of the operations.
+
+(5) In this regulation, **well-stimulation operations** means any operation performed on a hydrocarbon reservoir in order to restore or enhance the reservoir's productive potential by improving the flow of hydrocarbons into the well bore.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34B: inserted, on 24 May 2013, by [regulation 32](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156550) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5224488"></a>
+
+#### 34C Notices of well-workover operations
+
+(1) A permit holder must give the chief executive notice of the commencement of well-workover operations at least 10 working days or (if that is not possible) as soon as practicable before the operations commence.
+
+(2) A notice of commencement of well-workover operations must—
+
+- (a) state the purpose of the workover operations; and
+- (b) identify the well concerned by name and number; and
+- (c) provide the name of the legal person (not an individual) that will be conducting the operations; and
+- (d) if the notice is provided less than 10 working days before the well-workover operations commence, be accompanied by the reasons for the non-compliance with the notice period.
+
+(3) A permit holder must give the chief executive notice of the conclusion of well-workover operations as soon as practicable and not later than 10 working days after the date on which the operations conclude.
+
+(4) A notice of conclusion of well-workover operations must—
+
+- (a) identify the well concerned by name and number; and
+- (b) include a statement of the outcome of the operations.
+
+(5) In this regulation, **well-workover operations** means 1 or more operations performed on a well in order to induce or increase production, but does not include well-stimulation operations (as defined in [regulation 34B(5)](#DLM5224486).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34C: inserted, on 24 May 2013, by [regulation 32](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156550) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5224490"></a>
+
+#### 34D Notices of well-testing operations
+
+(1) A permit holder must give the chief executive notice of the commencement of well-testing operations at least 10 working days or (if that is not possible) as soon as practicable before the operations commence.
+
+(2) A notice of commencement of well-testing operations must—
+
+- (a) identify the well concerned by name and number; and
+- (b) provide the name of the legal person (not an individual) that will be conducting the operations; and
+- (c) state the purpose of the operations; and
+- (d) provide full details of the method of testing and the equipment to be used; and
+- (e) if the notice is provided less than 10 working days before the well-testing operations commence, be accompanied by the reasons for the non-compliance with the notice period.
+
+(3) A permit holder must give the chief executive notice of the conclusion of well-testing operations as soon as practicable but no later than 10 working days after the date on which the operations conclude.
+
+(4) A notice of conclusion of well-testing operations must—
+
+- (a) identify the well concerned by name and number; and
+- (b) include a statement of the outcome of the operations.
+
+(5) In this regulation, **well-testing operations** means any activity undertaken on an exploration or appraisal well in order to evaluate a well's production capability or reservoir characterisation, or both, in relation to a discovery.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34D: inserted, on 24 May 2013, by [regulation 32](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156550) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5224492"></a>
+
+#### 34E Notice of abandonment of well
+
+A permit holder must give the chief executive notice of the abandonment of a well before the abandonment operation commences.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34E: inserted, on 24 May 2013, by [regulation 32](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156550) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438052"></a>
 
 ## Part 3 Mining operations
@@ -653,9 +976,16 @@ A notice to the Registrar-General of Land of an access arrangement for the purpo
 
 <a id="DLM438054"></a>
 
-#### 35 Well-drilling operations to be carried out in accordance with recognised good exploration and mining practice
+#### 35 Well-drilling operations must be carried out in accordance with good industry practice
 
-All well-drilling operations carried out under a permit must be carried out in accordance with recognised good exploration and mining practice.
+All well-drilling operations carried out under a permit must be carried out in accordance with good industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35 heading: amended, on 24 May 2013, pursuant to [regulation 33](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156559) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 35: amended, on 24 May 2013, by [regulation 33](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156559) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 ### Prevention of waste or loss of petroleum
 
@@ -663,7 +993,13 @@ All well-drilling operations carried out under a permit must be carried out in a
 
 #### 36 Permit holder must avoid wasting petroleum resources
 
-A permit holder must avoid wasting petroleum resources by conducting mining operations in accordance with recognised good exploration and mining practice.
+A permit holder must avoid wasting petroleum resources by conducting mining operations in accordance with good industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: amended, on 24 May 2013, by [regulation 34](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156560) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 ### Flaring and venting of petroleum
 
@@ -675,108 +1011,200 @@ A permit holder may flare or vent petroleum only if—
 
 - (a) the flaring or venting is a consequence of carrying out an emergency shutdown; or
 - (b) the flaring or venting—
-  - (i) is in connection with initial well testing operations; and
+  - (i) is in connection with initial well-testing operations; and
   - (ii) does not occur on more than 30 days during that time; or
 - (c) the flaring or venting—
   - (i) occurs as a consequence of equipment failure; and
   - (ii) lasts no longer than 7 days from the date that the equipment failed; or
 - (d) the flaring or venting is in accordance with a mining permit work programme approved by the Minister; or
-- (e) the Secretary has granted an application under [regulation 27](#DLM438042).
+- (e) the chief executive has granted an application under [regulation 27](#DLM438042).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(e): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438059"></a>
 
 ## Part 4 Reports, records, samples, and related matters
 
-### Half-yearly reports
+### Annual reports
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438061"></a>
 
-#### 38 Half-yearly report on prospecting or exploration activities
+#### 38 Annual report on prospecting or exploration activities
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the end of each half-year, a report on any prospecting or exploration activities that have taken place under the permit concerned during that half-year.
+(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on any prospecting or exploration activities that have taken place under the permit during that year.
 
 (2) The report must—
 
-- (a) be in a form acceptable to the Secretary; and
-- (b) include a summary of as much of the information described in [Part 1](#DLM1193120) of Schedule 6 as is applicable to the permit in that half-year; and
-- (c) be accompanied by the cumulative, half-yearly, and monthly oil, condensate, gas, and water production figures (by field) from any appraisal activities.
+- (a) be in the form prescribed by the chief executive; and
+- (b) include a summary of as much of the information described in [Part 1](#DLM1193120) of Schedule 6 as is applicable to the permit in that year; and
+- (c) provide the information required in relation to [item 6](#DLM1334763) of Part 1 of Schedule 6 in accordance with the Petroleum Resources Management System.
 
-(3) The first report supplied under subclause (1) must relate to the half-year ending on 30 June 2007.
+(3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438062"></a>
 
-#### 39 Half-yearly report on mining activities and production operations
+#### 39 Annual report on mining activities and production operations
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the end of each half-year, a report on the mining activities and any production operations that have taken place under the permit concerned during that half-year.
+(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on any mining activities and production operations that have taken place under the permit during that year.
 
 (2) The report must—
 
-- (a) be in a form acceptable to the Secretary; and
-- (b) include the information described in [Part 2](#DLM1193121) of Schedule 6; and
-- (c) be accompanied by the following information:
-  - (i) the cumulative gas and water injection volumes since reservoir and well injection commenced; and
-  - (ii) for each well, reservoir, and field, the cumulative and half-yearly oil, condensate, gas, and water production figures, and the corresponding calorific values for the oil, condensate, and gas.
+- (a) be in the form prescribed by the chief executive; and
+- (b) subject to subclause (3), include the information described in [Part 2](#DLM1193121) of Schedule 6.
 
-(3) The first report supplied under subclause (1) must relate to the half-year ending on 30 June 2007.
+(3) The status report required in relation to [item 18](#DLM1334780) of Part 2 of Schedule 6 must—
+
+- (a) be provided in accordance with the Petroleum Resources Management System; and
+- (b) be certified by the permit operator or, if the permit operator is a company, a director of the company.
 
 (4) In this regulation, **production operations** means the activities associated with a well, including those that are undertaken for the purposes of testing, appraising, monitoring, recovering, injecting petroleum or other fluids (including gases), or flaring or venting.
 
+(5) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438064"></a>
 
-#### 40 Half-yearly report on expenditure
+#### 40 Annual report on underground gas storage facilities
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the end of each half-year, a report on the expenditure incurred under the permit concerned during that half-year.
+(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on the operation of any underground gas storage facility that has taken place under the permit during that year.
 
 (2) The report must—
 
-- (a) be supplied in a form acceptable to the Secretary; and
-- (b) include the reference number of the permit concerned; and
-- (c) include the particulars of the permit holder; and
-- (d) include the expenditure incurred for each of the matters described in [Part 3](#DLM1193122) of Schedule 6.
+- (a) be in the form prescribed by the chief executive; and
+- (b) include the information described in [items 1 to 6](#DLM1328802), [8 to 10](#DLM1334771), [12 to 16](#DLM1334775), [19 to 21](#DLM1334781), and [23](#DLM5230530) of Part 2 of Schedule 6.
 
-(3) The first report supplied under subclause (1) must relate to the half-year ending on 30 June 2007.
+(3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
 
-### Reports and other documents on expiry, surrender, or revocation of permits
+<details><summary>Amendment history</summary>
+
+- Regulation 40: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438066"></a>
 
-#### 41 Reports and other documents on expiry or surrender of permit
+#### 41 Annual report on expenditure
 
-(1) Subclause (2) applies to a permit holder if—
+(1) A permit holder must supply to the chief executive, not later than 31 March after the close of each calendar year, a report on the expenditure incurred under the permit concerned during that year.
 
-- (a) the permit concerned expires in accordance with [section 35](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246346) of the Act; or
-- (b) the permit holder surrenders the permit concerned under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act.
+(2) The report must—
 
-(2) The permit holder must supply to the Secretary any report (or other document) on any activity under the permit begun, but not completed, before the permit expired or was surrendered that the permit holder would have been required to supply to the Secretary under these regulations had the activity been completed.
+- (a) be supplied in the form prescribed by the chief executive; and
+- (b) include the reference number of the permit concerned; and
+- (c) include the particulars of the permit holder; and
+- (d) include the annual expenditure incurred for each of the matters described in [Part 3](#DLM1193122) of Schedule 6.
 
-(3) The report (or other document) must be supplied not later than 40 working days after the permit expires or is surrendered.
+(3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+### Reports and other documents on expiry, surrender, or revocation of permits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438067"></a>
 
-#### 42 Reports and other documents required on revocation of permit
+#### 42 Reports and other documents on expiry or surrender of permit
 
-(1) Subclause (2) applies to a permit holder if the permit concerned is revoked under [section 39(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246358) of the Act.
+(1) Subclause (2) applies to a permit holder if—
 
-(2) The permit holder must supply to the Secretary any report (or other document) on any activity under the permit begun, but not completed, before the permit was revoked that the permit holder would have been required to supply to the Secretary under these regulations had the activity been completed.
+- (a) the permit concerned expires in accordance with [section 35](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226946) of the Act; or
+- (b) the permit holder applies to surrender the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act.
 
-(3) The report (or other document) must be supplied not later than 40 working days after the permit is revoked.
+(2) The permit holder must supply to the chief executive—
+
+- (a) all data, reports, and other documents on any activity under the permit that was begun, but not completed, before the permit expired or was surrendered and that the permit holder would have had to supply to the chief executive under these regulations had the activity been completed; and
+- (b) a copy of all reports, records, and maps that relate to plays, leads, or prospects identified by the permit holder during the holder's tenure of the permit.
+
+(3) The documents required by subclause (2) must be supplied not later than 40 working days after the permit expires or is surrendered.
+
+(4) To avoid doubt, this regulation does not apply to a permit holder if only a part of the permit is surrendered.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438068"></a>
 
-#### 43 Documents required if permit area partially surrendered or relinquished
+#### 43 Reports and other documents required on revocation of permit
+
+(1) Subclause (2) applies to a permit holder if the permit concerned is revoked under [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226961) of the Act.
+
+(2) The permit holder must supply to the chief executive—
+
+- (a) all data, reports, and other documents on any activity under the permit that was begun, but not completed, before the permit was revoked and that the permit holder would have had to supply to the chief executive under these regulations had the activity been completed before the permit was revoked; and
+- (b) a copy of all reports, records, and maps that relate to plays, leads, or prospects identified by the permit holder during the holder’s tenure of the permit.
+
+(3) The documents required by subclause (2) must be supplied not later than 40 working days after the permit is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: replaced, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5226811"></a>
+
+#### 43A Reports and other documents required if permit area partially surrendered or relinquished
 
 (1) Subclause (2) applies to a permit holder if the permit holder—
 
-- (a) surrenders part of the permit area to which the permit concerned relates under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act; or
-- (b) relinquishes part of the permit area to which the permit concerned relates.
+- (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or as otherwise required by the conditions of the permit; or
+- (b) relinquishes part of the permit area by operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act.
 
-(2) The permit holder must supply to the Secretary, not later than 40 working days after the permit is surrendered or relinquished, a list of the documents required to be supplied to the Secretary under this Part, and indicate the documents that relate to—
+(2) The permit holder must supply to the chief executive a list of the documents required to be supplied to the chief executive under these regulations, and indicate the documents that relate to—
 
 - (a) the entire permit area:
 - (b) the permit area surrendered or relinquished:
 - (c) the permit area retained.
 
-(3) In this regulation, **relinquish** means the process by which an area of permit land is excluded from the permit concerned by the operation of [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act.
+(3) The permit holder must also supply to the chief executive a copy of all reports, records, and maps that relate to plays, leads, or prospects identified by the permit holder during the holder’s tenure of the partially surrendered or relinquished permit area.
+
+(4) If the permit holder has acquired data that covers both the retained permit area and the partially surrendered or relinquished permit area, the permit holder must supply to the chief executive the information required under subclause (2) that relates only to the partially surrendered or relinquished permit area.
+
+(5) The reports and other documents required by this regulation must be supplied not later than 40 working days after the permit area is partially surrendered or relinquished.
+
+(6) For the purposes of this regulation, a permit is **relinquished** in relation to any land if—
+
+- (a) the land is excluded from the permit by the operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act or the permit; or
+- (b) the relevant part of the permit is surrendered under [section 40](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or otherwise required by the conditions of the permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 24 May 2013, by [regulation 35](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156561) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 ### Reports on surveys
 
@@ -784,7 +1212,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 44 Reports on surveys
 
-(1) A permit holder who carries out a survey must supply to the Secretary, not later than 120 working days after the survey is completed, a report about the survey.
+(1) A permit holder who carries out a survey must supply to the chief executive, not later than 240 working days after the survey is completed, a report about the survey.
 
 (2) The report must include the following information:
 
@@ -811,21 +1239,62 @@ A permit holder may flare or vent petroleum only if—
 
 (4) For the avoidance of doubt, the requirements of this regulation are in addition to any other requirements that the permit holder may have under these regulations in relation to the survey or any document relating to the survey.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 44(1): amended, on 24 May 2013, by [regulation 36](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156567) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 44(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 ### Reports on well-drilling operations and related activities
 
 <a id="DLM438073"></a>
 
 #### 45 Daily well-drilling report
 
-(1) A permit holder must supply to the Secretary a daily report on well-drilling operations as soon as practicable after the expiry of the 24-hour period to which the report relates.
+(1) A permit holder must supply to the chief executive a daily report on well-drilling operations as soon as practicable after the expiry of the 24-hour period to which the report relates.
 
 (2) A daily well-drilling report must include the information described in [Part 1](#DLM1193801) of Schedule 8.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 45(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5226815"></a>
+
+#### 45A Daily well-workover report
+
+(1) A permit holder must supply to the chief executive a daily report on well-workover operations as soon as practicable after the expiry of the 24-hour period to which the report relates.
+
+(2) A daily well-workover report must include as much of the information described in [Part 1](#DLM1193801) of Schedule 8 as is practicable to include.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45A: inserted, on 24 May 2013, by [regulation 37](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156568) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5226816"></a>
+
+#### 45B Daily well-testing report
+
+(1) A permit holder must supply to the chief executive a daily report on well-testing operations as soon as practicable after the expiry of the 24-hour period to which the report relates.
+
+(2) A daily well-testing report must include as much of the information described in [Part 1](#DLM1193801) of Schedule 8 as is practicable to include.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45B: inserted, on 24 May 2013, by [regulation 37](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156568) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438074"></a>
 
-#### 46 Well completion report
+#### 46 Well completion report and well-stimulation and testing activities report
 
-(1) A permit holder must supply to the Secretary a well completion report not later than 120 working days after drilling of the well concerned ceases.
+(1) A permit holder must supply to the chief executive a well completion report not later than 240 working days after drilling of the well concerned ceases.
 
 (2) A well completion report must—
 
@@ -836,13 +1305,35 @@ A permit holder may flare or vent petroleum only if—
 (3) Despite subclauses (1) and (2), if the well is part of an integrated coal seam gas well-drilling programme, any interpretative information required under subclause (2) may be—
 
 - (a) provided for the drilling programme as a whole; and
-- (b) supplied to the Secretary not later than 120 working days after the drilling programme is completed.
+- (b) supplied to the chief executive not later than 240 working days after the drilling programme is completed.
+
+(4) A permit holder must also supply to the chief executive a well-stimulation and testing activities report not later than 240 working days after the activities cease.
+
+(5) A well-stimulation and testing activities report must include—
+
+- (a) the systems used; and
+- (b) the aims and outcomes of the testing and stimulation carried out; and
+- (c) any fluids and substances used and the amounts of each; and
+- (d) all reports previously submitted under these regulations for this activity; and
+- (e) the results and conclusions from these activities.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46 heading: amended, on 24 May 2013, by [regulation 38(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156571) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 46(1): amended, on 24 May 2013, by [regulation 38(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156571) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 46(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 46(3)(b): amended, on 24 May 2013, by [regulation 38(3)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156571) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 46(3)(b): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 46(4): inserted, on 24 May 2013, by [regulation 38(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156571) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 46(5): inserted, on 24 May 2013, by [regulation 38(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156571) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438075"></a>
 
 #### 47 Well abandonment report
 
-(1) A permit holder must supply to the Secretary a well abandonment report not later than 120 working days after the well concerned is abandoned.
+(1) A permit holder must supply to the chief executive a well abandonment report not later than 40 working days after the well concerned is abandoned.
 
 (2) A well abandonment report must—
 
@@ -854,24 +1345,44 @@ A permit holder may flare or vent petroleum only if—
   - (ii) details of any casing, tubing, or surface down-hole equipment recovered; and
   - (iii) details of any items left in the well.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): amended, on 24 May 2013, by [regulation 39](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156572) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 47(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438076"></a>
 
 #### 48 Core analysis report
 
-(1) A permit holder must supply to the Secretary a list of any core analyses not later than 120 working days after the analyses are carried out.
+(1) A permit holder must supply to the chief executive a list of any core analyses not later than 240 working days after the analyses are carried out.
 
 (2) A list must include,—
 
 - (a) for each sample, its porosity, permeability, and fluid saturation; and
 - (b) details of core plugs and the intervals over which the analyses were carried out.
 
-### Samples to be supplied to Secretary
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1): amended, on 24 May 2013, by [regulation 40](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156573) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 48(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+### Samples to be supplied to chief executive
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 24 May 2013, by [regulation 47(3)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438078"></a>
 
 #### 49 Drill cuttings
 
-(1) A permit holder must supply to the Secretary, not later than 120 working days after the well concerned reaches its total depth,—
+(1) A permit holder must supply to the chief executive, not later than 120 working days after the well concerned reaches its total depth,—
 
 - (a) 2 sets of unwashed and air-dried drill cuttings from the well; and
 - (b) 1 set of washed and dried drill cuttings from the well.
@@ -887,7 +1398,7 @@ A permit holder may flare or vent petroleum only if—
 
 (3) For any interval in which no cuttings are collected, the permit holder must include an empty bag (of the same type and labelled in the same way as required for a bag containing cuttings).
 
-(4) The permit holder must not use cuttings prepared for the Secretary under this regulation for the permit holder's own analytical purposes.
+(4) The permit holder must not use cuttings prepared for the chief executive under this regulation for the permit holder's own analytical purposes.
 
 (5) This regulation does not apply to a permit holder if—
 
@@ -896,14 +1407,23 @@ A permit holder may flare or vent petroleum only if—
 
 (6) For the purposes of subclause (2)(a), **bag** means,—
 
-- (a) in relation to unwashed and air-dried cuttings, a synthetic durable bag (with durable stitching) measuring 130 × 200 mm; and
-- (b) in relation to washed and dried drill cuttings, a durable bag measuring 80 × 120 mm.
+- (a) in relation to unwashed and air-dried cuttings, a synthetic durable bag (with durable stitching) weighing at least 500 grams; and
+- (b) in relation to washed and dried drill cuttings, a durable bag weighing at least 100 grams.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 49(4): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 49(6)(a): amended, on 24 May 2013, by [regulation 41(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156574) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 49(6)(b): amended, on 24 May 2013, by [regulation 41(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156574) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438080"></a>
 
 #### 50 Core samples (other than sidewall core samples)
 
-(1) A permit holder must supply to the Secretary samples of any core collected during well-drilling operations, not later than 120 days after its collection.
+(1) A permit holder must supply to the chief executive samples of any core collected during well-drilling operations, not later than 120 working days after its collection.
 
 (2) The samples must be—
 
@@ -913,18 +1433,26 @@ A permit holder may flare or vent petroleum only if—
   - (iii) contained in a suitable durable and strong container (in the same order as the core was cut) that is labelled with the name and number of the well from which the core was cut; and
 - (b) accompanied by a record of the percentage of core recovered from each core interval (including a statement of any intervals in which no core was recovered).
 
-(3) The permit holder must ensure that the core samples prepared for the Secretary under this regulation—
+(3) The permit holder must ensure that the core samples prepared for the chief executive under this regulation—
 
 - (a) are stored in a manner that, as far as possible, prevents their contamination, deterioration, or loss; and
 - (b) are not used for the permit holder's own analytical purposes.
 
 (4) This regulation does not apply to any core collected from sidewall well-drilling operations
 
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1): amended, on 24 May 2013, by [regulation 42](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156575) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 50(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 50(3): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438081"></a>
 
 #### 51 Sidewall core samples
 
-(1) A permit holder must supply to the Secretary samples of any sidewall core collected during well-drilling operations, not later than 120 working days after their collection.
+(1) A permit holder must supply to the chief executive samples of any sidewall core collected during well-drilling operations, not later than 120 working days after their collection.
 
 (2) The samples must be supplied in a durable and strong container that is labelled with—
 
@@ -932,180 +1460,140 @@ A permit holder may flare or vent petroleum only if—
 - (b) the depth from which the core was taken; and
 - (c) the sidewall core suite number.
 
-(3) The permit holder must ensure that the sidewall core samples prepared for the Secretary under this regulation—
+(3) The permit holder must ensure that the sidewall core samples prepared for the chief executive under this regulation—
 
 - (a) are stored in a manner that, as far as possible, prevents their contamination, deterioration, or loss; and
 - (b) are not used for the permit holder's own analytical purposes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 51(3): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5228503"></a>
+
+#### 51A Application of regulations 50 and 51 to coal seam gas operations
+
+Despite [regulations 50](#DLM438080) and [51](#DLM438081), a permit holder for a coal seam gas drilling operation must supply the core samples and sidewall core samples required under those regulations only in the following circumstances:
+
+- (a) the well concerned is being drilled as part of the coal seam gas drilling operation; and
+- (b) the well encounters a reservoir formation interval; and
+- (c) the well is—
+  - (i) the first well drilled as part of the drilling programme for the operation that has encountered a reservoir formation interval; or
+  - (ii) the well is more than 2 km from the first well drilled as part of the drilling programme that has encountered a reservoir formation interval.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51A: inserted, on 24 May 2013, by [regulation 43](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156576) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438082"></a>
 
 #### 52 Microfossil and petrographic material
 
-(1) A permit holder must supply to the Secretary—
+(1) A permit holder must supply to the chief executive—
 
 - (a) microscope slides, picked residues, and a representative sample of any microfossils collected from any micropalaeontological, palynological, or other survey; and
 - (b) petrographic thin sections from any petrographic analysis carried out under a survey or in relation to a survey.
 
 (2) Slides, residues, samples, and thin sections must be—
 
-- (a) supplied to the Secretary not later than 120 working days after the survey is completed; and
+- (a) supplied to the chief executive not later than 120 working days after the survey is completed; and
 - (b) suitably packaged and labelled.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 52(2)(a): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438083"></a>
 
 #### 53 Oil samples
 
-(1) A permit holder must supply to the Secretary representative samples of oil retrieved from formation testing of a well, not later than 120 working days after the oil is retrieved.
+(1) A permit holder must supply to the chief executive representative samples of oil retrieved from formation testing of a well, not later than 40 working days after the oil is retrieved.
+
+(1A) If condensate is retrieved from formation testing of a well and condensate samples can be packaged at surface temperature and pressure, the permit holder must supply to the chief executive representative samples of the condensate not later than 40 working days after the condensate is retrieved.
 
 (2) The samples must be packaged—
 
 - (a) at surface temperature and pressure; and
 - (b) in 1-litre sealed glass containers that are suitably labelled.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1): amended, on 24 May 2013, by [regulation 44(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156578) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 53(1): amended, on 24 May 2013, by [regulation 47(4)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 53(1A): inserted, on 24 May 2013, by [regulation 44(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156578) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="DLM5228507"></a>
+
+#### 53A Reports relating to royalties
+
+A permit holder must comply with the reporting requirements of the [Crown Minerals (Royalties for Petroleum) Regulations 2013](../2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md#DLM5156988) (which include reporting requirements for the calculation and payment of royalties in relation to a permit).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53A: inserted, on 24 May 2013, by [regulation 45](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156579) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438084"></a>
 
-## Part 5 Royalty statements and royalty returns
+## Part 5 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Part 5: replaced, on 24 May 2013, by [regulation 46](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156581) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438085"></a>
 
-#### 54 Royalty statement must accompany interim royalty payment
+#### 54 Publication of information supplied to chief executive
 
-(1) A permit holder who is required to make an interim royalty payment to the Secretary (on behalf of the Crown) must supply a royalty statement with the payment.
+(1) The chief executive may, but is not obliged to, publish all or any of the information described in [item 6](#DLM1334763) of Part 1 of Schedule 6 and [items 1](#DLM1328802), [17](#DLM1329602), and [18](#DLM1334780) (other than 18(e)), [21](#DLM5230528), and [23](#DLM5230530) of Part 2 of Schedule 6.
 
-(2) The royalty statement must include the following:
+(2) Information published under this regulation may be—
 
-- (a) the reference number of the permit concerned; and
-- (b) a statement specifying the calculation of net sales revenue for the quarter-year to which the payment relates that includes, for each product stream, the information described in [Part 1](#DLM1193312) of Schedule 9; and
-- (c) a statement of the royalty payable for the quarter-year; and
-- (d) a declaration signed by the permit holder stating that the payment is correct.
+- (a) information provided to the chief executive under these regulations; or
+- (b) information generated or compiled by the chief executive from information provided to him or her under these regulations.
 
-(3) This regulation is subject to [regulation 58](#DLM438090).
+<details><summary>Amendment history</summary>
 
-(4) In this regulation, **interim royalty payment** means a payment under [section 34](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246345) of the Act.
+- Regulation 54: replaced, on 24 May 2013, by [regulation 46](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156581) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438087"></a>
 
-#### 55 Royalty returns
+#### 55 Transitional provision
 
-(1) A permit holder who is required under the permit concerned to provide a royalty return to the Secretary must supply the return—
+No permit holder is required to comply with the obligation to provide a half-year report for the period 1 January to 30 May 2013 imposed by the principal regulations before the commencement of the [Crown Minerals (Petroleum) Amendment Regulations 2013](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156500).
 
-- (a) in a form acceptable to the Secretary; and
-- (b) accompanied by—
-  - (i) the information described in [Part 2](#DLM1193313) of Schedule 9; and
-  - (ii) an auditor's statement under [regulation 57](#DLM438089).
+<details><summary>Amendment history</summary>
 
-(2) Despite subclause (1)(b)(i), the information described in [clause 3](#DLM1331706) of Part 2 of Schedule 9 is not required to be included in the return if—
+- Regulation 55: replaced, on 24 May 2013, by [regulation 46](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156581) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-- (a) the return is for an exploration permit; or
-- (b) the net sales revenue for all the product streams concerned are less than $1 million and have never been greater than $1 million in any previous royalty period; or
-- (c) the return is the final return for the permit.
-
-(3) Despite subclause (1)(b)(i), a statement supplied under [clause 1](#DLM1331708) of Part 2 of Schedule 9 may comprise a summation of any net sales revenue details if the permit holder has already supplied interim royalty statements under [regulation 54](#DLM438085) that cover the period to which the royalty return relates.
-
-(4) This regulation is subject to [regulation 58](#DLM438090).
-
-<a id="DLM438088"></a>
-
-#### 56 Final royalty return
-
-(1) Subclause (2) applies to a permit holder if—
-
-- (a) the permit holder is required under the permit concerned to provide a royalty return to the Secretary; and
-- (b) the royalty return to be provided will be the final royalty return for the permit.
-
-(2) The permit holder must supply the return—
-
-- (a) in a form acceptable to the Secretary; and
-- (b) accompanied by—
-  - (i) the information described in [Parts 2](#DLM1193313) and [3](#DLM1193314) of Schedule 9; and
-  - (ii) an auditor's statement under [regulation 57](#DLM438089).
-
-(3) This regulation is subject to [regulation 58](#DLM438090).
-
-<a id="DLM438089"></a>
-
-#### 57 Auditor statement
-
-A royalty return must be accompanied by a statement from an auditor, in a form acceptable to the Secretary, confirming that—
-
-- (a) the deductions set out in the return have been checked by the auditor and are in accordance with the permit; and
-- (b) the calculations set out in the return have been checked by the auditor and are in accordance with the permit; and
-- (c) the return has been checked by the auditor for arithmetical accuracy; and
-- (d) the return has been compared with the permit holder's trial balance and the amounts in the return have been correctly extracted.
-
-<a id="DLM438090"></a>
-
-#### 58 Royalty return if permit holder 2 or more persons
-
-(1) A permit holder that is 2 or more persons (for example, a joint venture or partnership) may supply to the Secretary separate royalty statements and royalty returns that set out each person's share of—
-
-- (a) net sales revenue (in accordance with [clause 1](#DLM1331708) of Part 2 of Schedule 9); and
-- (b) allowable accounting profits royalty deductions (in accordance with [clause 3](#DLM1331706) of Part 2 of Schedule 9); and
-- (c) royalty liability (in accordance with [clause 4](#DLM1331714) of Part 2 of Schedule 9); and
-- (d) if the return is a final return,—
-  - (i) abandonment or decommissioning costs to be carried back; and
-  - (ii) any recapture of capital expenditure deductions; and
-  - (iii) final *ad valorem* royalty and accounting profits royalty liability; and
-  - (iv) any claim for refund of overpayment of provisional accounting profits royalty.
-
-(2) Each separate statement must—
-
-- (a) clearly indicate the percentage share of the royalty return the statement covers; and
-- (b) be accompanied by an auditor's statement under [regulation 57](#DLM438089).
-
-<a id="DLM438091"></a>
-
-#### 59 Permit holder must keep documents verifying royalty returns
-
-(1) A permit holder must keep any document that relates to a royalty return until the earlier of—
-
-- (a) 7 years, calculated from the date the revenue was received or the costs were incurred; or
-- (b) the date that the Secretary receives the final royalty return for the permit concerned.
-
-(2) The documents must be available—
-
-- (a) at any reasonable time for inspection in New Zealand by the Secretary (or any person authorised in writing by the Secretary for this purpose); and
-- (b) for the purposes of verifying the royalty returns concerned.
-
-(3) For the avoidance of doubt, this regulation is not a regulation for the purpose of [section 90(4)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246773) of the Act.
+</details>
 
 <a id="DLM438092"></a>
 
 ## Part 6 Miscellaneous
 
-### Disclosure of information supplied to Secretary
+<details><summary>Amendment history</summary>
 
-<a id="DLM438094"></a>
+- Part 6: revoked, on 24 May 2013, by [regulation 46](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156581) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-#### 60 Secretary may publicly disclose petroleum reserves and production information
+</details>
 
-(1) The Secretary may, from time to time, make publicly available any of the following information:
-
-- (a) petroleum production and field reserves, including estimates of P90 and P50 remaining reserves and ultimately recoverable reserves:
-- (b) petroleum production profiles in relation to mining permits and existing privileges:
-- (c) resource estimates from discoveries or appraisals under any exploration permit, mining permit, or existing privilege.
-
-(2) Any information disclosed under subclause (1)(c) must state the range of uncertainties used in estimating the resource.
-
-### Revocation of Crown Minerals (Petroleum) Regulations 1999
-
-<a id="DLM438096"></a>
-
-#### 61 Crown Minerals (Petroleum) Regulations 1999 revoked
-
-The Crown Minerals (Petroleum) Regulations 1999 (SR 1999/330) are revoked.
-
-### Transitional provision
-
-<a id="DLM438098"></a>
-
-#### 62 Transitional provision
-
-Despite [regulation 61](#DLM438096), the Crown Minerals (Petroleum) Regulations 1999 continue to apply to the following matters as if these regulations had not been made:
-
-- (a) a permit application received by the Secretary but not determined before the commencement of these regulations:
-- (b) an application to change a permit (for example, an application to amend its conditions, or extend the land to which it relates) received by the Secretary but not determined before the commencement of these regulations:
-- (c) an application for the appointment of an arbitrator under [section 64(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246727) of the Act received by the Secretary but not determined before the commencement of these regulations.
+*\[Revoked\]*
 
 <a id="DLM438099"></a>
 
@@ -1113,151 +1601,68 @@ Despite [regulation 61](#DLM438096), the Crown Minerals (Petroleum) Regulations 
 
 [rr 15](#DLM438025), [17(1)](#DLM438030), [18(1)](#DLM438031), [19(1)](#DLM438032), [24(1)(a), (3)(a)](#DLM438037), [29(1)](#DLM438046), [30(a)](#DLM438047)
 
-<a id="DLM438300"></a>
-
-### 1 Application for prospecting, exploration, or mining permit under section 23(1) of Crown Minerals Act 1991
-
-[rr 15(1)](#DLM438025), [17(1)](#DLM438030), [18(1)](#DLM438031), [19(1)](#DLM438032)
-
-![Form 1](138-crown-minerals-petroleum-regulations-2007/crownsch1form1g1v1.jpg) Applicant details\*<br>Full name of applicant:<br>Address for service:<br>Email address:<br>Full name and telephone number of general contact person for application:<br>Full name and telephone number of financial contact person for application:<br>Full name, telephone number, and email address of geotechnical contact person for application:<br>Type of applicant: Incorporated society/overseas company/partnership/charitable trust/registered company/local authority/industrial and provident society/Crown/other \[state type\]<br>Applicant's New Zealand Companies Office number (if applicable):†<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access and request that this information be corrected.<br>†The unique number assigned to the company on its incorporation.<br>Permit details<br>Permit type to which application relates:<br>Permit number (if application for subsequent permit):<br>If this is a prospecting application, is a non-exclusive permit sought? Yes/No<br>Duration: (years) (months)<br>Area: (hectares/square kilometres)<br>Location: (region) Onshore: Yes/No<br>Application fee<br>Cash Credit card Cheque Direct debit Direct credit<br>Supporting information<br>Please send with your application the prescribed fee required under the Crown Minerals (Petroleum Fees) Regulations 2006 for an application of this type (or evidence of it having been paid) and any information that is required under the Crown Minerals (Petroleum) Regulations 2007 to accompany an application of this type.<br>Authorised signature‡<br>Authorised signature(s):<br>Date:<br>‡If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Petroleum) Regulations 2007.
-
-![Form 1 - continued](138-crown-minerals-petroleum-regulations-2007/crownsch1form1g2v1.jpg)
-
-<a id="DLM438304"></a>
-
-### 2 Notice of surrender or partial surrender of permit under section 40(1) of Crown Minerals Act 1991
-
-[rr 15(2)](#DLM438025), [29(1)](#DLM438046)
-
-![Form 2](138-crown-minerals-petroleum-regulations-2007/crownsch1form2v1.jpg) Permit holder details\*<br>Full name of permit holder:<br>Permit number:<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access and request that this information be corrected.<br>Surrender details<br>Surrender:Partial surrender:<br>If partial surrender, area to be surrendered: (hectares/square kilometres)<br>Person to contact concerning this application<br>Full name of contact person:<br>Email address:<br>Contact telephone:<br>Supporting information<br>Please send with your notice the prescribed fee required under the Crown Minerals (Petroleum Fees) Regulations 2006 for a notice of this type (or evidence of it having been paid) and any information that is required under the Crown Minerals (Petroleum) Regulations 2007 to accompany a notice of this type.<br>Authorised signature†<br>Authorised signature(s):<br>Date:<br>†If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Petroleum) Regulations 2007.
-
-<a id="DLM438307"></a>
-
-### 3 Application for transfer, lease, assignment, or other dealing with permit under section 41(2) of Crown Minerals Act 1991
-
-[rr 15(3)](#DLM438025), [24(1)(a), (3)(a)](#DLM438037)
-
-![Image](138-crown-minerals-petroleum-regulations-2007/crownsch1form3.jpg) Permit holder details\*<br>Full name of permit holder:<br>Permit number:<br>Address for service:<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access and request that this information be corrected.<br>Person to contact concerning this notice<br>Full name of contact person:<br>Email address:<br>Supporting information<br>Please send with your application the prescribed fee required under the Crown Minerals (Petroleum Fees) Regulations 2006 for an application of this type (or evidence of it having been paid) and any information required under the Crown Minerals (Petroleum) Regulations 2007 to accompany an application of this type.<br>Authorised signature†<br>Authorised signature(s):<br>Date:<br>†If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Petroleum) Regulations 2007. However, under regulation 24(3A) of those regulations, an exception applies if the application is for the Minister's consent to otherwise deal with a permit. In this case, only the permit holder to whom the dealing directly relates is required to sign the application.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 3: amended, on 11 June 2009, by [regulation 6](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020941) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
+- Schedule 1: revoked, on 24 May 2013, by [regulation 48](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156587) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
 </details>
 
-<a id="DLM438309"></a>
-
-### 4 Notice to Registrar-General of Land of access arrangement for purposes of section 83(1) of Crown Minerals Act 1991
-
-[rr 15(4)](#DLM438025), [30(a)](#DLM438047)
-
-**To** the Registrar-General of Land
-
-I, \[*full name of permit holder/permit applicant*\] of \[*address for service*\], being the holder of permit \[*permit number*\],\* give notice under [section 83](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Crown Minerals Act 1991 of an access arrangement (within the meaning of [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of that Act) with the following:
-
-|  |
-| --- |
-| \*Include permit number if permit holder; delete phrase if permit applicant. |
-
-Land owner and occupier: \[*full name of land owner and occupier with whom arrangement entered into*\]\*
-
-|  |
-| --- |
-| \*If the land owner and occupier are the same person, specify here; if the land occupier and owner are different, specify below. |
-
-###### or
-
-Land owner: \[*full name of land owner with whom arrangement entered into*\]
-
-And
-
-Land occupier: \[*full name of land occupier with whom arrangement entered into*\]
-
-Description of land: \[*specify cadastral descriptions and certificate of title or other instrument of land title details to which the access arrangement relates*\]
-
-###### Details of arrangement
-
-Date access arrangement commenced:
-
-Duration of access arrangement:
-
-Permit duration (if arrangement relates to a permit already granted):
-
-###### Authorised signature
-
-I/We being the permit holder(s)/applicant(s)\* or the person authorised to sign on behalf of the permit holder(s)/applicant(s)\* declare that the information given in this notice is true and correct.
-
-|  |
-| --- |
-| \*Delete whichever does not apply. |
-
-Signed:
-
-(permit holder/permit applicant/person authorised to sign)
-
-Dated:
-
-Signed:
-
-(permit holder/permit applicant/person authorised to sign)
-
-Dated:
-
-###### Copy of access arrangement
-
-A copy of the access arrangement that has been made with the land owner and any occupier is attached to this notice.
-
-###### Lodging notice
-
-Under section 83(1) of the Crown Minerals Act 1991 you are required to lodge 3 copies of this notice with the Registrar-General of Land, accompanied by any fee prescribed by regulations made under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
 <a id="DLM438312"></a>
 
-## Schedule 2 Information to accompany prospecting permit or exploration permit application (unless exploration permit allocated by public tender)
+## Schedule 2 Information to accompany permit applications
 
-[rr 17(2)(b)](#DLM438030), [18(2)(b)](#DLM438031)
+[rr 17](#DLM438030), [19](#DLM438032), [20](#DLM438033), [23](#DLM438036)
 
-<a id="DLM1191603"></a>
+<details><summary>Amendment history</summary>
 
-## Part 1 Information to accompany prospecting permit application under regulation 17
+- Schedule 2: replaced, on 24 May 2013, by [regulation 49](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156588) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-<a id="DLM1334710"></a>
+</details>
+
+<a id="DLM5228566"></a>
+
+### Part 1 Information to accompany prospecting permit application under regulation 17
+
+<a id="DLM5228567"></a>
 
 #### 1
 
 A statement of the technical qualifications and financial resources of the applicant.
 
-<a id="DLM1334711"></a>
+<a id="DLM5228568"></a>
 
 #### 2
 
-If the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit.
+If the application is on behalf of 2 or more persons,—
 
-<a id="DLM1334712"></a>
+- (a) an explanation of each person's interest in the permit; and
+- (b) a statement identifying which of the persons is to be the permit operator.
+
+<a id="DLM5228569"></a>
 
 #### 3
 
 A map of the permit area.
 
-<a id="DLM1334713"></a>
+<a id="DLM5228570"></a>
 
 #### 4
 
 A summary of the geology of the permit area.
 
-<a id="DLM1334714"></a>
+<a id="DLM5228571"></a>
 
 #### 5
 
 The results of any previous prospecting and exploration work in relation to the permit area.
 
-<a id="DLM1334715"></a>
+<a id="DLM5228572"></a>
 
 #### 6
 
 The play or plays to be addressed in the permit and a description of the critical risks associated with them that demonstrates the applicant's understanding of the petroleum system.
 
-<a id="DLM1334716"></a>
+<a id="DLM5228573"></a>
 
 #### 7
 
@@ -1266,62 +1671,138 @@ A statement of the proposed minimum work programme that—
 - (a) states its objectives and estimated cost; and
 - (b) identifies the technical rationale, milestones, and deliverables of the programme.
 
-<a id="DLM1191604"></a>
+<a id="DLM5228574"></a>
 
-## Part 2 Information to accompany exploration permit application under regulation 18
+### Part 2 Information to accompany mining permit application under regulation 19
 
-<a id="DLM1334717"></a>
+<a id="DLM5228575"></a>
 
 #### 1
 
 A statement of the technical qualifications and financial resources of the applicant.
 
-<a id="DLM1334718"></a>
+<a id="DLM5228576"></a>
 
 #### 2
 
-If the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit.
+A map of the permit area.
 
-<a id="DLM1334719"></a>
+<a id="DLM5228577"></a>
 
 #### 3
 
-A map of the permit area.
+If the application is on behalf of 2 or more persons,—
 
-<a id="DLM1334720"></a>
+- (a) an explanation of each person's interest in the permit; and
+- (b) a statement identifying which of the persons is to be the permit operator.
+
+<a id="DLM5228578"></a>
 
 #### 4
 
-A summary of the geology of the permit area.
+A report that—
 
-<a id="DLM1334721"></a>
+- (a) sets out the reserves and proposed work programme for the development of the field concerned; and
+- (b) includes the information described in [Schedule 3](#DLM438315).
+
+<a id="DLM5228579"></a>
+
+### Part 3 Report to accompany extension of area application under regulation 20
+
+<a id="DLM5228580"></a>
+
+#### Subpart 1 Information to be included if application made following discovery
+
+<a id="DLM5228581"></a>
+
+#### 1
+
+A map showing the boundaries of the area of land for which the extension is sought in relation to the existing permit area. The boundaries of the area of land for which the extension is sought must be located and defined on the map by—
+
+- (a) lines of latitude or longitude, if practicable to do so; or
+- (b) straight line edges between turning points, in any other case.
+
+<a id="DLM5228582"></a>
+
+#### 2
+
+A statement of the reasons why in the permit holder's opinion (by reference to the relevant information described in [Schedule 4](#DLM438316)), the Minister should extend the area to which the permit relates, including a discussion of any proposed amendments to the current work programme for the permit.
+
+<a id="DLM5228583"></a>
+
+#### Subpart 2 Information to be included if application made to extend area of land for exploration permit and no discovery made
+
+<a id="DLM5228584"></a>
+
+#### 3
+
+A map showing the boundaries of the area of land for which the extension is sought in relation to the existing permit area. The boundaries of the area of land for which the extension is sought must be located and defined on the map by—
+
+- (a) lines of latitude or longitude, if practicable to do so; or
+- (b) straight line edges between turning points, in any other case.
+
+<a id="DLM5228585"></a>
+
+#### 4
+
+A statement of the reasons why, in the permit holder's opinion, the Minister should extend the area to which the permit relates, including a discussion of any proposed amendments to the current work programme for the permit.
+
+<a id="DLM5228586"></a>
 
 #### 5
 
-The results of any previous prospecting and exploration work in relation to the permit area.
+A summary of the geology of the area for which the extension is sought.
 
-<a id="DLM1334722"></a>
+<a id="DLM5228587"></a>
 
 #### 6
 
-The play or plays to be addressed in the permit and a description of the critical risks associated with them that demonstrates the applicant's understanding of the petroleum system.
+The results of any previous prospecting and exploration work in relation to the area for which the extension is sought.
 
-<a id="DLM1334723"></a>
+<a id="DLM5228588"></a>
 
 #### 7
 
-A statement of the proposed minimum work programme that—
+A description of the prospect or prospects that are the target of future drilling operations.
 
-- (a) states its objectives; and
-- (b) for each stage of the programme, states the estimated cost of it; and
-- (c) includes any options proposed for surrender of the permit concerned, including how and when the options are to be exercised; and
-- (d) identifies the technical rationale, milestones, and deliverables of the programme.
+<a id="DLM5228589"></a>
+
+#### 8
+
+The time frame in which those drilling operations is to commence.
+
+<a id="DLM5228590"></a>
+
+### Part 4 Information to accompany application for extension of mining permit
+
+<a id="DLM5228591"></a>
+
+#### 1
+
+A statement of the duration of the extension sought.
+
+<a id="DLM5228592"></a>
+
+#### 2
+
+A statement of the reasons why, in the permit holder's opinion, the Minister should extend the duration of the permit, including information on the following matters:
+
+- (i) the work programme to be carried out during the proposed extension period and its objectives; and
+- (ii) the results of activities undertaken by the permit holder in the permit area to date; and
+- (iii) the geology and petroleum potential of the permit area; and
+- (iv) details of any modifications to the existing work programme, production schedule, or proposed level of expenditure required to deplete the field.
+
+<a id="DLM5228593"></a>
+
+#### 3
+
+An explanation as to why the discovery to which the permit relates cannot be economically depleted before the current permit expires.
 
 <a id="DLM438315"></a>
 
 ## Schedule 3 Information to be included in report to accompany application for mining permit (unless permit allocated by public tender)
 
-[r 19(2)(e)(ii)](#DLM438032)
+[item 4](#DLM5228578) of Part 2 of Schedule 2
 
 <a id="DLM1334724"></a>
 
@@ -1340,7 +1821,7 @@ An executive summary of the information supplied under [clauses 2 to 10](#DLM132
 A discussion of the permit history, including—
 
 - (a) exploration results (including any geophysical or geochemical survey results); and
-- (b) appraisal results (including any drilling and well testing results).
+- (b) appraisal results (including any drilling and well-testing results).
 
 <a id="DLM1334725"></a>
 
@@ -1402,7 +1883,7 @@ Reservoir engineering data, including—
 - (c) desorption data and gas content maps for any coal seam gas field; and
 - (d) a description of aquifer extent and strength; and
 - (e) details of reservoir fluid parameters, including—
-  - (i) pressure, volume, and temperature analysis of gas, condensate, and oil (including dew point and bubble point); and
+  - (i) pressure, volume, and temperature analysis of gas (methane and ethane), liquefied petroleum gas (propane and butane), condensate (C5+), and oil (including dew point and bubble point); and
   - (ii) the oil formation by volume factor and the gas to oil and condensate to gas ratios with depth; and
   - (iii) chemical analysis of any gas, condensate, or water samples; and
   - (iv) a discussion of any significant differences between the results from different wells or intervals within a well.
@@ -1414,12 +1895,15 @@ Reservoir engineering data, including—
 Reserves information, including—
 
 - (a) structure maps, cross sections, or models showing the areal and vertical extent of the field and the hydrocarbon contacts; and
-- (b) a statement of the hydrocarbons-in-place, including—
+- (b) a statement of the hydrocarbons-in-place, including (with any estimates made in accordance with the Petroleum Resources Management System)—
   - (i) a description of the methodologies used to calculate their volume and distribution; and
-  - (ii) the assigned probabilities for oil, gas, and condensate (with details for each production layer or zone); and
-  - (iii) the field totals; and
+  - (ii) the assigned probabilities for oil, gas (methane and ethane), liquefied petroleum gas (propane and butane), and condensate (C5+) (with details for each production layer or zone); and
+  - (iii) oil initially in place; and
+  - (iv) gas initially in place; and
 - (c) recoverable hydrocarbon estimates, including their assigned probabilities, and production forecasts for individual wells and field totals (irrespective of any gas sales contracts); and
-- (d) a reservoir model or models.
+- (d) a reservoir model or models; and
+- (e) information in relation to any contingent resources; and
+- (f) an explanation of why any contingent resources are classified as such, including a description of development and cost thresholds).
 
 <a id="DLM1334731"></a>
 
@@ -1449,11 +1933,38 @@ A proposed field development plan, including—
 
 The proposed point or points of valuation for royalties payable.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 24 May 2013, by [regulation 50](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156589) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438316"></a>
 
-## Schedule 4 Information to be included in report to accompany application to extend duration of exploration permit for purpose of discovery appraisal
+## Schedule 4 Information to be included in report to accompany application to change exploration permit
 
-[r 22(1)(f)](#DLM438035)
+[item 2](#DLM5228582) of Part 3 of Schedule 2
+
+<a id="DLM5230505"></a>
+
+#### 1AA
+
+A statement of the duration of the extension sought.
+
+<a id="DLM5230506"></a>
+
+#### 1AB
+
+A map of the existing permit area showing the boundaries of the area of land within it to which the extension of duration relates. The boundaries of the area of land to which the extension relates must be located and defined on the map by—
+
+- (a) lines of latitude or longitude, if practicable to do so; or
+- (b) straight line edges between turning points, in any other case.
+
+<a id="DLM5230507"></a>
+
+#### 1AC
+
+A statement setting out the proposed work programme for the appraisal, including its objectives.
 
 <a id="DLM1334733"></a>
 
@@ -1535,7 +2046,7 @@ Details of formation parameters, including—
 
 Details of reservoir fluid parameters, including—
 
-- (a) analyses of pressure, volume, and temperature for gas, condensate, and oil (including any variations of dew point and bubble point pressures with depth); and
+- (a) analyses of pressure, volume, and temperature for gas (methane and ethane), liquefied petroleum gas (propane and butane), condensate (C5+), and oil (including any variations of dew point and bubble point pressures with depth); and
 - (b) the oil formation by volume factor; and
 - (c) the gas to oil ratio with depth (including a discussion of any significant difference between results from different wells or intervals); and
 - (d) chemical analyses of gas, condensate, oil, and water column fluids that include a discussion of any significant difference between results from different wells or intervals.
@@ -1544,16 +2055,22 @@ Details of reservoir fluid parameters, including—
 
 #### 10
 
-Details of petroleum volumes, including,—
+Details of petroleum volumes, including (with any estimates made in accordance with the Petroleum Resources Management System),—
 
 - (a) for petroleum in place,—
-  - (i) expected volumetric and material balance estimates of oil, gas, and condensate with details for each production layer or zone; and
-  - (ii) field totals and either the cumulative distribution or range of estimates of oil, gas, and condensate for each production layer or zone; and
+  - (i) expected volumetric and material balance estimates of oil, gas (methane and ethane), liquefied petroleum gas (propane and butane), and condensate (C5+) with details for each production layer or zone; and
+  - (ii) field totals and either the cumulative distribution or range of estimates of oil, gas (methane and ethane), liquefied petroleum gas (propane and butane), and condensate (C5+) for each production layer or zone; and
   - (iii) a discussion of the basis for the estimates under subparagraphs (i) and (ii) and the uncertainties in the calculations; and
 - (b) for petroleum recovery,—
   - (i) estimates of expected reserves for each production layer or zone; and
   - (ii) field totals and either the cumulative distribution or range of estimates of expected reserves for each production layer or zone; and
   - (iii) a discussion of the basis for the estimates under subparagraphs (i) and (ii) and the uncertainties in the calculations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 24 May 2013, by [regulation 51](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156590) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438317"></a>
 
@@ -1668,13 +2185,13 @@ Details of the proposed sampling programme, including—
 
 <a id="DLM438318"></a>
 
-## Schedule 6 Information to be included in half-yearly reports
+## Schedule 6 Information to be included in annual reports
 
-[rr 38(2)(b)](#DLM438061), [39(2)(b)](#DLM438062), [40(2)(d)](#DLM438064)
+[rr 38(2)(b)](#DLM438061), [39(2)(b)](#DLM438062), [40(2)(b)](#DLM438064)
 
 <a id="DLM1193120"></a>
 
-## Part 1 Information to be included in half-yearly report under regulation 38 on prospecting or exploration activities
+## Part 1 Information to be included in annual report under regulation 38 on prospecting or exploration activities
 
 <a id="DLM1334758"></a>
 
@@ -1737,9 +2254,27 @@ Any drilling activities, including, for each well,—
 - (d) the metreage, or additional metreage, of any development wells, including re-entry and sidetrack wells; and
 - (e) the kick-off depth for any sidetrack wells.
 
+<a id="DLM5230518"></a>
+
+#### 8
+
+Any well-stimulation activities and well-workover activities, their purpose, and any testing done.
+
+<a id="DLM5230519"></a>
+
+#### 9
+
+The iwi engagement report required under [section 33C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228915) of the Act.
+
+<a id="DLM5230520"></a>
+
+#### 10
+
+All cumulative, annual, and monthly oil, condensate (C5+), gas (methane and ethane), liquefied petroleum gas (propane and butane), and water production figures (by field) from any appraisal activities.
+
 <a id="DLM1193121"></a>
 
-## Part 2 Information to be included in half-yearly report under regulation 39 on mining activities and production operations
+## Part 2 Information to be included in annual report under regulation 39
 
 <a id="DLM1328802"></a>
 
@@ -1747,8 +2282,9 @@ Any drilling activities, including, for each well,—
 
 For each well, reservoir, and field,—
 
-- (a) the calculated daily and monthly production rates for oil, condensate, gas, and water; and
-- (b) any measured daily and monthly production rates for oil, condensate, gas, and water.
+- (a) the calculated daily and monthly production rates for oil, condensate (C5+), liquefied petroleum gas (propane and butane), gas (methane and ethane), and water; and
+- (b) the measured daily and monthly production rates for oil, condensate (C5+), liquefied petroleum gas (propane and butane), gas (methane and ethane), and water; and
+- (c) the cumulative and yearly oil, condensate (C5+), liquefied petroleum gas (propane and butane), gas (methane and ethane), and water production figures, and the corresponding calorific values for the oil, condensate (C5+), liquefied petroleum gas (propane and butane), and gas (methane and ethane).
 
 <a id="DLM1334765"></a>
 
@@ -1855,7 +2391,7 @@ Details of any surveys undertaken during the report period.
 
 #### 17
 
-An outline of proposed mining operations to be undertaken in the next half-year, including—
+An outline of proposed mining operations to be undertaken in the next year, including—
 
 - (a) the proposed production profile for the projected life of the field (in tabular and graphic form); and
 - (b) an indicative maximum deliverability profile using the installed infrastructure; and
@@ -1865,10 +2401,14 @@ An outline of proposed mining operations to be undertaken in the next half-year,
 
 #### 18
 
-A status report on—
+A status report for the purposes of regulation 39 that includes—
 
-- (a) petroleum reserves, including remaining petroleum and gas in place (including an explanation of the methodology used to calculate the reserves); and
-- (b) P90 and P50, or proven and proven plus probable estimates (1P and 2P estimates) for remaining and ultimately recoverable oil and gas (including an explanation of the methodology used to calculate the estimates).
+- (a) a report on petroleum initially in place, which includes estimates of oil initially in place and natural gas initially in place; and
+- (b) a report of P90, P50, and P10, or proven, and proven plus probable, and proven plus probable plus possible estimates (1P, 2P, and 3P estimates) for remaining and ultimately recoverable oil, condensate (C5+), liquefied petroleum gas (propane plus butane) and gas (methane and ethane)(including an explanation of the methodology used to calculate the estimates); and
+- (c) a report on C50 estimates (2C estimates) for contingent resources; and
+- (d) a full explanation of why contingent resources are classified as contingent (including a description of development and cost thresholds); and
+- (e) a copy of any report or any field study undertaken that results in a revised estimate of recoverable or in-place petroleum; and
+- (f) the permit holder's estimates of oil initially in place and gas initially in place.
 
 <a id="DLM1334781"></a>
 
@@ -1885,9 +2425,33 @@ An explanation of the methodology for calculating any of the data referred to in
 
 Supplementary figures and diagrams, if appropriate.
 
+<a id="DLM5230528"></a>
+
+#### 21
+
+The daily oil, condensate, gas, and water production figures, per well, from any appraisal activities.
+
+<a id="DLM5230529"></a>
+
+#### 22
+
+The iwi engagement report required under [section 33C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228915) of the Act.
+
+<a id="DLM5230530"></a>
+
+#### 23
+
+A report of minimum, average, and maximum daily and hourly system deliverability for gas using the installed infrastructure.
+
+<a id="DLM5230531"></a>
+
+#### 24
+
+The cumulative gas and water injection volumes since reservoir and well injection commenced.
+
 <a id="DLM1193122"></a>
 
-## Part 3 Information to be included in half-yearly report under regulation 40 on expenditure incurred under permit
+## Part 3 Information to be included in annual report under regulation 40 on expenditure incurred under permit
 
 <a id="DLM1334783"></a>
 
@@ -1945,6 +2509,12 @@ If the report relates to a mining permit,—
 
 - (a) production operating expenditure; and
 - (b) capital expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 24 May 2013, by [regulation 52](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156594) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
 
 <a id="DLM438322"></a>
 
@@ -2202,7 +2772,7 @@ Type and characteristics of the seismic energy source and the characteristics of
 
 #### 3
 
-For any offshore seismic survey, digital navigation data in a form acceptable to the Secretary that indicates—
+For any offshore seismic survey, digital navigation data in a form acceptable to the chief executive that indicates—
 
 - (a) the co-ordinates of the shot-point and receiver locations; and
 - (b) the depth of operation of the seismic energy source.
@@ -2217,7 +2787,7 @@ For any offshore seismic survey, the cetacean observer reports.
 
 #### 5
 
-For any onshore seismic survey, digital data in a form acceptable to the Secretary that indicates—
+For any onshore seismic survey, digital data in a form acceptable to the chief executive that indicates—
 
 - (a) the co-ordinates of the shot-point and receiver locations; and
 - (b) the elevation of shot-points, receivers, and statics; and
@@ -2251,7 +2821,7 @@ The depth to the base of weathering, if known, where up-holes or down-holes are 
 
 #### 9
 
-A seismic processing report that includes a digital copy of the final stacking velocities in a form acceptable to the Secretary.
+A seismic processing report that includes a digital copy of the final stacking velocities in a form acceptable to the chief executive.
 
 <a id="DLM1336032"></a>
 
@@ -2282,7 +2852,7 @@ For any two-dimensional seismic survey,—
 - (b) all stacked, migrated, filtered, or further processed seismic sections; and
 - (c) all seismic sections, which must include—
   - (i) annotation to allow identification of the records and the processing applied; and
-  - (ii) a reflection time scale of 10 cm/sec (or other appropriate scale); and
+  - (ii) a reflection time scale of 10 cm/s (or other appropriate scale); and
   - (iii) annotation of water depths for offshore seismic reflection data; and
   - (iv) a description of processing methods; and
   - (v) shot-point maps showing the location of recorded profiles; and
@@ -2312,7 +2882,7 @@ For any three-dimensional survey,—
 - (i) the survey corner points; and
 - (j) the in-line and cross-line vertical time sections extracted from the three-dimensional volume (every 20th line or as appropriate) that are—
   - (i) annotated to allow identification of the records and the processing applied; and
-  - (ii) at a time scale of 10 cm/sec or other appropriate scale; and
+  - (ii) at a time scale of 10 cm/s or other appropriate scale; and
   - (iii) annotated for water depths (if offshore seismic data); and
 - (k) interpretation reports accompanied by relevant enclosures and maps.
 
@@ -2344,15 +2914,21 @@ An interpretation of the data reviewed and the conclusions reached.
 
 Any maps, geological sections or columns, or any other data relevant to the review.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 24 May 2013, by [regulation 47(5)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156585) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438329"></a>
 
 ## Schedule 8 Well-drilling reports
 
-[rr 45(2)](#DLM438073), [46(2)](#DLM438074)
+rr [45(2)](#DLM438073), [45A(2)](#DLM5226815), [45B(2)](#DLM5226816), [46(2)](#DLM438074)
 
 <a id="DLM1193801"></a>
 
-## Part 1 Information to be included in daily well-drilling report under regulation 45(2)
+## Part 1 Information to be included in daily reports under regulations 45, 45A, and 45B
 
 <a id="DLM1336040"></a>
 
@@ -2668,155 +3244,23 @@ A well-drilling deviation survey chart and the deviation survey measurement data
 
 Photographs of core with each photograph labelled to show its location and depth.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 24 May 2013, by [regulation 53](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156602) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
 <a id="DLM438334"></a>
 
 ## Schedule 9 Royalty returns
 
 [rr 54(2)(b)](#DLM438085), [55(1)(b)(i)](#DLM438087), [56(2)(b)(i)](#DLM438088), [58(1)](#DLM438090)
 
-<a id="DLM1193312"></a>
+<details><summary>Amendment history</summary>
 
-## Part 1 Information to be included (for each product stream) in royalty statement under regulation 54(2)(b)
+- Schedule 9: revoked, on 24 May 2013, by [regulation 54](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156603) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 
-<a id="DLM1336080"></a>
-
-#### 1
-
-The quantity of the product produced.
-
-<a id="DLM1336081"></a>
-
-#### 2
-
-The quantity of the product sold.
-
-<a id="DLM1336082"></a>
-
-#### 3
-
-The quantity of the product used in production.
-
-<a id="DLM1336083"></a>
-
-#### 4
-
-The quantity of the product exchanged or removed without sale (other than petroleum unavoidably lost or returned to the natural reservoir within the permit area).
-
-<a id="DLM1336084"></a>
-
-#### 5
-
-The quantity of product unavoidably lost or returned to the natural reservoir within the permit area.
-
-<a id="DLM1336085"></a>
-
-#### 6
-
-The gross sales of the product.
-
-<a id="DLM1336086"></a>
-
-#### 7
-
-The arm's length value of petroleum not sold but on which a royalty is payable.
-
-<a id="DLM1336087"></a>
-
-#### 8
-
-The closing stocks.
-
-<a id="DLM1336088"></a>
-
-#### 9
-
-Any allowable net backs or net forwards.
-
-<a id="DLM1193313"></a>
-
-## Part 2 Information to be included in royalty return under regulation 55(1)(b)(i) or 56(2)(b)(i)
-
-<a id="DLM1331708"></a>
-
-#### 1
-
-A statement specifying the calculation of net sales revenues for the period to which the return relates that includes, for each product stream,—
-
-- (a) the quantity produced; and
-- (b) the quantity of the product sold; and
-- (c) the quantity of the product used in production; and
-- (d) the quantity of the product exchanged or removed without sale (other than petroleum unavoidably lost or returned to the natural reservoir within the permit area); and
-- (e) the quantity of product unavoidably lost or returned to the natural reservoir within the permit area; and
-- (f) the gross sales of the product; and
-- (g) the arm's length value of petroleum not sold but on which a royalty is payable; and
-- (h) the closing stocks; and
-- (i) any allowable net backs or net forwards.
-
-<a id="DLM1336089"></a>
-
-#### 2
-
-A calculation of the *ad valorem* royalty for the period to which the return relates.
-
-<a id="DLM1331706"></a>
-
-#### 3
-
-A calculation of any allowable accounting profits royalty deductions and the provisional accounting profits royalty for the period to which the return relates that includes the following information:
-
-- (a) the production costs; and
-- (b) the capital costs (including details of exploration, development, permit acquisition, and feasibility costs); and
-- (c) the indirect costs; and
-- (d) the abandonment costs; and
-- (e) the operating and capital overhead allowance claimed; and
-- (f) the operating losses and capital costs carried forward from the previous period for which a royalty return was required; and
-- (g) the capital proceeds.
-
-<a id="DLM1331714"></a>
-
-#### 4
-
-A statement of the royalty payable for the period to which the return relates (with details of any payment attached).
-
-<a id="DLM1336090"></a>
-
-#### 5
-
-A declaration signed by the permit holder stating that the royalty return is correct for the purposes of [regulation 55](#DLM438087).
-
-<a id="DLM1193314"></a>
-
-## Part 3 Information to accompany final royalty return under regulation 56(2)(b)(i)
-
-<a id="DLM1336091"></a>
-
-#### 1
-
-Details of any allowable accounting profits royalty deductions (other than abandonment costs or abandonment costs carried back) that the permit holder is claiming for the return, including—
-
-- (a) production costs; and
-- (b) capital costs (including details of exploration, development, permit acquisition, and feasibility costs); and
-- (c) indirect costs; and
-- (d) the operating and capital overhead allowance; and
-- (e) operating losses and capital costs carried forward from any previous period for which a royalty return was required.
-
-<a id="DLM1336092"></a>
-
-#### 2
-
-Details of the abandonment costs to be carried back and any recapture of capital expenditure deductions.
-
-<a id="DLM1336093"></a>
-
-#### 3
-
-The calculation of the *ad valorem* royalty and final accounting profits royalty in respect of any period for which provisional accounting profits were paid during the life of the permit.
-
-<a id="DLM1336094"></a>
-
-#### 4
-
-A statement of any refund of overpayment of provisional accounting profits royalty claimed.
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -2828,7 +3272,7 @@ Date of notification in *Gazette*: 31 May 2007.
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Petroleum) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 11 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals (Petroleum) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2868,5 +3312,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals (Petroleum) Amendment Regulations 2013](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156500) (SR 2013/127)
 
 [Crown Minerals (Petroleum) Amendment Regulations 2009](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020930) (SR 2009/126)
