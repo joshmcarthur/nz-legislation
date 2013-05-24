@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 24 May 2013
 
 **Assent:** 18 November 2002
 
@@ -42,7 +42,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 <details><summary>Amendment history</summary>
 
 - Section 2: [section 1](#DLM158587), [Part 1](#DLM158588), [subpart 3](#DLM159572) of Part 2, and Part 3 (other than section 50(1)(a) and (c)–(h) and section 51) brought into force, on 1 August 2003, by the [Climate Change Response Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md#DLM195206) (SR 2003/151).
-- Section 2: [subparts 1](#DLM1662482) and [2](#DLM1662498) of Part 2 and [sections 50(1)(a) and (c)–(h)](#DLM160003) and [51](#DLM160010) brought into force, on 19 November 2007, by the [Climate Change Response Act Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981493)  (SR 2007/336).
+- Section 2: [subparts 1](#DLM1662482) and [2](#DLM1662498) of Part 2 and [sections 50(1)(a) and (c)–(h)](#DLM160003) and [51](#DLM160010) brought into force, on 19 November 2007, by the [Climate Change Response Act Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981493) (SR 2007/336).
 
 </details>
 
@@ -249,7 +249,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (f) with respect to [section 162](#DLM1662739) (which relates to regulations adding further activity to [Part 2](#DLM1662867) of Schedule 4), before recommending the making of a regulation under section 162(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
 - (g) with respect to [section 163](#DLM1662740) (which relates to regulations relating to methodologies and verifiers), before recommending the making of a regulation under section 163(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
 - (h) with respect to [section 164](#DLM1662741) (which relates to regulations relating to unique emissions factors), before recommending the making of a regulation under section 164, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
-- (i) with respect to [section 224](#DLM1662840) (which relates to the gazetting of targets), before the Minister  may set, amend, or revoke a target, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the target:
+- (i) with respect to [section 224](#DLM1662840) (which relates to the gazetting of targets), before the Minister may set, amend, or revoke a target, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the target:
 - (j) with respect to [section 225](#DLM2646076) (which relates to regulations relating to targets), before recommending the making of a regulation under section 225(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation.
 
 <details><summary>Amendment history</summary>
@@ -516,7 +516,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **landowner**,—
 
-- (a) in relation to Crown land, means the appropriate Minister (as that term is defined in [section 2(2)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991); and
+- (a) in relation to Crown land, means the appropriate Minister (as that term is defined in [section 2A](../1991/70-crown-minerals-act-1991.md#DLM5224033) of the Crown Minerals Act 1991); and
 - (b) in relation to land other than Crown land, means—
   - (i) the legal owner of a freehold estate in the land; or
   - (ii) if the land is Maori customary land (as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993), the person or persons who have title to the land as determined under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881); or
@@ -889,6 +889,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **inventory agency**: substituted, on 5 December 2011, by [section 4(3)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718908) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) **Kyoto units**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **landowner**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **landowner** paragraph (a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 4(1) **leviable goods**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **leviable motor vehicle**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **levy year**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -2822,7 +2823,7 @@ Every person who signs a declaration that is required by regulations made under 
 
 #### 49 Reporting
 
-For the purpose of reporting to the Secretariat under the [Convention](#DLM160014) and the [Protocol](#DLM160087), the Minister  may, as and when the Minister thinks fit, direct the inventory agency or the Registrar to provide reports and information to the Minister or directly to the Secretariat.
+For the purpose of reporting to the Secretariat under the [Convention](#DLM160014) and the [Protocol](#DLM160087), the Minister may, as and when the Minister thinks fit, direct the inventory agency or the Registrar to provide reports and information to the Minister or directly to the Secretariat.
 
 <details><summary>Amendment history</summary>
 
@@ -6792,7 +6793,7 @@ where—
 
 #### 161 Appointment and conduct of review panel
 
-(1) If the Minister appoints a review panel under [section 160](#DLM1662737), the Minister  must—
+(1) If the Minister appoints a review panel under [section 160](#DLM1662737), the Minister must—
 
 - (a) ensure that there are a minimum of 3 and a maximum of 7 members; and
 - (b) ensure that the majority of the members are not employees under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
@@ -12092,7 +12093,7 @@ Manufacturing hydrofluorocarbons or perfluorocarbons other than through producin
 
 <a id="DLM1662855"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), on and after 1 January 2011 unless subpart 2 brought into force)
+##### (applies, subject to sections 218 and 219, on and after 1 January 2011 unless subpart 2 brought into force)
 
 Importing or manufacturing synthetic fertilisers containing nitrogen.
 
@@ -12102,7 +12103,7 @@ Importing or manufacturing synthetic fertilisers containing nitrogen.
 
 <a id="DLM1662857"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), from 1 January 2011, if determined by Order in Council)
+##### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
 
 Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen for application to land.
 
@@ -12118,7 +12119,7 @@ Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen 
 
 <a id="DLM1662859"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), on and after 1 January 2011 unless subpart 4 brought into force)
+##### (applies, subject to sections 218 and 219, on and after 1 January 2011 unless subpart 4 brought into force)
 
 Slaughtering ruminant animals, pigs, horses, or poultry by a person who is the operator of a risk management programme registered under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) for the slaughter of animals.
 
@@ -12140,7 +12141,7 @@ Exporting from New Zealand live cattle, sheep, or pigs in accordance with an ani
 
 <a id="DLM1662861"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), from 1 January 2011, if determined by Order in Council)
+##### (applies, subject to sections 218 and 219, from 1 January 2011, if determined by Order in Council)
 
 Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry for—
 
@@ -12153,7 +12154,7 @@ Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry
 
 <a id="DLM1662863"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), on and after 1 January 2011)
+##### (applies, subject to sections 218 and 219, on and after 1 January 2011)
 
 Operating a disposal facility.
 
@@ -12227,7 +12228,7 @@ Storing of carbon dioxide after capture, where—
 
 <a id="DLM1662873"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832), [219](#DLM1662833), and [220](#DLM1662834), on and after 1 January 2011)
+##### (applies, subject to sections 218, 219, and 220, on and after 1 January 2011)
 
 <details><summary>Amendment history</summary>
 
@@ -12245,7 +12246,7 @@ Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold
 
 <a id="DLM1662875"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832), [219](#DLM1662833), and [221](#DLM1662835), on and after 1 January 2008)
+##### (applies, subject to sections 218, 219, and 221, on and after 1 January 2008)
 
 Purchasing obligation jet fuel from 1 or more participants who carry out an activity listed in [Part 2](#DLM1662844) of Schedule 3, if the obligation jet fuel purchased exceeds 10 million litres per year.
 
@@ -12301,7 +12302,7 @@ This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008]
 
 ### 1 General
 
-This is a reprint of the Climate Change Response Act 2002. The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change Response Act 2002. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12313,7 +12314,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -12341,6 +12342,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 [Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676511) (2012 No 89)
 
