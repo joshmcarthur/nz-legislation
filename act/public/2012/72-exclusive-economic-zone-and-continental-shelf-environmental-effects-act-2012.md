@@ -9,11 +9,19 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2012-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 May 2013
 
 **Assent:** 3 September 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -580,8 +588,14 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 (8) In this section, **planned petroleum activity** means an activity involved with the exploration, prospecting, or mining for petroleum if, before the new regulations come into force,—
 
-- (a) the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under [section 107](../1991/70-crown-minerals-act-1991.md#DLM247312) of that Act; and
+- (a) the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
 - (b) the activity has not commenced.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(8)(a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM4312103"></a>
 
@@ -2847,7 +2861,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 (1) This section applies to an existing activity involved in prospecting, exploring, or mining for petroleum if—
 
 - (a) the activity requires a marine consent as a result of this Act coming into force; and
-- (b) the prospecting, exploration, or mining for petroleum is authorised by a permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before this Act comes into force or authorised by an existing privilege preserved under [section 107](../1991/70-crown-minerals-act-1991.md#DLM247312) of that Act; and
+- (b) the prospecting, exploration, or mining for petroleum is authorised by a permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
 - (c) the activity was lawfully established before this Act comes into force.
 
 (2) However, this section does not apply to an existing activity to which [section 162](#DLM4670810) applies.
@@ -2872,6 +2886,12 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (7) Subsection (5) overrides [section 20](#DLM4312100).
 
+<details><summary>Amendment history</summary>
+
+- Section 161(1)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
+
 <a id="DLM4670810"></a>
 
 #### 162 Existing petroleum mining activities involving structures or pipelines
@@ -2879,7 +2899,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 (1) This section applies to an existing activity that requires a marine consent as a result of this Act coming into force if the activity—
 
 - (a) involves an existing structure or an existing submarine pipeline; and
-- (b) is associated with mining for petroleum authorised by a petroleum mining permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under [section 107](../1991/70-crown-minerals-act-1991.md#DLM247312) of that Act.
+- (b) is associated with mining for petroleum authorised by a petroleum mining permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act.
 
 (2) However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects on the environment or existing interests of an activity are likely to be minor or less than minor.
 
@@ -2892,6 +2912,12 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 (4) The activity to which this section applies may continue without a marine consent for the term of the permit or privilege as it was on the day before this Act comes into force.
 
 (5) Subsection (4) overrides [section 20](#DLM4312100).
+
+<details><summary>Amendment history</summary>
+
+- Section 162(1)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM3956355"></a>
 
@@ -2982,8 +3008,14 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (8) In this section, **planned petroleum activity** means an activity involved with the exploration, prospecting, or mining for petroleum if,—
 
-- (a) before the Act comes into force, the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that was granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under [section 107](../1991/70-crown-minerals-act-1991.md#DLM247312) of that Act; and
+- (a) before the Act comes into force, the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that was granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
 - (b) the activity had not commenced before the Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 166(8)(a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 ### Unauthorised activities
 
@@ -3010,11 +3042,11 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 [Sections 169](#DLM4670816) and [170](#DLM4670817) amend the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 <a id="DLM4670816"></a>
 
@@ -3115,11 +3147,11 @@ Replace [section 7A](../1993/95-biosecurity-act-1993.md#DLM315235) with:
 
 (2) [Section 8](../1964/28-continental-shelf-act-1964.md#DLM351683) is amended by repealing subsection (1)(a), (b), (f), (g), (i), and (j).
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 ### Amendments to Crown Organisations (Criminal Liability) Act 2002
 
@@ -3137,11 +3169,11 @@ Note that this amendment may commence before this date by OIC.
 
 (3) [Section 7(a)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156464) is amended by inserting “the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012,” after “the Building Act 2004,”.
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 ### Amendment to Environment Act 1986
 
@@ -3157,11 +3189,11 @@ Note that this amendment may commence before this date by OIC.
 
 .
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 ### Amendment to Environmental Protection Authority Act 2011
 
@@ -3177,11 +3209,11 @@ Note that this amendment may commence before this date by OIC.
 
 .
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Environmental Protection Authority Act 2011](../2011/14-environmental-protection-authority-act-2011.md#DLM3366800)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 ### Amendment to Fisheries Act 1996
 
@@ -3197,11 +3229,11 @@ Note that this amendment may commence before this date by OIC.
 
 .
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 ### Amendments to Resource Management Act 1991
 
@@ -3223,11 +3255,11 @@ Note that this amendment may commence before this date by OIC.
 
 .
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
 ### Amendment to Search and Surveillance Act 2012
 
@@ -3243,28 +3275,55 @@ Note that this amendment may commence before this date by OIC.
 > | --- | --- | --- | --- |
 > | Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 | 141(1) and (2) | Enforcement officer may enter and inspect a place, vehicle, vessel, or structure to determine whether Act, regulations, marine consent, abatement notice, or enforcement order are being complied with | All (except subparts 2 and 8 and sections 118 and 119) |
 
-2014-07-01
+OIC SR 2013/282 2013-06-28
 
 [Search and Surveillance Act 2012](24-search-and-surveillance-act-2012.md#DLM2136500)
 
-Note that this amendment may commence before this date by OIC.
+Brought into force on 28 June 2013 by SR 2013/282
 
-**Legislative history**
+**Notes**
 
-2011-08-24 Introduction (Bill 321–1)
+### 1 General
 
-2011-09-13 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
-2012-05-15 Reported from Local Government and Environment Committee (Bill 321–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2012-07-18 Second reading
+### 2 Status of reprints
 
-2012-08-16 16, 21 August 2012 Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2012-08-22 Reported from committee of the whole House (Bill 321–3)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2012-08-28 Third reading
+### 3 How reprints are prepared
 
-2012-09-03 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered by the Ministry for the Environment.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
