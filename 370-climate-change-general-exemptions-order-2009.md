@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 24 May 2013
 
 Anand Satyanand, Governor-General
 
@@ -81,6 +81,8 @@ In this order, unless the context otherwise requires,—
 - (a) whose main function is to provide nutrients for plants; and
 - (b) which is described as, or held out to be for, or suitable for, sustaining or increasing the growth, productivity, or quality of plants or, indirectly, animals through its application to plants or soil
 
+**underground gas storage facility** has the meaning given in [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+
 **vealer** means a male or female bovine that—
 
 - (a) is under 12 months of age; and
@@ -99,6 +101,7 @@ In this order, unless the context otherwise requires,—
 - Clause 3 **motor vehicle**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Clause 3 **passing through New Zealand**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Clause 3 **slaughter point**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **underground gas storage facility**: inserted, on 24 May 2013, by [clause 4](../2013/198-climate-change-general-exemptions-amendment-order-2013.md#DLM5202015) of the Climate Change (General Exemptions) Amendment Order 2013 (SR 2013/198).
 - Clause 3 **vealer**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
 
 </details>
@@ -310,12 +313,14 @@ A person who carries out the activity of mining coal where the volume of coal mi
 
 #### 16 Exemption for activity of mining natural gas, other than for export
 
-(1) A person who carries out the activity (listed in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act) of mining natural gas, other than for export, is exempt as a participant (to the extent determined under subclause (2)) in respect of the mining of natural gas that is—
+(1) This clause applies to a person who carries out the activity (listed in Part 3 of [Schedule 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662841) of the Act) of mining natural gas, other than for export.
+
+(2) The person is exempt as a participant (to the extent determined under subclause (3)) in respect of the mining of natural gas that is—
 
 - (a) sold to another person; and
 - (b) used to make natural gasoline.
 
-(2) If subclause (1) applies, the following formula must be used to calculate the amount of natural gas for which the person is exempt as a participant:
+(3) If subclause (2) applies, the following formula must be used to calculate the amount of natural gas for which the person is exempt as a participant:
 
 G = (m<sub>cg</sub>/m<sub>c</sub>) × N
 
@@ -329,9 +334,11 @@ where—
 
 *N* is the amount in tonnes of natural gasoline derived from the natural gas.
 
+(4) The person is exempt as a participant in respect of the injection of natural gas into, or the extraction of natural gas from, an underground gas storage facility if another person is, or has been, liable as a participant for emissions from the natural gas prior to its injection into, or extraction from, (as applicable) the underground gas storage facility.
+
 <details><summary>Amendment history</summary>
 
-- Clause 16: inserted, on 1 January 2012, by [clause 4](../2011/362-climate-change-general-exemptions-amendment-order-2011.md#DLM4077013) of the Climate Change (General Exemptions) Amendment Order 2011 (SR 2011/362).
+- Clause 16: replaced, on 24 May 2013, by [clause 5](../2013/198-climate-change-general-exemptions-amendment-order-2013.md#DLM5202018) of the Climate Change (General Exemptions) Amendment Order 2013 (SR 2013/198).
 
 </details>
 
@@ -437,7 +444,7 @@ Date of notification in *Gazette*: 3 December 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (General Exemptions) Order 2009. The reprint incorporates all the amendments to the order as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (General Exemptions) Order 2009. The reprint incorporates all the amendments to the order as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -477,6 +484,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (General Exemptions) Amendment Order 2013](../2013/198-climate-change-general-exemptions-amendment-order-2013.md#DLM5202007) (SR 2013/198)
 
 [Climate Change (General Exemptions) Amendment Order (No 2) 2012](../2012/399-climate-change-general-exemptions-amendment-order-no-2-2012.md#DLM4918600) (SR 2012/399)
 
