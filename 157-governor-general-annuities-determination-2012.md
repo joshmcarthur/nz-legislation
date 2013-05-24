@@ -10,9 +10,9 @@ gazetted: "2012-06-28"
 
 # Governor-General (Annuities) Determination 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/157/en/2013-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/157/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2013
+**Version as at:** 24 May 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -20,7 +20,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Annuities) Determination 2012: expired, on 31 March 2013, by [clause 3](#DLM4536106).
+- Governor-General (Annuities) Determination 2012: revoked (with effect on 1 April 2013), on 24 May 2013 (after expiring on 31 March 2013), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/228-governor-general-annuities-determination-2013.md) of the Governor-General (Annuities) Determination 2013 (SR 2013/228).
 
 </details>
 
@@ -102,7 +102,7 @@ Date of notification in *Gazette*: 28 June 2012.
 
 ### 1 General
 
-This is a reprint of the Governor-General (Annuities) Determination 2012. The reprint incorporates all the amendments to the determination as at 31 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Governor-General (Annuities) Determination 2012. The reprint incorporates all the amendments to the determination as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -142,5 +142,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Governor-General (Annuities) Determination 2013 (SR 2013/228): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/228-governor-general-annuities-determination-2013.md)
 
 Governor-General (Annuities) Determination 2012 (SR 2012/157): [clause 3](#DLM4536106)
