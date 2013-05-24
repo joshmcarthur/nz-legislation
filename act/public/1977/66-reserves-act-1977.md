@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 May 2013
 
 **Assent:** 23 December 1977
 
@@ -304,22 +304,27 @@ that has been commenced but not completed before the commencement of this Act, s
 
 #### 5 Restricting application of this Act
 
-(1) This Act shall not apply with respect to any land that is subject to the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625):
-
-provided that, notwithstanding anything to the contrary in that Act, the Minister may from time to time, by notice in the *Gazette*, declare that any State forest land shall be a recreation reserve, an historic reserve, a scenic reserve, a nature reserve, or a scientific reserve subject to this Act, and the land shall thereupon be held as a reserve for recreation, historic, scenic, nature, or scientific purposes, as the case may be, accordingly; but no such declaration shall be made except with the consent of the Minister of Forestry.
+(1) This Act does not apply to any land that is subject to the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625).
 
 (2) Except as otherwise specially provided herein, this Act in its application to any reserve shall be read subject to—
 
 - (a) any Act (whether passed before or after the commencement of this Act) or any Provincial Ordinance in force at the commencement of this Act making any special provision with respect to that reserve, whether by direct reference thereto or by reason of the reserve being vested in any particular local authority, board, or trustees, or in any local authority of a particular class, or by reason of the reserve being one of any particular class, or authorising the setting apart of any reserve for any purpose:
-- (b) the provisions of any will, deed, or other instrument creating the trusts upon which the reserve is held:
+- (b) the provisions of any will, deed, or other instrument creating the trusts upon which the reserve is held.
 
-provided that nothing in this subsection shall limit the power of the Minister to classify any reserve or change the classification thereof.
+(3) Nothing in subsection (2) limits—
+
+- (a) the power of the Minister—
+  - (i) to classify, or change the classification of, any reserve other than a nature reserve or a scientific reserve; or
+  - (ii) to recommend to the Governor-General that an Order in Council be made to classify, or change the classification of, a nature reserve or a scientific reserve; or
+- (b) the power of the Governor-General to make an Order in Council under [section 16A(3)](#DLM5240117).
 
 1953 No 69 ss 11, 41, 55(3)
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1) proviso: amended, on 1 January 1950, pursuant to [section 2(2)(a)](../1949/19-forests-act-1949.md#DLM255632) of the Forests Act 1949 (1949 No 19).
+- Section 5(1): replaced, on 24 May 2013, by [section 4(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138107) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 5(2) proviso: repealed, on 24 May 2013, by [section 4(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138107) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 5(3): inserted, on 24 May 2013, by [section 4(3)](../2013/17-reserves-amendment-act-2013.md#DLM5138107) of the Reserves Amendment Act 2013 (2013 No 17).
 
 </details>
 
@@ -345,11 +350,28 @@ provided that nothing in this subsection shall limit the power of the Minister t
 
 (2) The Minister may in like manner define the purpose for which any reserve (whether reserved or set apart before or after the commencement of this Act) shall be classified in any case where doubt exists as to that purpose.
 
+(2A) Despite subsections (1) and (2), the Minister must not act under those provisions to—
+
+- (a) declare any land to be a nature reserve or a scientific reserve or to be included in an existing nature reserve or scientific reserve; or
+- (b) define any reserve as held for the purpose of a nature reserve or a scientific reserve.
+
+(2B) Instead, the Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) declare that land specified in the order is or is not a nature reserve or a scientific reserve; or
+- (b) declare that a reserve must be held for the purpose of a nature reserve or a scientific reserve, according to the terms of the order.
+
 (3) Where in any notice issued in the *Gazette* under this Act or under any Act repealed by this Act there has been made any error of description (whether with respect to the boundaries or area of the land to which the notice relates or with respect to classification or nomenclature, or otherwise howsoever), the Minister may revoke the notice, and may thereafter issue in its place a fresh notice with amended particulars and descriptions, or may by notice amend the original notice.
 
 (4) Every notice of revocation or amendment issued under subsection (3) shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be therein specified in that behalf.
 
 1953 No 69 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2A): inserted, on 24 May 2013, by [section 5](../2013/17-reserves-amendment-act-2013.md#DLM5138108) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 6(2B): inserted, on 24 May 2013, by [section 5](../2013/17-reserves-amendment-act-2013.md#DLM5138108) of the Reserves Amendment Act 2013 (2013 No 17).
+
+</details>
 
 <a id="DLM444462"></a>
 
@@ -745,6 +767,8 @@ provided that the Minister shall not change the name of a reserve that is contro
 - (d) the reserves described in Schedule 2 of the notice by the Minister of Lands dated 14 December 1972 and published in the *Gazette* on 11 January 1973 at page 8 (being reserves forming part of the Marlborough Sounds Maritime Park) shall, after the commencement of this Act, and without further notice or gazetting, be deemed to be classified as local purpose reserves for sounds foreshore purposes under [section 23](#DLM444626), but subject to the provisions of [section 17](../1955/49-reserves-and-other-lands-disposal-act-1955.md#DLM291017) of the Reserves and Other Lands Disposal Act 1955:
 - (e) all reserves which immediately before the commencement of this Act were set apart for Government railway purposes shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as government purpose reserves for railway purposes under [section 22](#DLM444621) under the control and management of the Minister of Railways.
 
+(12) This section is subject to [section 16A](#DLM5240117) in respect of the classification of nature and scientific reserves.
+
 1953 No 69 ss 12, 42
 
 <details><summary>Amendment history</summary>
@@ -767,6 +791,36 @@ provided that the Minister shall not change the name of a reserve that is contro
 - Section 16(10): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 16(10A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 16(11)(b): amended, on 27 December 1983, by section 3(3) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 16(12): inserted, on 24 May 2013, by [section 6](../2013/17-reserves-amendment-act-2013.md#DLM5138109) of the Reserves Amendment Act 2013 (2013 No 17).
+
+</details>
+
+<a id="DLM5240117"></a>
+
+#### 16A Application of section 16 to nature and scientific reserves after commencement of Crown Minerals Amendment Act 2013
+
+(1) Despite [section 16](#DLM444492), on and from the commencement of the [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102),—
+
+- (a) all reserves existing immediately before the commencement of that Act and not yet classified in accordance with [section 16](#DLM444492) must be classified in accordance with this section if the reserve is to be classified as a nature reserve or as a scientific reserve:
+- (b) all nature and scientific reserves created after the commencement of the [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) must be classified in accordance with this section.
+
+(2) The Minister may recommend to the Governor-General that an Order in Council be made to name and classify a reserve as a nature reserve or as a scientific reserve if the principal or primary purpose of the reserve is the same as that specified for—
+
+- (a) a nature reserve in [section 20](#DLM444612); or
+- (b) a scientific reserve in [section 21](#DLM444617).
+
+(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, name and classify a reserve as a nature reserve or as a scientific reserve.
+
+(4) Before making a recommendation under subsection (2), the Minister must—
+
+- (a) refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under [section 27(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065508) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008; and
+- (b) give public notice in accordance with [section 119](#DLM445069) specifying the name and classification proposed, and must consider in accordance with [section 120](#DLM445072) all objections and submissions in relation to the proposal, and those sections apply accordingly with any necessary modifications.
+
+(5) When classified under this section, each reserve must be held and administered for the purpose or purposes for which it is classified and for no other purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 24 May 2013, by [section 7](../2013/17-reserves-amendment-act-2013.md#DLM5138110) of the Reserves Amendment Act 2013 (2013 No 17).
 
 </details>
 
@@ -1002,7 +1056,7 @@ provided that the classification of any government purpose reserve for railway p
 
 (3) No change of classification or purpose of a scenic, nature, or scientific reserve, or any part thereof, to a recreation, historic, government purpose, or local purpose reserve shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
 
-(4) No revocation of the reservation of any land as a nature or scientific reserve, or any part thereof, shall be made except where in the opinion of the Minister the reserve or the part thereof is, by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
+(4) *\[Repealed\]*
 
 (5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
 
@@ -1012,6 +1066,20 @@ provided that the classification of any government purpose reserve for railway p
 
 provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
+(8) The Minister must not change the classification or purpose, or revoke the reservation status, of the whole or a part of a nature reserve or a scientific reserve under subsection (1).
+
+(9) Instead, a change to the classification or purpose, or the revocation of the reservation status, of the whole or a part of a nature reserve or a scientific reserve must be made by the Governor-General by Order in Council, on the recommendation of the Minister.
+
+(10) The Minister must not make a recommendation under subsection (9) to change the classification or purpose, or to revoke the reservation status, of a nature reserve or a scientific reserve unless—
+
+- (a) the Minister is satisfied that the reserve is no longer suitable for the purposes of its classification because of the destruction of its forest, bush, or other vegetation, or of its fauna or natural or scientific features, or for any other similar cause; and
+- (b) the Minister has complied with subsection (2), with any necessary modifications.
+
+(11) Subsection (10)(a) does not apply if the intended change of classification is from—
+
+- (a) nature reserve to scientific reserve or scenic reserve:
+- (b) scientific reserve to nature reserve or scenic reserve.
+
 1953 No 69 s 18(1)–(5); 1965 No 108 s 2(1)
 
 <details><summary>Amendment history</summary>
@@ -1020,8 +1088,13 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(4): repealed, on 24 May 2013, by [section 8(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(7): amended, on 17 December 1997, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 24(8): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(9): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(10): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(11): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
 
 </details>
 
@@ -1558,13 +1631,16 @@ The administering body may, with the prior approval of the Minister, erect, or a
 
 #### 47 Wilderness areas
 
-(1) Subject to subsections (2) and (3), the Minister (in the case of a reserve in respect of which there is no administering body) or the administering body with the consent of the Minister (in the case of a reserve in respect of which there is an administering body) may from time to time, by notice in the *Gazette*, set apart the whole or any specified part of a reserve as a wilderness area, and may in like manner revoke or vary any such setting apart.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) set apart the whole or any specified part of a reserve as a wilderness area:
+- (b) vary or revoke any order made under this subsection.
 
 (2) Before any reserve or any part of a reserve is set apart as a wilderness area,—
 
-- (a) the administering body shall give public notice of the proposal in accordance with [section 119](#DLM445069),—
+- (a) the Minister (in any case where there is no administering body) or the administering body (if there is one) shall give public notice of the proposal in accordance with [section 119](#DLM445069),—
   - (i) stating that a plan of the proposal is available for inspection at a place and at times specified in the notice; and
-  - (ii) calling upon persons or organisations interested to lodge with the administering body written objections to, or written submissions in support of, or suggestions on, the proposal before a specified date, being not less than 3 months after the date of publication of the notice; and
+  - (ii) calling upon persons or organisations interested to lodge with the Minister or the administering body written objections to, or written submissions in support of, or suggestions on, the proposal before a specified date, being not less than 3 months after the date of publication of the notice; and
 - (b) the Minister shall give full consideration in accordance with [section 120](#DLM445072) to all objections and submissions in relation to the proposal received pursuant to the said section 120.
 
 (3) No part of a government purpose reserve shall be set apart as a wilderness area without the consent of the Minister appointed under [section 22](#DLM444621) or [section 36](#DLM444664) to control and manage that reserve.
@@ -1591,6 +1667,9 @@ the Minister may authorise it.
 <details><summary>Amendment history</summary>
 
 - Section 47: substituted, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 47(1): replaced, on 24 May 2013, by [section 9(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(2)(a): amended, on 24 May 2013, by [section 9(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(2)(a)(ii): amended, on 24 May 2013, by [section 9(3)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
 
 </details>
 
@@ -4060,7 +4139,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Reserves Act 1977. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserves Act 1977. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4100,6 +4179,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Reserves Amendment Act 2013](../2013/17-reserves-amendment-act-2013.md#DLM5138103) (2013 No 17)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 299](../2012/24-search-and-surveillance-act-2012.md#DLM2137067)
 
