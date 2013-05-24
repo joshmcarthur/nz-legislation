@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 24 May 2013
 
 **Assent:** 1 November 2007
 
@@ -6731,7 +6731,7 @@ associated mining operations , income , mining company , mining operations , min
 - (a) is carried on, or is proposed to be carried on,—
   - (i) in New Zealand; and
   - (ii) as a business; and
-  - (iii) under an exploration permit, prospecting permit, or mining permit granted under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or under an existing privilege as defined in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of that Act; and
+  - (iii) under an exploration permit, prospecting permit, or mining permit granted under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or under an existing privilege as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act; and
 - (b) consists, or is proposed to consist, wholly or mainly of—
   - (i) exploring, searching, or mining for a specified mineral in New Zealand; or
   - (ii) performing development work for exploring, searching, or mining for a specified mineral in New Zealand.
@@ -6750,6 +6750,12 @@ associated mining operations , income , mining company , mining operations , min
 business , mining venture , New Zealand , specified mineral
 
 2004 No 35 s [CU 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CU 26(1)(a)(iii): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM1513050"></a>
 
@@ -6771,7 +6777,7 @@ business , mining venture , New Zealand , specified mineral
 
 - (a) personally and actively in the field; and
 - (b) as a business; and
-- (c) under an exploration permit, prospecting permit, or mining permit granted under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or under an existing privilege as defined in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of that Act.
+- (c) under an exploration permit, prospecting permit, or mining permit granted under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or under an existing privilege as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act.
 
 **Service for reward**
 
@@ -6783,6 +6789,12 @@ business , mining venture , New Zealand , specified mineral
 business , mining company , New Zealand , petroleum mining company , resident in New Zealand , specified mineral
 
 2004 No 35 s [CU 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CU 27(2)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM1513053"></a>
 
@@ -15629,14 +15641,14 @@ accounting period , amount , attributable FIF income method , attributing intere
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by [section 344(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by [section 344(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DB 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 91(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 91(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 91(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 91(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 6 list of defined terms **accounting profits method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms **FIF income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms **loss**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DB 6 list of defined terms **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 91(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6 list of defined terms **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 91(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -33287,10 +33299,10 @@ accounting period , CFC , group of companies , non-attributing active CFC
 <details><summary>Amendment history</summary>
 
 - Section EX 21B: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 1B(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 44(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 21B(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 44(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 21B(4) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 24(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324029) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21B(4): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 24(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324029) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 1B list of defined terms **group of companies**: inserted (with effect on 30 June 2009), on 2 November 2012, by [section 44(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 21B list of defined terms **group of companies**: inserted (with effect on 30 June 2009), on 2 November 2012, by [section 44(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -35984,8 +35996,8 @@ accounting period , accounting profits method , attributable FIF income method ,
 - Section EX 62(9): added (with effect on 1 April 2008), on 6 October 2009, by [section 182(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62(10) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 41(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324046) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(10): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 41(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324046) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 65 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 41(11)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324046) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 65 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 41(11)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324046) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 62 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 41(11)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324046) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 62 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 41(11)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324046) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62 list of defined terms **return**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 182(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62 list of defined terms **return of income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 182(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62 list of defined terms **tax year**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 182(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178505) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -61321,7 +61333,7 @@ amount , company , deduction , group of companies , notice , petroleum developme
 (4) For the purposes of this section,—
 
 - (a) a reference in this section to expenditure in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence is taken as including a reference to expenditure in exploring or searching for petroleum in an area that is outside but continuous or geologically contiguous with the area, being exploring or searching that was included, whether originally or additionally, in the programme of exploring or searching as a consequence of which application was made for the existing privilege:
-- (b) **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the Crown Minerals Act 1991.
+- (b) **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991.
 
 **Relationship with section IZ 2**
 
@@ -61330,6 +61342,12 @@ amount , company , deduction , group of companies , notice , petroleum developme
 amount , assessable income , company , deduction , existing privilege , loss balance , net income , permit area , petroleum development expenditure , petroleum exploration expenditure , petroleum mining company , tax loss , tax year
 
 2004 No 35 s [IH 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IZ 3(4)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM1517883"></a>
 
@@ -62183,7 +62201,7 @@ amount , amount of tax , income year , pay , personal service rehabilitation pay
 
 **Person's credit**
 
-(4) **Person's credit** is, if the person's net income for the tax year is equal to or more than $24,000, $780. Otherwise it is zero.
+(4) **Person's credit** is, if the person's net income for the tax year is equal to or more than $24,000, $520. Otherwise it is zero.
 
 **Full year abatement**
 
@@ -62198,7 +62216,6 @@ amount , civil union partner , de facto partner , income-tested benefit , net in
 <details><summary>Amendment history</summary>
 
 - Section LC 13: added, on 1 April 2009, by [section 31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section LC 13(4): amended, on 1 April 2009, by [section 32](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764978) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -88868,7 +88885,7 @@ In this Act, unless the context requires otherwise,—
 
 **existing farmer** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
 
-**existing privilege** is defined in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the Crown Minerals Act 1991, and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
+**existing privilege** is defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991, and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
 
 **exit level**, for a multi-rate PIE, means the relationship of the entity’s tax liability to the value of the investor’s interest described in [section HM 62](#DLM2888848) (Exit levels for investors)
 
@@ -90286,12 +90303,12 @@ In this Act, unless the context requires otherwise,—
 
 **mining outgoing excess** is defined in [section DU 7(4)](#DLM1514108) (Limit on deduction)
 
-**mining permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991 and includes an existing privilege under paragraphs (a) and (b) of the definition of **existing privilege** in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of that Act
+**mining permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991 and includes an existing privilege under paragraphs (a) and (b) of the definition of **existing privilege** in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act
 
 **mining permit area** means an area, and may include more than 1 area, of—
 
 - (a) a mining permit; or
-- (b) an existing privilege referred to in paragraphs (a) and (b) of the definition of **existing privilege** in [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the Crown Minerals Act 1991
+- (b) an existing privilege referred to in paragraphs (a) and (b) of the definition of **existing privilege** in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **mining prospecting information** is defined in [section CU 29](#DLM1513056) (Other definitions)
 
@@ -92663,6 +92680,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **existing privilege**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section YA 1 **exit level**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exit period**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **expected life risk proportion**: inserted, on 1 July 2010, by [section 557(67)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92832,6 +92850,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **member credit contribution** paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **member credit contribution** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **mining permit**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section YA 1 **mining permit area** paragraph (b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section YA 1 **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **monthly instalment plan**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **mortality profit**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -116946,7 +116966,7 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 ### 1 General
 
-This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -116986,6 +117006,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508)
 
@@ -117037,7 +117059,7 @@ Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 7](..
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 4–40](../2010/27-taxation-budget-measures-act-2010.md#DLM2981015) [59–61](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [63–72](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [75–94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [96(2)–(5), (7)–(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182), [97–99](../2010/27-taxation-budget-measures-act-2010.md#DLM2981200)
+Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 4–40](../2010/27-taxation-budget-measures-act-2010.md#DLM2981015), [59–61](../2010/27-taxation-budget-measures-act-2010.md#DLM2981106), [63–72](../2010/27-taxation-budget-measures-act-2010.md#DLM2981110), [75–94](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139), [96(2)–(5), (7)–(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182), [97–99](../2010/27-taxation-budget-measures-act-2010.md#DLM2981200)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
@@ -117049,7 +117071,7 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 4–22](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826010), [29–31](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 5–14](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764923), [19–22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [29(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973) [33–36](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979), [52–57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765005)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 5–14](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764923), [19–22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [29(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973), [33–36](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979), [52–57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765005)
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 68–76](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131356)
 
