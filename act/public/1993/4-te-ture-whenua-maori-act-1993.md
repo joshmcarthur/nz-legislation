@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2011-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2011
+**Version as at:** 24 May 2013
 
 **Other title:** Maori Land Act 1993
 
@@ -7927,7 +7927,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 
 #### 326D Additional provisions relating to orders under sections 326B or 326C
 
-(1) Any order made under [section 326B(5)](#DLM292851) must be registered as an instrument under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), or [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991, as the case may require.
+(1) Any order made under [section 326B(5)](#DLM292851) must be registered as an instrument under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), as the case may require.
 
 (2) This section and [sections 326A to 326C](#DLM292826) bind the Crown.
 
@@ -7944,6 +7944,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 <details><summary>Amendment history</summary>
 
 - Section 326D: inserted, on 1 July 2002, by [section 51](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144338) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326D(1): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
 
@@ -8972,7 +8973,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9012,6 +9013,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 [Te Ture Whenua Maori Amendment Act 2011](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009800) (2011 No 76)
 
