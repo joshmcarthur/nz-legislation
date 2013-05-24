@@ -9,9 +9,9 @@ assent: "1964-11-03"
 
 # Continental Shelf Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2005-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2005
+**Version as at:** 24 May 2013
 
 **Assent:** 3 November 1964
 
@@ -83,7 +83,7 @@ All rights that are exercisable by New Zealand with respect to the continental s
 
 - (a) every reference in that Act or those regulations to land included a reference to the seabed (including, where necessary, the subsoil) of the continental shelf; and
 - (b) every reference in that Act or in those regulations to New Zealand included a reference to the continental shelf; and
-- (c) the Minister of Transport were the appropriate Minister for the purposes of [section 2(2)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act; and
+- (c) the Minister of Transport were the appropriate Minister for the purposes of [section 2A](../1991/70-crown-minerals-act-1991.md#DLM5224033) of that Act; and
 - (d) *\[Repealed\]*
 
 (2) The Governor-General may from time to time, by Order in Council, modify or exclude any of the provisions of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) to such extent as may be necessary for the purpose of giving full effect to the provisions of this section.
@@ -91,6 +91,7 @@ All rights that are exercisable by New Zealand with respect to the continental s
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Section 4(1)(c): amended, on 24 May 2013, by [section 4](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138007) of the Continental Shelf Amendment Act 2013 (2013 No 16).
 - Section 4(1)(c): amended, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
 - Section 4(1)(c): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 4(1)(d): repealed, on 1 October 1975, by section 9 of the Petroleum Amendment Act 1975 (1975 No 43).
@@ -119,11 +120,33 @@ All rights that are exercisable by New Zealand with respect to the continental s
 
 (7) Every person commits an offence, and is liable on summary conviction to a fine not exceeding £100, who prospects or mines for, or carries on operations for the recovery of, minerals in the seabed or subsoil of the continental shelf otherwise than pursuant to a licence under this section and in accordance with the conditions of the licence (not being a condition relating to the payment of royalties to the Crown).
 
+(8) No licence may be granted under this section after the commencement of [section 5AA](#DLM5236113), regardless of whether an application for the licence is made before that date. Instead, clause 5 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of the Crown Minerals Act 1991 applies to the application as if it were an application described in subclause (1) of that clause.
+
+(9) A person granted a licence to prospect for minerals under this section before the commencement of [section 5AA](#DLM5236113) may apply for a subsequent exploration or mining permit in accordance with [section 32](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991 as if the licence to prospect were a prospecting permit or exploration permit granted under that Act by operation of section 5AA.
+
 <details><summary>Amendment history</summary>
 
 - Section 5(2): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 5(3): amended, on 1 August 1996, by section 3 of the Continental Shelf Amendment Act 1996 (1996 No 71).
 - Section 5(4): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 5(8): inserted, on 24 May 2013, by [section 5](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138008) of the Continental Shelf Amendment Act 2013 (2013 No 16).
+- Section 5(9): inserted, on 24 May 2013, by [section 5](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138008) of the Continental Shelf Amendment Act 2013 (2013 No 16).
+
+</details>
+
+<a id="DLM5236113"></a>
+
+#### 5AA Mining for minerals on continental shelf on or after commencement of this section
+
+From the commencement of this section, the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (except [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310)) and any regulations made under that Act, as far as they are applicable and with any necessary modifications, apply to minerals other than petroleum in the seabed or subsoil of the continental shelf as if—
+
+- (a) every reference in that Act or those regulations to land included a reference to the seabed (including, where necessary, the subsoil) of the continental shelf; and
+- (b) every reference in that Act or those regulations to New Zealand included a reference to the continental shelf; and
+- (c) the Minister of Transport were the appropriate Minister for the purposes of [section 2A](../1991/70-crown-minerals-act-1991.md#DLM5224033) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5AA: inserted, on 24 May 2013, by [section 6](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138009) of the Continental Shelf Amendment Act 2013 (2013 No 16).
 
 </details>
 
@@ -134,7 +157,8 @@ All rights that are exercisable by New Zealand with respect to the continental s
 (1) This section applies to—
 
 - (a) every licence granted under [section 5](#DLM351671) in respect of the exploitation of the non-living resources of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured; and
-- (b) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 in respect of the exploration or prospecting for or the mining of petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured.
+- (b) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 in respect of the exploration or prospecting for or the mining of petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured; and
+- (c) every permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM5226925) of the Crown Minerals Act 1991, in respect of the exploration or prospecting for, or the mining of, minerals other than petroleum in the seabed and subsoil of the continental shelf beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured.
 
 (2) The Minister of Energy shall impose in every licence to which this section applies the condition that the licensee pay to the Crown royalties at the rate specified in the licence.
 
@@ -147,6 +171,8 @@ All rights that are exercisable by New Zealand with respect to the continental s
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 August 1996, by section 4 of the Continental Shelf Amendment Act 1996 (1996 No 71).
+- Section 5A(1)(b): amended, on 24 May 2013, by [section 7(1)](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138011) of the Continental Shelf Amendment Act 2013 (2013 No 16).
+- Section 5A(1)(c): inserted, on 24 May 2013, by [section 7(2)](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138011) of the Continental Shelf Amendment Act 2013 (2013 No 16).
 
 </details>
 
@@ -198,6 +224,12 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 (5) In this section the term **device** includes any ship or floating platform or aircraft that is used in connection with any installation or device.
 
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(e): amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).
+
+</details>
+
 <a id="DLM351683"></a>
 
 #### 8 Regulations
@@ -244,7 +276,7 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 ### 1 General
 
-This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 15 December 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Continental Shelf Act 1964. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -285,6 +317,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Continental Shelf Amendment Act 2013](../2013/16-continental-shelf-amendment-act-2013.md#DLM5138003) (2013 No 16)
+
 [Continental Shelf Amendment Act 2005](../2005/96-continental-shelf-amendment-act-2005.md#DLM361159) (2005 No 96)
 
 Continental Shelf Amendment Act 1996 (1996 No 71)
@@ -300,6 +334,8 @@ Petroleum Amendment Act 1975 (1975 No 43): section 9
 Niue Amendment Act 1974 (1974 No 43): [section 2(2)(c), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/43-niue-amendment-act-1974.md)
 
 Ministry of Transport Amendment Act 1972 (1972 No 4): section 6(1)
+
+Customs Act 1966 (1966 No 19): section 311(1)
 
 Territorial Sea and Fishing Zone Act 1965 (1965 No 11): section 11
 
