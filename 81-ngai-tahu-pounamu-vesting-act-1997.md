@@ -9,9 +9,9 @@ assent: "1997-10-01"
 
 # Ngai Tahu (Pounamu Vesting) Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/81/en/1997-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/81/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 1997
+**Version as at:** 24 May 2013
 
 **Assent:** 1 October 1997
 
@@ -56,7 +56,7 @@ Whereas—
 
 In this Act, unless the context otherwise requires,—
 
-**existing privilege** has the meaning given to that term by [section 106](../1991/70-crown-minerals-act-1991.md#DLM247306) of the Crown Minerals Act 1991
+**existing privilege** has the meaning given to that term by [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **Minister** means the Minister of Energy
 
@@ -69,6 +69,12 @@ In this Act, unless the context otherwise requires,—
 **Takiwa of Ngai Tahu Whanui** has the meaning given to that term by [section 5](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117230) of Te Runanga o Ngai Tahu Act 1996
 
 **Te Runanga o Ngai Tahu** means the body corporate known as Te Runanga o Ngai Tahu established by [section 6](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117232) of Te Runanga o Ngai Tahu Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **existing privilege**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM413605"></a>
 
@@ -85,20 +91,27 @@ that, immediately before the commencement of this Act, is the property of the Cr
 
 #### 4 Existing privileges for pounamu
 
-(1) Nothing in [section 3](#DLM413605) affects an existing privilege or the rights or obligations of any holder of an existing privilege and [Part 2](../1991/70-crown-minerals-act-1991.md#DLM247305) of the Crown Minerals Act 1991 continues to apply in relation to that privilege as if this Act had not been passed.
+(1) Nothing in [section 3](#DLM413605) affects an existing privilege or the rights or obligations of any holder of an existing privilege and the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) continues to apply in relation to that privilege as if this Act had not been passed.
 
 (2) Notwithstanding anything in the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), all royalties paid to the Crown after the commencement of this Act by the holder of any existing privilege in respect of pounamu must be paid by the Crown to Te Runanga o Ngai Tahu.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
 
 <a id="DLM413607"></a>
 
 #### 5 Applications for mining privileges and permits for pounamu
 
-Notwithstanding anything in the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), the Minister of Energy must not grant any—
+<details><summary>Amendment history</summary>
 
-- (a) permit pursuant to an application made under [section 23](../1991/70-crown-minerals-act-1991.md#DLM246326) of that Act before the commencement of this Act; or
-- (b) mining privilege pursuant to an application to which [section 112](../1991/70-crown-minerals-act-1991.md#DLM247349) of that Act applies—
+- Section 5: repealed, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
-in respect of any pounamu to which [section 3](#DLM413605) applies.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413608"></a>
 
@@ -114,7 +127,7 @@ The area marked “C” on Survey Office Plan 12457 lodged in the office of the 
 
 ### 1 General
 
-This is a reprint of the Ngai Tahu (Pounamu Vesting) Act 1997. The reprint incorporates all the amendments to the Act as at 2 October 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ngai Tahu (Pounamu Vesting) Act 1997. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -154,3 +167,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
