@@ -10,9 +10,9 @@ gazetted: "1990-03-15"
 
 # Sale of Liquor Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/61/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/61/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 May 2013
 
 Paul Reeves, Governor-General
 
@@ -506,11 +506,13 @@ shall be made in [form 17](#DLM136393).
 
 #### 21AA General managers' prescribed qualification
 
-The Licence Controller Qualification issued by the Hospitality Standards Institute (the **Institute**) is a qualification for the purposes of [section 117A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act.
+(1) The Licence Controller Qualification is a qualification for the purposes of [section 117A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act.
+
+(2) In this regulation and in [regulation 21AAB](#DLM135950), **Licence Controller Qualification** means the qualification relating to the management of licensed premises that is issued by an industry training organisation that is recognised, under the [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), in respect of an industry that involves the sale and supply of liquor on licensed premises.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21AA: inserted, on 1 April 2006, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/25-sale-of-liquor-amendment-regulations-2005.md) of the Sale of Liquor Amendment Regulations 2005 (SR 2005/25).
+- Regulation 21AA: replaced, on 24 May 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/188-sale-of-liquor-amendment-regulations-2013.md) of the Sale of Liquor Amendment Regulations 2013 (SR 2013/188).
 
 </details>
 
@@ -518,7 +520,7 @@ The Licence Controller Qualification issued by the Hospitality Standards Institu
 
 #### 21AAB Criteria to obtain Licence Controller Qualification
 
-(1) Before awarding the Licence Controller Qualification to a person, the Institute must be satisfied that the person has successfully completed the 2 New Zealand Qualifications Authority unit standards described in subclause (2).
+(1) Before awarding the Licence Controller Qualification to a person, the relevant industry training organisation must be satisfied that the person has successfully completed the 2 New Zealand Qualifications Authority unit standards described in subclause (2).
 
 (2) The 2 unit standards are—
 
@@ -528,6 +530,7 @@ The Licence Controller Qualification issued by the Hospitality Standards Institu
 <details><summary>Amendment history</summary>
 
 - Regulation 21AAB: inserted, on 1 April 2006, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/25-sale-of-liquor-amendment-regulations-2005.md) of the Sale of Liquor Amendment Regulations 2005 (SR 2005/25).
+- Regulation 21AAB(1): amended, on 24 May 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/188-sale-of-liquor-amendment-regulations-2013.md) of the Sale of Liquor Amendment Regulations 2013 (SR 2013/188).
 
 </details>
 
@@ -3001,7 +3004,7 @@ Date of notification in *Gazette*: 1 November 2007.
 
 ### 1 General
 
-This is a reprint of the Sale of Liquor Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sale of Liquor Regulations 1990. The reprint incorporates all the amendments to the regulations as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3013,7 +3016,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3041,6 +3044,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Sale of Liquor Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/188-sale-of-liquor-amendment-regulations-2013.md) (SR 2013/188)
 
 [Sale of Liquor Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/244-sale-of-liquor-amendment-regulations-2012.md) (SR 2012/244)
 
