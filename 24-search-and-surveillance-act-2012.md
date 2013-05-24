@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2013
+**Version as at:** 24 May 2013
 
 **Assent:** 5 April 2012
 
@@ -6639,6 +6639,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [114](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451312) | Application and issue of search warrants | All (except [subpart 6](#DLM2136860)) |
 |  | [127](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451327) | Applications for warrants under [sections 124 to 126](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451324) | All (except [subpart 6](#DLM2136860)) |
 |  | [146](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451354) | High Court may declare the nature, extent, and value of any person's interest in property specified in a foreign forfeiture order | All (except [subpart 6](#DLM2136860)) |
+| [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) | [99B](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756280) | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), or regulations made under that Act being complied with. | All (except [sections 118](../1991/70-crown-minerals-act-1991.md#DLM247359) and [119](../1991/70-crown-minerals-act-1991.md#DLM247360)) |
+|  | [99C](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756281) | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act. | All (except [sections 118](../1991/70-crown-minerals-act-1991.md#DLM247359) and [119](../1991/70-crown-minerals-act-1991.md#DLM247360) in the case of an enforcement officer) |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | [139(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | Customs officer and authorised person may board craft if officer or authorised person has reasonable cause to suspect craft is involved in offence against [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or is carrying dutiable, uncustomed, prohibited, or forfeited goods | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 |  | [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | Customs officer and authorised person may search craft if officer or authorised person has reasonable cause to suspect craft is involved in offence against [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or is carrying dutiable, uncustomed, prohibited, or forfeited goods | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 |  | [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | Customs officer or, in certain cases, constable may stop and detain vehicle to search it for various kinds of goods | [Subparts 1](#DLM2136771) and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
@@ -6762,11 +6764,17 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [65(1)](../2003/114-wine-act-2003.md#DLM223212) | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [68](../2003/114-wine-act-2003.md#DLM223215) | Property seized under search warrant issued under [section 65](../2003/114-wine-act-2003.md#DLM223212) of Wine Act 2003 may be disposed of | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 2 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6806,6 +6814,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Electronic Identity Verification Act 2012 (2012 No 123): [section 76](123-electronic-identity-verification-act-2012.md#DLM1777925)
 
