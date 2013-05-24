@@ -1,5 +1,5 @@
 ---
-title: "Crown Minerals (Minerals and Coal) Regulations 2007"
+title: "Crown Minerals (Minerals Other than Petroleum) Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/399"
 number: "SR 2007/399"
 made: "2007-12-17"
@@ -8,11 +8,13 @@ gazetted: "2007-12-20"
 
 <a id="DLM1120012"></a>
 
-# Crown Minerals (Minerals and Coal) Regulations 2007
+# Crown Minerals (Minerals Other than Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2009-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2009
+**Version as at:** 24 May 2013
+
+**Former title:** Crown Minerals (Minerals and Coal) Regulations 2007
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +28,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Crown Minerals (Minerals and Coal) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 24 May 2013, by [regulation 4(1)(a)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212467) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -36,7 +44,13 @@ Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991
 
 #### 1 Title
 
-These regulations are the Crown Minerals (Minerals and Coal) Regulations 2007.
+These regulations are the Crown Minerals (Minerals Other than Petroleum) Regulations 2007.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 24 May 2013, by [regulation 4(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212467) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120019"></a>
 
@@ -54,14 +68,14 @@ These regulations come into force on 1 February 2008.
 
 **Act** means the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535)
 
-*ad valorem* **royalty** means an *ad valorem* royalty calculated in accordance with the relevant minerals programme
+**calendar year** means a period of 12 months ending with 31 December
+
+**Canadian National Instrument** means the Canadian National Instrument 43-101 Standards of Disclosure for Mineral Projects
 
 **co-ordinates** means—
 
 - (a) latitude and longitude values and their geodetic datum; or
 - (b) eastings and northings and their geodetic datum and projection
-
-**current year**, in relation to a report, means the year following the past year
 
 **document** means—
 
@@ -71,13 +85,13 @@ These regulations come into force on 1 February 2008.
   - (iii) a photograph, film, or negative; and
 - (b) information electronically recorded or stored, and information derived from that information
 
-**net sales revenue** means net sales revenue calculated in accordance with the relevant minerals programme
+**form prescribed by the chief executive** includes, where applicable, also in the manner prescribed by the chief executive
 
-**other minerals programme** means any relevant minerals programme (other than the 2008 minerals programme)
+**JORC Code** means the 2012 edition of the code issued by the Joint Ore Reserves Committee that comprises representatives of the Australasian Institute of Mining and Metallurgy, the Australian Institute of Geoscientists, and the Minerals Council of Australia
+
+**Minister** means the Minister of Energy and Resources
 
 **particulars** means a person's full name, address for service, email address, and contact telephone number
-
-**past year**, in relation to a report, means the year to which the report relates
 
 **permit** means a permit other than a permit in respect of petroleum
 
@@ -85,14 +99,21 @@ These regulations come into force on 1 February 2008.
 
 **prescribed fee** means the fee payable under the [Crown Minerals (Minerals Fees) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md)
 
-**reference number**, in relation to a permit, means any unique identifying number for the permit that the Secretary may allocate to it for the purposes of [section 91](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246782) of the Act
+**reference number**, in relation to a permit, means any unique identifying number for the permit that the chief executive may allocate to it for the purposes of [section 91](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246782) of the Act
 
-**specific rate royalty** means a specified price to be paid—
+**South African Code** means the South African Code for Reporting of Exploration Results, Mineral Resources and Mineral Reserves (2007 edition as amended in July 2009)
 
-- (a) per unit of minerals sold; and
-- (b) in accordance with the 2008 minerals programme
+**survey** means a survey, investigation, or specialised study undertaken in relation to a permit area or samples from a permit area
 
-**survey** means a survey, investigation, or specialised study undertaken in relation to a permit area or samples from a permit area.
+**Tier 1 exploration permit** means an exploration permit that falls within the definition of Tier 1 permit
+
+**Tier 1 mining permit** means a mining permit that falls within the definition of Tier 1 permit
+
+**Tier 1 permit** has the same meaning as in [section 2B(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act
+
+**Tier 2 mining permit** means a mining permit that falls within the definition of Tier 2 permit
+
+**Tier 2 permit** has the same meaning as in [section 2B(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act.
 
 (2) Unless the context otherwise requires, any term used but not defined in these regulations, but defined in the Act, has the same meaning as in the Act.
 
@@ -100,9 +121,25 @@ These regulations come into force on 1 February 2008.
 
 - Regulation 3(1) **2007 minerals programme**: revoked, on 11 June 2009, by [regulation 4(2)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
 - Regulation 3(1) **2008 minerals programme**: inserted, on 11 June 2009, by [regulation 4(1)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 3(1) **other minerals programme**: amended, on 11 June 2009, by [regulation 4(3)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 3(1) **ad valorem royalty**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **calendar year**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Canadian National Instrument**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **current year**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **form prescribed by the chief executive**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **JORC Code**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Minister**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **net sales revenue**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **other minerals programme**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **past year**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **permit**: inserted, on 11 June 2009, by [regulation 4(1)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 3(1) **specific rate royalty** paragraph (b): amended, on 11 June 2009, by [regulation 4(4)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 3(1) **reference number**: amended, on 24 May 2013, by [regulation 42(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **specific rate royalty**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **South African Code**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Tier 1 exploration permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Tier 1 mining permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Tier 1 permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Tier 2 mining permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Tier 2 permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
 
@@ -143,7 +180,7 @@ In these regulations, unless the context otherwise requires, **map**,—
 - (c) bearings, distances, or both, from a fixed point (for example, a trig station) in terms of a specified projection:
 - (d) geographical features (for example, a river edge or mountain peak):
 - (e) coastline, sovereign, territorial, or other boundaries:
-- (f) any other descriptor acceptable to the Secretary.
+- (f) any other descriptor acceptable to the chief executive.
 
 (2) In these regulations **permit area**, other than in relation to an application for a permit area, means the broken or unbroken area in relation to which a permit holder has been granted a permit, defined using 1 or more of the following descriptors:
 
@@ -152,11 +189,24 @@ In these regulations, unless the context otherwise requires, **map**,—
 - (c) bearings, distances, or both, from a fixed point (for example, a trig station) in terms of a specified projection:
 - (d) geographical features (for example, a river edge or mountain peak):
 - (e) coastline, sovereign, territorial, or other boundaries:
-- (f) any other descriptor acceptable to the Secretary.
+- (f) any other descriptor acceptable to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(f): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 5(2)(f): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120056"></a>
 
-## Part 1 Documents, prescribed forms, and related matters
+## Part 1 Matters relating to documents and other required information
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 24 May 2013, by [regulation 6](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212497) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120057"></a>
 
@@ -167,126 +217,188 @@ In these regulations, unless the context otherwise requires, **map**,—
 - (a) each person; or
 - (b) a person authorised to sign on behalf of each person.
 
-(2) A document required to be signed by a permit holder under these regulations must, if the permit holder is more than 1 person, be signed by—
+(2) A document required to be signed by a permit holder under these regulations must, if the permit holder comprises 2 or more permit participants, be signed by—
 
-- (a) each person; or
-- (b) a person authorised to sign on behalf of each person.
+- (a) each permit participant; or
+- (b) a person authorised to sign on behalf of each permit participant.
 
 (3) A document that is required to be signed under these regulations may be signed in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): replaced, on 24 May 2013, by [regulation 7](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212499) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120058"></a>
 
-#### 7 Address of Secretary for sending of documents and things
+#### 7 Form of documents if not prescribed by chief executive
 
-A permit holder who is required to send to the Secretary any document or thing under these regulations must send it to the address—
+(1) This regulation applies if any information, document, or other thing must be provided in a form prescribed by the chief executive and no such form has been prescribed.
 
-- (a) supplied to the permit holder by the Secretary when the permit was granted; or
-- (b) notified from time to time by the Secretary in writing to the permit holder.
+(2) The information, document, or other thing must nevertheless be provided in a form and in a manner acceptable to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 ### Format requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120060"></a>
 
 #### 8 Written documents
 
-A requirement in these regulations that a document must be in writing is met if—
+<details><summary>Amendment history</summary>
 
-- (a) the document is provided electronically; and
-- (b) it is readily accessible so as to be usable for subsequent reference.
+- Regulation 8: revoked, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1120061"></a>
 
 #### 9 Documents must be provided to the Secretary electronically
 
-(1) All documents to be provided to the Secretary under these regulations must—
+<details><summary>Amendment history</summary>
 
-- (a) be sent electronically; and
-- (b) be readily accessible so as to be usable for subsequent reference.
+- Regulation 9: revoked, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(2) All raw data and processed data to be provided to the Secretary under these regulations must be—
+</details>
 
-- (a) provided in a digital form acceptable to the Secretary; and
-- (b) accompanied by metadata that complies with accepted industry standards.
-
-(3) All spatial information (including any elevations) to be provided to the Secretary under these regulations, whether embedded in documents or as separate digital data, must identify the datum and, if applicable, projection used.
-
-(4) This regulation is subject to [regulation 11](#DLM1120063).
+*\[Revoked\]*
 
 <a id="DLM1120062"></a>
 
 #### 10 Form specified or described on website is acceptable to Secretary
 
-(1) A document is in a form acceptable to the Secretary if it is provided in a form that is specified or described on a Ministry of Economic Development website.
+<details><summary>Amendment history</summary>
 
-(2) If no form is specified or described on a Ministry of Economic Development website, the document must be provided in accordance with [regulation 9(1)](#DLM1120061).
+- Regulation 10: revoked, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(3) Subclause (2) is for the avoidance of doubt.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1120063"></a>
 
 #### 11 Secretary may dispense with regulation 9 requirements
 
-In any particular case, the Secretary may at his or her absolute discretion dispense with 1 or more of the requirements of [regulation 9](#DLM1120061).
+<details><summary>Amendment history</summary>
+
+- Regulation 11: revoked, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+*\[Revoked\]*
 
 ### Extensions and exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 8](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212600) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120065"></a>
 
 #### 12 Permit holder may apply for extension of time within which document or thing must be provided
 
-(1) A permit holder may apply to the Secretary, in writing, to extend the period of time within which the permit holder must provide to the Secretary any document or thing under these regulations.
+(1) A permit holder may apply to the chief executive, in writing, to extend the period of time within which the permit holder must provide to the chief executive any document or thing under these regulations.
 
-(2) The Secretary must—
+(2) The chief executive must—
 
 - (a) grant the application (on any terms that he or she thinks fit); or
 - (b) reject the application.
 
-(3) This regulation does not apply to any document or thing to be provided under [regulations 45 to 51](#DLM1120111).
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 12(2): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 12(3): revoked, on 24 May 2013, by [regulation 9](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212602) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120066"></a>
 
 #### 13 Permit holder may apply for exemption from requirement to provide document or thing
 
-(1) A permit holder may apply to the Secretary, in writing, for an exemption from providing to the Secretary any document or thing required to be provided by the permit holder to the Secretary under these regulations.
+(1) A permit holder may apply to the chief executive, in writing, for an exemption from providing to the chief executive any document or thing required to be provided by the permit holder to the chief executive under these regulations.
 
-(2) The Secretary must—
+(2) The chief executive must—
 
 - (a) grant the application if he or she is satisfied that it is not reasonable or practicable for the permit holder to supply the document or thing; or
 - (b) reject the application.
 
-(3) This regulation does not apply to any document or thing to be provided under [regulations 20 to 30](#DLM1120077) or [45 to 51](#DLM1120111).
+(3) This regulation does not apply to any document or thing to be provided under [regulations 20 to 30](#DLM1120077).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 13(2): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 13(3): amended, on 24 May 2013, by [regulation 10](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212603) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 ### Prescribed forms
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 11](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212604) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120068"></a>
 
 #### 14 Prescribed forms
 
-(1) The prescribed forms for the purposes of [section 23(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act are as follows:
+<details><summary>Amendment history</summary>
 
-- (a) for a prospecting permit, [form 1](#DLM1120129) of Schedule 1 and the information required under [regulation 16(2)(b)](#DLM1120073):
-- (b) for an exploration permit (unless allocated by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act), [form 1](#DLM1120129) of Schedule 1 and the information required under [regulation 17(2)(b)](#DLM1120074):
-- (c) for a mining permit (unless allocated by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act or for a special purpose mining permit), [form 1](#DLM1120129) of Schedule 1 and the information required under [regulation 18(2)(b)](#DLM1120075):
-- (d) for an application for a special purpose mining permit, [form 1](#DLM1120129) of Schedule 1.
+- Regulation 14: revoked, on 24 May 2013, by [regulation 11](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212604) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(2) The prescribed form for the purposes of [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act is [form 2](#DLM1120132) of Schedule 1 and the information required under [regulation 30(2)](#DLM1120089).
+</details>
 
-(3) The prescribed forms for the purposes of [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act are as follows:
-
-- (a) for the transfer or lease of a permit, [form 3](#DLM1120135) of Schedule 1 and the information required under [regulation 28(2)](#DLM1120085):
-- (b) for any other dealing with a permit, [form 3](#DLM1120135) of Schedule 1 and the information required under [regulation 28(5)](#DLM1120085).
-
-(4) The prescribed form for the purposes of [section 83(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Act is [form 4](#DLM1120138) of Schedule 1.
-
-(5) The prescribed form for the purposes of [section 109(3)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247322) of the Act is [form 5](#DLM1120141) of Schedule 1.
+*\[Revoked\]*
 
 ### Survey for purposes of section 29 of Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 11](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212604) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120070"></a>
 
 #### 15 Survey for purposes of section 29 of Act
 
 A survey for the purposes of [section 29](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246336) of the Act must comply with the requirements of any rules made by the Surveyor-General under [section 49(1)](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Cadastral Survey Act 2002.
+
+<a id="DLM5228023"></a>
+
+#### 15A Prescribed information for purposes of section 90B(1) of Act
+
+The following is prescribed information for the purposes of [section 90B(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5231035) of the Act:
+
+- (a) information provided under [regulation 35(2)(b)](#DLM1120096) as it relates to items 3 and 5 of [Part 6](#DLM1363116) of Schedule 4:
+- (b) information provided under [regulation 38(2)(b)](#DLM1120099) as it relates to items 3, 4, 9, and 10 of [Part 8](#DLM1363118) of Schedule 4:
+- (c) information provided under [regulation 39(3)](#DLM1120100) as it relates to items 3 to 5 of [Part 9](#DLM1363119) of Schedule 4.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 24 May 2013, by [regulation 12](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212605) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120071"></a>
 
@@ -298,18 +410,24 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 
 #### 16 Application for prospecting permit
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for a prospecting permit must be in [form 1](#DLM1120129) of Schedule 1 and signed by the applicant.
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for a prospecting permit must be in the form prescribed by the chief executive and be signed by the applicant.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 1](#DLM1363100) of Schedule 2.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): amended, on 24 May 2013, by [regulation 13](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212607) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120074"></a>
 
 #### 17 Application for exploration permit (unless allocated by public tender)
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for an exploration permit must be in [form 1](#DLM1120129) of Schedule 1 and signed by the applicant.
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for an exploration permit must be in the form prescribed by the chief executive and be signed by the applicant.
 
 (2) The application must be accompanied by—
 
@@ -318,11 +436,17 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 
 (3) This regulation does not apply to any process by which a permit is offered for allocation by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 24 May 2013, by [regulation 14](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212608) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120075"></a>
 
-#### 18 Application for mining permit (unless allocated by public tender or for special purpose mining permit)
+#### 18 Application for mining permit (unless allocated by public tender or for special purpose mining activity)
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for a mining permit must be in [form 1](#DLM1120129) of Schedule 1 and signed by the applicant.
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for a mining permit must be in the form prescribed by the chief executive and be signed by the applicant.
 
 (2) The application must be accompanied by—
 
@@ -334,11 +458,18 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 - (a) any process by which a mining permit is offered for allocation by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act; or
 - (b) an application for a special purpose mining permit.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: amended, on 24 May 2013, by [regulation 15(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212609) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 18(1): amended, on 24 May 2013, by [regulation 15(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212609) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120076"></a>
 
-#### 19 Application for special purpose mining permit
+#### 19 Application for mining permit for special purpose mining activity
 
-(1) An application to the Secretary under [section 23(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246326) of the Act for a special purpose mining permit must be in [form 1](#DLM1120129) of Schedule 1 and signed by the applicant.
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for a mining permit for a special purpose mining activity must be in the form prescribed by the chief executive and be signed by the applicant.
 
 (2) The application must be accompanied by—
 
@@ -347,24 +478,42 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 - (c) a statement of why the permit is being sought that includes—
   - (i) a description of the historical mining methods that the applicant proposes to demonstrate; and
   - (ii) evidence that the applicant has the machinery or equipment necessary to do so (including photographic evidence); and
-  - (iii) if applicable, the proposed point of valuation for royalty purposes; and
-- (d) if the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit.
+  - (iii) *\[Revoked\]*
+- (d) if the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit and the proposed permit operator for the permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19 heading: replaced, on 24 May 2013, by [regulation 16(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212610) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 19(1): amended, on 24 May 2013, by [regulation 16(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212610) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 19(2)(c)(iii): revoked, on 24 May 2013, by [regulation 16(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212610) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 19(2)(d): amended, on 24 May 2013, by [regulation 16(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212610) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120077"></a>
 
-#### 20 Application to extend or decrease minerals to which prospecting or exploration permit relates
+#### 20 Application to change minerals to which prospecting or exploration permit relates
 
-(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend or decrease the minerals to which a prospecting permit or an exploration permit relates must be—
+(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to change the minerals to which a prospecting permit or an exploration permit relates must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 1](#DLM1363103) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20 heading: amended, on 24 May 2013, by [regulation 17(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212611) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 20(1): amended, on 24 May 2013, by [regulation 17(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212611) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 20(1)(b): replaced, on 24 May 2013, by [regulation 17(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212611) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 20(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120078"></a>
 
@@ -373,30 +522,46 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 (1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend the land to which a prospecting permit or an exploration permit relates must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 2](#DLM1363104) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1)(b): replaced, on 24 May 2013, by [regulation 18](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212612) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 21(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120079"></a>
 
-#### 22 Application to extend or decrease minerals to which mining permit relates
+#### 22 Application to change minerals to which mining permit relates
 
-(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend or decrease the minerals to which a mining permit relates must be—
+(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to change the minerals to which a mining permit relates must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 3](#DLM1363105) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22 heading: amended, on 24 May 2013, by [regulation 19(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212613) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 22(1): amended, on 24 May 2013, by [regulation 19(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212613) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 22(1)(b): replaced, on 24 May 2013, by [regulation 19(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212613) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 22(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120080"></a>
 
@@ -405,14 +570,21 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 (1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend the land to which a mining permit relates must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 4](#DLM1363106) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(b): replaced, on 24 May 2013, by [regulation 20](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212614) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 23(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120081"></a>
 
@@ -421,14 +593,21 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 (1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend the duration of a prospecting permit must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 5](#DLM1363107) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(b): replaced, on 24 May 2013, by [regulation 21](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212615) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 24(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120082"></a>
 
@@ -437,88 +616,102 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 (1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend the duration of a mining permit must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 6](#DLM1363108) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(b): replaced, on 24 May 2013, by [regulation 22](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212616) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 25(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120083"></a>
 
-#### 26 Application to extend duration of exploration permit for area of unbroken land (unless for purpose of discovery appraisal)
+#### 26 Application to extend duration of exploration permit (unless for purpose of discovery appraisal)
 
-(1) An application to the Minister under [section 37(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act to extend the duration of an exploration permit for an area of unbroken land must be—
+(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226948) of the Act to extend the duration of an exploration permit for an area of unbroken land must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 7](#DLM1363109) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
 
-(4) This regulation does not apply to an application under [section 37(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act to extend the duration of an exploration permit for an area of unbroken land for the purpose of appraising a discovery.
+(4) This regulation does not apply to an application under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act to extend the duration of an exploration permit for an area of unbroken land for the purpose of appraising a discovery.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26 heading: amended, on 24 May 2013, by [regulation 23(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212617) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 26(1): amended, on 24 May 2013, by [regulation 23(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212617) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 26(1)(b): replaced, on 24 May 2013, by [regulation 23(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212617) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 26(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 26(4): amended, on 24 May 2013, by [regulation 23(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212617) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120084"></a>
 
 #### 27 Application to extend duration of exploration permit for purpose of discovery appraisal
 
-(1) An application to the Minister under [section 37(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act to extend the duration of an exploration permit for the purpose of appraising a discovery must be—
+(1) An application to the Minister under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act to extend the duration of an exploration permit for the purpose of appraising a discovery must be—
 
 - (a) signed by the permit holder; and
-- (b) in a form acceptable to the Secretary.
+- (b) in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) the information described in [Part 8](#DLM1363110) of Schedule 3.
 
-(3) The application and accompanying material must be lodged with the Secretary.
+(3) The application and accompanying material must be lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): amended, on 24 May 2013, by [regulation 24(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212618) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 27(1)(b): replaced, on 24 May 2013, by [regulation 24(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212618) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 27(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120085"></a>
 
-#### 28 Application for permit holder to transfer, lease, or otherwise deal with permit
+#### 28 Application and notices to transfer, deal with, etc, permits
 
-(1) An application to the Minister under [section 41(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act for the Minister's consent to an agreement that transfers or leases a permit must be—
+(1) This regulation applies to the following applications and notices:
 
-- (a) in [form 3](#DLM1120135) of Schedule 1; and
-- (b) signed by the permit holder; and
-- (c) lodged with the Secretary.
+- (a) an application to transfer all or part of a participating interest in a permit under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226966) of the Act:
+- (b) a notice of change of control of permit participant or guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
+- (c) an application for consent to a dealing with the permit under [section 41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466) of the Act:
+- (d) an application for consent to a change of permit operator under [section 41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act.
 
-(2) An application under subclause (1) must be accompanied by—
+(2) An application or notice must—
 
-- (a) the prescribed fee or evidence of it having been paid; and
-- (b) the particulars of any proposed new operator of the permit; and
-- (c) the particulars of any proposed new permit holder for the permit; and
-- (d) if any proposed new permit holder is a New Zealand company, the address of its registered office and the unique number assigned to the company on its incorporation (commonly referred to as its Companies Office number); and
-- (e) if any proposed new permit holder is 2 or more persons, an explanation of each person's proposed interest in the permit; and
-- (f) a statement setting out the reasons why, in the permit holder's opinion, the Minister should consent to the agreement being entered into that includes details of the technical qualifications and financial resources of any proposed new permit holder; and
-- (g) an executed copy of the agreement that requires the Minister's consent.
+- (a) be signed by the permit holder or permit participant, as the case may be; and
+- (b) be in the form prescribed by the chief executive.
 
-(3) An application to the Minister under [section 41(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act for the Minister's consent to an agreement to otherwise deal with a permit must be—
-
-- (a) in [form 3](#DLM1120135) of Schedule 1; and
-- (b) signed by the permit holder; and
-- (c) lodged with the Secretary.
-
-(4) If the permit holder is more than 1 person, [regulation 6(2)](#DLM1120057) is satisfied, for the purposes of subclause (3), if the application is signed by only the permit holder to whom the dealing directly relates.
-
-(5) An application under subclause (3) must be accompanied by—
+(3) The application or notice must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) a statement setting out the reasons why, in the permit holder's opinion, the Minister should consent to the dealing; and
-- (c) an executed copy of the agreement that requires the Minister's consent.
+- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226966), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468), as the case may be.
 
-(6) For the purposes of this regulation, **otherwise deal with a permit** includes—
+(4) The application or notice and accompanying material must be lodged with the chief executive.
 
-- (a) creating any interest in or affecting any existing or future permit (other than by a transfer or lease of a permit); or
-- (b) transferring or otherwise dealing, either directly or indirectly, with any interest in or affecting any existing or future permit (other than by a transfer or lease of a permit); or
-- (c) imposing any obligation on the permit holder which relates to or affects the production of minerals or coal from the land to which the permit relates or the proceeds of the production (other than by a transfer or lease of the permit).
+<details><summary>Amendment history</summary>
+
+- Regulation 28: replaced, on 24 May 2013, by [regulation 25](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212619) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120087"></a>
 
@@ -527,7 +720,7 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 (1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act for his or her consent to amend 1 or more conditions of a permit must—
 
 - (a) be in writing and signed by the permit holder concerned; and
-- (b) be lodged with the Secretary; and
+- (b) be lodged with the chief executive; and
 - (c) include the following information:
   - (i) the reference number of the permit; and
   - (ii) details of the proposed amendment or amendments to the permit conditions; and
@@ -538,18 +731,30 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 - (a) the prescribed fee or evidence of it having been paid; and
 - (b) any other information relevant to the application (including any maps, diagrams, cross-sections, or reports).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1)(b): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 ### Notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 26](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212621) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120089"></a>
 
-#### 30 Notice of surrender of permit
+#### 30 Application for surrender of permit
 
-(1) A notice to the Secretary under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act of the surrender of a permit or part of a permit must be in [form 2](#DLM1120132) of Schedule 1 and signed by the permit holder.
+(1) An application to the chief executive under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act for the surrender of a permit or part of a permit must be in the form prescribed by the chief executive.
 
-(2) The notice must be accompanied by—
+(2) The application must be accompanied by—
 
 - (a) a statement of the reasons for the surrender; and
-- (b) if the notice is in respect of only part of the permit, a map of the existing permit area showing the boundaries of the area of land within it that is to be surrendered.
+- (b) if the application is in respect of only part of the permit, a map of the existing permit area showing the boundaries of the area of land within it that is to be surrendered.
 
 (3) For the purposes of subclause (2)(b), the boundaries of the area of land that is to be surrendered must be located and defined on the map using 1 or more of the following descriptors:
 
@@ -558,7 +763,25 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 - (c) bearings, distances, or both, from a fixed point (for example, a trig station) in terms of a specified projection:
 - (d) geographical features (for example, a river edge or mountain peak):
 - (e) coastline, sovereign, territorial, or other boundaries:
-- (f) any other descriptor acceptable to the Secretary.
+- (f) any other descriptor acceptable to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30 heading: amended, on 24 May 2013, by [regulation 27(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212622) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 30(1): replaced, on 24 May 2013, by [regulation 27(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212622) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 30(2): amended, on 24 May 2013, by [regulation 27(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212622) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 30(2)(b): amended, on 24 May 2013, by [regulation 27(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212622) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 30(3)(f): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+### Notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 May 2013, by [regulation 28](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212623) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120090"></a>
 
@@ -566,19 +789,33 @@ A survey for the purposes of [section 29](../../../act/public/1991/70-crown-mine
 
 A notice to the Registrar-General of Land of an access arrangement for the purposes of [section 83(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Act must be—
 
-- (a) in [form 4](#DLM1120138) of Schedule 1; and
+- (a) in the form prescribed by the chief executive; and
 - (b) signed by the permit holder or applicant for the permit concerned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(a): replaced, on 24 May 2013, by [regulation 29](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212625) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120091"></a>
 
 #### 32 Notice of appeal against increase in bonds or monetary deposit
 
-A notice of appeal under [section 109(3)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247322) of the Act against a regional council's decision to increase the amount of a bond or monetary deposit under section 109(2) of the Act must be—
+A notice of appeal under clause 16(3) of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act against a regional council's decision to increase the amount of a bond or monetary deposit under clause 16(2) of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act must be—
 
-- (a) in [form 5](#DLM1120141) of Schedule 1; and
+- (a) in the form prescribed by the chief executive; and
 - (b) signed by the holder of the coal mining right (or a person authorised to sign on behalf of the holder of the right); and
 - (c) accompanied by a copy of the regional council's decision; and
 - (d) lodged with the Environment Court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: amended, on 24 May 2013, by [regulation 30(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212626) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 32: amended, on 24 May 2013, by [regulation 30(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212626) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 32(a): replaced, on 24 May 2013, by [regulation 30(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212626) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120092"></a>
 
@@ -586,20 +823,24 @@ A notice of appeal under [section 109(3)](../../../act/public/1991/70-crown-mine
 
 <a id="DLM1120093"></a>
 
-#### 33 Permit holder must supply to Secretary all reports and records of prospecting and exploration activities
+#### 33 Permit holder must supply chief executive with reports and records on prospecting, exploration, and mining activities
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the annual anniversary of the commencement of the permit, all reports and records created in the past year of any prospecting and exploration activities undertaken in relation to the permit.
+(1) A permit holder must supply to the chief executive, not later than 40 working days after the commencement of each permit year, any reports and records specified in subclause (2) that—
 
-(2) Without limiting subclause (1), the reports and records that must be supplied include all reports and records in respect of any of the following:
+- (a) were created in the immediately preceding permit year; and
+- (b) relate to prospecting, exploration, or mining activities undertaken in relation to the permit.
 
-- (a) geological investigations, studies, or reviews:
+(2) The reports and records are—
+
+- (a) geological investigations, studies, and reviews:
 - (b) reviews of existing data:
 - (c) geochemical surveys:
 - (d) geophysical surveys:
 - (e) programmes of costeans and bulk sampling:
-- (f) drilling and shaft sinking.
+- (f) reports relating to drilling and shaft sinking:
+- (g) mining feasibility studies that relate to, or include material relating to, mine design, scheduling, production, resource recovery, or economic viability.
 
-(3) A report must contain the information described in [Part 1](#DLM1363111) of Schedule 4.
+(3) A report or record required to be supplied under this regulation must be accompanied by the information described in [Part 1](#DLM1363111) of Schedule 4 (if the report or record itself does not already contain that information).
 
 (4) In addition to the information required under subclause (3),—
 
@@ -609,6 +850,15 @@ A notice of appeal under [section 109(3)](../../../act/public/1991/70-crown-mine
 - (d) a report relating to drilling and shaft sinking must contain the information described in [Part 5](#DLM1363115) of Schedule 4.
 
 (5) A map or plan supplied as part of a report or record must contain the information specified in paragraph (b) of the definition of map in [regulation 4](#DLM1120051).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33 heading: replaced, on 24 May 2013, by [regulation 31(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 33(1): replaced, on 24 May 2013, by [regulation 31(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 33(2): replaced, on 24 May 2013, by [regulation 31(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 33(3): replaced, on 24 May 2013, by [regulation 31(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120094"></a>
 
@@ -620,83 +870,132 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 <a id="DLM1120096"></a>
 
-#### 35 Annual summary report on prospecting and exploration
+#### 35 Annual summary report on prospecting and exploration activities
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the annual anniversary of the commencement of the permit, a report on any prospecting or exploration activities that have taken place under the permit during the past year.
+(1) A permit holder must supply to the chief executive, not later than 31 March following the end of each calendar year in which the permit is in force, a report on any prospecting or exploration activities that have taken place under the permit during that calendar year.
 
 (2) The report must—
 
-- (a) be in a form acceptable to the Secretary; and
+- (a) be in the form prescribed by the chief executive; and
 - (b) contain the information described in [Part 6](#DLM1363116) of Schedule 4.
 
 (3) Subclauses (1) and (2) still apply even if no prospecting or exploration activities have taken place under the permit during the past year.
 
-(4) At the request of the permit holder, the Secretary may approve an annual reporting period that differs from the year following the commencement, or the anniversary of the commencement, of the permit.
+(4) The first report to be supplied under this regulation must relate to the 2013 calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35 heading: amended, on 24 May 2013, by [regulation 32(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 35(1): replaced, on 24 May 2013, by [regulation 32(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 35(2)(a): replaced, on 24 May 2013, by [regulation 32(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 35(4): replaced, on 24 May 2013, by [regulation 32(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120097"></a>
 
-#### 36 Special report on prospecting or exploration
+#### 36 Special report on prospecting or exploration activities
 
 (1) This regulation applies to a permit holder if the conditions of the permit concerned require the permit holder to have completed a major stage of prospecting or exploration work.
 
-(2) The Secretary may require the permit holder to supply the Secretary with a special report summarising any prospecting or exploration activities that have taken place since the last annual summary report under [regulation 35](#DLM1120096).
+(2) The chief executive may require the permit holder to supply the chief executive with a special report summarising any prospecting or exploration activities that have taken place since the last annual summary report under [regulation 35](#DLM1120096).
 
 (3) The special report must—
 
-- (a) be in a form acceptable to the Secretary; and
+- (a) be in the form prescribed by the chief executive; and
 - (b) include a summary of as much of the information described in [Part 6](#DLM1363116) of Schedule 4 as is applicable to the permit in the period since the last annual report under [regulation 35](#DLM1120096).
 
-(4) The special report must be supplied to the Secretary not more than 40 working days after being notified by the Secretary that a special report is required.
+(4) The special report must be supplied to the chief executive not more than 40 working days after being notified by the chief executive that a special report is required.
 
-(5) The Secretary must not require a permit holder to supply a special report more than once in every 18 months.
+(5) The chief executive must not require a permit holder to supply a special report more than once in every 18 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36 heading: amended, on 24 May 2013, by [regulation 33(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212629) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 36(2): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 36(3)(a): replaced, on 24 May 2013, by [regulation 33(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212629) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 36(4): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 36(5): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120098"></a>
 
-#### 37 Annual report on expenditure on prospecting and exploration
+#### 37 Annual report on expenditure on prospecting and exploration activities
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the annual anniversary of the commencement of the permit, a report on the expenditure incurred under the permit during the past year.
+(1) A permit holder must supply to the chief executive, not later than 31 March following the end of each calendar year in which the permit is in force, a report on the expenditure incurred under the permit during that calendar year.
 
 (2) The report must—
 
-- (a) be in a form acceptable to the Secretary; and
+- (a) be in the form prescribed by the chief executive; and
 - (b) include the expenditure incurred for each of the categories described in [Part 7](#DLM1363117) of Schedule 4.
 
-(3) At the request of the permit holder, the Secretary may approve an annual reporting period that differs from the year following the commencement, or the anniversary of the commencement, of the permit.
+(3) The first report to be supplied under this regulation must relate to the 2013 calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37 heading: amended, on 24 May 2013, by [regulation 34(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 37(1): replaced, on 24 May 2013, by [regulation 34(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 37(2)(a): replaced, on 24 May 2013, by [regulation 34(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 37(3): replaced, on 24 May 2013, by [regulation 34(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120099"></a>
 
-#### 38 Annual summary report on mining activities
+#### 38 Annual report on mining activities under Tier 1 mining permits
 
-(1) A permit holder must supply to the Secretary, not later than 40 working days after the annual anniversary of the commencement of the permit,—
-
-- (a) a report on the mining activities that have taken place under the permit during the past year; and
-- (b) details of the mining activities that are proposed under the permit in the current year.
+(1) The holder of a Tier 1 mining permit must supply to the chief executive, not later than 31 March following the end of each calendar year in which the permit is in force, a report on the mining activities that have taken place under the permit during that calendar year.
 
 (2) The report must—
 
-- (a) be in a form acceptable to the Secretary; and
+- (a) be in the form prescribed by the chief executive; and
 - (b) include the information described in [Part 8](#DLM1363118) of Schedule 4.
 
-(3) Subclauses (1) and (2) still apply even if no mining activities have taken place under the permit during the past year.
+(3) Subclauses (1) and (2) still apply even if no mining activities have taken place under the permit during that calendar year.
 
-(4) At the request of the permit holder, the Secretary may approve an annual reporting period that differs from the year following the commencement, or the anniversary of the commencement, of the permit.
+(4) The first report to be supplied under this regulation must relate to the 2013 calendar year.
 
-(5) This regulation does not apply if the mining permit concerned relates to gold fossicking, beach sand gold mining, or small-scale suction dredge gold mining.
+(5) Despite subclause (1), this regulation does not apply to the holder of a Tier 1 mining permit for an underground mine if the annual royalty payable by the permit holder for the minerals obtained under the permit is less than or equal to $50,000 (as calculated in accordance with the [Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013](../2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md#DLM5211651).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38 heading: replaced, on 24 May 2013, by [regulation 35(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212631) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 38(1): replaced, on 24 May 2013, by [regulation 35(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212631) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 38(2)(a): replaced, on 24 May 2013, by [regulation 35(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212631) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 38(3): amended, on 24 May 2013, by [regulation 35(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212631) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 38(4): replaced, on 24 May 2013, by [regulation 35(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212631) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 38(5): replaced, on 24 May 2013, by [regulation 35(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212631) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120100"></a>
 
-#### 39 Annual report on certain small-scale mining activities
+#### 39 Annual report on mining activities under Tier 2 permits
 
-(1) This regulation applies if a permit holder holds a mining permit for gold fossicking, beach sand gold mining, or small-scale suction dredge gold mining.
+(1) The holder of a Tier 2 permit must supply to the chief executive, not later than 31 March following the end of each calendar year, a report on the mining activities that have taken place under the permit during that calendar year.
 
-(2) The permit holder must supply to the Secretary, not later than 40 working days after the annual anniversary of the commencement of the permit, a report on the mining activities that have taken place under the permit during the past year.
+(2) The report must—
 
-(3) The report must—
-
-- (a) be in a form acceptable to the Secretary; and
+- (a) be in the form prescribed by the chief executive; and
 - (b) include the information described in [Part 9](#DLM1363119) of Schedule 4.
 
-(4) Subclauses (2) and (3) still apply even if no mining activities have taken place under the permit during the past year.
+(3) Subclauses (1) and (2) still apply even if no mining activities have taken place under the permit during that calendar year.
+
+(4) A permit holder must, if requested by the chief executive, supply to him or her either or both of the following:
+
+- (a) a summary of the mining and processing methods proposed to be employed at the mine in the next calendar year:
+- (b) the proposed location, extent, and direction of mining and time period within which operations will take place in the next calendar year, including appropriate maps and plans necessary to enable a sound understanding of the proposed operations.
+
+(5) The first report to be supplied under subclause (1) must relate to the 2013 calendar year.
+
+(6) This regulation also applies to the holder of a Tier 1 mining permit for an underground mine if the annual royalty payable by the permit holder for the minerals obtained under the permit is less than or equal to $50,000 (as calculated in accordance with the [Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013](../2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md#DLM5211651).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: replaced, on 24 May 2013, by [regulation 36](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212632) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 ### Reports and other documents on expiry or surrender of permit
 
@@ -707,42 +1006,78 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 (1) Subclause (2) applies to a permit holder if—
 
 - (a) the permit concerned expires in accordance with [section 35](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246346) of the Act; or
-- (b) the permit holder surrenders the permit concerned under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act.
+- (b) the permit holder applies to surrender the permit concerned under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act.
 
-(2) The permit holder must supply to the Secretary any report (or other document) on any activity under the permit begun, but not completed, before the permit expired or was surrendered that the permit holder would have been required to supply to the Secretary under these regulations had the activity been completed.
+(2) The permit holder must supply to the chief executive—
 
-(3) The report (or other document) must be supplied not later than 40 working days after the permit expires or is surrendered.
+- (a) all data, reports, and other documents on any activity under the permit that was begun, but not completed, before the permit expired or was surrendered and that the permit holder would have had to supply to the chief executive under these regulations had the activity been completed; and
+- (b) if the holder of a Tier 1 permit, a copy of all reports, records, and maps that relate to targets or prospects identified by the permit holder during the holder's tenure of the permit.
+
+(3) The documents required by subclause (2) must be supplied not later than 40 working days after the permit expires or is surrendered.
+
+(4) To avoid doubt, this regulation does not apply to a permit holder if only a part of the permit is surrendered.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1)(b): amended, on 24 May 2013, by [regulation 37(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 40(2): replaced, on 24 May 2013, by [regulation 37(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 40(3): amended, on 24 May 2013, by [regulation 37(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 40(4): inserted, on 24 May 2013, by [regulation 37(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120103"></a>
 
 #### 41 Reports and other documents required on revocation of permit
 
-(1) Subclause (2) applies to a permit holder if the permit concerned is revoked under [section 39(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246358) of the Act.
+(1) Subclause (2) applies to a permit holder if the permit concerned is revoked in accordance with [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226961) of the Act.
 
-(2) The permit holder must supply to the Secretary any report (or other document) on any activity under the permit begun, but not completed, before the permit was revoked that the permit holder would have been required to supply to the Secretary under these regulations had the activity been completed.
+(2) The permit holder must supply to the chief executive—
 
-(3) The report (or other document) must be supplied not later than 40 working days after the permit is revoked.
+- (a) all data, reports, and other documents on any activity under the permit that was begun, but not completed, before the permit was revoked and that the permit holder would have had to supply to the chief executive under these regulations had the activity been completed before the permit was revoked; and
+- (b) if the holder of a Tier 1 permit, a copy of all reports, records, and maps that relate to targets or prospects identified by the permit holder during the holder's tenure of the permit.
+
+(3) The documents required by subclause (2) must be supplied not later than 40 working days after the permit is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(1): amended, on 24 May 2013, by [regulation 38(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212635) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 41(2): replaced, on 24 May 2013, by [regulation 38(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212635) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 41(3): amended, on 24 May 2013, by [regulation 38(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212635) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120104"></a>
 
-#### 42 Documents required if permit area partially surrendered or relinquished
+#### 42 Reports and other documents required if permit area partially surrendered or relinquished
 
 (1) Subclause (2) applies to a permit holder if the permit holder—
 
-- (a) surrenders part of the permit area to which the permit concerned relates under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act; or
-- (b) relinquishes part of the permit area to which the permit concerned relates.
+- (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or as otherwise required by the conditions of the permit; or
+- (b) relinquishes part of the permit area by operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act.
 
-(2) In addition to the requirements of [section 90(6)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246773) of the Act, the permit holder must supply a report to the Secretary not later than 40 working days after the partial surrender or relinquishment has been accepted by the Secretary.
+(2) The permit holder must supply to the chief executive a list of the documents required to be supplied to the chief executive under this Part of the regulations, and indicate the documents that relate to—
 
-(3) The report must—
+- (a) the entire permit area:
+- (b) the permit area surrendered or relinquished:
+- (c) the permit area retained.
 
-- (a) be in a form acceptable to the Secretary; and
-- (b) contain a list of the reports and records required to be supplied under [section 90(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246773) of the Act and [regulation 33](#DLM1120093) that relate to—
-  - (i) the entire permit area; and
-  - (ii) the permit area surrendered or relinquished; and
-  - (iii) the permit area to be retained.
+(3) The holder of a Tier 1 permit must also supply to the chief executive a copy of all reports, records, and maps that relate to targets or prospects identified by the permit holder during the holder’s tenure of the partially surrendered or relinquished permit area.
 
-(4) In this regulation, **relinquish** means the process by which an area of permit land is excluded from a permit by the operation of [section 37(1) or (2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246355) of the Act.
+(4) If the permit holder has acquired data that covers both the retained permit area and the partially surrendered or relinquished permit area, the permit holder must supply to the chief executive the information required under subclause (2) that relates only to the partially surrendered or relinquished permit area.
+
+(5) The reports and other documents required by this regulation must be supplied not later than 40 working days after the date on which the permit area is partially surrendered or relinquished.
+
+(6) For the purposes of this regulation, a permit is **relinquished** in relation to any land if—
+
+- (a) the land is excluded from the permit by the operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act or under the permit; or
+- (b) the relevant part of the permit is surrendered under [section 40](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or otherwise required by the conditions of the permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42: replaced, on 24 May 2013, by [regulation 39](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212636) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 ### Core and samples
 
@@ -752,301 +1087,368 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 (1) All core and samples collected by a permit holder under a permit must be stored in a manner that, as far as possible, prevents their contamination, deterioration, or loss.
 
-(2) The Secretary may, by notice in writing, request a permit holder to supply to the Secretary a representative sample of core or a representative fraction of any samples obtained in the course of prospecting or exploration and the permit holder must supply the core or sample not later than 40 working days after receiving the notice.
+(2) The chief executive may, by notice in writing, request a permit holder to supply to the chief executive a representative sample of core or a representative fraction of any samples obtained in the course of prospecting or exploration and the permit holder must supply the core or sample not later than 40 working days after receiving the notice.
 
-(3) If a permit holder intends to dispose of core obtained in the course of activities under a permit, the permit holder must give the Secretary not less than 20 working days notice of that intention and of the date on which the core is to be disposed of.
+(3) If a permit holder intends to dispose of core obtained in the course of activities under a permit, the permit holder must give the chief executive not less than 20 working days notice of that intention and of the date on which the core is to be disposed of.
 
-(4) Before the date notified under subclause (3), the Secretary may, by notice in writing, require the permit holder to prepare and supply the entire core or any part of the core to the Secretary and the permit holder must supply the core not later than 40 working days after receiving the notice.
+(4) Before the date notified under subclause (3), the chief executive may, by notice in writing, require the permit holder to prepare and supply the entire core or any part of the core to the chief executive and the permit holder must supply the core not later than 40 working days after receiving the notice.
 
-(5) Core supplied to the Secretary under this regulation must be prepared and supplied in accordance with the specifications set out in [Part 1](#DLM1363120) of Schedule 5.
+(5) Core supplied to the chief executive under this regulation must be prepared and supplied in accordance with the specifications set out in [Part 1](#DLM1363120) of Schedule 5.
 
-(6) Samples supplied to the Secretary under this regulation must be prepared and supplied in accordance with the specifications set out in [Part 2](#DLM1363121) of Schedule 5.
-
-<a id="DLM1120108"></a>
-
-## Part 4 Royalties, royalty statements, and royalty returns
-
-<a id="DLM1120109"></a>
-
-#### 44 Application of this Part
-
-(1) [Regulations 45 to 47](#DLM1120111) apply to a permit holder if the royalties for the permit concerned are calculated in accordance with the 2008 minerals programme.
-
-(2) [Regulations 48 to 51](#DLM1120115) apply to a permit holder if the royalties for the permit concerned are calculated in accordance with any other relevant minerals programme.
-
-(3) [Regulation 52](#DLM1120120) applies to all permit holders required to make royalty payments, whether the payments are calculated under the 2008 minerals programme or any other relevant minerals programme.
+(6) Samples supplied to the chief executive under this regulation must be prepared and supplied in accordance with the specifications set out in [Part 2](#DLM1363121) of Schedule 5.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44(1): amended, on 11 June 2009, by [regulation 5](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029829) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 44(3): amended, on 11 June 2009, by [regulation 5](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029829) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 43(2): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 43(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 43(4): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 43(5): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 43(6): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
 
-### Royalty payments, statements, and returns: 2008 minerals programme
+### Reports relating to royalties
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 11 June 2009, by [regulation 6](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029830) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Heading: inserted, on 24 May 2013, by [regulation 40](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212639) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="DLM5237216"></a>
+
+#### 43A Reports relating to royalties
+
+A permit holder must comply with the reporting requirements of the [Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013](../2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md#DLM5211651) (which include reporting requirements for the calculation and payment of royalties in relation to a permit).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 24 May 2013, by [regulation 40](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212639) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="DLM1120108"></a>
+
+## Part 4 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Part 4: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="DLM1120109"></a>
+
+#### 44 Publication of information supplied to chief executive
+
+(1) The chief executive may, but is not obliged to, publish all or any of the information described in the following items:
+
+- (a) item 5 of [Part 6](#DLM1363116) of Schedule 4; and
+- (b) items 3, 4, 9, and 10 of [Part 8](#DLM1363118) of Schedule 4; and
+- (c) items 3, 4, and 5, of [Part 9](#DLM1363119) of Schedule 4.
+
+(2) Information published under this regulation may be—
+
+- (a) information provided to the chief executive under these regulations; or
+- (b) information generated or compiled by the chief executive from information provided to him or her under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+### Transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
 
 <a id="DLM1120111"></a>
 
-#### 45 Interim royalty payment: 2008 minerals programme
+#### 45 Interpretation
 
-(1) A permit holder who is required to make an interim royalty payment calculated under the 2008 minerals programme must make the payment—
+In [regulations 46 to 49](#DLM1120112),—
 
-- (a) to the Secretary (on behalf of the Crown); and
-- (b) not later than 30 July following the period of January to June to which the payment relates.
+**Amendment Regulations** means the [Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212459)
 
-(2) The payment must be accompanied by an interim royalty statement in a form acceptable to the Secretary.
+**new regulation** or **new item** means the specified regulation or item in a schedule of the principal regulations as amended, replaced, or inserted by the Amendment Regulations
 
-(3) The interim royalty statement must contain—
+**old regulation** means the specified regulation of the principal regulations as it read immediately before the regulation was amended or replaced by the Amendment Regulations
 
-- (a) the information described in [Part 1](#DLM1363122) of Schedule 6; and
-- (b) a declaration signed by the permit holder that the interim royalty statement is true and correct.
+**principal regulations** means these regulations (the Crown Minerals (Minerals Other than Petroleum) Regulations 2007)
+
+**unchanged item** means a specified item in a schedule of the principal regulations that has not been amended or replaced by the Amendment Regulations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 45 heading: amended, on 11 June 2009, by [regulation 7](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029831) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 45(1): amended, on 11 June 2009, by [regulation 7](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029831) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 45: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
 
 <a id="DLM1120112"></a>
 
-#### 46 Annual royalty return: 2008 minerals programme
+#### 46 Annual summary reports on prospecting and exploration activities
 
-(1) A permit holder who is required to supply an annual royalty return in respect of a royalty calculated under the 2008 minerals programme must supply the return—
+(1) Subclause (2) applies to each permit holder—
 
-- (a) to the Secretary; and
-- (b) in a form acceptable to the Secretary; and
-- (c) not later than 30 January of the year following the calendar year to which the royalty relates.
+- (a) to which new [regulation 35](#DLM1120096) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual summary report under old regulation 35 at any time between 24 May 2013 and 1 December 2013.
 
-(2) The annual royalty return must contain—
+(2) The permit holder must provide—
 
-- (a) the information described in [Part 2](#DLM1363123) of Schedule 6; and
-- (b) a declaration signed by the permit holder that the annual royalty return is true and correct.
+- (a) an annual summary report on the date required under old regulation 35(1) that complies with old regulation 35; and
+- (b) an annual summary report for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013 that complies with new [regulation 35](#DLM1120096) other than the requirements in relation to new items 3, 5, and 6 of [Part 6](#DLM1363116) of Schedule 4.
 
-(3) Despite subclause (2)(a), the annual royalty return may comprise a summary of any net sales revenue information for the period of January to June of the calendar year to which the return relates, if the permit holder has already supplied an interim royalty statement under [regulation 45](#DLM1120111) for that period.
+(3) Subclause (4) applies to each permit holder—
 
-(4) Subclauses (1) and (2) still apply even if no royalty is payable for the calendar year in question.
+- (a) to which new [regulation 35](#DLM1120096) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual summary report under old regulation 35 at any time between 1 and 31 December 2013.
 
-(5) If the permit holder has already paid by an interim royalty payment more than the total royalty for the calendar year to which the annual return relates, the Secretary must—
+(4) The permit holder must provide—
 
-- (a) repay to the permit holder the amount overpaid; or
-- (b) at the request of the permit holder, credit the amount overpaid against the permit holder's liability for future royalties.
+- (a) an annual summary report on the date required under old regulation 35(1) that complies with old regulation 35; and
+- (b) for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013, the information required by unchanged items 1 and 2 and new item 4 of Part 6 of Schedule 4.
+
+(5) For the 2014 calendar year, and each successive calendar year, each permit holder described in subclause (1) or (3) must provide all annual summary reports in accordance with new regulation 35.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 46 heading: amended, on 11 June 2009, by [regulation 8](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029832) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 46(1): amended, on 11 June 2009, by [regulation 8](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029832) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 46: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
 
 <a id="DLM1120113"></a>
 
-#### 47 Final royalty return and payment: 2008 minerals programme
+#### 47 Annual reports on expenditure on prospecting and exploration activities
 
-(1) A permit holder who transfers a permit, or whose permit expires or is surrendered or revoked, must make a final royalty return and payment.
+(1) Subclause (2) applies to each permit holder—
 
-(2) The payment must be made—
+- (a) to which new [regulation 37](#DLM1120098) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual expenditure report under old regulation 37 at any time between 24 May 2013 and 1 December 2013.
 
-- (a) to the Secretary (on behalf of the Crown); and
-- (b) not later than 30 days after the transfer, expiry, surrender, or revocation of the permit.
+(2) The permit holder must provide to the chief executive—
 
-(3) The payment must be accompanied by a final royalty return in a form acceptable to the Secretary.
+- (a) an annual expenditure report on the date required under old regulation 37(1) that complies with old regulation 37; and
+- (b) an annual expenditure report for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013 that complies with new [regulation 37](#DLM1120098).
 
-(4) The final royalty return must contain—
+(3) Subclause (4) applies to each permit holder—
 
-- (a) the information described in [Part 2](#DLM1363123) of Schedule 6; and
-- (b) either—
-  - (i) the quantity of unsold closing stock at the date of the transfer, expiry, surrender or revocation, if the permit is a permit subject to a specific rate royalty; or
-  - (ii) the arm's length value of the closing stock that is unsold at the date of the transfer, expiry, surrender, or revocation, if the permit is a permit subject to an *ad valorem* royalty; and
-- (c) a declaration signed by the permit holder that the final royalty return is true and correct.
+- (a) to which new [regulation 37](#DLM1120098) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual expenditure report under old regulation 37 at any time between 1 and 31 December 2013.
+
+(4) The permit holder must provide to the chief executive—
+
+- (a) an annual expenditure report on the date required under old regulation 37(1) that complies with old regulation 37; and
+- (b) for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013, the information required by unchanged items 1 and 2 and new item 3 of [Part 7](#DLM1363117) of Schedule 4.
+
+(5) For the 2014 calendar year, and each successive calendar year, each permit holder described in subclause (1) or (3) must provide all annual expenditure reports in accordance with new regulation 37.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 47 heading: amended, on 11 June 2009, by [regulation 9](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029833) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 47: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
 
 ### Royalty payments, statements, and returns: Other minerals programmes
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120115"></a>
 
-#### 48 Interim royalty payment: other minerals programme
+#### 48 Annual report on mining activities under Tier 1 mining permits
 
-(1) A permit holder who is required to make an interim royalty payment calculated under an other minerals programme must make the payment—
+(1) Subclause (2) applies to each permit holder of a Tier 1 mining permit—
 
-- (a) to the Secretary (on behalf of the Crown); and
-- (b) not later than—
-  - (i) 30 calendar days after the end of the first 6 months of a reporting period; or
-  - (ii) 30 calendar days after the end of a reporting period.
+- (a) to which new [regulation 38](#DLM1120099) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual summary report under old regulation 38 at any time between 24 May 2013 and 1 December 2013.
 
-(2) The payment must be accompanied by an interim royalty statement in a form acceptable to the Secretary.
+(2) The permit holder must provide to the chief executive—
 
-(3) The interim royalty statement must contain—
+- (a) an annual report on the date required under old regulation 38(1) that complies with old regulation 38; and
+- (b) an annual report for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013 that complies with new [regulation 38](#DLM1120099) other than the requirements in relation to new items 9 to 14 of [Part 8](#DLM1363118) of Schedule 4.
 
-- (a) a statement specifying the calculation of net sales revenue for the period to which the payment relates that includes—
-  - (i) details of the quantity and value of the product sold, gifted, exchanged, or removed from the permit area without sale or used in the production process; and
-  - (ii) any netbacks; and
-  - (iii) any net forwards; and
-- (b) a statement of the royalty payable for the period to which the payment relates; and
-- (c) a declaration signed by the permit holder stating that the interim royalty statement is true and correct.
+(3) Subclause (4) applies to each permit holder of a Tier 1 mining permit—
+
+- (a) to which new [regulation 38](#DLM1120099) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual summary report under old regulation 38 at any time between 1 and 31 December 2013.
+
+(4) The permit holder must provide to the chief executive—
+
+- (a) an annual report on the date required under old regulation 38(1) that complies with old regulation 38; and
+- (b) for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013, the information required by unchanged items 1 and 2 and new item 3 of [Part 8](#DLM1363118) of Schedule 4.
+
+(5) For the 2014 calendar year, and each successive calendar year, each permit holder described in subclause (1) or (3) must provide all annual summary reports in accordance with new [regulation 38](#DLM1120099).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120116"></a>
 
-#### 49 Annual royalty return: other minerals programme
+#### 49 Annual report on mining activities under Tier 2 mining permits
 
-(1) A permit holder who is required to supply an annual royalty return in respect of a royalty calculated under an other minerals programme must supply the return—
+(1) Subclause (2) applies to each permit holder of a Tier 2 mining permit—
 
-- (a) to the Secretary; and
-- (b) in a form acceptable to the Secretary; and
-- (c) not later than 5 months after the end of the period to which the return relates.
+- (a) to which new [regulation 39](#DLM1120100) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual summary report under old regulation 38 or, as the case may be, an annual report under old regulation 39, at any time between 24 May 2013 and 1 December 2013.
 
-(2) The annual royalty return must contain the information described in [Part 1](#DLM1363124) of Schedule 7 and—
+(2) The permit holder must provide to the chief executive—
 
-- (a) a declaration signed by the permit holder stating that the annual royalty return is true and correct; or
-- (b) if [regulation 51](#DLM1120118) applies, an accountant or auditor statement under that regulation.
+- (a) an annual summary report or annual report on the date required under old regulation 38(1) or 39(2) that complies with old regulation 38 or 39, as the case may be; and
+- (b) an annual report for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013 that complies with new [regulation 39](#DLM1120100).
 
-(3) Despite subclause (2), the information described in [clause 3](#DLM1120323) of Part 1 of Schedule 7 is not required to be included in the return if the net sales revenues for the permit or the combined net sales for the production unit concerned are—
+(3) Subclause (4) applies to each permit holder of a Tier 2 mining permit—
 
-- (a) $1 million or less for the period to which the return relates; or
-- (b) on average, $83,333 or less per month, if the period to which the return relates is less than a 12-month period.
+- (a) to which new [regulation 39](#DLM1120100) applies; and
+- (b) that, before the commencement of the Amendment Regulations, was required to provide an annual summary report under old regulation 38 or, as the case may be, an annual report under old regulation 39, at any time between 1 and 31 December 2013.
 
-(4) Despite subclause (2), the annual royalty return may comprise a summary of any net sales revenue information for any interim period to which the annual return also relates, if the permit holder has already supplied an interim royalty statement under [regulation 48](#DLM1120115) that covers that period.
+(4) The permit holder must provide to the chief executive—
 
-(5) Subclauses (1) and (2) still apply even if no royalty is payable for the year in question.
+- (a) an annual summary report or annual report on the date required under old regulation 38(1) or 39(2) that complies with old regulation 38 or 39, as the case may be; and
+- (b) for the period beginning on the day after the date referred to in paragraph (a) and ending on 31 December 2013, the information required by unchanged items 1 and 2 and new item 3 of [Part 9](#DLM1363119) of Schedule 4.
+
+(5) For the 2014 calendar year, and each successive calendar year, each permit holder described in subclause (1) or (3) must provide all annual reports in accordance with new [regulation 39](#DLM1120100).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49: replaced, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120117"></a>
 
 #### 50 Final royalty return and payment: other minerals programme
 
-(1) A permit holder who transfers a permit, or whose permit expires or is surrendered or revoked, must make a final royalty return and payment.
+<details><summary>Amendment history</summary>
 
-(2) The payment must be made—
+- Regulation 50: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-- (a) to the Secretary (on behalf of the Crown); and
-- (b) not later than 5 months after the transfer, expiry, surrender, or revocation of the permit.
+</details>
 
-(3) The payment must be accompanied by a final royalty return in a form acceptable to the Secretary.
-
-(4) The final royal return must contain—
-
-- (a) the information described in [Part 1](#DLM1363124) of Schedule 7; and
-- (b) a statement of the arm's length value of the closing stocks that are unsold at the date of transfer, expiry, surrender, or revocation; and
-- (c) if the permit holder has paid provisional accounting profits royalty at any time during the term of the permit, the information described in [Part 2](#DLM1363125) of Schedule 7; and
-- (d) either—
-  - (i) a declaration signed by the permit holder stating that the annual royalty return is true and correct; or
-  - (ii) if [regulation 51](#DLM1120118) applies, an accountant or auditor statement under that regulation.
+*\[Revoked\]*
 
 <a id="DLM1120118"></a>
 
 #### 51 Accountant or auditor statement for purposes of annual or final royalty return: other minerals programme
 
-(1) An annual royalty return or final royalty return must be accompanied by a statement under subclause (2), in a form approved by the Secretary,—
+<details><summary>Amendment history</summary>
 
-- (a) if the net sales revenues for the mining permit concerned or the combined net sales revenues for the production unit concerned are more than $1 million dollars in a reporting period or on average more than $83,333 per month, if the reporting period is less than 12 months; or
-- (b) if—
-  - (i) the net sales revenues for the mining permit concerned or the combined net sales revenues for the production unit concerned are $1 million dollars or less in a reporting period or on average $83,333 or less per month, if the reporting period is less than 12 months; and
-  - (ii) the permit holder has engaged an accountant to prepare the annual or final return.
+- Regulation 51: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(2) The statement must be made by—
+</details>
 
-- (a) an accountant; or
-- (b) an auditor, if—
-  - (i) subclause (1)(a) applies; and
-  - (ii) the permit holder has engaged an auditor to review its financial statements or financial information for the purposes of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
-
-(3) The statement must undertake that—
-
-- (a) the deductions set out in the return have been checked by the accountant or the auditor and are in accordance with the permit; and
-- (b) the calculations set out in the return have been checked by the accountant or the auditor and are in accordance with the permit; and
-- (c) the return has been checked by the accountant or the auditor for arithmetical accuracy; and
-- (d) the return has been compared with the permit holder's trial balance and the amounts in the return have been correctly extracted.
+*\[Revoked\]*
 
 ### Regulation that applies to all royalty returns
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120120"></a>
 
 #### 52 Permit holder must keep documents verifying royalty returns
 
-(1) A permit holder must keep any document that relates to a royalty return until the earlier of—
+<details><summary>Amendment history</summary>
 
-- (a) 7 years, calculated from the date the revenue was received or the expenditure incurred; or
-- (b) the date that the Secretary accepts the final royalty return for the permit concerned.
+- Regulation 52: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(2) The documents must be available—
+</details>
 
-- (a) at any reasonable time for inspection in New Zealand by the Secretary (or any person authorised in writing by the Secretary for this purpose); and
-- (b) for the purposes of verifying the royalty returns concerned.
-
-(3) For the avoidance of doubt, this regulation is not a regulation for the purpose of [section 90(4)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246773) of the Act.
+*\[Revoked\]*
 
 <a id="DLM1120121"></a>
 
 ## Part 5 Miscellaneous
 
+<details><summary>Amendment history</summary>
+
+- Part 5: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120122"></a>
 
 #### 53 Crown Minerals (Minerals and Coal) Regulations 1999 revoked
-
-The [Crown Minerals (Minerals and Coal) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) (SR 1999/312) are revoked.
 
 2008-02-01
 
 [Crown Minerals (Minerals and Coal) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 53: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+*\[Revoked\]*
+
 ### Transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120124"></a>
 
 #### 54 Permit applications received but not determined before regulations commence
 
-Despite [regulation 53](#DLM1120122), the [Crown Minerals (Minerals and Coal) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) continue to apply to the following matters as if these regulations had not been made:
+<details><summary>Amendment history</summary>
 
-- (a) a permit application received by the Secretary but not determined before the commencement of these regulations:
-- (b) an application to change a permit (for example, an application to amend its conditions, or extend the land to which it relates) received by the Secretary but not determined before the commencement of these regulations.
+- Regulation 54: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1120125"></a>
 
 #### 55 Annual summary reports on prospecting and exploration
 
-(1) Despite [regulations 35](#DLM1120096) and [53](#DLM1120122),—
+<details><summary>Amendment history</summary>
 
-- (a) [regulation 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) of the Crown Minerals (Minerals and Coal) Regulations 1999 continues to apply for the purposes of completing the annual summary report on prospecting and exploration for the period ending 31 March 2008; and
-- (b) [regulation 35](#DLM1120096) of these regulations is satisfied, for the purposes of the first annual summary report under that regulation, by a permit holder supplying to the Secretary a report that covers the period from 1 April 2008 to the annual anniversary of the commencement of the permit concerned.
+- Regulation 55: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(2) For the avoidance of doubt, [regulation 35](#DLM1120096) of these regulations applies, without modification, to any second and subsequent reports supplied by the permit holder.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1120126"></a>
 
 #### 56 Annual reports on expenditure on prospecting and exploration
 
-(1) Despite [regulations 37](#DLM1120098) and [53](#DLM1120122),—
+<details><summary>Amendment history</summary>
 
-- (a) [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) of the Crown Minerals (Minerals and Coal) Regulations 1999 continues to apply for the purposes of completing the annual summary report on prospecting and exploration for the period ending 31 March 2008; and
-- (b) [regulation 37](#DLM1120098) of these regulations is satisfied, for the purposes of the first annual report under that regulation, by a permit holder supplying to the Secretary a report that covers the period from 1 April 2008 to the annual anniversary of the commencement of the permit concerned.
+- Regulation 56: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-(2) For the avoidance of doubt, [regulation 37](#DLM1120098) of these regulations applies, without modification, to any second and subsequent reports supplied by the permit holder.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1120127"></a>
 
 #### 57 Permit holders electing to move to 2008 minerals programme
 
-(1) This regulation applies to a permit holder who, under [section 22(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246325) of the Act, desires that the 2008 minerals programme apply to the permit concerned instead of the relevant minerals programme.
-
-(2) For the purposes of calculating royalties in respect of the permit, the royalty regime in the 2008 minerals programme takes effect as from 1 January of the year following the permit holder's indication for the 2008 minerals programme to apply.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 57 heading: amended, on 11 June 2009, by [regulation 10](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029834) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 57(1): amended, on 11 June 2009, by [regulation 10](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029834) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
-- Regulation 57(2): amended, on 11 June 2009, by [regulation 10](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029834) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 57: revoked, on 24 May 2013, by [regulation 41](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212642) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1120128"></a>
 
@@ -1054,168 +1456,11 @@ Despite [regulation 53](#DLM1120122), the [Crown Minerals (Minerals and Coal) Re
 
 [r 14](#DLM1120068)
 
-<a id="DLM1120129"></a>
+<details><summary>Amendment history</summary>
 
-### 1 Application for prospecting, exploration, or mining permit under section 23(1) of Crown Minerals Act 1991
+- Schedule 1: revoked, on 24 May 2013, by [regulation 43](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212664) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-[rr 14(1)(a)–(d)](#DLM1120068), [16(1)](#DLM1120073), [17(1)](#DLM1120074), [18(1)](#DLM1120075), [19(1)](#DLM1120076)
-
-![Form 1 Application for prospecting, exploration, or mining permit under s23(1) p1](399-crown-minerals-minerals-and-coal-regulations-2007/crownsch1form1g1v1.jpg) Applicant details\*<br>Full name of applicant:<br>Address for service:<br>Email address:<br>Full name and telephone number of general contact person for application:<br>Full name and telephone number of financial contact person for application:<br>Full name, telephone number and email address of geotechnical contact person for application:<br>Type of applicant:<br>Incorporated society/overseas company/partnership/charitable trust/registered company/local authority/industrial and provident society/Crown/other \[state type\]<br>Applicant’s New Zealand Companies Office number (if applicable):\]†<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access this information and request that it be corrected.<br>† The unique number assigned to the company on its incorporation.<br>Permit details<br>Permit type to which application relates:<br>Permit number (if application for subsequent permit):<br>Minerals to which permit relates:<br>If this is a prospecting application, is a non-exclusive permit sought?<br>Yes/No<br>Duration: (years) (months)<br>Area: (hectares/square kilometres)<br>Location: (region)<br>Onshore: Yes/No<br>Application fee<br>Cash<br>Credit card<br>Cheque<br>Direct debit<br>Direct credit<br>Supporting information<br>Please send with your application the prescribed fee required under the Crown Minerals (Minerals Fees) Regulations 2006 for an application of this type (or evidence of it having been paid) and any information that is required under the Crown Minerals (Minerals and Coal) Regulations 2007 to accompany an application of this type.<br>Authorised signature\*<br>Authorised signature(s):<br>Print name:<br>Position of signatory:<br>Date:<br>\*If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Minerals and Coal) Regulations 2007.
-
-![Form 1 Application for prospecting, exploration, or mining permit under s23(1) p2](399-crown-minerals-minerals-and-coal-regulations-2007/crownsch1form1g2v1.jpg)
-
-<a id="DLM1120132"></a>
-
-### 2 Notice of surrender or partial surrender of permit under section 40(1) of Crown Minerals Act 1991
-
-[rr 14(2)](#DLM1120068), [30(1)](#DLM1120089)
-
-![Form 2 Notice of surrender or partial surrender of permit under s 40(1)](399-crown-minerals-minerals-and-coal-regulations-2007/crownsch1form2v1.jpg) Permit holder details\*<br>Full name of permit holder:<br>Permit number:<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access this information and request that it be corrected.<br>Surrender details<br>Surrender:<br>Partial surrender:<br>If partial surrender, area to be surrendered: (hectares/square kilometres)<br>Person to contact concerning this application<br>Full name of contact person:<br>Email address:<br>Contact telephone:<br>Supporting information<br>Please send with your notice the prescribed fee required under the Crown Minerals (Minerals Fees) Regulations 2006 for a notice of this type (or evidence of it having been paid) and any information that is required under the Crown Minerals (Minerals and Coal) Regulations 2007 to accompany a notice of this type.<br>Authorised signature\*<br>Authorised signature(s):<br>Print name:<br>Position of signatory:<br>Date:<br>\*If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Minerals and Coal) Regulations 2007.
-
-<a id="DLM1120135"></a>
-
-### 3 Application for transfer, lease, assignment, or other dealing with permit under section 41(2) of Crown Minerals Act 1991
-
-[rr 14(3)](#DLM1120068), [28(1)(a), (3)(a)](#DLM1120085)
-
-![Form 3 Application for transfer, lease, assignment, or other dealing with permit under s 41(2)](399-crown-minerals-minerals-and-coal-regulations-2007/crownsch1form3v1.jpg) Permit holder details\*<br>Full name of permit holder:<br>Permit number:<br>Address for service:<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access this information and request that it be corrected.<br>Person to contact concerning this notice<br>Full name of contact person:<br>Email address:<br>Contact telephone:<br>Supporting information<br>Please send with your application the prescribed fee required under the Crown Minerals (Minerals Fees) Regulations 2006 for an application of this type (or evidence of it having been paid) and any information required under the Crown Minerals (Minerals and Coal) Regulations 2007 to accompany an application of this type.<br>Authorised Signature\*<br>Authorised signature(s):<br>Print name:<br>Position of signatory:<br>Date:<br>\*If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Minerals and Coal) Regulations 2007. However, under regulation 28(4) of those regulations, an exception applies if the application is for the Minister's consent to otherwise deal with a permit (in which case only the permit holder to whom the dealing directly relates is required to sign the application).
-
-<a id="DLM1120138"></a>
-
-### 4 Notice to Registrar-General of Land of access arrangement for purposes of section 83(1) of Crown Minerals Act
-
-[rr 14(4)](#DLM1120068), [31](#DLM1120090)
-
-###### To the Registrar-General of Land
-
-I, \[*full name of permit holder/permit applicant*\] of \[*address for service*\], being the holder of permit \[*permit number*\],\* give notice under [section 83](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Crown Minerals Act 1991 of an access arrangement (within the meaning of [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of that Act) with the following:
-
-|  |
-| --- |
-| \*Include permit number if permit holder; delete phrase if permit applicant. |
-
-Land owner and occupier: \[*full name of land owner and occupier with whom arrangement entered into*\]\*
-
-|  |
-| --- |
-| \*If the land owner and occupier are the same person, specify here; if the land occupier and owner are different, specify below. |
-
-###### or
-
-Land owner: \[*full name of land owner with whom arrangement entered into*\]
-
-And
-
-Land occupier: \[*full name of land occupier with whom arrangement entered into*\]
-
-Description of land: \[*specify cadastral descriptions and certificate of title or other instrument of land title details to which the access arrangement relates*\]
-
-###### Details of arrangement
-
-Date access arrangement commenced:
-
-Duration of access arrangement:
-
-Permit duration (if arrangement relates to a permit already granted):
-
-###### Authorised signature
-
-I/We being the permit holder(s)/applicant(s)\* or the person authorised to sign on behalf of the permit holder(s)/applicant(s)\* declare that the information given in this notice is true and correct.
-
-|  |
-| --- |
-| \*Delete whichever does not apply. |
-
-###### Signed:
-
-(permit holder/permit applicant/person authorised to sign)
-
-Dated:
-
-###### Signed:
-
-(permit holder/permit applicant/person authorised to sign)
-
-Dated:
-
-###### Copy of access arrangement
-
-A copy of the access arrangement that has been made with the land owner and any occupier is attached to this notice.
-
-###### Lodging notice
-
-Under [section 83(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246756) of the Crown Minerals Act 1991 you are required to lodge 3 copies of this notice with the Registrar-General of Land, accompanied by any fee prescribed by regulations made under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
-<a id="DLM1120141"></a>
-
-### 5 Notice of appeal under section 109(3) of Crown Minerals Act 1991 against increase in amount of bond or monetary deposit
-
-[rr 14(5)](#DLM1120068), [32](#DLM1120091)
-
-###### To the Registrar, Environment Court, Wellington
-
-I, *\[full name of the applicant*\], of \[*address for service*\], being the holder of coal mining right \[*reference number*\], give notice of appeal under [section 109(3)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247322) of the Crown Minerals Act 1991 against the decision of \[*name of the Regional Council that made the decision to increase the bond or deposit that applies to the coal mining right held*\].
-
-###### Details relevant to appeal
-
-Date of the decision appealed against:
-
-Date on which notice of the decision was received by the appellant:
-
-Amount of the deposit or bond originally lodged under section 71(1) of the Coal Mines Act 1979:
-
-Level of the deposit or bond since the Regional Council’s decision under [section 109(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247322) of the Crown Minerals Act 1991:
-
-Grounds on which the appeal is based:
-
-The relief the appellant seeks:
-
-###### Person to contact concerning this notice
-
-Full name:
-
-Telephone:
-
-Fax:
-
-Postal address (if different from address above):
-
-###### Authorised signature
-
-I/We the holder(s) of the coal mining right/the person(s) authorised to sign on behalf of the holder(s) of the coal mining right\* declare that the information given in this notice is true and correct.
-
-|  |
-| --- |
-| \*Delete whichever is inapplicable. |
-
-###### Signed:
-
-(Signature of coal mining right holder(s)/person(s) authorised to sign)
-
-Dated:
-
-###### Signed:
-
-(Signature of coal mining right holder(s)/person(s) authorised to sign)
-
-Dated:
-
-###### Supporting documents
-
-Attach the following documents to this application (please print your name on each page):
-
-- a copy of the decision or relevant part of the decision of the Regional Council:
-- any other documents necessary for an adequate understanding of the appeal.
-
-###### Note: If the space on any part of this form is insufficient to include all details, place them on a separate sheet, state “see attached sheet” in the appropriate space, and attach the sheet to the notice.
-
-###### Service of notice
-
-Serve a copy of the notice on the Regional Council and on the Chief Executive of the Ministry of Economic Development either before or immediately after it is lodged with the Environment Court.
-
-###### Lodging notice
-
-Lodge your notice of appeal with the Environment Court.
+</details>
 
 <a id="DLM1120144"></a>
 
@@ -1226,6 +1471,12 @@ Lodge your notice of appeal with the Environment Court.
 <a id="DLM1363100"></a>
 
 ## Part 1 Information to accompany prospecting permit application under regulation 16
+
+<a id="DLM5239433"></a>
+
+#### 1AA
+
+The particulars of the person who is responsible for the application.
 
 <a id="DLM1317121"></a>
 
@@ -1238,6 +1489,18 @@ A statement of the technical qualifications and financial resources of the appli
 #### 2
 
 If the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit (including the percentage of the share of the permit that each person will hold).
+
+<a id="DLM5239434"></a>
+
+#### 2A
+
+If the application is on behalf of 2 or more persons, the proposed permit operator.
+
+<a id="DLM5239435"></a>
+
+#### 2B
+
+The area of land to which the application relates (in hectares or square kilometres).
 
 <a id="DLM1317123"></a>
 
@@ -1258,26 +1521,39 @@ A summary of the geology, potential mineralisation, and exploration and mining h
 A statement of the proposed minimum work programme that—
 
 - (a) states its objectives; and
+- (ab) identifies the area to which the work programme relates; and
 - (b) identifies the technical rationale, milestones, and deliverables of the programme; and
 - (c) identifies any ongoing work commitment options; and
-- (d) for each stage of the programme, states the estimated expenditure for the stage; and
-- (e) states the estimated expenditure for the proposed duration of the permit.
+- (d) for each stage of the programme, states the minimum expenditure for the stage; and
+- (e) states the minimum expenditure for the proposed duration of the permit.
 
 <a id="DLM1317126"></a>
 
 #### 6
 
-A statement of any other factors the applicant considers relevant to support the application.
+If the application is over a broken area of land, a statement of the reasons why the application is necessary for a broken area.
 
 <a id="DLM1317127"></a>
 
 #### 7
 
-If the application is over a broken area of land, a statement of the reasons why the application is necessary for a broken area.
+A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in chapter 8 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
+
+<a id="DLM5239800"></a>
+
+#### 8
+
+A statement on any other matter the applicant considers relevant to support the application.
 
 <a id="DLM1363101"></a>
 
 ## Part 2 Information to accompany exploration permit application under regulation 17
+
+<a id="DLM5239801"></a>
+
+#### 1AA
+
+The particulars of the person who is responsible for the application.
 
 <a id="DLM1317128"></a>
 
@@ -1291,6 +1567,24 @@ A statement of the technical qualifications and financial resources of the appli
 
 If the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit (including the percentage of the share of the permit that each person will hold).
 
+<a id="DLM5239802"></a>
+
+#### 2A
+
+If the application is on behalf of 2 or more persons, the proposed permit operator.
+
+<a id="DLM5239803"></a>
+
+#### 2B
+
+The area of land to which the application relates (in hectares or square kilometres).
+
+<a id="DLM5239804"></a>
+
+#### 2C
+
+For an application for a Tier 1 exploration permit, a statement that allows the Minister to form a view as to whether the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+
 <a id="DLM1317130"></a>
 
 #### 3
@@ -1301,7 +1595,25 @@ A map of the permit area.
 
 #### 4
 
-A summary of the geology, potential mineralisation, and exploration and mining history of the permit area.
+A summary of the geology to which the permit application relates, including whether the land contains any defined exploration targets or is contiguous with any defined exploration targets.
+
+<a id="DLM5239805"></a>
+
+#### 4A
+
+A summary of past prospecting, exploration, or mining activities that may be relevant to the land covered by the permit application.
+
+<a id="DLM5239806"></a>
+
+#### 4B
+
+A statement of any permit held by the applicant in an overseas jurisdiction that has been revoked in the past 10 years and the reasons for the revocation.
+
+<a id="DLM5239807"></a>
+
+#### 4C
+
+For an application for a Tier 1 exploration permit for minerals other than gold or silver, or for a permit in relation to an area offshore, a report stating the ownership of the minerals (commonly known as a Land Mineral Status Report).
 
 <a id="DLM1317132"></a>
 
@@ -1312,29 +1624,42 @@ A statement of the proposed minimum work programme that—
 - (a) states its objectives; and
 - (b) identifies the technical rationale, milestones, and deliverables of the programme; and
 - (c) identifies any ongoing work commitment options; and
-- (d) for each stage of the programme (being not more than 36 months' duration), states the estimated expenditure for the stage; and
-- (e) states the estimated expenditure for the proposed duration of the permit; and
+- (d) for each stage of the programme (being not more than 36 months' duration), states the estimated minimum for the stage; and
+- (e) states the minimum expenditure for the proposed duration of the permit; and
 - (f) indicates any review or decision points in the programme that may lead to—
   - (i) exploration continuing; or
   - (ii) the permit holder applying for an extension of duration of the permit to appraise a discovery; or
   - (iii) the surrender of the permit; and
-- (g) if the programme depends on results from review or decision points, an outline of the likely course of exploration.
+- (g) if the programme depends on results from review or decision points, an outline of the likely course of exploration; and
+- (h) states whether the proposed exploration is in accordance with good industry practice.
 
 <a id="DLM1317133"></a>
 
 #### 6
 
-A statement of any other factors the applicant considers relevant to support the application.
+If the application is over a broken area of land, a statement of the reasons why the application is necessary for a broken area.
 
 <a id="DLM1317134"></a>
 
 #### 7
 
-If the application is over a broken area of land, a statement of the reasons why the application is necessary for a broken area.
+A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in chapter 9 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
+
+<a id="DLM5257303"></a>
+
+#### 8
+
+A statement on any other matter the applicant considers relevant to support the application.
 
 <a id="DLM1363102"></a>
 
 ## Part 3 Information to accompany mining permit application under regulation 18
+
+<a id="DLM5239808"></a>
+
+#### 1AA
+
+The particulars of the person who is responsible for the application.
 
 <a id="DLM1317135"></a>
 
@@ -1348,6 +1673,24 @@ A statement of the technical qualifications and financial resources of the appli
 
 If the application is on behalf of 2 or more persons, an explanation of each person's interest in the permit (including the percentage of the share of the permit that each person will hold).
 
+<a id="DLM5239809"></a>
+
+#### 2A
+
+If the application is on behalf of 2 or more persons, the proposed permit operator.
+
+<a id="DLM5239810"></a>
+
+#### 2B
+
+The area of land to which the application relates (in hectares or square kilometres).
+
+<a id="DLM5239811"></a>
+
+#### 2C
+
+For an application for a Tier 1 mining permit, a statement that allows the Minister to form a view as to whether the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+
 <a id="DLM1317137"></a>
 
 #### 3
@@ -1358,14 +1701,31 @@ A map of the permit area.
 
 #### 4
 
-A report that sets out the evidence for an exploitable mineral deposit or mineable resource sufficient to support a mining permit, that includes—
+The applicant's estimates of total in-ground resources.
 
-- (a) estimates of the mineable mineral resource, which may include—
-  - (i) inferred, indicated, and measured mineral resources; and
-  - (ii) probable and proved reserves; and
-- (b) a map showing the size and location of the deposit; and
-- (c) a description of the geology of the deposit; and
+<a id="DLM5239812"></a>
+
+#### 4A
+
+A report that sets out the evidence for a mineable mineral resource or exploitable mineral deposit sufficient to support a mining permit that includes—
+
+- (a) estimates of the mineable mineral resource or exploitable mineral deposit,—
+  - (i) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits; and
+  - (ii) which, for an application for a Tier 1 mining permit, must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
+- (b) a map showing the size and location of the resource or deposit; and
+- (c) a description of the geology of the resource or deposit; and
 - (d) if applicable, a description of the type of coal and its properties.
+
+<a id="DLM5239813"></a>
+
+#### 4B
+
+The following information to accompany the estimates prepared under item 4A(a)(ii):
+
+- (a) documentation on input data, methodology, quality control, and validation of the resource or deposit; and
+- (b) a spatial definition of the areas to which the figures in the estimates apply; and
+- (c) a statement of the criteria used to determine the estimates; and
+- (d) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
 
 <a id="DLM1317139"></a>
 
@@ -1382,6 +1742,84 @@ A statement of the proposed work programme that provides an overview of how the 
 - (g) the proposed expenditure under the permit; and
 - (h) if applicable, the point of valuation for royalty purposes.
 
+<a id="DLM5239814"></a>
+
+#### 6
+
+The applicant’s mining feasibility studies, which include mine design, scheduling and production, resource recovery, and economic viability.
+
+<a id="DLM5239815"></a>
+
+#### 7
+
+A report on the project economics of the operation. In particular, the report must include the financial viability, technical constraints, and proposed level of expenditure in relation to the scale and extent of the proposed operations and any supporting financial model if so requested by the chief executive.
+
+<a id="DLM5239816"></a>
+
+#### 8
+
+For an application for a Tier 1 mining permit, a report on any alternative mine development plans that have been identified, which must include details of the projected ultimate recovery of the resource under each plan and a statement as to why these options have not been pursued.
+
+<a id="DLM5239817"></a>
+
+#### 9
+
+For an application for a Tier 1 mining permit for minerals other than gold or silver, or for a permit in relation to an area offshore, a report stating the ownership of the minerals (commonly known as a Land Mineral Status Report).
+
+<a id="DLM5239818"></a>
+
+#### 10
+
+A statement as to whether the proposed mining operations are in accordance with good industry practice.
+
+<a id="DLM5239819"></a>
+
+#### 11
+
+A statement on any other matter the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 1AA: inserted, on 24 May 2013, by [regulation 44(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 2A: inserted, on 24 May 2013, by [regulation 44(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 2B: inserted, on 24 May 2013, by [regulation 44(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 5(ab): inserted, on 24 May 2013, by [regulation 44(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 5(d): amended, on 24 May 2013, by [regulation 44(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 5(e): amended, on 24 May 2013, by [regulation 44(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 6: replaced, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 7: replaced, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 8: inserted, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 1AA: inserted, on 24 May 2013, by [regulation 44(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 2A: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 2B: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 2C: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 4: replaced, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 4A: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 4B: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 4C: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(d): amended, on 24 May 2013, by [regulation 44(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(e): amended, on 24 May 2013, by [regulation 44(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(g): amended, on 24 May 2013, by [regulation 44(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(h): inserted, on 24 May 2013, by [regulation 44(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 6: replaced, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 7: replaced, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 8: inserted, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 1AA: inserted, on 24 May 2013, by [regulation 44(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 2A: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 2B: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 2C: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 4: replaced, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 4A: inserted, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 4B: inserted, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 6: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 7: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 8: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 9: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 10: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 3 item 11: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120167"></a>
 
 ## Schedule 3 Information to be included in certain applications
@@ -1390,7 +1828,7 @@ A statement of the proposed work programme that provides an overview of how the 
 
 <a id="DLM1363103"></a>
 
-## Part 1 Information to accompany application under regulation 20 to extend or decrease minerals to which prospecting or exploration permit relates
+## Part 1 Information to accompany application under regulation 20 to change minerals to which prospecting or exploration permit relates
 
 <a id="DLM1317140"></a>
 
@@ -1408,7 +1846,7 @@ The particulars of the person who is responsible for the application.
 
 #### 3
 
-The minerals to which the proposed extension or decrease relates.
+The minerals to which the proposed change relates.
 
 <a id="DLM1317143"></a>
 
@@ -1418,7 +1856,8 @@ If the application is to extend the minerals to which the permit relates, a stat
 
 - (a) geological evidence that supports the application; and
 - (b) details of how the permit holder proposes to prospect or explore for the additional minerals; and
-- (c) a discussion of any proposed amendments to the current minimum work programme for the permit or the expenditure for it.
+- (c) a discussion of any proposed amendments to the current minimum work programme for the permit or the expenditure for it; and
+- (d) a discussion on any complementary applications made at the same time that seek a change to the conditions of the permit or the land to which the permit relates.
 
 <a id="DLM1317144"></a>
 
@@ -1462,11 +1901,14 @@ A statement of the reasons why, in the permit holder's opinion, the Minister sho
 
 - (a) geological evidence that supports the application; and
 - (b) details of how the permit holder proposes to prospect or explore the additional land; and
-- (c) a discussion of any proposed amendments to the current minimum work programme for the permit or the expenditure for it.
+- (c) a discussion of any proposed amendments to the current minimum work programme for the permit or the expenditure for it; and
+- (d) the results of prospecting, exploration, or mining work undertaken under the permit up to the date of the application; and
+- (e) a discussion of how extending the land to which the permit relates will enable the permit holder to more effectively prospect or explore; and
+- (f) a discussion of how the prospecting or exploration to be undertaken over the additional land relates to that undertaken or planned under the existing permit.
 
 <a id="DLM1363105"></a>
 
-## Part 3 Information to accompany application under regulation 22 to extend or decrease minerals to which mining permit relates
+## Part 3 Information to accompany application under regulation 22 to change minerals to which mining permit relates
 
 <a id="DLM1317150"></a>
 
@@ -1484,7 +1926,13 @@ The particulars of the person who is responsible for the application.
 
 #### 3
 
-The minerals to which the proposed extension or decrease relates.
+The minerals to which the proposed change relates.
+
+<a id="DLM5242200"></a>
+
+#### 3A
+
+The permit holder's estimates of total in-ground resources.
 
 <a id="DLM1317153"></a>
 
@@ -1494,12 +1942,22 @@ If the application is to extend the minerals to which the permit relates,—
 
 - (a) a statement of the reasons why, in the permit holder's opinion, the Minister should extend the minerals, including—
   - (i) geological evidence that there is a deposit of the minerals capable of being mined in the area (including maps, diagrams, cross-sections, and any other supporting evidence of the location and extent of the minerals); and
-  - (ii) estimates of the mineable mineral resource, which may include—
-    - (A) inferred, indicated, and measured mineral resources; and
-    - (B) probable and proved reserves; and
+  - (ii) estimates of the mineable mineral resource,—
+    - (A) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits; and
+    - (B) which, for an application in relation to a Tier 1 mining permit, must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
 - (b) details of how the permit holder proposes to mine for the additional minerals; and
 - (c) a discussion of any proposed amendments to the current work programme for the permit; and
 - (d) a discussion of any proposed change to the point of valuation for royalties payable under the permit.
+
+<a id="DLM5242201"></a>
+
+#### 4A
+
+The following information to accompany the estimates prepared under item 4(a)(ii)(B):
+
+- (a) a spatial definition of the areas to which the figures in the estimates apply; and
+- (b) a statement of the criteria used to determine the estimates; and
+- (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
 
 <a id="DLM1317154"></a>
 
@@ -1540,6 +1998,12 @@ The area of land to which the proposed extension would apply (in hectares or squ
 
 A map showing the land for which the proposed extension is sought in relation to the existing permit area.
 
+<a id="DLM5242202"></a>
+
+#### 4A
+
+The permit holder's estimates of total in-ground resources for the land to which the extension is sought.
+
 <a id="DLM1317159"></a>
 
 #### 5
@@ -1547,12 +2011,25 @@ A map showing the land for which the proposed extension is sought in relation to
 A statement of the reasons why, in the permit holder's opinion, the Minister should extend the land to which the permit relates, including—
 
 - (a) geological evidence that there is a deposit capable of being mined in the area for which the proposed extension is sought (including maps, diagrams, cross-sections, and any other supporting evidence that indicates the location and extent of the identified deposit in that area); and
-- (b) estimates of the mineable mineral resource of the deposit in the land for which the extension is sought, which may include—
-  - (i) inferred, indicated, and measured mineral resources; and
-  - (ii) probable and proved reserves; and
+- (b) estimates of the mineable mineral resource of the deposit in the land for which the extension is sought,—
+  - (i) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits; and
+  - (ii) which, for an application in relation to a Tier 1 mining permit, must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
 - (c) details of how the permit holder proposes to mine the additional land; and
-- (d) a discussion of any proposed amendments to the current work programme for the permit; and
-- (e) a discussion of any proposed change to the point of valuation for royalties payable under the permit.
+- (d) a discussion of any proposed amendments to the current work programme for the permit and a summary of any other complementary requests to change the permit or permit conditions; and
+- (e) a discussion of any proposed change to the point of valuation for royalties payable under the permit; and
+- (f) the results of prospecting, exploration, or mining work undertaken under the permit up to the date of the application; and
+- (g) a statement of how the mining to be undertaken over the additional land relates to that undertaken or planned under the existing permit; and
+- (h) geological evidence that the mineral resource of the deposit in the land for which the extension is sought is generally contiguous with the mineral resource to which the mining permit applies.
+
+<a id="DLM5242203"></a>
+
+#### 6
+
+The following information to accompany the estimates prepared under item 5(b)(ii):
+
+- (a) a spatial definition of the areas to which the figures in the estimates apply; and
+- (b) a statement of the criteria used to determine the estimates; and
+- (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
 
 <a id="DLM1363107"></a>
 
@@ -1586,7 +2063,19 @@ A statement of the proposed minimum work programme to be carried out during the 
 
 #### 5
 
-The proposed expenditure for each stage of prospecting during the proposed extension of duration.
+The minimum expenditure for each stage of prospecting during the proposed extension of duration.
+
+<a id="DLM5242204"></a>
+
+#### 5A
+
+A statement of the area of land to which the proposed extension of duration would apply (in hectares or square kilometres).
+
+<a id="DLM5242205"></a>
+
+#### 5B
+
+A map of the existing permit area showing the boundary of the area of land within it to which the proposed extension of duration relates.
 
 <a id="DLM1317165"></a>
 
@@ -1595,8 +2084,16 @@ The proposed expenditure for each stage of prospecting during the proposed exten
 A statement of the reasons why, in the permit holder's opinion, the Minister should extend the duration of the permit, including discussion of—
 
 - (a) the objectives of the proposed minimum work programme to be carried out during the proposed extension; and
+- (ab) the proposed prospecting activities, including the extent to which the programme proposes to use new or improved sampling, analytical, or survey techniques; and
 - (b) the results of prospecting already undertaken by the permit holder; and
-- (c) the geology and potential mineralisation of the permit area.
+- (c) the geology and potential mineralisation of the permit area; and
+- (d) a statement as to whether the extension is being sought to enable the applicant to complete or extend a work programme already under way, and the geological reasons that justify an extension.
+
+<a id="DLM5242206"></a>
+
+#### 7
+
+A statement as to whether the proposed prospecting activities will investigate the full extent of the land to be covered by the permit.
 
 <a id="DLM1363108"></a>
 
@@ -1620,6 +2117,36 @@ The particulars of the person who is responsible for the application.
 
 A statement of the duration of the extension sought.
 
+<a id="DLM5242207"></a>
+
+#### 3A
+
+The permit holder's estimates of total in-ground resources.
+
+<a id="DLM5242208"></a>
+
+#### 3B
+
+A statement of the geology of and occurrences of minerals within the land to which the application for extension of duration relates.
+
+<a id="DLM5242209"></a>
+
+#### 3C
+
+The applicant's mining feasibility studies, which include mine design, scheduling and production, resource recovery, and economic viability.
+
+<a id="DLM5242210"></a>
+
+#### 3D
+
+A report on the project economics of the operation. In particular, the financial viability, technical constraints, and proposed level of expenditure in relation to the scale and extent, of the proposed operations and any supporting financial model if so requested by the chief executive.
+
+<a id="DLM5242211"></a>
+
+#### 3E
+
+A statement as to whether the proposed mining operations are in accordance with good industry practice.
+
 <a id="DLM1317169"></a>
 
 #### 4
@@ -1627,15 +2154,25 @@ A statement of the duration of the extension sought.
 A statement of the reasons why, in the permit holder's opinion, the Minister should extend the duration of the permit, including—
 
 - (a) an explanation as to why the discovery to which the permit relates cannot be economically depleted before the current permit expires; and
-- (b) estimates of the mineral resources remaining in the land for which the extension is sought, which may include—
-  - (i) inferred, indicated, and measured mineral resources; and
-  - (ii) probable and proved reserves; and
+- (b) estimates of the mineable mineral resource,—
+  - (i) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits; and
+  - (ii) which, in relation to a Tier 1 mining permit application, must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
 - (c) the work programme to be carried out during the proposed extension period, including details of any modifications to the existing work programme; and
 - (d) details of any proposed modifications to the mining schedule, production schedule, or proposed expenditure required to deplete the resource.
 
+<a id="DLM5242212"></a>
+
+#### 5
+
+The following information to accompany the estimates prepared under item 4(b)(ii):
+
+- (a) a spatial definition of the areas to which the figures in the estimates apply; and
+- (b) a statement of the criteria used to determine the estimates; and
+- (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
+
 <a id="DLM1363109"></a>
 
-## Part 7 Information to accompany application under regulation 26 to extend duration of exploration permit for area of unbroken land (unless for purpose of discovery appraisal)
+## Part 7 Information to accompany application under regulation 26 to extend duration of exploration permit (unless for purpose of discovery appraisal)
 
 <a id="DLM1317170"></a>
 
@@ -1667,6 +2204,30 @@ The area of land to which the proposed extension of duration would apply (in hec
 
 A map of the existing permit area showing the boundary of the area of land within it to which the proposed extension of duration relates.
 
+<a id="DLM5242213"></a>
+
+#### 5A
+
+A statement of the geology of the land to which the permit application relates, including whether the land contains defined exploration targets or is contiguous with defined exploration targets.
+
+<a id="DLM5242214"></a>
+
+#### 5B
+
+A summary of past prospecting, exploration, or mining activities that may be relevant to the land covered by the permit application.
+
+<a id="DLM5242215"></a>
+
+#### 5C
+
+A statement of the technical approach to be taken when exploring the land to which the permit application relates.
+
+<a id="DLM5242216"></a>
+
+#### 5D
+
+A statement as to whether the proposed exploration is in accordance with good industry practice.
+
 <a id="DLM1317175"></a>
 
 #### 6
@@ -1678,6 +2239,12 @@ A statement of the proposed minimum work programme to be carried out during the 
 - (c) the proposed expenditure for each proposed stage; and
 - (d) the results of exploration activities undertaken by the permit holder in the permit area to date; and
 - (e) an explanation of the geology and potential mineralisation of the permit area.
+
+<a id="DLM5242217"></a>
+
+#### 7
+
+A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in sections 9.3 and 12.6 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
 
 <a id="DLM1363110"></a>
 
@@ -1713,6 +2280,12 @@ The area of land to which the proposed extension of duration would apply (in hec
 
 A map of the existing permit area showing the boundary of the area of land within it to which the proposed extension of duration relates.
 
+<a id="DLM5242218"></a>
+
+#### 5A
+
+The permit holder's estimates of total in-ground resources.
+
 <a id="DLM1317181"></a>
 
 #### 6
@@ -1720,8 +2293,18 @@ A map of the existing permit area showing the boundary of the area of land withi
 A discussion and preliminary evaluation of the discovery or discoveries that the permit holder has made, including—
 
 - (a) a detailed report and plans indicating the location, extent, and geology of the discovery; and
-- (b) the preliminary resource and reserve estimates; and
+- (b) the resource and reserve estimates which, for an application for a Tier 1 mining permit, must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
 - (c) the appraisal work that, in the permit holder's opinion, is necessary to advance the discovery to an exploitable mineral deposit or economically mineable resource.
+
+<a id="DLM5242219"></a>
+
+#### 6A
+
+The following information to accompany the estimates prepared under item 6(b) in relation to a Tier 1 mining permit:
+
+- (a) a spatial definition of the areas to which the figures in the estimates apply; and
+- (b) a statement of the criteria used to determine the estimates; and
+- (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
 
 <a id="DLM1317182"></a>
 
@@ -1742,11 +2325,67 @@ A discussion of the objectives of the proposed appraisal work programme that con
 - (b) the proposed appraisal work programme is sufficient to carry out the proposed appraisal work; and
 - (c) the duration of the current permit is insufficient to carry out the appraisal work for the discovery.
 
+<a id="DLM5242220"></a>
+
+#### 9
+
+A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in sections 9.3 and 12.6 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 heading: amended, on 24 May 2013, by [regulation 45(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 1 item 3: amended, on 24 May 2013, by [regulation 45(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 1 item 4(c): amended, on 24 May 2013, by [regulation 45(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 1 item 4(d): inserted, on 24 May 2013, by [regulation 45(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(c): amended, on 24 May 2013, by [regulation 45(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(d): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(e): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(f): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 3 heading: amended, on 24 May 2013, by [regulation 45(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 3 item 3: amended, on 24 May 2013, by [regulation 45(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 3 item 3A: inserted, on 24 May 2013, by [regulation 45(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 3 item 4(a)(ii): replaced, on 24 May 2013, by [regulation 45(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 3 item 4A: inserted, on 24 May 2013, by [regulation 45(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 4A: inserted, on 24 May 2013, by [regulation 45(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(b): replaced, on 24 May 2013, by [regulation 45(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(d): amended, on 24 May 2013, by [regulation 45(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(e): amended, on 24 May 2013, by [regulation 45(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(f): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(g): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(h): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 6: inserted, on 24 May 2013, by [regulation 45(17)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 5: amended, on 24 May 2013, by [regulation 45(18)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 5A: inserted, on 24 May 2013, by [regulation 45(19)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 5B: inserted, on 24 May 2013, by [regulation 45(19)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 6(ab): inserted, on 24 May 2013, by [regulation 45(20)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 6(c): amended, on 24 May 2013, by [regulation 45(21)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 6(d): inserted, on 24 May 2013, by [regulation 45(22)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 7: inserted, on 24 May 2013, by [regulation 45(23)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 3A: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 3B: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 3C: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 3D: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 3E: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 4(b): replaced, on 24 May 2013, by [regulation 45(25)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 6 item 5: inserted, on 24 May 2013, by [regulation 45(26)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 7 heading: amended, on 24 May 2013, by [regulation 45(27)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 7 item 5A: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 7 item 5B: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 7 item 5C: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 7 item 5D: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 7 item 7: inserted, on 24 May 2013, by [regulation 45(29)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 8 item 5A: inserted, on 24 May 2013, by [regulation 45(30)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 8 item 6(b): replaced, on 24 May 2013, by [regulation 45(31)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 8 item 6A: inserted, on 24 May 2013, by [regulation 45(32)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 8 item 9: inserted, on 24 May 2013, by [regulation 45(33)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120220"></a>
 
 ## Schedule 4 Information to be included in reports on survey undertaken in respect of prospecting, exploration, or mining permit
 
-[rr 33(3), (4)](#DLM1120093), [35(2)(b)](#DLM1120096), [36(3)(b)](#DLM1120097), [37(2)(b)](#DLM1120098), [38(2)(b)](#DLM1120099), [39(3)(b)](#DLM1120100)
+[rr 15A](#DLM5228023), [33(3) and (4)](#DLM1120093), [35(2)(b)](#DLM1120096), [36(3)(b)](#DLM1120097), [37(2)(b)](#DLM1120098), [38(2)(b)](#DLM1120099), [39(2)(b)](#DLM1120100), [44(1)](#DLM1120109), [46(2)(b)](#DLM1120112), [47(4)(b)](#DLM1120113), [48(2)(b) and (4)(b)](#DLM1120115), [49(4)(b)](#DLM1120116)
 
 <a id="DLM1363111"></a>
 
@@ -2139,17 +2778,48 @@ The reference number of the permit.
 
 #### 3
 
+The permit holder's estimates of total in-ground resources.
+
+<a id="DLM5242233"></a>
+
+#### 4
+
 A summary of all prospecting and exploration activities, including—
 
-- (a) whether any geological mapping has been undertaken:
-- (b) the number of geochemical samples obtained:
-- (c) the type and amount of geophysical work:
-- (d) the number of metres (open hole and coring) drilled:
-- (e) the number of pits and costeans excavated and the length of costeans excavated:
-- (f) the number and volume of bulk samples taken:
-- (g) the number and type of assays taken:
-- (h) whether any metallurgical test work was undertaken:
-- (i) whether any mine feasibility studies were carried out.
+- (a) the number of holes and the total number of metres drilled:
+- (b) whether any mine feasibility studies were carried out:
+- (c) the number of any geochemical samples and any bulk samples.
+
+<a id="DLM5242234"></a>
+
+#### 5
+
+For the holder of a Tier 1 permit, an up-to-date estimate of the resource,—
+
+- (a) which must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
+- (b) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits.
+
+<a id="DLM5242235"></a>
+
+#### 6
+
+The following information to accompany the estimate prepared under item 5:
+
+- (a) a spatial definition of the areas to which the figures in the estimate apply; and
+- (b) a statement of the criteria used to determine the estimate; and
+- (c) a statement of whether the estimate is made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
+
+<a id="DLM5242236"></a>
+
+#### 7
+
+For the holder of a Tier 1 permit, a list of all reports created in relation to the permit for the year to which the overall report relates.
+
+<a id="DLM5242237"></a>
+
+#### 8
+
+For the holder of a Tier 1 permit, the iwi engagement report required under [section 33C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228915) of the Act.
 
 <a id="DLM1363117"></a>
 
@@ -2173,19 +2843,12 @@ The reference number of the permit.
 
 Expenditure, expressed in New Zealand dollars, for each of the following categories:
 
-- (a) mapping:
-- (b) geochemical:
-- (c) geophysical:
-- (d) drilling:
-- (e) appraisal:
-- (f) data compilation:
-- (g) consents:
-- (h) administration:
-- (i) other expenditure.
+- (a) prospecting and exploration (including mapping, geochemical, geophysical, drilling, appraisal, and data compilation):
+- (b) other expenditure (including consents and administration).
 
 <a id="DLM1363118"></a>
 
-## Part 8 Information required under regulation 38 to be included in annual summary report on mining activities
+## Part 8 Information required under regulation 38 to be included in annual summary report on mining activities under Tier 1 mining permits
 
 <a id="DLM1120284"></a>
 
@@ -2203,31 +2866,31 @@ The reference number of the permit.
 
 #### 3
 
-A summary of mine production for the past year.
+A summary of mine production for the calendar year to which the report relates.
 
 <a id="DLM1120287"></a>
 
 #### 4
 
-An estimate of planned mine production for the current year or, if no production is planned, a statement, with reasons, to that effect.
+An estimate of planned mine production for the following calendar year or, if no production is planned, a statement, with reasons, to that effect.
 
 <a id="DLM1120288"></a>
 
 #### 5
 
-A summary of the mining and processing methods proposed to be employed at the operation in the current year.
+A summary of the mining and processing methods proposed to be employed at the operation in the following calendar year.
 
 <a id="DLM1120289"></a>
 
 #### 6
 
-The proposed location, extent, direction of mining, and period of mine operation in the current year, including appropriate maps and plans necessary to enable a sound understanding of the proposed operations.
+*\[Revoked\]*
 
 <a id="DLM1120290"></a>
 
 #### 7
 
-In the case of open cut and underground operations, a copy of the most recently completed survey pick-up of all mine workings and development.
+A plan in digital format of all mine workings and planned development, and the timing of the development.
 
 <a id="DLM1120291"></a>
 
@@ -2239,20 +2902,48 @@ A summary of the status of consents or applications for consents, including acce
 
 #### 9
 
-An up-to-date estimate of the remaining mineable resource which may include—
-
-- (a) inferred, indicated, and measured mineral resources; and
-- (b) probable and proved reserves.
+The permit holder's estimates of total in-ground resources.
 
 <a id="DLM1120293"></a>
 
 #### 10
 
-A summary of any exploration and prospecting activity undertaken in the past year.
+An up-to-date estimate of the resource,—
+
+- (a) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits; and
+- (b) which, in relation to a Tier 1 mining permit (other than those relating to underground coal or gold that do not meet the royalty or production thresholds specified in the third or fourth column of [Schedule 5](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5239546) of the Act), must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code.
+
+<a id="DLM5242238"></a>
+
+#### 11
+
+The following information to accompany the estimates prepared under item 9:
+
+- (a) a statement of whether the resource and reserves estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis; and
+- (b) a spatial definition of the areas to which the figures in the estimates apply; and
+- (c) a statement of the criteria used for defining the estimates.
+
+<a id="DLM5242239"></a>
+
+#### 12
+
+A list of all reports created by the permit holder or for the permit in the calendar year to which the overall report relates.
+
+<a id="DLM5242240"></a>
+
+#### 13
+
+The report required under [regulation 35(1)](#DLM1120096), but only if the permit holder has carried out any prospecting or exploration activities referred to in that regulation.
+
+<a id="DLM5242241"></a>
+
+#### 14
+
+The iwi engagement report required under [section 33C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228915) of the Act.
 
 <a id="DLM1363119"></a>
 
-## Part 9 Information required under regulation 39 to be included in report on small-scale mining activities
+## Part 9 Information required under regulation 39 to be included in report on mining activities under Tier 2 permits
 
 <a id="DLM1120295"></a>
 
@@ -2270,25 +2961,59 @@ The reference number of the permit.
 
 #### 3
 
-A summary of mine production for the past year.
+A summary of mine production for the calendar year to which the report relates.
 
 <a id="DLM1120298"></a>
 
 #### 4
 
-An estimate of planned mine production for the current year or, if no production is planned, a statement, with reasons, to that effect.
+An estimate of planned mine production for the following calendar year or, if no production is planned, the reasons why no production is planned.
 
 <a id="DLM1120299"></a>
 
 #### 5
 
-A summary of the mining and processing methods proposed to be employed at the operation in the current year.
+For holders of Tier 2 permits for coal, an up-to-date estimate of the resource, including—
+
+- (a) total in-ground resources; and
+- (b) inferred, indicated, and measured resources; and
+- (c) proved and probable reserves.
 
 <a id="DLM1120300"></a>
 
 #### 6
 
-The proposed location, extent, direction of mining, and period of mine operation in the current year, including appropriate maps and plans necessary to enable a sound understanding of the proposed operations.
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 24 May 2013, by [regulation 46(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 6 item 3: replaced, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 6 item 4: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 6 item 5: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 6 item 6: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 6 item 7: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 6 item 8: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 7 item 3: replaced, on 24 May 2013, by [regulation 46(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 heading: amended, on 24 May 2013, by [regulation 46(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 3: amended, on 24 May 2013, by [regulation 46(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 4: amended, on 24 May 2013, by [regulation 46(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 5: amended, on 24 May 2013, by [regulation 46(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 6: revoked, on 24 May 2013, by [regulation 46(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 7: replaced, on 24 May 2013, by [regulation 46(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 9: replaced, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 10: replaced, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 11: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 12: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 13: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 8 item 14: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 9 heading: amended, on 24 May 2013, by [regulation 46(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 9 item 3: amended, on 24 May 2013, by [regulation 46(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 9 item 4: replaced, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 9 item 5: replaced, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 4 Part 9 item 6: revoked, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120301"></a>
 
@@ -2370,83 +3095,9 @@ If more than 1 box is required, the boxes must be numbered consecutively.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 heading: amended, on 11 June 2009, by [regulation 11](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029835) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Schedule 6: revoked, on 24 May 2013, by [regulation 47](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212735) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
-
-<a id="DLM1363122"></a>
-
-## Part 1 Information required to be included in interim royalty statement under regulation45(3)(a)
-
-<a id="DLM1120314"></a>
-
-#### 1
-
-For a permit subject to a specific rate royalty,—
-
-- (a) a statement specifying the calculation of the amount of sales for each product for the period to which the payment relates that includes, for each product,—
-  - (i) the quantity produced; and
-  - (ii) the quantity of opening stock; and
-  - (iii) the quantity sold; and
-  - (iv) the quantity used in the production process; and
-  - (v) the quantity gifted, exchanged, or removed from the permit area without sale; and
-  - (vi) the quantity of closing stock; and
-  - (vii) the total revenue from sales; and
-- (b) a statement of the royalty payable for the period concerned (including any inflation adjustment made by reference to the Producers Price Index).
-
-<a id="DLM1120315"></a>
-
-#### 2
-
-For a permit subject to an *ad valorem* royalty,—
-
-- (a) a statement specifying the calculation of net sales revenues for each product for the period to which the payment relates that includes, for each product,—
-  - (i) the quantity produced; and
-  - (ii) the quantity of opening stock; and
-  - (iii) the quantity and value sold; and
-  - (iv) the quantity and value used in the production process; and
-  - (v) the quantity and value gifted, exchanged, or removed from the permit area without sale; and
-  - (vi) the quantity of closing stock; and
-  - (vii) any netbacks; and
-  - (viii) any net forwards; and
-- (b) a statement of the royalty payable for the period concerned.
-
-<a id="DLM1363123"></a>
-
-## Part 2 Information required to be included in royalty return under regulation 46(2)(a) or 47(4)(a)
-
-<a id="DLM1120317"></a>
-
-#### 1
-
-For a permit subject to a specific rate royalty,—
-
-- (a) a statement specifying the calculation of the amount of sales for each product for the calendar year to which the return relates that includes, for each product,—
-  - (i) the quantity produced; and
-  - (ii) the quantity of opening stock; and
-  - (iii) the quantity sold; and
-  - (iv) the quantity used in the production process; and
-  - (v) the quantity gifted, exchanged, or removed from the permit area without sale; and
-  - (vi) the quantity of closing stock; and
-  - (vii) the total revenue from sales; and
-- (b) a statement of the royalty payable for the period concerned (including any inflation adjustment made by reference to the Producers Price Index).
-
-<a id="DLM1120318"></a>
-
-#### 2
-
-For a permit subject to an *ad valorem* royalty,—
-
-- (a) a statement specifying the calculation of net sales revenues for each product for the period to which the payment relates that includes, for each product,—
-  - (i) the quantity produced; and
-  - (ii) the quantity of opening stock; and
-  - (iii) the quantity and value sold; and
-  - (iv) the quantity and value used in the production process; and
-  - (v) the quantity and value gifted, exchanged, or removed from the permit area without sale; and
-  - (vi) the quantity of closing stock; and
-  - (vii) any netbacks; and
-  - (viii) any net forwards; and
-- (b) a statement of the royalty payable for the period concerned.
 
 <a id="DLM1120319"></a>
 
@@ -2454,85 +3105,11 @@ For a permit subject to an *ad valorem* royalty,—
 
 [rr 49(2)](#DLM1120116), [50(4)(a), (c)](#DLM1120117)
 
-<a id="DLM1363124"></a>
+<details><summary>Amendment history</summary>
 
-## Part 1 Information required to be included in royalty return under regulation 49(2) or 50(4)(a)
+- Schedule 7: revoked, on 24 May 2013, by [regulation 47](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212735) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
-<a id="DLM1120321"></a>
-
-#### 1
-
-A statement specifying the calculation of net sales revenues for the period to which the return relates that includes, for each product stream,—
-
-- (a) the quantity produced; and
-- (b) the quantity of opening stock; and
-- (c) the quantity and value sold; and
-- (d) the quantity and value used in the production process; and
-- (e) the quantity and value gifted, exchanged, bartered, or removed from the permit area without sale; and
-- (f) the production adjustment (coal only, including coal wasted or dumped on the mine site which has no value); and
-- (g) the arm's length value of the product not sold but on which a royalty is payable; and
-- (h) the quantity of closing stock; and
-- (i) any allowable netbacks or net forwards.
-
-<a id="DLM1120322"></a>
-
-#### 2
-
-A calculation of the *ad valorem* royalty for the period to which the return relates.
-
-<a id="DLM1120323"></a>
-
-#### 3
-
-A calculation of any allowable accounting profits royalty deductions and the provisional accounting profits royalty for the period to which the return relates that includes the following information:
-
-- (a) pre-production costs (including details of prospecting and exploration, land access, development, permit maintenance, evaluation, and construction costs); and
-- (b) production costs; and
-- (c) depreciation; and
-- (d) administrative costs (including insurance, communication, travel, audit or accountancy, legal, contract negotiation, and office expenses); and
-- (e) restoration costs; and
-- (f) operating losses carried forward from the previous reporting period; and
-- (g) capital proceeds (including proceeds from hire, rent, or lease of land or fixed assets, and gains or losses on disposal of land or fixed assets).
-
-<a id="DLM1120324"></a>
-
-#### 4
-
-A statement of the royalty payable for the period to which the return relates (with details of any payment attached).
-
-<a id="DLM1363125"></a>
-
-## Part 2 Information required to included in final royalty return under regulation 50(4)(c)
-
-<a id="DLM1120326"></a>
-
-#### 1
-
-Details of any allowable accounting profits royalty deductions (other than restoration costs or restoration costs carried back) that the permit holder is claiming for the return, including—
-
-- (a) pre-production costs; and
-- (b) production costs; and
-- (c) depreciation; and
-- (d) administrative costs; and
-- (e) loss carried forward (from the period immediately preceding the reporting period).
-
-<a id="DLM1120327"></a>
-
-#### 2
-
-Details of the restoration costs to be carried back and any recapture of capital expenditure deductions.
-
-<a id="DLM1120328"></a>
-
-#### 3
-
-The calculation of the *ad valorem* and final accounting profits royalty in respect of any period for which provisional accounting profits were paid during the life of the permit.
-
-<a id="DLM1120329"></a>
-
-#### 4
-
-A statement of any refund of overpayment of provisional accounting profits royalty claimed.
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -2544,9 +3121,9 @@ Date of notification in *Gazette*: 20 December 2007.
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Minerals and Coal) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 11 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2556,7 +3133,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2584,5 +3161,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212459) (SR 2013/205
 
 [Crown Minerals (Minerals and Coal) Amendment Regulations 2009](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029814) (SR 2009/127)
