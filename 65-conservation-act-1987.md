@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2012-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2012
+**Version as at:** 24 May 2013
 
 **Assent:** 31 March 1987
 
@@ -276,6 +276,10 @@ but does not include any person who has seized or taken custody of the dog under
 - (a) its restoration to some former state; and
 - (b) its augmentation, enhancement, or expansion
 
+**Ramsar Administrative Authority** means the administering agency that is the Ramsar Administrative Authority for New Zealand, as from time to time advised by the Government of New Zealand to the Ramsar Secretariat
+
+**Ramsar Secretariat** means the body responsible for co-ordination of the Convention on Wetlands of International Importance especially as Waterfowl Habitat, done at Ramsar on 2 February 1971
+
 **review**, in relation to any conservation management strategy or management plan, means to consider all objectives and policies of those provisions under review and to approve a new strategy or plan, having regard to increased knowledge or changed circumstances; and, for the purposes of this definition, an **objective** is a statement of intent from which a policy is derived
 
 **sale** includes every method of disposition for valuable consideration, including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and also includes disposal by way of gambling; and **sell** and **sold** have corresponding meanings
@@ -325,7 +329,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 **working day** means a day that is not a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, or a day during a period commencing on any Christmas Day and ending with the 15th day of the following January.
 
-(2) In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under [section 18(1)](#DLM104682).
+(2) In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under [section 18AA(1)](#DLM5223604) or [18(1)](#DLM104682).
 
 (3) For the purposes of this Act, the Governor-General may from time to time, by Order in Council, declare any species to be included in or excluded from the definitions of the terms aquatic life, freshwater fish, or sports fish in subsection (1); and any such declaration may be expressed to apply to any species in any specified areas or waters, or generally throughout New Zealand.
 
@@ -391,6 +395,8 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **private land** paragraph (a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) **protected wildlife**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **protected wildlife vulnerable to dogs**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) **Ramsar Administrative Authority**: inserted, on 24 May 2013, by [section 4(1)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
+- Section 2(1) **Ramsar Secretariat**: inserted, on 24 May 2013, by [section 4(1)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(1) **review**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **sale**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **sale**: amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
@@ -404,6 +410,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **walkway**: repealed, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) **warranted officer**: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **wildlife**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(2): amended, on 24 May 2013, by [section 4(2)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by [section 3(2)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -1082,14 +1089,23 @@ The Boards shall be serviced by the Department in such manner as the Minister ma
 
 (1A) The Minister may from time to time, by notice in the *Gazette*, declare any conservation area to be a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) and to have a classification under that Act, or to be included in any existing reserve under that Act, and may in like manner amend or revoke any such notice; and every such declaration shall have effect as a reservation under that Act for the purposes specified in the notice.
 
+(1B) Subsection (1A) is subject to subsection (4).
+
 (2) Upon becoming a reserve, sanctuary, refuge, or national park, a conservation area shall cease to be a conservation area, notwithstanding that there has been no compliance with [section 16](#DLM104278) or [section 26](#DLM104957).
 
 (3) Upon the revocation of any notice given under subsection (1A), the land to which that notice related shall become a conservation area and have the same status as it had immediately before the commencement of that notice.
 
+(4) The Minister must not act under subsection (1A) to declare a conservation area—
+
+- (a) to be a nature reserve or a scientific reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); or
+- (b) to be included in an existing nature reserve or scientific reserve under that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 8(1A): inserted, on 10 April 1990, by [section 6(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208319) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(1B): inserted, on 24 May 2013, by [section 5(1)](../2013/15-conservation-amendment-act-2013.md#DLM5137316) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 8(3): added, on 10 April 1990, by [section 6(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208319) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(4): inserted, on 24 May 2013, by [section 5(2)](../2013/15-conservation-amendment-act-2013.md#DLM5137316) of the Conservation Amendment Act 2013 (2013 No 15).
 
 </details>
 
@@ -2390,11 +2406,57 @@ Without limiting any other provision in this Part, upon application by an applic
 
 ## Part 4 Specially protected areas
 
+<a id="DLM5223604"></a>
+
+#### 18AA Governor-General may confer additional protection or preservation requirements
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare any conservation area—
+
+- (a) to be held for the purpose of a wilderness area, a sanctuary area, or both; and
+- (b) to have the official geographic name stated in the order.
+
+(2) Before making a recommendation under subsection (1), the Minister must—
+
+- (a) refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa for review under [subpart 3](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065506) of Part 2 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008; and
+- (b) give public notice of the intention to recommend the making of the order that includes the proposed name for the area.
+
+(3) [Section 49](#DLM106907) applies, with the necessary modifications, to a notice given under subsection (2)(b).
+
+(4) A conservation area declared to be held for the purpose of a wilderness area, a sanctuary area, or both, under this section must be managed in a manner that is consistent with that purpose or those purposes (as the case may be).
+
+(5) The Governor-General may, by Order in Council made on the recommendation of the Minister, vary or revoke the purpose, or all or any of the purposes, for which any conservation area held under subsection (1) is held, and the land is to be held accordingly as provided in the order.
+
+(6) Before making a recommendation under subsection (5), the Minister must give public notice of the intention to recommend the making of the order, and [section 49](#DLM106907) applies with the necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AA: inserted, on 24 May 2013, by [section 6](../2013/15-conservation-amendment-act-2013.md#DLM5137317) of the Conservation Amendment Act 2013 (2013 No 15).
+
+</details>
+
+<a id="DLM5223605"></a>
+
+#### 18AB Governor-General may declare that wetland be notified to Ramsar Secretariat
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) specify a wetland and the details of the area of the wetland; and
+- (b) declare that the Minister for the time being responsible for the Ramsar Administrative Authority must notify the Ramsar Secretariat of the wetland and the details of the area of the wetland; and
+- (c) declare that the wetland is to have the official geographic name stated in the order.
+
+(2) Before making a recommendation under subsection (1), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa for review under [subpart 3](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065506) of Part 2 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AB: inserted, on 24 May 2013, by [section 6](../2013/15-conservation-amendment-act-2013.md#DLM5137317) of the Conservation Amendment Act 2013 (2013 No 15).
+
+</details>
+
 <a id="DLM104682"></a>
 
 #### 18 Minister may confer additional specific protection or preservation requirements
 
-(1) Subject to subsections (2) to (4), the Minister may, by notice in the *Gazette* describing the land concerned, declare any land or interest in land, held under this Act for conservation purposes to be held for the purpose of a conservation park, an ecological area, a sanctuary area, a wilderness area, for any other specified purpose or purposes, or for 2 or more of those purposes; and, subject to this Act, it shall thereafter so be held.
+(1) Subject to subsections (2) to (4), the Minister may, by notice in the *Gazette* describing the land concerned, declare any land or interest in land, held under this Act for conservation purposes to be held for the purpose of a conservation park, an ecological area, for any other specified purpose or purposes, or for 2 or more of those purposes; and, subject to this Act, it shall thereafter so be held.
 
 (2) The Minister shall give public notice of intention to give a notice under subsection (1); and [section 49](#DLM106907) shall apply accordingly.
 
@@ -2416,6 +2478,7 @@ Without limiting any other provision in this Part, upon application by an applic
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): amended, on 24 May 2013, by [section 7](../2013/15-conservation-amendment-act-2013.md#DLM5137320) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 18(3): substituted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 18(3A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 18(3B): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
@@ -7059,7 +7122,7 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 
 ### 1 General
 
-This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Conservation Act 1987. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7099,6 +7162,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Conservation Amendment Act 2013](../2013/15-conservation-amendment-act-2013.md#DLM5137305) (2013 No 15)
 
 [Conservation Amendment Act 2012](../2012/61-conservation-amendment-act-2012.md#DLM4444000) (2012 No 61)
 
