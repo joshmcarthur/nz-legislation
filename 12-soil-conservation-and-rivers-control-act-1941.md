@@ -9,9 +9,9 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 24 May 2013
 
 **Assent:** 29 September 1941
 
@@ -394,7 +394,7 @@ provided that in determining the amount of compensation to be awarded in respect
 
 (1) Except as hereinafter provided in this section, every soil conservation reserve under this Act shall be inalienable.
 
-(2) The Board may consent in writing to access onto or over land comprised in a soil conservation reserve for the purpose of exercising a mining permit issued under [Part 1](../1991/70-crown-minerals-act-1991.md#DLM242541) of the Crown Minerals Act 1991.
+(2) The Board may consent in writing to access onto or over land comprised in a soil conservation reserve for the purpose of exercising a mining permit issued under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 (3) The Board may from time to time upon or subject to such terms and conditions as it thinks fit grant licences to occupy any soil conservation reserve or any part thereof for pastoral purposes or for the purpose of cutting, felling, and removing timber or flax.
 
@@ -407,6 +407,7 @@ provided that in determining the amount of compensation to be awarded in respect
 <details><summary>Amendment history</summary>
 
 - Section 20(2): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 20(2): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 20(3): amended, on 1 April 1988, by [section 10(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 20(3): amended, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
 - Section 20(4): amended, on 1 April 1988, by [section 10(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131634) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
@@ -3238,7 +3239,7 @@ provided that this Act and the regulations and bylaws thereunder shall apply to 
 
 ### 1 General
 
-This is a reprint of the Soil Conservation and Rivers Control Act 1941. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Soil Conservation and Rivers Control Act 1941. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3250,7 +3251,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3278,6 +3279,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 19](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404064)
 
