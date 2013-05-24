@@ -9,9 +9,9 @@ assent: "2013-04-19"
 
 # Crown Minerals Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/14/en/2013-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/14-crown-minerals-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/14/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2013
+**Version as at:** 24 May 2013
 
 **Assent:** 19 April 2013
 
@@ -39,6 +39,12 @@ This Act comes into force on the earlier of the following:
 
 - (a) the date appointed by the Governor-General by Order in Council:
 - (b) the date that is 2 years after the date on which the Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(a): this Act brought into force, on 24 May 2013, by the [Crown Minerals Amendment Act 2013 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/121-crown-minerals-amendment-act-2013-commencement-order-2013.md#DLM5153604) (SR 2013/121).
+
+</details>
 
 <a id="DLM5137902"></a>
 
@@ -3114,7 +3120,7 @@ In [section 326D(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292858), dele
 
 ### 1 General
 
-This is a reprint of the Crown Minerals Amendment Act 2013. The reprint incorporates all the amendments to the Act as at 21 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals Amendment Act 2013. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3154,5 +3160,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals Amendment Act 2013 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/121-crown-minerals-amendment-act-2013-commencement-order-2013.md#DLM5153604) (SR 2013/121)
 
 [Crown Minerals Amendment Act 2013 Amendment Act 2013](23-crown-minerals-amendment-act-2013-amendment-act-2013.md#DLM5200101) (2013 No 23)
