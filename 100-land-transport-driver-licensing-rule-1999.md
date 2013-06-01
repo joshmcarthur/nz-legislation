@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2012
+**Version as at:** 1 June 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -54,7 +54,43 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
-**all-terrain vehicle** means a special-purpose vehicle (with or without motorcycle controls and equipment) that—
+**agricultural motor vehicle**—
+
+- (a) means a vehicle that is designed, constructed, or adapted for agricultural purposes; and
+- (b) includes—
+  - (i) an agricultural tractor; and
+  - (ii) an agricultural trailer; but
+- (c) does not include any vehicle that is—
+  - (i) of a class specified in Table A of Part 2 of the Land Transport Rule: Vehicle Standards Compliance 2002; and
+  - (ii) designed or constructed for general road use
+
+**agricultural purpose**—
+
+- (a) includes—
+  - (i) land cultivation:
+  - (ii) growing and harvesting crops (including horticulture and viticulture):
+  - (iii) rearing livestock:
+  - (iv) any land management operation undertaken in connection with—
+    - (A) the operation or management of a farm; or
+    - (B) a purpose described in subparagraphs (i) to (iii); but
+- (b) does not include forestry, or any land management operation not referred to in paragraph (a)(iv)
+
+**agricultural tractor** means a vehicle that is designed and constructed principally for the purposes of—
+
+- (a) towing an agricultural trailer; or
+- (b) drawing, or powering, an implement ordinarily used for an agricultural purpose
+
+**agricultural trailer**—
+
+- (a) means a trailer that is used principally for agricultural purposes; and
+- (b) includes a wheeled agricultural implement, the wheels of which are in contact with the road when the implement is being towed; but
+- (c) does not include—
+  - (i) a trailer that is—
+    - (A) designed principally for the carriage of goods; and
+    - (B) operated at a speed exceeding 40 kph; or
+  - (ii) a logging trailer
+
+**all-terrain vehicle** means a vehicle (with or without motorcycle controls and equipment) that—
 
 - (a) is principally designed for off-road use; and
 - (b) has 3 or more wheels; and
@@ -271,6 +307,11 @@ but does not include any service specified as an exempt service in the Act or in
 
 - Clause 2(1) **accurate English translation**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 2(1) **agricultural motor vehicle**: inserted, on 1 June 2013, by [clause 6(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Clause 2(1) **agricultural purpose**: inserted, on 1 June 2013, by [clause 6(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Clause 2(1) **agricultural tractor**: inserted, on 1 June 2013, by [clause 6(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Clause 2(1) **agricultural trailer**: inserted, on 1 June 2013, by [clause 6(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Clause 2(1) **all-terrain vehicle**: amended, on 1 June 2013, by [clause 6(2)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
 - Clause 2(1) **ambulance**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **approved motorcycle**: inserted, on 1 October 2012, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **Authority**: substituted, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -1229,7 +1270,17 @@ The holder of a driving instructor endorsement must—
 
 #### 28 When special-type vehicle endorsement required
 
-A person who drives a special-type vehicle on a road must hold the appropriate special-type vehicle endorsement as specified in [Schedule 4](#DLM282250).
+A person who drives a special-type vehicle on a road must hold the appropriate special-type vehicle endorsement as specified in [Schedule 4](#DLM282250), unless the person holds a class 2 licence and the vehicle—
+
+- (a) is also an agricultural motor vehicle; and
+- (b) has a gross laden weight of less than 18 000 kg; and
+- (c) is driven at a speed not exceeding 40 kph.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28: replaced, on 1 June 2013, by [clause 7](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102242) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+
+</details>
 
 <a id="DLM281390"></a>
 
@@ -2870,6 +2921,40 @@ If a driver licence expires during the period while the licence is suspended, or
 
 </details>
 
+<a id="DLM5261021"></a>
+
+#### 88A Recognition of overseas agricultural motor vehicle licence or permit
+
+(1) Subclause (2) applies—
+
+- (a) to a person who is entitled to drive an agricultural motor vehicle or vehicles (but no other vehicles) under a valid and current driver licence or permit issued overseas to the person; and
+- (b) where there is no New Zealand equivalent to that class or type of licence or permit.
+
+(2) A person, on arrival in New Zealand, is deemed to hold a New Zealand class 1 driver licence that entitles the person to drive an agricultural motor vehicle or vehicles equivalent to the vehicle or vehicles referred to in subclause (1)(a) (but no other vehicles) in New Zealand.
+
+(3) However, subclause (2) does not apply unless—
+
+- (a) the overseas driver licence or permit is written in English; or
+- (b) the person who holds the overseas driver licence or permit also carries an accurate English translation of the licence or permit.
+
+(4) A person who is deemed by subclause (2) to hold a New Zealand class 1 driver licence may continue to drive under that deemed driver licence until the first of the following situations occurs:
+
+- (a) the person has remained in New Zealand for a continuous period of 12 months:
+- (b) the document that enabled the person to be deemed to hold a New Zealand class 1 driver licence under subclause (2) expires, is suspended, or is revoked:
+- (c) an order is made disqualifying the person from holding or obtaining a driver licence or permit, either in New Zealand or in the jurisdiction that granted the overseas driver licence or permit:
+- (d) the person obtains or renews a New Zealand driver licence that entitles the person to drive an agricultural motor vehicle or vehicles referred to in subclause (1)(a).
+
+(5) To avoid doubt, nothing in this clause entitles a person—
+
+- (a) to drive a vehicle other than an agricultural motor vehicle; or
+- (b) to apply for, or be issued with, a New Zealand driver licence.
+
+<details><summary>Amendment history</summary>
+
+- Clause 88A: inserted, on 1 June 2013, by [clause 8](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102244) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+
+</details>
+
 ### Overseas driver licence conversion
 
 <details><summary>Amendment history</summary>
@@ -3610,14 +3695,26 @@ Overseas best practice and New Zealand's international obligations have been tak
 | **Licence classes** | **Motor vehicle to which licence relates** |
 | --- | --- |
 | Classes 1L and 1R | - (a) a motor vehicle (including a tractor but excluding a motorcycle) that has a gross laden weight of not more than 4 500 kg, or a combination vehicle that has a gross combined weight of not more than 4 500 kg<br>- (b) a motorised mobile home or self-propelled caravan that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg<br>- (c) a tradeperson's vehicle that has a gross laden weight of not more than 6 000 kg, provided its on-road weight does not exceed 4 500 kg |
-| Class 1 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of not more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of—<br>- (i) not more than 6 000 kg; or<br>- (ii) more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (c) any tractor with a gross laden weight of not more than 6 000 kg<br>- (d) any tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (e) a combination vehicle, consisting of a tractor towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in agricultural or land management operations and is driven at a speed not exceeding 30 kph<br>- (f) a rigid vehicle with a gross laden weight of not more than 6 000 kg<br>- (g) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of this definition) with a gross combined weight of not more than 6 000 kg |
+| Class 1R | an agricultural tractor that has a gross laden weight of not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) that has a gross combined weight of not more than 25 000 kg, if driven (in either case) at a speed not exceeding 40 kph |
+| Class 1 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of not more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of—<br>- (i) not more than 6 000 kg; or<br>- (ii) more than 6 000 kg but not more than 18 000 kg, if driven at a speed not exceeding—<br>- (A) 40 kph, in the case of a special-type vehicle that is an agricultural motor vehicle; or<br>- (B) 30 kph, in the case of any other special-type vehicle<br>- (c) any tractor with a gross laden weight of not more than 6 000 kg<br>- (d) a tractor (other than an agricultural tractor) with a gross laden weight of more than 6 000 kg but not more that 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (e) a combination vehicle, consisting of a tractor (other than an agricultural tractor) towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in non-agricultural land management operations and is driven at a speed not exceeding 30 kph<br>- (ea) an agricultural tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) with a gross combined weight of not more than 25 000 kg, if (in either case) driven at a speed not exceeding 40 kph<br>- (eb) an agricultural tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, or a combination vehicle (consisting of an agricultural tractor and agricultural trailer) with a gross combined weight of not more than 25 000 kg, if (in either case) the driver holds a special-type vehicle endorsement<br>- (f) a rigid vehicle with a gross laden weight of not more than 6 000 kg<br>- (g) a combination vehicle (other than a combination vehicle that comes within paragraph (e), (ea), or (eb) of this definition) with a gross combined weight of not more than 6 000 kg |
 | Classes 2 and 2L | - (a) a rigid vehicle with a gross laden weight of more than 6 000 kg but not more than 18 000 kg<br>- (b) a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence) that has a gross combined weight of more than 6 000 kg but not more than 12 000 kg<br>- (c) a combination vehicle (other than a combination vehicle that comes within paragraphs (d) or (f) of the definition of Class 1 licence or paragraph (b) of this definition) consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer<br>- (d) a rigid vehicle with a gross laden weight of more than 18 000 kg with not more than 2 axles<br>- (e) a tractor with a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph |
-| Class 2 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph<br>- (c) a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 30 kph |
-| Classes 3 and 3L | a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence or paragraph (c) of the definition of Classes 2 and 2L licences) that has a gross combined weight of more than 12 000 kg but not more than 25 000 kg |
+| Class 2 | - (a) a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg<br>- (b) a special-type vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven at a speed exceeding 30 kph<br>- (c) a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 30 kph<br>- (d) a special-type vehicle that is an agricultural motor vehicle that runs on wheels and has a gross laden weight of more than 6 000 kg but not more than 18 000 kg, if driven (whether or not the driver holds a special-type vehicle endorsement) at a speed not exceeding 40 kph |
+| Classes 3 and 3L | a combination vehicle that has a gross combined weight of more than 12 000 kg but not more than 25 000 kg |
 | Classes 4 and 4L | - (a) a rigid vehicle (including a tractor) with a gross laden weight of more than 18 000 kg<br>- (b) a combination vehicle consisting of a rigid vehicle (with a gross laden weight of more than 18 000 kg) towing a light trailer |
 | Class 4 | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed exceeding 30 kph |
 | Classes 5 and 5L | a combination vehicle with a gross combined weight of more than 25 000 kg |
 | Classes 6, 6L, and 6R | a motorcycle, moped, or all-terrain vehicle |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 June 2013, by [clause 9(1)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Schedule 3: amended, on 1 June 2013, by [clause 9(2)(a)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Schedule 3: amended, on 1 June 2013, by [clause 9(2)(b)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Schedule 3: amended, on 1 June 2013, by [clause 9(2)(c)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Schedule 3: amended, on 1 June 2013, by [clause 9(3)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Schedule 3: amended, on 1 June 2013, by [clause 9(4)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102246) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+
+</details>
 
 <a id="DLM282250"></a>
 
@@ -3855,7 +3952,7 @@ Date of notification in *Gazette*: 1 September 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3895,6 +3992,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Driver Licensing) Amendment Rule 2013](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102226) (SR 2013/100)
 
 [Land Transport (Driver Licensing) Amendment Rule 2012](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773428) (SR 2012/302)
 
