@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Code Approval Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2012-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2012
+**Version as at:** 1 June 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -88,16 +88,18 @@ This code comes into force on 1 July 2001.
 
 **control**, in relation to a voting right, means having, directly or indirectly, effective control of the voting right; and **controller** has a corresponding meaning
 
+**custodian** means a person who, in the ordinary course of business, holds securities directly or indirectly on behalf of the beneficial owner of the securities
+
 **despatch notice** means the notice referred to in [rule 45](#DLM10537)
 
 **director**,—
 
 - (a) in relation to a company, means a person occupying the position of a director of the company, by whatever name called; and
-- (b) in relation to a partnership (other than a special partnership), means a partner; and
-- (c) in relation to a special partnership, means a general partner; and
-- (d) in relation to a body corporate, or unincorporate, other than a company, partnership, or special partnership, means a person occupying a position in the body that is comparable with that of a director of a company; and
+- (b) in relation to a partnership (other than a special partnership or limited partnership), means a partner; and
+- (c) in relation to a special partnership or limited partnership, means a general partner; and
+- (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person who occupies a position in the body corporate or unincorporate that is comparable with that of a director of a company; and
 - (e) in relation to any other person, means that person; and
-- (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (d) may be required or is accustomed to act in respect of the exercise of duties or powers as, or comparable to those of, a director
+- (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the exercise of duties or powers as, or comparable to those of, a director
 
 **dominant owner** has the meaning set out in [rule 50](#DLM10549)
 
@@ -106,9 +108,13 @@ This code comes into force on 1 July 2001.
 - (a) omitting to do an act; or
 - (b) making it known that an act will or will not be done
 
+**entitled voter** has the meaning set out in [rule 10(1A)](#DLM10325)
+
 **equity security**—
 
-- (a) means any interest in or right to a share in, or in the share capital of, a company (whether carrying voting rights or not); and
+- (a) means any interest in or right to (whether carrying voting rights or not)—
+  - (i) a share in a company or other body corporate; or
+  - (ii) the share capital of a company or other body corporate; and
 - (b) includes an option or right to acquire any such interest or right unless that option or right is exercisable only with the agreement of the issuer; but
 - (c) does not include redeemable securities that are redeemable only for cash
 
@@ -126,9 +132,12 @@ This code comes into force on 1 July 2001.
 
 **offer period** means the period referred to in [rules 24 to 24B](#DLM10363)
 
-**offeree** means a person to whom an offer is made
+**offeree** means,—
 
-**offeror** means a person who makes an offer
+- (a) before an offer is made, a person who holds securities in a target company that has received a takeover notice relating to those securities; and
+- (b) after an offer is made, a person to whom an offer is made
+
+**offeror** means a person who has made an offer or a person who has sent a takeover notice
 
 **ordinary resolution**, in relation to a code company, means a resolution that is passed at a meeting of the holders of voting securities of the code company by a simple majority of the votes of those holders who voted on the resolution
 
@@ -148,7 +157,11 @@ This code comes into force on 1 July 2001.
 
 **related company** has the same meaning as in [section 2(3)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
-**specified percentage** means the percentage referred to in [rule 9](#DLM10324)
+**specified holder** has the meaning set out in [rule 14A](#DLM5267702)
+
+**specified percentage** means the percentage calculated in accordance with [rule 9(6)](#DLM10324)
+
+**specified person** has the meaning set out in [rule 14A](#DLM5267702)
 
 **subsidiary** has the same meaning as in [sections 5 to 8](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
@@ -163,18 +176,22 @@ This code comes into force on 1 July 2001.
 
 **target company statement** means the statement referred to in [rule 46](#DLM10540)
 
+**target security** has the meaning set out in [rule 14A](#DLM5267702)
+
 **variation notice** means the notice referred to in [rule 28](#DLM10383)
 
 **voluntary sale** has the meaning set out in [rule 50](#DLM10549)
 
-**voting right** means a currently exercisable right to cast a vote at meetings of shareholders of a company, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
+**voting period** has the meaning set out in [rule 10(1A)](#DLM10325)
+
+**voting right** means a currently exercisable right to cast a vote at meetings of shareholders of a company or security holders of another body corporate, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
 
 - (a) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the security that confers the voting right is in arrears or some other default exists:
 - (b) on a proposal that affects rights attached to the security that confers the voting right:
-- (c) on a proposal to put the company into liquidation:
-- (d) on a proposal for the disposal of the whole, or a material part, of the property, business, and undertaking of the company:
-- (e) during the liquidation of the company:
-- (f) in respect of a special, immaterial, or remote matter that is inconsequential to control of the company
+- (c) on a proposal to put the company or body corporate into liquidation or voluntary administration:
+- (d) on a proposal for the disposal of the whole, or a material part, of the property, business, and undertaking of the company or body corporate:
+- (e) during the liquidation or voluntary administration of the company or body corporate:
+- (f) in respect of a special, immaterial, or remote matter that is inconsequential to control of the company or body corporate
 
 **voting security** means an equity security that confers a voting right.
 
@@ -182,17 +199,38 @@ This code comes into force on 1 July 2001.
 
 (3) *\[Revoked\]*
 
+(4) A requirement in this code for an offeror (including, for the purposes of this rule, a dominant owner under [Part 7](#DLM10548) of this code) to send or pay or provide consideration is fulfilled if the offeror—
+
+- (a) vests the consideration in the offeree (for example, by electronically vesting securities or electronically transferring money); and
+- (b) sends or provides written notice to the offeree that this has been done.
+
 <details><summary>Amendment history</summary>
 
 - Schedule rule 3(1) **code company**: replaced, on 31 August 2012, by [section 8(1)](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Schedule rule 3(1) **custodian**: inserted, on 1 June 2013, by [regulation 4(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **director** paragraph (b): amended, on 1 June 2013, by [regulation 4(2)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **director** paragraph (c): amended, on 1 June 2013, by [regulation 4(2)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **director** paragraph (d): replaced, on 1 June 2013, by [regulation 4(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **director** paragraph (f): amended, on 1 June 2013, by [regulation 4(2)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **engaging in conduct**: inserted, on 25 October 2006, by [section 27(2)](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384832) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Schedule rule 3(1) **entitled voter**: inserted, on 1 June 2013, by [regulation 4(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **equity security** paragraph (a): replaced, on 1 June 2013, by [regulation 4(5)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **listed**: inserted, on 1 July 2007, by [regulation 4(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **offer period**: substituted, on 1 July 2007, by [regulation 4(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 3(1) **offeree**: replaced, on 1 June 2013, by [regulation 4(6)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **offeror**: replaced, on 1 June 2013, by [regulation 4(7)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **record date**: substituted, on 1 July 2007, by [regulation 4(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **registered exchange**: inserted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 3(1) **registered exchange's securities market**: amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Schedule rule 3(1) **specified holder**: inserted, on 1 June 2013, by [regulation 4(8)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **specified percentage**: amended, on 1 June 2013, by [regulation 4(9)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **specified person**: inserted, on 1 June 2013, by [regulation 4(8)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **Stock Exchange**: revoked, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule rule 3(1) **target security**: inserted, on 1 June 2013, by [regulation 4(10)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **voting period**: inserted, on 1 June 2013, by [regulation 4(10)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **voting right**: replaced, on 1 June 2013, by [regulation 4(11)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(3): revoked, on 31 August 2012, by [section 8(2)](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816) of the Takeovers Amendment Act 2012 (2012 No 68).
+- Schedule rule 3(4): inserted, on 1 June 2013, by [regulation 4(12)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -232,6 +270,18 @@ This code comes into force on 1 July 2001.
 
 (2) A director of a company or other body corporate is not an associate of that company or body corporate merely because he or she is a director of that company or body corporate.
 
+<a id="DLM5265811"></a>
+
+#### 4A Provisions affecting application of amendments to this code
+
+[Schedule 1AA](#DLM5269944) contains application, savings, and transitional provisions relating to amendments made to this code after 1 June 2013 that affect other provisions of the code (*see* [rule 66](#DLM5269915)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 4A: inserted, on 1 June 2013, by [regulation 5](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148434) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
 <a id="DLM10307"></a>
 
 ##### No contracting out of code
@@ -270,7 +320,7 @@ A person may become the holder or controller of an increased percentage of the v
 - (a) by an acquisition under a full offer (the main provisions are contained in [rule 8](#DLM10321), [Parts 4 to 6](#DLM10353), and [Schedules 1 to 3](#DLM10702)):
 - (b) by an acquisition under a partial offer (the main provisions are contained in [rules 9 to 14](#DLM10324), [Parts 4 to 6](#DLM10353), and [Schedules 1 to 3](#DLM10702)):
 - (c) by an acquisition by a person of voting securities in the code company or in any other body corporate from 1 or more other persons if the acquisition has been approved by an ordinary resolution of the code company in accordance with this code (the main provisions are contained in [rules 15](#DLM10339) and [17 to 19A](#DLM10344)):
-- (d) by an allotment to a person of voting securities in the code company or in any other body corporate if the allotment has been approved by an ordinary resolution of the code company in accordance with this code (the main provisions are contained in [rules 16 to 19A](#DLM10341)):
+- (d) by an allotment to a person of voting securities in the code company or in any other body corporate if the allotment has been approved by an ordinary resolution of the code company in accordance with this code (the main provisions are contained in [rules 16 to 19B](#DLM10341)):
 - (e) if—
   - (i) the person holds or controls more than 50%, but less than 90%, of the voting rights in the code company; and
   - (ii) the resulting percentage of the total voting rights in the code company that is held or controlled by the person does not exceed by more than 5 the lowest percentage of the total voting rights in the code company that was held or controlled by the person in the 12-month period ending on, and inclusive of, the date of the increase:
@@ -282,8 +332,8 @@ A person may become the holder or controller of an increased percentage of the v
 - Schedule rule 7(b): amended, on 1 July 2007, by [regulation 5(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(c): amended, on 1 July 2007, by [regulation 5(3)(a)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(c): amended, on 1 July 2007, by [regulation 5(3)(b)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 7(d): amended, on 1 June 2013, by [regulation 6](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148436) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 7(d): amended, on 1 July 2007, by [regulation 5(4)(a)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 7(d): amended, on 1 July 2007, by [regulation 5(4)(b)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(e)(ii): substituted, on 1 July 2007, by [regulation 5(5)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
@@ -330,6 +380,22 @@ A person may become the holder or controller of an increased percentage of the v
 
 (5) The consideration and terms offered for each class of voting securities of the target company must be fair and reasonable as between the classes of voting securities.
 
+(6) For the purposes of this rule and this code, the **specified percentage** of the voting securities of each class under offer must be calculated as follows:
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| number of voting securities of the particular class sought by offeror | × | 100 | = | the specified percentage |
+| number of voting securities of that class not already held or controlled by offeror |  |  |  |  |
+
+(7) If the offeror already holds or controls voting securities of a class of voting securities included in the offer, and if the number of voting securities in that class not already held or controlled by the offeror is increased or decreased during the period that commences with the sending of the takeover notice and ends with the close of the offer period, the specified percentage is adjusted to the extent required to ensure that the maximum aggregate percentage of voting securities in that class that the offeror could hold or control following completion of the offer is the same as that which it could have held or controlled had the increase or decrease not occurred.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 9(6): inserted, on 1 June 2013, by [regulation 7](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148437) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 9(7): inserted, on 1 June 2013, by [regulation 7](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148437) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
 <a id="DLM10325"></a>
 
 #### 10 When offeror does not hold or control more than 50% of voting rights
@@ -339,18 +405,38 @@ A person may become the holder or controller of an increased percentage of the v
 - (a) a partial offer for a specified percentage of the voting securities of each class not already held or controlled by the offeror that, when taken together with the voting securities already held or controlled by the offeror, confers more than 50% of the voting rights in the target company; or
 - (b) a partial offer for a specified percentage of the voting securities of each class not already held or controlled by the offeror that, when taken together with the voting securities already held or controlled by the offeror, confers 50% or less of the voting rights in the target company if approval is obtained in accordance with the following provisions:
   - (i) the takeover notice and the offer must include a statement that approval is sought under [rule 10](#DLM10325) of the Takeovers Code and that the offer is conditional on approval being obtained:
-  - (ii) the offer must be accompanied by a separate approval document providing for the offeree to approve or object to the offeror making an offer for 50% or less of the voting rights in the target company:
-  - (iii) approval under this rule is obtained if the offerees so approving hold more voting rights in the target company than are held by offerees so objecting:
-  - (iv) for the purposes of subparagraph (iii), voting rights held by the offeror and its associates must be disregarded:
-  - (v) for an approval or objection to be valid for the purposes of this rule, the completed approval document must be received by the target company or its agent before the end of the offer period.
+  - (ii) the offer must be accompanied by a separate voting document that provides for entitled voters to approve or object to the offer conferring on the offeror the percentage of voting rights that the offeror would hold or control in the target company after successful completion of the offer:
+  - (iii) the offer and the voting document must specify the voting period:
+  - (iv) approval under this rule is obtained if the entitled voters who approve hold more voting rights in the target company than are held by entitled voters who object:
+  - (v) only entitled voters may vote:
+  - (vi) for an approval or objection to be valid, the completed voting document must be received by the target company or its agent before the end of the voting period.
 
-(2) A target company, or its agent, that receives an approval or objection before the expiration of the offer period must, if requested by the offeror, send a copy of the approval or objection to the offeror within 2 days of its receipt.
+(1A) For the purposes of this rule and this code,—
+
+**entitled voters** are—
+
+- (a) those persons recorded on the target company's securities register (as at the end of the voting period) as holders of voting securities to which the offer relates; but
+- (b) not the offeror or its associates
+
+**voting period** is a period that commences with the date of the offer and ends with a date that is—
+
+- (a) no later than 7 days before the date first specified in the offer (under [rule 24(2)](#DLM10363)) as the end of the offer period; and
+- (b) at least 14 days after the date on which the offer document is sent in accordance with [rule 43B](#DLM10529).
+
+(2) A target company, or its agent, that receives an approval or objection before the expiration of the voting period must, if requested by the offeror, send a copy of the approval or objection to the offeror within 2 days of its receipt.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 10(1): amended, on 1 July 2007, by [regulation 6(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 10(1)(a): substituted, on 1 July 2007, by [regulation 6(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 10(1)(b): substituted, on 1 July 2007, by [regulation 6(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436620) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 10(1)(b)(ii): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 10(1)(b)(iii): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 10(1)(b)(iv): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 10(1)(b)(v): replaced, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 10(1)(b)(vi): inserted, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 10(1A): inserted, on 1 June 2013, by [regulation 8(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 10(2): amended, on 1 June 2013, by [regulation 8(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -402,6 +488,102 @@ If there is more than 1 class of voting securities included in the partial offer
 
 The number of voting securities that may be disposed of by an offeree under a partial offer in accordance with the terms of the offer and this code must be determined by reference to the number of voting securities of each class under offer held by the offeree at the expiration of the offer period, as recorded in the securities register of the target company.
 
+<a id="DLM5272209"></a>
+
+##### Scaling excess acceptances when target securities held on behalf of another
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2013, by [regulation 9](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148445) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267702"></a>
+
+#### 14A Interpretation of rules 14A to 14E
+
+For the purposes of this rule and [rules 14B to 14E](#DLM5267709),—
+
+**specified holder** means an offeree under a partial offer who holds target securities on behalf of more than 1 specified person, regardless of—
+
+- (a) whether the holdings are direct or indirect:
+- (b) whether the specified holder is a custodian or not:
+- (c) the particular arrangements between the specified holder and specified persons
+
+**specified person** means a person on whose behalf a specified holder holds target securities
+
+**target security** means a voting security in the target company.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14A: inserted, on 1 June 2013, by [regulation 9](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148445) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267709"></a>
+
+#### 14B Specified holders must provide certificate
+
+Specified holders must, by the close of the last day of the offer period, provide a certificate that complies with [rule 14D](#DLM5267711) to—
+
+- (a) the offeror; and
+- (b) the person who administers the target company's share register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14B: inserted, on 1 June 2013, by [regulation 9](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148445) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267710"></a>
+
+#### 14C Acceptance by specified holder who has not provided certificate is invalid
+
+An acceptance under a partial offer by a specified holder who has not provided a certificate in accordance with [rule 14B](#DLM5267709) is invalid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14C: inserted, on 1 June 2013, by [regulation 9](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148445) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267711"></a>
+
+#### 14D Certificate requirements
+
+The certificate that a specified holder must provide in accordance with [rule 14B](#DLM5267709) must—
+
+- (a) state the date of the certificate; and
+- (b) include a statement that the offeree holds target securities as a specified holder on behalf of specified persons; and
+- (c) state the total number and class of target securities that are held by the offeree on behalf of specified persons; and
+- (d) state the number of specified persons on whose behalf the offeree holds those target securities; and
+- (e) identify as **Pool A**—
+  - (i) the number of specified persons on behalf of whom the specified holder has not accepted the offer, along with the number and class of target securities held by the specified holder on behalf of each such specified person; and
+  - (ii) the number of specified persons on behalf of whom the specified holder has accepted the offer for the specified percentage, or any smaller percentage, of target securities held by the specified holder on behalf of each such specified person, along with the number and class of target securities that are held by the specified holder on behalf of each such specified person and to which the acceptance relates; and
+- (f) identify as **Pool B** the number of specified persons who have accepted the offer in relation to more than the specified percentage of target securities that are held by the specified holder on behalf of each such specified person, along with the number and class of target securities that are held by the specified holder on behalf of each such specified person and to which the acceptance relates; and
+- (g) state the total number of target securities and acceptances in each of Pool A and Pool B.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14D: inserted, on 1 June 2013, by [regulation 9](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148445) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267714"></a>
+
+#### 14E Offeror's obligations on receiving certificate
+
+An offeror who receives a certificate that complies with [rule 14D](#DLM5267711) must,—
+
+- (a) in relation to Pool A, take up the target securities from the specified holder (not from the specified person); and
+- (b) in relation to Pool B, take up the target securities from the specified holder (not from the specified person) as if each specified person in pool B were an offeree in relation to which the offer was accepted, in accordance with [rules 12](#DLM10330) and 13.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 14E: inserted, on 1 June 2013, by [regulation 9](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148445) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
 <a id="DLM10337"></a>
 
 #### Subpart 3 Acquisitions and allotments
@@ -414,9 +596,12 @@ The number of voting securities that may be disposed of by an offeree under a pa
 
 #### 15 Notice of meeting: acquisition of voting securities
 
-The notice of meeting containing the proposed resolution in respect of an acquisition of voting securities referred to in [rule 7(c)](#DLM10311) must contain, or be accompanied by,—
+The notice of meeting sent by the code company containing the proposed resolution in respect of an acquisition of voting securities referred to in [rule 7(c)](#DLM10311) must contain, or be accompanied by,—
 
-- (a) the identity of the persons acquiring and disposing of the voting securities; and
+- (a) the identity of the following:
+  - (i) the person acquiring the voting securities; and
+  - (ii) (if different from the person described in subparagraph (i)) any person who will become a controller of an increased percentage of voting securities in the code company as a result of the acquisition; and
+  - (iii) the person disposing of the voting securities; and
 - (b) particulars of the voting securities to be acquired, including—
   - (i) the number being acquired; and
   - (ii) the percentage of all voting securities that that number represents; and
@@ -434,6 +619,8 @@ The notice of meeting containing the proposed resolution in respect of an acquis
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 15: amended, on 1 June 2013, by [regulation 10(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148460) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 15(a): replaced, on 1 June 2013, by [regulation 10(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148460) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 15(b)(iv): added, on 1 July 2007, by [regulation 7](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436621) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
@@ -442,27 +629,33 @@ The notice of meeting containing the proposed resolution in respect of an acquis
 
 #### 16 Notice of meeting: allotment of voting securities
 
-The notice of meeting containing the proposed resolution in respect of an allotment of voting securities referred to in [rule 7(d)](#DLM10311) must contain, or be accompanied by,—
+The notice of meeting sent by the code company containing the proposed resolution in respect of an allotment or allotments of voting securities referred to in [rule 7(d)](#DLM10311) must contain, or be accompanied by,—
 
-- (a) the identity of the allottee; and
+- (a) the identity of the allottee and, if different from the allottee, the identity of any person who will become a controller of an increased percentage of voting securities in the code company as a result of the allotment or allotments; and
 - (b) particulars of the voting securities to be allotted, including—
-  - (i) the number being allotted; and
-  - (ii) the percentage of the aggregate of all existing voting securities and all voting securities being allotted that that number represents; and
-  - (iii) the percentage of all voting securities that will be held or controlled by the person to whom the voting securities are being allotted after completion of the allotment; and
-  - (iv) the aggregate of the percentages of all voting securities that will be held or controlled by the person to whom the voting securities are being allotted and by that person's associates after completion of the allotment; and
+  - (i) the particulars required by [Schedule 4](#DLM5269933); or
+  - (ii) if the particulars required by [Schedule 4](#DLM5269933) are not ascertainable, the particulars required by [Schedule 5](#DLM5269934) (note that [rule 19B](#DLM5267735) applies); and
 - (c) if the voting securities being allotted are voting securities of a body corporate other than the code company—
   - (i) the number of voting securities in the code company that are held or controlled by that body corporate; and
   - (ii) the percentage of the total voting securities of the code company that that number represents; and
 - (d) the issue price for the voting securities to be allotted and when it is payable; and
-- (e) the reasons for the allotment; and
-- (f) a statement to the effect that the allotment, if approved, will be permitted under rule 7(d) of the Takeovers Code as an exception to [rule 6](#DLM10310) of the Takeovers Code; and
-- (g) a statement by the allottee setting out particulars of any agreement or arrangement (whether legally enforceable or not) that has been, or is intended to be, entered into between the allottee and any other person (other than between the allottee and the code company in respect of the matters referred to in paragraphs (a) to (e)) relating to the allotment, holding, or control of the voting securities to be allotted, or to the exercise of voting rights in the code company; and
+- (e) the reasons for the allotment or allotments; and
+- (f) a statement to the effect that the allotment or allotments, if approved, will be permitted under rule 7(d) of the Takeovers Code as an exception to [rule 6](#DLM10310) of the Takeovers Code; and
+- (g) a statement by the allottee setting out particulars of any agreement or arrangement (whether legally enforceable or not) that has been, or is intended to be, entered into between the allottee and any other person (other than between the allottee and the code company in respect of the matters referred to in paragraphs (a) to (e)) relating to the allotment or allotments, holding, or control of the voting securities to be allotted, or to the exercise of voting rights in the code company; and
 - (h) the report from an independent adviser that complies with [rule 18](#DLM10346); and
 - (i) the statement by the directors of the code company referred to in [rule 19](#DLM10348).
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 16: amended, on 1 June 2013, by [regulation 11(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16: amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(a): amended, on 1 June 2013, by [regulation 11(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(a): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(b): replaced, on 1 June 2013, by [regulation 11(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16(b)(iv): added, on 1 July 2007, by [regulation 8](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436622) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 16(e): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(f): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(g): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -540,6 +733,90 @@ The notice of meeting containing the proposed resolution in respect of an allotm
 <details><summary>Amendment history</summary>
 
 - Schedule rule 19A: inserted, on 1 July 2007, by [regulation 9](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436623) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+
+</details>
+
+<a id="DLM5272210"></a>
+
+##### Extra requirements where particulars required by Schedule 5 given (in accordance with rule 16(b)(ii))
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2013, by [regulation 12](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148462) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267735"></a>
+
+#### 19B Extra requirements where particulars required by Schedule 5 given (in accordance with rule 16(b)(ii))
+
+(1) This rule applies if—
+
+- (a) the particulars required by [Schedule 5](#DLM5269934) were contained in, or accompanied, a notice of meeting (in accordance with [rule 16(b)(ii)](#DLM10341)); and
+- (b) shareholders approved the allotment or allotments particularised in that notice of meeting to the allottee (the **approved allotment package**).
+
+**Annual report requirements**
+
+(2) If allotments under the approved allotment package are to occur over an allotment period that is more than 12 months long, the code company must include in a prominent position in every annual report issued during the allotment period, and in the first annual report issued after the end of the allotment period,—
+
+- (a) a summary of the terms of the approved allotment package; and
+- (b) particulars, as at the end of the financial year to which the annual report relates, of—
+  - (i) the number of voting securities already allotted to the allottee under the approved allotment package; and
+  - (ii) the number of voting securities on issue that are held or controlled by the allottee, and the percentage of all voting securities on issue that that number represents; and
+  - (iii) the aggregate of the percentages of all voting securities that are held or controlled by the allottee and the allottee’s associates; and
+  - (iv) the maximum percentage of all voting securities that could be held or controlled by the allottee on completion of all the allotments; and
+  - (v) the maximum aggregate of the percentages of all voting securities that could be held or controlled by the allottee and the allottee's associates on completion of all the allotments; and
+  - (vi) the assumptions on which these particulars are calculated.
+
+**Internet publication requirements**
+
+(3) If allotments under the approved allotment package are to occur over an allotment period that is more than 12 months long, the code company must show the following information in a prominent position on its Internet site (if it has one) from the date of the first annual report issued during the allotment period until the date of the first annual report issued after the end of the allotment period:
+
+- (a) the information required by subclause (2) to be in the code company's latest annual report; and
+- (b) as soon as the code company is aware of it or ought reasonably to be aware of it, any aggregate increase of 1% or more in the voting securities held or controlled by the allottee.
+
+**Subsequent increases of voting rights by allottee**
+
+(4) During the allotment period, the allottee must not increase the percentage of voting rights in the code company held or controlled by it except in accordance with—
+
+- (a) the approved allotment package; or
+- (b) an exemption from the Panel under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act; or
+- (c) [rule 7(c) or (d)](#DLM10311), in which case the new notice of meeting containing the resolution to approve the proposed increase must contain or be accompanied by—
+  - (i) a summary of the terms of the approved allotment package; and
+  - (ii) particulars, as at the date of the new notice of meeting, of—
+    - (A) the number of voting securities already allotted to the allottee under the approved allotment package; and
+    - (B) the number of voting securities on issue that are held or controlled by the allottee, and the percentage of all voting securities that that number represents; and
+    - (C) the aggregate of the percentages of all voting securities that are held or controlled by the allottee and the allottee’s associates; and
+    - (D) the maximum percentage of all voting securities that could be held or controlled by the allottee after the completion of both the approved allotment package and the proposed increase; and
+    - (E) the maximum aggregate of the percentages of all voting securities that could be held or controlled by the allottee and the allottee’s associates after the completion of both the approved allotment package and the proposed increase; and
+    - (F) the assumptions on which these particulars are calculated.
+
+**Change of control of allottee**
+
+(5) During the allotment period, there must be no change of control of the allottee that results in another person becoming the holder or controller of an increased percentage of voting rights in the code company, except in accordance with—
+
+- (a) an exemption from the Panel under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act; or
+- (b) [rule 7(c) or (d)](#DLM10311), in which case the new notice of meeting containing the resolution to approve the proposed increase must contain or be accompanied by—
+  - (i) a summary of the terms of the approved allotment package; and
+  - (ii) particulars, as at the date of the new notice of meeting, of—
+    - (A) the number of voting securities already allotted to the allottee under the approved allotment package; and
+    - (B) the number of voting securities on issue that are held or controlled by the allottee, and the percentage of all voting securities that that number represents; and
+    - (C) the aggregate of the percentages of all voting securities that are held or controlled by the allottee and the allottee’s associates; and
+    - (D) the maximum percentage of all voting securities that could be held or controlled by the allottee on completion of all the allotments; and
+    - (E) the maximum percentage of all voting securities that could be held or controlled by the allottee and the allottee's associates on completion of all the allotments; and
+    - (F) the assumptions on which these particulars are calculated.
+
+**Definitions in this rule**
+
+(6) For the purposes of this rule and [Schedule 5](#DLM5269934),—
+
+**allotment period** means the period starting on the date of the meeting at which the shareholders approved the approved allotment package and ending on the date of the last allotment under the approved allotment package
+
+**annual report** includes any concise annual report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 19B: inserted, on 1 June 2013, by [regulation 12](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148462) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -630,17 +907,19 @@ The directors of a target company must obtain a report from an independent advis
 
 #### 24A Extension of offer period
 
-(1) The offer period may be extended by a variation of the offer, but, subject to subclause (2) and [rule 24B](#DLM10370), must not be extended beyond the maximum period.
+(1) The offer period may be extended by a variation of the offer, but, subject to subclause (2) and [rules 24B](#DLM10370) and [24C](#DLM5267750), must not be extended beyond the maximum period.
 
 (2) The Panel may extend the offer period by an order made under [section 32(4)(d)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act, and the order may extend the offer period beyond the maximum period.
 
-(3) The additional period for which an offer is extended under subclause (1) or (2) or [rule 24B](#DLM10370) is deemed to be included in the offer period for the purposes of this code unless otherwise expressly provided.
+(3) The additional period for which an offer is extended under subclause (1) or (2) or [rule 24B](#DLM10370) or [24C](#DLM5267750) is deemed to be included in the offer period for the purposes of this code unless otherwise expressly provided.
 
 (4) In this rule and in [rules 24B](#DLM10370) and [25(3A)](#DLM10372), **maximum period** means the period of 90 days beginning with the date of the offer.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 24A: inserted, on 1 July 2007, by [regulation 12](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436628) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 24A(1): amended, on 1 June 2013, by [regulation 13(1)](#DLM10335) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 24A(3): amended, on 1 June 2013, by [regulation 13(2)](#DLM10335) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -661,33 +940,54 @@ The directors of a target company must obtain a report from an independent advis
 
 </details>
 
+<a id="DLM5267750"></a>
+
+#### 24C Extension of offer period if minimum acceptance condition satisfied or waived in final week
+
+(1) This rule applies if—
+
+- (a) the offer is subject to a minimum acceptance condition referred to in [rule 23](#DLM10362); and
+- (b) that condition is satisfied or waived in the period that begins 7 days before the end of the offer period.
+
+(2) If this rule applies, the offer period is extended for 14 days from the day on which the condition referred to in subclause (1) is satisfied or waived.
+
+(3) *See* [rule 49B](#DLM5267780).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 24C: inserted, on 1 June 2013, by [regulation 14](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148470) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
 <a id="DLM10372"></a>
 
 #### 25 Conditions
 
 (1) An offer may be subject to any conditions, except those that depend on the judgement of the offeror or any associate of the offeror, or the fulfilment of which is in the power, or under the control, of the offeror or any associate of the offeror.
 
+(1A) An offeror may not allow an offer to lapse—
+
+- (a) in unreasonable reliance on a condition of the offer; or
+- (b) in reliance on a condition of the offer that restricts the target company's activities in the ordinary course of the target company's business during the period that begins with the sending of a takeover notice and ends on the specified date referred to in subclause (2) (or on the latest specified date referred to in subclause (3A), whichever is later).
+
 (2) An offer that is subject to any conditions must specify a date by which the offer is to become unconditional.
 
 (3) The specified date referred to in subclause (2) may be changed to a later specified date if the offer is varied under [rule 27(e)](#DLM10380).
 
-(3A) The latest specified date referred to in subclause (2) or (3) must not be later than 14 days, or, if the acquisition requires statutory approval, 30 days, after the end of the offer period (excluding any part of the offer period that is extended beyond the maximum period under [rule 24B](#DLM10370)).
+(3A) The latest specified date referred to in subclause (2) or (3) must not be later than 14 days, or, if the acquisition requires statutory approval, 30 days, after the end of the offer period (excluding any part of the offer period that is extended beyond the maximum period under [rule 24B](#DLM10370) or [24C](#DLM5267750)).
 
 (4) No condition contained in the offer has effect beyond the specified date referred to in subclause (3A), and the offer lapses if it does not become unconditional by that specified date.
 
-(5) If an offer has become unconditional, both in respect of any minimum acceptance condition referred to in [rule 23](#DLM10362) and in respect of any conditions referred to in this rule, the offeror must immediately send a written notice to that effect to—
-
-- (a) the target company; and
-- (b) the Panel; and
-- (c) the registered exchange (if any voting securities of the target company are quoted on the registered exchange's securities market).
+(5) *See* [rule 49C](#DLM5267781).
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 25(1A): inserted, on 1 June 2013, by [regulation 15(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 25(3): substituted, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 25(3A): inserted, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 25(3A): amended, on 1 June 2013, by [regulation 15(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 25(4): amended, on 1 July 2007, by [regulation 13(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 25(5)(c): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Schedule rule 25(5)(c): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Schedule rule 25(5): replaced, on 1 June 2013, by [regulation 15(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -885,7 +1185,13 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 #### 35 Dispositions
 
-During the offer period, neither the offeror nor any person acting jointly or in concert with the offeror may dispose of any equity securities in the target company other than to an offeror under another offer that is made under this code.
+During the offer period, neither the offeror nor any person acting jointly or in concert with the offeror may dispose of any equity securities in the target company other than to the offeror or to another offeror under another offer that is made under this code.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 35: amended, on 1 June 2013, by [regulation 16](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148473) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
 
 <a id="DLM10502"></a>
 
@@ -1069,15 +1375,17 @@ Not later than 2 days after the record date, the target company must send to the
 
 <a id="DLM10525"></a>
 
-#### 43 Who are offerees
+#### 43 To whom offer must be sent
 
-(1) The offerees in respect of an offer are the persons shown as the holders of securities in the target company to which the offer relates on the securities register of the target company as at the record date.
+(1) The offer must be sent to those persons recorded in the target company's securities register (as at the record date) as holders of securities to which the offer relates.
 
 (2) Nothing in subclause (1) prevents the offeror from sending the offer to persons who acquire securities in the target company to which the offer relates after the record date.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 43: substituted, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 43 heading: replaced, on 1 June 2013, by [regulation 17(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148474) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 43(1): replaced, on 1 June 2013, by [regulation 17(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148474) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1091,11 +1399,12 @@ Not later than 2 days after the record date, the target company must send to the
 
 (3) The notice referred to in subclause (1) must be sent no later than 2 days before the record date.
 
-(4) Before the offeror has sent the offer to the offerees, the offeror may change the record date to a later record date by giving a further notice or notices under subclause (1), and in that case subclauses (2) and (3) apply to that notice or those notices as well.
+(4) Before the offeror has sent the offer in accordance with [rule 43(1)](#DLM10525), the offeror may change the record date to a later record date by giving a further notice or notices under subclause (1), and in that case subclauses (2) and (3) apply to that notice or those notices as well.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 43A: inserted, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 43A(4): amended, on 1 June 2013, by [regulation 18](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148475) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1103,7 +1412,7 @@ Not later than 2 days after the record date, the target company must send to the
 
 #### 43B When offer must be sent
 
-The offeror must send the offer to the offerees on a date that is—
+The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a date that is—
 
 - (a) no later than 3 days after the date of the offer specified under [rule 44(1)(c)](#DLM10531); and
 - (b) during the period beginning 14 days, and ending 30 days, after the takeover notice relating to the offer has been sent to the target company.
@@ -1111,6 +1420,7 @@ The offeror must send the offer to the offerees on a date that is—
 <details><summary>Amendment history</summary>
 
 - Schedule rule 43B: inserted, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 43B: amended, on 1 June 2013, by [regulation 19](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148476) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1124,20 +1434,25 @@ The offeror must send the offer to the offerees on a date that is—
 - (b) be on the same terms and conditions as those contained in or accompanying the takeover notice, except for—
   - (i) conditions that have been satisfied or waived; and
   - (ii) any variations to which the directors of the target company have given their prior written approval; and
-  - (iii) subject to subclause (3), any variation that extends the offer to an additional class or classes of security; and
+  - (iii) any variation or amendment made in accordance with subclause (3); and
   - (iv) consequential amendments; and
 - (c) be dated; and
 - (d) contain, or be accompanied by,—
   - (i) the information specified in [Schedule 1](#DLM10702) stated as at the date of the offer; and
   - (ii) any document required to accompany the takeover notice sent under [rule 41(2)](#DLM10510) that is required by the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or any other applicable law to accompany an offer of securities; and
   - (iii) any additional information contained in, or that accompanied, the takeover notice under [rule 41(4)](#DLM10510); and
-  - (iv) a copy of the target company statement (if the target company statement has been given to the offeror under [rule 46(a)(i)](#DLM10540)).
+  - (iv) a copy of the target company statement (if the target company statement has been given to the offeror under [rule 46(a)(i)](#DLM10540)); and
+- (e) contain a term that the offeror may not allow the offer to lapse—
+  - (i) in unreasonable reliance on a condition of the offer; or
+  - (ii) in reliance on a condition of the offer that restricts the target company's activities in the ordinary course of the target company's business during the period that begins with the sending of the takeover notice and ends on the specified date referred to in [rule 25(2)](#DLM10372) (or on the latest specified date referred to in rule 25(3A), whichever is later).
 
 (2) The offer may contain, or be accompanied by, additional information of the kind described in [rule 41(4)](#DLM10510).
 
-(3) The offer may be varied to extend the offer to an additional class or classes of security without the approval of the directors of the target company if—
+(3) The offer may be varied to extend the offer to an additional class or classes of security, or to amend the terms or conditions of the offer relating to a class or classes of security, without the approval of the directors of the target company if—
 
-- (a) the class or classes were not included in the terms or conditions contained in or accompanying the takeover notice but were included in the class notice given under [rule 42A](#DLM10519); and
+- (a) the class or classes were included in the class notice given under [rule 42A](#DLM10519) but—
+  - (i) were not included in the terms or conditions contained in or accompanying the takeover notice; or
+  - (ii) were included in the terms or conditions contained in or accompanying the takeover notice but those terms or conditions did not accurately or completely account for the information in the class notice; and
 - (b) the offeror has sent a notice of the variation referred to in subclause (1)(b)(iii) to the target company not less than 7 days before the date of the offer; and
 - (c) the offeror has obtained a report or an amended report under [rule 22](#DLM10357) if any of [rules 8(3) or 8(4)](#DLM10321) or [9(5)](#DLM10324) apply in relation to the offer as varied under subclause (1)(b)(iii); and
 - (d) the notice of variation referred to in paragraph (b) is accompanied by a report or an amended report (as the case may be) under [rule 22](#DLM10357).
@@ -1145,11 +1460,16 @@ The offeror must send the offer to the offerees on a date that is—
 <details><summary>Amendment history</summary>
 
 - Schedule rule 44(1)(b): substituted, on 1 July 2007, by [regulation 24(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(1)(b)(iii): replaced, on 1 June 2013, by [regulation 20(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(1)(d)(ii): substituted, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(d)(iii): substituted, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(d)(iv): added, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(1)(d)(iv): amended, on 1 June 2013, by [regulation 20(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 44(1)(e): inserted, on 1 June 2013, by [regulation 20(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(2): amended, on 1 July 2007, by [regulation 24(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(3): added, on 1 July 2007, by [regulation 24(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 44(3): amended, on 1 June 2013, by [regulation 20(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 44(3)(a): replaced, on 1 June 2013, by [regulation 20(5)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1157,10 +1477,10 @@ The offeror must send the offer to the offerees on a date that is—
 
 #### 45 Despatch notice
 
-(1) Immediately on sending the offer document to the offerees, the offeror must—
+(1) Immediately on sending the offer document in accordance with [rule 43(1)](#DLM10525), the offeror must—
 
 - (a) send to the target company—
-  - (i) a notice in writing stating that the offer document has been sent to the offerees; and
+  - (i) a notice in writing stating that the offer document has been sent in accordance with [rule 43(1)](#DLM10525); and
   - (ii) a copy of the offer document; and
 - (b) send to the registered exchange a copy of—
   - (i) the notice referred to in paragraph (a)(i); and
@@ -1173,6 +1493,8 @@ The offeror must send the offer to the offerees on a date that is—
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 45(1): amended, on 1 June 2013, by [regulation 21](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148478) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 45(1)(a)(i): amended, on 1 June 2013, by [regulation 21](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148478) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 45(1)(b): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule rule 45(2): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
@@ -1182,22 +1504,26 @@ The offeror must send the offer to the offerees on a date that is—
 
 #### 46 Target company statement
 
-The target company must—
+(1) The target company must—
 
 - (a) either,—
   - (i) within 14 days after it receives the takeover notice (or any longer period as the offeror may allow), send to the offeror a statement containing, or accompanied by, the information specified in [Schedule 2](#DLM10736) to accompany the offer; or
   - (ii) within 14 days after it receives the despatch notice, send the statement referred to in subparagraph (i) to—
-    - (A) every offeree; and
+    - (A) those persons recorded in the target company's securities register (as at the record date) as holders of securities to which the offer relates; and
     - (B) the offeror; and
     - (C) the registered exchange (if the voting securities of the target company or the offeror are quoted on the registered exchange's securities market); and
 - (b) deliver a copy of the statement referred to in paragraph (a)(i) to the Registrar of Companies for registration—
   - (i) immediately on receipt of the despatch notice (if the target company has sent the statement referred to in paragraph (a)(i) to the offeror under paragraph (a)(i)); or
   - (ii) immediately on sending the statement referred to in paragraph (a)(i) to the persons referred to in paragraph (a)(ii) (if subparagraph (i) does not apply).
 
+(2) Nothing in subclause (1) prevents the target company from sending the target company statement to persons who acquire securities in the target company to which the offer relates after the record date.
+
 <details><summary>Amendment history</summary>
 
-- Schedule rule 46(a)(ii)(C): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Schedule rule 46(a)(ii)(C): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Schedule rule 46(1)(a)(ii)(A): amended, on 1 June 2013, by [regulation 22(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148479) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 46(1)(a)(ii)(C): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule rule 46(1)(a)(ii)(C): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Schedule rule 46(2): inserted, on 1 June 2013, by [regulation 22(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148479) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1211,11 +1537,12 @@ The target company must—
 
 (3) On request by the Panel the target company must send to the Panel a copy of the securities register that the target company must send to the offeror under [rule 42B](#DLM10523), and in that case the Panel's copy must be in the same form as the offeror's copy.
 
-(4) An offeror or target company or person acting on behalf of any of them who, in relation to an offer, publishes or sends to any offeree any statement or information that is not required to be published or sent by the rules of this code must, at the same time that the statement or information is published or sent, also send a copy of it to the Panel in hard copy and (if possible) in electronic form.
+(4) An offeror or target company or person acting on behalf of any of them who, in relation to an offer or a takeover notice, publishes or sends to any offeree any statement or information that is not required to be published or sent by the rules of this code must, at the same time that the statement or information is published or sent, also send a copy of it to the Panel in hard copy and (if possible) in electronic form.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 47: substituted, on 1 July 2007, by [regulation 25](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436657) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 47(4): amended, on 1 June 2013, by [regulation 23](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148480) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1223,7 +1550,13 @@ The target company must—
 
 #### 48 Notification of altered offer document
 
-The offeror must notify the target company, as soon as practicable before it sends the offer document to the offerees, of all information to be included in the offer document that is altered from, or additional to, the information that was contained in, or accompanied, the takeover notice.
+The offeror must notify the target company, as soon as practicable before it sends the offer document in accordance with [rule 43(1)](#DLM10525), of all information to be included in the offer document that is altered from, or additional to, the information that was contained in, or accompanied, the takeover notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 48: amended, on 1 June 2013, by [regulation 24](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148481) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
 
 <a id="DLM10545"></a>
 
@@ -1244,6 +1577,55 @@ The offeror must notify the target company, as soon as practicable before it sen
 <details><summary>Amendment history</summary>
 
 - Schedule rule 49A: inserted, on 1 July 2007, by [regulation 26](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436659) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+
+</details>
+
+<a id="DLM5267780"></a>
+
+#### 49B Notice if rule 24C applies
+
+(1) If [rule 24C](#DLM5267750) applies, the offeror must immediately send a written notice to those referred to in subclause (2) stating—
+
+- (a) that the condition about the minimum acceptance condition has been satisfied or waived; and
+- (b) the date to which the offer period has been extended.
+
+(2) The notice must be sent to—
+
+- (a) every offeree who has not accepted the offer; and
+- (b) the target company; and
+- (c) the Panel; and
+- (d) the registered exchange (if any voting securities of the target company are quoted on the registered exchange's securities market).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 49B: inserted, on 1 June 2013, by [regulation 25](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148482) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5267781"></a>
+
+#### 49C Notice of conditions to which offer subject 14 days before end of offer period
+
+(1) If an offer is still subject to 1 or more conditions, the offeror must, not earlier than 14 days before the end of the offer period and not later than 7 days before the end of the offer period, send a written notice that includes the following information:
+
+- (a) that the offer is still subject to conditions (which are set out in the offer document):
+- (b) whether the offeror has the right to waive any of the conditions to which the offer remains subject as at the date of the notice and, if so, which conditions:
+- (c) whether, to the best knowledge and belief of the offeror, after making proper inquiry, any (and, if so, which) conditions have been satisfied or waived as at the date of the notice:
+- (d) the percentage of voting rights in the target company in respect of which the offeror has received acceptances as at the date of the notice together with any percentage of voting rights already held or controlled by the offeror.
+
+(2) If the offer period is extended after a notice has been sent under subclause (1), a new notice must be given in accordance with subclause (1).
+
+(3) If an offer has become unconditional, both in respect of any minimum acceptance condition referred to in [rule 23](#DLM10362) and in respect of any condition referred to in [rule 25](#DLM10372), the offeror must immediately send a written notice to that effect.
+
+(4) The notice must be sent to—
+
+- (a) the target company; and
+- (b) the Panel; and
+- (c) the registered exchange (if any voting securities of the target company are quoted on the registered exchange's securities market).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 49C: inserted, on 1 June 2013, by [regulation 25](#DLM10372) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1466,7 +1848,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <a id="DLM10593"></a>
 
-#### 60 Payment of consideration to outstanding security holder
+#### 60 Payment of consideration if documents returned
 
 (1) If an outstanding security holder returns to the dominant owner the documents referred to in [rule 59](#DLM10592), the dominant owner must, within 7 days after the dominant owner receives those documents, send to the outstanding security holder—
 
@@ -1477,30 +1859,43 @@ The outstanding security holders have the right to sell their outstanding securi
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 60 heading: amended, on 1 June 2013, by [regulation 26](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148485) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 60(1): substituted, on 1 July 2007, by [regulation 32](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436670) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
 
 <a id="DLM10595"></a>
 
-#### 61 Delivery of consideration to code company
+#### 61 Payment of consideration if documents not returned
 
 (1) If an outstanding security holder does not return to the dominant owner the documents referred to in [rule 59](#DLM10592), then, in the case of a compulsory sale, the dominant owner must, within 7 days after the expiration of the 21-day period referred to in rule 59,—
 
-- (a) deliver to the code company—
+- (a) deal with in accordance with subclause (2) or (3) (whichever applies)—
   - (i) the consideration specified in the acquisition notice; or
   - (ii) if [rule 56A](#DLM10580) applies, the consideration that is payable under that rule; and
-- (b) send to the code company an instrument of transfer for those outstanding securities, executed on behalf of the outstanding security holder by the dominant owner or its agent.
+- (b) send to the code company an instrument of transfer for the outstanding securities, executed on behalf of the outstanding security holder by the dominant owner or its agent.
 
-(2) Any consideration received by the code company under subclause (1)(a) must be held in trust for the outstanding security holders until it is claimed.
+(2) If the consideration is, or includes, cash, the dominant owner must pay the cash to the code company, which must—
 
-(3) If the consideration is in cash, the cash must be deposited by the code company in an interest bearing trust account with a registered bank.
+- (a) deposit it in an interest-bearing trust account with a registered bank; and
+- (b) hold it in trust for the outstanding security holder until it is claimed.
+
+(3) If the consideration is, or includes, securities, the dominant owner must—
+
+- (a) vest the securities in the outstanding security holder; and
+- (b) send written notice to the outstanding security holder and the code company that this has been done.
 
 (4) Subclause (1) applies whether or not there has been a reference to expert determination under [rule 57(3)](#DLM10583).
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 61 heading: amended, on 1 June 2013, by [regulation 27(1)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 61 heading: amended, on 1 June 2013, by [regulation 27(1)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 61(1)(a): substituted, on 1 July 2007, by [regulation 33](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436671) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 61(1)(a): amended, on 1 June 2013, by [regulation 27(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 61(1)(b): amended, on 1 June 2013, by [regulation 27(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 61(2): replaced, on 1 June 2013, by [regulation 27(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 61(3): replaced, on 1 June 2013, by [regulation 27(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -1522,16 +1917,29 @@ The outstanding security holders have the right to sell their outstanding securi
 
 #### 63 Registration of dominant owner as holder of outstanding securities
 
-(1) In the case of a compulsory sale, the directors of the code company must register the dominant owner or its nominee as the holder of the outstanding securities on receipt by the code company of—
+(1) In the case of a compulsory sale, the directors of the code company must register the dominant owner or its nominee as the holder of the outstanding securities on receipt by the code company of,—
 
-- (a) the executed instruments of transfer and related documents received by the dominant owner in accordance with [rule 59](#DLM10592); and
-- (b) evidence to the reasonable satisfaction of the code company that the consideration has been sent to the outstanding security holders in accordance with [rule 60](#DLM10593); and
-- (c) the executed instrument or instruments of transfer and the consideration in accordance with [rule 61](#DLM10595).
+- (a) in relation to outstanding security holders who have returned the documents referred to in [rule 59](#DLM10592),—
+  - (i) the executed instruments of transfer and related documents; and
+  - (ii) evidence to the reasonable satisfaction of the code company that the consideration has been sent to the outstanding security holders in accordance with [rule 60](#DLM10593); and
+- (b) in relation to outstanding security holders who have not returned the documents referred to in [rule 59](#DLM10592),—
+  - (i) the executed instrument or instruments of transfer; and
+  - (ii) evidence to the reasonable satisfaction of the code company that the consideration has been dealt with in accordance with [rule 61(2) or (3)](#DLM10595) (whichever applies).
+- (c) *\[Revoked\]*
 
 (2) In the case of a voluntary sale, the directors of the code company must register the dominant owner or its nominee as the holder of the outstanding securities on receipt by the code company of—
 
 - (a) the executed instruments of transfer and related documents received by the dominant owner in accordance with [rule 59](#DLM10592); and
 - (b) evidence to the reasonable satisfaction of the code company that the consideration has been sent to the outstanding security holders in accordance with [rule 60](#DLM10593).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 63(1): amended, on 1 June 2013, by [regulation 28(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148487) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 63(1)(a): replaced, on 1 June 2013, by [regulation 28(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148487) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 63(1)(b): replaced, on 1 June 2013, by [regulation 28(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148487) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 63(1)(c): revoked, on 1 June 2013, pursuant to [regulation 28(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148487) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
 
 <a id="DLM10599"></a>
 
@@ -1574,6 +1982,50 @@ The outstanding security holders have the right to sell their outstanding securi
 </details>
 
 *\[Revoked\]*
+
+<a id="DLM5270992"></a>
+
+### Part 9 Application, savings, and transitional provisions relating to amendments to code
+
+<details><summary>Amendment history</summary>
+
+- Part 9: inserted, on 1 June 2013, by [regulation 29](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148488) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5269915"></a>
+
+#### 66 Application, savings, and transitional provisions relating to amendments to code
+
+The application, savings, and transitional provisions set out in [Schedule 1AA](#DLM5269944), which relate to amendments made to this code after 1 June 2013, have effect for the purposes of this code.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 66: inserted, on 1 June 2013, by [regulation 29](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148488) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5269944"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to code after 1 June 2013
+
+[rr 4A](#DLM5265811), [66](#DLM5269915)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1AA: inserted, on 1 June 2013, by [regulation 37](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148501) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+<a id="DLM5269945"></a>
+
+##### Transitional provision
+
+The takeovers code that is in force immediately before the commencement of these regulations (the **pre-amendment code**) applies, and the takeovers code as amended by these regulations does not apply, to—
+
+- (a) any offer made pursuant to a takeover notice that has been sent to a target company before the commencement of these regulations:
+- (b) any compulsory sale or voluntary sale pursuant to an acquisition notice that is sent by the dominant owner who becomes the dominant owner by reason of acceptances of an offer to which paragraph (a) applies:
+- (c) any notice of meeting of shareholders to be held for the purposes of [rule 7(c) or (d)](#DLM10311) of the pre-amendment code that has been sent to shareholders before the commencement of these regulations.
 
 <a id="DLM10702"></a>
 
@@ -1634,6 +2086,28 @@ A statement in the following form, to be set out in a prominent position at the 
 #### 5 Offer terms
 
 All the terms and conditions of the offer.
+
+<a id="DLM5269918"></a>
+
+#### 5A Partial offers: particulars of voting securities sought
+
+(1) If the offer is a partial offer, the following particulars of the voting securities of each class sought by the offeror under the offer:
+
+| **Number** | **Percentage** |
+| --- | --- |
+| The number (**A**) of voting securities of that class that the offeror would hold or control in the target company after successful completion of the offer | The percentage of all voting securities of that class that A represents |
+| The number (**B**) of voting securities of that class that the offeror would hold or control in the target company if the offeror receives acceptances in respect of the minimum number of voting securities required to satisfy the minimum acceptance condition included in the offer under [rule 23](#DLM10362) | The percentage of all voting securities of that class that B represents |
+| The number (**C**) of voting securities of that class that the offeror already holds or controls in the target company | The percentage of all voting securities of that class that C represents |
+| The number (**D**) of voting securities of that class sought by the offeror | D expressed as a percentage of all voting securities of that class not already held or controlled by the offeror (being the specified percentage as calculated in accordance with [rule 9(6)](#DLM10324)) |
+| The number (**E**) that is the aggregate of A together with the number of voting securities in that class held or controlled by the offeror's associates | The percentage of all voting securities of that class that E represents |
+
+(2) A statement of the assumptions on which the particulars in subclause (1) are calculated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1 clause 5A: inserted, on 1 June 2013, by [regulation 30](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148491) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
 
 <a id="DLM10712"></a>
 
@@ -1726,14 +2200,29 @@ Particulars of any agreement or arrangement made, or proposed to be made, under 
 
 <a id="DLM10725"></a>
 
-#### 14 Likelihood of changes in target company
+#### 14 Intentions about material changes to target company
 
-(1) A statement as to the general nature of any material changes likely to be made by the offeror in respect of the business activities of the target company and its subsidiaries.
+(1) A statement of the offeror’s intentions about—
 
-(2) Subclause (1) does not apply if—
+- (a) material changes to the business activities of the target company or its subsidiaries; and
+- (b) material changes to the material assets of the target company or its subsidiaries; and
+- (c) material changes to the capital structure of the target company (including the target company’s dividend policy, raising capital, and taking on debt); and
+- (d) any other information about the likelihood of changes to the target company or its subsidiaries that could reasonably be expected to be material to the making of a decision by an offeree to accept or reject the offer.
+
+(2) If the offeror has no intentions in respect of the particulars listed in subclause (1), a statement to that effect.
+
+(3) A statement that statements made under this clause are consistent with any information that has been given by the offeror to any regulatory body (in New Zealand or in an overseas jurisdiction) in relation to the offer.
+
+(4) The statements referred to in subclauses (1) to (3) are not required if—
 
 - (a) the offer is a full offer conditional on the offeror receiving acceptances that will result in the offeror being required to give an acquisition notice under [rule 54](#DLM10568); and
-- (b) the condition cannot be waived or varied.
+- (b) the condition cannot be waived.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1 clause 14: replaced, on 1 June 2013, by [regulation 31](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148494) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
 
 <a id="DLM10726"></a>
 
@@ -1889,9 +2378,12 @@ The names of the directors of the target company.
 
 (2) If no person referred to in [clause 5(1)](#DLM10742) has, during the 6-month period referred to in subclause (1), acquired or disposed of equity securities of the target company, a statement to that effect.
 
+(3) If a person referred to in [clause 5(1)](#DLM10742) holds equity securities of any class in the target company as a custodian who only acts in relation to those securities on the direction of their beneficial owner, and if the beneficial owner controls less than 5% of the total equity securities in that class in the target company, the information required by subclause (1) in respect of those securities is not required in respect of the beneficial owner or the custodian.
+
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 2 clause 6: substituted, on 1 July 2007, by [regulation 44](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436685) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 2 clause 6(3): inserted, on 1 June 2013, by [regulation 32](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148496) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -2034,22 +2526,27 @@ If, in the opinion of the directors of the target company, any information in th
 
 **annual report** means,—
 
-- (a) if any voting securities of the target company are quoted on the registered exchange's securities market, the annual report and financial statements (including the auditor's report on those financial statements) that the target company is required by the registered exchange to send to the target company's equity security holders; or
-- (b) if paragraph (a) does not apply, the annual report prepared in accordance with [sections 208(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321105) and [211(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321118) of the Companies Act 1993 and sent to shareholders of the target company under [section 209](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Companies Act 1993
+- (a) if any voting securities of the target company are quoted on the registered exchange's securities market, the annual report and financial statements (including the auditor's report on those financial statements) that the target company is required by the registered exchange to send or make available to the target company's equity security holders; or
+- (b) if paragraph (a) does not apply, the annual report prepared in accordance with [sections 208(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321105) and [211(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321118) of the Companies Act 1993 and sent or made available to shareholders of the target company under [sections 209](../../../act/public/1993/105-companies-act-1993.md#DLM321107), [209A](../../../act/public/1993/105-companies-act-1993.md#DLM321111), and [209B](../../../act/public/1993/105-companies-act-1993.md#DLM321113) of the Companies Act 1993
 
 **half-yearly report** means,—
 
-- (a) if any voting securities of the target company are quoted on the registered exchange's securities market, the half-yearly report and half-yearly financial statements (including the auditor's report on such financial statements, if any) that the issuer is required by the rules of the registered exchange to send to equity security holders of the issuer; or
-- (b) if paragraph (a) does not apply, any half-yearly report and half-yearly financial statements (including the auditor's report on those financial statements, if any) that have been sent to the shareholders of the target company
+- (a) if any voting securities of the target company are quoted on the registered exchange's securities market, the half-yearly report and half-yearly financial statements (including the auditor's report on such financial statements, if any) that the issuer is required by the rules of the registered exchange to send or make available to equity security holders of the issuer; or
+- (b) if paragraph (a) does not apply, any half-yearly report and half-yearly financial statements (including the auditor's report on those financial statements, if any) that have been sent or made available to the shareholders of the target company
 
 **interim report** means any interim report and interim financial statements (including the auditor's report on such financial statements, if any) that the issuer has sent to equity security holders of the issuer (other than the half-yearly report).
 
 <details><summary>Amendment history</summary>
 
+- Schedule Schedule 2 clause 18(6) **annual report** paragraph (a): amended, on 1 June 2013, by [regulation 33(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule Schedule 2 clause 18(6) **annual report** paragraph (a): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Schedule Schedule 2 clause 18(6) **annual report** paragraph (a): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule Schedule 2 clause 18(6) **annual report** paragraph (b): amended, on 1 June 2013, by [regulation 33(2)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule Schedule 2 clause 18(6) **annual report** paragraph (b): amended, on 1 June 2013, by [regulation 33(2)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule Schedule 2 clause 18(6) **half-yearly report** paragraph (a): amended, on 1 June 2013, by [regulation 33(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule Schedule 2 clause 18(6) **half-yearly report** paragraph (a): amended, on 24 November 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Schedule Schedule 2 clause 18(6) **half-yearly report** paragraph (a): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule Schedule 2 clause 18(6) **half-yearly report** paragraph (b): amended, on 1 June 2013, by [regulation 33(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
 
@@ -2192,9 +2689,7 @@ A statement that the adviser has no conflict of interest that could affect the a
 
 (2) A [rule 22](#DLM10357) report must contain the following statement in a prominent position at the front of the report:
 
-|  |
-| --- |
-| “*Purpose of report* |
+“*Purpose of report*
 
 - (“1) This report is **not** a report on the merits of the offer.
 - (“2) This report has been obtained by the offeror.
@@ -2204,9 +2699,7 @@ A statement that the adviser has no conflict of interest that could affect the a
 
 (3) A further [rule 22](#DLM10357) report must contain the following statement in a prominent position at the front of the report:
 
-|  |
-| --- |
-| “*Purpose of report* |
+“*Purpose of report*
 
 - (“1) This report is **not** a report on the merits of the offer as varied by the variation notice dated \[*date of variation notice*\].
 - (“2) This report has been obtained by \[*name of offeror*\] in connection with the variation to the offer.
@@ -2218,6 +2711,53 @@ A statement that the adviser has no conflict of interest that could affect the a
 #### 5 Explanation for further rule 22 report
 
 If the report is a further [rule 22](#DLM10357) report, an explanation of why the further rule 22 report is required in addition to the rule 22 report.
+
+<a id="DLM5269933"></a>
+
+## Schedule 4 Rule 16(b)(i): Particulars of voting securities
+
+[r 16(b)(i)](#DLM10341)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 4: inserted, on 1 June 2013, by [regulation 34](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148498) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+The particulars of the voting securities for the purposes of [rule 16(b)(i)](#DLM10341) are—
+
+- (a) the number being allotted; and
+- (b) the percentage of the aggregate of all existing voting securities and all voting securities being allotted that that number represents; and
+- (c) the percentage of all voting securities that will be held or controlled by the allottee after completion of the allotment; and
+- (d) the aggregate of the percentages of all voting securities that will be held or controlled by the allottee and the allottee's associates after completion of the allotment.
+
+<a id="DLM5269934"></a>
+
+## Schedule 5 Rule 16(b)(ii): Particulars of voting securities
+
+[r 16(b)(ii)](#DLM10341)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 5: inserted, on 1 June 2013, by [regulation 34](#DLM10398) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+
+</details>
+
+The particulars of voting securities for the purposes of [rule 16(b)(ii)](#DLM10341) are—
+
+- (a) the maximum number of voting securities that could be allotted (the **approved maximum number**) to the allottee; and
+- (b) the percentage of the aggregate of all existing voting securities and all voting securities that could be allotted that the approved maximum number represents; and
+- (c) the maximum percentage of all voting securities that could be held or controlled by the allottee after completion of the allotment or allotments; and
+- (d) the maximum aggregate of the percentages of all voting securities that could be held or controlled by the allottee and the allottee’s associates after completion of the allotment or allotments (not including voting securities of any of the allottee's associates who are also relying on [rule 7(d)](#DLM10311) in relation to the allotment or allotments (the **relying associates**)); and
+- (e) if there are relying associates, the maximum aggregate of the percentages of all voting securities that could be held or controlled by the allottee and the allottee’s associates after completion of the allotment or allotments; and
+- (f) the date used to determine the information referred to in this clause (the **calculation date**); and
+- (g) the assumptions on which the particulars in paragraphs (a) to (f) are calculated, which must include—
+  - (i) that the number of voting securities is the number of voting securities on issue on the calculation date; and
+  - (ii) that there is no change in the total number of voting securities on issue between the calculation date and the end of the allotment period (other than as a result of the allotment or allotments); and
+  - (iii) that, in relation to paragraphs (a) to (c), the allottee is allotted the approved maximum number under the allotment or allotments; and
+  - (iv) that, in relation to paragraph (d), the allottee and each of the allottee's associates (not including the relying associates) are allotted the maximum number of voting securities; and
+  - (v) that, in relation to paragraph (e) (if applicable), the allottee and each of the allottee's associates are allotted the maximum number of voting securities; and
+  - (vi) any other assumptions that are reasonably necessary to ensure that shareholders in the code company are provided with the material information required for them to be able to determine whether to approve the resolution.
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
@@ -2316,7 +2856,7 @@ Date of notification in *Gazette*: 24 May 2007.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code Approval Order 2000. The reprint incorporates all the amendments to the order as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code Approval Order 2000. The reprint incorporates all the amendments to the order as at 1 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2356,6 +2896,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Takeovers Code Approved Amendment Regulations 2013](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148400) (SR 2013/120)
 
 Takeovers Amendment Act 2012 (2012 No 68): [sections 8](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816), [9](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444819)
 
