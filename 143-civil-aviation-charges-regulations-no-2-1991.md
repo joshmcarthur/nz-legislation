@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2012
+**Version as at:** 1 June 2013
 
 Catherine A Tizard, Governor-General
 
@@ -374,7 +374,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20 International passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority an international passenger security charge of $8 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority an international passenger security charge of $11.98 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
 
 (2) The charge imposed by subclause (1) shall not be payable in respect of the following:
 
@@ -391,7 +391,7 @@ Every international operator shall pay any charges for which the operator is lia
 <details><summary>Amendment history</summary>
 
 - Regulation 20(1): substituted, on 1 October 2005, by [regulation 3](../2005/156-civil-aviation-charges-amendment-regulations-2005.md#DLM333456) of the Civil Aviation Charges Amendment Regulations 2005 (SR 2005/156).
-- Regulation 20(1): amended, on 1 July 2011, by [regulation 4](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757214) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011 (SR 2011/199).
+- Regulation 20(1): amended, on 1 June 2013, by [regulation 4](../2013/103-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2013.md#DLM5139615) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2013 (SR 2013/103).
 
 </details>
 
@@ -399,7 +399,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20A Domestic passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $3.70 for each passenger carried on each domestic sector of the operation.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $4.60 for each passenger carried on each domestic sector of the operation.
 
 (1A) The persons are—
 
@@ -418,7 +418,7 @@ Every international operator shall pay any charges for which the operator is lia
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
-- Regulation 20A(1): amended, on 1 July 2011, by [regulation 5](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757215) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011 (SR 2011/199).
+- Regulation 20A(1): amended, on 1 June 2013, by [regulation 5](../2013/103-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2013.md#DLM5139616) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2013 (SR 2013/103).
 - Regulation 20A(1): amended, on 10 June 2009, by [regulation 4(1)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 - Regulation 20A(1A): inserted, on 10 June 2009, by [regulation 4(2)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 
@@ -726,10 +726,10 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 - (5) No annual fee for maintenance of the Register is payable in respect of the financial year ending on 30 June in which the initial registration fee is payable.
 - (6) A charge, at the standard rate, is payable in respect of the following:
   - (a) the assessment of an application for the grant or renewal of, or any amendment to, a type certificate issued under rules made under the Act:
-  - (b) the assessment of an application for the grant of a type acceptance certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), with a minimum charge equal to 2 hours at the standard rate payable in advance:
+  - (b) the assessment of an application for the grant of a type acceptance certificate issued under rules made under the Act, with a minimum charge equal to 2 hours at the standard rate payable in advance:
   - (c) the assessment of an application for the grant or renewal of, or any amendment to, a design certification of aircraft parts or equipment:
-  - (d) the assessment of an application for the grant of an airworthiness certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), with a minimum charge equal to 2 hours at the standard rate payable in advance:
-  - (e) the assessment of an application for the renewal of, or any amendment to, an airworthiness certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (d) the assessment of an application for the grant of an airworthiness certificate issued under rules made under the Act, with a minimum charge equal to 2 hours at the standard rate payable in advance:
+  - (e) the assessment of an application for the renewal of, or any amendment to, an airworthiness certificate issued under rules made under the Act:
   - (f) the assessment of an application for the grant or renewal of, or any amendment to, an approval of a minimum equipment list:
   - (g) the assessment of an application for the grant or renewal of, or any amendment to, an approval of aircraft modifications:
   - (h) the assessment of an application for the grant or renewal of, or any amendment to, an approval of a flight manual or any amendment to a flight manual:
@@ -751,7 +751,7 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 ### Part 4 Aerodrome charges
 
 - (8) A charge, at the standard rate, is payable in respect of the following:
-  - (a) the assessment of an application for the grant or renewal of, or any amendment to, an aerodrome operating certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (a) the assessment of an application for the grant or renewal of, or any amendment to, an aerodrome operating certificate issued under rules made under the Act:
   - (b) the monitoring of an aerodrome-operating certificate holder.
 
 <a id="DLM4868850"></a>
@@ -766,8 +766,8 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
   - (e) the issue or renewal of, or any amendment to, a certificate of approval or authorisation in respect of a simulator:
   - (f) the grant or renewal of, or any amendment to, an approval or authorisation in respect of a training and checking organisation:
   - (g) the monitoring of an approved training and checking organisation:
-  - (h) the assessment of an application for the grant or renewal of, or any amendment to, a maintenance organisation certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
-  - (i) the monitoring of the holder of a maintenance organisation certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+  - (h) the assessment of an application for the grant or renewal of, or any amendment to, a maintenance organisation certificate issued under rules made under the Act:
+  - (i) the monitoring of the holder of a maintenance organisation certificate issued under rules made under the Act.
 
 <a id="DLM4868851"></a>
 
@@ -823,7 +823,7 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 
 - (12) A charge, at the standard rate, is payable in respect of the following:
   - (a) the assessment of an application for the grant or renewal of, or any amendment to, a certificate authorising the provision of meteorological services to civil aviation:
-  - (b) the monitoring of the holder of a meteorological certificate issued under rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+  - (b) the monitoring of the holder of a meteorological certificate issued under rules made under the Act.
 
 <a id="DLM4868855"></a>
 
@@ -832,14 +832,14 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 - (13) A charge, at the standard rate, is payable in respect of the following:
   - (a) the certification and clearance, or other processing, of material to be published in the Aeronautical Information Publication:
   - (b) the production of, or amendment to, any aviation publication other than the Aeronautical Information Publication New Zealand:
-  - (c) any investigation carried out for the purpose of assessing an application for an exemption from any rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (c) any investigation carried out for the purpose of assessing an application for an exemption from any rules made under the Act:
   - (d) any investigation carried out for the purpose of assessing an application for a determination in respect of the construction, alteration, activation, or deactivation of an aerodrome:
-  - (e) any investigation carried out for the purpose of assessing an application for acceptance of a means of compliance (other than a means of compliance considered to be acceptable in the relevant advisory information) with any rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (e) any investigation carried out for the purpose of assessing an application for acceptance of a means of compliance (other than a means of compliance considered to be acceptable in the relevant advisory information) with any rules made under the Act:
   - (f) any investigation carried out for the purpose of assessing an application for approval of any written examinations or their equivalents:
-  - (g) any aeronautical study or safety review conducted for the purposes of rules made under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+  - (g) any aeronautical study or safety review conducted for the purposes of rules made under the Act:
   - (h) any aeronautical study conducted to determine whether the proposed construction or alteration of a structure, or any other proposed activity, could constitute a hazard in navigable airspace.
   - (i) any inspections or monitoring carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act for which a specific charge is not otherwise prescribed:
-  - (j) any assessment of an application in respect of the grant or renewal of, or any amendment to, any approval, or any monitoring, for any purpose under [the Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or any rules made under the Act, that is carried out by any employee of the Authority and for which a fee or charge is not otherwise prescribed or fixed.
+  - (j) any assessment of an application in respect of the grant or renewal of, or any amendment to, any approval, or any monitoring, for any purpose under the Act or any rules made under the Act, that is carried out by any employee of the Authority and for which a fee or charge is not otherwise prescribed or fixed.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -861,19 +861,13 @@ Pursuant to sections 38 and 100 of the Civil Aviation Act 1990, His Excellency t
 
 **Regulations**
 
-<a id="DLM4868858"></a>
-
 #### 1 Title
 
 These regulations are the [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200).
 
-<a id="DLM4868859"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 1 November 2012.
-
-<a id="DLM4868865"></a>
 
 #### 22 Transitional fee for maintenance of Register
 
@@ -935,9 +929,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200) (SR 2012/305)
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2013](../2013/103-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2013.md#DLM5139607) (SR 2013/103)
 
-[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2011](../2011/199-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2011.md#DLM3757207) (SR 2011/199)
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200) (SR 2012/305)
 
 [Civil Aviation Charges Amendment Regulations 2009](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003400) (SR 2009/132)
 
