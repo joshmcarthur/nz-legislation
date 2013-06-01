@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2012
+**Version as at:** 1 June 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -72,7 +72,43 @@ In this rule, unless the context otherwise requires,—
 
 **Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
-**all terrain vehicle** means a special purpose vehicle (with or without motorcycle controls and equipment) that—
+**agricultural motor vehicle**—
+
+- (a) means a vehicle that is designed, constructed, or adapted for agricultural purposes; and
+- (b) includes—
+  - (i) an agricultural trailer; and
+  - (ii) an agricultural tractor; but
+- (c) does not include any vehicle that is—
+  - (i) of a class specified in Table A of Part 2 of the Land Transport Rule: Vehicle Standards Compliance 2002; and
+  - (ii) designed or constructed for general road use
+
+**agricultural purpose**—
+
+- (a) includes—
+  - (i) land cultivation:
+  - (ii) growing and harvesting crops (including horticulture and viticulture):
+  - (iii) rearing livestock:
+  - (iv) any land management operation undertaken in connection with—
+    - (A) the operation or management of a farm; or
+    - (B) a purpose described in subparagraphs (i) to (iii); but
+- (b) does not include forestry, or any land management operation not referred to in paragraph (a)(iv)
+
+**agricultural tractor** means a vehicle that is designed and constructed principally for the purposes of—
+
+- (a) towing an agricultural trailer; or
+- (b) drawing, or powering, an implement ordinarily used for an agricultural purpose
+
+**agricultural trailer**—
+
+- (a) means a trailer that is used principally for agricultural purposes; and
+- (b) includes a wheeled agricultural implement, the wheels of which are in contact with the road when the implement is being towed; but
+- (c) does not include—
+  - (i) a trailer that is—
+    - (A) designed principally for the carriage of goods; and
+    - (B) operated at a speed exceeding 40 kph; or
+  - (ii) a logging trailer
+
+**all terrain vehicle** means a vehicle (with or without motorcycle controls and equipment) that—
 
 - (a) is principally designed for off-road use; and
 - (b) has 3 or more wheels; and
@@ -506,6 +542,11 @@ In this rule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Clause 1.6 **agricultural motor vehicle**: inserted, on 1 June 2013, by [clause 6(1)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 1.6 **agricultural purpose**: inserted, on 1 June 2013, by [clause 6(1)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 1.6 **agricultural tractor**: inserted, on 1 June 2013, by [clause 6(1)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 1.6 **agricultural trailer**: inserted, on 1 June 2013, by [clause 6(1)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 1.6 **all terrain vehicle**: amended, on 1 June 2013, by [clause 6(2)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -2007,6 +2048,16 @@ SR 1976/227 [r 30C](../1976/227-traffic-regulations-1976.md#DLM51063)
 
 (1) A person must not drive or ride on an all terrain vehicle, on a motorcycle, in a sidecar, or on a moped on a road unless the person is wearing a safety helmet of an approved standard that is securely fastened.
 
+(1A) However, subclause (1) does not apply in respect of the driver or rider of an all terrain vehicle if—
+
+- (a) the all terrain vehicle is fitted with a roll bar; and
+- (b) the driver and every rider are each—
+  - (i) occupying a seat equipped with a seat belt; and
+  - (ii) wearing that seat belt (unless, in the case of the driver, he or she is not required to do so under [clause 7.11(3)(b)](#DLM303629)); and
+  - (iii) while the vehicle is in motion,—
+    - (A) wearing that seat belt correctly, so that he or she is properly restrained; and
+    - (B) keeping that seat belt securely fastened.
+
 (2) The approved standards for safety helmets are—
 
 - (a) UN/ECE Regulation No 22, Uniform provisions concerning the approval of protective helmets and their visors for drivers and passengers of Motor Cycles and Mopeds (E/ECE324–E/ECE/TRANS/505/Rev.1/Add.21):
@@ -2035,6 +2086,12 @@ SR 1976/227 [r 30C](../1976/227-traffic-regulations-1976.md#DLM51063)
 (9) Subclause (8) does not apply if the vehicle was being driven at a speed exceeding 50 km per hour.
 
 SR 1976/227 [r 31(1), (4), (6)](../1976/227-traffic-regulations-1976.md#DLM51070)
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.12(1A): inserted, on 1 June 2013, by [clause 7](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102739) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+
+</details>
 
 <a id="DLM303631"></a>
 
@@ -2307,6 +2364,20 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
 - (f) an amber beacon fitted to a vehicle operated in accordance with a traffic management plan approved by a road controlling authority; or
 - (g) an amber beacon fitted to a vehicle for use when the vehicle is stationary or being driven slowly and the operation of the beacon is necessary to warn other road users of a hazard due to the presence of the vehicle or of persons carrying out a lawful activity on the road in the vicinity of the vehicle.
 
+(1A) Subclauses (1B) and (1C) apply to an agricultural motor vehicle that—
+
+- (a) was first registered on or after 1 June 2013; and
+- (b) is not an agricultural trailer.
+
+(1B) The driver of a vehicle to which this subclause applies must, at all times when that vehicle is being operated, use 1 or more amber beacons, the light from which must be clearly visible from both the front and the rear of the vehicle for a distance of not less than 100 metres.
+
+(1C) However, if the beacon or beacons are obscured by an agricultural trailer towed by, or an implement fitted to, the vehicle referred to in subclause (1B), the driver must also use 1 or more illuminated amber beacons on the trailer or implement, as the case may be, so as to ensure full compliance with subclause (1B).
+
+(1D) To avoid doubt,—
+
+- (a) a driver who complies with subclause (1C) does not commit an offence for failing to comply with subclause (1B):
+- (b) subclauses (1B) and (1C) do not limit the requirements of subclause (1)(g).
+
 (2) A device that allows headlamps to flash alternately may be used by—
 
 - (a) an emergency vehicle being operated in an emergency:
@@ -2319,6 +2390,10 @@ SR 1976/227 [r 67](../1976/227-traffic-regulations-1976.md#DLM51568)
 <details><summary>Amendment history</summary>
 
 - Clause 8.5(1)(ab): inserted, on 1 November 2009, by [clause 31](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257002) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 8.5(1A): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 8.5(1B): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 8.5(1C): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 8.5(1D): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(2): amended, on 1 October 2007, by [clause 8](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971938) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 
 </details>
@@ -2939,7 +3014,7 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road User) Rule 2004. The reprint incorporates all the amendments to the rule as at 1 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2979,6 +3054,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Road User) Amendment Rule 2013](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102723) (SR 2013/101)
 
 [Land Transport (Road User) Amendment Rule 2012](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773732) (SR 2012/303)
 
