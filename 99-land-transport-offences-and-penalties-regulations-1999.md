@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2012
+**Version as at:** 1 June 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -285,7 +285,7 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 
 #### 10 Offences parking wardens may enforce
 
-For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Act, the offences set out in [Schedule 7](#DLM3787469) are offences that a parking warden may enforce.
+For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Act, the offences set out in [Schedule 7](#DLM3787469) are offences that a parking warden may enforce.
 
 <details><summary>Amendment history</summary>
 
@@ -641,6 +641,8 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 | [8.4(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Use work lamp on vehicle other than to illuminate a scene | 1,000 | — | 150 | — |
 | [8.4(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303648) | Unauthorised use of flashing lights on school bus sign | 500 | — | 150 | — |
 | [8.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of beacon | 1,000 | — | 150 | — |
+| [8.5(1B)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Drive agricultural motor vehicle without using 1 or more amber beacons | 1,000 | — | 150 | — |
+| [8.5(1C)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Drive agricultural trailer without using 1 or more amber beacons on trailer or implement | 1,000 | — | 150 | — |
 | [8.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of alternate flashing headlamps | 1,000 | — | 150 | — |
 | [8.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303650) | Unauthorised use of hazard lamps | 1,000 | — | 150 | — |
 | [8.7(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, unlit vehicle during hours of darkness | 1,000 | — | 150 | — |
@@ -994,6 +996,7 @@ For the purpose of  [section 167(1)(i)](../../../act/public/1998/110-land-transp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 June 2013, by [regulation 4](../2013/104-land-transport-offences-and-penalties-amendment-regulations-2013.md#DLM4693403) of the Land Transport (Offences and Penalties) Amendment Regulations 2013 (SR 2013/104).
 - Schedule 1: amended, on 1 October 2012, by [regulation 4(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 1: amended, on 1 October 2012, by [regulation 4(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 1: amended, on 1 October 2012, by [regulation 4](../2011/366-land-transport-offences-and-penalties-amendment-regulations-no-3-2011.md#DLM4066308) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2011 (SR 2011/366).
@@ -2197,7 +2200,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2237,6 +2240,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2013](../2013/104-land-transport-offences-and-penalties-amendment-regulations-2013.md#DLM5127442) (SR 2013/104)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2012](../2012/327-land-transport-offences-and-penalties-amendment-regulations-no-2-2012.md#DLM4816245) (SR 2012/327)
 
