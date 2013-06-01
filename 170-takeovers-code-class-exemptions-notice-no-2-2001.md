@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2011-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 November 2011
+**Version as at:** 1 June 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -219,26 +219,13 @@ This notice comes into force on 1 July 2001.
 
 #### 10A Rule 16(b) exemption
 
-(1) In relation to an increase in voting control resulting from the allotment of voting securities under a specified transaction,—
-
-- (a) every person is exempted from [rule 7(d)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code to the extent that that rule requires compliance with [rule 16(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) of the Code; and
-- (b) every person who issues a notice of meeting containing the proposed resolution to approve the specified transaction is exempted from [rule 16(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) of the Code.
-
-(2) The exemptions are subject to the conditions in [Schedule 2](#DLM3463341).
-
-(3) For the purpose of subclause (1) and [Schedule 2](#DLM3463341), **specified transaction** means any transaction of a kind referred to in subclause (4) that is identified in a notice of meeting containing a proposed resolution to approve the transaction; and if there is more than 1 such transaction referred to in the notice of meeting, means each of those transactions.
-
-(4) The kinds of transactions that can be specified transactions are as follows:
-
-- (a) a rights issue:
-- (b) an underwriting arrangement (where the [Takeovers Code (Professional Underwriters) Exemption Notice 2004](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259008) is not relied on):
-- (c) the conversion of options and other convertible securities.
-
 <details><summary>Amendment history</summary>
 
-- Clause 10A: inserted, on 29 November 2010, by [clause 5](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259028) of the Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010 (SR 2010/451).
+- Clause 10A: revoked, on 1 June 2013, by [regulation 35](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148499) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM59521"></a>
 
@@ -431,18 +418,13 @@ This notice comes into force on 1 July 2001.
 
 #### 26 Exemption for certain oversubscribed partial offers
 
-(1) Every offeror who makes a partial offer is exempted from [rules 12](../2000/210-takeovers-code-approval-order-2000.md#DLM10330) and [13](../2000/210-takeovers-code-approval-order-2000.md#DLM10335) of the Code in respect of voting securities that are identified in a certificate that—
-
-- (a) complies with [clause 4](#DLM3940019) of Schedule 3; and
-- (b) is provided to the offeror by an offeree who is a custodian (as defined in [clause 1](#DLM3940010) of Schedule 3).
-
-(2) The exemption is subject to the conditions in [Schedule 3](#DLM3940009).
-
 <details><summary>Amendment history</summary>
 
-- Clause 26: substituted, on 12 August 2011, by [clause 4](#DLM59510) of the Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011 (SR 2011/271).
+- Clause 26: revoked, on 1 June 2013, by [regulation 35](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148499) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM59540"></a>
 
@@ -630,167 +612,9 @@ If the buyback takes place over a period of more than 12 months, every annual re
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: added, on 29 November 2010, by [clause 6](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259029) of the Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010 (SR 2010/451).
+- Schedule 2: revoked, on 1 June 2013, by [regulation 35](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148499) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
-
-<a id="DLM3463342"></a>
-
-#### 1 Interpretation
-
-(1) In this schedule, unless the context otherwise requires,—
-
-**allotment** means the allotment of voting securities under a specified transaction; and, where the specified transaction involves allotments that will occur over a period of time, means all of those allotments
-
-**allotment period** means the period starting on the date of the meeting that approves a specified transaction, and ending on the date of the last allotment under the specified transaction
-
-**annual report** includes any concise annual report
-
-**approved maximum number** means, in relation to a specified transaction, the maximum number of voting securities that could be allotted to person P under the specified transaction, and is the number required to be disclosed under [clause 2(c)(i)](#DLM3463371)
-
-**approved maximum percentage** means, in relation to a specified transaction, the maximum percentage of all voting securities on issue that person P could hold or control on completion of the specified transaction, and is the percentage figure required to be disclosed under [clause 2(c)(iii)](#DLM3463371)
-
-**calculation date** means the date, identified in the notice of meeting referred to in [clause 2](#DLM3463371), used for determining the matters referred to in [clause 3](#DLM3463373)
-
-**combined specified transactions** means the class of all specified transactions that are identified in a notice of meeting containing a proposed resolution to approve those transactions
-
-**Company** means the code company whose voting securities are to be allotted under a specified transaction
-
-**other-means increase** means an increase in voting control in the Company that is effected by a means other than an allotment under a specified transaction
-
-**person P** means an allottee under a specified transaction who is relying on the [rule 16(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) exemption
-
-**person P's exempt associates** means the class of persons who are associates of person P who are also relying on the [rule 16(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) exemption in relation to the specified transaction
-
-**rule 16(b) exemption** means the exemption granted by [clause 10A](#DLM3463383) of this notice
-
-**specified transaction** has the meaning given in [clause 10A(4)](#DLM3463383) of this notice
-
-**voting security** means a voting security in the Company.
-
-(2) If person P or any of person P's exempt associates is relying on the [rule 16(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) exemption in relation to more than 1 specified transaction, a reference in this schedule to the specified transaction is a reference to each of those specified transactions.
-
-<a id="DLM3463371"></a>
-
-#### 2 Notice of meeting to approve specified transaction
-
-The notice of meeting containing the proposed resolution to approve the specified transaction (as referred to in [rule 16](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) of the Code) must contain, or be accompanied by, the following:
-
-- (a) full particulars of the specified transaction:
-- (b) a statement of the name of person P:
-- (c) the following particulars of the voting securities to be allotted under the specified transaction:
-  - (i) the maximum number of voting securities that could be allotted to person P under the specified transaction (the **approved maximum number**):
-  - (ii) that number expressed as a percentage of all voting securities on issue after the allotment under the specified transaction:
-  - (iii) the potential maximum percentage (the **approved maximum percentage**) of all voting securities on issue that could be held or controlled by person P on completion of the specified transaction:
-  - (iv) the maximum percentage of all voting securities on issue that person P and person P's associates, excluding person P's exempt associates, could hold or control in aggregate on completion of the specified transaction:
-  - (v) the maximum percentage of all voting securities on issue that person P and all person P's associates could hold or control in aggregate on completion of the specified transaction:
-- (d) if there is more than 1 specified transaction, the particulars of voting securities referred to in paragraph (c) as if references to the specified transaction were references to the combined specified transactions:
-- (e) a statement, in addition to the statement required by [rule 16(f)](../2000/210-takeovers-code-approval-order-2000.md#DLM10341) of the Code, that the disclosures made in the notice of meeting have been modified in reliance on the exemption set out in [clause 10A](#DLM3463383) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001:
-- (f) the assumptions on which the particulars referred to in paragraphs (c) and (d) are based, which must include the assumptions referred to in [clause 3(2)](#DLM3463373):
-- (g) the calculation date.
-
-<a id="DLM3463373"></a>
-
-#### 3 Assumptions
-
-(1) The assumptions set out in subclause (2) must be applied for the purpose of providing the particulars of the specified transaction and, if necessary, of the combined specified transactions, as those particulars are specified in [clause 2(c)](#DLM3463371).
-
-(2) The assumptions are as follows:
-
-- (a) that the number of voting securities is the number of voting securities on issue on the calculation date:
-- (b) that there is no change in the total number of voting securities on issue between the calculation date and the end of the allotment period, other than as a result of the specified transaction:
-- (c) that, in relation to [clause 2(c)(i) to (iii)](#DLM3463371), person P is allotted the approved maximum number under the specified transaction, as follows:
-  - (i) in the case of a rights issue, person P takes up all of its rights and no other person takes up their rights:
-  - (ii) in the case of the conversion of convertible securities, person P converts all of its securities and no other holder of convertible securities converts theirs:
-  - (iii) in the case of an underwriting arrangement, person P is allotted the approved maximum number of securities under the arrangement:
-- (d) that, in relation to [clause 2(c)(iv)](#DLM3463371), person P and each of person P’s associates who is not an exempt associate are allotted the maximum number of voting securities under the specified transaction in the manner described in paragraph (c)(i) to (iii) (which must be read as if the references to person P were references to person P together with each of person P’s associates who is not an exempt associate):
-- (e) that, in relation to [clause 2(c)(v)](#DLM3463371), person P and each of person P’s associates are allotted the maximum number of voting securities under the specified transaction in the manner described in paragraph (c)(i) to (iii) (which must be read as if the references to person P were references to person P together with all person P’s associates):
-- (f) any other assumptions that are reasonably necessary to ensure that shareholders are provided with the material information required for them to be able to determine whether to approve the resolution.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 3(2)(d): substituted, on 4 November 2011, by [clause 4](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115814) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011 (SR 2011/406).
-- Schedule 2 clause 3(2)(e): substituted, on 4 November 2011, by [clause 4](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115814) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011 (SR 2011/406).
-
-</details>
-
-<a id="DLM3463374"></a>
-
-#### 4 Restriction on increase above approved maximum percentage
-
-Until the end of the allotment period, person P must not hold or control a percentage of voting securities that exceeds the approved maximum percentage, except as a result of an other-means increase that complies with [clause 7](#DLM3463377).
-
-<a id="DLM3463375"></a>
-
-#### 5 Annual report disclosures for ongoing allotments
-
-(1) If allotments under a specified transaction, or under combined specified transactions, occur over a period of more than 12 months, every annual report of the Company issued during the allotment period, and the first annual report issued after the end of the allotment period, must include the matters set out in subclause (2) in a prominent position.
-
-(2) The matters to be included in annual reports are as follows:
-
-- (a) a summary of the terms of the specified transaction, as approved at the meeting at which approval for the allotment of voting securities under the specified transaction was given:
-- (b) a statement, as at the end of the financial year to which the report relates, of—
-  - (i) the number of voting securities allotted to person P under the specified transaction; and
-  - (ii) the number of voting securities on issue that are held or controlled by person P, and the percentage of all voting securities on issue that that number represents; and
-  - (iii) the percentage of all voting securities on issue that are held or controlled, in aggregate, by person P and person P's associates; and
-  - (iv) the maximum percentage of all voting securities on issue that could be held or controlled by person P on completion of the specified transaction and, if there is more than 1 specified transaction under which allotments could yet be made, on completion of all those specified transactions; and
-  - (v) the maximum percentage of all voting securities on issue that could be held or controlled, in aggregate, by person P and person P's associates on completion of the specified transaction and, if there is more than 1 specified transaction under which allotments could yet be made, on completion of all those specified transactions:
-- (c) a statement of the assumptions on which the particulars referred to in paragraph (b) are based.
-
-<a id="DLM3463376"></a>
-
-#### 6 Internet site disclosures for ongoing allotments
-
-(1) This condition applies only if—
-
-- (a) allotments under the specified transaction, or under combined specified transactions, occur over a period of more than 12 months; and
-- (b) the Company has an Internet site.
-
-(2) Following the issue of the first annual report during the allotment period and up to the issue of the first annual report after the end of the allotment period, the Company must disclose on its Internet site the information required under [clause 5](#DLM3463375) to be disclosed in an annual report.
-
-(3) During the allotment period and up to the issue of the first annual report after the end of the allotment period, the Company must—
-
-- (a) announce on its Internet site any aggregate increase of 1% or more in the voting securities held or controlled by person P since the date of the last disclosure under this paragraph or, where no prior disclosure has been made, since the date of the first aggregate increase of 1% or more in the voting securities held by person P; and
-- (b) maintain every such announcement on its Internet site in a prominent position.
-
-(4) The announcement referred to in subclause (3)(a) must be made as soon as the Company is aware, or ought to be aware, that the relevant increase has occurred.
-
-<a id="DLM3463377"></a>
-
-#### 7 Other-means increases
-
-(1) During the allotment period, person P must not increase its voting control in the Company by way of an other-means increase unless the other-means increase—
-
-- (a) is by an acquisition of voting securities approved in accordance with [rule 7(c)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code; or
-- (b) is by an allotment of voting securities approved in accordance with [rule 7(d)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code; or
-- (c) is permitted by another exemption granted by the Panel.
-
-(2) If approval of the Company's shareholders is required under subclause (1)(a) or (b), the notice of meeting containing the resolution to approve the other-means increase must contain or be accompanied by the following:
-
-- (a) a summary of the terms of the specified transaction, as approved at the meeting at which approval for the allotment of voting securities under the specified transaction was given:
-- (b) a statement, as at the date of the notice of meeting containing the resolution to approve the other-means increase, of the following particulars:
-  - (i) the numbers and percentages referred to in [clause 5(2)(b)](#DLM3463375):
-  - (ii) the maximum percentage of all voting securities on issue that could be held or controlled by person P after the other-means increase and completion of the specified transaction and, if there is more than 1 specified transaction under which allotments could yet be made, on completion of all those specified transactions:
-  - (iii) the maximum percentage of all voting securities on issue that could be held or controlled by person P and person P's associates after the other-means increase and completion of the specified transaction and, if there is more than 1 specified transaction under which allotments could yet be made, on completion of all those specified transactions:
-- (c) a statement of the assumptions on which the particulars referred to in paragraph (b) are based.
-
-(3) If an other-means increase is approved by shareholders in accordance with this clause, the reference in [clause 4](#DLM3463374) to the approved maximum percentage must be taken to be a reference to the approved maximum percentage adjusted to take account of the other-means increase.
-
-<a id="DLM3463378"></a>
-
-#### 8 Change of control in person P
-
-(1) During the allotment period, there must be no change of control in person P that results in another person becoming the holder or controller of an increased percentage of voting rights in the Company unless the change of control in person P—
-
-- (a) is by an acquisition of voting securities in person P approved by an ordinary resolution of the Company in accordance with [rule 7(c)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code; or
-- (b) is by an allotment of voting securities in person P approved by an ordinary resolution of the Company in accordance with [rule 7(d)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code; or
-- (c) is permitted under another exemption granted by the Panel.
-
-(2) If approval of the Company's shareholders is required under paragraph (a) or (b), the notice of meeting containing the resolution to approve the change of control must contain or be accompanied by the following information:
-
-- (a) a summary of the terms of the specified transaction, as approved at the meeting at which approval for the allotment of voting securities under the specified transaction was given:
-- (b) a statement, as at the date of the notice of meeting containing the resolution to approve the change of control, of the numbers and percentages referred to in [clause 5(2)(b)](#DLM3463375):
-- (c) a statement of the assumptions on which the particulars referred to in paragraph (b) are based.
 
 <a id="DLM3940009"></a>
 
@@ -800,79 +624,9 @@ Until the end of the allotment period, person P must not hold or control a perce
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: added, on 12 August 2011, by [clause 5](#DLM59512) of the Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011 (SR 2011/271).
+- Schedule 3: revoked, on 1 June 2013, by [regulation 35](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148499) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
-
-<a id="DLM3940010"></a>
-
-#### 1 Interpretation
-
-In this schedule, unless the context otherwise requires,—
-
-**custodian** means an offeree under a partial offer that is—
-
-- (a) a trustee corporation or nominee company that holds voting securities by reason of acting, directly or indirectly, on behalf of a client in the ordinary course of the trustee corporation's or nominee company's business; or
-- (b) a person who holds voting securities as the bare trustee of a trust to which the voting securities are subject
-
-**relevant client** means a client of a custodian on whose behalf, directly or indirectly, and through whatever arrangements, the custodian holds voting securities
-
-**voting security** means a voting security in the target company.
-
-<a id="DLM3940017"></a>
-
-#### 2 Offer document
-
-The offer document must include—
-
-- (a) a statement that, if the offer is accepted in respect of more voting securities than are sought by the offeror, the offeror intends to rely on the exemption in [clause 26](#DLM59538) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001; and
-- (b) the specified summary set out in [clause 3](#DLM3940018); and
-- (c) a request that any offeree who holds voting securities as a custodian provides, no later than the close of the last day of the offer period, a certificate that complies with [clause 4](#DLM3940019) to—
-  - (i) the offeror; and
-  - (ii) the person who administers the target company's share register.
-
-<a id="DLM3940018"></a>
-
-#### 3 Content of specified summary
-
-The specified summary must be as follows:
-
-The exemption in clause 26 of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 addresses anomalies that can arise under the scaling formulas contained in rules 12 and 13 of the Code. The formulas apply when a partial offer for voting securities in a target company is oversubscribed.
-
-The scaling formulas do not take into account the underlying beneficial ownership of voting securities. They treat any trustee corporation, nominee company, or bare trustee recorded on the share register (a **custodian**) as a single offeree, even though a custodian may hold voting securities on behalf of multiple beneficial owners.
-
-As a result, the scaling formulas can produce materially different scaling outcomes for beneficial owners of voting securities who hold securities through a custodian compared with the outcomes that would be achieved if the beneficial owners held their voting securities directly.
-
-The exemption in clause 26 of the notice enables the offeror to avoid these anomalies by, in effect, scaling acceptances relating to beneficial owners who hold their voting securities through a custodian on the same basis as beneficial owners who hold their voting securities directly.
-
-Under this offer, the offeror has volunteered to rely on the exemption in clause 26. The effect of the exemption will be that beneficial owners who have accepted for more than the specified percentage of voting securities sought by the offeror under the offer may have fewer of their voting securities taken up under the scaling process than if the exemption did not apply.
-
-<a id="DLM3940019"></a>
-
-#### 4 Requirements of certificate
-
-A certificate provided under clause (2)(c) must—
-
-- (a) state the date of the certificate; and
-- (b) include a statement that the offeree holds voting securities as a custodian on behalf of relevant clients; and
-- (c) state the total number and class of voting securities that are held by the offeree on behalf of relevant clients; and
-- (d) state the number of relevant clients on whose behalf the offeree holds those voting securities; and
-- (e) identify as **Pool A**—
-  - (i) the number of relevant clients who have not accepted any voting securities under the offer, along with the number and class of voting securities held by the custodian on behalf of each such relevant client; and
-  - (ii) the number of relevant clients who have accepted the offer for the specified percentage, or any smaller percentage, of voting securities that are held by the custodian on behalf of each such relevant client, along with the number and class of voting securities that are held by the custodian on behalf of each such relevant client and to which the acceptance relates; and
-- (f) identify as **Pool B** the number of relevant clients who have accepted the offer in relation to more than the specified percentage of voting securities that are held by the custodian on behalf of each such relevant client, along with the number and class of voting securities that are held by the custodian on behalf of each such relevant client and to which that acceptance relates; and
-- (g) state the total number of voting securities and acceptance in each of Pool A and Pool B.
-
-<a id="DLM3940022"></a>
-
-#### 5 Offeror's obligations on receiving certificate
-
-(1) An offeror who receives a certificate that complies with [clause 4](#DLM3940019) must,—
-
-- (a) in relation to Pool A, take up all the voting securities accepted; and
-- (b) in relation to Pool B, take up all the voting securities accepted, as if each relevant client in pool B were an offeree, in accordance with [rules 12](../2000/210-takeovers-code-approval-order-2000.md#DLM10330) and [13](../2000/210-takeovers-code-approval-order-2000.md#DLM10335) of the Code.
-
-(2) Subclause (1) does not require an offeror to take up voting securities directly from a relevant client, but the offeror must instead take up the voting securities from the custodian that provided the certificate.
 
 Dated at Wellington this 27th day of June 2001.
 
@@ -943,8 +697,6 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807)
-- [Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)
 - [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)
 - [Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)
 
@@ -952,41 +704,11 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 29 June 2001.
 
-**Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007**
-
-Pursuant to section 45 of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
-
-**Notice**
-
-#### 1 Title
-
-This notice is the [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2007](../2007/158-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2007.md#DLM439721).
-
-#### 2 Commencement
-
-This notice comes into force on 1 July 2007.
-
-#### 6 Transitional provision
-
-(1) The principal notice continues in force, as if clause 26 had not been revoked, in respect of an offer if a takeover notice had been sent to the target company before 1 July 2007.
-
-(2) In subclause (1), **offer**, **takeover notice**, and **target company** have the same meaning as in rule 3(1) of the Takeovers Code.
-
-Dated at Auckland this 12th day of June 2007.
-
-The Common Seal of the Takeovers Panel was affixed in the presence of:
-
-\[Seal\]
-
-D O Jones,<br>Chairperson.
-
-Date of notification in *Gazette*: 21 June 2007.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 4 November 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Class Exemptions) Notice (No 2) 2001. The reprint incorporates all the amendments to the notice as at 1 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1027,9 +749,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807) (SR 2011/406)
-
-[Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](#DLM58763) (SR 2011/271)
+Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120): [regulation 35](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148499)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617) (SR 2011/262)
 
