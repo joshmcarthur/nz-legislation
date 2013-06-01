@@ -10,9 +10,9 @@ gazetted: "1972-08-07"
 
 # School Boarding Bursaries Regulations 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1972/179-school-boarding-bursaries-regulations-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1972/179-school-boarding-bursaries-regulations-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1972/179-school-boarding-bursaries-regulations-1972.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1972/179/en/1989-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1972/179-school-boarding-bursaries-regulations-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1972/179-school-boarding-bursaries-regulations-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1972/179-school-boarding-bursaries-regulations-1972.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1972/179/en/2013-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1989
+**Version as at:** 1 June 2013
 
 Arthur Porritt, Governor-General by his Deputy Alexander Turner
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- School Boarding Bursaries Regulations 1972: revoked, on 1 June 2013, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/105-school-boarding-bursaries-revocation-of-regulations-order-2013.md) of the School Boarding Bursaries (Revocation of Regulations) Order 2013 (SR 2013/105).
+
+</details>
 
 Pursuant to the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -301,11 +307,44 @@ Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 17 August 1972.
 
+**School Boarding Bursaries (Revocation of Regulations) Order 2013**
+
+Hon Sir William Young, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 15th day of April 2013
+
+Present:<br>His Excellency the Administrator of the Government in Council
+
+Pursuant to section 303 of the Education Act 1989, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
+
+#### 1 Title
+
+This order is the [School Boarding Bursaries (Revocation of Regulations) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/105-school-boarding-bursaries-revocation-of-regulations-order-2013.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 June 2013.
+
+#### 4 Transitional provisions
+
+Despite clause 3,—
+
+- (a) the terms and conditions of any bursary or scholarship awarded to a student before the commencement of this order under any of the regulations specified in the Schedule are unaffected by this order; and
+- (b) the regulations specified in the Schedule continue to apply to any bursary or scholarship awarded to a student under those regulations before the commencement of this order.
+
+Martin Bell, <br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 18 April 2013.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the School Boarding Bursaries Regulations 1972. The reprint incorporates all the amendments to the regulations as at 1 October 1989, as specified in the list of amendments at the end of these notes.
+This is a reprint of the School Boarding Bursaries Regulations 1972. The reprint incorporates all the amendments to the regulations as at 1 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -317,7 +356,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -345,6 +384,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+School Boarding Bursaries (Revocation of Regulations) Order 2013 (SR 2013/105): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/105-school-boarding-bursaries-revocation-of-regulations-order-2013.md)
 
 Education Act 1989 (1989 No 80): [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
