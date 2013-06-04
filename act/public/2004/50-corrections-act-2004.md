@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 March 2013
+**Version as at:** 4 June 2013
 
 **Assent:** 3 June 2004
 
@@ -69,10 +69,7 @@ This Act is the Corrections Act 2004.
 - (g) *\[Repealed\]*
 - (h) any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury)
 
-**authorised property** means any property that is—
-
-- (a) specified in this Act or in regulations made under this Act as property that may be issued to a prisoner; and
-- (b) kept by, or retained on behalf of, the prisoner in accordance with this Act and any regulations made under this Act
+**authorised property** means property that is declared by rules made under [section 45A](#DLM5265634) as property that may be issued to a prisoner
 
 **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -172,6 +169,8 @@ This Act is the Corrections Act 2004.
 
 **Health and Disability Commissioner** includes any employee of the Commissioner
 
+**health centre manager** means a person appointed as a health centre manager under [section 19A](#DLM5265609) and who is a medical practitioner or a nurse
+
 **hearing adjudicator** means a person designated as a hearing adjudicator under [section 15](#DLM295413)
 
 **Independent Police Conduct Authority** includes any employee of the Authority
@@ -196,6 +195,8 @@ This Act is the Corrections Act 2004.
 **Minister** means the Minister of the Crown for the time being responsible for the department
 
 **monitor** means any person appointed under [section 199E(1) or (2)](#DLM2633816)
+
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
 **offender**—
 
@@ -345,7 +346,7 @@ This Act is the Corrections Act 2004.
 - (d) any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
 - (e) in relation to any person, any thing that may not lawfully be retained in the person's possession:
 - (f) any article or thing that is in the possession of any person in contravention or intended contravention of [section 128](#DLM296503), [section 129(a)](#DLM296504), section 129(aa), [section 141](#DLM296517), [section 143](#DLM296520), or [section 144](#DLM296522):
-- (fa) any thing or substance that could be used to tamper with any sample that a prisoner is required to supply in accordance with a prescribed procedure under [section 124](#DLM296097):
+- (fa) any thing or substance that could be used to tamper with or dilute or contaminate any sample that a prisoner is required to supply in accordance with a prescribed procedure under [section 124](#DLM296097):
 - (g) any offensive weapon within the meaning of [section 202A](../1961/43-crimes-act-1961.md#DLM329710) of the Crimes Act 1961:
 - (h) any disabling substance within the meaning of that section:
 - (i) any article or thing declared to be an unauthorised item by regulations made under this Act
@@ -372,15 +373,18 @@ This Act is the Corrections Act 2004.
 
 - Section 3(1): amended, on 15 December 2005, by [section 3](../2005/97-corrections-amendment-act-2005.md#DLM361178) of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 3(1) **attendance for judicial purposes** paragraph (g): repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 3(1) **authorised property**: replaced, on 4 June 2013, by [section 4(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **contract prison**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) **family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1) **health centre manager**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **legal adviser** paragraph (a): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) **legal adviser** paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **monitor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) **nurse**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **offender** paragraph (c)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -398,6 +402,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **unauthorised item** paragraph (c): substituted, on 3 April 2009, by [section 4(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **unauthorised item** paragraph (f): amended, on 5 March 2013, by [section 4(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (fa): inserted, on 3 April 2009, by [section 4(7)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **unauthorised item** paragraph (fa): amended, on 4 June 2013, by [section 4(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -546,8 +551,10 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 - (c) the power to designate employees as hearing adjudicators under [section 15](#DLM295413); or
 - (d) the power to appoint inspectors of corrections under [section 28](#DLM295430); or
 - (e) the power to authorise extended periods of detention in a Police jail under [section 34(5)](#DLM295439); or
+- (ea) the power to reconsider a prisoner's security classification under [section 48(2)](#DLM295459); or
 - (f) the powers conferred by [section 58](#DLM295473) or [section 59(1)(b)](#DLM295474) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
-- (g) the power to grant approvals under [section 66(5)(a)](#DLM295485) (which relates to the types and conditions of work to be provided for prisoners); or
+- (g) the power to grant approvals under [sections 66(5)(a)](#DLM295485) and [66A(2)](#DLM5265651) (which relate to the types and conditions of work in which prisoners will be employed); or
+- (ga) the power to approve an employee for the purposes of any regulations made under this Act; or
 - (h) the power to appoint security monitors under [section 172](#DLM296562); or
 - (i) the power to issue guidelines or instructions under [section 196](#DLM297114); or
 - (j) the power to appoint monitors under [section 199E(1) or (2)](#DLM2633816); or
@@ -557,6 +564,9 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 
 <details><summary>Amendment history</summary>
 
+- Section 10(ea): inserted, on 4 June 2013, by [section 5(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 10(g): replaced, on 4 June 2013, by [section 5(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 10(ga): inserted, on 4 June 2013, by [section 5(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(j): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
 </details>
@@ -720,7 +730,7 @@ A hearing adjudicator has the following powers and functions:
 - (c) inquiring into all abuses or alleged abuses within the prison or in connection with it:
 - (d) inquiring into any matter referred to him or her by the chief executive:
 - (e) for any of the purposes of this section, taking evidence on oath or otherwise:
-- (f) determining, under [section 87(5)](#DLM296023), whether to authorise the use of a mechanical restraint for more than 24 hours:
+- (f) *\[Repealed\]*
 - (g) dealing with offences against discipline in accordance with this Act and any regulations made under this Act:
 - (h) reporting in writing to the chief executive on any of the matters referred to in paragraphs (a) to (g) or on any other matters related to the prison, as often as the Visiting Justice considers appropriate, and whenever requested to do so by the chief executive.
 
@@ -744,7 +754,26 @@ A hearing adjudicator has the following powers and functions:
 
 <details><summary>Amendment history</summary>
 
+- Section 19(4)(f): repealed, on 4 June 2013, by [section 6](../2013/5-corrections-amendment-act-2013.md#DLM4035937) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 19(7)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
+
+<a id="DLM5265609"></a>
+
+#### 19A Health centre managers
+
+(1) For every prison (not being a contract prison or Police jail), the chief executive must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a health centre manager.
+
+(2) A contractor must appoint a health centre manager for every contract prison managed by that contractor.
+
+(3) Each health centre manager must be a medical practitioner or a nurse.
+
+(4) Every health centre manager is responsible for ensuring the provision of health care and treatment to prisoners.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 4 June 2013, by [section 7](../2013/5-corrections-amendment-act-2013.md#DLM4035938) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -752,16 +781,17 @@ A hearing adjudicator has the following powers and functions:
 
 #### 20 Medical officers
 
-(1) For every prison (other than a Police jail), there must be 1 or more medical officers responsible for providing medical care and medical treatment to prisoners.
+(1) The chief executive must ensure that every prison (other than a Police jail) has a sufficient number of medical officers to meet prisoners' needs for medical care and medical treatment.
 
-(2) Each medical officer must be a medical practitioner.
+(2) Every contractor must ensure that every contract prison managed by that contractor has a sufficient number of medical officers to meet prisoners' needs for medical care and medical treatment.
 
-(3) Every medical officer must—
+(3) Each medical officer must be a medical practitioner.
 
-- (a) be appointed or engaged under [section 11(1)(b), (2)(b), or (4)](#DLM295408); or
-- (b) carry out his or her functions in accordance with arrangements approved by the chief executive.
+<details><summary>Amendment history</summary>
 
-1954 No 51 s 6A(1), (2)
+- Section 20: replaced, on 4 June 2013, by [section 8](../2013/5-corrections-amendment-act-2013.md#DLM4035940) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM295419"></a>
 
@@ -1017,9 +1047,9 @@ The chief executive must appoint as many suitable employees of the department as
 
 #### 33 Manager may make rules for prison
 
-(1) The chief executive may authorise the manager of a corrections prison to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
+(1) The chief executive may, subject to subsection (6), authorise the manager of a corrections prison to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
 
-(2) The Commissioner of Police may authorise the manager of a Police jail to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
+(2) The Commissioner of Police may, subject to subsection (6), authorise the manager of a Police jail to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
 
 (3) An authorisation given by the chief executive or the Commissioner of Police under subsection (1) or subsection (2) may be subject to—
 
@@ -1033,7 +1063,17 @@ The chief executive must appoint as many suitable employees of the department as
 
 (5) Any rules made under subsection (1) or subsection (2) must not be inconsistent with this Act, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), or any regulations made under any of those Acts.
 
+(6) No rules may be made under this section that relate to matters for which rules must or may be made under [section 45A](#DLM5265634).
+
 1954 No 51 s 7(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 4 June 2013, by [section 9(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035942) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 33(2): amended, on 4 June 2013, by [section 9(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035942) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 33(6): inserted, on 4 June 2013, by [section 9(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035942) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 ### Detention and custody of prisoners
 
@@ -1224,7 +1264,7 @@ SR 2000/81 r 142
 
 #### 42 Certain information to be given to recently received prisoners
 
-(1) The manager of a prison must ensure that, on the reception of a prisoner in the prison, or reasonably promptly after the prisoner is received, the prisoner is given, in writing, relevant information on the operation and rules of the prison made under [section 33](#DLM295437) and the entitlements of prisoners.
+(1) The manager of a prison must ensure that, on the reception of a prisoner in the prison, or reasonably promptly after the prisoner is received, the prisoner is given, in writing, relevant information on the operation and rules of the prison made under [section 33](#DLM295437), rules about authorised property made under [section 45A](#DLM5265634), and the entitlements of prisoners.
 
 (2) The manager of a prison must ensure that, on the reception into the prison of a prisoner who is a citizen of another country, or promptly after the prisoner is received, the prisoner is given, in writing, advice that—
 
@@ -1233,17 +1273,23 @@ SR 2000/81 r 142
 
 SR 2000/81 r 34
 
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 4 June 2013, by [section 10](../2013/5-corrections-amendment-act-2013.md#DLM4035943) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
 ### Prisoners' property
 
 <a id="DLM295451"></a>
 
 #### 43 Authorised property
 
-(1) A prisoner may be issued with, or allowed to keep, any property declared to be authorised property by regulations made under this Act subject to—
+(1) A prisoner may be issued with, or allowed to keep, authorised property subject to—
 
-- (a) the condition described in [section 44(1)](#DLM295452); and
+- (a) any condition set out in rules made under [section 45A](#DLM5265634); and
 - (b) any special conditions imposed by the prison manager relating to the use of the property; and
-- (c) any condition set out in regulations made under this Act.
+- (c) the condition described in [section 44(1)](#DLM295452).
 
 (2) Despite subsection (1), the prison manager may refuse to issue or allow a prisoner to keep an item of property if he or she has reasonable grounds to believe that—
 
@@ -1264,15 +1310,22 @@ SR 2000/81 r 34
   - (ii) the subject of a direction under [section 60](#DLM295475) for the reason described in section 60(1)(b) (which relates to assessing or ensuring the prisoner's mental health); or
   - (iii) subject to cell confinement imposed as a penalty under [subpart 5](#DLM296501) of Part 2; or
 - (b) if the prisoner is detained in a Police jail and, in the opinion of the manager, having regard to the facilities available at the Police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
-- (c) in any other circumstances specified in regulations made under this Act.
+- (c) in any other circumstances specified in regulations made under this Act or rules made under [section 45A](#DLM5265634).
 
 SR 2000/81 r 113
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): replaced, on 4 June 2013, by [section 11(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035944) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 43(3)(c): amended, on 4 June 2013, by [section 11(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035944) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM295452"></a>
 
 #### 44 Standard conditions of issue and transfer of issued items
 
-(1) The condition referred to in [section 43(1)(a)](#DLM295451) is that, before the item is issued to the prisoner, the prisoner must acknowledge in writing that—
+(1) The condition referred to in [section 43(1)(c)](#DLM295451) is that, before the item is issued to the prisoner, the prisoner must acknowledge in writing that—
 
 - (a) the prisoner accepts full responsibility for the property; and
 - (b) the corrections authorities are not liable for any loss of, or damage to, the property; and
@@ -1281,9 +1334,9 @@ SR 2000/81 r 113
 
 (2) This section does not—
 
-- (a) apply to any item of property declared by regulations made under this Act as prison property to which this section does not apply; or
+- (a) apply to any item of property declared by rules made under [section 45A](#DLM5265634) as prison property to which this section does not apply; or
 - (b) apply to any property while it is under the immediate control and supervision of any of the corrections authorities; or
-- (c) limit any conditions set out in regulations made under this Act relating to the issue, keeping, or transfer of authorised property.
+- (c) limit any conditions set out in rules made under [section 45A](#DLM5265634) relating to the issue, keeping, or transfer of authorised property.
 
 (3) In this section, **the corrections authorities** include the following:
 
@@ -1300,6 +1353,9 @@ SR 2000/81 r 114
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1): amended, on 4 June 2013, by [section 12(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035945) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 44(2)(a): amended, on 4 June 2013, by [section 12(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035945) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 44(2)(c): amended, on 4 June 2013, by [section 12(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035945) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 44(3)(g): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1326,6 +1382,35 @@ SR 2000/81 r 114
 - (b) the prisoner cannot be identified or located.
 
 SR 2000/81 r 120
+
+<a id="DLM5265634"></a>
+
+#### 45A Rules about authorised property
+
+(1) The chief executive—
+
+- (a) must, in respect of all corrections prisons, make rules declaring the items of property that prisoners may be issued with or allowed to keep; and
+- (b) may make rules imposing conditions that attach to an item of property so declared; and
+- (c) must publish the rules on an Internet site; and
+- (d) must make the rules available for public inspection free of charge and for purchase at a reasonable price; and
+- (e) must give notice in the *Gazette* whenever rules are made or amended under this section, stating—
+  - (i) the Internet site on which the rules are published; and
+  - (ii) the place where the rules can be inspected; and
+  - (iii) the place where the rules can be purchased.
+
+(2) The Commissioner of Police—
+
+- (a) must, in respect of all Police jails, make rules declaring the items of property that prisoners may be issued with or allowed to keep; and
+- (b) may make rules specifying conditions that attach to an item of property so declared; and
+- (c) must arrange for the rules to be made available and published in accordance with subsection (1)(c) to (e).
+
+(3) Rules made under subsection (1) or (2) are deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 4 June 2013, by [section 13](../2013/5-corrections-amendment-act-2013.md#DLM4035946) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 ### Trust account and purchasing system
 
@@ -1607,10 +1692,12 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 
 #### 60 Segregation for purpose of medical oversight
 
-(1) A prison manager may direct that the opportunity of a prisoner to associate with other prisoners be restricted or denied if a medical officer of the prison recommends that a direction of this kind is desirable for either or both of the following reasons:
+(1) A prison manager may direct that the opportunity of a prisoner to associate with other prisoners be restricted or denied if the health centre manager of the prison recommends that a direction of this kind is desirable for either or both of the following reasons:
 
 - (a) in order to assess or ensure the prisoner's physical health:
 - (b) in order to assess or ensure the prisoner's mental health (including, without limitation, the risk of self-harm).
+
+(1A) Before a health centre manager makes a recommendation under subsection (1) that relates to a matter outside his or her scope of practice, he or she must consult a medical practitioner whose scope of practice includes that matter.
 
 (2) If a direction is given under this section,—
 
@@ -1619,12 +1706,24 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 
 (3) A direction under this section continues in force while the prisoner continues to be detained in the prison unless the prison manager or the chief executive revokes it.
 
-(4) The prison manager may not revoke a direction under this section unless the medical officer advises that there has ceased to be any justification, under subsection (1), for continuing to restrict or deny the opportunity of the prisoner to associate with other prisoners.
+(4) The prison manager may not revoke a direction under this section unless the health centre manager advises that there has ceased to be any justification, under subsection (1), for continuing to restrict or deny the opportunity of the prisoner to associate with other prisoners.
 
-(5) While a direction under this section is in force, unless the medical officer directs otherwise, the prison manager must ensure that a registered health professional visits the prisoner concerned—
+(5) While a direction under this section is in force, the health centre manager must, unless he or she is satisfied that it is not necessary in the circumstances, ensure that a registered health professional visits the prisoner concerned—
 
 - (a) at least once per day; or
 - (b) if the prisoner is assessed to be at risk of self-harm, at least twice per day.
+
+(6) In this section, **scope of practice** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 4 June 2013, by [section 14(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 60(1A): inserted, on 4 June 2013, by [section 14(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 60(4): amended, on 4 June 2013, by [section 14(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 60(5): replaced, on 4 June 2013, by [section 14(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 60(6): inserted, on 4 June 2013, by [section 14(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035950) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM295476"></a>
 
@@ -1767,15 +1866,51 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 </details>
 
+<a id="DLM5265651"></a>
+
+#### 66A Self-employment
+
+(1) Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)) may, subject to the prison manager's approval, be self-employed while in custody and be employed in that work within the prison or outside the prison in which he or she is detained.
+
+(2) The prison manager must not approve a prisoner to be self-employed under this section unless the work—
+
+- (a) is of a kind described in subsection (3) that is approved by the chief executive; and
+- (b) is done under the conditions approved by the chief executive.
+
+(3) The work referred to in subsection (2) is work that is intended to provide the prisoner with work experience or to assist his or her rehabilitation or reintegration into the community.
+
+(4) Any work in which a prisoner is employed under this section must be carried out in accordance with any prescribed requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 4 June 2013, by [section 15](../2013/5-corrections-amendment-act-2013.md#DLM4035955) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
 <a id="DLM295486"></a>
 
 #### 67 Earnings of employed prisoner
 
 (1) The net amount of wages or salary payable to any prisoner for work done by the prisoner during any period or periods for which the prisoner is temporarily released from custody under [section 62](#DLM295478) must be paid to the chief executive by the prisoner's employer, in any manner that is agreed between the chief executive and the employer, to the credit of the prisoner.
 
-(2) Every prisoner who is temporarily released from custody under [section 62](#DLM295478) to engage in self-employment must pay to the chief executive to the credit of the prisoner, at the times that the chief executive directs, those sums on account of his or her earnings in that employment that the chief executive determines.
+(2) Every prisoner described in subsection (4) must pay to the chief executive to the credit of the prisoner, at the times that the chief executive directs, those sums on account of his or her earnings in that employment that the chief executive determines.
+
+(3) A person who receives money on behalf of a prisoner engaged in self-employment must, after deducting any commission, pay to the chief executive to the credit of the prisoner, those sums on account of the prisoner's earnings in that employment that the chief executive determines.
+
+(4) Subsections (2) and (3) apply to a prisoner who is—
+
+- (a) temporarily released from custody under [section 62](#DLM295478) to engage in self-employment; or
+- (b) engaged in self-employment at the prison.
 
 1954 No 51 s 21C(1), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): replaced, on 4 June 2013, by [section 16](../2013/5-corrections-amendment-act-2013.md#DLM4035957) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 67(3): inserted, on 4 June 2013, by [section 16](../2013/5-corrections-amendment-act-2013.md#DLM4035957) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 67(4): inserted, on 4 June 2013, by [section 16](../2013/5-corrections-amendment-act-2013.md#DLM4035957) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM295487"></a>
 
@@ -1783,8 +1918,9 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 Any money paid to the chief executive under [section 67](#DLM295486) to the credit of a prisoner must be applied by the chief executive, in any proportions that the chief executive considers appropriate, in payment of all or any of the following:
 
-- (a) any expenses incidental to the prisoner's employment outside the prison:
-- (b) the cost of the prisoner's detention for each week during which he or she is allowed, at any time, to engage in employment outside the prison in accordance with a direction under [section 62](#DLM295478) authorising the prisoner's temporary release from custody, but not exceeding the weekly rate fixed by the Minister:
+- (a) any expenses incidental to the prisoner's employment or self-employment outside the prison:
+- (b) the cost of the prisoner's detention for each week during which he or she is allowed, at any time, to engage in employment or self-employment outside the prison in accordance with a direction under [section 62](#DLM295478) authorising the prisoner's temporary release from custody, but not exceeding the weekly rate fixed by the Minister:
+- (ba) the cost of the prisoner's detention for each week during which he or she is allowed, at any time, to engage in self-employment while in the custody of the chief executive, but not exceeding the weekly rate fixed by the Minister:
 - (c) the maintenance of any of the prisoner's dependants:
 - (d) the prisoner's requirements on his or her release from the sentence under which the prisoner is detained:
 - (e) any fine or reparation or other sum of money that the prisoner was ordered to pay on his or her conviction for any offence:
@@ -1792,6 +1928,14 @@ Any money paid to the chief executive under [section 67](#DLM295486) to the cred
 - (g) the purchase by the prisoner of any article of a type approved for the time being by the chief executive.
 
 1954 No 51 s 21C(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(a): amended, on 4 June 2013, by [section 17(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035958) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 68(b): amended, on 4 June 2013, by [section 17(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035958) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 68(ba): inserted, on 4 June 2013, by [section 17(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035958) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 ### Minimum entitlements
 
@@ -1823,6 +1967,9 @@ Any money paid to the chief executive under [section 67](#DLM295486) to the cred
 
 (4) A prisoner—
 
+- (aa) may be denied, for not more than 2 consecutive days at a time, the minimum entitlement referred to in subsection (1)(a) if—
+  - (i) the prisoner has been temporarily released from custody or temporarily removed from prison under [section 62](#DLM295478) or removed for judicial purposes under [section 65](#DLM295481); and
+  - (ii) in the opinion of the prison manager, it is not practicable to provide the entitlement during the times the prisoner is in the prison:
 - (a) may be denied the minimum entitlements referred to in subsection (1)(d), (i), (j), and (k) if the prisoner is undergoing a penalty of cell confinement imposed under [subpart 5](#DLM296501) of Part 2:
 - (b) may be denied the minimum entitlement referred to in subsection (1)(k) if a direction under [section 58](#DLM295473) or [59](#DLM295474) is in force and the prison manager considers that the prisoner is likely to damage prison property.
 
@@ -1831,6 +1978,12 @@ Any money paid to the chief executive under [section 67](#DLM295486) to the cred
 (6) Subsections (2), (3), and (4) override [sections 70 to 78](#DLM295491).
 
 SR 2000/81 r 42
+
+<details><summary>Amendment history</summary>
+
+- Section 69(4)(aa): inserted, on 4 June 2013, by [section 18](../2013/5-corrections-amendment-act-2013.md#DLM4035959) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 ### Exercise
 
@@ -1870,13 +2023,20 @@ SR 2000/81 r 53
 
 #### 72 Diet
 
-(1) Every prisoner must be provided with a sufficient quantity of wholesome food and drink based on the food and nutritional guidelines for the time being issued by the Ministry of Health, and drinking water that complies with any drinking water standards for the time being issued by the Ministry of Health or in force under any enactment.
+(1) Every prisoner must be provided with a sufficient quantity of wholesome food and drink based on the food and nutritional guidelines for the time being issued by the Ministry of Health, and drinking water must be made available to every prisoner whenever he or she needs it.
 
 (2) As far as practicable in the circumstances, in providing food and drink to prisoners, allowance must be made for the various religious, spiritual, and cultural needs of the prisoners.
 
-(3) A medical officer may prescribe a particular diet for a particular prisoner.
+(3) A medical officer or health centre manager may prescribe a particular diet for a particular prisoner.
 
 SR 2000/81 r 56
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 4 June 2013, by [section 19(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035960) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 72(3): amended, on 4 June 2013, by [section 19(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035960) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 ### Visiting
 
@@ -2140,7 +2300,7 @@ SR 2000/81 r 50
 
 (2) An officer or staff member who uses physical force for any of the purposes or in any of the circumstances referred to in subsection (1) may not use any more physical force than is reasonably necessary in the circumstances.
 
-(3) If an officer or staff member uses physical force in dealing with any prisoner, the prisoner must, as soon as practicable after the application of that force, be examined by a registered health professional, unless that application of force is limited to the use of handcuffs of a kind that have been prescribed for use as a mechanical restraint.
+(3) If an officer or staff member uses physical force in dealing with any prisoner, the prisoner must, as soon as practicable after the application of that force, be examined by a registered health professional, unless that application of force is limited to the use of handcuffs of a kind that have been authorised for use as a mechanical restraint.
 
 (4) Nothing in this section limits or affects any other provision in this Act or any other enactment that authorises an officer or staff member to use physical force, or any provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), or any rule of law, that makes any specified circumstances—
 
@@ -2148,6 +2308,12 @@ SR 2000/81 r 50
 - (b) a defence to a charge involving the use of force.
 
 1954 No 51 s 17C
+
+<details><summary>Amendment history</summary>
+
+- Section 83(3): amended, on 4 June 2013, by [section 20](../2013/5-corrections-amendment-act-2013.md#DLM4035961) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM296019"></a>
 
@@ -2241,10 +2407,14 @@ SR 2000/81 r 50
 - (a) may not be used for any disciplinary purpose:
 - (b) must be used in a manner that minimises harm and discomfort to the prisoner.
 
-(5) No prisoner may be kept under mechanical restraint for more than 24 hours except—
+(5) A prison manager may authorise the use of a mechanical restraint on a prisoner for more than 24 hours only if, in the opinion of a medical officer, continued restraint is necessary to protect the prisoner from self-harm.
 
-- (a) under an order in writing signed by a Visiting Justice specifying the reasons for the restraint and the time during which the prisoner is to be kept under restraint; or
-- (b) if permitted by regulations made under this Act.
+(5A) An authorisation under subsection (5) must—
+
+- (a) be in writing; and
+- (b) specify the type of restraint to be used; and
+- (c) specify the time during which the prisoner is to be kept under restraint; and
+- (d) include a record of the medical officer's opinion that the restraint is necessary to protect the prisoner from self-harm.
 
 (6) Despite subsections (1) to (4), chains and irons may not be fitted or attached—
 
@@ -2252,6 +2422,13 @@ SR 2000/81 r 50
 - (b) to a prisoner's leg unless, for medical reasons, any other form of restraint would be impractical.
 
 1954 No 51 s 19
+
+<details><summary>Amendment history</summary>
+
+- Section 87(5): replaced, on 4 June 2013, by [section 21](../2013/5-corrections-amendment-act-2013.md#DLM4035962) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 87(5A): inserted, on 4 June 2013, by [section 21](../2013/5-corrections-amendment-act-2013.md#DLM4035962) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM296024"></a>
 
@@ -2300,22 +2477,24 @@ Particulars of the use of force, non-lethal weapons, and mechanical restraints m
 - (c) display the soles of his or her feet:
 - (d) lift or rub his or her hair:
 - (e) raise his or her arms to expose his or her armpits:
-- (f) with his or her legs spread apart, bend his or her knees:
+- (f) with his or her legs spread apart, bend his or her knees until his or her buttocks are adjacent to his or her heels:
 - (g) lift or raise any part of his or her body (including, for example, rolls of fat, genitalia, and breasts).
 
-(3) Authority to conduct a strip search includes the authority to conduct a visual examination (whether or not facilitated by any instrument or device designed to illuminate or magnify) of the mouth, nose, and ears, and to conduct a visual examination of the anal and genital areas (without the use of any instrument or device designed to illuminate or magnify), but does not authorise the insertion of any instrument, device, or thing into any orifice of those kinds.
+(3) Authority to conduct a strip search—
 
-(4) For the purposes of undertaking a strip search if [section 98(3)(a)](#DLM296038) applies (which relates to the situation where an officer has reasonable grounds for believing that a prisoner has an unauthorised item in his or her possession),—
+- (a) includes the authority to conduct a visual examination (whether or not facilitated by any instrument or device designed to illuminate or magnify) of the mouth, nose, ears, and anal and genital areas; but
+- (b) does not authorise the insertion of any instrument, device, or thing into any orifice of those kinds.
 
-- (a) the person conducting the search may require the person being searched, in addition to doing all or any of the things referred to in subsection (2), to bend his or her knees, with his or her legs spread apart, until his or her buttocks are adjacent to his or her heels:
-- (b) the authority to conduct the search includes the authority to conduct a visual examination (whether or not facilitated by any instrument or device designed to illuminate or magnify) of the mouth, nose, ears, and anal and genital areas, but does not authorise the insertion of any instrument, device, or thing into any orifice of those kinds.
+(4) *\[Repealed\]*
 
 1954 No 51 s 21E
 
 <details><summary>Amendment history</summary>
 
+- Section 90(2)(f): replaced, on 4 June 2013, by [section 22(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035963) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 90(2)(g): added, on 3 April 2009, by [section 8(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098325) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 90(3): amended, on 3 April 2009, by [section 8(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098325) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 90(3): replaced, on 4 June 2013, by [section 22(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035963) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 90(4): repealed, on 4 June 2013, by [section 22(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035963) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2466,7 +2645,7 @@ Authority conferred by this Act to search any person includes the authority to d
 (6) The situations referred to in subsection (3)(b) are as follows:
 
 - (a) immediately before the prisoner is locked in a cell to undergo a penalty of cell confinement imposed under [subpart 5](#DLM296501) of Part 2:
-- (b) on the return of the prisoner to the prison:
+- (b) on the return of the prisoner to the prison after the prisoner is temporarily released from custody:
 - (c) on the return of the prisoner from work or from a part of the prison that is not supervised:
 - (d) immediately before the prisoner leaves the prison:
 - (e) at any time while the prisoner is being transferred to another prison:
@@ -2483,13 +2662,26 @@ Authority conferred by this Act to search any person includes the authority to d
 (7) Every prisoner must be required to undergo a strip search conducted by an officer—
 
 - (a) on first being admitted to a prison; and
-- (b) immediately before being transferred to another prison; and
+- (b) on the return of the prisoner to the prison—
+  - (i) after the prisoner has been outside the prison in the control of an officer, probation officer, or staff member who is not an officer; but
+  - (ii) not if the prisoner is returning to the prison from work; and
 - (c) on being received in a prison on transfer from another prison.
+
+(7A) Every prisoner who is subject to a direction under [section 60(1)(b)](#DLM295475) because of risk of self-harm must be required to undergo a strip search conducted by an officer—
+
+- (a) when the prisoner is first placed in a segregation area pursuant to the direction; and
+- (b) each time the prisoner is returned to the segregation area after the prisoner has been in a part of the prison that is used by prisoners who are not subject to a segregation direction.
+
+(7B) In this subsection and subsection (7A),—
+
+**segregation area** means any confined area of the prison for the accommodation of prisoners who are subject to a segregation direction
+
+**segregation direction** means any direction under [section 60](#DLM295475).
 
 (8) A prisoner who is required under [section 124](#DLM296097) (other than in the situation referred to in section 124(2)(d)) to submit to a prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs or consumed alcohol, or both, may, immediately before the prisoner supplies a sample in accordance with that procedure, be required to undergo a strip search conducted by an officer, but only if—
 
-- (a) the nature of the prescribed procedure is such that there is a risk that the prisoner may tamper with the sample; and
-- (b) a strip search is necessary to ensure that such tampering does not occur.
+- (a) the nature of the prescribed procedure is such that there is a risk that the prisoner may dilute, contaminate, or otherwise tamper with the sample; and
+- (b) a strip search is necessary to ensure that such dilution, contamination, or tampering does not occur.
 
 (9) An officer may conduct an x-ray search of a prisoner in the prescribed manner if the officer has reasonable grounds to believe that the prisoner has an unauthorised item concealed in or around the prisoner's body.
 
@@ -2497,10 +2689,16 @@ Authority conferred by this Act to search any person includes the authority to d
 
 <details><summary>Amendment history</summary>
 
+- Section 98(6)(b): amended, on 4 June 2013, by [section 23(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(6)(g): amended, on 3 April 2009, by [section 10(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)(g)(iv): added, on 3 April 2009, by [section 10(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)(j): added, on 3 April 2009, by [section 10(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(7)(b): replaced, on 4 June 2013, by [section 23(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(7A): inserted, on 4 June 2013, by [section 23(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(7B): inserted, on 4 June 2013, by [section 23(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8): amended, on 3 April 2009, by [section 10(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(8)(a): amended, on 4 June 2013, by [section 23(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(8)(b): amended, on 4 June 2013, by [section 23(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2633,13 +2831,14 @@ Authority conferred by this Act to search any person includes the authority to d
 
 #### 103A Interpretation
 
-In this section and in [sections 104 to 110A](#DLM296047), unless the context otherwise requires,—
+In this section and in [sections 104 to 110A](#DLM296047), unless the context otherwise requires, **authorised person** means—
 
-**authorised officer** means a prison manager or an officer authorised by the manager to open and read mail for the purposes of [sections 104 to 110A](#DLM296047).
+- (a) a prison manager; or
+- (b) a staff member authorised by the manager, in writing, to read correspondence for the purpose of [section 107](#DLM296050).
 
 <details><summary>Amendment history</summary>
 
-- Section 103A: inserted, on 3 April 2009, by [section 12](../2009/3-corrections-amendment-act-2009.md#DLM1098328) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 103A: replaced, on 4 June 2013, by [section 24](../2013/5-corrections-amendment-act-2013.md#DLM4035966) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2647,7 +2846,7 @@ In this section and in [sections 104 to 110A](#DLM296047), unless the context ot
 
 #### 104 General considerations relating to mail
 
-As far as practicable in the circumstances, authorised officers must take the following considerations into account when dealing with any mail to or from a prisoner:
+As far as practicable in the circumstances, staff members must take the following considerations into account when dealing with any mail to or from a prisoner:
 
 - (a) the need to protect the privacy of prisoners and their correspondents:
 - (b) the benefits to prisoners of maintaining contact with persons and organisations outside the prison:
@@ -2660,7 +2859,7 @@ SR 2000/81 r 96
 
 <details><summary>Amendment history</summary>
 
-- Section 104: amended, on 3 April 2009, by [section 13](../2009/3-corrections-amendment-act-2009.md#DLM1098332) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 104: amended, on 4 June 2013, by [section 25](../2013/5-corrections-amendment-act-2013.md#DLM4035968) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2682,14 +2881,13 @@ SR 2000/81 r 98
 - (b) mail to or from a prisoner may be examined for unauthorised items:
 - (c) any unauthorised item found in any mail to a prisoner may be withheld from the prisoner, with the authority of the prison manager.
 
-(2) Any mail to or from a prisoner that is to be opened or examined must be opened or examined by an authorised officer in the presence of 1 other authorised officer.
+(2) Any mail to or from a prisoner that is to be opened or examined must be opened and examined by a staff member in the presence of 1 other staff member.
 
 SR 2000/81 r 100
 
 <details><summary>Amendment history</summary>
 
-- Section 106(2): amended, on 3 April 2009, by [section 14(a)](../2009/3-corrections-amendment-act-2009.md#DLM1098333) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 106(2): amended, on 3 April 2009, by [section 14(b)](../2009/3-corrections-amendment-act-2009.md#DLM1098333) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 106(2): replaced, on 4 June 2013, by [section 26](../2013/5-corrections-amendment-act-2013.md#DLM4035969) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2697,9 +2895,9 @@ SR 2000/81 r 100
 
 #### 107 Reading of correspondence
 
-(1) An authorised officer may read correspondence between a prisoner and another person for the purpose of ascertaining whether it may be withheld under [section 108(1)](#DLM296051).
+(1) An authorised person may read correspondence between a prisoner and another person for the purpose of ascertaining whether it may be withheld under [section 108(1)](#DLM296051).
 
-(2) For the purposes of subsection (1), the authorised officer may—
+(2) For the purposes of subsection (1), the authorised person may—
 
 - (a) have translated into English any correspondence not written in English; or
 - (b) have translated into te reo Māori any correspondence not written in te reo Māori.
@@ -2711,7 +2909,8 @@ SR 2000/81 r 101
 <details><summary>Amendment history</summary>
 
 - Section 107(1): substituted, on 3 April 2009, by [section 15(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098334) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 107(2): amended, on 3 April 2009, by [section 15(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098334) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 107(1): amended, on 4 June 2013, by [section 27(1)](../2013/5-corrections-amendment-act-2013.md#DLM4777709) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 107(2): amended, on 4 June 2013, by [section 27(2)](../2013/5-corrections-amendment-act-2013.md#DLM4777709) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2751,17 +2950,15 @@ SR 2000/81 r 102
 
 #### 109 Mail between prisoners, official agencies, and members of Parliament
 
-An authorised officer must not open any mail, read any correspondence, or withhold any mail that—
+A staff member must not open any mail and an authorised person must not read any correspondence and a prison manager must not withhold any mail that—
 
 - (a) is from a prisoner to an official agency; or
 - (b) is from a prisoner to a member of Parliament and is addressed to that member at Parliament; or
 - (c) is from an official agency or member of Parliament to a prisoner, and accompanied by a covering letter addressed to the prison manager stating that the agency or member of Parliament is acting in an official capacity in respect of the prisoner.
 
-SR 2000/81 r 103
-
 <details><summary>Amendment history</summary>
 
-- Section 109: amended, on 3 April 2009, by [section 17](../2009/3-corrections-amendment-act-2009.md#DLM1098336) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 109: replaced, on 4 June 2013, by [section 28](../2013/5-corrections-amendment-act-2013.md#DLM4035970) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2769,9 +2966,9 @@ SR 2000/81 r 103
 
 #### 110 Mail between prisoners and legal advisers
 
-(1) An authorised officer must not open any mail, read any correspondence, or withhold any mail between a prisoner and his or her legal adviser, unless authorised to do so under any of subsections (2) to (6).
+(1) A staff member must not open any mail and an authorised person must not read any correspondence and a prison manager must not withhold any mail between a prisoner and his or her legal adviser, unless authorised to do so under any of subsections (2) to (6).
 
-(2) An authorised officer may open any mail that—
+(2) A staff member may open any mail that—
 
 - (a) is being sent by a prisoner to his or her legal adviser, but is not addressed to the legal adviser at the legal adviser's business address (including any postal address used for business purposes); or
 - (b) has been sent by a prisoner's legal adviser to the prisoner, but is not accompanied by a covering letter from the legal adviser, addressed to the manager of the prison, stating that—
@@ -2802,8 +2999,8 @@ SR 2000/81 r 104
 
 <details><summary>Amendment history</summary>
 
-- Section 110(1): amended, on 3 April 2009, by [section 18](../2009/3-corrections-amendment-act-2009.md#DLM1098337) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 110(2): amended, on 3 April 2009, by [section 18](../2009/3-corrections-amendment-act-2009.md#DLM1098337) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 110(1): replaced, on 4 June 2013, by [section 29(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035972) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 110(2): amended, on 4 June 2013, by [section 29(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035972) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -2811,13 +3008,13 @@ SR 2000/81 r 104
 
 #### 110A Restrictions on disclosure of mail
 
-An authorised officer must not disclose any information obtained from correspondence contained in any mail between a prisoner and another person unless—
+An authorised person must not disclose any information obtained from correspondence contained in any mail between a prisoner and another person unless—
 
-- (a) the disclosure is made to another authorised officer for the purpose of determining whether—
+- (a) the disclosure is made to another authorised person for the purpose of determining whether—
   - (i) mail may be withheld under [section 108(1)](#DLM296051); or
   - (ii) mail that is withheld under [section 108(1)](#DLM296051) should be forwarded to an enforcement officer under section 108(2); or
   - (iii) paragraph (c) applies; or
-- (b) the officer believes on reasonable grounds that the disclosure—
+- (b) the authorised person believes on reasonable grounds that the disclosure—
   - (i) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
   - (ii) is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
   - (iii) is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
@@ -2827,6 +3024,9 @@ An authorised officer must not disclose any information obtained from correspond
 <details><summary>Amendment history</summary>
 
 - Section 110A: inserted, on 3 April 2009, by [section 19](../2009/3-corrections-amendment-act-2009.md#DLM1098338) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 110A: amended, on 4 June 2013, by [section 30(1)](../2013/5-corrections-amendment-act-2013.md#DLM4777710) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 110A(a): amended, on 4 June 2013, by [section 30(1)](../2013/5-corrections-amendment-act-2013.md#DLM4777710) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 110A(b): amended, on 4 June 2013, by [section 30(2)](../2013/5-corrections-amendment-act-2013.md#DLM4777710) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -3066,15 +3266,16 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 120 Destruction of recordings
 
-(1) The chief executive must take all practicable steps to ensure that every recording of a prisoner call held by the chief executive is destroyed, or completely erased,—
+(1) The chief executive must take all practicable steps to ensure that every recording of a prisoner call held by the chief executive is destroyed or completely erased,—
 
-- (a) on or before the expiration of the period of 6 months after the call was made; or
-- (b) as soon after that expiration as it appears that no information contained in it would be likely to be—
+- (a) not later than 2 years after the call was made unless the chief executive has within that time considered that the information contained in the recording is likely to be—
   - (i) required for the purposes of an investigation into an offence or possible offence; or
   - (ii) required for the purposes of an investigation into the possibility that an offence may be committed in the future; or
   - (iii) required for evidence in a prosecution or possible prosecution for an offence, or in disciplinary proceedings, or in proceedings against a prisoner for a disciplinary offence; or
   - (iv) required to be disclosed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
-- (c) despite anything in paragraph (a) or paragraph (b), if required by any regulations made under this Act.
+- (b) within a time prescribed in regulations (being a time not later than 2 years after the call was made) if any circumstances prescribed in regulations apply.
+
+(1A) If a recording of a prisoner call is held by the chief executive for any reason specified in subsection (1)(a), the chief executive must, as soon as he or she is satisfied that the information contained in the recording is no longer likely to be required for that reason, take all practicable steps to ensure the recording is destroyed or completely erased.
 
 (2) Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
 
@@ -3095,6 +3296,13 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 (7) Any copy made in accordance with subsection (6) is admissible in evidence to the same extent that the destroyed recording it is a copy of would have been.
 
 1954 No 51 s 21W
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1): replaced, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(1A): inserted, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM296093"></a>
 
@@ -3184,12 +3392,18 @@ On requiring a prisoner to submit to a prescribed procedure under [section 124](
 - (a) inform the prisoner—
   - (i) of the reason for the requirement; and
   - (ii) of the consequences for the prisoner if the prisoner refuses to submit to the procedure; and
-  - (iii) that it is a disciplinary offence to tamper with any sample required to be supplied in accordance with the procedure; and
+  - (iii) that it is a disciplinary offence to dilute, contaminate, or otherwise tamper with any sample required to be supplied in accordance with the procedure; and
 - (b) explain to the prisoner, in general terms,—
   - (i) how the procedure will be carried out; and
   - (ii) how any sample obtained from the procedure will be analysed.
 
 1954 No 51 s 36BB(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 125(a)(iii): amended, on 4 June 2013, by [section 33](../2013/5-corrections-amendment-act-2013.md#DLM4035974) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM296099"></a>
 
@@ -3263,20 +3477,24 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 
 Every prisoner commits an offence against discipline who,—
 
-- (a) without the authority of a medical officer or unless [section 79(3)](#DLM296011) applies, uses any drug or consumes alcohol (whether inside or outside a prison); or
+- (a) without the authority of a medical officer or health centre manager or unless [section 79(3)](#DLM296011) applies, uses any drug or consumes alcohol (whether inside or outside a prison); or
 - (aa) smokes tobacco or any other substance inside a prison; or
 - (b) having been required under [section 124](#DLM296097) to submit to a prescribed procedure,—
   - (i) refuses to comply with the requirement; or
   - (ii) without reasonable excuse, fails to comply with the requirement; or
-- (c) tampers with any sample required to be supplied (whether by that prisoner or any other prisoner) in accordance with such a procedure.
+- (c) does any of the following in respect of any sample required to be supplied (whether by that prisoner or any other prisoner) in accordance with a prescribed procedure:
+  - (i) consumes, administers, or supplies any substance with intent to dilute or contaminate the sample:
+  - (ii) otherwise tampers with the sample.
 
 1954 No 51 s 32A(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 129 heading: amended, on 5 March 2013, by [section 34(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 129(a): amended, on 4 June 2013, by [section 34(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 129(a): amended, on 3 April 2009, by [section 22](../2009/3-corrections-amendment-act-2009.md#DLM1098344) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 129(aa): inserted, on 5 March 2013, by [section 34(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 129(c): replaced, on 4 June 2013, by [section 34(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -3284,7 +3502,7 @@ Every prisoner commits an offence against discipline who,—
 
 #### 130 Offences committed by persons while on temporary release from custody under section 62
 
-(1) Every person commits an offence against discipline who, without the authority of a medical officer, uses any drug or consumes alcohol during any period while the person is on temporary release from custody under [section 62](#DLM295478).
+(1) Every person commits an offence against discipline who, without the authority of a medical officer or health centre manager, uses any drug or consumes alcohol during any period while the person is on temporary release from custody under [section 62](#DLM295478).
 
 (2) Every person commits an offence against discipline who is in breach of a condition imposed on his or her release during any period while the person is on temporary release from custody under [section 62](#DLM295478).
 
@@ -3293,6 +3511,12 @@ Every prisoner commits an offence against discipline who,—
 (4) If a complaint is laid alleging an offence against this section, it must be determined in accordance with [sections 133 to 140](#DLM296508) and the person against whom the complaint is laid must be treated, for the purposes of this Act, as if he or she were a prisoner at the time when the act or omission alleged to constitute the offence occurred.
 
 1954 No 51 s 32A(2)–(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 4 June 2013, by [section 35](../2013/5-corrections-amendment-act-2013.md#DLM4035976) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM296506"></a>
 
@@ -3326,9 +3550,11 @@ SR 2000/81 r 143
 
 (3) If, at any hearing under this section, a hearing adjudicator finds the offence proved, he or she may impose 1 or more of the following penalties:
 
-- (a) forfeiture or postponement of privileges for any period not exceeding 28 days:
+- (a) forfeiture or postponement of all or any privileges for any period not exceeding 28 days:
 - (b) forfeiture of earnings for any period not exceeding 7 days:
 - (c) confinement in a cell for any period not exceeding 7 days.
+
+(3A) The hearing adjudicator must take into account the prisoner's circumstances before imposing any forfeiture or postponement of privileges under subsection (3)(a).
 
 (4) If the offence proved is—
 
@@ -3347,6 +3573,8 @@ SR 2000/81 r 143
 
 <details><summary>Amendment history</summary>
 
+- Section 133(3)(a): amended, on 4 June 2013, by [section 36(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035977) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 133(3A): inserted, on 4 June 2013, by [section 36(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035977) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 133(4)(a): substituted, on 3 April 2009, by [section 23](../2009/3-corrections-amendment-act-2009.md#DLM1485304) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -3428,9 +3656,11 @@ SR 2000/81 r 143
 
 (3) If, at any hearing under this section, the Visiting Justice finds the offence proved, he or she may impose 1 or more of the following penalties:
 
-- (a) forfeiture or postponement of privileges for any period not exceeding 3 months:
+- (a) forfeiture or postponement of all or any privileges for any period not exceeding 3 months:
 - (b) forfeiture of earnings for any period not exceeding 3 months:
 - (c) confinement in a cell for any period not exceeding 15 days.
+
+(3A) The Visiting Justice must take into account the prisoner's circumstances before imposing any forfeiture or postponement of privileges under subsection (3)(a).
 
 (4) If the offence proved is—
 
@@ -3452,6 +3682,8 @@ SR 2000/81 r 143
 
 <details><summary>Amendment history</summary>
 
+- Section 137(3)(a): amended, on 4 June 2013, by [section 37(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035978) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 137(3A): inserted, on 4 June 2013, by [section 37(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035978) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 137(4)(a): substituted, on 3 April 2009, by [section 24](../2009/3-corrections-amendment-act-2009.md#DLM1485305) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -3956,19 +4188,31 @@ For the purposes of this Act and any other enactment, every inspector, officer, 
 
 SR 2000/81 r 37
 
-### Medical records
+### Health records
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 4 June 2013, by [section 38](../2013/5-corrections-amendment-act-2013.md#DLM4035979) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 <a id="DLM296554"></a>
 
-#### 165 Medical records
+#### 165 Health records
 
-Every medical officer must ensure that—
+(1) Every medical officer must ensure that an adequate record of the health care or treatment provided by that officer to a prisoner at a prison is maintained and kept securely and not treated as part of the prison records for that prisoner or former prisoner, as the case may be.
 
-- (a) an adequate record of the care or treatment provided by that officer to a prisoner at a prison is maintained; and
-- (b) full medical records (including dental records of prisoners or former prisoners at the prison) are kept securely:
-- (c) the medical record of any prisoner or former prisoner at the prison is not treated as part of the prison records of that prisoner or former prisoner, as the case may be.
+(2) Every health centre manager must ensure that—
 
-SR 2000/81 r 68
+- (a) an adequate record of the health care or treatment provided to a prisoner at a prison is maintained; and
+- (b) full health records (including dental records of prisoners or former prisoners at the prison) are kept securely; and
+- (c) the health record of any prisoner or former prisoner at the prison is not treated as part of the prison records of that prisoner or former prisoner, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 165: replaced, on 4 June 2013, by [section 38](../2013/5-corrections-amendment-act-2013.md#DLM4035979) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
 
 ### Escort services and courtroom custodial services
 
@@ -4933,6 +5177,36 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 <details><summary>Amendment history</summary>
 
 - Section 189C: inserted, on 3 April 2009, by [section 34](../2009/3-corrections-amendment-act-2009.md#DLM1098382) of the Corrections Amendment Act 2009 (2009 No 3).
+
+</details>
+
+### Information associated with seized electronic communication devices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 June 2013, by [section 40](../2013/5-corrections-amendment-act-2013.md#DLM4777712) of the Corrections Amendment Act 2013 (2013 No 5).
+
+</details>
+
+<a id="DLM5266156"></a>
+
+#### 189D Chief executive may require electronic communications company to provide information to access contents of seized device
+
+(1) This section applies if an electronic communication device is seized under [section 150](#DLM296528) and the chief executive believes, on reasonable grounds, that it is necessary for the detection or investigation of an offence under this Act to examine the contents of the device.
+
+(2) If this section applies, the chief executive may by notice in writing require an electronic communications company to provide information, to the extent that it is stored by the company in the ordinary course of its business, that will enable the chief executive to access the contents of the device (for example, information that will unlock or unblock the device).
+
+(3) The department must pay for the actual and reasonable costs (if any) incurred by an electronic communications company in providing information required under this section.
+
+(4) In this section,—
+
+**contents of the device** includes any information on the device or stored on or by the device
+
+**electronic communications company** means any person who provides any service in New Zealand that enables or facilitates electronic communication devices to communicate with each other.
+
+<details><summary>Amendment history</summary>
+
+- Section 189D: inserted, on 4 June 2013, by [section 40](../2013/5-corrections-amendment-act-2013.md#DLM4777712) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
 
@@ -6578,7 +6852,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 4 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
