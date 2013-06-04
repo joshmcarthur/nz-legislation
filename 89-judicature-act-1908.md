@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2013
+**Version as at:** 4 June 2013
 
 **Assent:** 4 August 1908
 
@@ -19450,22 +19450,17 @@ An application for a grant is made by—
 
 (1) This rule applies to an application, and all other documents, filed under this Part.
 
-(2) If the deceased resided in New Zealand when he or she died, the application and documents must be filed in the registry of the court nearest, by the most practicable route, to the place where he or she resided at death.
+(2) Irrespective of the place where the deceased died, the application and documents must be filed in the registry of the court at Wellington.
 
-(3) If the deceased did not reside in New Zealand when he or she died and his or her property is situated in only 1 place in New Zealand, the application and documents must be filed in the registry of the court nearest, by the most practicable route, to the place where his or her property is situated.
+(3) If an application or a document is filed in the wrong registry of the court, the court may order the transfer of the application or document to the proper registry.
 
-(4) If the deceased did not reside in New Zealand when he or she died and his or her property is situated in more than 1 place in New Zealand, the application and documents must be filed in the registry of the court at Wellington or a registry specified under subclause (6).
+1908 No 89 Schedule 2 r 643
 
-(5) If the deceased did not reside in New Zealand when he or she died and left no property in New Zealand, the application and documents must be filed in the registry of the court at Wellington or a registry specified under subclause (6).
+<details><summary>Amendment history</summary>
 
-(6) If subclause (4) or (5) applies,—
+- Schedule 2 rule 27.10: replaced, on 4 June 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049407) of the High Court Amendment Rules 2013 (SR 2013/128).
 
-- (a) the applicant may make an interlocutory application for an order specifying the registry of the court in which the application and documents are to be filed; and
-- (b) the court may make an order specifying the registry.
-
-(7) If an application or a document is filed in the wrong registry of the court, the court may order the transfer of the application or document to the proper registry.
-
-1908 No 89 Schedule 2 r 640
+</details>
 
 <a id="DLM1819913"></a>
 
@@ -19475,9 +19470,15 @@ An application for a grant is made by—
 
 (2) The caveat must be in [form PR 10](#DLM1817678).
 
-(3) The caveat must be lodged with the Registrar in the registry in which the application is required to be filed under [rule 27.10](#DLM1819912).
+(3) The caveat must be lodged with the Registrar of the court at Wellington.
 
 1908 No 89 Schedule 2 r 641
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 27.11(3): replaced, on 4 June 2013, by [rule 5](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049409) of the High Court Amendment Rules 2013 (SR 2013/128).
+
+</details>
 
 <a id="DLM1819914"></a>
 
@@ -21586,135 +21587,7 @@ The court may make a search order under [rule 33.2](#DLM1820087) only if the cou
 
 </details>
 
-|  |  |  |
-| --- | --- | --- |
-| **\_\_\_\_ Contents** |  |  |
-| *\_\_\_\_ General forms* |  |  |
-|  |  | Page |
-| G 1 | General heading for documents filed in proceeding | 658 |
-| G 2 | Notice of proceeding | 659 |
-| G 3 | Memorandum (general form) | 661 |
-| G 4 | Memorandum to be endorsed on form G 2 in proceeding under Declaratory Judgments Act 1908 | 663 |
-| G 5 | Memorandum to be endorsed on form G 2 in proceeding under Family Protection Act 1955 | 666 |
-| G 6 | Notice to defendant served overseas | 670 |
-| G 7 | Appearance under protest to jurisdiction | 672 |
-| G 8 | Appearance for ancillary purpose | 673 |
-| G 9 | Appearance reserving rights | 674 |
-| G 10 | Memorandum to be attached to first document filed by party | 675 |
-| G 11 | Memorandum as to change of representation and/or address for service | 677 |
-| G 12 | Notice of intention to speak Māori | 678 |
-| G 13 | Notice of proceeding when summary judgment sought by plaintiff | 680 |
-| G 14 | Third party notice | 685 |
-| G 15 | Notice to other defendant | 687 |
-| G 16 | Affidavit of service | 688 |
-| G 17 | Service of foreign process in New Zealand—Registrar’s certificate | 690 |
-| G 18 | Request for service abroad | 691 |
-| G 19 | Report of examiner | 692 |
-| G 20 | Subpoena to give evidence in New Zealand proceeding for service in Australia | 694 |
-| G 21 | Subpoena for production only issued in New Zealand proceeding for service in Australia | 695 |
-| G 22 | Statement of rights and obligations of person served in Australia with subpoena in Trans-Tasman Competition Proceedings | 697 |
-| G 23 | Certificate of non-compliance with subpoena issued in New Zealand proceeding for service in Australia | 699 |
-| G 24 | Notice of discontinuance | 700 |
-| G 25 | Subpoena | 701 |
-| G 26 | Subpoena to give evidence for service in Australia | 703 |
-| G 27 | Subpoena for production only for service in Australia | 704 |
-| G 28 | Statement of rights and obligations of person served in Australia with subpoena under Evidence Act 2006 | 705 |
-| G 29 | Certificate of non-compliance with subpoena for service in Australia | 709 |
-| G 30 | Application for registration of foreign judgment under Reciprocal Enforcement of Judgments Act 1934 | 710 |
-| G 31 | Interlocutory application on notice | 712 |
-| G 32 | Interlocutory application without notice | 713 |
-| G 33 | Notice of opposition | 714 |
-| G 34 | Interlocutory order | 715 |
-| G 35 | Notice to answer interrogatories | 716 |
-| G 36 | Notice to admit facts | 717 |
-| G 37 | Affidavit of documents | 718 |
-| G 38 | Freezing order | 721 |
-| G 39 | Search order | 724 |
-| G 40 | General court order | 726 |
-| J 1 | Judgment by default in case of liquidated demand | 727 |
-| J 2 | Judgment by default in proceeding for recovery of land | 728 |
-| J 3 | Judgment on trial by Judge | 729 |
-| J 4 | Judgment on trial by jury | 730 |
-| E 1 | Notice to liable party | 731 |
-| E 2 | Statement of means of liable party | 733 |
-| E 3 | Attachment order | 738 |
-| E 4 | Charging order on land | 740 |
-| E 5 | Interim charging order | 741 |
-| E 6 | Final charging order | 742 |
-| E 7 | Sale order | 743 |
-| E 8 | Possession order | 745 |
-| E 9 | Arrest order | 746 |
-| E 10 | Sequestration order | 747 |
-| E 11 | Order to arrest and imprison absconding debtor | 748 |
-| E 12 | Order to arrest and imprison absconding debtor (in civil proceedings for penalty) when necessary to prove material prejudice | 749 |
-| CL 1 | Commercial list | 750 |
-| CL 2 | Appearance in proceeding entered on commercial list | 752 |
-| CL 3 | Notice of proceeding (being application to commercial list Judge) under section 24C(4) of Judicature Act 1908 | 753 |
-| PR 1 | Affidavit for obtaining grant of probate | 755 |
-| PR 2 | Affidavit for obtaining grant of letters of administration with will annexed | 762 |
-| PR 3 | Affidavit for obtaining grant of administration on intestacy to surviving spouse, civil union partner, or de facto partner | 769 |
-| PR 4 | Affidavit for obtaining grant of administration on intestacy to daughter or son of deceased | 775 |
-| PR 5 | Affidavit for obtaining grant of administration on intestacy to parent of deceased | 781 |
-| PR 6 | Affidavit for obtaining grant of administration on intestacy to brother or sister of deceased | 786 |
-| PR 7 | Probate in common form | 792 |
-| PR 8 | Letters of administration with will annexed | 794 |
-| PR 9 | Letters of administration on intestacy | 796 |
-| PR 10 | Caveat | 797 |
-| PR 11 | Exemplification of probate or letters of administration | 798 |
-| PR 12 | Affidavit of valid execution | 800 |
-| AD 1 | General heading for action *in personam* | 803 |
-| AD 2 | Notice of proceeding *in personam* | 804 |
-| AD 3 | General heading for action *in rem* | 806 |
-| AD 4 | Notice of proceeding *in rem* | 807 |
-| AD 5 | Notice of proceeding both *in rem* and *in personam* | 809 |
-| AD 6 | Memorandum of appearance | 812 |
-| AD 7 | Application for warrant of arrest | 814 |
-| AD 8 | Indemnity to Registrar | 815 |
-| AD 9 | Warrant of arrest | 816 |
-| AD 10 | Notice by Registrar of arrest of property | 817 |
-| AD 11 | Request for caveat against arrest | 818 |
-| AD 12 | Release from arrest | 819 |
-| AD 13 | Bail bond | 820 |
-| AD 14 | Request for caveat against release and payment | 821 |
-| AD 15 | Request for commission for appraisement and sale | 822 |
-| AD 16 | Commission for appraisement and sale | 823 |
-| AD 17 | Notice for priority of claims on sale | 824 |
-| Arb 1 | Appeal under Arbitration Act 1996 | 825 |
-| Arb 2 | Notice for leave to appeal under Arbitration Act 1996 | 827 |
-| Arb 3 | Application to enter award as judgment | 829 |
-| C 1 | Statement of claim in proceeding for putting company into liquidation | 831 |
-| C 2 | Statement of claim in proceeding for order under section 174 of Companies Act 1993 | 832 |
-| C 3 | Notice of proceeding for putting company into liquidation or for order under section 174 of Companies Act 1993 | 834 |
-| C 4 | Verifying affidavit | 838 |
-| C 5 | Affidavit verifying statement of claim of limited company | 839 |
-| C 6 | Advertisement of application for putting company into liquidation | 840 |
-| C 7 | Advertisement of application for order under section 174 of Companies Act 1993 | 841 |
-| C 8 | Affidavit of service | 842 |
-| C 9 | Appearance in support of (or in opposition to) application for putting company into liquidation (or for making of order under section 174 of Companies Act 1993) | 843 |
-| C 10 | Notification to liquidator of order putting company into liquidation | 844 |
-| C 11 | Notification to interim liquidator of appointment | 845 |
-| C 12 | Order putting company into liquidation | 846 |
-| C 13 | Order appointing interim liquidator | 847 |
-| C 14 | General heading for notices in forms C 15 and C 16 | 848 |
-| C 15 | Notice to set aside voidable transaction under Companies Act 1993 | 849 |
-| C 16 | Notice to set aside voidable charge under Companies Act 1993 | 851 |
-| B 1 | Request for issue of bankruptcy notice | 853 |
-| B 2 | Bankruptcy notice | 854 |
-| B 3 | Creditor's application for adjudication order | 857 |
-| B 4 | Affidavit supporting creditor’s application for adjudication | 858 |
-| B 5 | Summons to debtor | 859 |
-| B 6 | Notice by debtor of intention to oppose application | 861 |
-| B 7 | Warrant to search for and seize bankrupt’s property under section 150 or 151 of Insolvency Act 2006 | 862 |
-| B 8 | Notice of objection to discharge | 863 |
-| B 9 | Proposal by insolvent to creditors under subpart 2 of Part 5 of Insolvency Act 2006 | 864 |
-| B 10 | Statement of affairs and affidavit | 866 |
-| B 11 | Report of trustee on proposal | 867 |
-| B 12 | Account of assets, debts, etc, of deceased person verified by affidavit | 869 |
-| B 13 | Certificate by Public Trust or Māori Trustee of election to administer under Part 6 of Insolvency Act 2006 | 871 |
-| B 14 | Originating application to cancel irregular transaction under section 206 of Insolvency Act 2006 | 873 |
-| B 15 | Originating application to order retransfer of property or payment of value under section 207 of Insolvency Act 2006 | 875 |
-| B 16 | Order adjudicating debtor bankrupt | 877 |
-| B 17 | Appointment of Official Assignee as receiver and manager | 878 |
+*General forms*
 
 <a id="DLM1817605"></a>
 
@@ -24489,12 +24362,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   | --- |
   | \*Select one. |
 
-- (4) The nearest registry† of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
-
-  |  |
-  | --- |
-  | †If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (6)](#DLM1819912) of the High Court Rules applies. |
-
+- (4) *\[Repealed\]*
 - (5) I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is the deceased’s last will.
 
   |  |
@@ -24676,6 +24544,7 @@ before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 1: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 1: amended, on 4 June 2013, by [rule 6](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049410) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -24744,12 +24613,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   | --- |
   | \*Select one. |
 
-- (4) The nearest registry† of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
-
-  |  |
-  | --- |
-  | †If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (6)](#DLM1819912) of the High Court Rules applies. |
-
+- (4) *\[Repealed\]*
 - (5) I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is the deceased’s last will.
 
   |  |
@@ -24958,6 +24822,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 2: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 2: amended, on 4 June 2013, by [rule 7](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049411) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25009,12 +24874,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 - *If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and knows or know about the deceased’s death personally.*
 - (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) The nearest registry\* of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
-
-  |  |
-  | --- |
-  | \*If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (6)](#DLM1819912) of the High Court Rules applies. |
-
+- (4) *\[Repealed\]*
 - (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
 - (6) *For this paragraph select the statement that applies.*
 
@@ -25152,6 +25012,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 3: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 3: amended, on 4 June 2013, by [rule 8](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049412) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25205,7 +25066,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 - *If the applicant or applicants for the grant do not know about the deceased's death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased's death personally*.
 - (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+- (4) *\[Repealed\]*
 - (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
 - (6) I am a daughter/son\* of the deceased.
 
@@ -25350,6 +25211,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 4: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 4: amended, on 4 June 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049413) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25395,7 +25257,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
   *If the applicant or applicants for the grant do not know about the deceased's death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased's death personally*.
 
 - (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+- (4) *\[Repealed\]*
 - (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
 - (6) I am the deceased’s father/mother\*.
 
@@ -25529,6 +25391,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 5: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 5: amended, on 4 June 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049414) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25577,7 +25440,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 - *If the applicant or applicants for the grant do not know about the deceased's death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased's death personally.*
 - (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+- (4) *\[Repealed\]*
 - (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
 - (6) I am a brother/sister\* of the deceased.
 
@@ -25705,6 +25568,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 6: amended, on 4 June 2013, by [rule 11](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049415) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25740,7 +25604,7 @@ In the estate of \[*name, place of residence, occupation*\] (deceased)
 
 **Statement A**
 
-- The will was proved before the Registrar/Senior Deputy Registrar\* in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules and probate of the will was granted today.
+- The will was proved before the Registrar/Senior Deputy Registrar\* in chambers acting under [rule 27.14](#DLM1819916) of the High Court Rules and probate of the will was granted today.
 
   |  |
   | --- |
@@ -25748,7 +25612,7 @@ In the estate of \[*name, place of residence, occupation*\] (deceased)
 
 **Statement B**
 
-- The will and \[*specify number*\] document(s)/codicil(s)\* changing the will were proved before the Registrar/Senior Deputy Registrar\* in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules and probate of the will and \[*specify number*\] document(s)/codicils\* changing the will was granted today.
+- The will and \[*specify number*\] document(s)/codicil(s)\* changing the will were proved before the Registrar/Senior Deputy Registrar\* in chambers acting under [rule 27.14](#DLM1819916) of the High Court Rules and probate of the will and \[*specify number*\] document(s)/codicils\* changing the will was granted today.
 
   |  |
   | --- |
@@ -25769,6 +25633,8 @@ Deputy Registrar
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 7: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 7: amended, on 4 June 2013, by [rule 12(1)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049416) of the High Court Amendment Rules 2013 (SR 2013/128).
+- Schedule 2 Schedule 1 form PR 7: amended, on 4 June 2013, by [rule 12(2)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049416) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25797,7 +25663,6 @@ In the estate of \[*name, place of residence, occupation*\] (deceased)
   |  |
   | --- |
   | \*Select one. |
-  |  |
 
 **Statement B**
 
@@ -25806,22 +25671,20 @@ In the estate of \[*name, place of residence, occupation*\] (deceased)
   |  |
   | --- |
   | \*Select one. |
-  |  |
 
 - (2) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
-- The will was proved before the Registrar/Senior Deputy Registrar in chambers at \[*place*\] acting under rule [27.14](#DLM1819916) of the High Court Rules and letters of administration with the will annexed was granted today.
+- The will was proved before the Registrar/Senior Deputy Registrar in chambers acting under rule [27.14](#DLM1819916) of the High Court Rules and letters of administration with the will annexed was granted today.
 
   |  |
   | --- |
   | \*Select one. |
-  |  |
 
 **Statement B**
 
-- The will and \[*specify number*\] document(s)/codicil(s) changing the will were proved before the Registrar/Senior Deputy Registrar in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules, and letters of administration with the will and \[*specify number*\] document(s)/codicils\* changing the will annexed was granted today.
+- The will and \[*specify number*\] document(s)/codicil(s) changing the will were proved before the Registrar/Senior Deputy Registrar in chambers acting under [rule 27.14](#DLM1819916) of the High Court Rules, and letters of administration with the will and \[*specify number*\] document(s)/codicils\* changing the will annexed was granted today.
 
   |  |
   | --- |
@@ -25861,6 +25724,8 @@ Deputy Registrar
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 8: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 8: amended, on 4 June 2013, by [rule 13(1)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049417) of the High Court Amendment Rules 2013 (SR 2013/128).
+- Schedule 2 Schedule 1 form PR 8: amended, on 4 June 2013, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049417) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -25886,7 +25751,7 @@ In the estate of \[*full name, place of residence, occupation*\] (deceased)
   - (b) to demand and recover whatever debts may belong to the deceased's estate; and
   - (c) to pay whatever debts the deceased owed, so far as the estate extends.
 - (3) You are appointed as the administrator of all of the deceased's estate.
-- (4) This grant was made today by the Registrar/Senior Deputy Registrar\* in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules.
+- (4) This grant was made today by the Registrar/Senior Deputy Registrar\* in chambers acting under [rule 27.14](#DLM1819916) of the High Court Rules.
 
   |  |
   | --- |
@@ -25899,6 +25764,7 @@ Deputy Registrar
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 9: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 9: amended, on 4 June 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049418) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
 
@@ -29313,13 +29179,9 @@ Date of notification in *Gazette*: 18 October 2007.
 
 see section 2
 
-<a id="DLM1820099"></a>
-
 #### 1 Title
 
 This Act is the [Judicature (High Court Rules) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md).
-
-<a id="DLM1820100"></a>
 
 #### 2 Commencement
 
@@ -29327,13 +29189,9 @@ This Act is the [Judicature (High Court Rules) Amendment Act 2008](https://githu
 
 (2) Despite subsection (1), subparts 15 and 16 of Part 5 of the High Court Rules (as substituted by section 8) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
-<a id="DLM2992502"></a>
-
 #### 3 Principal Act amended
 
 This Act amends the Judicature Act 1908.
-
-<a id="DLM2992501"></a>
 
 #### 4 Purpose
 
@@ -29346,8 +29204,6 @@ The purpose of this Act is to—
 
 ## Part 1 Amendments to principal Act
 
-<a id="DLM3502601"></a>
-
 #### 8 New Schedule 2 substituted
 
 (1) *Amendment(s) incorporated in the Act(s)*.
@@ -29355,8 +29211,6 @@ The purpose of this Act is to—
 (2) Despite subsection (1), Part 15 and forms 83 to 88 of the High Court Rules (which relate to constituency election petitions) as in force immediately before the commencement of this section continue in force until they are revoked by rules made under section 51C.
 
 ## Part 2 Transitional provisions and consequential amendments
-
-<a id="DLM1820102"></a>
 
 #### 9 Transitional provisions
 
@@ -29403,19 +29257,13 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
-<a id="DLM2804086"></a>
-
 #### 1 Title
 
 These rules are the [High Court Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933000).
 
-<a id="DLM2804087"></a>
-
 #### 2 Commencement
 
 These rules come into force on 15 May 2009.
-
-<a id="DLM2804089"></a>
 
 #### 9 Transitional provision
 
@@ -29443,19 +29291,13 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
-<a id="DLM2142579"></a>
-
 #### 1 Title
 
 These rules are the [High Court (Access to Court Documents) Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034220).
 
-<a id="DLM2142580"></a>
-
 #### 2 Commencement
 
 These rules come into force on 12 June 2009.
-
-<a id="DLM2142581"></a>
 
 #### 7 Transitional provision
 
@@ -29471,21 +29313,15 @@ Date of notification in *Gazette*: 14 May 2009.
 
 see section 2
 
-<a id="DLM2854123"></a>
-
 #### 1 Title
 
 This Act is the [Judicature (Judicial Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md).
-
-<a id="DLM2854124"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
 ### Higher duties allowance for High Court Judges serving on Court of Appeal
-
-<a id="DLM2854127"></a>
 
 #### 5 Allowances paid previously
 
@@ -29514,19 +29350,13 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
-<a id="DLM2986706"></a>
-
 #### 1 Title
 
 These rules are the [High Court Amendment Rules 2010](../../../secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md#DLM2907100).
 
-<a id="DLM2986707"></a>
-
 #### 2 Commencement
 
 These rules come into force on 24 May 2010.
-
-<a id="DLM2986708"></a>
 
 #### 5 Transitional provision
 
@@ -29538,8 +29368,6 @@ These rules come into force on 24 May 2010.
 - (b) in the case of a step in the proceeding taken after the coming into force of these rules, in accordance with the High Court Rules as amended by these rules.
 
 (3) For the purposes of subclause (2), a step in a proceeding described in the first column of Schedule 2 of these rules is taken on the date appearing opposite that step in the second column of that schedule.
-
-<a id="DLM2986711"></a>
 
 ## Schedule 2 Dates on which steps taken for purposes of rule 5(3)
 
@@ -29571,13 +29399,9 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
-<a id="DLM3502603"></a>
-
 #### 1 Title
 
 These rules are the [High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016).
-
-<a id="DLM3502604"></a>
 
 #### 2 Commencement
 
@@ -29587,17 +29411,11 @@ These rules are the [High Court Amendment Rules (No 2) 2010](../../../secondary-
 
 (3) Part 6 comes into force on 2 December 2010.
 
-<a id="DLM3502611"></a>
-
 #### 3 Principal rules amended
 
 These rules amend the High Court Rules set out in Schedule 2 of the Judicature Act 1908.
 
-<a id="DLM3502616"></a>
-
 ## Part 2 Constituency election petitions
-
-<a id="DLM3502617"></a>
 
 #### 14 Revocation of constituency election petition rules
 
@@ -29611,7 +29429,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 4 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 4 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -29651,6 +29469,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[High Court Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049400) (SR 2013/128)
 
 [High Court Amendment Rules (No 2) 2012](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894877) (SR 2012/409)
 
