@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 4 June 2013
 
 **Assent:** 14 October 1999
 
@@ -488,7 +488,7 @@ A court security officer who denies a person entry to, or removes a person from,
 (1) This section applies to the following categories of persons:
 
 - (a) persons in the custody of the Police:
-- (b) persons in the custody of security officers under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
+- (b) persons in the custody of security officers or officers under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (c) persons who—
   - (i) have been placed in a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989; and
   - (ii) have travelled from the residence to a court in the custody of one of the following custodians:
@@ -505,6 +505,7 @@ A court security officer who denies a person entry to, or removes a person from,
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(b): amended, on 4 June 2013, by [section 47](../2013/5-corrections-amendment-act-2013.md#DLM4036044) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 25(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -679,6 +680,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Corrections Amendment Act 2013 (2013 No 5): [section 47](../2013/5-corrections-amendment-act-2013.md#DLM4036044)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349)
 
