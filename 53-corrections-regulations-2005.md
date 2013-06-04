@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2012-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2012
+**Version as at:** 4 June 2013
 
 Silvia Cartwright, Governor-General
 
@@ -167,7 +167,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) [regulation 5](#DLM315493):
 - (b) [regulations 26(1)(d) and (e)](#DLM315822), [27(u) and (v)](#DLM315823), [28](#DLM315824), and [29(k) and (l)](#DLM315825):
-- (c) [regulation 33](#DLM315831) and [Schedule 1](#DLM317086):
+- (c) [regulation 33](#DLM315831):
 - (d) [regulation 57](#DLM316200) and [Part A](#DLM317095) of Schedule 2:
 - (e) [regulation 168](#DLM317047).
 
@@ -183,6 +183,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(3)(c): amended, on 4 June 2013, by [regulation 4](../2013/197-corrections-amendment-regulations-2013.md#DLM5191508) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 4(4): added, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 4(5): added, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
@@ -218,8 +219,8 @@ SR 2000/81 r 6
 - (b) that, if the manager is absent from the prison or is for any reason unable to perform his or her duties, an employee of the department to whom powers or functions may be delegated under [section 13](../../../act/public/2004/50-corrections-act-2004.md#DLM295411) of the Act is placed in charge of the prison:
 - (c) that, if the manager is a person charged with performing the functions of the manager in relation to any site within a prison declared by the chief executive to be a discrete site for the purposes of the Act and is absent from the site or is for any reason unable to perform his or her duties, a person to whom powers or functions may be delegated under [section 13](../../../act/public/2004/50-corrections-act-2004.md#DLM295411) of the Act is placed in charge of the site:
 - (d) that adequate emergency procedures in respect of the prison are established, that the equipment for use in an emergency at the prison is maintained and is in working order at all times, and that staff members and prisoners are trained to deal with an emergency at the prison:
-- (e) that prisoners, staff members, and people who visit the prison are given the relevant information about their rights, duties, and responsibilities under the Act, these regulations, and the rules:
-- (f) that all persons who enter the prison comply with the Act, these regulations, and the rules:
+- (e) that prisoners, staff members, and people who visit the prison are given the relevant information about their rights, duties, and responsibilities under the Act, these regulations, and the rules (including rules made under [section 45A](../../../act/public/2004/50-corrections-act-2004.md#DLM5265634) of the Act):
+- (f) that all persons who enter the prison comply with the Act, these regulations, and the rules (including rules made under [section 45A](../../../act/public/2004/50-corrections-act-2004.md#DLM5265634) of the Act):
 - (g) that all records to which any person is entitled to have access under the Act, these regulations, or on written authority from the chief executive, are produced to that person within the time limit set out in the relevant enactment or authority or, if there is no such time limit, reasonably promptly.
 
 (3) Subclause (2) does not limit any of the duties conferred or imposed on the manager by the Act, these regulations, any instructions issued under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act, any prison management contract, or any other enactment.
@@ -228,6 +229,8 @@ SR 2000/81 r 12
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(2)(e): amended, on 4 June 2013, by [regulation 5(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191509) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 6(2)(f): amended, on 4 June 2013, by [regulation 5(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191509) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 6(3): amended, on 8 December 2009, by [section 8(2)](../../../act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
 </details>
@@ -655,37 +658,36 @@ A prisoner who is eligible to be temporarily removed under [section 62](../../..
 - (a) all items of property (whether it is authorised property or an unauthorised item)—
   - (i) brought when received into the prison; or
   - (ii) acquired while in the prison; or
-  - (iii) received by a staff member of a prison on behalf of a prisoner; and
+  - (iii) received by a staff member of a prison on behalf of the prisoner; and
 - (b) all items of property—
-  - (i) issued to a prisoner; or
-  - (ii) transferred under [regulation 31](#DLM315829); or
+  - (i) issued to the prisoner; or
+  - (ii) transferred under [section 44(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295452) of the Act; or
   - (iii) withheld under [section 43(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295451) of the Act; or
   - (iv) stored or removed under [regulation 35](#DLM315833); or
   - (v) destroyed or disposed of under [section 45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act; or
   - (vi) returned under [regulation 38](#DLM315836).
 
-(2) The prisoner concerned must be asked for written acknowledgement of any entry in, or amendment to, any existing entry in the register.
+(2) The prisoner concerned must be asked for written acknowledgement of any entry in, or amendment to any existing entry in, the register.
 
-(3) This regulation does not apply to any item of property referred to in [Part A](#DLM317087) of Schedule 1 (which relates to prison property).
+(3) This regulation does not apply to prison property.
 
-SR 2000/81 r 115
+<details><summary>Amendment history</summary>
+
+- Regulation 30: replaced, on 4 June 2013, by [regulation 6](../2013/197-corrections-amendment-regulations-2013.md#DLM5191510) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM315829"></a>
 
 #### 31 Transfer and issue of items
 
-(1) A transfer of authorised property from one prisoner to another, under [section 44(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295452) of the Act, must be recorded on the property register maintained under [regulation 30](#DLM315828) by the manager of a prison who approves the transfer.
+<details><summary>Amendment history</summary>
 
-(2) If a technical or safety check is required as a condition of issue of an item of electrical equipment, that check must be undertaken by a suitably qualified person, at the prisoner's expense, before the item is issued to the prisoner.
+- Regulation 31: revoked, on 4 June 2013, by [regulation 7](../2013/197-corrections-amendment-regulations-2013.md#DLM5191512) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
-(3) The manager of a prison may not issue an item of electrical equipment unless the item has the original manufacturer's identification sticker or tag attached.
+</details>
 
-(4) This regulation does not—
-
-- (a) apply to any item of property referred to in [Part A](#DLM317087) of Schedule 1 (which relates to prison property); or
-- (b) limit [Part C](#DLM317089) or [Part E](#DLM317093) of that schedule.
-
-SR 2000/81 r 114(2)–(5)
+*\[Revoked\]*
 
 <a id="DLM315830"></a>
 
@@ -712,13 +714,13 @@ SR 2000/81 r 116
 
 #### 32A Tobacco and equipment used for smoking tobacco declared to be unauthorised items
 
-Tobacco and any equipment used for smoking tobacco are declared to be unauthorised items.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 32A: inserted, on 2 November 2012, by [regulation 4](../2012/310-corrections-amendment-regulations-2012.md#DLM4770207) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 32A: revoked, on 4 June 2013, by [regulation 8](../2013/197-corrections-amendment-regulations-2013.md#DLM5191513) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM315831"></a>
 
@@ -854,9 +856,15 @@ SR 2000/81 r 122
 
 - (a) forwarded to the manager of the prison to which the prisoner is transferred; and
 - (b) receipted and recorded in the property register maintained in accordance with [regulation 30](#DLM315828); and
-- (c) dealt with subsequently in accordance with [regulations 31 to 40](#DLM315829), which apply with any necessary modifications.
+- (c) dealt with subsequently in accordance with [regulations 32 to 40](#DLM315830), which apply with any necessary modifications, and any applicable rules made under [section 45A](../../../act/public/2004/50-corrections-act-2004.md#DLM5265634) of the Act.
 
 SR 2000/81 rr 35(5), 123
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(3)(c): replaced, on 4 June 2013, by [regulation 9](../2013/197-corrections-amendment-regulations-2013.md#DLM5191514) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM315838"></a>
 
@@ -1351,11 +1359,18 @@ SR 2000/81 r 148
 
 <a id="DLM315897"></a>
 
-#### 55 Medical officer to be notified of certain segregation directions
+#### 55 Health centre manager to be notified of certain segregation directions
 
-The medical officer of a prison must be notified reasonably promptly by the prison manager after a prisoner is placed in a cell in circumstances where, as a consequence of any segregation direction, the prisoner is denied the opportunity to associate with other prisoners.
+The health centre manager of a prison must be notified reasonably promptly by the prison manager after a prisoner is placed in a cell in circumstances where, as a consequence of any segregation direction, the prisoner is denied the opportunity to associate with other prisoners.
 
 SR 2000/81 r 149
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55 heading: amended, on 4 June 2013, by [regulation 10(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191515) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 55: amended, on 4 June 2013, by [regulation 10(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191515) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM315898"></a>
 
@@ -1462,24 +1477,30 @@ SR 2000/81 r 155
 
 #### 63 Prisoners at risk of self-harm
 
-(1) If a prisoner who is or may be at risk of self-harm is subject to a segregation direction—
+(1) If a prisoner who is or may be at risk of self-harm is subject to a segregation direction,—
 
-- (a) a suitable registered health professional must keep written notes of each visit to the prisoner under [section 60(5)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act and arrange for those notes to be placed on the prisoner's medical record; and
-- (b) a medical officer must visit the prisoner and prepare a report on the prisoner within 24 hours after the direction takes effect, unless a report has been prepared by the medical officer in connection with the decision to issue that segregation direction.
+- (a) a suitable registered health professional must keep written notes of each visit to the prisoner under [section 60(5)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act and arrange for those notes to be placed on the prisoner's health record; and
+- (b) the health centre manager must visit the prisoner and prepare a report on the prisoner within 24 hours after the direction takes effect, unless a report has been prepared by the health centre manager in connection with the decision to issue that segregation direction.
 
-(2) A medical officer must—
+(2) The health centre manager must—
 
-- (a) record any recommendation or advice given under [section 60(1) or 60(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act in relation to a prisoner who is or may be at risk of self-harm in the medical records of the prisoner concerned; and
-- (b) arrange for a copy of any report prepared under subclause (1)(b) to be put in the medical records of the prisoner.
+- (a) record any recommendation or advice given under [section 60(1) or 60(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act in relation to a prisoner who is or may be at risk of self-harm in the health record of the prisoner concerned; and
+- (b) arrange for a copy of any report prepared under subclause (1)(b) to be put in the health record of the prisoner.
 
-(3) After visiting a prisoner under subclause (1)(b), a medical officer must recommend to the prison manager—
+(3) After visiting a prisoner under subclause (1)(b), a health centre manager must recommend to the prison manager—
 
 - (a) whether or not the prisoner should be denied access, under [section 69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section 69, or, if the prisoner has already been denied access to all or any of those entitlements under section 69(2)(c), whether the prisoner should continue to be denied access to those entitlements:
 - (b) whether or not the prisoner should be denied access to any other item (such as clothing).
 
-(4) A medical officer must record a recommendation under subclause (3) on the prisoner's prison record.
+(4) The health centre manager must record a recommendation under subclause (3) on the prisoner's prison record.
 
-SR 2000/81 r 157
+(5) Before the health centre manager makes a recommendation under subclause (3) that relates to a matter outside his or her scope of practice, he or she must consult a medical practitioner whose scope of practice includes that matter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: replaced, on 4 June 2013, by [regulation 11](../2013/197-corrections-amendment-regulations-2013.md#DLM5191516) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM316208"></a>
 
@@ -1493,15 +1514,26 @@ SR 2000/81 r 157
 - (b) running potable water; or
 - (c) a modesty screen.
 
-(3) The medical officer must advise the manager in writing, as soon as he or she believes that there has ceased to be any justification for continuing to deny or restrict the opportunity of the prisoner to associate with other prisoners.
+(3) The medical officer must advise the health centre manager in writing as soon as he or she believes that there has ceased to be any justification for continuing to deny or restrict the opportunity of the prisoner to associate with other prisoners.
 
-(4) Unless the medical officer directs otherwise, the manager must ensure that a registered health professional visits the prisoner concerned at least once per day.
+(3A) The health centre manager must advise the manager as soon as practicable in writing if he or she—
 
-(5) A registered health professional must keep written notes of each visit to the prisoner under subclause (4) and arrange for those notes to be placed in the prisoner's medical record.
+- (a) believes that there has ceased to be any justification for continuing to deny or restrict the opportunity of the prisoner to associate with other prisoners; or
+- (b) receives advice from a medical officer under subclause (3).
 
-(6) A medical officer must record any recommendation or advice given by the medical officer in relation to a prisoner in the medical records of the prisoner concerned.
+(4) Unless the medical officer directs otherwise, the health centre manager must ensure that a registered health professional visits the prisoner concerned at least once per day.
 
-SR 2000/81 rr 151(2)(b), 155(6)
+(5) A registered health professional must keep written notes of each visit to the prisoner under subclause (4) and arrange for those notes to be placed in the prisoner's health record.
+
+(6) A medical officer must record any recommendation or advice given by the medical officer in relation to a prisoner in the health record of the prisoner concerned.
+
+(7) A health centre manager must record any recommendation or advice given by the health centre manager in relation to a prisoner in the health record of the prisoner concerned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64: replaced, on 4 June 2013, by [regulation 12](../2013/197-corrections-amendment-regulations-2013.md#DLM5191518) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM316209"></a>
 
@@ -1612,13 +1644,13 @@ SR 2000/81 r 55
 
 #### 70 Physical appearance of prisoners detained in prison
 
-(1) Unless a medical officer directs otherwise on the grounds of health, safety, or cleanliness, a prisoner may keep or adopt the hair style of the prisoner's choice.
+(1) Unless the health centre manager directs otherwise on the grounds of health, safety, or cleanliness, a prisoner may keep or adopt the hair style of the prisoner's choice.
 
 (2) A prisoner may not grow a beard or moustache after reception to a prison, unless the prisoner first obtains the prison manager's approval.
 
 (3) A prisoner may retain any beard or moustache the prisoner had on reception without first obtaining the prison manager's approval.
 
-(4) A prisoner must shave a beard or moustache if a medical officer so directs on the grounds of health, safety, or cleanliness.
+(4) A prisoner must shave a beard or moustache if the health centre manager so directs on the grounds of health, safety, or cleanliness.
 
 (5) Subclauses (2) and (3) are subject to subclause (4).
 
@@ -1628,6 +1660,8 @@ SR 2000/81 r 57
 
 <details><summary>Amendment history</summary>
 
+- Regulation 70(1): amended, on 4 June 2013, by [regulation 13(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191520) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 70(4): amended, on 4 June 2013, by [regulation 13(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191520) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 70(6): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -1679,36 +1713,32 @@ SR 2000/81 r 60
 
 <a id="DLM316221"></a>
 
-#### 73 Duties of medical officer
+#### 73 Duties of health centre manager
 
-(1) A medical officer of a prison must take all practicable steps to maintain the physical and mental health of prisoners to a satisfactory standard.
+(1) The health centre manager of a prison must take all practicable steps to maintain the physical and mental health of prisoners to a satisfactory standard.
 
-(2) Without limiting subclause (1), a medical officer of a prison must—
+(2) Without limiting subclause (1), the health centre manager of a prison must—
 
-- (a) advise the chief executive of any prisoner who, in the opinion of the medical officer, requires—
+- (a) advise the chief executive of any prisoner who, in the opinion of the health centre manager, requires—
   - (i) special treatment or attention by staff members; or
   - (ii) a modification in the management of that prisoner:
-- (b) if the chief executive requires, or the medical officer considers it necessary in the circumstances, advise the chief executive of the equipment, supplies, facilities, and personnel required—
+- (b) if the chief executive requires, or the health centre manager considers it necessary in the circumstances, advise the chief executive of the equipment, supplies, facilities, and personnel required—
   - (i) to equip and operate the health centre adequately; and
   - (ii) to provide for the health needs of prisoners adequately:
 - (c) ensure that medicine is administered to a prisoner in accordance with his or her medical needs:
 - (d) advise the manager of the prison so that the provisions of the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) are observed:
-- (e) advise the chief executive of any health and safety issues affecting any prisoner, classes of prisoner, or all prisoners.
+- (e) advise the chief executive of any health and safety issues affecting any prisoner, classes of prisoners, or all prisoners.
 
-(2A) Without limiting subclause (1), a medical officer of a contract prison must, if a contractor requires or the medical officer considers it necessary in the circumstances, advise the contractor of the equipment, supplies, facilities, and personnel required—
+(3) Without limiting subclause (1), the health centre manager of a contract prison must, if a contractor requires or the health centre manager considers it necessary in the circumstances, advise the contractor of the equipment, supplies, facilities, and personnel required—
 
 - (a) to equip and operate the health centre adequately; and
 - (b) to provide for the health needs of prisoners adequately.
 
-(3) If 2 or more medical officers are appointed or engaged for a prison, each medical officer has the powers or functions conferred or imposed on him or her by or under the Act or these regulations.
-
-(4) This regulation does not limit any of the functions or powers conferred or imposed on medical officers by the Act.
-
-SR 2000/81 r 60
+(4) This regulation does not limit any of the functions or powers conferred or imposed on health centre managers by the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 73(2A): inserted, on 22 September 2011, by [regulation 10](../2011/284-corrections-amendment-regulations-2011.md#DLM3952118) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 73: replaced, on 4 June 2013, by [regulation 14](../2013/197-corrections-amendment-regulations-2013.md#DLM5191521) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
 
@@ -1739,29 +1769,38 @@ SR 2000/81 r 62
 
 #### 76 Certain prisoners at risk or seriously ill
 
-(1) A medical officer must promptly notify the chief executive in writing with any recommendations the medical officer thinks fit, if the medical officer has reason to believe that—
+(1) The health centre manager must promptly notify the chief executive in writing with any recommendations the health centre manager thinks fit, if the health centre manager has reason to believe that—
 
 - (a) a prisoner is at risk of self-harm; or
 - (b) the physical or mental health of a prisoner has been or is likely to be injuriously affected by continued detention or by any conditions of detention; or
 - (c) a sick prisoner will not survive his or her sentence or is totally or permanently unfit for detention; or
 - (d) a prisoner should be transferred to a hospital or psychiatric hospital or a secure facility.
 
-(2) A medical officer of a prison must ensure that special attention is paid to any prisoner who is—
+(2) The health centre manager of a prison must ensure that special attention is paid to any prisoner who is—
 
 - (a) denied the opportunity to associate with other prisoners as a consequence of a segregation direction; or
 - (b) placed in a cell under a penalty of cell confinement.
 
-SR 2000/81 r 63
+(3) Before the health centre manager notifies the chief executive under subclause (1) in relation to a matter that is outside the health centre manager's scope of practice, he or she must consult a medical practitioner whose scope of practice includes that matter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76: replaced, on 4 June 2013, by [regulation 15](../2013/197-corrections-amendment-regulations-2013.md#DLM5191523) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM316225"></a>
 
-#### 77 Medical officer may refer prisoner to health service provider
+#### 77 Medical officer or health centre manager may refer prisoner to health service provider
 
-(1) If satisfied that a prisoner detained in prison requires treatment by a health service provider, a medical officer or a staff member who is a nurse may refer the prisoner to a health service provider for treatment.
+(1) If satisfied that a prisoner detained in prison requires treatment by a health service provider, the following persons may refer the prisoner to a health service provider for treatment:
 
-(2) A health service provider must report to the medical officer or the staff member who is a nurse after a consultation has been completed in respect of a prisoner.
+- (a) a medical officer:
+- (b) a health centre manager, if the matter falls within the health centre manager's scope of practice.
 
-(3) If a prisoner wishes to obtain treatment by a health service provider, but a medical officer or a staff member who is a nurse does not consider that a referral under subclause (1) is justified, the prisoner may obtain the treatment if—
+(2) A health service provider must report to the medical officer or the health centre manager after a consultation has been completed in respect of a prisoner.
+
+(3) If a prisoner wishes to obtain treatment by a health service provider, but a medical officer or the health centre manager does not consider that a referral under subclause (1) is justified, the prisoner may obtain the treatment if—
 
 - (a) the manager is satisfied that the treatment can be obtained in a manner that meets the security requirements of the prison for the prisoner; and
 - (b) the prisoner pays for the cost of the treatment, and the cost of facilitating his or her attendance to obtain the treatment.
@@ -1779,8 +1818,11 @@ SR 2000/81 r 64
 
 <details><summary>Amendment history</summary>
 
-- Regulation 77(1): amended, on 1 December 2008, by [regulation 7(1)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 77 heading: amended, on 4 June 2013, by [regulation 16(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191525) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 77(1): replaced, on 4 June 2013, by [regulation 16(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191525) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 77(2): amended, on 4 June 2013, by [regulation 16(3)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191525) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 77(2): amended, on 1 December 2008, by [regulation 7(2)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 77(3): amended, on 4 June 2013, by [regulation 16(4)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191525) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 77(3): amended, on 1 December 2008, by [regulation 7(3)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 77(5)(a): amended, on 22 September 2011, by [regulation 11](../2011/284-corrections-amendment-regulations-2011.md#DLM3952119) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
@@ -1831,8 +1873,10 @@ SR 2000/81 r 67
 
 (1) The chief executive must ensure that—
 
-- (a) dental examinations, and any other dental treatment approved by a medical officer, are provided for prisoners free of charge to them; and
+- (a) dental examinations, and any other dental treatment approved by a medical officer or health centre manager, are provided for prisoners free of charge to them; and
 - (b) a dentist is available to provide the examinations and treatment.
+
+(1A) A health centre manager may only approve a dental treatment if the matter falls within his or her scope of practice.
 
 (2) Any examination or treatment must be primarily concerned with the relief of pain, the maintenance of a reasonable standard of dental care relative to the dental and oral health of the prisoner concerned before the prisoner was admitted to the prison, or both.
 
@@ -1841,6 +1885,13 @@ SR 2000/81 r 67
 (4) In this regulation, **dentist** means a person for the time being registered as a dentist under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
 
 SR 2000/81 r 69
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81(1)(a): amended, on 4 June 2013, by [regulation 17(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191526) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 81(1A): inserted, on 4 June 2013, by [regulation 17(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191526) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 ### Prisoner mail
 
@@ -2668,12 +2719,13 @@ SR 2000/81 r 145
 
 #### 126 Extension of 24-hour period
 
-(1) The chief executive may approve the use of a mechanical restraint on a prisoner for a period longer than 24 hours but not more than 48 hours if—
+<details><summary>Amendment history</summary>
 
-- (a) the chief executive considers there are exceptional circumstances that justify the extended use of the restraint on the prisoner (such as the continued need for its use in circumstances where no Visiting Justice is available to authorise its continued use); and
-- (b) the extended use of the restraint on a prisoner does not conflict with or override a decision of a Visiting Justice.
+- Regulation 126: revoked, on 4 June 2013, by [regulation 18](../2013/197-corrections-amendment-regulations-2013.md#DLM5191527) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
-(2) An approval given under subclause (1) must be in writing and signed by the chief executive, and must specify the reasons for the restraint and the time during which the prisoner is to be kept under restraint.
+</details>
+
+*\[Revoked\]*
 
 ### Reporting use of force, non-lethal weapon, or mechanical restraint
 
@@ -2983,13 +3035,14 @@ The result of the analysis of a urine sample may only be used as evidence in any
   - (ii) to have the sample independently analysed and the prisoner has been given—
     - (A) 14 days after the close of the day on which the 48 hours expires to pay for and dispatch the sample for independent analysis; and
     - (B) 21 days after the close of the day on which the 48 hours expires to produce the result of the independent analysis; and
-- (e) a medical officer, or a staff member who is a nurse, has certified, in writing, that any drug found in the prisoner's sample was not, to the best of his or her knowledge, administered to the prisoner in accordance with instructions from a health service provider or a medical officer.
+- (e) a medical officer, or a staff member who is a nurse, has certified, in writing, that any drug found in the prisoner's sample was not, to the best of his or her knowledge, administered to the prisoner in accordance with instructions from a health service provider, a health centre manager, or a medical officer.
 
 SR 2000/81 r 171
 
 <details><summary>Amendment history</summary>
 
 - Regulation 143(d)(ii): substituted, on 22 September 2011, by [regulation 22](../2011/284-corrections-amendment-regulations-2011.md#DLM3952130) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 143(e): amended, on 4 June 2013, by [regulation 19](../2013/197-corrections-amendment-regulations-2013.md#DLM5191528) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
 
@@ -3247,11 +3300,12 @@ The result of the analysis of a hair sample may only be used as evidence in any 
   - (ii) to have the sample independently analysed and the prisoner has been given—
     - (A) 14 days after the close of the day on which the 48 hours expires to pay for and dispatch the sample for independent analysis; and
     - (B) 21 days after the close of the day on which the 48 hours expires to produce the result of the independent analysis; and
-- (e) a medical officer, or a staff member who is a nurse, has certified, in writing, that any drug found in the prisoner's sample was not, to the best of his or her knowledge, administered to the prisoner in accordance with instructions from a health service provider or a medical officer.
+- (e) a medical officer, or a staff member who is a nurse, has certified, in writing, that any drug found in the prisoner's sample was not, to the best of his or her knowledge, administered to the prisoner in accordance with instructions from a health service provider, a health centre manager, or a medical officer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 143M: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 143M(e): amended, on 4 June 2013, by [regulation 20](../2013/197-corrections-amendment-regulations-2013.md#DLM5191529) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
 
@@ -3433,9 +3487,15 @@ SR 2000/81 r 148
 
 #### 155 Notification of prisoner's cell confinement
 
-The medical officer must be notified reasonably promptly after a prisoner has been placed in a cell under a penalty of cell confinement.
+The health centre manager must be notified reasonably promptly after a prisoner has been placed in a cell under a penalty of cell confinement.
 
 SR 2000/81 r 149
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155: amended, on 4 June 2013, by [regulation 21](../2013/197-corrections-amendment-regulations-2013.md#DLM5191530) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+
+</details>
 
 <a id="DLM317031"></a>
 
@@ -3473,22 +3533,22 @@ SR 2000/81 r 154
 
 #### 158 Privileges
 
-(1) The penalty of forfeiture or postponement of privileges that may be imposed on a prisoner under [section 133(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act comprises the loss or postponement of all of the following privileges:
+The penalty of forfeiture or postponement of privileges that may be imposed on a prisoner under [section 133(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act comprises the loss or postponement of all or any of the following privileges:
 
-- (a) the opportunity to be in common areas of the prison after the evening meal; and
-- (b) the opportunity to make telephone calls after the evening meal; and
-- (c) participation in a recreational activity, course, or programme that is not part of the prisoner's management plan; and
-- (d) use of, or access to, films, videotapes, records, cassettes, or compact discs; and
-- (e) use of a television, radio, audio cassette player, compact disc player, or other electronic equipment used for recreational purposes; and
-- (f) use of a musical instrument, unless it is part of a prisoner's management plan; and
-- (g) pursuit of a hobby; and
-- (h) purchase of anything other than essential toiletries, writing materials, and stamps.
-
-(2) The loss of opportunity to make telephone calls after the evening meal does not include the loss of telephone calls to which a prisoner is entitled under the Act or these regulations.
+- (a) the opportunity to be in common areas of the prison after the evening meal:
+- (b) the opportunity to make telephone calls other than those to which a prisoner is entitled under the Act or these regulations:
+- (c) participation in a recreational activity, course, or programme that is not part of the prisoner's management plan:
+- (d) use of, or access to, films, videotapes, records, cassettes, or compact discs:
+- (e) use of a television, radio, audio cassette player, compact disc player, or other electronic equipment used for recreational purposes:
+- (f) use of a musical instrument, unless it is part of a prisoner's management plan:
+- (g) pursuit of a hobby:
+- (h) purchase of anything other than essential toiletries, writing materials, and stamps:
+- (i) the opportunity for physical exercise beyond the minimum entitlement conferred by [section 69(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act:
+- (j) the opportunity to receive private visitors beyond the minimum entitlement conferred by [section 69(1)(d)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 158(1)(h): amended, on 2 November 2012, by [regulation 6](../2012/310-corrections-amendment-regulations-2012.md#DLM4770216) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 158: replaced, on 4 June 2013, by [regulation 22](../2013/197-corrections-amendment-regulations-2013.md#DLM5191531) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
 
@@ -3983,7 +4043,7 @@ SR 2000/81 r 135
 
 #### 188 Physical appearance of prisoners awaiting trial
 
-(1) Unless a medical officer directs otherwise on the grounds of health, safety, or cleanliness, the hairstyle and facial hairstyle of a prisoner awaiting trial or during trial may be cut or shaved only to the extent necessary to preserve the appearance of that prisoner at the time of his or her reception to the prison.
+(1) Unless a health centre manager directs otherwise on the grounds of health, safety, or cleanliness, the hairstyle and facial hairstyle of a prisoner awaiting trial or during trial may be cut or shaved only to the extent necessary to preserve the appearance of that prisoner at the time of his or her reception to the prison.
 
 (2) This regulation does not apply to prisoners detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
 
@@ -3991,6 +4051,7 @@ SR 2000/81 r 136
 
 <details><summary>Amendment history</summary>
 
+- Regulation 188(1): amended, on 4 June 2013, by [regulation 23](../2013/197-corrections-amendment-regulations-2013.md#DLM5191533) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 188(2): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -4121,140 +4182,11 @@ The schedules set out further provisions and forms for the purposes of these reg
 
 [rr 30](#DLM315828), [31](#DLM315829)
 
-<a id="DLM317087"></a>
-
-### Part A Prison property
-
-All items of prison property issued to a prisoner by or on behalf of the manager or staff member in the course of his or her duties.
-
-All other items of prison property that are issued to a prisoner under the Act, these regulations, or as a consequence of any other legal obligation or lawful direction.
-
-<a id="DLM317088"></a>
-
-### Part B Prisoner property (electrical equipment) permitted to be kept in cells
-
-1 radio/cassette/CD player or 1 item of equipment with 2 or more of these functions in any style (stereo system)
-
-1 television set (without built in player or recording ability) with a sound system not exceeding 6 watts RMS (Root Mean Squared)
-
-1 radio/clock
-
-1 electric razor
-
-1 personal computer
-
-1 electric fan (not exceeding 23 cm in diameter)
-
-1 multibox with a cut-out switch and a maximum of 4 plugs
-
-1 hairdryer
-
-1 bed lamp
-
-1 electric jug or flask
-
-1 headphone, or 1 or 2 earphones, not combined with a microphone
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part B: amended, on 1 January 2010, by [regulation 11(1)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
-- Schedule 1 Part B television set: amended, on 1 December 2008, by [regulation 13](../2008/371-corrections-amendment-regulations-2008.md#DLM1659016) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Schedule 1: revoked, on 4 June 2013, by [regulation 24](../2013/197-corrections-amendment-regulations-2013.md#DLM5191534) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 
 </details>
-
-<a id="DLM317089"></a>
-
-### Part C Conditions attaching to certain electrical equipment permitted to be kept in cells under Part B
-
-<a id="DLM317090"></a>
-
-#### 1
-
-A stereo system must—
-
-- (a) not exceed 6 watts RMS (Root Mean Squared); and
-- (b) be restricted in size to a maximum of 30 cm high, 60 cm long, and 25 cm wide; and
-- (c) have no detachable speakers.
-
-<a id="DLM317091"></a>
-
-#### 2
-
-A personal computer is permitted to be kept in a cell if the manager is satisfied—
-
-- (a) that—
-  - (i) the prisoner who uses the cell requires the use of a computer to complete an educational course; and
-  - (ii) access by the prisoner to a computer in the prison used by prisoners generally is not possible, or practicable, or will not be able to be provided in a manner that will enable the prisoner to complete the course; and
-  - (iii) the only programme or material that will be loaded or stored on the computer is material that is necessary for, and directly related to, the educational course; and
-  - (iv) the prisoner has agreed in writing that the computer will be removed from his or her cell—
-    - (A) when the educational course for which the computer is needed is completed; or
-    - (B) if there is a change in circumstances that allows the prisoner to have adequate access to a computer used by prisoners generally; or
-- (b) that paragraph (a) does not apply but there are exceptional circumstances that justify the granting of permission.
-
-<a id="DLM317092"></a>
-
-### Part D Other prisoner property
-
-Eye glasses and contact lenses
-
-Legal papers
-
-Personal papers and personal correspondence in a quantity considered by the manager to be reasonable
-
-Approved study material and equipment, including the following:
-
-- (a) study guides:
-- (b) text books:
-- (c) course notes:
-- (d) drawing boards.
-
-Up to 13 books, which may include Bibles, prayer books, or other religious texts
-
-Up to 10 magazines
-
-Up to 12 cassette tapes
-
-Up to 12 CDs
-
-Religious material, including the following:
-
-- (a) muslim cloth headcover, prayer beads, and prayer mat:
-- (b) Jewish yarmulke (headcover):
-- (c) Buddhist prayer beads:
-- (d) Christian crucifix or cross, free-standing or mounted on pin-board, and Roman Catholic rosary:
-- (e) 1 religious picture for private devotions.
-
-Stationery and writing materials
-
-Posters
-
-1 watch
-
-Normal purchase items
-
-Personal toiletries
-
-Approved medication
-
-Approved hearing aid batteries
-
-Personal and family photographs
-
-Bedding (including a duvet and pillow)
-
-1 mat
-
-A reflective surface used for personal grooming
-
-Hobby materials (other than tools) in a quantity considered by the manager to be reasonable.
-
-Other prisoner property allowed to be kept in cells by a prisoner, if the manager has given approval to that prisoner to keep the item.
-
-<a id="DLM317093"></a>
-
-### Part E Conditions attaching to certain property to be kept in cells under Part D
-
-Posters may be placed only on noticeboards.
 
 <a id="DLM317094"></a>
 
@@ -5457,30 +5389,32 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
   |  |  |
   | --- | --- |
   | \*( ) | **Reasonable grounds** |
-  | The prison manager, or a staff member authorised for the purpose, believes on reasonable grounds that— |  |
-  | \*( ) | - (a) you have used a drug or consumed alcohol; or |
+  | The prison manager, or a staff member authorised for the purpose, suspects on reasonable grounds that— |  |
+  | \*( ) | - (a) you have used a drug, smoked any substance, or consumed alcohol; or |
   | \*( ) | - (b) while on temporary release under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act, or during any period of temporary removal under that section and in breach of a condition imposed on your release or in respect of your removal, you have used a drug or consumed alcohol,— |
-  | without the authority of a medical officer; or |  |
+  | without the authority of a medical officer or health centre manager; or |  |
 
   |  |  |
   | --- | --- |
   | \*( ) | **Voluntary participant** |
   | \*( ) | You are a voluntary participant in a programme, regime, or custodial arrangement that has as one of its aims the reduction of drug and alcohol use to which [section 124(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act applies. |
+  | \*( ) | **Contaminated sample** |
+  | \*( ) | You submitted to a prescribed procedure under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act by supplying a sample and the prison manager believes, on reasonable grounds, that the sample supplied was dilute, tainted, or otherwise contaminated. |
   | \*Tick if applicable. |  |
 
 - (2) The sample will be collected in the presence of 2 or more designated collection officers, or a combination of 1 or more designated collection officers and staff members who are medical officers or nurses.
 - (3) You will be required to provide a sample of at least 30 ml of urine into a sterile container provided to you. You must provide this sample immediately if possible. If you are unable to supply an adequate sample immediately, you will be given up to 3 hours and will be provided with water during that period.
 - (4) You may be required to wash your hands immediately before, or wear gloves while, providing the sample. Failure to do so could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act (disciplinary offence).
-- (5) You may also be required to submit to a search for the purpose of detecting any agent or substance that might be used to tamper with the sample (for example by adulteration or substitution of the sample).
-- (6) Any attempt to adulterate or substitute the sample could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act (disciplinary offence).
+- (5) You may also be required to submit to a search if necessary to ensure that you do not dilute, contaminate, or otherwise tamper with the sample.
+- (6) Any attempt to dilute, contaminate, or otherwise tamper with the sample could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act (disciplinary offence).
 - (7) Not providing an adequate sample could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act of refusing or failing to submit to a test (disciplinary offence).
-- (8) The penalties for tampering with a sample, or for failing or refusing to submit to a test are the same as the penalties for a positive test.
+- (8) The penalties for diluting, contaminating, or otherwise tampering with a sample, or for failing or refusing to submit to a test are the same as the penalties for a positive test.
 - (9) The prisoner urine sample form ([form 2](#DLM317848)) will be completed in your presence. You will be asked to sign that form, and you will be given a copy.
 - (10) The sample will be divided into 2 parts by pouring it, in your presence, into 2 sample bottles. These will be known as samples A and B.
 - (11) The 2 samples will be sent to a laboratory where sample A will be tested.
 - (12) Sample A will first be subjected to a screening test. If the screening test shows a positive result the sample will be tested again using a different method to confirm the first result.
 - (13) You will be given a copy of the test result for sample A.
-- (14) You may be charged with an offence against discipline under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if your sample proves positive for drugs or alcohol unless it is found that you were authorised to use a drug or consume alcohol by a medical officer.
+- (14) You may be charged with an offence against discipline under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if your sample proves positive for drugs or alcohol unless it is found that you were authorised to use a drug or consume alcohol by a medical officer or health centre manager.
 - (15) Sample B will be retained by the laboratory in case you want to have an independent test done because you do not agree with the results of the test done on Sample A.
 - (16) You will have 48 hours after being advised of the results of the test done on sample A to elect to have sample B tested independently.
 - (17) You will have to pay in advance for sample B to be tested. You will only be reimbursed if the sample B test results do not uphold the sample A results.
@@ -5491,6 +5425,14 @@ A hearing adjudicator who makes a decision declining a prisoner's application fo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(3)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(4)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(5)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(6)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(7)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Schedule 8 form 1: amended, on 4 June 2013, by [regulation 25(8)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191535) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Schedule 8 form 1: amended, on 22 September 2011, by [regulation 31(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952154) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Schedule 8 form 1: amended, on 22 September 2011, by [regulation 31(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952154) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Schedule 8 form 1: amended, on 22 September 2011, by [regulation 31(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952154) of the Corrections Amendment Regulations 2011 (SR 2011/284).
@@ -5512,14 +5454,12 @@ PRN:
 Driver licence No:
 
 - (1) Hair samples are required to be taken from you under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act because—
-
-  |  |
-  | --- |
-  | - (\*(a) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and failed to provide the sample because of a reasonable excuse; or<br>- (\*(b) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample, and the prison manager believes, on reasonable grounds, that the sample you provided is dilute, tainted, or otherwise contaminated; or<br>- (\*(c) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by—<br>- refusing to provide the sample; or<br>- failing, without reasonable excuse, to provide the sample; or<br>- (\*(d) the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by tampering with a urine sample required to be provided (whether by you or any other prisoner) under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act. |
-  |  |
-  |  |
-  |  |
-  |  |
+  - (\*(a) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and failed to provide the sample because of a reasonable excuse; or
+  - (\*(b) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample, and the prison manager believes, on reasonable grounds, that the sample you provided is dilute, tainted, or otherwise contaminated; or
+  - (\*(c) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by—
+    - refusing to provide the sample; or
+    - failing, without reasonable excuse, to provide the sample; or
+  - (\*(d) the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by tampering with a urine sample required to be provided (whether by you or any other prisoner) under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
 
   |  |
   | --- |
@@ -5592,7 +5532,7 @@ CPO copy:
 |  |  |
 | --- | --- |
 | **Kit packed and checked by:**  \_\_\_\_  \[*name*\] | \[*signature*\] |
-| (To laboratory)  **Test requested:**  Core drug screen: \_\_\_\_  Other (specify): |  |
+| (To laboratory) **Test requested:** Core drug screen: \_\_\_\_  Other (specify): |  |
 
 |  |
 | --- |
@@ -5783,7 +5723,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 2 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 4 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5795,7 +5735,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5823,6 +5763,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Corrections Amendment Regulations 2013](../2013/197-corrections-amendment-regulations-2013.md#DLM5191500) (SR 2013/197)
 
 [Corrections Amendment Regulations 2012](../2012/310-corrections-amendment-regulations-2012.md#DLM4770200) (SR 2012/310)
 
