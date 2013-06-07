@@ -10,9 +10,9 @@ gazetted: "2011-07-28"
 
 # Governor-General (Salary) Determination 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/261/en/2012-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/261/en/2013-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2012
+**Version as at:** 7 June 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -20,7 +20,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Salary) Determination 2011: expired, on 1 November 2012, by [clause 3](#DLM3908466).
+- Governor-General (Salary) Determination 2011: revoked (with effect on 1 November 2012), on 7 June 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/236-governor-general-salary-determination-2013.md) of the Governor-General (Salary) Determination 2013 (SR 2013/236).
 
 </details>
 
@@ -98,7 +98,7 @@ Date of notification in *Gazette*: 28 July 2011.
 
 ### 1 General
 
-This is a reprint of the Governor-General (Salary) Determination 2011. The reprint incorporates all the amendments to the determination as at 1 November 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Governor-General (Salary) Determination 2011. The reprint incorporates all the amendments to the determination as at 7 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -110,7 +110,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -138,5 +138,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Governor-General (Salary) Determination 2013 (SR 2013/236): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/236-governor-general-salary-determination-2013.md)
 
 Governor-General (Salary) Determination 2011 (SR 2011/261): [clause 3](#DLM3908466)
