@@ -10,9 +10,9 @@ gazetted: "2011-03-24"
 
 # Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2013-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 10 June 2013
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 154(1)(a), (d), (e), (h), and (l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consulting the Securities Commission in accordance with section 154(4) of that Act and being satisfied of the matters specified in section 154(5) of that Act, makes the following regulations.
 
@@ -48,13 +48,15 @@ These regulations come into force on 1 April 2011.
 
 #### 3 Interpretation
 
-(1) In these regulations, unless the context otherwise requires,—
-
-**Act** means the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
-
-**Commission** means the Securities Commission.
+(1) In these regulations, unless the context otherwise requires, **Act** means the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
 
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these regulations has the meaning given by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): replaced, on 10 June 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013 (SR 2013/241).
+
+</details>
 
 ### Definitions
 
@@ -195,6 +197,38 @@ Regulation 5(2)(b)(ii) and regulation 7B are revoked on the close of 30 June 201
 - (c) the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
 - (d) no fee or other amount is payable as a result of the principal sum not having been held by the credit union for a particular period of time.
 
+<a id="DLM5271915"></a>
+
+#### 7AA Certain non-call credit union products are category 2 products
+
+(1) For the purposes of paragraph (k) of the definition of category 2 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, each of the following is a category 2 product:
+
+- (a) a credit union fixed term deposit product:
+- (b) a credit union savings account product.
+
+(2) In subclause (1),—
+
+**credit union fixed term deposit product** means a share referred to in [section 107](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982, and issued by a credit union, under which—
+
+- (a) the member has a right to demand repayment of the value of the share in full at any time; and
+- (b) the credit union has an obligation to repay the value of the share in full in accordance with [section 107(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982; and
+- (c) a fixed rate of dividend or interest is payable if the principal sum is held by the credit union for a fixed period of time of up to 5 years (but the rate of dividend or interest payable may alter as a result of a demand being made before that fixed period ends); and
+- (d) no fee or other amount is payable as a result of the principal sum not having been held by the credit union for a particular period of time
+
+**credit union savings account product** means a share referred to in [section 107](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982, and issued by a credit union under a savings account, under which—
+
+- (a) the member has a right to demand repayment of the value of the share in full at any time; and
+- (b) the credit union has an obligation to repay the value of the share in full in accordance with [section 107(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982; and
+- (c) the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
+- (d) a fee or other amount may be payable as a result of the principal sum not having been held by the credit union for a particular period of time; and
+- (e) the fee or other amount referred to in paragraph (d) does not exceed $50.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7AA: inserted, on 10 June 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013 (SR 2013/241).
+
+</details>
+
 <a id="DLM3910707"></a>
 
 #### 7A Public Trust term deposit is category 2 product
@@ -330,7 +364,7 @@ Date of notification in *Gazette*: 24 March 2011.
 
 ### 1 General
 
-This is a reprint of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 10 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -342,7 +376,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -370,5 +404,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (SR 2013/241)
 
 [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (SR 2011/212)
