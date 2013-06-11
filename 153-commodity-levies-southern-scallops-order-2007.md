@@ -10,9 +10,9 @@ gazetted: "2007-06-14"
 
 # Commodity Levies (Southern Scallops) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/153-commodity-levies-southern-scallops-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/153-commodity-levies-southern-scallops-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/153-commodity-levies-southern-scallops-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/153/en/2008-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/153-commodity-levies-southern-scallops-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/153-commodity-levies-southern-scallops-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/153-commodity-levies-southern-scallops-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/153/en/2013-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2008
+**Version as at:** 11 June 2013
 
 The Rt Hon Justice Peter Blanchard,<br>Administrator of the Government
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Commodity Levies (Southern Scallops) Order 2007 is administered by the Ministry of Fisheries.
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Southern Scallops) Order 2007: revoked, on 11 June 2013, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990 (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Fisheries, makes the following order.
 
@@ -443,7 +449,7 @@ This order imposes a levy on all southern scallops taken by commercial fishing a
 
 The scallop on which the levy is payable is the mollusc *Pecten novaezelandiae* (other than scallop spat) found in the southern scallop fishery, which is the New Zealand fisheries waters defined as quota management area SCA7 in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
 
-The order expires 6 years after it is made, by virtue of section [13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), unless it is revoked or extended before then.
+The order expires 6 years after it is made, by virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), unless it is revoked or extended before then.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -453,9 +459,9 @@ Date of notification in *Gazette*: 14 June 2007.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Southern Scallops) Order 2007. The reprint incorporates all the amendments to the Commodity Levies (Southern Scallops) Order 2007 as at 6 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Southern Scallops) Order 2007. The reprint incorporates all the amendments to the order as at 11 June 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -465,7 +471,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -493,3 +499,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
