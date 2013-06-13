@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 13 June 2013
 
 **Assent:** 22 July 1991
 
@@ -23374,6 +23374,8 @@ Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
 
 Ngāti Whare Claims Settlement Act 2012
 
+Ngāti Whātua o Kaipara Claims Settlement Act 2013
+
 Ngāti Whātua Ōrākei Claims Settlement Act 2012
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
@@ -23387,6 +23389,8 @@ Te Arawa Lakes Settlement Act 2006
 Te Roroa Claims Settlement Act 2008
 
 Te Uri o Hau Claims Settlement Act 2002
+
+Waitaha Claims Settlement Act 2013
 
 <details><summary>Amendment history</summary>
 
@@ -23406,6 +23410,7 @@ Te Uri o Hau Claims Settlement Act 2002
 - Schedule 11 Ngati Tama Claims Settlement Act 2003: inserted, on 26 November 2003, by [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287) of the Ngati Tama Claims Settlement Act 2003 (2003 No 126).
 - Schedule 11 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005: inserted, on 24 May 2005, by [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
 - Schedule 11 Ngāti Whare Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Schedule 11 Ngāti Whātua o Kaipara Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 71](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653276) of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37).
 - Schedule 11 Ngāti Whātua Ōrākei Claims Settlement Act 2012: inserted, on 1 February 2013, by [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 - Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
@@ -23413,6 +23418,7 @@ Te Uri o Hau Claims Settlement Act 2002
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
+- Schedule 11 Waitaha Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523) of the Waitaha Claims Settlement Act 2013 (2013 No 38).
 
 </details>
 
@@ -23863,7 +23869,7 @@ The amendments made by this Act apply to a national policy statement whether the
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23903,6 +23909,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Waitaha Claims Settlement Act 2013 (2013 No 38): [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523)
+
+Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37): [section 71](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653276)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
