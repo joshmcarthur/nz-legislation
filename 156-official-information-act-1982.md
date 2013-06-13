@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2012-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 17 December 1982
 
@@ -95,7 +95,7 @@ An Act to make official information more freely available, to provide for proper
   - (ii) a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); or
   - (iii) a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, and not by, any provision of an Act, to inquire into a specified matter; and
 - (i) does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any department or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
-- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any department or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation
+- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any department or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation:
 - (k) does not include information contained in a victim impact statement (as defined in [section 22](../2002/39-victims-rights-act-2002.md#DLM157880) of the Victims' Rights Act 2002)
 - (l) does not include any evidence, submissions, or other information given or made to—
   - (i) the Judicial Conduct Commissioner, the Deputy Judicial Conduct Commissioner, or a Judicial Conduct Panel, in relation to any matter under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552); or
@@ -105,7 +105,7 @@ An Act to make official information more freely available, to provide for proper
 
 **organisation** means—
 
-- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Service or mortality review committees):
+- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Service, mortality review committees, or sponsors (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) when performing functions under the Education Act 1989 or a partnership school contract (within the meaning of section 2(1) of the Education Act 1989)):
 - (b) an organisation named in [Schedule 1](#DLM65921) of this Act
 
 **permanent resident of New Zealand** means a person who—
@@ -194,7 +194,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (k): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 2(1) **official information** paragraph (l): inserted, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(1) **official information** paragraph (l)(i): amended, on 23 March 2010, by [section 16(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 2(1) **organisation** paragraph (a): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **organisation** paragraph (a): amended, on 13 June 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **organisation** paragraph (a): amended, on 1 July 2000, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **prohibited immigrant**: repealed, on 1 November 1987, by [section 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (1987 No 74).
@@ -317,7 +317,7 @@ Good reason for withholding information exists, for the purpose of [section 5](#
   - (ii) would be likely unreasonably to prejudice the commercial position of the person who supplied or who is the subject of the information; or
 - (ba) protect information which is subject to an obligation of confidence or which any person has been or could be compelled to provide under the authority of any enactment, where the making available of the information—
   - (i) would be likely to prejudice the supply of similar information, or information from the same source, and it is in the public interest that such information should continue to be supplied; or
-  - (ii) would be likely otherwise to damage the public interest; or
+  - (ii) would be likely otherwise to damage the public interest;
 - (c) avoid prejudice to measures protecting the health or safety of members of the public; or
 - (d) avoid prejudice to the substantial economic interests of New Zealand; or
 - (e) avoid prejudice to measures that prevent or mitigate material loss to members of the public; or
@@ -1841,7 +1841,7 @@ Winston Churchill Memorial Trust Board
 
 ### 1 General
 
-This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1881,6 +1881,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education Amendment Act 2013 (2013 No 34): [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 Mental Health Commission Amendment Act 2012 (2012 No 42): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
 
@@ -1980,8 +1982,6 @@ Apple and Pear Industry Restructuring Act 1999 (1999 No 96): section 27(2)
 
 Kiwifruit Industry Restructuring Act 1999 (1999 No 95): [section 28](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38644)
 
-Mental Health Commission Act 1998 (1998 No 5): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md)
-
 Meat Board Act 1997 (1997 No 105): section 82(1)
 
 State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277): [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992)
@@ -2005,8 +2005,6 @@ Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](
 Southland Electricity Act 1993 (1993 No 147): [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md)
 
 Takeovers Act 1993 (1993 No 107): [section 49](../1993/107-takeovers-act-1993.md#DLM326769)
-
-Financial Reporting Act 1993 (1993 No 106): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
 
 Human Rights Act 1993 (1993 No 82): [section 145](../1993/82-human-rights-act-1993.md#DLM305710)
 
@@ -2102,7 +2100,7 @@ State Sector Act 1988 (1988 No 20): [section 90(d)](https://github.com/joshmcart
 
 Milk Act 1988 (1988 No 13): section 27(2)
 
-Finance Act 1987 (1987 No 200): [sections 13(1)(c), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md), [14(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md)
+Finance Act 1987 (1987 No 200): [sections 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md), [14(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md)
 
 Local Government Official Information and Meetings Act 1987 (1987 No 174): [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614)
 
