@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 7 May 2010
 
@@ -518,9 +518,15 @@ This Act binds the Crown.
 
 (13) To the extent to which it affects the Waikato River, a management plan for a foreshore and seabed reserve prepared under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 must not be inconsistent with the vision and strategy.
 
-(14) To the extent to which it affects the Waikato River, a national land transport strategy prepared under [Part 3](../2003/118-land-transport-management-act-2003.md#DLM227577) of the Land Transport Management Act 2003 must take into account the vision and strategy.
+(14) *\[Repealed\]*
 
 (15) The vision and strategy prevails over any inconsistent provision in a bylaw made by a local authority, if it is more stringent than the bylaw.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(14): repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1630110"></a>
 
@@ -3298,7 +3304,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 <a id="DLM2932300"></a>
 
-### *Amendment to Act*
+### Amendment to Act
 
 <a id="DLM2718405"></a>
 
@@ -3310,7 +3316,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 <a id="DLM2932301"></a>
 
-### *Amendment to regulations*
+### Amendment to regulations
 
 <a id="DLM2833990"></a>
 
@@ -3327,7 +3333,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 ### 1 General
 
-This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3367,6 +3373,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
