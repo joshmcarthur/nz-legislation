@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 22 September 2009
 
@@ -445,7 +445,7 @@ A local board must be established for each local board area for the purposes of�
 - (b) the decision making of the Auckland Council in relation to the non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with [section 17](#DLM2322323); and
 - (c) the decision making of the Auckland Council in relation to the establishment and maintenance of capacity to provide, or ensure the provision of, services and facilities (including local activities) by the Auckland Council; and
 - (ca) the decision making of the Auckland Council in relation to the governance of its council-controlled organisations; and
-- (cb) the decision making of the Auckland Council in relation to transport objectives for Auckland and transport funding for Auckland; and
+- (cb) *\[Repealed\]*
 - (d) the decision making of the Auckland Council in relation to compliance with [section 101](../2002/84-local-government-act-2002.md#DLM172358) of the Local Government Act 2002 (which relates to the financial management of a local authority); and
 - (e) the agreement reached with each local board (as set out in each local board agreement) in respect of local activities for the local board areas.
 
@@ -458,7 +458,7 @@ A local board must be established for each local board area for the purposes of�
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(ca): inserted, on 1 November 2010, by [section 16](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016051) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 15(1)(cb): inserted, on 1 November 2010, by [section 16](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016051) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 15(1)(cb): repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1035,7 +1035,7 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 
 - (a) means—
   - (i) the roads (as defined in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974) within Auckland; and
-  - (ii) the public transport services (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008) within Auckland; and
+  - (ii) the public transport services (as defined in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003) within Auckland; and
   - (iii) the public transport infrastructure owned by the Council; and
   - (iv) the public transport infrastructure owned by or under the control of Auckland Transport; but
 - (b) does not include—
@@ -1050,11 +1050,13 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 
 **New Zealand Transport Agency** means the Crown entity established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003.
 
-(2) In this Part, unless the context requires another meaning, **land transport**, **regional land transport programme**, and **State highway** have the same meanings as in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
+(2) In this Part, unless the context requires another meaning, **land transport**, **regional land transport plan**, and **State highway** have the same meanings as in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
 - Section 37: substituted, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 37(1) **Auckland transport system** paragraph (a)(ii): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 37(2): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1089,11 +1091,12 @@ The chief executive of the Auckland Council is responsible to the Auckland Counc
 
 #### 39 Purpose of Auckland Transport
 
-The purpose of Auckland Transport is to contribute to an effective and efficient land transport system to support Auckland's social, economic, environmental, and cultural well-being.
+The purpose of Auckland Transport is to contribute to an effective, efficient, and safe Auckland land transport system in the public interest.
 
 <details><summary>Amendment history</summary>
 
 - Section 39: substituted, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 39: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1222,7 +1225,7 @@ In meeting its principal objective (as a council-controlled organisation) under 
 
 The functions of Auckland Transport are to—
 
-- (a) prepare the regional land transport programme for Auckland in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
+- (a) prepare the regional land transport plan for Auckland in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
 - (b) manage and control the Auckland transport system in accordance with this Act, including by—
   - (i) performing the statutory functions and exercising the statutory powers set out in [section 46](#DLM3338614) as if Auckland Transport were a local authority or other statutory body, as the case may be; and
   - (ii) acting as a requiring authority under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 in accordance with [section 47](#DLM3338615); and
@@ -1235,6 +1238,7 @@ The functions of Auckland Transport are to—
 <details><summary>Amendment history</summary>
 
 - Section 45: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 45(a): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -1254,8 +1258,8 @@ The functions of Auckland Transport are to—
 - (f) the functions and powers of an enforcement authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to prosecuting infringement offences under that Act that relate to the use of special vehicle lanes within Auckland:
 - (g) the functions and powers of a road controlling authority and a local authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and any regulations or rules made under that Act:
 - (h) the functions and powers of a local authority to make and enforce bylaws under [subparts 1](../2002/84-local-government-act-2002.md#DLM172974) and [2](../2002/84-local-government-act-2002.md#DLM173420) of Part 8 of the Local Government Act 2002 (except the power conferred by [section 147](../2002/84-local-government-act-2002.md#DLM172980) of that Act):
-- (i) the functions and powers of a public road controlling authority under [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the Land Transport Management Act 2003 in relation to road tolling schemes and concession agreements:
-- (j) the functions and powers of a regional council under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) in relation to public transport planning and regulation within Auckland.
+- (i) the functions and powers of a public road controlling authority under [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the Land Transport Management Act 2003 in relation to road tolling schemes:
+- (j) the functions and powers of a regional council under [Part 5](../2003/118-land-transport-management-act-2003.md#DLM5285410) of the Land Transport Management Act 2003 in relation to public transport planning and regulation within Auckland.
 
 (2) For the purposes of subsection (1), the enactments referred to in that subsection apply with any necessary modifications.
 
@@ -1273,6 +1277,8 @@ The functions of Auckland Transport are to—
 - Section 46: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 46(1)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 46(1)(b): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(1)(i): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 46(1)(j): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 46(3): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -1442,7 +1448,8 @@ The acts of a person as a director, chairperson, or deputy chairperson of Auckla
 
 (1) Auckland Transport may delegate to a committee or an employee of Auckland Transport, or to the Auckland Council, any of its responsibilities, duties, functions, and powers except—
 
-- (a) the power to approve or adopt any policy, plan, or programme that it is required to consult on using the special consultative procedure (for example, the regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) and the regional public transport plan under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)); and
+- (a) the power to approve or adopt any policy or programme that it is required to consult on using the special consultative procedure; and
+- (ab) the power to approve or adopt a regional land transport plan or a regional public transport plan under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
 - (b) the power to make a bylaw under any enactment referred to in [section 46(1)](#DLM3338614); and
 - (c) the power to borrow money or purchase or dispose of any assets of Auckland Transport; and
 - (d) any duty to appoint a chief executive officer.
@@ -1466,6 +1473,8 @@ The acts of a person as a director, chairperson, or deputy chairperson of Auckla
 <details><summary>Amendment history</summary>
 
 - Section 54: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 54(1)(a): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 54(1)(ab): inserted, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3249,7 +3258,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3289,6 +3298,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 [Local Government (Auckland Council) Amendment Act 2012](../2012/108-local-government-auckland-council-amendment-act-2012.md#DLM4990404) (2012 No 108)
 
