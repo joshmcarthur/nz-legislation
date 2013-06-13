@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Public Transport Management Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/87-public-transport-management-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/87-public-transport-management-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/87/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/87-public-transport-management-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/87-public-transport-management-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/87/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 13 June 2013
 
 **Assent:** 25 September 2008
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Public Transport Management Act 2008: repealed, on 13 June 2013, by [section 71(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1179942"></a>
 
@@ -1934,7 +1940,7 @@ Definition of **registered service** in Part 2: revoke and substitute:
 
 ### 1 General
 
-This is a reprint of the Public Transport Management Act 2008. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Transport Management Act 2008. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1946,7 +1952,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1974,6 +1980,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 71(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663358)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
