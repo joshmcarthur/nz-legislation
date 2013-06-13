@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2012
+**Version as at:** 13 June 2013
 
 Dame Sian Elias, Administrator of the Government
 
@@ -985,6 +985,9 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.95(a) | Holder of air operator certificate must ensure action plans are developed to deal with in-air and on-ground emergencies. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.95(d) | Holder of air operator certificate must ensure appropriate staff are trained to deal with emergencies. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.97 | Holder of air operator certificate must restrict or suspend operations on becoming aware of hazard to safe operations. | 5,000 | 30,000 | 2,000 | 6,000 |
+| Rule 121.99 | Pilot-in-command must ensure flight crew compartment door is closed and locked when aeroplane's external doors are closed for flight. | 5,000 |  | 2,000 |  |
+| Rule 121.101 | Pilot-in-command must ensure crew member does not unlock flight crew compartment door without complying with prescribed requirements. | 5,000 |  | 2,000 |  |
+| Rule 121.103 | Holder of air operator certificate must establish procedures to allow flight attendant to discreetly notify flight crew member of suspicious activity or security breach in cabin. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.153(a) | Person performing air operation must use meteorological information provided by authorised organisation. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.155(a) | Person performing air operation must ensure VFR flight does not begin unless current meteorological reports indicate prescribed VFR minima can be complied with. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.155(b) | Person may not perform extended over-water operations under VFR. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -1044,60 +1047,47 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 121.415(b) | Responsibility of holder of air operator certificate to ensure that maintenance review for aeroplane has been carried out in the prescribed manner. | 5,000 | 30,000 | 2,000 | 6,000 |
 | Rule 121.415(d) | Responsibilities of holder of air operator certificate regarding person who carries out maintenance review for aeroplane. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.417 | Holder of an air operator certificate authorised to conduct EDTO must provide a summary report in accordance with prescribed requirements. | 2,500 | 15,000 | 1,000 | 12,000 |
-| Rule 121.503(a) | Holder of air operator certificate must ensure each crew member is currently qualified. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.503(b) | Holder of air operator certificate must assign crew operational and safety functions. | 1,250 | 15,000 | 1,000 | 6,000 |
-| Rule 121.503(c) | Holder of air operator certificate may not require crew to perform duties during critical phases of flight other than those required for safe operation of aeroplane. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.505(a) | Responsibilities of air operator certificate holder to ensure person carrying out functions as flight crew on air operation complies with prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.505(b) | Responsibilities of air operator certificate holder for designation of flight crew. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 121.507 | Holder of air operator certificate must ensure person designated pilot-in-command has acquired prescribed flight time. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.509 | Responsibilities of air operator certificate holder to ensure designated second-in-command has prescribed experience. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.511 | Responsibilities of air operator certificate holder to ensure pilot has prescribed experience. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.513(a) | Responsibilities of air operator certificate holder to ensure pilot-in-command conducts take-off and landing. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.515(a) | Responsibilities of air operator certificate holder regarding pilot-in-command and second-in-command being qualified for Category 2 or 3 precision approaches and for departures with reduced take-off minima. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.517(a) | Responsibilities of air operator certificate holder: flight crew member pairing limitations. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.519(a) | Holder of air operator certificate must ensure aeroplanes are operated with prescribed number of flight attendants. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.519(b) | Holder of air operator certificate must designate senior flight attendant and, if required, deputy senior flight attendant. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.553(a) | Holder of air operator certificate must establish training programme for crew members not participating in advanced programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.553(b) | Holder of air operator certificate must establish training programme to ensure crew members are trained and competent. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.553(c) | Holder of air operator certificate must ensure crew member training is conducted safely. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.553(g) | Holder of air operator certificate must ensure person responsible for crew member training programme holds flight examiner rating. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.553(h) | Holder of air operator certificate must control crew member training programme. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.553(j) | Holder of air operator certificate must record qualifications and inform crew of results. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 121.555(a) | Holder of air operator certificate must ensure that flight crew member training programme includes ground and flight instruction using training devices and flight simulators. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.555(b) | Holder of air operator certificate must ensure that flight simulators and training devices used in training programme are in exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.555(c) | Holder of air operator certificate must ensure training can be completed without unplanned interruption and in a conducive environment. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.555(d) | Holder of air operator certificate must ensure prescribed flight simulator is used in training. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.557(a) | Holder of air operator certificate must establish crew member training programme. | 5,000 | 30,000 | 2,000 | 6,000 |
-| Rule 121.557(b) | Holder of air operator certificate must ensure crew member training programme segment includes applicable training. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.559(a) | Holder of air operator certificate must ensure introduction training completed in structured manner and in accordance with prescribed syllabus. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.561(a) | Holder of air operator certificate must ensure prescribed crew members complete transition training. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.563(a) | Holder of air operator certificate must ensure certain crew members complete upgrade segment training. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.563(b) | Responsibilities of air operator certificate holder to ensure upgrade segment training includes prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.565(a) | Holder of air operator certificate must ensure crew members adequately trained, current, and proficient in duties carried out. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.565(b) | Holder of air operator certificate must ensure recurrent training is completed in structured manner and in accordance with prescribed syllabus. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.567 | Responsibilities of air operator certificate holder to ensure prescribed consolidation after crew member completes segment of training. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.569(a) | Responsibilities of air operator certificate holder to ensure pilots have required licences and ratings and operating experience. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.571(a) | Holder of air operator certificate must ensure pilots complete line-operating flight time under prescribed supervision. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.573(a) | Holder of air operator certificate must ensure flight engineers hold prescribed licences and ratings. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.573(b) | Holder of air operator certificate must ensure prescribed flight engineers complete required flight time or operating cycles. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.575(a) | Holder of air operator certificate must ensure flight attendants complete prescribed ground and flight training. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.575(b) | Holder of air operator certificate must ensure flight attendant training covers prescribed topics. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.577(a) | Holder of air operator certificate must ensure flight attendant has completed prescribed training. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.579 | Holder of air operator certificate must ensure flight simulator used when prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.581 | Holder of air operator certificate must maintain records of prescribed training and consolidation undertaken by crew members. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 121.583 | Responsibilities of air operator certificate holder to ensure pilot flight examiner meets requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.585 | Responsibilities of air operator certificate holder to ensure pilot instructor meets requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.587(a) | Holder of air operator certificate must ensure pilot training supervisory functions are performed by aeroplane or simulator instructors. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.587(b) | Holder of air operator certificate must ensure pilot instructor supervisors have complied with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.589(a) | Responsibilities of air operator certificate holder to ensure simulator instructor and examiner meet requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.603(a) | Holder of air operator certificate must establish operational competency assessment programme acceptable to Director and controlled by certificate holder. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.603(c) | Holder of air operator certificate must ensure person responsible for operational competency assessment programme holds flight examiner rating. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.605(b) | Holder of air operator certificate must ensure crew members subject to operational competency assessment are assessed in accordance with programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.605(c) | Holder of air operator certificate must ensure crew members are trained and competent to perform operations. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.607 | Responsibilities of air operator certificate holder for flight crew competency. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 121.609 | Responsibilities of air operator certificate holder for flight instructor and flight examiner competency. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.611 | Responsibilities of air operator certificate holder and others: flight attendant competency requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 121.613 | Holder of air operator certificate must maintain competency and testing records. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 121.503(b) | Holder of air operator certificate must ensure crew member not assigned functions unless that crew member meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.503(c) | Holder of air operator certificate must not require crew member to perform any duty not required for aeroplane's safe operation during critical phase of flight. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.505(a) | Holder of air operator certificate must assign required pilots and other flight crew for air operation. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.505(b) | If more than 2 pilots required for air operation, holder of air operator certificate must designate acting pilot-in-command in event designated pilot-in-command becomes incapacitated. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 121.507 | Holder of air operator certificate must not designate pilot as pilot-in-command unless that pilot meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.509 | Holder of air operator certificate must not designate pilot as second-in-command unless that pilot meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.511 | Holder of air operator certificate must not designate pilot as cruise relief pilot unless that pilot meets prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.513 | Holder of air operator certificate must not designate person as flight engineer unless that person—<br>- (a) meets prescribed requirements; or<br>- (b) is cadet engineer supervised by person who meets prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.515 | Holder of air operator certificate must not designate person as flight attendant unless that person has completed required training. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.517 | Holder of air operator certificate must not designate person as line supervisory pilot unless that person meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.519 | Holder of air operator certificate must not designate pilot as pilot instructor in flight crew training programme unless that pilot meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 3,000 |
+| Rule 121.521 | Holder of air operator certificate must not designate pilot as flight examiner in a route check or operational competency assessment programme unless that pilot meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.523 | Holder of air operator certificate must not designate pilot as pilot instructor or flight examiner for flight instruction, or competency assessment in flight simulator, unless that pilot meets prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.525 | Holder of air operator certificate must not designate flight attendant as flight attendant trainer in flight crew training programme unless that person has completed required training. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.527 | Holder of air operator certificate must not designate flight attendant as flight attendant assessor unless that person has completed required training. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.529 | Holder of air operator certificate must not designate person as ground instructor in crew training programme unless that person has completed required training. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.531 | Holder of air operator certificate must ensure at least 1 flight crew member has required flight time experience. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.533(a) | Holder of air operator certificate must ensure that pilot flying during take-off and landing is either pilot-in-command or competent pilot supervised by pilot-in-command. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.535 | Holder of air operator certificate must ensure that, where flight crew member is assigned to operate more than 1 aeroplane type or variant, that person has been trained as prescribed, and required procedures are in place. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.537 | Holder of air operator certificate must ensure pilots who perform Category II or III precision approach procedure, or departure with reduced take-off minima, comply with prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.539(a) | Holder of air operator certificate must ensure that required number of flight attendants are carried when passengers are carried on board. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.539(b) | Holder of air operator certificate must designate a senior flight attendant where 2 or more flight attendants are required, and also a deputy senior flight attendant where 6 or more flight attendants are required. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.553(a) | Holder of air operator certificate must establish crew member training programme for crew members who are not participating in advanced qualification programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.555(a) | Holder of air operator certificate must ensure that each segment of required training programme includes syllabus applicable to holder's operations and acceptable to the Director. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.557(a) | Holder of air operator certificate must ensure that unqualified pilot or flight attendant has completed introductory segment of required training programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.559(a) | Holder of air operator certificate must ensure that pilot or flight attendant completes transition segment of required training programme where change of aeroplane type, variant, operation, or equipment that affects operations. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.561(a) | Holder of air operator certificate must ensure that pilot or flight attendant completes upgrade segment of required training programme before taking on position of greater responsibility. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.563(a) | Holder of air operator certificate must ensure that pilot or flight attendant completes recurrent segment of required training programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.565 | Holder of air operator certificate must ensure that crew member training programme includes ground and flight instruction as prescribed and flight crew training complies with prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.567 | Holder of air operator certificate must ensure pilot (other than cruise relief pilot) completes competency assessment and prescribed pilot line training. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.569 | Holder of air operator certificate must ensure pilot (other than cruise relief pilot) complies with prescribed consolidation requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.571(a) | Holder of air operator certificate must ensure flight engineer complies with prescribed consolidation requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.573 | Holder of air operator certificate must ensure crew member training programme for flight attendants meets prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.575(a) | Holder of air operator certificate must ensure person is not designated as flight attendant unless person meets prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.577 | Holder of air operator certificate must keep records of required training. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 121.603 | Holder of air operator certificate must comply with requirements for crew member operational competency assessment programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.605(b) | Holder of air operator certificate must ensure crew member subject to operational competency assessment is assessed in accordance with required assessment programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.607 | Holder of air operator certificate must ensure every pilot and flight engineer has successfully completed required checks, assessments, and tests. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 121.609 | Holder of air operator certificate must ensure every pilot instructor, line supervisory pilot, simulator instructor, and flight examiner receives instruction and maintains proficiency as required. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.611 | Holder of air operator certificate must ensure flight attendant has completed prescribed competency assessment. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 121.613 | Holder of air operator certificate must maintain accurate record of prescribed crew competency assessments, route checks, and tests. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 121.803(a) | Aeroplane operator may not cause or permit aeroplane to perform air operation unless prescribed scheme has been established and prescribed factors addressed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.803(b) | Aeroplane operator performing air operation may not cause or permit flight crew to fly if suffering or likely to suffer from fatigue. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 121.803(c) | Aeroplane operator performing air operation must keep and retain prescribed crew flight time records. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1736,6 +1726,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 172.163(a) | Holder of air traffic service certificate must give prior notice of withdrawal of air traffic service. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 172.163(b) | Holder of air traffic service certificate must give prior notice of intention to permanently reduce hours of operation. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 172.163(c) | Holder of air traffic service certificate must not hinder prescribed transitional arrangement. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 172.165 | Holder of air traffic service certificate must establish security training programme, security awareness procedures, and recurrent training procedures as prescribed. | 2,500 | 15,000 | 1,000 | 5,000 |
 | Rule 172.203 | No person may provide service that Director determines to be air traffic service except as authorised by air traffic service certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 172.209 | Holder of air traffic service certificate for service the Director determines to be air traffic service must provide service in accordance with conditions attached to certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 173** | **Instrument flight procedure organisations** |  |  |  |  |
@@ -1809,6 +1800,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 13 June 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) of the Civil Aviation (Offences) Amendment Regulations 2013 (SR 2013/132).
 - Schedule 1: amended, on 5 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/31-civil-aviation-offences-amendment-regulations-2012.md) of the Civil Aviation (Offences) Amendment Regulations 2012 (SR 2012/31).
 - Schedule 1: amended, on 21 October 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/323-civil-aviation-offences-amendment-regulations-2011.md) of the Civil Aviation (Offences) Amendment Regulations 2011 (SR 2011/323).
 - Schedule 1: amended, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/263-civil-aviation-offences-amendment-regulations-2010.md) of the Civil Aviation (Offences) Amendment Regulations 2010 (SR 2010/263).
@@ -1981,8 +1973,8 @@ If this notice has been served on you on arrival at a port that has been approve
 
 You have a defence against any proceedings for the offence alleged in this notice if you can prove that the infringement fee has been paid to the enforcement authority, either—
 
-- at the address for payment shown on the front of this notice before, or within 14 days after, you have been served with this notice; or
-- by immediate payment (if you were served with this notice at a port that has been approved under the Biosecurity Act 1993 for an offence on an international flight).
+- (a) at the address for payment shown on the front of this notice before, or within 14 days after, you have been served with this notice; or
+- (b) by immediate payment (if you were served with this notice at a port that has been approved under the Biosecurity Act 1993 for an offence on an international flight).
 
 **Note**: Late payment, or payment at any other address, will not be a defence.
 
@@ -1998,8 +1990,8 @@ If you deny liability for the offence, the enforcement authority will serve you 
 
 If you admit liability for the offence but want the court to consider your submissions, you should, in your request for a hearing,—
 
-- admit the offence; and
-- set out the written submissions you wish to be considered by the court.
+- (a) admit the offence; and
+- (b) set out the written submissions you wish to be considered by the court.
 
 The enforcement authority will then file your letter with the court (unless the enforcement authority decides not to commence court proceedings). There will be no oral hearing before the court if you follow this course of action.
 
@@ -2013,10 +2005,10 @@ If, within 14 days after being served with this notice, you have not paid the in
 
 When writing or making payment, please include—
 
-- the date of the infringement notice; and
-- the infringement notice number; and
-- the identifying number of each alleged offence and the course of action you are taking in respect of the alleged offence(s); and
-- your full address for replies.
+- (a) the date of the infringement notice; and
+- (b) the infringement notice number; and
+- (c) the identifying number of each alleged offence and the course of action you are taking in respect of the alleged offence(s); and
+- (d) your full address for replies.
 
 Further details of your rights and obligations are set out in [sections 65P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [65Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [65R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [65S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and [65T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
@@ -2089,7 +2081,7 @@ Date of notification in *Gazette*: 29 June 2006.
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 5 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2129,6 +2121,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Civil Aviation (Offences) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) (SR 2013/132)
 
 [Civil Aviation (Offences) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/31-civil-aviation-offences-amendment-regulations-2012.md) (SR 2012/31)
 
