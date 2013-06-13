@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 13 June 2013
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1233,9 +1233,15 @@ and, unless repugnant to the context, includes all roads which have been or may 
 
 #### 44 Certain roads vested in Crown
 
-All Government roads declared as such under this Act, the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or any former Public Works Act and, subject to [section 316](../1974/66-local-government-act-1974.md#DLM420361) of the Local Government Act 1974, all roads outside urban areas declared as State highways under the National Roads Act 1953, and all roads outside urban areas declared as State highways under this Act, and the soil thereof, are hereby declared to be vested in the Crown, together with all materials and things of which such roads are composed, or which are capable of being used for the purposes thereof, and which are constructed, placed, or laid upon any such road.
+All Government roads declared as such under this Act, the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or any former Public Works Act and, subject to [section 316](../1974/66-local-government-act-1974.md#DLM420361) of the Local Government Act 1974, all roads outside urban areas declared as State highways under the National Roads Act 1953, all roads outside urban areas declared as State highways under this Act, and all roads outside urban areas declared as State highways under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and the soil thereof, are hereby declared to be vested in the Crown, together with all materials and things of which such roads are composed, or which are capable of being used for the purposes thereof, and which are constructed, placed, or laid upon any such road.
 
 1981 No 35 [s 122](../1981/35-public-works-act-1981.md#DLM47341)
+
+<details><summary>Amendment history</summary>
+
+- Section 44: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM175269"></a>
 
@@ -1773,7 +1779,7 @@ as the case may require.
 
 (1) All or any of the functions, duties, and powers of construction, maintenance, and control conferred on the Agency by this Act with respect to any State highway or portion of a State highway may be delegated by the Agency to the territorial authority in whose district the State highway or portion of it is situated, or, where the boundary between the districts of any territorial authorities runs along any State highway, be delegated by the Agency to such of those territorial authorities as the Agency decides, as if the State highway were wholly in the district of that territorial authority.
 
-(2) Any activity relating to a State highway or part of it that is the subject of a delegation under subsection (1) may be proposed for inclusion in the relevant regional land transport programme by the territorial authority to which a delegation has been made under this section, and included in the programme as if it were a State highway activity.
+(2) Any activity relating to a State highway or part of it that is the subject of a delegation under subsection (1) may be proposed for inclusion in the relevant regional land transport plan by the territorial authority to which a delegation has been made under this section, and included in the plan as if it were a State highway activity.
 
 (3) Any delegation under subsection (1) may be made only with the consent of the territorial authority concerned.
 
@@ -1791,6 +1797,7 @@ as the case may require.
 
 - Section 62(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(2): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 62(2): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 62(4): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 62(5): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 62(6): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
@@ -2480,11 +2487,11 @@ Without restricting any provision of any other Act, it is hereby declared that a
 
 #### 93 Limited access road not a road for certain purposes
 
-(1) Where any person wishes to exercise any right involving the subdivision or use of land, and that right is conditional upon the land having a frontage or access to a road, or is in any other way conditional upon the existence of a road, for those purposes a limited access road which is a State highway shall be deemed not to be a road, except for such purpose, to such extent, and on such conditions, as may be notified from time to time to the territorial authority or, as the case may require, to the District Land Registrar by the Minister at the request of the Agency.
+(1) Where any person wishes to exercise any right involving the subdivision or use of land, and that right is conditional upon the land having a frontage or access to a road, or is in any other way conditional upon the existence of a road, for those purposes a limited access road which is a State highway shall be deemed not to be a road, except for such purpose, to such extent, and on such conditions, as may be notified from time to time to the territorial authority or, as the case may require, to the Registrar-General of Lands by the Agency.
 
 (2) Any person aggrieved at—
 
-- (a) the refusal of the Agency to request the Minister to issue a notice under subsection (1) or at the refusal of the Minister to issue such a notice; or
+- (a) the refusal of the Agency to issue a notice under subsection (1); or
 - (b) any condition subject to which any such notice is issued—
 
 may object in writing to the Environment Court within 30 days after being notified of such refusal or conditions.
@@ -2495,9 +2502,10 @@ may object in writing to the Environment Court within 30 days after being notifi
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 93(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 93(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 93(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 93(2)(a): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
@@ -3220,7 +3228,7 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 ### 1 General
 
-This is a reprint of the Government Roading Powers Act 1989. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Roading Powers Act 1989. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3260,6 +3268,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
