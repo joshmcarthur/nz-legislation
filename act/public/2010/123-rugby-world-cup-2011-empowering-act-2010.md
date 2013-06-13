@@ -9,9 +9,9 @@ assent: "2010-11-22"
 
 # Rugby World Cup 2011 (Empowering) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2011-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2011
+**Version as at:** 13 June 2013
 
 **Assent:** 22 November 2010
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -207,8 +207,14 @@ In this Act, unless the context otherwise requires,—
 - (c) the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
 - (d) the [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098); and
 - (e) the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659); and
-- (f) the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); and
+- (f) *\[Repealed\]*
 - (g) the regulations and rules made under any of those Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4)(f): repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM3257321"></a>
 
@@ -2211,7 +2217,7 @@ The Registrar of the High Court must set the appeal down for hearing as soon as 
 
 ### 1 General
 
-This is a reprint of the Rugby World Cup 2011 (Empowering) Act 2010. The reprint incorporates all the amendments to the Act as at 31 October 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rugby World Cup 2011 (Empowering) Act 2010. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2223,7 +2229,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2251,5 +2257,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123): [section 9(1)](#DLM2902227)
