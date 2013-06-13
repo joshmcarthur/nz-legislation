@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2012-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 14 June 2010
 
@@ -1127,13 +1127,20 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 (2) On and from 1 November 2010, the policies are deemed to have been made by the Auckland Council.
 
-(3) Each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
+(3) Subject to [section 156](../2003/118-land-transport-management-act-2003.md#DLM5285467) of the Land Transport Management Act 2003, each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
 
 - (a) the Auckland Council confirms it, in which case the confirmed policy becomes a policy made by the Auckland Council and remains in force until it expires or is revoked:
 - (b) the Auckland Council amends it, in which case the policy as amended becomes a policy made by the Auckland Council and remains in force until it expires or is revoked:
 - (c) the Auckland Council revokes it.
 
-(4) The Auckland Council must review each policy and confirm, amend, or revoke it before the close of 31 October 2015.
+(4) Subject to [section 156](../2003/118-land-transport-management-act-2003.md#DLM5285467) of the Land Transport Management Act 2003, the Auckland Council must review each policy and confirm, amend, or revoke it before the close of 31 October 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(4): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 ### Statutory warrants
 
@@ -1445,7 +1452,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 (1) This section applies to the regional growth strategy adopted, before the commencement of this section, by the Auckland Regional Council under [section 37SE](../1974/66-local-government-act-1974.md#DLM416613) of the Local Government Act 1974.
 
-(2) Until the Auckland Council adopts a spatial plan under Part 6 of the Local Government (Auckland Council) Act 2009,—
+(2) Until the Auckland Council adopts a spatial plan under [Part 6](../2009/32-local-government-auckland-council-act-2009.md#DLM3338659) of the Local Government (Auckland Council) Act 2009,—
 
 - (a) [sections 37SE](../1974/66-local-government-act-1974.md#DLM416613), [37SF](../1974/66-local-government-act-1974.md#DLM416615), and [37SH](../1974/66-local-government-act-1974.md#DLM416620) of the Local Government Act 1974 apply, despite their repeal by this Act, as if the Auckland Council were the Auckland Regional Council; and
 - (b) the Auckland Council is deemed to have adopted the regional growth strategy; and
@@ -1463,7 +1470,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 (2) The appeal must be determined as if—
 
 - (a) [sections 38 to 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004 had not been repealed by this Act; and
-- (b) the Auckland Council had not adopted a spatial plan under Part 6 of the Local Government (Auckland Council) Act 2009 (so that [section 80(2)(a) to (d)](#DLM3016792) of this Act applies).
+- (b) the Auckland Council had not adopted a spatial plan under [Part 6](../2009/32-local-government-auckland-council-act-2009.md#DLM3338659) of the Local Government (Auckland Council) Act 2009 (so that [section 80(2)(a) to (d)](#DLM3016792) of this Act applies).
 
 <a id="DLM3016794"></a>
 
@@ -1479,7 +1486,13 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 (3) The regional land transport strategy for Auckland prepared and approved under [Schedule 7](../2003/118-land-transport-management-act-2003.md#DLM1474985) of the Land Transport Management Act 2003 on 26 April 2010 must be treated as—
 
 - (a) the regional land transport strategy for Auckland; and
-- (b) continuing in effect until 30 June 2016.
+- (b) continuing in effect until 30 June 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 82(3)(b): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 ### Tax
 
@@ -1774,7 +1787,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 #### 95 Franklin District Council development contributions not transferred to Auckland Council
 
-(1) This section applies to development contributions under [subpart 5 of Part 8](../2002/84-local-government-act-2002.md#DLM173498) of the Local Government Act 2002.
+(1) This section applies to development contributions under [subpart 5](../2002/84-local-government-act-2002.md#DLM173498) of Part 8 of the Local Government Act 2002.
 
 (2) Where the Hauraki District or the Waikato District gains territory from the former Franklin District in accordance with the boundary adjustment Order, any development contributions owing to or required by the former Franklin District Council in respect of that territory are owed to or required by the Hauraki District Council or the Waikato District Council, as the case may be.
 
@@ -2211,7 +2224,7 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 
 ## Schedule Enactments amended, repealed, or revoked
 
-s 113(1)
+[s 113(1)](#DLM3016880)
 
 <a id="DLM3016883"></a>
 
@@ -2665,11 +2678,11 @@ Heading to [section 225](../2002/84-local-government-act-2002.md#DLM174012): omi
 
 [Section 313](../2002/84-local-government-act-2002.md#DLM174246): repeal.
 
-[Part 1 of Schedule 2](../2002/84-local-government-act-2002.md#DLM174259): omit item relating to Auckland Regional Council.
+[Part 1](../2002/84-local-government-act-2002.md#DLM174259) of Schedule 2: omit item relating to Auckland Regional Council.
 
-[Part 2 of Schedule 2](../2002/84-local-government-act-2002.md#DLM174261): omit items relating to Auckland City Council, Franklin District Council, Manukau City Council, North Shore City Council, Papakura District Council, Rodney District Council, and Waitakere City Council.
+[Part 2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2: omit items relating to Auckland City Council, Franklin District Council, Manukau City Council, North Shore City Council, Papakura District Council, Rodney District Council, and Waitakere City Council.
 
-[Part 2 of Schedule 2](../2002/84-local-government-act-2002.md#DLM174261): insert in its appropriate alphabetical order:
+[Part 2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2: insert in its appropriate alphabetical order:
 
 > |  |  |
 > | --- | --- |
@@ -3871,7 +3884,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3911,6 +3924,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
 [Local Government (Auckland Transitional Provisions) Amendment Act 2012](../2012/109-local-government-auckland-transitional-provisions-amendment-act-2012.md#DLM4990505) (2012 No 109)
 
