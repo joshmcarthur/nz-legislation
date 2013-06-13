@@ -9,9 +9,9 @@ assent: "2008-07-14"
 
 # Land Transport Management Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/47/en/2012-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/47-land-transport-management-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/47/en/2013-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2012
+**Version as at:** 13 June 2013
 
 **Assent:** 14 July 2008
 
@@ -79,7 +79,7 @@ This Act amends the Land Transport Management Act 2003.
 
 > #### 4 Treaty of Waitangi
 >
-> In order to recognise and respect the Crown’s responsibility to take appropriate account of the principles of the Treaty of Waitangi and to maintain and improve opportunities for Māori to contribute to land transport decision-making processes, sections 18,  18A, 18G, 18H, 49, 59, 65H, 65I, 78, and   100(1)(f) and clause 6 of Schedule 7 provide principles and requirements that are intended to facilitate participation by Māori in land transport decision-making processes.
+> In order to recognise and respect the Crown’s responsibility to take appropriate account of the principles of the Treaty of Waitangi and to maintain and improve opportunities for Māori to contribute to land transport decision-making processes, sections 18, 18A, 18G, 18H, 49, 59, 65H, 65I, 78, and 100(1)(f) and clause 6 of Schedule 7 provide principles and requirements that are intended to facilitate participation by Māori in land transport decision-making processes.
 
 <a id="DLM1313312"></a>
 
@@ -89,7 +89,7 @@ This Act amends the Land Transport Management Act 2003.
 
 (2) The definitions of **board**, **board member**, **collecting body**, **entity**, **land transport programme**, **national land transport account**, and **Transit** in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) are repealed.
 
-(3) [Section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) is amended by repealing the definitions of **activity class**, **Authority**, **financial year**, **national land transport fund**, **national land transport strategy**, **regional council**, **regional land transport committee**, **regional land transport strategy**, and  **State highway**, and inserting the following definitions in their appropriate alphabetical order:
+(3) [Section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) is amended by repealing the definitions of **activity class**, **Authority**, **financial year**, **national land transport fund**, **national land transport strategy**, **regional council**, **regional land transport committee**, **regional land transport strategy**, and **State highway**, and inserting the following definitions in their appropriate alphabetical order:
 
 > **activity class** means a grouping of similar activities
 >
@@ -110,7 +110,7 @@ This Act amends the Land Transport Management Act 2003.
 >     - (A) the Auckland Regional Council; and
 >     - (B) the Waikato Regional Council in relation to that part of its region within the district of the Franklin District Council
 >
-> **regional land transport strategy** means a regional land transport strategy prepared under  Part 3
+> **regional land transport strategy** means a regional land transport strategy prepared under Part 3
 >
 > **regional transport committee** means a regional transport committee established under section 105 or clause 11 of Schedule 7
 >
@@ -139,7 +139,7 @@ This Act amends the Land Transport Management Act 2003.
 >
 > **police** means the police of New Zealand within the meaning of the Police Act 1958
 >
-> **regional land transport programme** means a regional land transport programme prepared under Part  2, as from time to time amended or varied
+> **regional land transport programme** means a regional land transport programme prepared under Part 2, as from time to time amended or varied
 >
 > **road** includes a motorway
 >
@@ -252,7 +252,7 @@ The heading to [subpart 1](../2003/118-land-transport-management-act-2003.md#DLM
 >
 > (5) The amount referred to in subsection (4) is to be calculated in accordance with the following formula:
 >
-> a – b = c
+> a − b = c
 >
 > where—
 >
@@ -288,7 +288,7 @@ The heading above [section 10](../2003/118-land-transport-management-act-2003.md
 > - (a) land transport revenue, less any expenses or capital expenditure incurred under section 9(1):
 > - (b) any revenue received by the Agency for the management of Crown land, including leases and licences:
 > - (c) any proceeds from the sale of land held or acquired for the purposes of a State highway or any proposed State highway:
-> - (d) any interest earned by the Agency from the investment of cash from the moneys referred to in paragraphs (a) to  (c):
+> - (d) any interest earned by the Agency from the investment of cash from the moneys referred to in paragraphs (a) to (c):
 > - (e) any other public money provided to meet expenses or capital expenditure, incurred or to be incurred in accordance with an appropriation or other authority by or under an Act in respect of approved activities or combinations of activities of a type described in subsection (3).
 >
 > (3) The national land transport fund must be used to pay for—
@@ -794,7 +794,7 @@ The heading above [section 12](../2003/118-land-transport-management-act-2003.md
 >
 > (2) In approving a proposed activity or combination of activities, the Agency must be satisfied that—
 >
-> - (a) the activity or combination of activities is included in the national land transport programme or qualifies under  subsection (4); and
+> - (a) the activity or combination of activities is included in the national land transport programme or qualifies under subsection (4); and
 > - (b) the national land transport programme continues to meet the requirements of section 19B; and
 > - (c) the following objectives have been taken into account in respect of the activity or combination of activities:
 >   - (i) assisting economic development; and
@@ -2687,137 +2687,163 @@ The following enactments are revoked:
 
 ### National land transport fund
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 <a id="DLM1313673"></a>
 
 #### 2 Treatment of certain land transport revenue
 
-(1) This clause applies to—
+<details><summary>Amendment history</summary>
 
-- (a) all land transport revenue referred to in section 9(6) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) and held in the national land transport fund immediately before that date; and
-- (b) all amounts referred to in section 10(3)(a) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) and held by the Authority in the national land transport account immediately before that date.
+- Schedule 2 clause 2: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(2) On 1 August 2008, all land transport revenue and all amounts to which this clause applies must be treated as being part of the national land transport fund referred to in section 10(1) of the Land Transport Management Act 2003 (as in force on and from that date).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1407711"></a>
 
 #### 3 Crown may pay new Agency for certain liabilities incurred before 1 August 2008
 
-(1) This clause applies to all land transport revenue referred to in section 9(6) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) that has not been paid to the Authority before that date, in respect of the 2007/08 financial year.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting clause 26(1)(d), the Crown may, without further appropriation than this clause, pay to the new Agency an amount equal to the land transport revenue to which this clause applies, as if the 2007/08 financial year ended on 31 July 2008.
+- Schedule 2 clause 3: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1407712"></a>
 
 #### 4 Crown’s authority to pay for certain expenditure using land transport revenue
 
-(1) The Crown may use land transport revenue to pay to—
+<details><summary>Amendment history</summary>
 
-- (a) the Secretary the following amount in each of the following financial years for the purposes of Waikato rail works:
+- Schedule 2 clause 4: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-  |  |  |
-  | --- | --- |
-  | **Financial year** | **Amount ($)** |
-  | 2008/09 | 5,000,000 |
-  | 2009/10 | 5,000,000 |
+</details>
 
-- (b) the Secretary to the Treasury the following amount in each of the following financial years for the purposes of upgrades and renewal of the below track Auckland rail infrastructure:
-
-  |  |  |
-  | --- | --- |
-  | **Financial year** | **Amount ($)** |
-  | 2008/09 | 155,000,000 |
-  | 2009/10 | 130,000,000 |
-
-(2) In respect of the 2008/09 and 2009/10 financial years, the amount referred to in section 9(3) of the Land Transport Management Act 2003 is an amount equal to the land transport revenue for the relevant financial year less—
-
-- (a) any amounts that have been paid in respect of that year under subclause (1); and
-- (b) the amounts for that year that are referred to in section 9(1) and (2) of the Land Transport Management Act 2003.
-
-(3) In each of the 2008/09 and 2009/10 financial years, the amounts paid under subclause (1) must be deducted from the amount of land transport revenue that constitutes an inflow of the national land transport fund for the relevant financial year under section 10(2)(a) of the Land Transport Management Act 2003.
-
-(4) The Governor-General may, by Order in Council, reduce or increase any or all amounts or financial years specified in subclause (1), and this clause will apply or continue to apply (as the case may be), with the necessary modifications, in respect of any amended amount or financial year.
+*\[Repealed\]*
 
 ### Land transport programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313680"></a>
 
 #### 5 Completed land transport programmes for 2008/09 financial year to have effect until 1 July 2009
 
-(1) This clause applies to the following land transport programmes (as defined immediately before 1 August 2008):
+<details><summary>Amendment history</summary>
 
-- (a) the land transport programme completed by an approved organisation for the 2008/09 financial year under section 12 of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008):
-- (b) the land transport programme completed by the Authority for the 2008/09 financial year under section 12A of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
+- Schedule 2 clause 5: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(2) A land transport programme to which this clause applies has effect until 1 July 2009.
+</details>
 
-(3) Subject to clause 6, the relevant provisions of the Land Transport Management Act 2003 that were in force immediately before 1 August 2008 continue to apply, with all necessary modifications, to a land transport programme that is continued in effect by subclause (2) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the land transport programme completed by each of the former agencies for the 2008/09 financial year were completed by the new Agency.
+*\[Repealed\]*
 
 <a id="DLM1313681"></a>
 
 #### 6 Treatment of police activities and combinations of police activities in Authority’s completed land transport programme for 2008/09 financial year
 
-(1) This clause applies to the land transport programme referred to in clause 5(1)(b).
+<details><summary>Amendment history</summary>
 
-(2) Police activities and combinations of police activities that are included in the land transport programme to which this clause applies are to be treated as if they were recommendations of the new Agency that had been approved by the responsible Minister under section 18L(1) of the Land Transport Management Act 2003.
+- Schedule 2 clause 6: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(3) However, to avoid doubt, the police activities and combinations of police activities referred to in subclause (2) are not to be treated as if they were the first approval referred to in clause 9.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313682"></a>
 
 #### 7 Completion of draft land transport programmes for 2008/09 financial year
 
-(1) This clause applies to any draft land transport programme under section 12 or 12A of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) that was in existence (but not completed) immediately before 1 August 2008.
+<details><summary>Amendment history</summary>
 
-(2) Approved organisations must, unless it is impracticable to do so, comply with the relevant provisions of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) when completing their land transport programmes for the 2008/09 financial year.
+- Schedule 2 clause 7: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(3) The new Agency must, unless it is impracticable to do so, comply with the relevant provisions of the Land Transport Management Act 2003 (as in force immediately before 1 July 2008) when completing the land transport programme for each former agency for the 2008/09 financial year.
+</details>
 
-(4) A land transport programme that is completed under this clause continues to have effect until 30 June 2009.
-
-(5) Subject to clause 6, the relevant provisions of the Land Transport Management Act 2003 that were in force immediately before 1 August 2008 continue to apply, with all necessary modifications, to a land transport programme that is continued in effect by subclause (4) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the land transport programme completed by each of the former agencies for the 2008/09 financial year were completed by the new Agency.
+*\[Repealed\]*
 
 ### First regional land transport programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313684"></a>
 
 #### 8 First regional land transport programmes
 
-Each regional council and ARTA must ensure that their first regional land transport programmes are in place for the 3 financial years commencing on and from 1 July 2009.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 ### Police activities or combinations of police activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313686"></a>
 
 #### 9 First approval of recommendations
 
-The Minister must ensure that the first approval under section 18L(1) is for the 3 financial years commencing on and from 1 July 2009.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 ### National land transport programme
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313689"></a>
 
 #### 10 National land transport programme for 2008/09 financial year to have effect until 1 July 2009
 
-(1) This clause applies to the national land transport programme that has been prepared and adopted by the Authority for the 2008/09 financial year under section 19 of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
+<details><summary>Amendment history</summary>
 
-(2) The national land transport programme to which this clause applies has effect until 1 July 2009.
+- Schedule 2 clause 10: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(3) The relevant provisions of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) continue to apply, with all necessary modifications, to a national land transport programme that is continued in effect by subclause (2) as if—
+</details>
 
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the national land transport programme prepared and adopted by Land Transport New Zealand for the 2008/09 financial year were prepared and adopted by the new Agency.
+*\[Repealed\]*
 
 <a id="DLM1313691"></a>
 
 #### 11 First national land transport programme of new Agency
 
-The new Agency must ensure that its first national land transport programme is in place for the 3 financial years commencing on and from 1 July 2009.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 ### Approval of activities or combinations of activities
 
@@ -2833,7 +2859,13 @@ Subject to clause 42, approvals in effect under sections 20 and 21 of the Land T
 
 #### 13 Approval of activities and combinations of activities for 2008/09 financial year
 
-Subject to clauses 12 and 14 to 17, the new Agency must, unless it is impracticable to do so (for example, because there is no GPS), comply with the relevant provisions of the Land Transport Management Act 2003 when approving activities and combinations of activities for the 2008/09 financial year.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313697"></a>
 
@@ -2841,14 +2873,13 @@ Subject to clauses 12 and 14 to 17, the new Agency must, unless it is impractica
 
 (1) The new Agency must approve activities and combinations of activities as qualifying for payment from the national land transport fund up to the amount, which is subject to subclause (2), and by the financial year specified in the second column of the following table in order to fulfil the Crown’s commitment described in the first column of that table opposite that amount and financial year:
 
-|  |  |
+| **The Crown’s commitment** | **Amount (which is subject to subclause (2)) and financial year by which amount is to be approved**<br>($) |
 | --- | --- |
-| **The Crown’s commitment** | **Amount (which is subject to subclause (2)) and financial year by which amount is to be approved ($)** |
 | Auckland Land Transport—contribution to implementing Auckland’s regional land transport strategy: the Crown’s commitment was originally $898,000,000 over 2004/05–2014/15, including rail funding | 130,000,000 by 2012/13 |
 | Bay of Plenty—to address congestion and improve access and safety through investment in strategic roading, passenger transport, transport demand management, and walking and cycling: the Crown’s commitment was originally $150,000,000 over 2006/07–2014/15 | 135,000,000 by 2015/16 |
 | Waikato Land Transport—contribution to implementing Waikato’s regional land transport strategy: the Crown’s commitment was originally $215,000,000 over 2007/08–2016/17, including rail funding | 188,000,000 by 2017/18 |
-| Wellington Land Transport—contribution to implementing Wellington's regional land transport strategy: the Crown's commitment was originally $225,000,000 over 2005/06–2014/15 | 163,000,000 by 2015/16 |
-| Wellington Land Transport (Western Corridor)—contribution to improve safety and access reliability of the Wellington Western Corridor: the Crown's commitment was originally $660,000,000 over 2006/07–2015/16 | 640,000,000 by 2016/17 made up as follows:<br>- (a) up to 405,000,000 to be applied to advance a long-term solution to address access reliability for State Highway 1 between Kapiti and Wellington<br>- (b) up to 235,000,000 to be applied to passenger transport and roading to address congestion and to improve safety and access reliability of the Wellington Western Corridor. |
+| Wellington Land Transport—contribution to implementing Wellington's regional land transport strategy: the Crown's commitment was originally $225,000,000 over 2005/06–2014/15 | 91,951,000 by 2015/16 |
+| Wellington Land Transport (Western Corridor)—contribution to improve safety and access reliability of the Wellington Western Corridor: the Crown's commitment was originally $660,000,000 over 2006/07–2015/16 | 625,152,000 by 2016/17 made up as follows:<br>- (a) up to 405,000,000 to be applied to advance a long-term solution to address access reliability for State Highway 1 between Kapiti and Wellington<br>- (b) up to 220,152,000 to be applied to passenger transport and roading to address congestion and to improve safety and access reliability of the Wellington Western Corridor. |
 
 (2) The Governor-General may, by Order in Council, increase any or all of the amounts or periods specified in the second column of the table in subclause (1).
 
@@ -2858,33 +2889,47 @@ Subject to clauses 12 and 14 to 17, the new Agency must, unless it is impractica
 
 (5) To avoid doubt, compliance by the new Agency with this clause does not constitute a breach of section 95(2) of the Land Transport Management Act 2003.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14(1): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
 <a id="DLM1313699"></a>
 
 #### 15 Approval of new Agency’s activities and combinations of activities (excluding those relating to State highways) for 2008/09 financial year
 
-(1) This clause applies to activities and combinations of activities (excluding those relating to State highways)―
+<details><summary>Amendment history</summary>
 
-- (a) that the new Agency proposes to deliver, or to manage the delivery of, in the 2008/09 financial year; and
-- (b) for which funding is sought from the national land transport fund; and
-- (c) whether or not those activities or combinations of activities have been included in a land transport programme for the 2008/09 financial year that has been completed by the Authority under section 12A of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
+- Schedule 2 clause 15: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(2) Despite section 20(2)(a), (b), (e), and (f) of the Land Transport Management Act 2003, the new Agency may approve any activities or combinations of activities to which this clause applies as qualifying for payment from the national land transport fund.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313700"></a>
 
 #### 16 Treatment of certain costs and expenses of new Agency for 2008/09 financial year
 
-(1) This clause applies to costs and expenses of the new Agency for the 2008/09 financial year that arise out of the performance of its functions and duties under subpart 1 of Part 2 of the Land Transport Management Act 2003.
+<details><summary>Amendment history</summary>
 
-(2) Despite section 20(2)(a), (b), (e), and (f) of the Land Transport Management Act 2003, the new Agency may approve any costs and expenses of the new Agency to which this clause applies as qualifying for payment from the national land transport fund.
+- Schedule 2 clause 16: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313701"></a>
 
 #### 17 No Ministerial approval required for costs and expenses of new Agency for 2008/09 financial year
 
-(1) This clause applies despite anything to the contrary in the Land Transport Management Act 2003 (as in force immediately before 1 August 2008 and as in force on and from that date).
+<details><summary>Amendment history</summary>
 
-(2) The Minister’s approval of the costs and expenses of the new Agency for the 2008/09 financial year is not required.
+- Schedule 2 clause 17: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313702"></a>
 
@@ -2898,71 +2943,109 @@ Subject to clause 42, approved procurement procedures in effect under section 25
 
 #### 19 Reporting requirements for new Agency in 2008/09 and 2009/10 financial years
 
-Despite section 26(2)(a), the new Agency is required to report on the statement of inflows and expenses and capital expenditure of the national land transport fund as follows:
+<details><summary>Amendment history</summary>
 
-- (a) for the 2008/09 financial year, for that financial year:
-- (b) for the 2009/10 financial year, for that financial year and the 2008/09 financial year.
+- Schedule 2 clause 19: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 ### Regional land transport committees and first regional transport committees
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313705"></a>
 
 #### 20 Temporary continuation of regional land transport committees (other than Auckland regional transport committee)
 
-(1) This clause applies to any regional land transport committee (other than the Auckland regional transport committee) that—
+<details><summary>Amendment history</summary>
 
-- (a) was established under section 178 of the Land Transport Act 1998 (as in force immediately before 1 August 2008); and
-- (b) was in existence immediately before that date.
+- Schedule 2 clause 20: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(2) A regional land transport committee to which this clause applies continues in existence until whichever is the earlier of the following:
+</details>
 
-- (a) a regional transport committee for the region concerned is established under section 105 of the Land Transport Management Act 2003:
-- (b) the close of 30 September 2008 or on a date, no later than 31 December 2008, that the Minister agrees.
+*\[Repealed\]*
 
 <a id="DLM1313706"></a>
 
 #### 21 Establishment of first regional transport committees for each region (excluding Auckland region)
 
-(1) Every regional council, or unitary authority, must establish a regional transport committee, under section 105 of the Land Transport Management Act 2003, for its region before 1 October 2008 or on a date, no later than 31 December 2008, that the Minister agrees.
+<details><summary>Amendment history</summary>
 
-(2) If section 105(11) of the Land Transport Management Act 2003 applies, the relevant territorial authority must decide which regional transport committee to join before 1 October 2008.
+- Schedule 2 clause 21: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313707"></a>
 
 #### 22 Continuation of Auckland regional land transport committee
 
-The Auckland regional land transport committee established under section 178 of the Land Transport Act 1998 (as in force immediately before 1 August 2008), and in existence immediately before that date, continues in existence as the Auckland regional transport committee under clause 11 of Schedule 7 (as in force from 1 August 2008).
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 22: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 ### Regional land transport strategies
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, pursuant to [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313710"></a>
 
 #### 23 Existing regional land transport strategies
 
-(1) This clause applies to regional land transport strategies in force under Part 13 of the Land Transport Act 1998 immediately before the commencement of Part 3 of the Land Transport Management Act 2003.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subclause (3) and clause 42, a regional land transport strategy to which this clause applies continues to have effect until it would have ceased to be current under section 176 of the Land Transport Act 1998 (as in force immediately before the commencement of Part 3 of the Land Transport Management Act 2003).
+- Schedule 2 clause 23: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(3) The Minister may approve the extension of a regional land transport strategy to which this clause applies by a period of up to 18 months.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313711"></a>
 
 #### 24 First progress reports on regional land transport strategy
 
-Each regional transport committee must ensure that its first progress report on its regional land transport strategy is for the 3 consecutive financial years ending on 30 June 2011.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 24: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 ### First GPS
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
 
 <a id="DLM1313713"></a>
 
 #### 25 First GPS
 
-(1) Despite section 86  of the Land Transport Management Act 2003, the first GPS must be issued with effect on and from 1 July 2009.
+<details><summary>Amendment history</summary>
 
-(2) Despite section 87(1)(c) and (2) of the Land Transport Management Act 2003, in preparing the first GPS, the Minister may, but need not,—
+- Schedule 2 clause 25: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-- (a) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers (including representative groups of coastal shipping users and providers):
-- (b) consult with the new Agency.
+</details>
+
+*\[Repealed\]*
 
 ### Dissolution of Land Transport New Zealand and Transit New Zealand
 
@@ -3000,11 +3083,13 @@ Each regional transport committee must ensure that its first progress report on 
 
 #### 27 Operating principles
 
-(1) Despite section 96(1)(b)(ii) of the Land Transport Management Act 2003, for the 2008/09 and 2009/10 financial years the new Agency must, but only if and to the extent that it is practicable and reasonable to do so, comply with the operating principle set out in that provision.
+<details><summary>Amendment history</summary>
 
-(2) However, the Minister may extend the application of subclause (1) to the new Agency for the 2010/11 financial year.
+- Schedule 2 clause 27: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(3) Despite section 96(2) of the Land Transport Management Act 2003, the new Agency is only required to comply with that provision after 30 September 2008 or on a date, no later than 31 October 2008, that the Minister agrees.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313717"></a>
 
@@ -3039,9 +3124,13 @@ Each regional transport committee must ensure that its first progress report on 
 
 #### 30 First members of new Agency
 
-In appointing the first members of the new Agency, the Minister may, but need not, consult in accordance with section 98(2) of the Land Transport Management Act 2003.
+<details><summary>Amendment history</summary>
 
-2004 No 97 Schedule 2 cl 4
+- Schedule 2 clause 30: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313721"></a>
 
@@ -3083,36 +3172,37 @@ In appointing the first members of the new Agency, the Minister may, but need no
 
 #### 33 Final reports and accounts
 
-(1) As soon as practicable after the commencement of this Act, the new Agency must arrange for the final report of each former agency to be delivered to the Minister.
+<details><summary>Amendment history</summary>
 
-(2) The report must—
+- Schedule 2 clause 33: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-- (a) describe the former agency’s operation for the period beginning on 1 July 2007 and ending with 30 June 2008; and
-- (b) include—
-  - (i) financial statements of that agency prepared, in accordance with Part 4 of the Crown Entities Act 2004, for that period; and
-  - (ii) an audit report prepared by the Auditor-General and a statement of responsibility relating to those financial statements.
+</details>
 
-(3) The Minister must present a copy of the final report of each former agency to the House of Representatives as soon as is reasonably practicable after receiving it from the new Agency.
-
-2004 No 97 Schedule 2 cl 10
+*\[Repealed\]*
 
 <a id="DLM1407715"></a>
 
 #### 34 Responsibility for reports and accounts of former agencies from 1 July 2008
 
-(1) The new Agency must include in its initial annual report the information in respect of each former agency for the period commencing 1 July 2008 and ending on 31 July 2008 that each former agency would have had to include in the former agency's annual report under section 151 of the Crown Entities Act 2004 had it continued in existence.
+<details><summary>Amendment history</summary>
 
-(2) To avoid doubt, the new Agency may, if it so decides, present the information referred to in subclause (1)  in a combined form for the whole of the financial year ended 30 June 2009.
+- Schedule 2 clause 34: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(3) For the purposes of subclause (1), section 45J(1) of the Public Finance Act 1989 does not apply to each former agency in respect of the period commencing 1 July 2008 and ending on 31 July 2008.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313724"></a>
 
 #### 35 Statements of intent
 
-A former agency is not required to produce a statement of intent for the financial year commencing 1 July 2008.
+<details><summary>Amendment history</summary>
 
-2004 No 97 Schedule 2 cl 12
+- Schedule 2 clause 35: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1313726"></a>
 
@@ -3144,24 +3234,13 @@ A person who holds office as an enforcement officer or a dangerous goods enforce
 
 #### 39 Consequences of disestablishing office of Director of Land Transport
 
-(1) On 1 August 2008,—
+<details><summary>Amendment history</summary>
 
-- (a) the functions, duties, and powers of the Director under any enactment vest in the new Agency; and
-- (b) all property belonging to the Director vests in the new Agency; and
-- (c) all information held by the Director is held by the new Agency; and
-- (d) all money payable to or by the Director becomes payable to or by the new Agency; and
-- (e) all rights, liabilities, contracts, entitlements, and engagements of the Director become the rights, liabilities, contracts, entitlements, and engagements of the new Agency; and
-- (f) anything done, or omitted to be done, or that is to be done, by, or in relation to, the Director is to be treated as having been done, or having been omitted to be done, or to be done, by, or in relation to, the new Agency; and
-- (g) the commencement, continuation, or enforcement of proceedings by or against the Director may instead be commenced, continued, or enforced by or against the new Agency without amendment to the proceedings; and
-- (h) the completion of a matter or thing that would, but for this clause, have been completed by the Director, may be completed by the new Agency.
+- Schedule 2 clause 39: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-(2) The transfer of information from the Director to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+</details>
 
-(3) The disestablishment of the office of the Director of Land Transport does not, by itself, affect any of the following matters:
-
-- (a) any decision made, or anything done, or omitted to be done, by the Director in relation to the performance or the exercise of the Director’s functions, duties, or powers under any enactment:
-- (b) any proceedings commenced by or against the Director:
-- (c) any other matter or thing arising out of the Director’s performance or exercise, or purported performance or exercise, of the Director’s functions, duties, or powers under any enactment.
+*\[Repealed\]*
 
 <a id="DLM1313731"></a>
 
@@ -3202,11 +3281,11 @@ If a matter or thing is continued with a specified effect by this Act, the matte
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 43: expired, on 1 January 2012, by [Schedule 2 clause 43(2)](#DLM1313735).
+- Schedule 2 clause 43: repealed, on 13 June 2013 (after expiring on 1 January 2012), by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
-*\[Expired\]*
+*\[Repealed\]*
 
 <a id="DLM1313736"></a>
 
@@ -5391,7 +5470,7 @@ Schedule 7: omit “Director” and substitute “Agency”.
 
 #### Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152)
 
-Clause 3(c) of Schedule 1: omit “Land Transport New Zealand ” and substitute “the New Zealand Transport Agency”.
+Clause 3(c) of Schedule 1: omit “Land Transport New Zealand” and substitute “the New Zealand Transport Agency”.
 
 <a id="DLM1313923"></a>
 
@@ -7015,7 +7094,7 @@ Clause 6(c) of Part 2 of Schedule 1: omit “Transit New Zealand” and substitu
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 1 January 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7027,7 +7106,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -7056,6 +7135,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): [Schedule 2 clause 43(2)](#DLM1313735)
+Land Transport Management Amendment Act 2008 (2008 No 47): Schedule 2 [clause 43(2)](#DLM1313735)
